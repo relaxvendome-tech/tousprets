@@ -632,5 +632,12 @@
   "ascenseur coupure de courant",
   "bouton alarme ascenseur",
   "claustrophobie ascenseur"
+ ],
+ "coupure-eau-que-faire": [
+  "coupure d'eau que faire",
+  "plus d'eau au robinet",
+  "eau non potable",
+  "coupure d'eau aujourd'hui",
+  "distribution d'eau en bouteille"
  ]
 }

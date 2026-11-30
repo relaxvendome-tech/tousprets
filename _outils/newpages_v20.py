@@ -279,6 +279,73 @@ page(
  related=["coupure-electricite-que-faire", "detecteur-de-fumee", "kit-urgence-handicap", "seisme-que-faire"],
 )
 
+# ------------------------------------------------------------------ 6. Coupure d'eau (avec section bord de mer)
+page(
+ slug="coupure-eau-que-faire", emoji="🚱",
+ title="Coupure d'eau : que faire ? Les bons réflexes",
+ desc="Plus d'eau au robinet ou eau déclarée non potable : qui prévenir, comment économiser, où trouver de l'eau, et en bord de mer, l'entraide des bateaux.",
+ h1="Coupure d'eau : que faire ?",
+ lead="Vérifiez d'abord si vos voisins sont aussi privés d'eau, puis consultez le site ou le numéro d'urgence de votre service des eaux, indiqué sur la facture. Gardez votre réserve pour boire et cuisiner : au moins 6 litres par personne pour 3 jours. Si la coupure dure, la mairie organise une distribution d'eau en bouteille.",
+ source="ARS (restrictions de consommation), DGCCRF, mairies et services des eaux, guide « Tous responsables »",
+ nav_label="Coupure d'eau",
+ sections=[
+  ("reflexes", "Les premiers réflexes", """
+<ol class="steps-list">
+<li><strong>Demandez aux voisins</strong> : si eux ont de l'eau, le problème vient sans doute de chez vous (fuite, vanne fermée, compteur).</li>
+<li><strong>Contactez le service des eaux</strong> : son numéro d'urgence figure sur votre facture d'eau. Beaucoup publient aussi les coupures en cours sur leur site.</li>
+<li><strong>Suivez les informations de la mairie</strong> : affichage, site internet, réseaux sociaux, alertes par SMS. Le maire doit afficher les restrictions d'usage de l'eau.</li>
+<li><strong>Fermez les robinets</strong> restés ouverts, pour éviter un dégât des eaux au retour de l'eau.</li>
+<li><strong>Mettez votre réserve de côté</strong> : elle sert d'abord à boire, cuisiner et se laver les mains.</li>
+</ol>"""),
+  ("avis", "Eau coupée ou eau non potable : ne confondez pas", """
+<div class="cards">
+<div class="card"><h3><span class="ic" aria-hidden="true">🚱</span>Coupure</h3><ul><li>Plus d'eau au robinet</li><li>Utilisez votre réserve et la distribution de la mairie</li></ul></div>
+<div class="card"><h3><span class="ic" aria-hidden="true">♨️</span>Eau à faire bouillir</h3><ul><li>L'eau coule mais doit être bouillie avant de la boire ou de cuisiner</li><li>Suivez la durée d'ébullition indiquée dans l'avis</li></ul></div>
+<div class="card"><h3><span class="ic" aria-hidden="true">⛔</span>Eau à ne pas consommer</h3><ul><li>Ne la buvez pas, même bouillie</li><li>Eau en bouteille pour boire, cuisiner, préparer les biberons</li></ul></div>
+</div>
+<p class="note">Lisez l'avis exact diffusé par la mairie, le service des eaux ou l'Agence régionale de santé (ARS) : c'est lui qui dit ce que vous pouvez faire avec l'eau du robinet, et quand la restriction est levée.</p>"""),
+  ("economiser", "Faire durer votre réserve", """
+<ul class="check">
+<li><strong>Priorité</strong> : boire, préparer les repas et les biberons, se laver les mains.</li>
+<li><strong>Toilettes</strong> : ne tirez pas la chasse avec l'eau potable, passez aux <a href="toilettes-seches-hygiene-sans-eau.html">toilettes sèches d'urgence</a>.</li>
+<li><strong>Hygiène</strong> : gel hydroalcoolique et lingettes à la place de la douche.</li>
+<li><strong>Vaisselle</strong> : assiettes réutilisées, papier ou vaisselle jetable le temps de la coupure.</li>
+<li>Pour savoir combien en garder chez soi : <a href="combien-eau-stocker-par-personne.html">combien d'eau stocker par personne</a>.</li>
+</ul>"""),
+  ("trouver", "Où trouver de l'eau ?", """
+<ul class="check">
+<li><strong>Distribution organisée par la mairie</strong> ou le service des eaux : eau en bouteille ou citernes. Venez avec des récipients alimentaires propres et fermés.</li>
+<li><strong>Signalez à la mairie</strong> les voisins qui ne peuvent pas se déplacer : personnes âgées, malades, parents seuls avec de jeunes enfants.</li>
+<li><strong>Eau de pluie, de puits ou de rivière</strong> : réservez-la aux toilettes et au nettoyage, ou <a href="purifier-eau-pastilles-filtre.html">rendez-la potable</a> avant de la boire.</li>
+</ul>"""),
+  ("bord-de-mer", "Vous êtes en bord de mer : l'entraide des bateaux", """
+<p>Certains bateaux de plaisance, surtout ceux de grande croisière, sont équipés d'un <strong>dessalinisateur</strong> (ou osmoseur), qui transforme l'eau de mer en eau douce. Pendant une coupure longue, c'est une piste d'entraide à proposer.</p>
+<ul class="check">
+<li><strong>Contactez la capitainerie du port</strong> : elle connaît les bateaux présents et peut relayer un appel aux plaisanciers équipés d'un dessalinisateur.</li>
+<li><strong>Prévenez la mairie</strong> : une distribution d'eau à la population est encadrée par l'ARS. La mairie peut coordonner cette entraide avec la distribution officielle.</li>
+<li><strong>Restez réaliste</strong> : un dessalinisateur de bateau produit en général 30 à 150 litres par heure. De quoi dépanner quelques foyers, pas un quartier.</li>
+<li><strong>Eau claire, pas eau du port</strong> : la qualité de l'eau produite dépend de l'eau aspirée. L'eau du bassin, souvent trouble ou polluée, encrasse la membrane. Les plaisanciers produisent de préférence au large ou en eau claire.</li>
+<li><strong>Récipients propres</strong> : utilisez des bidons ou bouteilles alimentaires, consommez l'eau dans les jours qui suivent et, en cas de doute, faites-la bouillir.</li>
+<li><strong>L'eau de mer</strong> peut servir à la chasse d'eau ou au nettoyage, jamais à boire ni à cuisiner.</li>
+</ul>"""),
+  ("retour", "Quand l'eau revient", """
+<ul class="check">
+<li>Laissez couler l'eau froide quelques minutes, jusqu'à ce qu'elle soit claire.</li>
+<li>Une eau un peu trouble ou blanchâtre au retour est fréquente. Si elle reste colorée ou a un goût inhabituel, appelez le service des eaux.</li>
+<li>Si un avis « eau à faire bouillir » ou « eau à ne pas consommer » a été publié, respectez-le jusqu'à sa levée officielle, même si l'eau paraît normale.</li>
+<li>Refaites votre réserve d'eau dès que possible.</li>
+</ul>"""),
+ ],
+ faq=[
+  ("Que faire en cas de coupure d'eau ?", "Vérifiez si vos voisins sont touchés, contactez le service des eaux (numéro sur la facture) et suivez les informations de la mairie. Gardez votre réserve pour boire et cuisiner, et passez aux toilettes sèches pour économiser l'eau."),
+  ("Qui appeler en cas de coupure d'eau ?", "Le numéro d'urgence de votre service des eaux, indiqué sur votre facture d'eau. La mairie informe aussi des coupures en cours et des points de distribution d'eau en bouteille."),
+  ("Quelle différence entre eau coupée et eau non potable ?", "En cas de coupure, l'eau ne coule plus. En cas d'eau non potable, elle coule mais ne doit pas être bue, ou seulement après ébullition, selon l'avis diffusé par la mairie, le service des eaux ou l'ARS."),
+  ("Peut-on demander de l'eau aux bateaux pendant une coupure ?", "Oui, en bord de mer, la capitainerie peut relayer un appel aux plaisanciers équipés d'un dessalinisateur. Prévenez aussi la mairie, car la distribution d'eau à la population est encadrée par l'ARS. Un dessalinisateur de bateau produit en général 30 à 150 litres par heure."),
+  ("L'eau est trouble quand elle revient : peut-on la boire ?", "Laissez couler l'eau froide quelques minutes. Si elle reste trouble, colorée ou a un goût inhabituel, ne la buvez pas et appelez le service des eaux. Respectez tout avis de restriction jusqu'à sa levée."),
+ ],
+ related=["combien-eau-stocker-par-personne", "toilettes-seches-hygiene-sans-eau", "purifier-eau-pastilles-filtre", "couper-gaz-eau-electricite"],
+)
+
 
 def build(p):
     url = f"https://tousprets.fr/{p['slug']}.html"

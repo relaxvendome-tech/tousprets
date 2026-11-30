@@ -64,7 +64,8 @@
   "couper-gaz-eau-electricite": "Couper le gaz, l'eau et l'électricité : où, quand et comment",
   "feu-casserole-debut-incendie": "Feu de casserole, début d'incendie : que faire ?",
   "toilettes-seches-hygiene-sans-eau": "Toilettes sèches d'urgence et hygiène sans eau",
-  "bloque-ascenseur-que-faire": "Bloqué dans un ascenseur : que faire ?"
+  "bloque-ascenseur-que-faire": "Bloqué dans un ascenseur : que faire ?",
+  "coupure-eau-que-faire": "Coupure d'eau : que faire ?"
  },
  "pages": {
   "accessibilite.html": {
@@ -2225,6 +2226,30 @@
     "seisme-que-faire"
    ],
    "date_verifiee": "2026-11-30"
+  },
+  "coupure-eau-que-faire.html": {
+   "title": "Coupure d'eau : que faire ? Les bons réflexes",
+   "description": "Plus d'eau au robinet ou eau déclarée non potable : qui prévenir, comment économiser, où trouver de l'eau, et en bord de mer, l'entraide des bateaux.",
+   "source_title": "Claude",
+   "source_description": "Claude",
+   "intention": "pratique",
+   "requete": "coupure d'eau que faire",
+   "secondaires": [
+    "plus d'eau au robinet",
+    "eau non potable que faire",
+    "distribution eau en bouteille mairie",
+    "dessalinisateur bateau coupure d'eau"
+   ],
+   "cannibalisation": [],
+   "date_publiee": "2026-11-30",
+   "date_modifiee": "2026-11-30",
+   "complementaires": [
+    "combien-eau-stocker-par-personne",
+    "toilettes-seches-hygiene-sans-eau",
+    "purifier-eau-pastilles-filtre",
+    "couper-gaz-eau-electricite"
+   ],
+   "date_verifiee": "2026-11-30"
   }
  },
  "familles": {
@@ -2260,7 +2285,8 @@
    "tensions-internationales-se-preparer",
    "preparation-catastrophe-naturelle",
    "couper-gaz-eau-electricite",
-   "bloque-ascenseur-que-faire"
+   "bloque-ascenseur-que-faire",
+   "coupure-eau-que-faire"
   ],
   "foyer": [
    "kit-urgence-72h-famille-appartement-voiture",
