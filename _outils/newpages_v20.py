@@ -143,11 +143,12 @@ page(
 <li>Si la fumée passe sous la porte d'entrée et que la porte est chaude, <strong>ne l'ouvrez pas</strong> : restez dans une pièce, calfeutrez la porte avec des linges mouillés et signalez-vous à la fenêtre.</li>
 <li><strong>Appelez le 18 ou le 112</strong> une fois à l'abri.</li>
 </ul>"""),
-  ("equiper", "S'équiper : trois achats utiles", """
+  ("equiper", "S'équiper : quatre achats utiles", """
 <div class="cards">
 <div class="card"><h3><span class="ic" aria-hidden="true">🔔</span>Détecteur de fumée</h3><ul><li>Obligatoire dans chaque logement</li><li>À tester tous les mois</li><li><a href="detecteur-de-fumee.html">Où l'installer</a></li></ul></div>
 <div class="card"><h3><span class="ic" aria-hidden="true">🧶</span>Couverture anti-feu</h3><ul><li>Norme EN 1869</li><li>Fixée près de la cuisine, pas au-dessus des plaques</li><li>Étouffe un feu de casserole ou un vêtement en feu</li></ul></div>
 <div class="card"><h3><span class="ic" aria-hidden="true">🧯</span>Extincteur</h3><ul><li>Un modèle pour usage domestique, adapté aux feux de cuisine (classe F pour les huiles)</li><li>Près de la sortie, pas au fond de la cuisine</li><li>Lisez le mode d'emploi à l'achat, pas le jour du feu</li></ul></div>
+<div class="card"><h3><span class="ic" aria-hidden="true">☁️</span>Détecteur de monoxyde de carbone</h3><ul><li>Indispensable avec une chaudière, un poêle ou une cheminée</li><li>Norme NF EN 50291</li><li><a href="detecteur-de-fumee.html#monoxyde">Pourquoi et comment</a></li></ul></div>
 </div>"""),
  ],
  faq=[

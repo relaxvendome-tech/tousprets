@@ -554,7 +554,7 @@
   },
   "detecteur-de-fumee.html": {
    "title": "Détecteur de fumée : obligation et entretien",
-   "description": "Le détecteur avertisseur autonome de fumée (DAAF) est obligatoire dans chaque logement depuis 2015. Où l'installer, comment le tester.",
+   "description": "Détecteur de fumée (DAAF) obligatoire depuis 2015 : où l'installer, comment le tester. Et pourquoi ajouter un détecteur de monoxyde de carbone.",
    "source_title": "actuel conservé",
    "source_description": "actuel conservé",
    "intention": "pratique",
@@ -562,13 +562,15 @@
    "secondaires": [
     "daaf obligatoire logement où installer",
     "tester entretenir détecteur de fumée",
-    "réglementation détecteur fumée france"
+    "réglementation détecteur fumée france",
+    "détecteur de monoxyde de carbone",
+    "détecteur monoxyde de carbone obligatoire"
    ],
    "cannibalisation": [
     "s-equiper-kit-urgence.html"
    ],
    "date_publiee": "2026-11-23",
-   "date_modifiee": "2026-11-23",
+   "date_modifiee": "2026-11-30",
    "complementaires": [
     "feu-de-foret-que-faire",
     "groupe-electrogene-securite",
