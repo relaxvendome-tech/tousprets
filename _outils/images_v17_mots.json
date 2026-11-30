@@ -1,0 +1,492 @@
+{
+ "accident-nucleaire-iode": [
+  "accident nucléaire",
+  "que faire en cas d'accident nucléaire",
+  "comprimé d'iode",
+  "pastille d'iode",
+  "centrale nucléaire"
+ ],
+ "confinement-que-faire": [
+  "confinement que faire",
+  "se confiner",
+  "mise à l'abri",
+  "consignes de confinement",
+  "rester chez soi alerte"
+ ],
+ "kit-urgence-enfants-ecole": [
+  "kit d'urgence enfant",
+  "kit survie enfant",
+  "sac d'urgence école",
+  "plan de mise en sûreté école",
+  "enfant école crise"
+ ],
+ "fr-alert-que-faire": [
+  "fr-alert",
+  "alerte sur téléphone",
+  "fr-alert que faire",
+  "message d'alerte téléphone",
+  "alerte urgence smartphone"
+ ],
+ "signal-alerte-sirene": [
+  "signal d'alerte",
+  "sirène d'alerte",
+  "son sirène alerte",
+  "premier mercredi du mois sirène",
+  "signal national d'alerte"
+ ],
+ "aide-application": [
+  "application kit de survie",
+  "appli kit d'urgence",
+  "application préparation crise",
+  "appli gratuite urgence",
+  "Tous prêts appli"
+ ],
+ "sources": [
+  "guide préparation crise",
+  "kit d'urgence sources",
+  "conseils fiables crise",
+  "méthode Tous prêts",
+  "préparation aux risques"
+ ],
+ "pourquoi": [
+  "application gratuite crise",
+  "appli citoyenne",
+  "appli kit de survie gratuite",
+  "se préparer aux crises",
+  "Tous prêts"
+ ],
+ "licence-visuels": [
+  "visuels Tous prêts",
+  "illustrations kit de survie",
+  "images préparation crise",
+  "droits d'auteur",
+  "Tous prêts"
+ ],
+ "aliments-sans-cuisson-kit-urgence": [
+  "aliments sans cuisson",
+  "nourriture kit de survie",
+  "repas sans cuisson",
+  "conserves kit d'urgence",
+  "manger sans électricité"
+ ],
+ "combien-eau-stocker-par-personne": [
+  "combien d'eau stocker",
+  "réserve d'eau",
+  "stock eau potable",
+  "eau par personne par jour",
+  "eau kit de survie"
+ ],
+ "frigo-congelateur-coupure-electricite": [
+  "frigo coupure de courant",
+  "congélateur coupure de courant",
+  "combien de temps frigo sans courant",
+  "aliments coupure de courant",
+  "panne de courant frigo"
+ ],
+ "kit-de-survie-72h-pas-cher": [
+  "kit de survie pas cher",
+  "kit survie 72h pas cher",
+  "sac de survie pas cher",
+  "kit d'urgence petit budget",
+  "kit survie fait maison"
+ ],
+ "anticiper-s-entraider": [
+  "entraide en cas de crise",
+  "anticiper une crise",
+  "solidarité crise",
+  "se préparer ensemble",
+  "entraide voisins"
+ ],
+ "diagnostic-suis-je-pret": [
+  "test suis-je prêt",
+  "quiz préparation crise",
+  "tester sa préparation",
+  "kit de survie test",
+  "diagnostic préparation"
+ ],
+ "entraide-voisins-crise": [
+  "entraide voisins",
+  "entraide entre voisins crise",
+  "solidarité voisinage",
+  "voisins coupure de courant",
+  "aide entre voisins"
+ ],
+ "plan-familial-mise-en-surete": [
+  "plan familial de mise en sûreté",
+  "plan d'urgence famille",
+  "pfms",
+  "organisation famille urgence",
+  "point de rendez-vous famille"
+ ],
+ "arnaque-kit-urgence-gratuit": [
+  "arnaque kit de survie gratuit",
+  "arnaque kit d'urgence",
+  "arnaque sms gouvernement",
+  "faux kit gratuit",
+  "arnaque kit survie"
+ ],
+ "kit-de-survie-72h": [
+  "kit survie 72h",
+  "kit de survie",
+  "liste kit de survie",
+  "kit de survie 72h liste",
+  "sac de survie 72h"
+ ],
+ "checklist-kit-urgence-72h": [
+  "checklist kit de survie",
+  "liste kit d'urgence",
+  "liste kit survie 72h pdf",
+  "kit de survie liste",
+  "checklist kit d'urgence 72h"
+ ],
+ "kit-urgence-72h-gouvernement": [
+  "kit de survie gouvernement",
+  "kit d'urgence gouvernement",
+  "kit 72h gouvernement",
+  "kit survie 72h gouvernement",
+  "guide tous responsables"
+ ],
+ "guide-tous-responsables-resume": [
+  "guide tous responsables",
+  "résumé guide tous responsables",
+  "guide de survie gouvernement",
+  "livret survie",
+  "guide préparation crise"
+ ],
+ "questions-reponses-kit-urgence": [
+  "kit d'urgence questions",
+  "kit de survie faq",
+  "que mettre dans un kit de survie",
+  "kit 72h questions",
+  "kit d'urgence réponses"
+ ],
+ "attaque-terroriste-que-faire": [
+  "attaque terroriste que faire",
+  "attentat que faire",
+  "s'échapper se cacher alerter",
+  "consignes attentat",
+  "réagir attentat"
+ ],
+ "coupure-electricite-que-faire": [
+  "coupure de courant",
+  "coupure de courant que faire",
+  "panne de courant",
+  "coupure d'électricité",
+  "bougies coupure de courant"
+ ],
+ "inondation-que-faire": [
+  "inondation que faire",
+  "alerte inondation",
+  "crue que faire",
+  "montée des eaux",
+  "consignes inondation"
+ ],
+ "tempete-que-faire": [
+  "tempête que faire",
+  "alerte tempête",
+  "vents violents",
+  "vigilance orange vent",
+  "consignes tempête"
+ ],
+ "batterie-externe-station-electrique": [
+  "batterie externe",
+  "station électrique portable",
+  "powerbank",
+  "batterie portable",
+  "batterie kit de survie"
+ ],
+ "recharger-telephone-coupure-courant": [
+  "recharger téléphone sans courant",
+  "coupure de courant téléphone",
+  "batterie externe téléphone",
+  "panne de courant recharge",
+  "chargeur solaire"
+ ],
+ "canicule-que-faire": [
+  "canicule que faire",
+  "forte chaleur",
+  "se rafraîchir canicule",
+  "gestes canicule",
+  "vague de chaleur"
+ ],
+ "feu-de-foret-que-faire": [
+  "feu de forêt que faire",
+  "incendie de forêt",
+  "alerte feu de forêt",
+  "consignes incendie",
+  "feu de forêt évacuation"
+ ],
+ "kit-urgence-personne-agee": [
+  "kit d'urgence personne âgée",
+  "kit de survie senior",
+  "personne âgée canicule",
+  "sénior coupure de courant",
+  "aide personne âgée crise"
+ ],
+ "charte-editoriale": [
+  "charte éditoriale",
+  "Tous prêts",
+  "guide citoyen",
+  "préparation aux crises",
+  "kit de survie"
+ ],
+ "que-mettre-dans-un-kit-d-urgence": [
+  "que mettre dans un kit de survie",
+  "contenu kit de survie",
+  "kit de survie",
+  "kit d'urgence",
+  "kit survie 72h"
+ ],
+ "purifier-eau-pastilles-filtre": [
+  "purifier l'eau",
+  "rendre l'eau potable",
+  "pastille purification eau",
+  "filtre à eau survie",
+  "faire bouillir l'eau"
+ ],
+ "comprendre-s-informer": [
+  "s'informer en cas de crise",
+  "risques majeurs",
+  "information fiable crise",
+  "alerte population",
+  "comprendre les risques"
+ ],
+ "glossaire-preparation-crise": [
+  "glossaire survie",
+  "vocabulaire préparation crise",
+  "lexique kit de survie",
+  "définitions risques majeurs",
+  "glossaire crise"
+ ],
+ "groupe-electrogene-securite": [
+  "groupe électrogène",
+  "groupe électrogène sécurité",
+  "monoxyde de carbone groupe électrogène",
+  "générateur électrique",
+  "groupe électrogène coupure de courant"
+ ],
+ "lampe-frontale-lanterne-kit-urgence": [
+  "lampe de poche",
+  "lampe frontale",
+  "lanterne",
+  "lampe kit de survie",
+  "lampe dynamo"
+ ],
+ "couverture-de-survie": [
+  "couverture de survie",
+  "couverture de survie utilisation",
+  "couverture thermique",
+  "couverture de survie sens",
+  "couverture survie kit"
+ ],
+ "trousse-de-secours-kit-urgence": [
+  "trousse de secours",
+  "trousse de premiers secours",
+  "contenu trousse de secours",
+  "trousse de secours maison",
+  "trousse kit de survie"
+ ],
+ "vague-de-froid-que-faire": [
+  "vague de froid",
+  "grand froid que faire",
+  "froid intense",
+  "chauffage coupure de courant",
+  "se protéger du froid"
+ ],
+ "cyberattaque-que-faire": [
+  "cyberattaque",
+  "cyberattaque que faire",
+  "attaque informatique",
+  "piratage",
+  "panne informatique"
+ ],
+ "panne-numerique-cyberattaque-72h": [
+  "panne internet",
+  "cyberattaque 72h",
+  "panne numérique",
+  "panne réseau téléphone",
+  "internet coupé que faire"
+ ],
+ "cyclone-que-faire": [
+  "cyclone que faire",
+  "alerte cyclone",
+  "alerte rouge cyclone",
+  "se préparer cyclone",
+  "consignes cyclone"
+ ],
+ "detecteur-de-fumee": [
+  "détecteur de fumée",
+  "détecteur de fumée obligatoire",
+  "installer détecteur de fumée",
+  "alarme incendie",
+  "daaf"
+ ],
+ "kit-urgence-72h-famille-appartement-voiture": [
+  "kit de survie famille",
+  "kit survie 72h famille",
+  "kit d'urgence appartement",
+  "kit d'urgence voiture",
+  "kit de survie maison"
+ ],
+ "kit-urgence-bebe": [
+  "kit d'urgence bébé",
+  "kit de survie bébé",
+  "bébé coupure de courant",
+  "lait bébé urgence",
+  "sac d'urgence bébé"
+ ],
+ "kit-urgence-animaux": [
+  "kit d'urgence animaux",
+  "kit de survie chien",
+  "kit de survie chat",
+  "animaux catastrophe",
+  "évacuer avec son animal"
+ ],
+ "preparation-catastrophe-naturelle": [
+  "catastrophe naturelle",
+  "se préparer catastrophe naturelle",
+  "risques naturels",
+  "kit de survie catastrophe",
+  "intempéries"
+ ],
+ "radio-a-piles-kit-urgence": [
+  "radio à piles",
+  "radio à manivelle",
+  "radio d'urgence",
+  "radio kit de survie",
+  "radio dynamo solaire"
+ ],
+ "kit-de-survie-gouvernement-pdf": [
+  "kit de survie gouvernement pdf",
+  "liste kit de survie pdf",
+  "kit 72h pdf",
+  "checklist kit de survie",
+  "kit d'urgence pdf"
+ ],
+ "kit-urgence-handicap": [
+  "kit d'urgence handicap",
+  "handicap crise",
+  "personne handicapée urgence",
+  "kit de survie handicap",
+  "accessibilité urgence"
+ ],
+ "kit-urgence-voiture": [
+  "kit de survie voiture",
+  "kit d'urgence voiture",
+  "kit voiture hiver",
+  "bloqué neige voiture",
+  "équipement voiture hiver"
+ ],
+ "seisme-que-faire": [
+  "séisme que faire",
+  "tremblement de terre que faire",
+  "risque sismique",
+  "kit de survie séisme",
+  "consignes séisme"
+ ],
+ "reagir-en-cas-de-crise": [
+  "réagir en cas de crise",
+  "que faire en cas d'urgence",
+  "gestes d'urgence",
+  "alerte que faire",
+  "consignes de sécurité"
+ ],
+ "kit-7-jours-strategie-europeenne-72h": [
+  "kit 7 jours",
+  "stratégie européenne préparation",
+  "réserve alimentaire",
+  "stock nourriture 72h",
+  "provisions de secours"
+ ],
+ "kit-urgence-guadeloupe": [
+  "kit d'urgence guadeloupe",
+  "cyclone guadeloupe",
+  "séisme guadeloupe",
+  "kit de survie guadeloupe",
+  "risques guadeloupe"
+ ],
+ "kit-urgence-martinique": [
+  "kit d'urgence martinique",
+  "cyclone martinique",
+  "séisme martinique",
+  "kit de survie martinique",
+  "risques martinique"
+ ],
+ "kit-urgence-guyane": [
+  "kit d'urgence guyane",
+  "risques guyane",
+  "inondation guyane",
+  "kit de survie guyane",
+  "préparation guyane"
+ ],
+ "kit-urgence-la-reunion": [
+  "kit d'urgence la réunion",
+  "cyclone la réunion",
+  "alerte cyclonique réunion",
+  "kit de survie réunion",
+  "risques la réunion"
+ ],
+ "kit-urgence-mayotte": [
+  "kit d'urgence mayotte",
+  "cyclone mayotte",
+  "séisme mayotte",
+  "kit de survie mayotte",
+  "risques mayotte"
+ ],
+ "kit-urgence-saint-martin-saint-barthelemy": [
+  "kit d'urgence saint-martin",
+  "kit d'urgence saint-barthélemy",
+  "cyclone saint-martin",
+  "cyclone saint-barthélemy",
+  "risques antilles"
+ ],
+ "piles-kit-urgence": [
+  "piles kit de survie",
+  "piles aa",
+  "piles alcalines",
+  "stock de piles",
+  "piles lampe radio"
+ ],
+ "preparation-outre-mer": [
+  "kit d'urgence outre-mer",
+  "cyclone outre-mer",
+  "risques outre-mer",
+  "préparation outre-mer",
+  "kit de survie antilles"
+ ],
+ "proteger-son-foyer": [
+  "protéger sa maison",
+  "sécuriser son logement",
+  "protéger son foyer",
+  "prévention risques maison",
+  "maison sécurité crise"
+ ],
+ "tensions-internationales-se-preparer": [
+  "tensions internationales",
+  "se préparer à une guerre",
+  "kit de survie guerre",
+  "préparation crise europe",
+  "risque de conflit"
+ ],
+ "s-equiper-kit-urgence": [
+  "couteau multifonction",
+  "outil multifonction",
+  "couteau kit de survie",
+  "équipement kit de survie",
+  "matériel de survie"
+ ],
+ "sac-de-secours": [
+  "sac de secours",
+  "sac d'évacuation",
+  "sac de survie",
+  "sac bug out",
+  "sac à dos de survie"
+ ],
+ "tous-les-guides": [
+  "guides kit de survie",
+  "guides préparation crise",
+  "tous les guides",
+  "kit d'urgence guide",
+  "conseils survie"
+ ]
+}

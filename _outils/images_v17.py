@@ -6,11 +6,14 @@
 3. sitemap.xml : chaque URL déclare toutes les images qu'elle affiche (photos, illustrations, QR codes).
 Textes : _outils/images_v17.json ({"photos": {slug: alt}, "cards": {slug: alt}}).
 Usage : python3 images_v17.py /chemin/du/site"""
-import os, re, sys, json, glob, html
+import os, re, sys, json, glob, html, shutil, subprocess
 
 ROOT = sys.argv[1] if len(sys.argv) > 1 else os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 HERE = os.path.dirname(os.path.abspath(__file__))
 ALT = json.load(open(os.path.join(HERE, 'images_v17.json'), encoding='utf-8'))
+_KWF = os.path.join(HERE, 'images_v17_mots.json')
+MOTS = json.load(open(_KWF, encoding='utf-8')) if os.path.exists(_KWF) else {}
+COMMUNS = ['kit de survie', "kit d'urgence 72h", 'préparation aux crises', 'Tous prêts']
 BASE = 'https://tousprets.fr/'
 IMG_RE = re.compile(r'(?:\./|/)?img/(photos|cards|qr)/(?:\d+/)?([\w-]+)\.(jpg|jpeg|webp|svg|png)')
 SEP = re.compile(r'\s+[—|–-]\s+|\s*:\s+')
@@ -29,10 +32,79 @@ def page_keywords():
 
 
 KW = page_keywords()
+PAGE = {}
 
 
 def alt_for(kind, slug):
     return ALT.get(kind, {}).get(slug)
+
+
+def mots_for(slug):
+    """Mots-clés d'une image : Google Trends + IA (images_v17_mots.json), mot-clé de la page, termes communs."""
+    out = []
+    for k in MOTS.get(slug, []) + ([KW[slug]] if slug in KW else []) + COMMUNS:
+        k = k.strip()
+        if k and k.lower() not in [x.lower() for x in out]:
+            out.append(k)
+    return out[:10]
+
+
+def files():
+    """Écrit titre, description, texte alternatif et mots-clés (XMP + IPTC) dans chaque photo et illustration."""
+    if not shutil.which('exiftool'):
+        print('  (exiftool absent : mots-clés des fichiers non écrits)'); return 0
+    n = 0
+    for f in sorted(glob.glob(os.path.join(ROOT, 'img/photos/**/*.*'), recursive=True) + glob.glob(os.path.join(ROOT, 'img/cards/*.png'))):
+        if not f.endswith(('.jpg', '.jpeg', '.webp', '.png')):
+            continue
+        slug = os.path.splitext(os.path.basename(f))[0]
+        kind = 'photos' if '/photos/' in f else 'cards'
+        desc = alt_for(kind, slug)
+        if not desc:
+            continue
+        ks = mots_for(slug)
+        cur = subprocess.run(['exiftool', '-s3', '-sep', ', ', '-XMP-dc:Subject', '-XMP-iptcCore:AltTextAccessibility', f], capture_output=True, text=True).stdout.strip().split('\n')
+        if cur == [', '.join(ks), desc]:
+            continue
+        args = ['exiftool', '-q', '-overwrite_original', '-P', '-charset', 'iptc=UTF8', '-XMP-dc:Subject=', '-XMP-dc:Language=fr',
+                '-XMP-dc:Title=' + desc, '-XMP-dc:Description=' + desc, '-XMP-iptcCore:AltTextAccessibility=' + desc,
+                '-XMP-photoshop:Headline=' + (KW.get(slug) or desc)[:64],
+                '-XMP-iptcCore:CountryCode=FR', '-XMP-photoshop:Country=France']
+        args += ['-XMP-dc:Subject+=' + k for k in ks]
+        if f.endswith(('.jpg', '.jpeg')):
+            args += ['-IPTC:Keywords=', '-IPTC:CodedCharacterSet=UTF8', '-IPTC:Caption-Abstract=' + desc,
+                     '-IPTC:Headline=' + (KW.get(slug) or desc)[:256]]
+            args += ['-IPTC:Keywords+=' + k[:64] for k in ks]
+        subprocess.run(['exiftool', '-q', '-overwrite_original', '-P', '-XMP-dc:Subject='] + (['-IPTC:Keywords='] if f.endswith(('.jpg', '.jpeg')) else []) + [f], capture_output=True)
+        args = [a for a in args if a not in ('-XMP-dc:Subject=', '-IPTC:Keywords=')]
+        r = subprocess.run(args + [f], capture_output=True, text=True)
+        if r.returncode == 0:
+            n += 1
+    return n
+
+
+def svgs():
+    """Illustrations SVG : <title>, <desc> et métadonnées Dublin Core (mots-clés) intégrés au fichier."""
+    n = 0
+    for f in sorted(glob.glob(os.path.join(ROOT, 'img/cards/*.svg'))):
+        slug = os.path.splitext(os.path.basename(f))[0]
+        desc = alt_for('cards', slug)
+        if not desc:
+            continue
+        s = open(f, encoding='utf-8').read()
+        t = re.sub(r'<title>.*?</title>|<desc>.*?</desc>|<metadata>.*?</metadata>', '', s, flags=re.S)
+        e = lambda x: html.escape(x, quote=False)
+        titre = desc.split(' : ', 1)[-1]
+        titre = titre[:1].upper() + titre[1:]
+        meta = ('<title>%s</title><desc>%s</desc><metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" '
+                'xmlns:dc="http://purl.org/dc/elements/1.1/"><rdf:Description><dc:title>%s</dc:title><dc:description>%s</dc:description>'
+                '<dc:subject>%s</dc:subject><dc:creator>Tous prêts</dc:creator><dc:rights>© Tous prêts, tous droits réservés</dc:rights>'
+                '<dc:language>fr</dc:language></rdf:Description></rdf:RDF></metadata>') % (
+                e(titre), e(desc), e(titre), e(desc), e(', '.join(mots_for(slug))))
+        t = re.sub(r'(<svg\b[^>]*>)', lambda m: m.group(1) + meta, t, count=1)
+        if t != s:
+            open(f, 'w', encoding='utf-8').write(t); n += 1
+    return n
 
 
 def fix_img(tag):
@@ -66,9 +138,12 @@ def fix_ld(s):
                             o['name'] = nm[:1].upper() + nm[1:]
                             o['caption'] = txt
                             o['description'] = txt
-                            k = KW.get(mm.group(2))
-                            if k:
-                                o['keywords'] = k
+                            ks = mots_for(mm.group(2))
+                            if ks:
+                                o['keywords'] = ', '.join(ks)
+                            o['inLanguage'] = 'fr-FR'
+                            if PAGE.get('slug') == mm.group(2):
+                                o['representativeOfPage'] = True
                 for v in o.values():
                     walk(v)
             elif isinstance(o, list):
@@ -79,13 +154,29 @@ def fix_ld(s):
     return re.sub(r'(<script type="application/ld\+json"[^>]*>)(.*?)</script>', rep, s, flags=re.S)
 
 
+def fix_og(s):
+    """og:image:alt et twitter:image:alt = alt de l'image de partage."""
+    m = re.search(r'<meta property="og:image" content="([^"]+)"\s*/?>', s)
+    if not m:
+        return s
+    mm = IMG_RE.search(m.group(1))
+    txt = alt_for(mm.group(1), mm.group(2)) if mm else None
+    if not txt:
+        return s
+    a = html.escape(txt, quote=True)
+    s = re.sub(r'\s*<meta (?:property="og:image:alt"|name="twitter:image:alt") content="[^"]*"\s*/?>', '', s)
+    return s.replace(m.group(0), m.group(0) + '\n<meta property="og:image:alt" content="%s">\n<meta name="twitter:image:alt" content="%s">' % (a, a), 1)
+
+
 def pages():
     n = 0
     used = {}
     for p in sorted(glob.glob(os.path.join(ROOT, '*.html'))):
         s = open(p, encoding='utf-8').read()
+        PAGE['slug'] = os.path.basename(p)[:-5]
         t = re.sub(r'<img\b[^>]*>', lambda m: fix_img(m.group(0)), s)
         t = fix_ld(t)
+        t = fix_og(t)
         if t != s:
             open(p, 'w', encoding='utf-8').write(t)
             n += 1
@@ -134,4 +225,6 @@ def sitemap(used):
 if __name__ == '__main__':
     n, used = pages()
     c = sitemap(used)
-    print('images_v17 : %d pages mises à jour, %d images déclarées dans le sitemap' % (n, c))
+    f = files()
+    v = svgs()
+    print('images_v17 : %d pages mises à jour, %d images déclarées dans le sitemap, %d fichiers image et %d SVG balisés' % (n, c, f, v))
