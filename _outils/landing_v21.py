@@ -26,6 +26,25 @@ CSS = """<style id="v21-css">
  .lp-fam .lp-row img{flex:0 0 44px;width:44px;height:44px}
  .lp-fam .lp-row strong{font-size:.9rem;line-height:1.25;overflow-wrap:normal;word-break:normal;-webkit-hyphens:auto;hyphens:auto}
 }
+/* v21 ordinateur : la vitrine a un en-tête de site, l'appli garde le sien */
+.v21-site{display:none}
+@media (min-width:900px){
+ html:not(.in-app):has(#screen-home.active) .topbar{display:grid;grid-template-columns:auto 1fr auto;align-items:center;column-gap:24px;padding-left:max(24px,calc((100vw - 1120px)/2));padding-right:max(24px,calc((100vw - 1120px)/2))}
+ html:not(.in-app):has(#screen-home.active) .topbar .brand{grid-column:1;grid-row:1;justify-self:start}
+ html:not(.in-app):has(#screen-home.active) .topbar nav.bottom{display:none!important}
+ html:not(.in-app):has(#screen-home.active) .topbar .v21-site{display:flex;grid-column:2;grid-row:1;justify-self:center;align-items:center;gap:4px}
+ html:not(.in-app):has(#screen-home.active) .topbar>div:not(.brand){grid-column:3;grid-row:1;justify-self:end}
+ html:not(.in-app):has(#screen-home.active) #openSettings .v9-lbl{display:none}
+ .v21-site a{padding:10px 14px;border-radius:10px;font-weight:600;font-size:15px;text-decoration:none;color:inherit;white-space:nowrap}
+ .v21-site a:hover{background:var(--teal-soft);text-decoration:underline;text-underline-offset:3px}
+ .v21-site a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+ .v21-site a.v21-cta{background:var(--teal);color:#fff;margin-left:8px}
+ .v21-site a.v21-cta:hover{filter:brightness(1.08);background:var(--teal)}
+ html:not(.in-app):has(#screen-home.active) .v14-doors,html:not(.in-app):has(#screen-home.active) .v15-bref{width:min(1120px,calc(100vw - 64px));margin-left:calc((100% - min(1120px,100vw - 64px))/2)!important;margin-right:0!important}
+ html:not(.in-app):has(#screen-home.active) .v15-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+ html:not(.in-app):has(#screen-home.active) .v15-ess{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+ html:not(.in-app):has(#screen-home.active) .v15-steps,html:not(.in-app):has(#screen-home.active) .v15-faq{max-width:820px}
+}
 </style>"""
 
 
@@ -105,9 +124,19 @@ def main():
             s = s[:a] + sec + s[e:]
             log.append('doublons du bas retirés')
     # 5. CSS
-    if 'id="v21-css"' not in s:
-        s = s.replace('</head>', CSS + '\n</head>', 1)
-        log.append('CSS mobile')
+    # 5. CSS (remplacé à chaque passage pour suivre les mises à jour)
+    s2 = re.sub(r'<style id="v21-css">.*?</style>\n?', '', s, flags=re.S)
+    s2 = s2.replace('</head>', CSS + '\n</head>', 1)
+    if s2 != s:
+        s = s2
+        log.append('CSS')
+    # 6. ordinateur : navigation de site dans l'en-tête de la vitrine
+    if 'class="v21-site"' not in s:
+        nav = ('<nav class="v21-site" aria-label="Le site Tous prêts"><a href="kit-de-survie-72h.html">Le kit 72 h</a>'
+               '<a href="reagir-en-cas-de-crise.html">Bons réflexes</a><a href="tous-les-guides.html">Tous les guides</a>'
+               '<a class="v21-cta" href="#app-start" data-v14go="prep">Ouvrir ma checklist</a></nav>')
+        s = re.sub(r'(<header class="topbar">\s*<div class="brand">.*?</div>)', lambda m: m.group(1) + nav, s, count=1, flags=re.S)
+        log.append('navigation de site (ordinateur)')
     if s != o:
         open(F, 'w', encoding='utf-8').write(s)
     k = fix_nested_pictures()
