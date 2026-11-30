@@ -28,12 +28,13 @@ APP_JS_START = '/* ================= SCENARIOS'
 XT = ' type="text/x-tp-app"'
 LOADER_ID = 'v19-boot'
 
-LOADER = r'''<script id="v19-boot">/* v19 : l'application se charge à la demande (_outils/app_v19.py) */
+LOADER = r'''<script id="v19-boot">/* v19 : l'application se charge à la demande depuis app-v19.json (_outils/app_v19.py) */
 (function(){
-  var done=false;
-  function fresh(o,skipType){var n=document.createElement('script');for(var i=0;i<o.attributes.length;i++){var a=o.attributes[i];if(!(skipType&&a.name==='type'))n.setAttribute(a.name,a.value);}n.text=o.text;return n;}
+  var SRC='app-v19.json?v=__HASH__', data=null, loading=null, done=false, pending=null;
+  function fresh(o,skipType){var n=document.createElement('script');for(var i=0;i<o.attributes.length;i++){var a=o.attributes[i];if(!(skipType&&(a.name==='type'||a.name==='data-v19s')))n.setAttribute(a.name,a.value);}n.text=o.text;return n;}
+  function load(){if(data)return Promise.resolve(data);if(!loading)loading=fetch(SRC).then(function(r){if(!r.ok)throw new Error('app '+r.status);return r.json();}).then(function(j){data=j;return j;});return loading;}
   function boot(){
-    if(done)return;done=true;
+    if(done||!data)return done;done=true;
     var late=document.readyState!=='loading', q=[];
     var dA=document.addEventListener, wA=window.addEventListener;
     if(late){
@@ -42,23 +43,29 @@ LOADER = r'''<script id="v19-boot">/* v19 : l'application se charge à la demand
     }
     try{
       var ts=document.querySelectorAll('template[data-v19]');
-      for(var i=0;i<ts.length;i++){var fr=ts[i].content, ss=fr.querySelectorAll('script');for(var j=0;j<ss.length;j++)ss[j].parentNode.replaceChild(fresh(ss[j],false),ss[j]);ts[i].parentNode.replaceChild(fr,ts[i]);}
-      var xs=document.querySelectorAll('script[type="text/x-tp-app"]');
-      for(var k=0;k<xs.length;k++)xs[k].parentNode.replaceChild(fresh(xs[k],true),xs[k]);
+      for(var i=0;i<ts.length;i++){var k=ts[i].getAttribute('data-v19'),tp=document.createElement('template');tp.innerHTML=data.slots[k]||'';var fr=tp.content,ss=fr.querySelectorAll('script');for(var j=0;j<ss.length;j++)ss[j].parentNode.replaceChild(fresh(ss[j],false),ss[j]);ts[i].parentNode.replaceChild(fr,ts[i]);}
+      var xs=document.querySelectorAll('script[data-v19s]');
+      for(var m=0;m<xs.length;m++){var d=data.js[+xs[m].getAttribute('data-v19s')],n=document.createElement('script');for(var at in d.a)n.setAttribute(at,d.a[at]);n.text=d.t;xs[m].parentNode.replaceChild(n,xs[m]);}
     }finally{
       if(late){document.addEventListener=dA;window.addEventListener=wA;}
     }
-    for(var m=0;m<q.length;m++){try{q[m].call(window,new Event('DOMContentLoaded'));}catch(e){console.error(e);}}
+    for(var z=0;z<q.length;z++){try{q[z].call(window,new Event('DOMContentLoaded'));}catch(e){console.error(e);}}
     document.documentElement.classList.add('tp-app-on');
+    return true;
   }
-  window.tpBoot=boot;
+  function start(){return load().then(function(){boot();if(pending){var p=pending;pending=null;p.click();}}).catch(function(e){console.warn('[v19]',e);});}
+  window.tpBoot=start;
   var go=document.documentElement.classList.contains('in-app')||/^#(screen-|app-start)/.test(location.hash);
   try{if(!go&&localStorage.length>0)go=true;}catch(e){}
-  if(go){boot();return;}
+  if(go){start();return;}
+  /* premier geste : on injecte tout de suite si l'appli est déjà préchargée, sinon on la charge et on rejoue le clic */
+  ['pointerdown','touchstart','keydown'].forEach(function(t){document.addEventListener(t,function(){if(!boot())start();},{capture:true,passive:true});});
+  document.addEventListener('click',function(e){if(done)return;var el=e.target.closest&&e.target.closest('[data-v14go],[data-screen],a[href^="#screen-"],a[href="#app-start"],#openSettings,#openEmergency');if(!el)return;e.preventDefault();e.stopPropagation();pending=el;start();},true);
+  window.addEventListener('hashchange',function(){if(/^#(screen-|app-start)/.test(location.hash))start();});
   function inter(){try{var f=new FontFace('Inter',"url(fonts/inter-latin-wght-normal.woff2) format('woff2')",{weight:'100 900',display:'swap'});f.load().then(function(x){document.fonts.add(x)},function(){})}catch(e){}}
-  if(document.readyState==='complete')inter();else window.addEventListener('load',inter);
-  ['pointerdown','touchstart','keydown'].forEach(function(t){document.addEventListener(t,boot,{capture:true,passive:true});});
-  window.addEventListener('hashchange',function(){if(/^#(screen-|app-start)/.test(location.hash))boot();});
+  function sw(){try{if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});}catch(e){}}
+  function pre(){inter();sw();setTimeout(function(){load().catch(function(){})},1200);}
+  if(document.readyState==='complete')pre();else window.addEventListener('load',pre);
 })();
 </script>'''
 
@@ -107,10 +114,54 @@ def apply(s):
     s = head + tail
     # 4. chargeur juste avant </body>
     i = s.rfind('</body>')
-    return s[:i] + LOADER + '\n' + s[i:]
+    s = s[:i] + LOADER + '\n' + s[i:]
+    return externalize(s)
+
+
+JSON_F = os.path.join(ROOT, 'app-v19.json')
+SW_F = os.path.join(ROOT, 'sw.js')
+
+
+def externalize(s):
+    """Sort le contenu des <template data-v19> et des scripts de l'appli vers app-v19.json ; il ne reste que des emplacements vides."""
+    import json, hashlib
+    slots, js = {}, []
+    def tpl(m):
+        slots[m.group(1)] = m.group(2)
+        return '<template data-v19="%s"></template>' % m.group(1)
+    s = re.sub(r'<template data-v19="([^"]+)">(.*?)</template>', tpl, s, flags=re.S)
+    def scr(m):
+        attrs = dict(re.findall(r'([\w-]+)="([^"]*)"', m.group(1)))
+        attrs.pop('type', None)
+        js.append({'a': attrs, 't': m.group(2), 'r': m.group(1)})
+        return '<script type="text/x-tp-app" data-v19s="%d"></script>' % (len(js) - 1)
+    s = re.sub(r'<script type="text/x-tp-app"([^>]*)>(.*?)</script>', scr, s, flags=re.S)
+    payload = json.dumps({'slots': slots, 'js': js}, ensure_ascii=False, separators=(',', ':'))
+    h = hashlib.md5(payload.encode('utf-8')).hexdigest()[:10]
+    open(JSON_F, 'w', encoding='utf-8').write(payload)
+    s = s.replace('__HASH__', h)
+    # hors ligne : app-v19.json parmi les fichiers indispensables du service worker
+    if os.path.exists(SW_F):
+        w = open(SW_F, encoding='utf-8').read()
+        if "'./app-v19.json'" not in w:
+            w = w.replace("  './index.html',\n", "  './index.html',\n  './app-v19.json',\n", 1)
+            open(SW_F, 'w', encoding='utf-8').write(w)
+    return s
+
+
+def internalize(s):
+    """Inverse d'externalize : remet le contenu de app-v19.json dans index.html."""
+    import json
+    if 'data-v19s=' not in s and not re.search(r'<template data-v19="[^"]+"></template>', s):
+        return s
+    d = json.load(open(JSON_F, encoding='utf-8'))
+    s = re.sub(r'<template data-v19="([^"]+)"></template>', lambda m: '<template data-v19="%s">%s</template>' % (m.group(1), d['slots'].get(m.group(1), '')), s)
+    s = re.sub(r'<script type="text/x-tp-app" data-v19s="(\d+)"></script>', lambda m: (lambda j: j['raw'] if 'raw' in j else '<script type="text/x-tp-app"%s>%s</script>' % (j['r'], j['t']))(d['js'][int(m.group(1))]), s)
+    return s
 
 
 def undo(s):
+    s = internalize(s)
     if 'data-v19' not in s and XT not in s and LOADER_ID not in s:
         return s
     s = re.sub(r'<template data-v19="[^"]*">', '', s)
