@@ -212,6 +212,72 @@ page(
  related=["combien-eau-stocker-par-personne", "purifier-eau-pastilles-filtre", "inondation-que-faire", "seisme-que-faire"],
 )
 
+# ------------------------------------------------------------------ 5. Bloqué dans un ascenseur
+page(
+ slug="bloque-ascenseur-que-faire", emoji="🛗",
+ title="Bloqué dans un ascenseur : que faire ? Les bons réflexes",
+ desc="Panne ou coupure de courant : appuyez sur l'alarme (cloche jaune), ne forcez jamais les portes, patientez. Si personne ne répond ou en cas de malaise : le 112.",
+ h1="Bloqué dans un ascenseur : que faire ?",
+ lead="Appuyez quelques secondes sur le bouton d'alarme marqué d'une cloche jaune : il relie la cabine à un centre d'assistance. Ne forcez jamais les portes et ne sortez pas seul si la cabine est entre deux étages. Restez calme, l'air se renouvelle. Si personne ne répond après quelques minutes, ou en cas de malaise, appelez le 112.",
+ source="ministère de la Transition écologique (sécurité des ascenseurs), sapeurs-pompiers, Fédération des ascenseurs",
+ nav_label="Bloqué dans un ascenseur",
+ sections=[
+  ("reflexes", "Les 6 bons réflexes", """
+<ol class="steps-list">
+<li><strong>Appuyez sur le bouton d'alarme</strong> (cloche jaune) pendant quelques secondes, puis attendez la réponse par le haut-parleur.</li>
+<li><strong>Indiquez</strong> l'adresse, le bâtiment, l'ascenseur concerné, le nombre de personnes et si quelqu'un a un problème de santé.</li>
+<li><strong>Essayez le bouton d'ouverture des portes</strong> : si la cabine est bien arrêtée à un étage, les portes peuvent s'ouvrir normalement.</li>
+<li><strong>Patientez assis</strong> : une cabine à l'arrêt est retenue par ses freins de sécurité et l'air s'y renouvelle, elle n'est pas étanche.</li>
+<li><strong>Économisez votre téléphone</strong> : baissez la luminosité, gardez-le pour appeler ou vous éclairer.</li>
+<li><strong>Appelez le 112</strong> si personne ne répond à l'alarme après quelques minutes, ou tout de suite en cas de malaise, de fumée ou de personne fragile. Les personnes sourdes ou malentendantes peuvent écrire au 114 par SMS.</li>
+</ol>"""),
+  ("jamais", "Ce qu'il ne faut jamais faire", """
+<ul class="check">
+<li><strong>Forcer ou écarter les portes</strong> : vous risquez de débloquer la cabine au mauvais moment ou de vous blesser.</li>
+<li><strong>Sortir si la cabine est entre deux étages</strong>, même si les portes s'ouvrent : le vide sous la cabine donne directement sur la cage d'ascenseur.</li>
+<li><strong>Passer par la trappe du plafond</strong> ou escalader : elle sert uniquement aux techniciens.</li>
+<li><strong>Sauter ou secouer la cabine</strong> pour « la relancer » : cela peut déclencher un nouveau blocage.</li>
+<li><strong>Laisser un voisin ouvrir les portes palières</strong> avec un outil : seuls l'ascensoriste et les pompiers savent sécuriser la cabine avant de vous faire sortir.</li>
+</ul>"""),
+  ("calme", "Dans le noir, la chaleur ou l'angoisse", """
+<ul class="check">
+<li>Si la lumière s'éteint pendant une coupure de courant, utilisez la lampe de votre téléphone quelques secondes, puis éteignez-la pour garder de la batterie.</li>
+<li><strong>Respirez lentement</strong> : inspirez par le nez en comptant jusqu'à 4, expirez par la bouche en comptant jusqu'à 6. Recommencez plusieurs fois.</li>
+<li>Asseyez-vous, desserrez vos vêtements, buvez un peu d'eau si vous en avez.</li>
+<li>Parlez aux autres passagers, rassurez les enfants en leur expliquant que les secours arrivent et en leur donnant une petite mission (compter, chanter, tenir la lampe).</li>
+<li>Si vous êtes claustrophobe, dites-le à l'opérateur de l'alarme : il peut rester en ligne avec vous.</li>
+</ul>"""),
+  ("alarme", "Et si le bouton d'alarme ne répond pas ?", """
+<p>Chaque cabine doit disposer d'une téléalarme, reconnaissable à son bouton marqué d'une cloche jaune. Mais certaines téléalarmes anciennes fonctionnent encore sur le réseau mobile 2G : la Fédération des ascenseurs a prévenu qu'à l'arrêt de ce réseau, une personne bloquée qui appuie sur le bouton risque de n'avoir aucune réponse.</p>
+<ul class="check">
+<li>Sans réponse après deux ou trois appuis espacés, <strong>appelez le 112</strong> avec votre portable : ce numéro passe par n'importe quel réseau mobile disponible.</li>
+<li>Pas de réseau ? <strong>Tapez fort et régulièrement</strong> sur la porte et appelez à l'aide, surtout aux heures de passage.</li>
+<li>Copropriétaires et locataires : demandez au syndic ou au bailleur si la téléalarme de l'immeuble a été mise à jour vers la 4G.</li>
+</ul>"""),
+  ("crise", "Pendant une crise : laissez l'ascenseur", """
+<div class="cards">
+<div class="card"><h3><span class="ic" aria-hidden="true">🔥</span>Incendie</h3><ul><li>Jamais l'ascenseur : prenez l'escalier</li><li>La cabine peut s'arrêter à l'étage du feu</li><li><a href="detecteur-de-fumee.html">Réflexes incendie</a></li></ul></div>
+<div class="card"><h3><span class="ic" aria-hidden="true">🏚️</span>Séisme</h3><ul><li>Pas d'ascenseur après les secousses</li><li>Évacuez par l'escalier, calmement</li><li><a href="seisme-que-faire.html">Que faire en cas de séisme</a></li></ul></div>
+<div class="card"><h3><span class="ic" aria-hidden="true">⚡</span>Coupure de courant</h3><ul><li>Coupures annoncées, orages, tempêtes : prenez l'escalier</li><li><a href="coupure-electricite-que-faire.html">Que faire en cas de coupure</a></li></ul></div>
+<div class="card"><h3><span class="ic" aria-hidden="true">🌊</span>Inondation</h3><ul><li>Ne descendez jamais au parking ou au sous-sol en ascenseur</li><li><a href="inondation-que-faire.html">Consignes inondation</a></li></ul></div>
+</div>"""),
+  ("temoin", "Vous êtes témoin, ou vous vivez en étage", """
+<ul class="check">
+<li><strong>Témoin</strong> : parlez à la personne à travers la porte pour la rassurer, appelez le numéro de l'ascensoriste affiché dans le hall ou dans la cabine, ou le gardien. Appelez le 18 ou le 112 en cas de malaise. N'ouvrez jamais les portes vous-même.</li>
+<li><strong>Vous ne pouvez pas descendre à pied</strong> (fauteuil roulant, âge, maladie) : prévoyez avec vos voisins qui vous aidera en cas de panne prolongée, et gardez chez vous de quoi tenir quelques jours. Voir le <a href="kit-urgence-handicap.html">kit d'urgence en situation de handicap</a>.</li>
+<li>Notez dans votre téléphone et sur papier le <strong>numéro de l'ascensoriste et du syndic</strong> de votre immeuble.</li>
+</ul>"""),
+ ],
+ faq=[
+  ("Que faire si je suis bloqué dans un ascenseur ?", "Appuyez sur le bouton d'alarme marqué d'une cloche jaune, donnez l'adresse et le nombre de personnes, puis patientez sans forcer les portes. Si personne ne répond après quelques minutes ou en cas de malaise, appelez le 112."),
+  ("Un ascenseur bloqué peut-il tomber ?", "Une cabine à l'arrêt est retenue par ses câbles et par des freins de sécurité. Le vrai danger, c'est d'essayer de sortir seul entre deux étages : la cage d'ascenseur est ouverte sous la cabine."),
+  ("Peut-on manquer d'air dans un ascenseur bloqué ?", "Non. Une cabine d'ascenseur n'est pas hermétique : l'air se renouvelle par les jours autour des portes et par la ventilation. La sensation d'étouffement vient surtout du stress : respirez lentement."),
+  ("Que faire si le bouton d'alarme ne répond pas ?", "Réessayez deux ou trois fois, puis appelez le 112 avec votre portable : ce numéro passe par n'importe quel réseau disponible. Sans réseau, tapez fort sur la porte et appelez à l'aide."),
+  ("Faut-il prendre l'ascenseur pendant une coupure de courant ou un incendie ?", "Non. En cas d'incendie, de séisme, d'orage violent ou de coupure de courant annoncée, prenez l'escalier : une cabine peut s'arrêter entre deux étages ou à l'étage du feu."),
+ ],
+ related=["coupure-electricite-que-faire", "detecteur-de-fumee", "kit-urgence-handicap", "seisme-que-faire"],
+)
+
 
 def build(p):
     url = f"https://tousprets.fr/{p['slug']}.html"

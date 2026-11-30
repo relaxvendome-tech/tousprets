@@ -624,5 +624,13 @@
   "coupure d'eau toilettes",
   "se laver sans eau",
   "hygiène kit de survie"
+ ],
+ "bloque-ascenseur-que-faire": [
+  "bloqué dans un ascenseur que faire",
+  "coincé dans un ascenseur",
+  "ascenseur en panne",
+  "ascenseur coupure de courant",
+  "bouton alarme ascenseur",
+  "claustrophobie ascenseur"
  ]
 }

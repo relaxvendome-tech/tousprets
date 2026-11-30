@@ -63,7 +63,8 @@
   "argent-liquide-kit-urgence": "Argent liquide dans le kit d'urgence : combien garder et où le ranger",
   "couper-gaz-eau-electricite": "Couper le gaz, l'eau et l'électricité : où, quand et comment",
   "feu-casserole-debut-incendie": "Feu de casserole, début d'incendie : que faire ?",
-  "toilettes-seches-hygiene-sans-eau": "Toilettes sèches d'urgence et hygiène sans eau"
+  "toilettes-seches-hygiene-sans-eau": "Toilettes sèches d'urgence et hygiène sans eau",
+  "bloque-ascenseur-que-faire": "Bloqué dans un ascenseur : que faire ?"
  },
  "pages": {
   "accessibilite.html": {
@@ -2197,6 +2198,30 @@
     "seisme-que-faire"
    ],
    "date_verifiee": "2026-11-30"
+  },
+  "bloque-ascenseur-que-faire.html": {
+   "title": "Bloqué dans un ascenseur : que faire ? Les bons réflexes",
+   "description": "Panne ou coupure de courant : appuyez sur l'alarme (cloche jaune), ne forcez jamais les portes, patientez. Si personne ne répond ou en cas de malaise : le 112.",
+   "source_title": "Claude",
+   "source_description": "Claude",
+   "intention": "pratique",
+   "requete": "bloqué dans un ascenseur que faire",
+   "secondaires": [
+    "ascenseur en panne que faire",
+    "coincé dans un ascenseur",
+    "ascenseur coupure de courant",
+    "bouton alarme ascenseur"
+   ],
+   "cannibalisation": [],
+   "date_publiee": "2026-11-30",
+   "date_modifiee": "2026-11-30",
+   "complementaires": [
+    "coupure-electricite-que-faire",
+    "detecteur-de-fumee",
+    "kit-urgence-handicap",
+    "seisme-que-faire"
+   ],
+   "date_verifiee": "2026-11-30"
   }
  },
  "familles": {
@@ -2231,7 +2256,8 @@
    "panne-numerique-cyberattaque-72h",
    "tensions-internationales-se-preparer",
    "preparation-catastrophe-naturelle",
-   "couper-gaz-eau-electricite"
+   "couper-gaz-eau-electricite",
+   "bloque-ascenseur-que-faire"
   ],
   "foyer": [
    "kit-urgence-72h-famille-appartement-voiture",

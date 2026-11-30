@@ -48,6 +48,7 @@ CAT = {
  "feu-casserole-debut-incendie": ("materiel", "fire-extinguisher", "#8A2E2E", "#B84A3F", "Feu de casserole"),
  "toilettes-seches-hygiene-sans-eau": ("materiel", "toilet", "#2E5B5B", "#468686", "Toilettes sans eau"),
  "couper-gaz-eau-electricite": ("risques", "plug-zap", "#5B3A2E", "#875845", "Couper gaz, eau, électricité"),
+ "bloque-ascenseur-que-faire": ("risques", "elevator", "#3A3F5B", "#575E87", "Bloqué dans un ascenseur"),
  "argent-liquide-kit-urgence": ("bases", "banknote", "#2E5B3A", "#468657", "Argent liquide"),
  # À propos
  "pourquoi": ("apropos", "info", "#0F2440", "#2A4A78", "Pourquoi cette appli"),
@@ -111,7 +112,7 @@ UNIV = {
   "signal-alerte-sirene","fr-alert-que-faire","confinement-que-faire","attaque-terroriste-que-faire","accident-nucleaire-iode",
   "feu-de-foret-que-faire","inondation-que-faire","seisme-que-faire","cyclone-que-faire","tempete-que-faire",
   "canicule-que-faire","vague-de-froid-que-faire","coupure-electricite-que-faire","cyberattaque-que-faire","panne-numerique-cyberattaque-72h",
-  "tensions-internationales-se-preparer","preparation-catastrophe-naturelle","couper-gaz-eau-electricite"],
+  "tensions-internationales-se-preparer","preparation-catastrophe-naturelle","couper-gaz-eau-electricite","bloque-ascenseur-que-faire"],
  "foyer": ["kit-urgence-72h-famille-appartement-voiture","kit-urgence-bebe","kit-urgence-enfants-ecole","kit-urgence-personne-agee","kit-urgence-handicap","kit-urgence-animaux","kit-urgence-voiture","plan-familial-mise-en-surete"],
  "equiper": ["radio-a-piles-kit-urgence","lampe-frontale-lanterne-kit-urgence","piles-kit-urgence","batterie-externe-station-electrique","recharger-telephone-coupure-courant","couverture-de-survie","detecteur-de-fumee","trousse-de-secours-kit-urgence","purifier-eau-pastilles-filtre","groupe-electrogene-securite","frigo-congelateur-coupure-electricite","feu-casserole-debut-incendie","toilettes-seches-hygiene-sans-eau"],
  "anticiper": ["diagnostic-suis-je-pret","entraide-voisins-crise","plan-familial-mise-en-surete","arnaque-kit-urgence-gratuit"],
