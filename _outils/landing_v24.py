@@ -160,8 +160,9 @@ def main():
     s = open(F, encoding='utf-8').read()
     o = s
     # 1. section A-Z (régénérée à chaque passage) après le bloc « en bref »
+    # tout le bloc (section, doublons éventuels, scripts v24/v25) jusqu'au marqueur
+    s = re.sub(r'\n?<section class="az" id="aliments".*?<!--/az-->', '', s, flags=re.S)
     s = re.sub(r'<script id="v24-js">.*?</script>\n?', '', s, flags=re.S)
-    s = re.sub(r'\n?<section class="az" id="aliments".*?</section>(?=\s*<!--/az-->)', '', s, flags=re.S)
     s = s.replace('<!--/az-->', '')
     sec = section() + '<!--/az-->'
     i = s.find('<section class="v15-bref"')

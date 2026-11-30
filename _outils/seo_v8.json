@@ -65,7 +65,8 @@
   "feu-casserole-debut-incendie": "Feu de casserole, début d'incendie : que faire ?",
   "toilettes-seches-hygiene-sans-eau": "Toilettes sèches d'urgence et hygiène sans eau",
   "bloque-ascenseur-que-faire": "Bloqué dans un ascenseur : que faire ?",
-  "coupure-eau-que-faire": "Coupure d'eau : que faire ?"
+  "coupure-eau-que-faire": "Coupure d'eau : que faire ?",
+  "tempete-solaire-que-faire": "Tempête solaire : que faire ?"
  },
  "pages": {
   "accessibilite.html": {
@@ -455,6 +456,7 @@
    "date_modifiee": "2026-11-23",
    "alt_hero": "Bougies allumées dans l'obscurité",
    "complementaires": [
+    "tempete-solaire-que-faire",
     "frigo-congelateur-coupure-electricite",
     "recharger-telephone-coupure-courant",
     "combien-eau-stocker-par-personne",
@@ -1722,6 +1724,7 @@
    "date_modifiee": "2026-11-23",
    "alt_hero": "Main allumant une petite radio portable posée sur un bureau",
    "complementaires": [
+    "tempete-solaire-que-faire",
     "piles-kit-urgence",
     "lampe-frontale-lanterne-kit-urgence",
     "fr-alert-que-faire",
@@ -1773,6 +1776,7 @@
    "date_modifiee": "2026-11-23",
    "alt_hero": "Smartphones branchés à une batterie externe sur une table en bois",
    "complementaires": [
+    "tempete-solaire-que-faire",
     "batterie-externe-station-electrique",
     "coupure-electricite-que-faire",
     "radio-a-piles-kit-urgence",
@@ -2078,6 +2082,7 @@
    "date_modifiee": "2026-11-23",
    "alt_hero": "Écran d'ordinateur affichant des lignes de code",
    "complementaires": [
+    "tempete-solaire-que-faire",
     "cyberattaque-que-faire",
     "coupure-electricite-que-faire",
     "radio-a-piles-kit-urgence",
@@ -2250,6 +2255,31 @@
     "couper-gaz-eau-electricite"
    ],
    "date_verifiee": "2026-11-30"
+  },
+  "tempete-solaire-que-faire.html": {
+   "title": "Tempête solaire : que faire ? Risques réels et consignes",
+   "description": "Tempête solaire : panne d'électricité, GPS et radio perturbés, aucun danger pour la santé au sol. Ce qui peut arriver en France et comment préparer son foyer.",
+   "source_title": "Claude",
+   "source_description": "Claude",
+   "intention": "pratique",
+   "requete": "tempête solaire que faire",
+   "secondaires": [
+    "tempête solaire danger",
+    "tempête solaire coupure électricité",
+    "éruption solaire conséquences",
+    "orage géomagnétique France",
+    "tempête solaire santé"
+   ],
+   "cannibalisation": [],
+   "date_publiee": "2026-11-30",
+   "date_modifiee": "2026-11-30",
+   "complementaires": [
+    "coupure-electricite-que-faire",
+    "panne-numerique-cyberattaque-72h",
+    "radio-a-piles-kit-urgence",
+    "argent-liquide-kit-urgence"
+   ],
+   "date_verifiee": "2026-11-30"
   }
  },
  "familles": {
@@ -2286,7 +2316,8 @@
    "preparation-catastrophe-naturelle",
    "couper-gaz-eau-electricite",
    "bloque-ascenseur-que-faire",
-   "coupure-eau-que-faire"
+   "coupure-eau-que-faire",
+   "tempete-solaire-que-faire"
   ],
   "foyer": [
    "kit-urgence-72h-famille-appartement-voiture",
