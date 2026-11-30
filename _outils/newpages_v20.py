@@ -289,6 +289,16 @@ page(
  source="ARS (restrictions de consommation), DGCCRF, mairies et services des eaux, guide « Tous responsables »",
  nav_label="Coupure d'eau",
  sections=[
+  ("avant-coupure", "Coupure annoncée : remplissez vos réserves", """
+<p>Travaux annoncés par le service des eaux, tempête, cyclone ou grand froid prévus : profitez des heures qui précèdent pour remplir tout ce que vous pouvez.</p>
+<ul class="check">
+<li><strong>Bouteilles et bidons alimentaires propres</strong>, bien fermés : c'est l'eau pour boire et cuisiner. Comptez au moins 6 litres par personne pour 3 jours, plus pour les bébés et les animaux.</li>
+<li><strong>Casseroles, marmites et faitouts</strong>, couverts d'un couvercle : une réserve d'appoint pour la cuisine et la vaisselle des premières heures.</li>
+<li><strong>La baignoire</strong>, bonde bien fermée : souvent plus de 100 litres pour la chasse d'eau, la toilette et le ménage. Ne buvez pas cette eau.</li>
+<li><strong>Seaux, bassines et arrosoirs</strong> : utiles pour la chasse d'eau et le nettoyage.</li>
+<li><strong>Le ballon d'eau chaude</strong> garde de l'eau, mais n'y touchez pas sans savoir le couper et le vidanger en sécurité.</li>
+</ul>
+<p class="note">Avec de jeunes enfants à la maison, ne laissez jamais une baignoire ou un seau rempli sans surveillance : quelques centimètres d'eau suffisent pour une noyade. Si un avis « eau à ne pas consommer » est déjà en vigueur, ne stockez pas l'eau du robinet pour la boire.</p>"""),
   ("reflexes", "Les premiers réflexes", """
 <ol class="steps-list">
 <li><strong>Demandez aux voisins</strong> : si eux ont de l'eau, le problème vient sans doute de chez vous (fuite, vanne fermée, compteur).</li>
@@ -338,6 +348,7 @@ page(
  ],
  faq=[
   ("Que faire en cas de coupure d'eau ?", "Vérifiez si vos voisins sont touchés, contactez le service des eaux (numéro sur la facture) et suivez les informations de la mairie. Gardez votre réserve pour boire et cuisiner, et passez aux toilettes sèches pour économiser l'eau."),
+  ("Faut-il remplir la baignoire avant une coupure d'eau ?", "Oui, si la coupure est annoncée ou probable : l'eau de la baignoire sert à la chasse d'eau, à la toilette et au ménage, pas à boire. Pour boire et cuisiner, remplissez des bouteilles, des bidons alimentaires propres et des casseroles couvertes. Ne laissez jamais une baignoire pleine sans surveillance avec de jeunes enfants."),
   ("Qui appeler en cas de coupure d'eau ?", "Le numéro d'urgence de votre service des eaux, indiqué sur votre facture d'eau. La mairie informe aussi des coupures en cours et des points de distribution d'eau en bouteille."),
   ("Quelle différence entre eau coupée et eau non potable ?", "En cas de coupure, l'eau ne coule plus. En cas d'eau non potable, elle coule mais ne doit pas être bue, ou seulement après ébullition, selon l'avis diffusé par la mairie, le service des eaux ou l'ARS."),
   ("Peut-on demander de l'eau aux bateaux pendant une coupure ?", "Oui, en bord de mer, la capitainerie peut relayer un appel aux plaisanciers équipés d'un dessalinisateur. Prévenez aussi la mairie, car la distribution d'eau à la population est encadrée par l'ARS. Un dessalinisateur de bateau produit en général 30 à 150 litres par heure."),
