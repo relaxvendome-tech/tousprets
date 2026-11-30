@@ -1723,8 +1723,8 @@
    "_commit_texte": "5d6783d"
   },
   "reagir-en-cas-de-crise.html": {
-   "title": "Réagir en cas de crise : les bons réflexes par situation",
-   "description": "Inondation, tempête, séisme, feu de forêt, coupure, confinement, alerte : les bons réflexes officiels pour chaque situation, avant, pendant et après.",
+   "title": "Réagir en cas de crise : les bons réflexes à avoir",
+   "description": "Se mettre à l'abri, écouter la radio, ne pas chercher les enfants, limiter les appels : les consignes officielles en cas de crise et nos guides par situation.",
    "source_title": "actuel conservé",
    "source_description": "actuel conservé",
    "intention": "navigation",
@@ -1739,7 +1739,7 @@
     "preparation-catastrophe-naturelle.html"
    ],
    "date_publiee": "2026-11-23",
-   "date_modifiee": "2026-11-23",
+   "date_modifiee": "2026-11-30",
    "schema": "CollectionPage",
    "date_verifiee": "2026-11-23",
    "_commit_texte": "5d6783d"
