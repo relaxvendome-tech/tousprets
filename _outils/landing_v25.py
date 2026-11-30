@@ -23,11 +23,11 @@ GROUPS = [
         ('f', 'poissons::thon', 'Thon en conserve', 'boîtes', 2, True, None),
         ('f', 'poissons::sardines', 'Sardines en conserve', 'boîtes', 2, True, None),
         ('f', 'poissons::maquereaux', 'Maquereaux en conserve', 'boîtes', 2, True, None),
-        ('f', 'viandes::plats', 'Plats cuisinés en conserve (cassoulet, chili, raviolis)', 'boîtes', 3, True, None),
+        ('f', 'viandes::plats', 'Plats cuisinés en conserve (cassoulet, chili, raviolis)', 'boîtes', 4, True, None),
         ('f', 'viandes::pate', 'Pâté ou rillettes en conserve', 'boîtes', 2, True, None),
         ('f', 'proteines::Légumineuses en conserve (lentilles, pois chiches, haricots)', 'Lentilles, pois chiches ou haricots en conserve', 'boîtes', 4, True, None),
         ('f', 'legumes::Légumes en conserve', 'Légumes en conserve', 'boîtes', 5, True, None),
-        ('f', 'feculents::Pain longue conservation / biscottes', 'Pain longue conservation ou biscottes', 'paquets', 2, True, None),
+        ('f', 'feculents::Pain longue conservation / biscottes', 'Pain longue conservation ou biscottes', 'paquets', 3, True, None),
         ('f', 'feculents::Riz / pâtes / semoule', 'Riz, pâtes ou semoule (si vous avez un réchaud)', 'kg', 2.5, False, None),
     ]),
     ('Petit-déjeuner, fruits et réconfort', [
