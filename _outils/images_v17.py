@@ -8,7 +8,7 @@ Textes : _outils/images_v17.json ({"photos": {slug: alt}, "cards": {slug: alt}})
 Usage : python3 images_v17.py /chemin/du/site"""
 import os, re, sys, json, glob, html, shutil, subprocess
 
-ROOT = sys.argv[1] if len(sys.argv) > 1 else os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
+ROOT = sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith('--') else os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 HERE = os.path.dirname(os.path.abspath(__file__))
 ALT = json.load(open(os.path.join(HERE, 'images_v17.json'), encoding='utf-8'))
 _KWF = os.path.join(HERE, 'images_v17_mots.json')
@@ -33,10 +33,35 @@ def page_keywords():
 
 KW = page_keywords()
 PAGE = {}
+FORCE = '--force' in sys.argv
 
 
 def alt_for(kind, slug):
     return ALT.get(kind, {}).get(slug)
+
+
+_CR = os.path.join(ROOT, 'img/photos/credits.json')
+CRED = {c['slug']: c for c in json.load(open(_CR, encoding='utf-8'))} if os.path.exists(_CR) else {}
+LIC_PAGE = 'https://tousprets.fr/licence-visuels.html'
+
+
+def mot_principal(slug):
+    ks = MOTS.get(slug) or ([KW[slug]] if slug in KW else [])
+    return ks[0] if ks else 'kit de survie'
+
+
+def credit(slug):
+    """Ligne de crédit : marque + mot-clé de la page, puis le vrai auteur de la photo (jamais retiré)."""
+    c = CRED.get(slug)
+    auteur = (c.get('auteur') or c['source']) if c else None
+    base = 'Tous prêts (tousprets.fr) · %s' % mot_principal(slug)
+    return base + (' · photo : %s' % auteur if auteur else '')
+
+
+def copyright_notice(slug):
+    c = CRED.get(slug)
+    auteur = (c.get('auteur') or c['source']) if c else 'Tous prêts'
+    return 'Photo : %s · textes, sélection et mise en page © Tous prêts, tousprets.fr, guide %s' % (auteur, mot_principal(slug))
 
 
 def mots_for(slug):
@@ -63,17 +88,21 @@ def files():
         if not desc:
             continue
         ks = mots_for(slug)
-        cur = subprocess.run(['exiftool', '-s3', '-sep', ', ', '-XMP-dc:Subject', '-XMP-iptcCore:AltTextAccessibility', f], capture_output=True, text=True).stdout.strip().split('\n')
-        if cur == [', '.join(ks), desc]:
+        cur = subprocess.run(['exiftool', '-s3', '-sep', ', ', '-XMP-dc:Subject', '-XMP-iptcCore:AltTextAccessibility', '-XMP-photoshop:Credit', f], capture_output=True, text=True).stdout.strip().split('\n')
+        if cur == [', '.join(ks), desc, credit(slug)] and not FORCE:
             continue
         args = ['exiftool', '-q', '-overwrite_original', '-P', '-charset', 'iptc=UTF8', '-XMP-dc:Subject=', '-XMP-dc:Language=fr',
                 '-XMP-dc:Title=' + desc, '-XMP-dc:Description=' + desc, '-XMP-iptcCore:AltTextAccessibility=' + desc,
                 '-XMP-photoshop:Headline=' + (KW.get(slug) or desc)[:64],
-                '-XMP-iptcCore:CountryCode=FR', '-XMP-photoshop:Country=France']
+                '-XMP-iptcCore:CountryCode=FR', '-XMP-photoshop:Country=France',
+                '-XMP-photoshop:Credit=' + credit(slug), '-XMP-dc:Rights=' + copyright_notice(slug),
+                '-XMP-photoshop:Source=tousprets.fr', '-XMP-xmpRights:WebStatement=' + LIC_PAGE,
+                '-XMP-xmpRights:UsageTerms=Voir ' + LIC_PAGE]
         args += ['-XMP-dc:Subject+=' + k for k in ks]
         if f.endswith(('.jpg', '.jpeg')):
             args += ['-IPTC:Keywords=', '-IPTC:CodedCharacterSet=UTF8', '-IPTC:Caption-Abstract=' + desc,
-                     '-IPTC:Headline=' + (KW.get(slug) or desc)[:256]]
+                     '-IPTC:Headline=' + (KW.get(slug) or desc)[:256], '-IPTC:Credit=Tous prêts · tousprets.fr',
+                     '-IPTC:Source=tousprets.fr', '-IPTC:CopyrightNotice=' + copyright_notice(slug)[:128]]
             args += ['-IPTC:Keywords+=' + k[:64] for k in ks]
         subprocess.run(['exiftool', '-q', '-overwrite_original', '-P', '-XMP-dc:Subject='] + (['-IPTC:Keywords='] if f.endswith(('.jpg', '.jpeg')) else []) + [f], capture_output=True)
         args = [a for a in args if a not in ('-XMP-dc:Subject=', '-IPTC:Keywords=')]
@@ -142,6 +171,11 @@ def fix_ld(s):
                             if ks:
                                 o['keywords'] = ', '.join(ks)
                             o['inLanguage'] = 'fr-FR'
+                            if mm.group(1) == 'photos' and mm.group(2) in CRED:
+                                o['creditText'] = credit(mm.group(2))
+                                o['copyrightNotice'] = copyright_notice(mm.group(2))
+                                o['license'] = LIC_PAGE
+                                o['acquireLicensePage'] = LIC_PAGE
                             if PAGE.get('slug') == mm.group(2):
                                 o['representativeOfPage'] = True
                 for v in o.values():
