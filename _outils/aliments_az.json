@@ -1,0 +1,1282 @@
+[
+ {
+  "n": "Abricots au sirop",
+  "l": "A",
+  "c": "legumes",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Bien égoutter avant consommation ; se mangent froids."
+ },
+ {
+  "n": "Abricots secs",
+  "l": "A",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Riches en énergie, se grignotent tels quels."
+ },
+ {
+  "n": "Amandes",
+  "l": "A",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Se grignotent nature ; refermer l'emballage après ouverture."
+ },
+ {
+  "n": "Ananas au sirop",
+  "l": "A",
+  "c": "legumes",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Bien égoutter avant de consommer, sans préparation."
+ },
+ {
+  "n": "Ananas séché",
+  "l": "A",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Fruit séché sucré, à grignoter nature ou en muesli."
+ },
+ {
+  "n": "Anchois à l'huile",
+  "l": "A",
+  "c": "proteines",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Se tartinent ou se consomment tels quels, égouttés."
+ },
+ {
+  "n": "Artichauts en conserve",
+  "l": "A",
+  "c": "legumes",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Déjà cuits ; à égoutter et servir en entrée froide."
+ },
+ {
+  "n": "Asperges en conserve",
+  "l": "A",
+  "c": "legumes",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Déjà cuites ; à égoutter et servir froides ou tièdes."
+ },
+ {
+  "n": "Aubergines à l'huile",
+  "l": "A",
+  "c": "legumes",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Déjà cuites dans l'huile ; égoutter avant de servir."
+ },
+ {
+  "n": "Bananes séchées",
+  "l": "B",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Fruit séché ; se grignote tel quel ou dans un muesli."
+ },
+ {
+  "n": "Barres chocolatées",
+  "l": "B",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Format nomade, à conserver à l'abri de la chaleur."
+ },
+ {
+  "n": "Barres de céréales",
+  "l": "B",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Format pratique ; vérifier la date et l'emballage."
+ },
+ {
+  "n": "Betteraves cuites en bocal",
+  "l": "B",
+  "c": "legumes",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Déjà cuites ; à égoutter et servir froides en salade."
+ },
+ {
+  "n": "Beurre de cacahuète",
+  "l": "B",
+  "c": "epicerie",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Se tartine sur des biscottes ou du pain de mie."
+ },
+ {
+  "n": "Biscottes",
+  "l": "B",
+  "c": "feculents",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Se tartinent facilement ; garder l'emballage bien refermé."
+ },
+ {
+  "n": "Biscuits boudoirs",
+  "l": "B",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Se trempent dans une boisson ; pratiques en dessert simple."
+ },
+ {
+  "n": "Biscuits pour bébé",
+  "l": "B",
+  "c": "bebe",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "À partir de l'âge indiqué sur l'emballage uniquement."
+ },
+ {
+  "n": "Biscuits salés",
+  "l": "B",
+  "c": "feculents",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Se grignotent à l'apéritif ou accompagnent une soupe froide."
+ },
+ {
+  "n": "Biscuits secs",
+  "l": "B",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Pratiques à grignoter ; bien refermer après ouverture."
+ },
+ {
+  "n": "Blancs d'œufs en brique",
+  "l": "B",
+  "c": "proteines",
+  "k": "rechaud",
+  "d": "6 à 12 mois",
+  "s": "Pasteurisés ; à utiliser cuits, en omelette ou pâtisserie."
+ },
+ {
+  "n": "Blanquette en conserve",
+  "l": "B",
+  "c": "proteines",
+  "k": "rechaud",
+  "d": "2 à 5 ans",
+  "s": "Plat cuisiné en boîte ; à réchauffer avant de servir."
+ },
+ {
+  "n": "Boissons chocolatées en poudre",
+  "l": "B",
+  "c": "boissons",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Se mélangent à du lait ou de l'eau, froids ou chauds."
+ },
+ {
+  "n": "Boissons gazeuses",
+  "l": "B",
+  "c": "boissons",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Stocker à l'abri de la chaleur ; à consommer rapidement après ouverture."
+ },
+ {
+  "n": "Boissons végétales UHT",
+  "l": "B",
+  "c": "boissons",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Se conservent à température ambiante jusqu'à l'ouverture."
+ },
+ {
+  "n": "Bonite à l'huile",
+  "l": "B",
+  "c": "proteines",
+  "k": "sans",
+  "d": "2 à 5 ans",
+  "s": "Poisson en boîte ; se consomme égoutté, froid ou tiède."
+ },
+ {
+  "n": "Bouillies infantiles en poudre",
+  "l": "B",
+  "c": "bebe",
+  "k": "rechaud",
+  "d": "1 à 2 ans",
+  "s": "Préparer avec de l'eau tiède ou chaude selon l'emballage."
+ },
+ {
+  "n": "Bouillon en poudre ou en cubes",
+  "l": "B",
+  "c": "epicerie",
+  "k": "rechaud",
+  "d": "1 à 2 ans",
+  "s": "Se dissout dans de l'eau chaude pour une soupe rapide ; doser selon l'emballage."
+ },
+ {
+  "n": "Bouillons en brique",
+  "l": "B",
+  "c": "epicerie",
+  "k": "rechaud",
+  "d": "6 à 12 mois",
+  "s": "Se réchauffent ou servent de base à une soupe."
+ },
+ {
+  "n": "Boulgour",
+  "l": "B",
+  "c": "feculents",
+  "k": "rechaud",
+  "d": "1 à 2 ans",
+  "s": "Se réhydrate dans l'eau bouillante ; cuisson très rapide."
+ },
+ {
+  "n": "Bretzels",
+  "l": "B",
+  "c": "feculents",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Snack salé à grignoter ; bien refermer l'emballage."
+ },
+ {
+  "n": "Bœuf en conserve",
+  "l": "B",
+  "c": "proteines",
+  "k": "sans",
+  "d": "2 à 5 ans",
+  "s": "Déjà cuit ; se déguste froid, en sandwich ou en salade."
+ },
+ {
+  "n": "Cacahuètes",
+  "l": "C",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Se grignotent tels quels ; refermer le sachet après ouverture."
+ },
+ {
+  "n": "Cacao en poudre",
+  "l": "C",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Se mélange au lait froid ou chaud ; garder au sec, fermé."
+ },
+ {
+  "n": "Café moulu",
+  "l": "C",
+  "c": "boissons",
+  "k": "rechaud",
+  "d": "1 à 2 ans",
+  "s": "Se prépare à l'eau chaude ; à garder au sec, loin de la lumière."
+ },
+ {
+  "n": "Café soluble",
+  "l": "C",
+  "c": "boissons",
+  "k": "rechaud",
+  "d": "1 à 2 ans",
+  "s": "Se prépare à l'eau chaude ; bien refermer le pot après ouverture."
+ },
+ {
+  "n": "Câpres",
+  "l": "C",
+  "c": "epicerie",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Relèvent salades et sauces ; à garder dans leur saumure."
+ },
+ {
+  "n": "Céréales du petit-déjeuner",
+  "l": "C",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Se servent avec du lait ; refermer le paquet après chaque usage."
+ },
+ {
+  "n": "Cerises au sirop",
+  "l": "C",
+  "c": "legumes",
+  "k": "sans",
+  "d": "2 à 3 ans",
+  "s": "Se mangent telles quelles, en dessert ; réfrigérer après ouverture."
+ },
+ {
+  "n": "Chicorée soluble",
+  "l": "C",
+  "c": "boissons",
+  "k": "rechaud",
+  "d": "1 à 2 ans",
+  "s": "S'utilise à l'eau chaude, comme le café soluble."
+ },
+ {
+  "n": "Chips",
+  "l": "C",
+  "c": "epicerie",
+  "k": "sans",
+  "d": "3 à 6 mois",
+  "s": "Se grignotent tels quels ; refermer le sachet pour garder le croquant."
+ },
+ {
+  "n": "Chocolat au lait",
+  "l": "C",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Se conserve à l'abri de la chaleur, loin des odeurs fortes."
+ },
+ {
+  "n": "Chocolat noir",
+  "l": "C",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Se conserve à l'abri de la chaleur et des odeurs."
+ },
+ {
+  "n": "Cocktail de fruits au sirop",
+  "l": "C",
+  "c": "legumes",
+  "k": "sans",
+  "d": "2 à 3 ans",
+  "s": "Prêts à servir ; à garder au frais une fois ouverts."
+ },
+ {
+  "n": "Compotes en conserve",
+  "l": "C",
+  "c": "legumes",
+  "k": "sans",
+  "d": "2 à 3 ans",
+  "s": "Prêtes à consommer ; une fois ouvertes, à garder au frais."
+ },
+ {
+  "n": "Compotes en gourde",
+  "l": "C",
+  "c": "legumes",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Se boivent ou se mangent à la cuillère ; prêtes à consommer."
+ },
+ {
+  "n": "Concentré de tomate",
+  "l": "C",
+  "c": "epicerie",
+  "k": "rechaud",
+  "d": "1 à 2 ans",
+  "s": "Se dilue dans l'eau ou se cuisine ; réfrigérer une fois ouvert."
+ },
+ {
+  "n": "Confiture",
+  "l": "C",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Se tartine sur du pain ou se mange au yaourt."
+ },
+ {
+  "n": "Conserves de carottes",
+  "l": "C",
+  "c": "legumes",
+  "k": "sans",
+  "d": "2 à 3 ans",
+  "s": "Déjà cuites ; se mangent froides ou réchauffées."
+ },
+ {
+  "n": "Conserves de cassoulet",
+  "l": "C",
+  "c": "proteines",
+  "k": "rechaud",
+  "d": "2 à 3 ans",
+  "s": "Se réchauffe avant de servir ; une fois ouvert, au frais."
+ },
+ {
+  "n": "Conserves de champignons",
+  "l": "C",
+  "c": "legumes",
+  "k": "sans",
+  "d": "2 à 3 ans",
+  "s": "Déjà cuits ; se mangent en salade ou réchauffés."
+ },
+ {
+  "n": "Conserves de chili con carne",
+  "l": "C",
+  "c": "proteines",
+  "k": "rechaud",
+  "d": "2 à 3 ans",
+  "s": "Se réchauffe à feu doux ; une fois ouvert, au frais."
+ },
+ {
+  "n": "Conserves de corned-beef",
+  "l": "C",
+  "c": "proteines",
+  "k": "sans",
+  "d": "2 à 3 ans",
+  "s": "Prêt à manger froid ou tiède ; une fois ouvert, réfrigérer."
+ },
+ {
+  "n": "Conserves de couscous",
+  "l": "C",
+  "c": "proteines",
+  "k": "rechaud",
+  "d": "2 à 3 ans",
+  "s": "Se réchauffe à feu doux ; une fois ouvert, au frais."
+ },
+ {
+  "n": "Conserves de cœurs de palmier",
+  "l": "C",
+  "c": "legumes",
+  "k": "sans",
+  "d": "2 à 3 ans",
+  "s": "Déjà cuits, prêts à servir en salade ; rincer avant usage."
+ },
+ {
+  "n": "Conserves de haricots verts",
+  "l": "C",
+  "c": "legumes",
+  "k": "sans",
+  "d": "2 à 3 ans",
+  "s": "Déjà cuits ; se mangent froids ou réchauffés."
+ },
+ {
+  "n": "Conserves de maïs",
+  "l": "C",
+  "c": "legumes",
+  "k": "sans",
+  "d": "2 à 3 ans",
+  "s": "Déjà cuit ; se mange froid en salade ou réchauffé."
+ },
+ {
+  "n": "Conserves de maquereaux",
+  "l": "C",
+  "c": "proteines",
+  "k": "sans",
+  "d": "2 à 4 ans",
+  "s": "Prêts à manger ; bien égoutter avant de servir."
+ },
+ {
+  "n": "Conserves de pâté",
+  "l": "C",
+  "c": "proteines",
+  "k": "sans",
+  "d": "2 à 3 ans",
+  "s": "Se tartine ; une fois ouvert, à garder au frais."
+ },
+ {
+  "n": "Conserves de petits pois",
+  "l": "C",
+  "c": "legumes",
+  "k": "sans",
+  "d": "2 à 3 ans",
+  "s": "Déjà cuits ; se mangent froids ou réchauffés."
+ },
+ {
+  "n": "Conserves de ratatouille",
+  "l": "C",
+  "c": "legumes",
+  "k": "sans",
+  "d": "2 à 3 ans",
+  "s": "Déjà cuite ; se mange froide ou réchauffée."
+ },
+ {
+  "n": "Conserves de raviolis",
+  "l": "C",
+  "c": "proteines",
+  "k": "rechaud",
+  "d": "2 à 3 ans",
+  "s": "Se réchauffent à feu doux avant de servir."
+ },
+ {
+  "n": "Conserves de sardines",
+  "l": "C",
+  "c": "proteines",
+  "k": "sans",
+  "d": "2 à 4 ans",
+  "s": "Prêtes à manger ; égoutter avant de servir."
+ },
+ {
+  "n": "Conserves de thon",
+  "l": "C",
+  "c": "proteines",
+  "k": "sans",
+  "d": "2 à 4 ans",
+  "s": "Prêt à manger ; bien égoutter avant de servir."
+ },
+ {
+  "n": "Cookies",
+  "l": "C",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "6 à 9 mois",
+  "s": "Se mangent tels quels ; refermer le paquet après ouverture."
+ },
+ {
+  "n": "Coquillettes",
+  "l": "C",
+  "c": "feculents",
+  "k": "rechaud",
+  "d": "1 à 2 ans",
+  "s": "Se cuisent à l'eau bouillante ; prévoir une casserole et de l'eau."
+ },
+ {
+  "n": "Cornichons",
+  "l": "C",
+  "c": "epicerie",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Accompagnent charcuterie et conserves ; à garder au frais une fois ouverts."
+ },
+ {
+  "n": "Coulis de tomate",
+  "l": "C",
+  "c": "epicerie",
+  "k": "rechaud",
+  "d": "1 à 2 ans",
+  "s": "Base de sauces et de plats ; à réfrigérer une fois ouvert."
+ },
+ {
+  "n": "Couscous (semoule)",
+  "l": "C",
+  "c": "feculents",
+  "k": "rechaud",
+  "d": "1 à 2 ans",
+  "s": "Se réhydrate à l'eau chaude en quelques minutes ; conserver au sec."
+ },
+ {
+  "n": "Crème de marrons",
+  "l": "C",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Se tartine ou se mélange aux desserts ; refermer le pot."
+ },
+ {
+  "n": "Crème de noisettes",
+  "l": "C",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Se tartine sur du pain ; refermer le pot après chaque usage."
+ },
+ {
+  "n": "Crème dessert UHT",
+  "l": "C",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "3 à 6 mois",
+  "s": "Se mange froide ; à garder au frais une fois ouverte."
+ },
+ {
+  "n": "Dattes",
+  "l": "D",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Sucrées et énergétiques ; une petite quantité suffit."
+ },
+ {
+  "n": "Eau gazeuse",
+  "l": "E",
+  "c": "boissons",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Une fois ouverte, la boire rapidement : elle perd son gaz."
+ },
+ {
+  "n": "Eau minérale en bouteille",
+  "l": "E",
+  "c": "boissons",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Comptez 6 litres par personne pour 3 jours, plus s'il fait chaud."
+ },
+ {
+  "n": "Épices",
+  "l": "E",
+  "c": "epicerie",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Les épices moulues perdent leur arôme plus vite que les graines."
+ },
+ {
+  "n": "Figues sèches",
+  "l": "F",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "À grignoter telles quelles, en petites quantités."
+ },
+ {
+  "n": "Flocons d'avoine",
+  "l": "F",
+  "c": "petitdej",
+  "k": "rechaud",
+  "d": "6 à 12 mois",
+  "s": "Se préparent à l'eau chaude ou au lait, ou se trempent."
+ },
+ {
+  "n": "Fruits au sirop",
+  "l": "F",
+  "c": "legumes",
+  "k": "sans",
+  "d": "2 à 3 ans",
+  "s": "Égoutter avant de servir pour limiter le sucre."
+ },
+ {
+  "n": "Fruits secs mélangés",
+  "l": "F",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Très énergétiques : une petite poignée suffit."
+ },
+ {
+  "n": "Galettes de maïs",
+  "l": "G",
+  "c": "feculents",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Idéales avec des garnitures, à refermer soigneusement après ouverture."
+ },
+ {
+  "n": "Galettes de riz",
+  "l": "G",
+  "c": "feculents",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Se tartinent facilement et se conservent à l'abri de l'humidité."
+ },
+ {
+  "n": "Gâteaux secs individuels",
+  "l": "G",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "3 à 6 mois",
+  "s": "Pratiques pour un goûter, à garder au sec et à l'abri."
+ },
+ {
+  "n": "Gaufrettes",
+  "l": "G",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "6 à 9 mois",
+  "s": "Se conservent à l'abri de l'humidité, qui les ramollit."
+ },
+ {
+  "n": "Gressins",
+  "l": "G",
+  "c": "feculents",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Bien refermer le paquet après ouverture pour garder le croquant."
+ },
+ {
+  "n": "Harengs en conserve",
+  "l": "H",
+  "c": "proteines",
+  "k": "sans",
+  "d": "2 à 3 ans",
+  "s": "Se consomment directement ; une fois ouverts, les garder au réfrigérateur."
+ },
+ {
+  "n": "Haricots blancs en conserve",
+  "l": "H",
+  "c": "proteines",
+  "k": "sans",
+  "d": "2 à 3 ans",
+  "s": "Se mangent froids en salade ou réchauffés ; rincer avant emploi."
+ },
+ {
+  "n": "Haricots rouges en conserve",
+  "l": "H",
+  "c": "proteines",
+  "k": "sans",
+  "d": "2 à 3 ans",
+  "s": "Déjà cuits : égoutter et rincer avant de consommer."
+ },
+ {
+  "n": "Huile d'olive",
+  "l": "H",
+  "c": "epicerie",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Conserver à l'abri de la lumière, bouteille bien refermée."
+ },
+ {
+  "n": "Huile de tournesol",
+  "l": "H",
+  "c": "epicerie",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Bouteille bien fermée, à l'écart des sources de chaleur."
+ },
+ {
+  "n": "Jus de fruits en brique",
+  "l": "J",
+  "c": "boissons",
+  "k": "sans",
+  "d": "6 à 9 mois",
+  "s": "Après ouverture, la conserver au froid et la boire rapidement."
+ },
+ {
+  "n": "Jus de tomate en brique",
+  "l": "J",
+  "c": "boissons",
+  "k": "sans",
+  "d": "6 à 9 mois",
+  "s": "Se boit tel quel ; une fois ouvert, le réfrigérer."
+ },
+ {
+  "n": "Ketchup",
+  "l": "K",
+  "c": "epicerie",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Après ouverture, le conserver au réfrigérateur."
+ },
+ {
+  "n": "Lait concentré sucré",
+  "l": "L",
+  "c": "epicerie",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Une fois ouvert, le transvaser dans un récipient fermé au froid."
+ },
+ {
+  "n": "Lait de coco",
+  "l": "L",
+  "c": "epicerie",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Bien agiter la boîte avant usage, la crème se sépare au repos."
+ },
+ {
+  "n": "Lait en poudre",
+  "l": "L",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Se reconstitue avec de l'eau ; bien refermer le paquet."
+ },
+ {
+  "n": "Lait infantile",
+  "l": "L",
+  "c": "bebe",
+  "k": "rechaud",
+  "d": "1 à 2 ans",
+  "s": "Suivre la préparation indiquée sur l'emballage."
+ },
+ {
+  "n": "Lait UHT",
+  "l": "L",
+  "c": "boissons",
+  "k": "sans",
+  "d": "3 à 6 mois",
+  "s": "Se conserve à température ambiante jusqu'à l'ouverture."
+ },
+ {
+  "n": "Légumes en conserve variés",
+  "l": "L",
+  "c": "legumes",
+  "k": "sans",
+  "d": "2 à 3 ans",
+  "s": "Maïs, carottes, petits pois : à égoutter avant consommation."
+ },
+ {
+  "n": "Lentilles en conserve",
+  "l": "L",
+  "c": "proteines",
+  "k": "sans",
+  "d": "2 à 3 ans",
+  "s": "Prêtes à l'emploi ; les rincer réduit le sel."
+ },
+ {
+  "n": "Macédoine de légumes en conserve",
+  "l": "M",
+  "c": "legumes",
+  "k": "sans",
+  "d": "2 à 3 ans",
+  "s": "Déjà cuite, à consommer froide en salade ou réchauffée en accompagnement."
+ },
+ {
+  "n": "Madeleines",
+  "l": "M",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "3 à 6 mois",
+  "s": "Gâteaux secs en sachet, pratiques pour le goûter."
+ },
+ {
+  "n": "Mayonnaise",
+  "l": "M",
+  "c": "epicerie",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Se conserve au réfrigérateur une fois le pot ouvert."
+ },
+ {
+  "n": "Miel",
+  "l": "M",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Ne pas donner aux moins de 1 an ; conserver à l'abri."
+ },
+ {
+  "n": "Millet",
+  "l": "M",
+  "c": "feculents",
+  "k": "rechaud",
+  "d": "1 à 2 ans",
+  "s": "Céréale à cuire à l'eau bouillante, prévoir une vingtaine de minutes."
+ },
+ {
+  "n": "Mirabelles au sirop",
+  "l": "M",
+  "c": "legumes",
+  "k": "sans",
+  "d": "2 à 3 ans",
+  "s": "Fruits au sirop à consommer en dessert ou au goûter."
+ },
+ {
+  "n": "Moutarde",
+  "l": "M",
+  "c": "epicerie",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Condiment qui se garde longtemps ; refermer le pot après chaque usage."
+ },
+ {
+  "n": "Muesli",
+  "l": "M",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Céréales à petit-déjeuner, à manger avec du lait UHT ou du yaourt."
+ },
+ {
+  "n": "Nectar de fruits",
+  "l": "N",
+  "c": "boissons",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Une fois ouvert, à conserver au réfrigérateur et à consommer rapidement."
+ },
+ {
+  "n": "Noisettes",
+  "l": "N",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Fruits à coque nature ; garder à l'abri de la lumière."
+ },
+ {
+  "n": "Noix",
+  "l": "N",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Fruits à coque à grignoter nature ; refermer soigneusement après ouverture."
+ },
+ {
+  "n": "Noix de cajou",
+  "l": "N",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Fruits à coque nature ou grillés, à grignoter tels quels."
+ },
+ {
+  "n": "Noix de coco râpée",
+  "l": "N",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Pour la pâtisserie ou le petit-déjeuner ; refermer après ouverture."
+ },
+ {
+  "n": "Nougat",
+  "l": "N",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Friandise à conserver au sec et à l'abri de la chaleur."
+ },
+ {
+  "n": "Nouilles de riz",
+  "l": "N",
+  "c": "feculents",
+  "k": "rechaud",
+  "d": "1 à 2 ans",
+  "s": "Se préparent en quelques minutes dans l'eau bouillante."
+ },
+ {
+  "n": "Nouilles instantanées",
+  "l": "N",
+  "c": "feculents",
+  "k": "rechaud",
+  "d": "6 à 12 mois",
+  "s": "Il suffit de verser de l'eau bouillante et d'attendre quelques minutes."
+ },
+ {
+  "n": "Oignons frits",
+  "l": "O",
+  "c": "epicerie",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Garniture croustillante à ajouter en fin de cuisson ou sur une salade."
+ },
+ {
+  "n": "Olives en bocal",
+  "l": "O",
+  "c": "legumes",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Se mangent nature ou en apéritif, bocal au frais une fois ouvert."
+ },
+ {
+  "n": "Orge perlé",
+  "l": "O",
+  "c": "feculents",
+  "k": "rechaud",
+  "d": "1 à 2 ans",
+  "s": "Céréale à cuire dans l'eau, pour potages, salades tièdes ou plats."
+ },
+ {
+  "n": "Pain d'épices",
+  "l": "P",
+  "c": "feculents",
+  "k": "sans",
+  "d": "3 à 6 mois",
+  "s": "Pâtisserie à grignoter nature, à garder au sec dans son emballage."
+ },
+ {
+  "n": "Pain de mie longue conservation",
+  "l": "P",
+  "c": "feculents",
+  "k": "sans",
+  "d": "2 à 3 mois",
+  "s": "Se conserve plus longtemps que le pain frais ; refermer le sachet."
+ },
+ {
+  "n": "Pain suédois",
+  "l": "P",
+  "c": "feculents",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Galettes croustillantes, à tartiner ou à garnir ; refermer après ouverture."
+ },
+ {
+  "n": "Pâte à tartiner",
+  "l": "P",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "À tartiner sur du pain ou des biscottes ; refermer après usage."
+ },
+ {
+  "n": "Pâte d'amande",
+  "l": "P",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Se déguste nature ou en pâtisserie ; à garder au sec."
+ },
+ {
+  "n": "Pâte de sésame",
+  "l": "P",
+  "c": "epicerie",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Se délaye à l'eau ou au citron pour préparer une sauce."
+ },
+ {
+  "n": "Pâtes",
+  "l": "P",
+  "c": "feculents",
+  "k": "rechaud",
+  "d": "1 à 2 ans",
+  "s": "Cuisson à l'eau bouillante salée, environ dix minutes selon la forme."
+ },
+ {
+  "n": "Pêches au sirop",
+  "l": "P",
+  "c": "legumes",
+  "k": "sans",
+  "d": "2 à 3 ans",
+  "s": "Fruits au sirop, à consommer égouttés ; bocal au frais après ouverture."
+ },
+ {
+  "n": "Petits pots pour bébé",
+  "l": "P",
+  "c": "bebe",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Vérifier le scellé du couvercle avant ouverture ; respecter l'âge indiqué."
+ },
+ {
+  "n": "Pois cassés",
+  "l": "P",
+  "c": "proteines",
+  "k": "rechaud",
+  "d": "1 à 2 ans",
+  "s": "Légumineuse sèche à cuire longuement dans l'eau, pour soupes et purées."
+ },
+ {
+  "n": "Pois chiches en conserve",
+  "l": "P",
+  "c": "proteines",
+  "k": "sans",
+  "d": "2 à 3 ans",
+  "s": "Déjà cuits ; rincer à l'eau avant de les ajouter en salade."
+ },
+ {
+  "n": "Poivre",
+  "l": "P",
+  "c": "epicerie",
+  "k": "sans",
+  "d": "2 à 3 ans",
+  "s": "Condiment à conserver au sec et à l'abri de la lumière."
+ },
+ {
+  "n": "Poivrons en bocal",
+  "l": "P",
+  "c": "legumes",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Se mangent froids en salade ; bocal au réfrigérateur après ouverture."
+ },
+ {
+  "n": "Pommes de terre en conserve",
+  "l": "P",
+  "c": "feculents",
+  "k": "sans",
+  "d": "2 à 3 ans",
+  "s": "Déjà cuites ; à consommer froides en salade ou réchauffées."
+ },
+ {
+  "n": "Potages déshydratés",
+  "l": "P",
+  "c": "epicerie",
+  "k": "rechaud",
+  "d": "1 à 2 ans",
+  "s": "Préparation à diluer dans de l'eau chaude ; suivre la notice."
+ },
+ {
+  "n": "Pruneaux",
+  "l": "P",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Fruits secs à grignoter nature ; refermer l'emballage après ouverture."
+ },
+ {
+  "n": "Purée de marrons",
+  "l": "P",
+  "c": "legumes",
+  "k": "sans",
+  "d": "2 à 3 ans",
+  "s": "Déjà cuite, à déguster nature ou en dessert ; refermer après ouverture."
+ },
+ {
+  "n": "Purée en flocons",
+  "l": "P",
+  "c": "feculents",
+  "k": "rechaud",
+  "d": "1 à 2 ans",
+  "s": "Se prépare à l'eau chaude en quelques minutes ; suivre la notice."
+ },
+ {
+  "n": "Quinoa",
+  "l": "Q",
+  "c": "feculents",
+  "k": "rechaud",
+  "d": "1 à 2 ans",
+  "s": "Cuit à l'eau bouillante en une quinzaine de minutes."
+ },
+ {
+  "n": "Quinoa précuit en sachet",
+  "l": "Q",
+  "c": "feculents",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Déjà cuit : se mange froid en salade ou réchauffé quelques minutes."
+ },
+ {
+  "n": "Raisins secs",
+  "l": "R",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Se grignotent seuls ou ajoutés aux yaourts et céréales."
+ },
+ {
+  "n": "Rillettes en conserve",
+  "l": "R",
+  "c": "proteines",
+  "k": "sans",
+  "d": "2 à 3 ans",
+  "s": "Se tartinent sur du pain ; une fois ouvertes, garder au frais et consommer rapidement."
+ },
+ {
+  "n": "Riz",
+  "l": "R",
+  "c": "feculents",
+  "k": "rechaud",
+  "d": "1 à 2 ans",
+  "s": "Cuit à l'eau, il accompagne la plupart des plats salés."
+ },
+ {
+  "n": "Riz complet",
+  "l": "R",
+  "c": "feculents",
+  "k": "rechaud",
+  "d": "6 à 12 mois",
+  "s": "Cuisson d'environ 30 minutes ; se conserve moins longtemps que le blanc."
+ },
+ {
+  "n": "Riz précuit en sachet",
+  "l": "R",
+  "c": "feculents",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Déjà cuit : se mange froid en salade ou réchauffé quelques minutes."
+ },
+ {
+  "n": "Sauce bolognaise en bocal",
+  "l": "S",
+  "c": "epicerie",
+  "k": "rechaud",
+  "d": "1 à 2 ans",
+  "s": "Déjà cuisinée ; à réchauffer et servir avec des pâtes."
+ },
+ {
+  "n": "Sauce soja",
+  "l": "S",
+  "c": "epicerie",
+  "k": "sans",
+  "d": "2 à 3 ans",
+  "s": "Assaisonne riz, légumes et viandes ; se garde à l'abri de la lumière."
+ },
+ {
+  "n": "Sauce tomate en bocal",
+  "l": "S",
+  "c": "epicerie",
+  "k": "rechaud",
+  "d": "2 à 3 ans",
+  "s": "Se réchauffe avec des pâtes ou du riz ; une fois ouverte, garder au frais et consommer rapidement."
+ },
+ {
+  "n": "Sel",
+  "l": "S",
+  "c": "epicerie",
+  "k": "sans",
+  "d": "Plusieurs années",
+  "s": "Se conserve très longtemps, à l'abri de l'humidité."
+ },
+ {
+  "n": "Sirop d'érable",
+  "l": "S",
+  "c": "epicerie",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Se verse sur les crêpes, les yaourts ou les fruits."
+ },
+ {
+  "n": "Soupes en brique",
+  "l": "S",
+  "c": "proteines",
+  "k": "rechaud",
+  "d": "6 à 12 mois",
+  "s": "Se servent chaudes après réchauffage ; à consommer rapidement après ouverture."
+ },
+ {
+  "n": "Sucre en morceaux",
+  "l": "S",
+  "c": "epicerie",
+  "k": "sans",
+  "d": "2 à 3 ans",
+  "s": "Se conserve longtemps, à l'abri de l'humidité et des odeurs."
+ },
+ {
+  "n": "Sucre en poudre",
+  "l": "S",
+  "c": "epicerie",
+  "k": "sans",
+  "d": "2 à 3 ans",
+  "s": "Se dissout facilement dans les boissons chaudes et froides."
+ },
+ {
+  "n": "Sucre roux",
+  "l": "S",
+  "c": "epicerie",
+  "k": "sans",
+  "d": "2 à 3 ans",
+  "s": "Se garde au sec pour éviter qu'il durcisse."
+ },
+ {
+  "n": "Taboulé en conserve",
+  "l": "T",
+  "c": "feculents",
+  "k": "sans",
+  "d": "2 à 3 ans",
+  "s": "Se mange froid, à servir après égouttage."
+ },
+ {
+  "n": "Tapenade",
+  "l": "T",
+  "c": "epicerie",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Se tartine sur du pain ou se mélange aux pâtes froides."
+ },
+ {
+  "n": "Thé et infusions",
+  "l": "T",
+  "c": "boissons",
+  "k": "rechaud",
+  "d": "1 à 2 ans",
+  "s": "Infusion à l'eau chaude ; à garder à l'abri de l'humidité."
+ },
+ {
+  "n": "Tomates concassées en brique",
+  "l": "T",
+  "c": "legumes",
+  "k": "rechaud",
+  "d": "1 à 2 ans",
+  "s": "Base de sauce à réchauffer avec des pâtes ou du riz."
+ },
+ {
+  "n": "Tomates pelées en conserve",
+  "l": "T",
+  "c": "legumes",
+  "k": "rechaud",
+  "d": "2 à 3 ans",
+  "s": "Base de sauce ou de soupe ; à égoutter avant emploi."
+ },
+ {
+  "n": "Vermicelles",
+  "l": "V",
+  "c": "feculents",
+  "k": "rechaud",
+  "d": "2 à 3 ans",
+  "s": "Cuisson rapide dans l'eau bouillante ou trempage à l'eau chaude."
+ },
+ {
+  "n": "Vinaigre",
+  "l": "V",
+  "c": "epicerie",
+  "k": "sans",
+  "d": "Plusieurs années",
+  "s": "Assaisonne salades et légumes ; se conserve bien fermé."
+ },
+ {
+  "n": "Vinaigre balsamique",
+  "l": "V",
+  "c": "epicerie",
+  "k": "sans",
+  "d": "2 à 3 ans",
+  "s": "Parfume salades et plats, à utiliser en petite quantité."
+ }
+]
