@@ -1007,12 +1007,12 @@
    "_commit_texte": "5d6783d"
   },
   "kit-urgence-72h-gouvernement.html": {
-   "title": "Kit d'urgence 72h du gouvernement : ce que dit le guide",
-   "description": "Ce que recommande le guide « Tous responsables » (SGDSN) pour le kit 72h. Priorités, quantités exactes et checklist gratuite. Pas de kit officiel à acheter.",
+   "title": "Kit d'urgence 72h du gouvernement : gratuit ou pas ?",
+   "description": "L'État ne distribue aucun kit 72h gratuit : seul le guide « Tous responsables » (SGDSN) l'est. Pourquoi 72 heures, quoi stocker et comment éviter les arnaques.",
    "source_title": "Gemini",
    "source_description": "actuel conservé",
    "intention": "informationnelle",
-   "requete": "kit d'urgence 72h gouvernement",
+   "requete": "kit d'urgence 72h gouvernement gratuit pourquoi",
    "secondaires": [
     "kit urgence 72h recommandations état",
     "kit 72h sgdsn tous responsables",
@@ -1025,7 +1025,7 @@
     "kit-de-survie-72h.html"
    ],
    "date_publiee": "2026-11-19",
-   "date_modifiee": "2026-11-23",
+   "date_modifiee": "2026-11-30",
    "alt_hero": "Drapeau français flottant sous un ciel bleu",
    "complementaires": [
     "guide-tous-responsables-resume",
