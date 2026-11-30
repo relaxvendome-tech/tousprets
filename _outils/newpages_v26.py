@@ -16,7 +16,7 @@ P = dict(
  desc="Tempête solaire : panne d'électricité, GPS et radio perturbés, aucun danger pour la santé au sol. Ce qui peut arriver en France et comment préparer son foyer.",
  h1="Tempête solaire : que faire ? Les risques réels et les bons réflexes",
  lead="Une tempête solaire ne présente pas de danger pour la santé au sol. Elle peut perturber les satellites, le GPS, la radio et, dans les cas extrêmes, le réseau électrique. La bonne préparation est celle d'une coupure d'électricité et de communications de quelques heures à quelques jours, avec votre kit d'urgence 72 h.",
- source="OPECST (Assemblée nationale et Sénat, 2023), CNES, E-SWAN, Office fédéral suisse de la protection de la population (2025), guide « Tous responsables » (SGDSN)",
+ source="OPECST (Assemblée nationale et Sénat, 2023), CNES, E-SWAN, Office fédéral suisse de la protection de la population (2025), guide « Tous responsables » (SGDSN), code de la santé publique (plan blanc)",
  nav_label="Tempête solaire",
  sections=[
   ("comprendre", "Qu'est-ce qu'une tempête solaire ?", """
@@ -67,6 +67,16 @@ P = dict(
 <li>Ne faites jamais fonctionner un <a href="groupe-electrogene-securite.html">groupe électrogène</a> ou un chauffage d'appoint à combustion à l'intérieur : risque mortel d'intoxication au monoxyde de carbone.</li>
 <li>Voiture électrique : gardez une charge suffisante tant que le courant est là, car les bornes s'arrêtent avec le réseau.</li>
 <li>Prenez des nouvelles de vos voisins âgés ou isolés.</li>
+</ul>"""),
+  ("soignants", "Vous êtes soignant ou personnel de santé ?", """
+<p>Médecin, infirmier, aide-soignant, ambulancier, pharmacien, personnel technique d'un hôpital ou d'un Ehpad : votre établissement peut avoir besoin de vous si les réseaux tombent.</p>
+<ul class="check">
+<li><strong>Chaque établissement de santé a un « plan blanc »</strong>, déclenché par son directeur en situation de crise. Il prévoit notamment le rappel des personnels.</li>
+<li><strong>Contactez votre lieu de travail</strong> (cadre, standard, cellule de crise) pour savoir si vous êtes attendu, et suivez la procédure de votre établissement.</li>
+<li><strong>Si le téléphone ne passe plus, rendez-vous sur votre lieu de travail si c'est possible</strong> sans vous mettre en danger : routes sûres, feux de circulation parfois éteints, trajet connu sans GPS.</li>
+<li><strong>Prévenez vos proches</strong> de l'endroit où vous allez et organisez à l'avance la garde de vos enfants ou de la personne dont vous vous occupez.</li>
+<li><strong>Préparez un petit sac de service</strong> : badge et carte professionnelle, tenue de rechange, chargeur et batterie externe, eau, encas, vos propres médicaments.</li>
+<li><strong>Professionnels libéraux</strong> : en cas d'afflux de patients, l'État peut mobiliser les professionnels de santé dans le cadre du « plan blanc élargi » du département. Restez à l'écoute de l'ARS et de la préfecture.</li>
 </ul>"""),
   ("apres", "Après : quand tout redevient normal", """
 <ul class="check">
