@@ -1,5 +1,7 @@
 {
  "accident-nucleaire-iode": [
+  "accident nucléaire france",
+  "accident nucléaire que faire",
   "accident nucléaire",
   "que faire en cas d'accident nucléaire",
   "comprimé d'iode",
@@ -7,6 +9,8 @@
   "centrale nucléaire"
  ],
  "confinement-que-faire": [
+  "alerte confinement que faire",
+  "ppms confinement",
   "confinement que faire",
   "se confiner",
   "mise à l'abri",
@@ -15,12 +19,17 @@
  ],
  "kit-urgence-enfants-ecole": [
   "kit d'urgence enfant",
+  "trousse d'urgence pédiatrique",
   "kit survie enfant",
   "sac d'urgence école",
   "plan de mise en sûreté école",
   "enfant école crise"
  ],
  "fr-alert-que-faire": [
+  "fr-alert sms",
+  "fr-alert test",
+  "fr-alert sonnerie",
+  "fr-alert iphone",
   "fr-alert",
   "alerte sur téléphone",
   "fr-alert que faire",
@@ -28,11 +37,13 @@
   "alerte urgence smartphone"
  ],
  "signal-alerte-sirene": [
+  "signal national d'alerte",
+  "signal d'alerte aux populations",
+  "sirène premier mercredi du mois",
   "signal d'alerte",
   "sirène d'alerte",
   "son sirène alerte",
-  "premier mercredi du mois sirène",
-  "signal national d'alerte"
+  "premier mercredi du mois sirène"
  ],
  "aide-application": [
   "application kit de survie",
@@ -49,6 +60,7 @@
   "préparation aux risques"
  ],
  "pourquoi": [
+  "application anti crise gratuite",
   "application gratuite crise",
   "appli citoyenne",
   "appli kit de survie gratuite",
@@ -63,6 +75,8 @@
   "Tous prêts"
  ],
  "aliments-sans-cuisson-kit-urgence": [
+  "aliments longue conservation sans cuisson",
+  "aliments protéinés sans cuisson",
   "aliments sans cuisson",
   "nourriture kit de survie",
   "repas sans cuisson",
@@ -70,6 +84,7 @@
   "manger sans électricité"
  ],
  "combien-eau-stocker-par-personne": [
+  "combien d'eau stocker par personne",
   "combien d'eau stocker",
   "réserve d'eau",
   "stock eau potable",
@@ -77,6 +92,10 @@
   "eau kit de survie"
  ],
  "frigo-congelateur-coupure-electricite": [
+  "frigo coupure de courant combien de temps",
+  "frigo panne de courant",
+  "aliments frigo coupure de courant",
+  "frigo coupure de courant odeur",
   "frigo coupure de courant",
   "congélateur coupure de courant",
   "combien de temps frigo sans courant",
@@ -84,6 +103,8 @@
   "panne de courant frigo"
  ],
  "kit-de-survie-72h-pas-cher": [
+  "kit de survie complet pas cher",
+  "trousse de secours pas cher",
   "kit de survie pas cher",
   "kit survie 72h pas cher",
   "sac de survie pas cher",
@@ -105,13 +126,15 @@
   "diagnostic préparation"
  ],
  "entraide-voisins-crise": [
+  "aide entre voisins",
   "entraide voisins",
   "entraide entre voisins crise",
   "solidarité voisinage",
-  "voisins coupure de courant",
-  "aide entre voisins"
+  "voisins coupure de courant"
  ],
  "plan-familial-mise-en-surete": [
+  "plan familial de mise en sécurité",
+  "sac à dos du plan familial de mise en sûreté",
   "plan familial de mise en sûreté",
   "plan d'urgence famille",
   "pfms",
@@ -126,6 +149,10 @@
   "arnaque kit survie"
  ],
  "kit-de-survie-72h": [
+  "kit survie 72h france",
+  "kit survie 72h liste",
+  "kit survie 72h europe",
+  "kit survie 72h union européenne",
   "kit survie 72h",
   "kit de survie",
   "liste kit de survie",
@@ -133,6 +160,9 @@
   "sac de survie 72h"
  ],
  "checklist-kit-urgence-72h": [
+  "guide kit de survie",
+  "guide kit de survie gouvernement",
+  "checklist trousse de secours",
   "checklist kit de survie",
   "liste kit d'urgence",
   "liste kit survie 72h pdf",
@@ -140,6 +170,11 @@
   "checklist kit d'urgence 72h"
  ],
  "kit-urgence-72h-gouvernement": [
+  "kit de survie gouvernement pdf",
+  "kit de survie gouvernement gratuit",
+  "kit de survie gouvernement prix",
+  "kit de survie gouvernement pourquoi",
+  "kit de survie gouvernement français",
   "kit de survie gouvernement",
   "kit d'urgence gouvernement",
   "kit 72h gouvernement",
@@ -147,6 +182,10 @@
   "guide tous responsables"
  ],
  "guide-tous-responsables-resume": [
+  "guide tous responsables gouvernement",
+  "guide tous responsables pdf",
+  "tous responsables face aux risques",
+  "manuel tous responsables",
   "guide tous responsables",
   "résumé guide tous responsables",
   "guide de survie gouvernement",
@@ -161,6 +200,7 @@
   "kit d'urgence réponses"
  ],
  "attaque-terroriste-que-faire": [
+  "en cas d'attaque terroriste que faire",
   "attaque terroriste que faire",
   "attentat que faire",
   "s'échapper se cacher alerter",
@@ -168,6 +208,9 @@
   "réagir attentat"
  ],
  "coupure-electricite-que-faire": [
+  "coupure de courant aujourd'hui",
+  "coupure de courant en temps réel",
+  "coupure de courant autour de moi",
   "coupure de courant",
   "coupure de courant que faire",
   "panne de courant",
@@ -175,6 +218,9 @@
   "bougies coupure de courant"
  ],
  "inondation-que-faire": [
+  "inondation maison que faire",
+  "inondation appartement que faire",
+  "inondation cave que faire",
   "inondation que faire",
   "alerte inondation",
   "crue que faire",
@@ -182,6 +228,8 @@
   "consignes inondation"
  ],
  "tempete-que-faire": [
+  "en cas de tempête que faire",
+  "tornade que faire",
   "tempête que faire",
   "alerte tempête",
   "vents violents",
@@ -196,6 +244,9 @@
   "batterie kit de survie"
  ],
  "recharger-telephone-coupure-courant": [
+  "recharger portable sans électricité",
+  "chargeur téléphone sans électricité",
+  "charger téléphone sans courant",
   "recharger téléphone sans courant",
   "coupure de courant téléphone",
   "batterie externe téléphone",
@@ -203,6 +254,11 @@
   "chargeur solaire"
  ],
  "canicule-que-faire": [
+  "canicule que faire à la maison",
+  "canicule pour se rafraîchir",
+  "canicule avec bébé",
+  "canicule avec les enfants",
+  "canicule chien chat",
   "canicule que faire",
   "forte chaleur",
   "se rafraîchir canicule",
@@ -210,6 +266,7 @@
   "vague de chaleur"
  ],
  "feu-de-foret-que-faire": [
+  "que faire après un feu de forêt",
   "feu de forêt que faire",
   "incendie de forêt",
   "alerte feu de forêt",
@@ -231,6 +288,7 @@
   "kit de survie"
  ],
  "que-mettre-dans-un-kit-d-urgence": [
+  "que mettre dans un kit de survie guerre",
   "que mettre dans un kit de survie",
   "contenu kit de survie",
   "kit de survie",
@@ -238,6 +296,10 @@
   "kit survie 72h"
  ],
  "purifier-eau-pastilles-filtre": [
+  "purifier l'eau du robinet",
+  "purifier l'eau de pluie",
+  "purifier l'eau naturellement",
+  "purifier l'eau d'un puits",
   "purifier l'eau",
   "rendre l'eau potable",
   "pastille purification eau",
@@ -252,6 +314,9 @@
   "comprendre les risques"
  ],
  "glossaire-preparation-crise": [
+  "guide survie gouvernement",
+  "guide survie gouvernement pdf",
+  "guide survie france",
   "glossaire survie",
   "vocabulaire préparation crise",
   "lexique kit de survie",
@@ -259,6 +324,8 @@
   "glossaire crise"
  ],
  "groupe-electrogene-securite": [
+  "groupe électrogène silencieux",
+  "groupe électrogène diesel",
   "groupe électrogène",
   "groupe électrogène sécurité",
   "monoxyde de carbone groupe électrogène",
@@ -266,6 +333,9 @@
   "groupe électrogène coupure de courant"
  ],
  "lampe-frontale-lanterne-kit-urgence": [
+  "lampe de poche rechargeable",
+  "lampe de poche dynamo",
+  "lampe de poche puissante",
   "lampe de poche",
   "lampe frontale",
   "lanterne",
@@ -273,13 +343,19 @@
   "lampe dynamo"
  ],
  "couverture-de-survie": [
+  "couverture de survie sens",
+  "couverture de survie réutilisable",
+  "couverture de survie pharmacie",
   "couverture de survie",
   "couverture de survie utilisation",
   "couverture thermique",
-  "couverture de survie sens",
   "couverture survie kit"
  ],
  "trousse-de-secours-kit-urgence": [
+  "trousse de secours complète",
+  "trousse de secours complète liste",
+  "trousse de secours voiture",
+  "trousse de secours pharmacie",
   "trousse de secours",
   "trousse de premiers secours",
   "contenu trousse de secours",
@@ -287,6 +363,8 @@
   "trousse kit de survie"
  ],
  "vague-de-froid-que-faire": [
+  "vague de froid france",
+  "vague de froid hiver",
   "vague de froid",
   "grand froid que faire",
   "froid intense",
@@ -308,6 +386,9 @@
   "internet coupé que faire"
  ],
  "cyclone-que-faire": [
+  "alerte rouge cyclone que faire",
+  "alerte orange cyclone que faire",
+  "ouragan que faire",
   "cyclone que faire",
   "alerte cyclone",
   "alerte rouge cyclone",
@@ -315,6 +396,8 @@
   "consignes cyclone"
  ],
  "detecteur-de-fumee": [
+  "détecteur de fumée connecté",
+  "détecteur de fumée qui bip",
   "détecteur de fumée",
   "détecteur de fumée obligatoire",
   "installer détecteur de fumée",
@@ -322,6 +405,9 @@
   "daaf"
  ],
  "kit-urgence-72h-famille-appartement-voiture": [
+  "kit de survie famille 4 personnes",
+  "kit de survie pour famille",
+  "trousse de secours famille",
   "kit de survie famille",
   "kit survie 72h famille",
   "kit d'urgence appartement",
@@ -330,6 +416,7 @@
  ],
  "kit-urgence-bebe": [
   "kit d'urgence bébé",
+  "trousse d'urgence pédiatrique",
   "kit de survie bébé",
   "bébé coupure de courant",
   "lait bébé urgence",
@@ -343,6 +430,8 @@
   "évacuer avec son animal"
  ],
  "preparation-catastrophe-naturelle": [
+  "catastrophe naturelle sécheresse",
+  "catastrophe naturelle assurance",
   "catastrophe naturelle",
   "se préparer catastrophe naturelle",
   "risques naturels",
@@ -350,6 +439,7 @@
   "intempéries"
  ],
  "radio-a-piles-kit-urgence": [
+  "radio à piles survie",
   "radio à piles",
   "radio à manivelle",
   "radio d'urgence",
@@ -357,6 +447,7 @@
   "radio dynamo solaire"
  ],
  "kit-de-survie-gouvernement-pdf": [
+  "kit de survie gouvernement pdf gratuit",
   "kit de survie gouvernement pdf",
   "liste kit de survie pdf",
   "kit 72h pdf",
@@ -371,6 +462,10 @@
   "accessibilité urgence"
  ],
  "kit-urgence-voiture": [
+  "kit de survie voiture hiver",
+  "kit de survie voiture neige",
+  "kit de secours voiture",
+  "trousse de survie voiture",
   "kit de survie voiture",
   "kit d'urgence voiture",
   "kit voiture hiver",
@@ -378,6 +473,7 @@
   "équipement voiture hiver"
  ],
  "seisme-que-faire": [
+  "après un séisme que faire",
   "séisme que faire",
   "tremblement de terre que faire",
   "risque sismique",
@@ -392,6 +488,8 @@
   "consignes de sécurité"
  ],
  "kit-7-jours-strategie-europeenne-72h": [
+  "pack 7 jours",
+  "pack 7 jours lyophilisé",
   "kit 7 jours",
   "stratégie européenne préparation",
   "réserve alimentaire",
@@ -441,6 +539,7 @@
   "risques antilles"
  ],
  "piles-kit-urgence": [
+  "radio à pile kit de survie",
   "piles kit de survie",
   "piles aa",
   "piles alcalines",
@@ -455,6 +554,8 @@
   "kit de survie antilles"
  ],
  "proteger-son-foyer": [
+  "protéger sa maison des incendies",
+  "protéger sa maison de la foudre",
   "protéger sa maison",
   "sécuriser son logement",
   "protéger son foyer",
@@ -462,6 +563,7 @@
   "maison sécurité crise"
  ],
  "tensions-internationales-se-preparer": [
+  "tensions internationales actuelles",
   "tensions internationales",
   "se préparer à une guerre",
   "kit de survie guerre",
@@ -469,6 +571,8 @@
   "risque de conflit"
  ],
  "s-equiper-kit-urgence": [
+  "couteau multifonction survie",
+  "couteau multifonction randonnée",
   "couteau multifonction",
   "outil multifonction",
   "couteau kit de survie",
@@ -476,6 +580,8 @@
   "matériel de survie"
  ],
  "sac-de-secours": [
+  "sac de secours complet",
+  "sac de secours gouvernement",
   "sac de secours",
   "sac d'évacuation",
   "sac de survie",
@@ -483,6 +589,8 @@
   "sac à dos de survie"
  ],
  "tous-les-guides": [
+  "guide kit de survie",
+  "guide kit de survie gouvernement",
   "guides kit de survie",
   "guides préparation crise",
   "tous les guides",

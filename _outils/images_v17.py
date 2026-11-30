@@ -27,7 +27,8 @@ def page_keywords():
         m = re.search(r'<title>([^<]+)</title>', s)
         if m:
             t = html.unescape(m.group(1))
-            kw[os.path.basename(p)[:-5]] = SEP.split(t)[0].strip()
+            k = re.sub(r'\s*\([^)]*\)|[?!]', '', SEP.split(t)[0]).strip()
+            kw[os.path.basename(p)[:-5]] = k[:1].lower() + k[1:] if k[1:2].islower() else k
     return kw
 
 
@@ -71,7 +72,7 @@ def mots_for(slug):
         k = k.strip()
         if k and k.lower() not in [x.lower() for x in out]:
             out.append(k)
-    return out[:10]
+    return out[:15]
 
 
 def files():
