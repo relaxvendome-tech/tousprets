@@ -125,8 +125,11 @@ def main():
             log.append('doublons du bas retirés')
     # 5. CSS
     # 5. CSS (remplacé à chaque passage pour suivre les mises à jour)
-    s2 = re.sub(r'<style id="v21-css">.*?</style>\n?', '', s, flags=re.S)
-    s2 = s2.replace('</head>', CSS + '\n</head>', 1)
+    if CSS in s:
+        s2 = s
+    else:
+        s2 = re.sub(r'<style id="v21-css">.*?</style>\n?', '', s, flags=re.S)
+        s2 = s2.replace('</head>', CSS + '\n</head>', 1)
     if s2 != s:
         s = s2
         log.append('CSS')
