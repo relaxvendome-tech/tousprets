@@ -69,7 +69,7 @@ def qa(s):
                + " / ".join(f'<a href="tel:{n}">{n}</a>' for n in nums) + "</span></p>")
         return f'<details class="qa-sos"><summary>{summ}</summary>{tag}{body}</details>'
     s = re.sub(r"<details(?: class=\"qa-sos\")?><summary>(.*?)</summary>(.*?)</details>", det, s, flags=re.S)
-    secs = re.findall(r'<section id="([^"]+)" aria-labelledby="[^"]+"><h2[^>]*>(.*?)</h2><div class="faq">(.*?)</div></section>', s, re.S)
+    secs = re.findall(r'<section id="([^"]+)" aria-labelledby="[^"]+"><h2[^>]*>((?:(?!</h2>).)*)</h2>(?:<details>(?:(?!</details>).)*</details>)?<div class="faq">(.*?)</div></section>', s, re.S)
     secs = [(i, t, b.count("<details")) for i, t, b in secs if b.count("<details")]
     total = sum(n for _, _, n in secs)
     nav = "".join(f'<li><a href="#{i}">{t} <span class="qa-c">{n}</span></a></li>' for i, t, n in secs)
