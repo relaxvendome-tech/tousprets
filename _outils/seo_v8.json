@@ -842,14 +842,15 @@
     "bons réflexes inondation avant pendant après",
     "ne pas prendre la voiture inondation",
     "protéger papiers inondation",
-    "consignes inondation kit 72h"
+    "consignes inondation kit 72h",
+    "motopompe cave inondée"
    ],
    "cannibalisation": [
     "reagir-en-cas-de-crise.html",
     "preparation-catastrophe-naturelle.html"
    ],
    "date_publiee": "2026-11-19",
-   "date_modifiee": "2026-11-23",
+   "date_modifiee": "2026-11-30",
    "alt_hero": "Rue inondée devant une maison, panneau stop à moitié dans l'eau",
    "complementaires": [
     "combien-eau-stocker-par-personne",
