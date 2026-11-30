@@ -93,7 +93,7 @@ def home():
         s = re.sub(r'(<meta %s content=")[^"]*"' % re.escape(k), r'\g<1>%s"' % HOME_D, s, count=1)
     if 'v15-kicker' not in s:
         s = must(s, '<h1 id="lpT">Être prêt change tout.</h1>',
-                 '<p class="v15-kicker">Être prêt change tout.</p>\n          <h1 id="lpT">Kit d’urgence 72 h : préparez votre famille sereinement</h1>', 'h1')
+                 '<p class="v15-kicker">Être prêt change tout.</p>\n          <h1 id="lpT">Kit d’urgence 72 h : préparez votre famille sereinement</h1>', 'h1')
     s = s.replace("p.innerHTML = '<h1>Bilan d\\'exercice — Tous prêts</h1>'", "p.innerHTML = '<h2>Bilan d\\'exercice — Tous prêts</h2>'")
     s = re.sub(r'<section class="v15-bref".*?</section>\n\s*', '', s, flags=re.S)
     s = must(s, '<div class="lp-sec lp-kit" aria-labelledby="lpS3">', BREF + '\n      <div class="lp-sec lp-kit" aria-labelledby="lpS3">', 'bref')
