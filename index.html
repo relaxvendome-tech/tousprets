@@ -519,6 +519,20 @@ html.in-app .home-foot-note{margin-top:16px!important}
 </style>
 <script id="v13-gc">if(/appassets\.androidplatform\.net/.test(location.host))window.goatcounter={no_onload:true};</script><script data-goatcounter="https://tousprets.goatcounter.com/count" async src="count.js"></script>
 <style id="v16css">.diet-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:8px 0 14px}.diet-row label{font-weight:700}.diet-row select{min-height:48px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg-raised);color:var(--text);font:inherit}</style>
+<style id="v21-css">
+.lp-trust6{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:640px){.lp-trust6{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:639px){
+ .lp-trust6{gap:8px}
+ .lp-trust6 a,.lp-trust6 .lp-plain{padding:12px 14px}
+ .lp-trust6 small{font-size:.86rem;line-height:1.4}
+ .lp-fam{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .lp-fam .lp-row{padding:8px;gap:10px}
+ .lp-fam .lp-row small{display:none}
+ .lp-fam .lp-row img{flex:0 0 44px;width:44px;height:44px}
+ .lp-fam .lp-row strong{font-size:.9rem;line-height:1.25;overflow-wrap:normal;word-break:normal;-webkit-hyphens:auto;hyphens:auto}
+}
+</style>
 <style id="v13-css">html:not(.tp-nav) .screen.active{animation:none}</style><script id="v13-js">document.addEventListener("click",function(){document.documentElement.classList.add("tp-nav")},{once:true,capture:true});</script><style id="v14css">/* ===== v14 (source : _outils/v14.css) ===== */
 :root{--v14-warn:#8A5A00;--v14-warn-s:#FFF4DC;--v14-r:14px}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--v14-warn:#F2C779;--v14-warn-s:#3A2E14}}
@@ -730,7 +744,7 @@ details.v14-feat>summary{cursor:pointer;font-weight:700;min-height:48px;display:
           <p class="lp-value">Préparez votre foyer, apprenez les bons réflexes et avancez à votre rythme.</p>
           <p class="lp-sub">Votre kit d’urgence 72 h, calculé pour votre foyer, d’après le guide officiel « Tous responsables ».</p>
           <p class="lp-cta v14-cta"><a class="lp-btn lp-btn1" href="#app-start" data-v14go="prep">Préparer mon foyer</a><a class="lp-btn lp-btn2" href="reagir-en-cas-de-crise.html" data-v14go="guides">Découvrir les bons réflexes</a></p>
-          <ul class="v14-engage" role="list" aria-label="Nos engagements"><li>Gratuit</li><li>Sans inscription</li><li>Sans publicité</li><li>Fonctionne hors ligne</li><li>Données conservées sur l’appareil</li></ul>
+          <ul class="v14-engage" role="list" aria-label="Nos engagements"><li>Gratuit</li><li>Sans inscription</li><li>Fonctionne hors ligne</li></ul>
           <ul class="lp-alt" role="list"><li>Faire le point en quelques questions : <a href="diagnostic-suis-je-pret.html">Suis-je prêt ?</a></li></ul>
         </div>
       </div>
@@ -776,26 +790,6 @@ details.v14-feat>summary{cursor:pointer;font-weight:700;min-height:48px;display:
         <p class="v15-src">Sources : guide « Tous responsables », SGDSN, 20 novembre 2025 ; stratégie de l’Union pour la préparation, Commission européenne, 26 mars 2025. <a href="sources.html">Notre méthode</a></p>
       </section>
 
-      <div class="lp-sec lp-kit" aria-labelledby="lpS3">
-        <div class="lp-head">
-          <p class="lp-eyebrow">L’application, sur cette page</p>
-          <h2 class="lp-h" id="lpS3">Votre checklist kit 72 h</h2>
-          <p class="lp-intro">Une checklist qui s’adapte à votre foyer et que vous complétez à votre rythme.</p>
-          <p class="lp-kit-cta"><a class="lp-btn lp-btn1" href="#app-start" data-v14go="prep">Ouvrir ma checklist 72 heures</a></p>
-          <p class="lp-more">Besoin de la liste complète ? <a href="kit-de-survie-72h.html">Consulter la liste du kit 72 h</a></p>
-        </div>
-        <details class="v14-feat"><summary>Ce que contient la checklist</summary><ul class="lp-feat" role="list">
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c3 3.9 5.5 7 5.5 10a5.5 5.5 0 0 1-11 0c0-3 2.5-6.1 5.5-10z"/></svg><span><strong>Eau</strong><small>Repère du guide officiel : 6 litres par personne pour 72 heures.</small></span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="7" width="14" height="13" rx="2"/><path d="M8 7V5h8v2M5 12h14"/></svg><span><strong>Alimentation</strong><small>Des aliments qui se mangent sans cuisson, par catégorie.</small></span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="8" width="16" height="11" rx="2"/><path d="M9 8V6a3 3 0 0 1 6 0v2M4 13h16"/></svg><span><strong>Équipement</strong><small>Lampe, radio, piles, batterie : cochez ce que vous avez déjà.</small></span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M12 8v8M8 12h8"/></svg><span><strong>Santé et médicaments</strong><small>Trousse de secours, traitements, ordonnances, hygiène.</small></span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 4h3l1.5 4-2 1.3a10 10 0 0 0 5.7 5.7L16 13l4 1.5v3a2 2 0 0 1-2.2 2A15.5 15.5 0 0 1 4.5 6.2 2 2 0 0 1 6.5 4z"/></svg><span><strong>Contacts importants</strong><small>Vos numéros utiles, enregistrés sur votre appareil.</small></span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/></svg><span><strong>Niveau de préparation</strong><small>Un pourcentage qui tient compte du stock, du foyer et des contacts.</small></span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><span><strong>Parcours en 4 semaines</strong><small>Les fondamentaux, la santé et la sécurité, l’autonomie, la famille.</small></span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M3 19c.5-3 2.6-4.5 5-4.5s4.5 1.5 5 4.5M11 19c.5-3 2.6-4.5 5-4.5s4.5 1.5 5 4.5"/></svg><span><strong>Voisins</strong><small>Un groupe de voisinage sans compte : les informations s’échangent par un code ou un QR code que vous partagez vous-même.</small></span></li>
-        </ul></details>
-      </div>
-
       <div class="lp-sec" aria-labelledby="lpS2">
         <div class="lp-head">
           <h2 class="lp-h" id="lpS2">Préparer selon votre foyer</h2>
@@ -824,7 +818,7 @@ details.v14-feat>summary{cursor:pointer;font-weight:700;min-height:48px;display:
           <li><a class="lp-card" href="tempete-que-faire.html"><picture><source srcset="img/photos/480/tempete-que-faire.webp 480w, img/photos/tempete-que-faire.webp 960w" sizes="(min-width: 1100px) 270px, (min-width: 640px) 33vw, 50vw" type="image/webp"><img src="img/photos/tempete-que-faire.jpg" alt="Arbre déraciné tombé en travers d&#x27;un chemin forestier : que faire pendant une tempête" width="480" height="270" loading="lazy" decoding="async"></picture><span class="lp-card-t"><strong>Tempête</strong><small>Rentrer, s’abriter, s’informer</small></span></a></li>
           <li><a class="lp-card" href="seisme-que-faire.html"><picture><source srcset="img/photos/480/seisme-que-faire.webp 480w, img/photos/seisme-que-faire.webp 960w" sizes="(min-width: 1100px) 270px, (min-width: 640px) 33vw, 50vw" type="image/webp"><img src="img/photos/seisme-que-faire.jpg" alt="Bâtiments effondrés, photo ancienne en noir et blanc : que faire en cas de séisme" width="480" height="270" loading="lazy" decoding="async"></picture><span class="lp-card-t"><strong>Séisme</strong><small>S’abriter, puis sortir prudemment</small></span></a></li>
           <li><a class="lp-card" href="canicule-que-faire.html"><picture><source srcset="img/photos/480/canicule-que-faire.webp 480w, img/photos/canicule-que-faire.webp 960w" sizes="(min-width: 1100px) 270px, (min-width: 640px) 33vw, 50vw" type="image/webp"><img src="img/photos/canicule-que-faire.jpg" alt="Ventilateur de table blanc posé sur un meuble : que faire pendant une canicule" width="480" height="270" loading="lazy" decoding="async"></picture><span class="lp-card-t"><strong>Canicule</strong><small>Se rafraîchir, veiller sur les plus fragiles</small></span></a></li>
-          <li><a class="lp-card" href="coupure-electricite-que-faire.html"><picture><source srcset="img/photos/480/coupure-electricite-que-faire.webp 480w, img/photos/coupure-electricite-que-faire.webp 960w" sizes="(min-width: 1100px) 270px, (min-width: 640px) 33vw, 50vw" type="image/webp"><picture><source srcset="img/photos/coupure-electricite-que-faire.webp" type="image/webp"><img src="img/photos/coupure-electricite-que-faire.jpg" alt="Bougies allumées dans l&#x27;obscurité : que faire en cas de coupure de courant ou de coupure d&#x27;électricité" width="480" height="270" loading="lazy" decoding="async"></picture></picture><span class="lp-card-t"><strong>Coupure d’électricité</strong><small>Tenir 72 heures sans courant</small></span></a></li>
+          <li><a class="lp-card" href="coupure-electricite-que-faire.html"><picture><source srcset="img/photos/480/coupure-electricite-que-faire.webp 480w, img/photos/coupure-electricite-que-faire.webp 960w" sizes="(min-width: 1100px) 270px, (min-width: 640px) 33vw, 50vw" type="image/webp"><img src="img/photos/coupure-electricite-que-faire.jpg" alt="Bougies allumées dans l&#x27;obscurité : que faire en cas de coupure de courant ou de coupure d&#x27;électricité" width="480" height="270" loading="lazy" decoding="async"></picture><span class="lp-card-t"><strong>Coupure d’électricité</strong><small>Tenir 72 heures sans courant</small></span></a></li>
           <li><a class="lp-card" href="confinement-que-faire.html"><picture><source srcset="img/photos/480/confinement-que-faire.webp 480w, img/photos/confinement-que-faire.webp 960w" sizes="(min-width: 1100px) 270px, (min-width: 640px) 33vw, 50vw" type="image/webp"><img src="img/photos/confinement-que-faire.jpg" alt="Gouttes de pluie sur une vitre fermée : rester à l&#x27;abri et se confiner en cas d&#x27;alerte" width="480" height="270" loading="lazy" decoding="async"></picture><span class="lp-card-t"><strong>Confinement</strong><small>Se confiner, couper la ventilation, écouter la radio</small></span></a></li>
           <li><a class="lp-card" href="accident-nucleaire-iode.html"><picture><source srcset="img/photos/480/accident-nucleaire-iode.webp 480w, img/photos/accident-nucleaire-iode.webp 960w" sizes="(min-width: 1100px) 270px, (min-width: 640px) 33vw, 50vw" type="image/webp"><img src="img/photos/accident-nucleaire-iode.jpg" alt="Centrale nucléaire et tours de refroidissement derrière des lignes à haute tension, que faire en cas d&#x27;accident nucléaire" width="480" height="270" loading="lazy" decoding="async"></picture><span class="lp-card-t"><strong>Accident nucléaire</strong><small>Se mettre à l’abri ; iode uniquement sur ordre du préfet</small></span></a></li>
           <li><a class="lp-card" href="cyberattaque-que-faire.html"><picture><source srcset="img/photos/480/cyberattaque-que-faire.webp 480w, img/photos/cyberattaque-que-faire.webp 960w" sizes="(min-width: 1100px) 270px, (min-width: 640px) 33vw, 50vw" type="image/webp"><img src="img/photos/cyberattaque-que-faire.jpg" alt="Écran d&#x27;ordinateur affichant des lignes de code : que faire en cas de cyberattaque" width="480" height="270" loading="lazy" decoding="async"></picture><span class="lp-card-t"><strong>Cyberattaque</strong><small>Les bons réflexes et qui contacter</small></span></a></li>
@@ -841,24 +835,18 @@ details.v14-feat>summary{cursor:pointer;font-weight:700;min-height:48px;display:
         </ul>
       </div>
 
-      <div class="lp-sec lp-privacy" aria-labelledby="lpS4">
-        <div class="lp-head">
-          <h2 class="lp-h" id="lpS4">Hors ligne et confidentiel</h2>
-          <p class="lp-intro">Une crise coupe parfois le réseau. La checklist reste disponible, et vos informations restent chez vous.</p>
-        </div>
-        <ul class="lp-help-list" role="list">
-          <li><div class="lp-plain"><strong>Fonctionne sans réseau</strong><small>Après une première visite, la checklist s’ouvre même sans connexion.</small></div></li>
-          <li><a href="confidentialite.html"><strong>Vos données restent sur votre appareil</strong><small>Pas de compte, pas de cookie, pas de publicité : ce que vous saisissez reste sur votre appareil.</small></a></li>
-          <li><div class="lp-plain"><strong>Sauvegarde</strong><small>Exportez vos données dans un fichier et restaurez-les si besoin.</small></div></li>
-        </ul>
-      </div>
+      
 
       <div class="lp-sec lp-trust" aria-labelledby="lpS6">
         <div class="lp-head">
-          <h2 class="lp-h" id="lpS6">Sources et engagements</h2>
-          <p class="lp-intro">Chaque guide s’appuie sur des sources publiques, à commencer par le guide « Tous responsables ».</p>
+          <h2 class="lp-h" id="lpS6">Hors ligne, confidentiel et sourcé</h2>
+          <p class="lp-intro">La checklist fonctionne sans réseau, vos informations restent sur votre appareil, et chaque guide cite ses sources publiques, à commencer par le guide « Tous responsables ».</p>
         </div>
-        <ul class="lp-trust-list" role="list">
+        <ul class="lp-trust-list lp-trust6" role="list">
+          <li><div class="lp-plain"><strong>Fonctionne sans réseau</strong><small>Après une première visite, la checklist s’ouvre même sans connexion.</small></div></li>
+          <li><a href="confidentialite.html"><strong>Vos données restent sur votre appareil</strong><small>Pas de compte, pas de cookie, pas de publicité : ce que vous saisissez reste sur votre appareil.</small></a></li>
+          <li><div class="lp-plain"><strong>Sauvegarde</strong><small>Exportez vos données dans un fichier et restaurez-les si besoin.</small></div></li>
+        
           <li><a href="sources.html"><strong>Sources officielles citées</strong><small>Les textes et sites publics utilisés, guide par guide.</small></a></li>
           <li><a href="charte-editoriale.html"><strong>Charte éditoriale</strong><small>Comment les guides sont rédigés, datés, vérifiés et corrigés.</small></a></li>
           <li><a href="pourquoi.html"><strong>Indépendance</strong><small>Une initiative citoyenne, sans lien avec l’État ni avec une marque : aucun produit mis en avant.</small></a></li>
@@ -1198,11 +1186,7 @@ details.v14-feat>summary{cursor:pointer;font-weight:700;min-height:48px;display:
   <style>.seo-about a{color:var(--text);text-decoration:underline}.seo-about h3{font-family:inherit;font-weight:700;margin:18px 0 6px}.seo-about .sa-list{display:grid;gap:4px 24px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}.seo-about .sa-cat h3{font-size:15px;margin:10px 0 2px}.seo-about .sa-cat ul{margin:0;padding-left:20px}</style><section class="seo-about" aria-labelledby="seo-about-t" style="max-width:720px;margin:24px auto 8px;padding:0 16px;font-size:15px;line-height:1.6">
 <h2 id="seo-about-t" style="font-size:20px">Checklist du kit d’urgence 72 h : gratuite, adaptée à votre foyer, utilisable hors ligne</h2>
 <p>Le guide public « Tous responsables » (SGDSN, novembre 2025) invite chaque foyer à pouvoir tenir 72 heures en autonomie en cas de crise : coupure d’électricité, inondation, tempête… Tous prêts transforme cette recommandation en une checklist simple à cocher.</p>
-<h3 style="font-size:17px">Comment fonctionne la checklist</h3>
-<ol><li>Indiquez la composition de votre foyer : les quantités d’eau et de nourriture sont calculées pour vous (repère du guide : 6 litres d’eau par personne pour 72 heures).</li><li>Cochez ce que vous avez déjà ; votre niveau de préparation se met à jour.</li><li>Suivez votre stock et revenez vérifier votre kit deux fois par an.</li></ol>
-<p>Tout reste sur votre appareil : pas de compte, pas de publicité, aucune donnée envoyée. Après une première visite, l’appli fonctionne même sans connexion.</p>
-<h3 style="font-size:17px">Ce que contient le kit d’urgence 72 h</h3>
-<div class="sa-list"><div class="sa-cat"><h3>Boire et manger</h3><ul><li>Eau potable en bouteilles : 6 litres par personne pour 72 heures</li><li>Nourriture non périssable sans cuisson (conserves, petits pots pour bébé, nourriture pour animaux)</li><li>Couteau multifonction et ouvre-boîte</li><li>En dernier recours : pastilles de désinfection de l&#x27;eau</li><li>Petits plaisirs pour le moral et varier les repas : épices et condiments, bonbons, chocolat</li></ul></div><div class="sa-cat"><h3>Avoir chaud et s&#x27;éclairer</h3><ul><li>Vêtements chauds et couverture de survie</li><li>Lampe de poche et piles de rechange</li><li>Briquet ou allumettes ; bougies jamais sans surveillance</li></ul></div><div class="sa-cat"><h3>Se soigner</h3><ul><li>Trousse de premiers secours (pansements, compresses, désinfectant)</li><li>Médicaments personnels et ordonnances</li><li>Paire de lunettes de secours</li><li>Masques chirurgicaux (plusieurs), paracétamol, antiseptique (povidone iodée ou chlorhexidine) et gel désinfectant pour les mains</li></ul></div><div class="sa-cat"><h3>S&#x27;informer et rester joignable</h3><ul><li>Radio à piles et piles de rechange</li><li>Chargeur de téléphone</li><li>Les numéros d&#x27;urgence : 15, 17, 18, 112 et 114 par SMS</li></ul></div><div class="sa-cat"><h3>Papiers, argent et clés</h3><ul><li>Argent liquide</li><li>Photocopies des papiers importants dans une pochette étanche</li><li>Double des clés de la maison et de la voiture</li><li>De quoi occuper les enfants (jeux, livres)</li></ul></div><div class="sa-cat"><h3>Entretien</h3><ul><li>Ranger le kit dans un endroit facile d&#x27;accès, à l&#x27;abri de l&#x27;eau</li><li>Vérifier deux fois par an (péremption, piles)</li><li>Compléter après chaque utilisation</li></ul></div></div>
+<p><strong>Entretien du kit</strong> : rangez-le dans un endroit facile d’accès, à l’abri de l’eau, vérifiez-le deux fois par an (dates de péremption, piles) et complétez-le après chaque utilisation. Le détail, besoin par besoin, est dans <a href="kit-de-survie-72h.html">la liste complète du kit de survie 72h</a>.</p>
 <p>Vous préférez le papier ? <a href="checklist-kit-urgence-72h.html">Imprimez la checklist du kit d’urgence</a>. Pour aller plus loin : <a href="kit-de-survie-72h.html">la liste complète expliquée</a>, <a href="combien-eau-stocker-par-personne.html">combien d’eau stocker par personne</a>, <a href="aliments-sans-cuisson-kit-urgence.html">les aliments sans cuisson</a>, <a href="kit-urgence-72h-famille-appartement-voiture.html">adapter le kit à votre famille</a>, <a href="coupure-electricite-que-faire.html">que faire en cas de coupure d’électricité</a>, <a href="inondation-que-faire.html">en cas d’inondation</a>, <a href="questions-reponses-kit-urgence.html">les questions pratiques</a> et <a href="tous-les-guides.html">tous les guides</a>.</p>
 <p>Source : Guide « Tous responsables », Gouvernement / SGDSN, 20 novembre 2025. Tous prêts est une initiative citoyenne indépendante, pas un service de l’État : suivez toujours les consignes des autorités. Urgence : 112.</p>
 </section><p class="note home-foot-note">Appli citoyenne indépendante, qui s'appuie sur le guide public « Tous responsables » (source citée). Ce n'est pas une application de l'État et elle n'est pas validée par lui. Information générale : ne remplace ni les consignes des autorités ni un avis médical. Urgence : 112.</p>

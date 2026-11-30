@@ -96,7 +96,9 @@ def home():
                  '<p class="v15-kicker">Être prêt change tout.</p>\n          <h1 id="lpT">Kit d’urgence 72 h : préparez votre famille sereinement</h1>', 'h1')
     s = s.replace("p.innerHTML = '<h1>Bilan d\\'exercice — Tous prêts</h1>'", "p.innerHTML = '<h2>Bilan d\\'exercice — Tous prêts</h2>'")
     s = re.sub(r'<section class="v15-bref".*?</section>\n\s*', '', s, flags=re.S)
-    s = must(s, '<div class="lp-sec lp-kit" aria-labelledby="lpS3">', BREF + '\n      <div class="lp-sec lp-kit" aria-labelledby="lpS3">', 'bref')
+    # v21 : le bloc sombre lp-kit peut avoir été retiré (landing_v21.py) ; on ancre alors « en bref » avant la section foyer
+    _anc = '<div class="lp-sec lp-kit" aria-labelledby="lpS3">' if '<div class="lp-sec lp-kit" aria-labelledby="lpS3">' in s else '<div class="lp-sec" aria-labelledby="lpS2">'
+    s = must(s, _anc, BREF + '\n      ' + _anc, 'bref')
     s = s.replace('<source srcset="img/photos/vague-de-froid-que-faire.webp" type="image/webp"><img class="lp-hero-bg"',
                   '<source srcset="img/photos/640/vague-de-froid-que-faire.webp 640w, img/photos/vague-de-froid-que-faire.webp 960w" sizes="100vw" type="image/webp"><img class="lp-hero-bg"')
     s = re.sub(r'<style id="v15css">.*?</style>\n?', '', s, flags=re.S)
