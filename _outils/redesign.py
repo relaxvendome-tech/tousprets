@@ -45,6 +45,10 @@ CAT = {
  "radio-a-piles-kit-urgence": ("materiel", "radio", "#5B3A2E", "#875845", "Radio à piles"),
  "recharger-telephone-coupure-courant": ("materiel", "battery-charging", "#2E5B3A", "#468657", "Recharger son téléphone"),
  "frigo-congelateur-coupure-electricite": ("materiel", "refrigerator", "#2E4F6B", "#4A7396", "Frigo et congélateur"),
+ "feu-casserole-debut-incendie": ("materiel", "fire-extinguisher", "#8A2E2E", "#B84A3F", "Feu de casserole"),
+ "toilettes-seches-hygiene-sans-eau": ("materiel", "toilet", "#2E5B5B", "#468686", "Toilettes sans eau"),
+ "couper-gaz-eau-electricite": ("risques", "plug-zap", "#5B3A2E", "#875845", "Couper gaz, eau, électricité"),
+ "argent-liquide-kit-urgence": ("bases", "banknote", "#2E5B3A", "#468657", "Argent liquide"),
  # À propos
  "pourquoi": ("apropos", "info", "#0F2440", "#2A4A78", "Pourquoi cette appli"),
  "sources": ("apropos", "scale", "#0F2440", "#2A4A78", "Sources et méthode"),
@@ -102,14 +106,14 @@ PILLARS = {"kit": "kit-de-survie-72h", "reagir": "reagir-en-cas-de-crise", "foye
            "equiper": "s-equiper-kit-urgence", "anticiper": "anticiper-s-entraider", "outremer": "preparation-outre-mer",
            "comprendre": "comprendre-s-informer"}
 UNIV = {
- "kit": ["kit-de-survie-72h","kit-urgence-72h-gouvernement","checklist-kit-urgence-72h","que-mettre-dans-un-kit-d-urgence","combien-eau-stocker-par-personne","aliments-sans-cuisson-kit-urgence","sac-de-secours","kit-de-survie-72h-pas-cher","kit-7-jours-strategie-europeenne-72h","kit-de-survie-gouvernement-pdf"],
+ "kit": ["kit-de-survie-72h","kit-urgence-72h-gouvernement","checklist-kit-urgence-72h","que-mettre-dans-un-kit-d-urgence","combien-eau-stocker-par-personne","aliments-sans-cuisson-kit-urgence","sac-de-secours","kit-de-survie-72h-pas-cher","kit-7-jours-strategie-europeenne-72h","kit-de-survie-gouvernement-pdf","argent-liquide-kit-urgence"],
  "reagir": [  # v6 : situations les plus urgentes d'abord (alerte, mise à l'abri, danger immédiat), puis les autres
   "signal-alerte-sirene","fr-alert-que-faire","confinement-que-faire","attaque-terroriste-que-faire","accident-nucleaire-iode",
   "feu-de-foret-que-faire","inondation-que-faire","seisme-que-faire","cyclone-que-faire","tempete-que-faire",
   "canicule-que-faire","vague-de-froid-que-faire","coupure-electricite-que-faire","cyberattaque-que-faire","panne-numerique-cyberattaque-72h",
-  "tensions-internationales-se-preparer","preparation-catastrophe-naturelle"],
+  "tensions-internationales-se-preparer","preparation-catastrophe-naturelle","couper-gaz-eau-electricite"],
  "foyer": ["kit-urgence-72h-famille-appartement-voiture","kit-urgence-bebe","kit-urgence-enfants-ecole","kit-urgence-personne-agee","kit-urgence-handicap","kit-urgence-animaux","kit-urgence-voiture","plan-familial-mise-en-surete"],
- "equiper": ["radio-a-piles-kit-urgence","lampe-frontale-lanterne-kit-urgence","piles-kit-urgence","batterie-externe-station-electrique","recharger-telephone-coupure-courant","couverture-de-survie","detecteur-de-fumee","trousse-de-secours-kit-urgence","purifier-eau-pastilles-filtre","groupe-electrogene-securite","frigo-congelateur-coupure-electricite"],
+ "equiper": ["radio-a-piles-kit-urgence","lampe-frontale-lanterne-kit-urgence","piles-kit-urgence","batterie-externe-station-electrique","recharger-telephone-coupure-courant","couverture-de-survie","detecteur-de-fumee","trousse-de-secours-kit-urgence","purifier-eau-pastilles-filtre","groupe-electrogene-securite","frigo-congelateur-coupure-electricite","feu-casserole-debut-incendie","toilettes-seches-hygiene-sans-eau"],
  "anticiper": ["diagnostic-suis-je-pret","entraide-voisins-crise","plan-familial-mise-en-surete","arnaque-kit-urgence-gratuit"],
  "outremer": ["kit-urgence-guadeloupe","kit-urgence-martinique","kit-urgence-guyane","kit-urgence-la-reunion","kit-urgence-mayotte","kit-urgence-saint-martin-saint-barthelemy"],
  "comprendre": ["guide-tous-responsables-resume","questions-reponses-kit-urgence","glossaire-preparation-crise","sources","charte-editoriale","aide-application","pourquoi","licence-visuels"],

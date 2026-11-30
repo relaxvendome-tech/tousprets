@@ -596,5 +596,33 @@
   "tous les guides",
   "kit d'urgence guide",
   "conseils survie"
+ ],
+ "argent-liquide-kit-urgence": [
+  "argent liquide en cas de crise",
+  "combien d'argent liquide garder chez soi",
+  "argent liquide kit d'urgence",
+  "espèces coupure de courant",
+  "retirer de l'argent avant une crise"
+ ],
+ "couper-gaz-eau-electricite": [
+  "couper le gaz en urgence",
+  "odeur de gaz que faire",
+  "robinet d'arrêt d'eau",
+  "couper l'électricité inondation",
+  "urgence gaz grdf"
+ ],
+ "feu-casserole-debut-incendie": [
+  "feu de casserole que faire",
+  "feu d'huile que faire",
+  "début d'incendie que faire",
+  "couverture anti-feu",
+  "extincteur maison"
+ ],
+ "toilettes-seches-hygiene-sans-eau": [
+  "toilettes sèches d'urgence",
+  "toilettes sans eau",
+  "coupure d'eau toilettes",
+  "se laver sans eau",
+  "hygiène kit de survie"
  ]
 }
