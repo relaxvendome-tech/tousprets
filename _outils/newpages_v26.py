@@ -68,15 +68,22 @@ P = dict(
 <li>Voiture électrique : gardez une charge suffisante tant que le courant est là, car les bornes s'arrêtent avec le réseau.</li>
 <li>Prenez des nouvelles de vos voisins âgés ou isolés.</li>
 </ul>"""),
-  ("soignants", "Vous êtes soignant ou personnel de santé ?", """
-<p>Médecin, infirmier, aide-soignant, ambulancier, pharmacien, personnel technique d'un hôpital ou d'un Ehpad : votre établissement peut avoir besoin de vous si les réseaux tombent.</p>
+  ("soignants", "Vous êtes personnel médical ?", """
+<p>Médecin, infirmier, aide-soignant, ambulancier, pharmacien, personnel d'un hôpital ou d'un Ehpad : votre établissement peut avoir besoin de vous si les réseaux tombent.</p>
 <ul class="check">
 <li><strong>Chaque établissement de santé a un « plan blanc »</strong>, déclenché par son directeur en situation de crise. Il prévoit notamment le rappel des personnels.</li>
-<li><strong>Contactez votre lieu de travail</strong> (cadre, standard, cellule de crise) pour savoir si vous êtes attendu, et suivez la procédure de votre établissement.</li>
-<li><strong>Si le téléphone ne passe plus, rendez-vous sur votre lieu de travail si c'est possible</strong> sans vous mettre en danger : routes sûres, feux de circulation parfois éteints, trajet connu sans GPS.</li>
-<li><strong>Prévenez vos proches</strong> de l'endroit où vous allez et organisez à l'avance la garde de vos enfants ou de la personne dont vous vous occupez.</li>
+<li><strong>Connaissez à l'avance la procédure de rappel</strong> de votre service : qui vous appelle, par quel moyen, où vous présenter.</li>
 <li><strong>Préparez un petit sac de service</strong> : badge et carte professionnelle, tenue de rechange, chargeur et batterie externe, eau, encas, vos propres médicaments.</li>
 <li><strong>Professionnels libéraux</strong> : en cas d'afflux de patients, l'État peut mobiliser les professionnels de santé dans le cadre du « plan blanc élargi » du département. Restez à l'écoute de l'ARS et de la préfecture.</li>
+</ul>"""),
+  ("travail", "Je contacte mon lieu de travail ou je m'y rends si possible", """
+<p>Pour tous, et surtout si vous travaillez dans un service essentiel (santé, secours, énergie, eau, transports, alimentation) :</p>
+<ul class="check">
+<li><strong>Contactez votre lieu de travail</strong> (responsable, standard, cellule de crise) pour savoir si vous êtes attendu, et suivez ses consignes.</li>
+<li><strong>Si le téléphone et internet ne passent plus, rendez-vous sur votre lieu de travail si c'est possible</strong> sans vous mettre en danger : feux de circulation parfois éteints, trajet à connaître sans GPS.</li>
+<li><strong>Les consignes des autorités passent avant</strong> : si l'on vous demande de rester chez vous ou de vous mettre à l'abri, restez-y.</li>
+<li><strong>Prévenez vos proches</strong> de l'endroit où vous allez et organisez à l'avance la garde de vos enfants ou de la personne dont vous vous occupez.</li>
+<li><strong>Convenez dès maintenant avec votre employeur</strong> d'un moyen de contact et d'un point de rendez-vous en cas de panne des réseaux.</li>
 </ul>"""),
   ("apres", "Après : quand tout redevient normal", """
 <ul class="check">
