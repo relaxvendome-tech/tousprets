@@ -880,7 +880,7 @@ details.v14-feat>summary{cursor:pointer;font-weight:700;min-height:48px;display:
 
   </section>
   <!-- MA PRÉPARATION (v14) -->
-  <section class="screen" id="screen-prep">
+  <template data-v19="ecrans"><section class="screen" id="screen-prep">
       <div class="section-title"><h2 id="app-start">Ma préparation</h2></div>
       <p class="v14-hint">Où vous en êtes et la prochaine action utile. Tout reste sur votre appareil.</p>
     <div class="welcome-card" id="welcomeCard" hidden>
@@ -1193,7 +1193,7 @@ details.v14-feat>summary{cursor:pointer;font-weight:700;min-height:48px;display:
     <div id="nbContent"></div>
     <div id="vxEntraide"></div>
     <p class="note">Aucun compte, aucune donnée envoyée à un serveur : les infos s'échangent uniquement via un code ou un QR que vous partagez vous-même (affichette, message, papier). Rien ne quitte les téléphones sans que vous le décidiez.</p>
-  </section>
+  </section></template>
 
   <style>.seo-about a{color:var(--text);text-decoration:underline}.seo-about h3{font-family:inherit;font-weight:700;margin:18px 0 6px}.seo-about .sa-list{display:grid;gap:4px 24px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}.seo-about .sa-cat h3{font-size:15px;margin:10px 0 2px}.seo-about .sa-cat ul{margin:0;padding-left:20px}</style><section class="seo-about" aria-labelledby="seo-about-t" style="max-width:720px;margin:24px auto 8px;padding:0 16px;font-size:15px;line-height:1.6">
 <h2 id="seo-about-t" style="font-size:20px">Checklist du kit d’urgence 72 h : gratuite, adaptée à votre foyer, utilisable hors ligne</h2>
@@ -1214,7 +1214,7 @@ details.v14-feat>summary{cursor:pointer;font-weight:700;min-height:48px;display:
 </main>
 
 <!-- RÉGLAGES OVERLAY -->
-<div class="overlay" id="settingsOverlay" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+<template data-v19="settingsOverlay"><div class="overlay" id="settingsOverlay" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
   <div class="overlay-top" style="background:var(--teal);">
     <h2 id="settingsTitle"><span aria-hidden="true">⚙️</span> Réglages</h2>
     <button class="overlay-close" id="closeSettings">Fermer</button>
@@ -1260,10 +1260,10 @@ details.v14-feat>summary{cursor:pointer;font-weight:700;min-height:48px;display:
     <div class="section-title"><h2 style="font-size:15px;">À propos</h2></div>
     <p class="note" id="versionInfo" style="margin-top:0;"></p>
   </div>
-</div>
+</div></template>
 
 <!-- MODE URGENCE OVERLAY -->
-<div class="overlay" id="emergencyOverlay" role="dialog" aria-modal="true" aria-labelledby="emergencyTitle">
+<template data-v19="emergencyOverlay"><div class="overlay" id="emergencyOverlay" role="dialog" aria-modal="true" aria-labelledby="emergencyTitle">
   <div class="overlay-top">
     <h2 id="emergencyTitle"><span aria-hidden="true">🆘</span> Mode urgence</h2>
     <button class="overlay-close" id="closeEmergency">Fermer</button>
@@ -1282,12 +1282,12 @@ details.v14-feat>summary{cursor:pointer;font-weight:700;min-height:48px;display:
     <div class="section-title"><h2 style="font-size:15px;">Contacts</h2></div>
     <div class="card" id="emContactsBlock"></div>
   </div>
-</div>
+</div></template>
 
 
 <script src="qrcode.min.js" defer></script>
 
-<script>
+<script type="text/x-tp-app">
 /* ================= SCENARIOS ================= */
 /* Modèle aligné sur le guide officiel « Tous responsables » (SGDSN / Gouvernement) et info.gouv.fr/risques */
 const SCENARIOS = {
@@ -2804,7 +2804,7 @@ if('serviceWorker' in navigator){
     <button type="button" class="vx-btn" id="vxAtelierClose" style="background:#555">Fermer</button>
   </div>
 </div>
-<script>
+<script type="text/x-tp-app">
 (function(){
   var TPL=[
     {t:'👵 Prendre des nouvelles d\'un voisin âgé ou isolé',m:'Bonjour, c\'est votre voisin(e) d\'à côté. Je voulais simplement prendre de vos nouvelles. Tout va bien chez vous ? Avez-vous besoin de quelque chose ? N\'hésitez pas à frapper à ma porte.'},
@@ -2868,7 +2868,7 @@ if('serviceWorker' in navigator){
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
 </script>
-<script>
+<script type="text/x-tp-app">
 /* === Accessibilité RGAA (agent6) === */
 (function(){
   var KEY='tp_a11y_textsize', SIZES=[['normal','Normal'],['large','Grand'],['xlarge','Très grand']];
@@ -2913,7 +2913,7 @@ footer.legal a{color:var(--teal);text-decoration:underline;}
 html,body{overflow-wrap:break-word;}
 </style>
 <div id="a11yLive" aria-live="polite" role="status" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;"></div>
-<script>
+<script type="text/x-tp-app">
 /* === Accessibilité passe 2 : dialogues modaux, clavier, annonces === */
 (function(){
   var live=document.getElementById('a11yLive');
@@ -2983,8 +2983,8 @@ html,body{overflow-wrap:break-word;}
   var hb=document.getElementById('homeBackup'); if(hb) hb.addEventListener('click', function(){ document.getElementById('exportData').click(); });
 })();
 </script>
-<script>document.addEventListener("click",function(e){var c=e.target.closest&&e.target.closest("#scenarioChips .chip");if(c&&window.innerWidth<900){setTimeout(function(){var t=document.getElementById("scenarioIntro");if(t)t.scrollIntoView({behavior:"smooth",block:"start"});},60);}});</script>
-<script id="v9-js">/* v9 : progression lisible et confirmation d'enregistrement. Lecture seule. */
+<script type="text/x-tp-app">document.addEventListener("click",function(e){var c=e.target.closest&&e.target.closest("#scenarioChips .chip");if(c&&window.innerWidth<900){setTimeout(function(){var t=document.getElementById("scenarioIntro");if(t)t.scrollIntoView({behavior:"smooth",block:"start"});},60);}});</script>
+<script type="text/x-tp-app" id="v9-js">/* v9 : progression lisible et confirmation d'enregistrement. Lecture seule. */
 (function(){
  function $(i){return document.getElementById(i)}
  function font(){try{var f=new FontFace('Inter',"url(fonts/inter-latin-wght-normal.woff2) format('woff2')",{weight:'100 900',display:'swap'});f.load().then(function(x){document.fonts.add(x)},function(){})}catch(e){}}
@@ -3008,7 +3008,7 @@ html,body{overflow-wrap:break-word;}
  if(sc){new MutationObserver(prog).observe(sc,{childList:true});sc.addEventListener('change',prog);prog()}
 })();
 </script>
-<script id="v14js">/* ===== v14 : refonte ergonomique (source : _outils/v14.js, injecté par _outils/v14.py) =====
+<script type="text/x-tp-app" id="v14js">/* ===== v14 : refonte ergonomique (source : _outils/v14.js, injecté par _outils/v14.py) =====
    - navigation 4 entrées (Accueil, Ma préparation, Bons réflexes, Guides) + historique (bouton retour Android)
    - écran « Ma préparation » : tableau de bord, prochaine action, indispensables, vérification du kit
    - checklist kit 72 h : 3 états (À prévoir / En partie / Disponible), 8 indispensables d'abord,
@@ -3287,5 +3287,38 @@ function fromHash(){var hs=location.hash.replace('#screen-','#');
 fromHash();window.addEventListener('hashchange',fromHash);
 })();
 /* /v14 */</script>
+<script id="v19-boot">/* v19 : l'application se charge à la demande (_outils/app_v19.py) */
+(function(){
+  var done=false;
+  function fresh(o,skipType){var n=document.createElement('script');for(var i=0;i<o.attributes.length;i++){var a=o.attributes[i];if(!(skipType&&a.name==='type'))n.setAttribute(a.name,a.value);}n.text=o.text;return n;}
+  function boot(){
+    if(done)return;done=true;
+    var late=document.readyState!=='loading', q=[];
+    var dA=document.addEventListener, wA=window.addEventListener;
+    if(late){
+      document.addEventListener=function(t,f,o){if(t==='DOMContentLoaded'){q.push(f);return;}return dA.call(document,t,f,o);};
+      window.addEventListener=function(t,f,o){if(t==='DOMContentLoaded'||(t==='load'&&document.readyState==='complete')){q.push(f);return;}return wA.call(window,t,f,o);};
+    }
+    try{
+      var ts=document.querySelectorAll('template[data-v19]');
+      for(var i=0;i<ts.length;i++){var fr=ts[i].content, ss=fr.querySelectorAll('script');for(var j=0;j<ss.length;j++)ss[j].parentNode.replaceChild(fresh(ss[j],false),ss[j]);ts[i].parentNode.replaceChild(fr,ts[i]);}
+      var xs=document.querySelectorAll('script[type="text/x-tp-app"]');
+      for(var k=0;k<xs.length;k++)xs[k].parentNode.replaceChild(fresh(xs[k],true),xs[k]);
+    }finally{
+      if(late){document.addEventListener=dA;window.addEventListener=wA;}
+    }
+    for(var m=0;m<q.length;m++){try{q[m].call(window,new Event('DOMContentLoaded'));}catch(e){console.error(e);}}
+    document.documentElement.classList.add('tp-app-on');
+  }
+  window.tpBoot=boot;
+  var go=document.documentElement.classList.contains('in-app')||/^#(screen-|app-start)/.test(location.hash);
+  try{if(!go&&localStorage.length>0)go=true;}catch(e){}
+  if(go){boot();return;}
+  function inter(){try{var f=new FontFace('Inter',"url(fonts/inter-latin-wght-normal.woff2) format('woff2')",{weight:'100 900',display:'swap'});f.load().then(function(x){document.fonts.add(x)},function(){})}catch(e){}}
+  if(document.readyState==='complete')inter();else window.addEventListener('load',inter);
+  ['pointerdown','touchstart','keydown'].forEach(function(t){document.addEventListener(t,boot,{capture:true,passive:true});});
+  window.addEventListener('hashchange',function(){if(/^#(screen-|app-start)/.test(location.hash))boot();});
+})();
+</script>
 </body>
 </html>
