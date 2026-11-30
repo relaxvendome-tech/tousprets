@@ -689,22 +689,22 @@
    "_commit_texte": "5d6783d"
   },
   "frigo-congelateur-coupure-electricite.html": {
-   "title": "Congélateur sans électricité : combien de temps ? (frigo 4 h)",
+   "title": "Combien de temps tient un frigo sans électricité ? (4 h)",
    "description": "Frigo fermé : environ 4 h. Congélateur plein : environ 48 h, à moitié plein : 24 h. Les bons gestes pendant la coupure et quoi jeter ensuite.",
    "source_title": "actuel conservé",
    "source_description": "actuel conservé",
    "intention": "informationnelle",
-   "requete": "combien de temps tient un congélateur sans électricité",
+   "requete": "combien de temps tient un frigo sans électricité",
    "secondaires": [
+    "combien de temps tient un congélateur sans électricité",
     "combien de temps garde le froid frigo coupure",
-    "aliments à garder ou jeter après coupure courant",
-    "frigo fermé combien de temps coupure électricité"
+    "aliments à garder ou jeter après coupure courant"
    ],
    "cannibalisation": [
     "coupure-electricite-que-faire.html"
    ],
    "date_publiee": "2026-11-23",
-   "date_modifiee": "2026-11-23",
+   "date_modifiee": "2026-11-30",
    "complementaires": [
     "coupure-electricite-que-faire",
     "aliments-sans-cuisson-kit-urgence",

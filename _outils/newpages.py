@@ -16,11 +16,11 @@ def page(**kw):
 page(
  slug="frigo-congelateur-coupure-electricite",
  emoji="🧊",
- title="Congélateur sans électricité : combien de temps ? (frigo 4 h)",
+ title="Combien de temps tient un frigo sans électricité ? (4 h)",
  desc="Frigo fermé : environ 4 h. Congélateur plein : environ 48 h, à moitié plein : 24 h. Les bons gestes pendant la coupure et quoi jeter ensuite.",
- h1="Combien de temps tient un congélateur sans électricité ?",
- lead="Un congélateur plein tient environ 48 heures sans électricité, 24 heures s'il est à moitié rempli, à condition de ne pas l'ouvrir. Un réfrigérateur fermé garde le froid environ 4 heures. Au-delà, il faut trier. Voici les repères des autorités sanitaires et les gestes qui font gagner des heures.",
- source="FDA, Département de la santé du Connecticut, guide « Tous responsables »",
+ h1="Combien de temps tient un frigo ou un congélateur sans électricité ?",
+ lead="Sans électricité, un réfrigérateur fermé garde le froid environ 4 heures. Un congélateur plein tient environ 48 heures, et 24 heures s'il est à moitié rempli, porte fermée. Au-delà, il faut trier, et un aliment décongelé ne se recongèle jamais. Voici les repères, les gestes qui font gagner des heures et ce qu'il faut jeter.",
+ source="ministère de l'Agriculture, services de l'État, guide « Tous responsables »",
  nav_label="Frigo et congélateur", nav_emoji="🧊",
  sections=[
   ("reperes","Combien de temps tiennent le frigo et le congélateur ?", """
@@ -29,6 +29,7 @@ page(
 <tr><td>Congélateur à moitié plein</td><td>24 heures</td></tr>
 <tr><td>Congélateur plein</td><td>48 heures</td></tr></tbody></table>
 <p>Ces durées supposent que les portes restent fermées. Chaque ouverture fait entrer de l'air chaud et raccourcit le délai. Un congélateur plein tient plus longtemps parce que les aliments congelés se refroidissent mutuellement.</p>
+<p>Ces durées sont des ordres de grandeur : la notice de votre congélateur indique son autonomie en cas de panne. En temps normal, le réfrigérateur doit rester à <strong>+4 °C au maximum</strong> et le congélateur à <strong>-18 °C</strong> (<a href="https://www.marne.gouv.fr/index.php/Actions-de-l-Etat/Protection-du-consommateur-et-securite-alimentaire/Securite-alimentaire/Chaine-du-froid" rel="noopener">services de l'État</a>, <a href="https://agriculture.gouv.fr/les-bonnes-pratiques-de-la-congelation" rel="noopener">ministère de l'Agriculture</a>). Un appareil bien réglé avant la coupure tient plus longtemps.</p>
 <p>Ces délais montrent aussi pourquoi le guide « Tous responsables » demande un kit de <strong>nourriture qui ne nécessite ni froid ni cuisson</strong> : sur 72 heures sans électricité, le frigo et le congélateur ne suffisent pas. Voir la <a href="aliments-sans-cuisson-kit-urgence.html">liste des aliments sans cuisson</a>.</p>"""),
   ("pendant","Que faire pendant la coupure ?", """
 <div class="cards"><div class="card"><h3><span class="ic" aria-hidden="true">🚪</span>Garder le froid</h3><ul><li>N'ouvrez ni le frigo ni le congélateur, sauf nécessité</li><li>Si la coupure dépasse 4 heures, transférez les aliments du frigo dans une glacière avec des pains de glace</li><li>Regroupez les produits congelés pour qu'ils se protègent entre eux</li></ul></div>
@@ -46,6 +47,9 @@ page(
   ("Combien de temps un congélateur tient-il sans électricité ?", "Environ 48 heures s'il est plein et environ 24 heures s'il est à moitié rempli, à condition de ne pas l'ouvrir."),
   ("Combien de temps un réfrigérateur tient-il sans électricité ?", "Environ 4 heures porte fermée. Au-delà, mettez les aliments sensibles dans une glacière."),
   ("Peut-on recongeler un aliment après une coupure ?", "Non : un aliment décongelé ne se recongèle pas. S'il est encore très froid, cuisinez-le et mangez-le rapidement ; s'il s'est réchauffé, jetez-le."),
+  ('Quelle température doivent garder le frigo et le congélateur ?', "+4 °C au maximum pour le réfrigérateur et -18 °C pour le congélateur, selon les services de l'État. Un thermomètre permet de vérifier après une coupure."),
+  ('Une coupure de 2 heures abîme-t-elle les aliments du frigo ?', "Non, si la porte reste fermée : le réfrigérateur garde le froid environ 4 heures. En cas de délestage, le Gouvernement prévoit des coupures ciblées d'environ 2 heures."),
+  ('Comment savoir si un aliment est encore bon après une coupure ?', 'Mesurez la température : au-dessus de 4 °C pendant plus de 2 heures, jetez viande, poisson, plats cuisinés et produits laitiers frais. Ne goûtez jamais pour vérifier : dans le doute, jetez.'),
  ],
  related=["coupure-electricite-que-faire","aliments-sans-cuisson-kit-urgence","combien-eau-stocker-par-personne"],
 )
