@@ -66,7 +66,8 @@
   "toilettes-seches-hygiene-sans-eau": "Toilettes sèches d'urgence et hygiène sans eau",
   "bloque-ascenseur-que-faire": "Bloqué dans un ascenseur : que faire ?",
   "coupure-eau-que-faire": "Coupure d'eau : que faire ?",
-  "tempete-solaire-que-faire": "Tempête solaire : que faire ?"
+  "tempete-solaire-que-faire": "Tempête solaire : que faire ?",
+  "black-out-que-faire": "Black-out : que faire ?"
  },
  "pages": {
   "accessibilite.html": {
@@ -453,9 +454,10 @@
     "reagir-en-cas-de-crise.html"
    ],
    "date_publiee": "2026-11-19",
-   "date_modifiee": "2026-11-30",
+   "date_modifiee": "2026-12-01",
    "alt_hero": "Bougies allumées dans l'obscurité",
    "complementaires": [
+    "black-out-que-faire",
     "tempete-solaire-que-faire",
     "frigo-congelateur-coupure-electricite",
     "recharger-telephone-coupure-courant",
@@ -716,6 +718,7 @@
    "date_publiee": "2026-11-23",
    "date_modifiee": "2026-11-30",
    "complementaires": [
+    "black-out-que-faire",
     "coupure-electricite-que-faire",
     "aliments-sans-cuisson-kit-urgence",
     "groupe-electrogene-securite",
@@ -770,6 +773,7 @@
    "date_publiee": "2026-11-23",
    "date_modifiee": "2026-11-23",
    "complementaires": [
+    "black-out-que-faire",
     "coupure-electricite-que-faire",
     "batterie-externe-station-electrique",
     "frigo-congelateur-coupure-electricite",
@@ -942,8 +946,9 @@
     "checklist-kit-urgence-72h.html"
    ],
    "date_publiee": "2026-11-19",
-   "date_modifiee": "2026-11-23",
+   "date_modifiee": "2026-12-01",
    "complementaires": [
+    "black-out-que-faire",
     "combien-eau-stocker-par-personne",
     "aliments-sans-cuisson-kit-urgence",
     "radio-a-piles-kit-urgence",
@@ -1776,6 +1781,7 @@
    "date_modifiee": "2026-11-23",
    "alt_hero": "Smartphones branchés à une batterie externe sur une table en bois",
    "complementaires": [
+    "black-out-que-faire",
     "tempete-solaire-que-faire",
     "batterie-externe-station-electrique",
     "coupure-electricite-que-faire",
@@ -2274,12 +2280,40 @@
    "date_publiee": "2026-11-30",
    "date_modifiee": "2026-11-30",
    "complementaires": [
+    "black-out-que-faire",
     "coupure-electricite-que-faire",
     "panne-numerique-cyberattaque-72h",
     "radio-a-piles-kit-urgence",
     "argent-liquide-kit-urgence"
    ],
    "date_verifiee": "2026-11-30"
+  },
+  "black-out-que-faire.html": {
+   "title": "Black-out : que faire ? Les réflexes et le kit 72 h",
+   "description": "Black-out ou coupure de courant généralisée : les réflexes heure par heure, ce qui s'arrête (téléphone, paiement, chauffage) et le kit 72 h pour votre foyer.",
+   "source_title": "Claude",
+   "source_description": "Claude",
+   "intention": "pratique",
+   "requete": "black-out que faire",
+   "secondaires": [
+    "black-out France",
+    "coupure de courant généralisée",
+    "black-out kit de survie",
+    "black-out Espagne",
+    "délestage électrique"
+   ],
+   "cannibalisation": [
+    "coupure-electricite-que-faire"
+   ],
+   "date_publiee": "2026-12-01",
+   "date_modifiee": "2026-12-01",
+   "complementaires": [
+    "coupure-electricite-que-faire",
+    "kit-de-survie-72h",
+    "frigo-congelateur-coupure-electricite",
+    "recharger-telephone-coupure-courant"
+   ],
+   "date_verifiee": "2026-12-01"
   }
  },
  "familles": {
@@ -2297,6 +2331,7 @@
    "argent-liquide-kit-urgence"
   ],
   "reagir": [
+   "black-out-que-faire",
    "signal-alerte-sirene",
    "fr-alert-que-faire",
    "confinement-que-faire",
