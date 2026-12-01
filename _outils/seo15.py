@@ -85,6 +85,11 @@ def must(s, old, new, label):
 
 def home():
     s = rd('index.html')
+    if '<div id="v30-home">' in s:  # v30 : accueil opérationnel géré par accueil_v30.py ; titres et metas seulement
+        s = re.sub(r'<title>[^<]*</title>', '<title>%s</title>' % HOME_T, s, count=1)
+        s = re.sub(r'(<meta name="description" content=")[^"]*"', r'\g<1>%s"' % HOME_D, s, count=1)
+        wr('index.html', s)
+        return
     s = re.sub(r'<title>[^<]*</title>', '<title>%s</title>' % HOME_T, s, count=1)
     s = re.sub(r'(<meta name="description" content=")[^"]*"', r'\g<1>%s"' % HOME_D, s, count=1)
     for k in ('property="og:title"', 'name="twitter:title"'):
@@ -112,6 +117,8 @@ def home_schema():
     """FAQPage + HowTo du bloc « en bref » : questions et étapes strictement identiques au texte visible."""
     import json, html as H
     s = rd('index.html')
+    if '<div id="v30-home">' in s:
+        return
     m = re.search(r'<section class="v15-bref".*?</section>', s, re.S)
     if not m: sys.exit('seo15 : bloc en bref absent')
     b = m.group(0)

@@ -167,10 +167,14 @@ def main():
     s = s.replace('<!--/az-->', '')
     sec = section() + '<!--/az-->'
     i = s.find('<section class="v15-bref"')
-    if i < 0:
+    j = s.find('<div id="v30-home">')
+    if i >= 0:
+        e = s.find('</section>', i) + len('</section>')
+        s = s[:e] + '\n' + sec + s[e:]
+    elif j >= 0:  # v30 : accueil opérationnel ; accueil_v30.py retire la section A-Z et garde les scripts
+        s = s[:j] + sec + '\n' + s[j:]
+    else:
         sys.exit('landing_v24 : bloc en bref introuvable')
-    e = s.find('</section>', i) + len('</section>')
-    s = s[:e] + '\n' + sec + s[e:]
     # 2. calculateur cliquable (CTA compris)
     s = link_calc(s)
     s = s.replace('<a class="lp-btn lp-btn1" href="#app-start" data-v14go="prep">Créer ma checklist complète</a>',
