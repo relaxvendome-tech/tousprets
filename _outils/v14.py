@@ -126,7 +126,10 @@ def guides():
     for slug, d in data.items():
         p = slug + '.html'
         s = rd(p)
-        if '<!-- ess:v14 -->' in s: continue
+        if '<!-- ess:v14 -->' in s:
+            s2 = re.sub(r'<!-- ess:v4 --><section class="essentiel"[^>]*>.*?</section>', '', s, count=1, flags=re.S)
+            if s2 != s: wr(p, s2); n += 1
+            continue
         m = re.search(r'<!-- ess:v4 --><section class="essentiel" aria-labelledby="ess-t">.*?</section>', s, re.S)
         if not m: print('  (pas de bloc essentiel)', slug); continue
         lead = re.search(r'<p class="lead">(.*?)</p>', s, re.S)
