@@ -128,8 +128,8 @@ def home_schema():
     wr('index.html', s)
 
 def titles():
-    T = {'frigo-congelateur-coupure-electricite.html': 'Combien de temps tient un frigo sans électricité ? (4 h)',
-         'sac-de-secours.html': 'Sac de secours (sac d’évacuation) : que mettre dedans ?'}
+    T = {'frigo-congelateur-coupure-electricite.html': 'Combien de temps tient un frigo sans électricité ? 4 h',
+         'sac-de-secours.html': 'Sac d\'évacuation : contenu et liste à préparer (72 h)'}
     for p, t in T.items():
         s = rd(p)
         s = re.sub(r'<title>[^<]*</title>', '<title>%s</title>' % t, s, count=1)
