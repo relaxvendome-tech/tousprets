@@ -240,14 +240,6 @@
   "s": "Snack salé à grignoter ; bien refermer l'emballage."
  },
  {
-  "n": "Bœuf en conserve",
-  "l": "B",
-  "c": "proteines",
-  "k": "sans",
-  "d": "2 à 5 ans",
-  "s": "Déjà cuit ; se déguste froid, en sandwich ou en salade."
- },
- {
   "n": "Cacahuètes",
   "l": "C",
   "c": "petitdej",
@@ -278,22 +270,6 @@
   "k": "rechaud",
   "d": "1 à 2 ans",
   "s": "Se prépare à l'eau chaude ; bien refermer le pot après ouverture."
- },
- {
-  "n": "Câpres",
-  "l": "C",
-  "c": "epicerie",
-  "k": "sans",
-  "d": "1 à 2 ans",
-  "s": "Relèvent salades et sauces ; à garder dans leur saumure."
- },
- {
-  "n": "Céréales du petit-déjeuner",
-  "l": "C",
-  "c": "petitdej",
-  "k": "sans",
-  "d": "6 à 12 mois",
-  "s": "Se servent avec du lait ; refermer le paquet après chaque usage."
  },
  {
   "n": "Cerises au sirop",
@@ -376,6 +352,14 @@
   "s": "Se tartine sur du pain ou se mange au yaourt."
  },
  {
+  "n": "Conserves d'épinards",
+  "l": "C",
+  "c": "legumes",
+  "k": "sans",
+  "d": "2 à 3 ans",
+  "s": "Déjà cuits ; à égoutter, froids en salade ou réchauffés."
+ },
+ {
   "n": "Conserves de carottes",
   "l": "C",
   "c": "legumes",
@@ -432,7 +416,7 @@
   "s": "Déjà cuits, prêts à servir en salade ; rincer avant usage."
  },
  {
-  "n": "Conserves de haricots verts",
+  "n": "Conserves de flageolets",
   "l": "C",
   "c": "legumes",
   "k": "sans",
@@ -440,12 +424,12 @@
   "s": "Déjà cuits ; se mangent froids ou réchauffés."
  },
  {
-  "n": "Conserves de maïs",
+  "n": "Conserves de haricots verts",
   "l": "C",
   "c": "legumes",
   "k": "sans",
   "d": "2 à 3 ans",
-  "s": "Déjà cuit ; se mange froid en salade ou réchauffé."
+  "s": "Déjà cuits ; se mangent froids ou réchauffés."
  },
  {
   "n": "Conserves de maquereaux",
@@ -456,12 +440,12 @@
   "s": "Prêts à manger ; bien égoutter avant de servir."
  },
  {
-  "n": "Conserves de pâté",
+  "n": "Conserves de maïs",
   "l": "C",
-  "c": "proteines",
+  "c": "legumes",
   "k": "sans",
   "d": "2 à 3 ans",
-  "s": "Se tartine ; une fois ouvert, à garder au frais."
+  "s": "Déjà cuit ; se mange froid en salade ou réchauffé."
  },
  {
   "n": "Conserves de petits pois",
@@ -470,6 +454,14 @@
   "k": "sans",
   "d": "2 à 3 ans",
   "s": "Déjà cuits ; se mangent froids ou réchauffés."
+ },
+ {
+  "n": "Conserves de pâté",
+  "l": "C",
+  "c": "proteines",
+  "k": "sans",
+  "d": "2 à 3 ans",
+  "s": "Se tartine ; une fois ouvert, à garder au frais."
  },
  {
   "n": "Conserves de ratatouille",
@@ -568,6 +560,22 @@
   "s": "Se mange froide ; à garder au frais une fois ouverte."
  },
  {
+  "n": "Câpres",
+  "l": "C",
+  "c": "epicerie",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Relèvent salades et sauces ; à garder dans leur saumure."
+ },
+ {
+  "n": "Céréales du petit-déjeuner",
+  "l": "C",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Se servent avec du lait ; refermer le paquet après chaque usage."
+ },
+ {
   "n": "Dattes",
   "l": "D",
   "c": "petitdej",
@@ -648,14 +656,6 @@
   "s": "Se tartinent facilement et se conservent à l'abri de l'humidité."
  },
  {
-  "n": "Gâteaux secs individuels",
-  "l": "G",
-  "c": "petitdej",
-  "k": "sans",
-  "d": "3 à 6 mois",
-  "s": "Pratiques pour un goûter, à garder au sec et à l'abri."
- },
- {
   "n": "Gaufrettes",
   "l": "G",
   "c": "petitdej",
@@ -670,6 +670,14 @@
   "k": "sans",
   "d": "6 à 12 mois",
   "s": "Bien refermer le paquet après ouverture pour garder le croquant."
+ },
+ {
+  "n": "Gâteaux secs individuels",
+  "l": "G",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "3 à 6 mois",
+  "s": "Pratiques pour un goûter, à garder au sec et à l'abri."
  },
  {
   "n": "Harengs en conserve",
@@ -736,6 +744,14 @@
   "s": "Après ouverture, le conserver au réfrigérateur."
  },
  {
+  "n": "Lait UHT",
+  "l": "L",
+  "c": "boissons",
+  "k": "sans",
+  "d": "3 à 6 mois",
+  "s": "Se conserve à température ambiante jusqu'à l'ouverture."
+ },
+ {
   "n": "Lait concentré sucré",
   "l": "L",
   "c": "epicerie",
@@ -768,12 +784,12 @@
   "s": "Suivre la préparation indiquée sur l'emballage."
  },
  {
-  "n": "Lait UHT",
+  "n": "Lentilles en conserve",
   "l": "L",
-  "c": "boissons",
+  "c": "proteines",
   "k": "sans",
-  "d": "3 à 6 mois",
-  "s": "Se conserve à température ambiante jusqu'à l'ouverture."
+  "d": "2 à 3 ans",
+  "s": "Prêtes à l'emploi ; les rincer réduit le sel."
  },
  {
   "n": "Légumes en conserve variés",
@@ -782,14 +798,6 @@
   "k": "sans",
   "d": "2 à 3 ans",
   "s": "Maïs, carottes, petits pois : à égoutter avant consommation."
- },
- {
-  "n": "Lentilles en conserve",
-  "l": "L",
-  "c": "proteines",
-  "k": "sans",
-  "d": "2 à 3 ans",
-  "s": "Prêtes à l'emploi ; les rincer réduit le sel."
  },
  {
   "n": "Macédoine de légumes en conserve",
@@ -968,46 +976,6 @@
   "s": "Galettes croustillantes, à tartiner ou à garnir ; refermer après ouverture."
  },
  {
-  "n": "Pâte à tartiner",
-  "l": "P",
-  "c": "petitdej",
-  "k": "sans",
-  "d": "6 à 12 mois",
-  "s": "À tartiner sur du pain ou des biscottes ; refermer après usage."
- },
- {
-  "n": "Pâte d'amande",
-  "l": "P",
-  "c": "petitdej",
-  "k": "sans",
-  "d": "6 à 12 mois",
-  "s": "Se déguste nature ou en pâtisserie ; à garder au sec."
- },
- {
-  "n": "Pâte de sésame",
-  "l": "P",
-  "c": "epicerie",
-  "k": "sans",
-  "d": "1 à 2 ans",
-  "s": "Se délaye à l'eau ou au citron pour préparer une sauce."
- },
- {
-  "n": "Pâtes",
-  "l": "P",
-  "c": "feculents",
-  "k": "rechaud",
-  "d": "1 à 2 ans",
-  "s": "Cuisson à l'eau bouillante salée, environ dix minutes selon la forme."
- },
- {
-  "n": "Pêches au sirop",
-  "l": "P",
-  "c": "legumes",
-  "k": "sans",
-  "d": "2 à 3 ans",
-  "s": "Fruits au sirop, à consommer égouttés ; bocal au frais après ouverture."
- },
- {
   "n": "Petits pots pour bébé",
   "l": "P",
   "c": "bebe",
@@ -1086,6 +1054,46 @@
   "k": "rechaud",
   "d": "1 à 2 ans",
   "s": "Se prépare à l'eau chaude en quelques minutes ; suivre la notice."
+ },
+ {
+  "n": "Pâte d'amande",
+  "l": "P",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "Se déguste nature ou en pâtisserie ; à garder au sec."
+ },
+ {
+  "n": "Pâte de sésame",
+  "l": "P",
+  "c": "epicerie",
+  "k": "sans",
+  "d": "1 à 2 ans",
+  "s": "Se délaye à l'eau ou au citron pour préparer une sauce."
+ },
+ {
+  "n": "Pâte à tartiner",
+  "l": "P",
+  "c": "petitdej",
+  "k": "sans",
+  "d": "6 à 12 mois",
+  "s": "À tartiner sur du pain ou des biscottes ; refermer après usage."
+ },
+ {
+  "n": "Pâtes",
+  "l": "P",
+  "c": "feculents",
+  "k": "rechaud",
+  "d": "1 à 2 ans",
+  "s": "Cuisson à l'eau bouillante salée, environ dix minutes selon la forme."
+ },
+ {
+  "n": "Pêches au sirop",
+  "l": "P",
+  "c": "legumes",
+  "k": "sans",
+  "d": "2 à 3 ans",
+  "s": "Fruits au sirop, à consommer égouttés ; bocal au frais après ouverture."
  },
  {
   "n": "Quinoa",
