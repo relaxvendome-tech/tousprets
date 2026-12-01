@@ -75,6 +75,10 @@ def main():
         # dédoublonnage du bloc « À ne surtout pas faire » (essentiels.py le dupliquait à chaque passage)
         blocks = re.findall(r'<!-- int:v4 --><aside class="box box--interdit">.*?</aside>\n?', s, re.S)
         s = re.sub(r'<!-- int:v4 -->\n?(?!<aside)', '', s)
+        toc = '<li><a href="#ess-t">L\'essentiel</a></li>'
+        if s.count(toc) > 1:
+            k = s.find(toc) + len(toc)
+            s = s[:k] + s[k:].replace(toc, '')
         for b in blocks[1:]:
             k = s.rfind(b)
             s = s[:k] + s[k + len(b):]

@@ -31,7 +31,7 @@ def traite(path, d):
     if M_INT not in s:  # v28 : ne jamais dupliquer le bloc « À ne surtout pas faire »
         s = s[:j] + inte + s[j:]
     t = s.find('class="toc"')
-    if t >= 0:
+    if t >= 0 and 'href="#ess-t"' not in s:  # v28 : une seule entrée de sommaire
         o = s.find("<ol>", t) + 4
         s = s[:o] + '<li><a href="#ess-t">L\'essentiel</a></li>' + s[o:]
     open(path, "w", encoding="utf-8").write(s)
