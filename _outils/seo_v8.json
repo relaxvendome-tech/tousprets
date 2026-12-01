@@ -453,7 +453,7 @@
     "reagir-en-cas-de-crise.html"
    ],
    "date_publiee": "2026-11-19",
-   "date_modifiee": "2026-11-23",
+   "date_modifiee": "2026-11-30",
    "alt_hero": "Bougies allumées dans l'obscurité",
    "complementaires": [
     "tempete-solaire-que-faire",
@@ -1019,7 +1019,7 @@
   },
   "kit-urgence-72h-gouvernement.html": {
    "title": "Kit d'urgence 72h du gouvernement : gratuit ou pas ?",
-   "description": "L'État ne distribue aucun kit 72h gratuit : seul le guide « Tous responsables » (SGDSN) l'est. Pourquoi 72 heures, quoi stocker et comment éviter les arnaques.",
+   "description": "L'État ne distribue aucun kit 72h gratuit : seul le guide « Tous responsables » (SGDSN) l'est. Pourquoi 72 heures, quoi stocker, quelles arnaques.",
    "source_title": "Gemini",
    "source_description": "actuel conservé",
    "intention": "informationnelle",
@@ -2079,7 +2079,7 @@
     "cyberattaque-que-faire.html"
    ],
    "date_publiee": "2026-11-23",
-   "date_modifiee": "2026-11-23",
+   "date_modifiee": "2026-11-30",
    "alt_hero": "Écran d'ordinateur affichant des lignes de code",
    "complementaires": [
     "tempete-solaire-que-faire",
@@ -2164,7 +2164,7 @@
   },
   "feu-casserole-debut-incendie.html": {
    "title": "Feu de casserole ou début d'incendie : les bons gestes",
-   "description": "Feu d'huile : jamais d'eau, coupez la chaleur et couvrez. Feu naissant, extincteur, couverture anti-feu, quand sortir et appeler le 18 : les gestes à connaître.",
+   "description": "Feu d'huile : jamais d'eau, coupez la chaleur et couvrez. Feu naissant, extincteur, couverture anti-feu, quand sortir et appeler le 18.",
    "source_title": "Claude (comparaison guides étrangers Gemini + DeepSeek)",
    "source_description": "Claude",
    "intention": "pratique",

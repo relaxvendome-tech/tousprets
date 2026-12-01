@@ -1,0 +1,92 @@
+# Tous prêts
+
+> Site citoyen français, gratuit et indépendant (non officiel), pour préparer son foyer aux situations d'urgence : checklist du kit 72 h avec quantités calculées pour le foyer, guides pratiques et réflexes en cas de crise. Contenus fondés sur des sources publiques françaises, en premier lieu le guide « Tous responsables » (SGDSN). Fonctionne hors ligne, sans compte.
+
+- [Accueil et checklist 72 h](https://tousprets.fr/): calculateur du foyer, liste de courses pour 3 jours à cocher, répertoire des aliments de A à Z.
+- [Tous les guides](https://tousprets.fr/tous-les-guides.html)
+- [Sources](https://tousprets.fr/sources.html)
+
+## Le kit 72 h
+- [La liste complète du kit de survie 72 h](https://tousprets.fr/kit-de-survie-72h.html): Kit de survie 72h : la liste complète, besoin par besoin. Eau (6 L par personne), nourriture sans cuisson, radio, lampe, trousse et papiers importants.
+- [Ce que recommande le guide de l'État pour le kit 72 h](https://tousprets.fr/kit-urgence-72h-gouvernement.html): L'État ne distribue aucun kit 72h gratuit : seul le guide « Tous responsables » (SGDSN) l'est. Pourquoi 72 heures, quoi stocker, quelles arnaques.
+- [La checklist du kit d'urgence à imprimer](https://tousprets.fr/checklist-kit-urgence-72h.html): Checklist gratuite du kit d'urgence 72h à imprimer, tirée du guide public « Tous responsables ». Ou cochez-la en ligne, quantités adaptées à votre foyer.
+- [Que mettre dans un kit d'urgence](https://tousprets.fr/que-mettre-dans-un-kit-d-urgence.html): Que mettre dans un kit d'urgence pour tenir 72 heures : eau, nourriture, lumière, radio, soins, papiers. Liste tirée du guide public + checklist gratuite.
+- [Combien d'eau stocker par personne](https://tousprets.fr/combien-eau-stocker-par-personne.html): Le guide officiel demande 6 litres d'eau par personne pour 72 heures, soit 2 litres par jour. Tableau par taille de foyer, stockage et renouvellement.
+- [Les aliments sans cuisson à stocker](https://tousprets.fr/aliments-sans-cuisson-kit-urgence.html): Que manger pendant 3 jours sans électricité ni gaz ? Liste d'aliments sans cuisson ni frigo pour le kit 72h, conseils de stockage et pièges à éviter.
+- [Le sac de secours pour évacuer vite](https://tousprets.fr/sac-de-secours.html): Sac de secours ou sac d'évacuation : la liste légère à emporter si l'on doit partir vite, ce qui reste à la maison, et les bons gestes au moment de partir.
+- [Composer un kit 72 h à petit budget](https://tousprets.fr/kit-de-survie-72h-pas-cher.html): Comment constituer un vrai kit d’urgence 72h à moindre coût avec ce que vous avez déjà. Liste officielle + ce qu’il faut vraiment acheter. Sans gaspillage.
+- [Tenir 7 jours sans surstocker](https://tousprets.fr/kit-7-jours-strategie-europeenne-72h.html): La stratégie UE de mars 2025 recommande 72 h d'autonomie. Comment viser 7 jours sans stockage excessif : rotation, partage, entraide.
+- [Le guide officiel en PDF et la liste à imprimer](https://tousprets.fr/kit-de-survie-gouvernement-pdf.html): Guide officiel « Tous responsables » (SGDSN) en PDF gratuit sur .gouv.fr : liens directs, contenu du kit 72h et checklist gratuite à imprimer.
+- [Argent liquide dans le kit d'urgence : combien garder et où le ranger](https://tousprets.fr/argent-liquide-kit-urgence.html): Distributeurs et paiement par carte en panne : le guide « Tous responsables » conseille d'avoir du liquide. Combien garder, en quelles coupures, où le ranger.
+
+## Réagir en cas de crise
+- [Reconnaître la sirène d'alerte](https://tousprets.fr/signal-alerte-sirene.html): Reconnaître le signal national d'alerte : son modulé, durée, essai mensuel le 1er mercredi à midi, signal de fin d'alerte et complémentarité avec FR-Alert.
+- [Que faire quand FR-Alert sonne](https://tousprets.fr/fr-alert-que-faire.html): Message FR-Alert reçu ? Ce que signifie l'alerte, pourquoi elle sonne même en silencieux, les bons réflexes et pourquoi ne pas la désactiver.
+- [Se mettre à l'abri lors d'un confinement](https://tousprets.fr/confinement-que-faire.html): Alerte, sirène ou accident industriel : comment se confiner chez soi ? Les réflexes officiels, quoi préparer et combien de temps tenir. Guide simple.
+- [Les réflexes en cas d'attaque terroriste](https://tousprets.fr/attaque-terroriste-que-faire.html): Attaque terroriste : la consigne officielle s'échapper, se cacher, alerter. Les bons gestes expliqués simplement pour se protéger et protéger les autres.
+- [Accident nucléaire : iode et mise à l'abri](https://tousprets.fr/accident-nucleaire-iode.html): Comprimés d'iode stable : prise uniquement sur ordre du préfet, rayon de distribution autour des centrales nucléaires et consignes de mise à l'abri.
+- [Les réflexes face à un feu de forêt](https://tousprets.fr/feu-de-foret-que-faire.html): Obligation légale de débroussaillement, réflexes si un feu de forêt approche et mise à l'abri dans un bâtiment en dur selon les consignes officielles.
+- [Que faire en cas d'inondation](https://tousprets.fr/inondation-que-faire.html): Que faire en cas d’inondation : se mettre en sécurité, ne jamais prendre la voiture, protéger les papiers. Consignes officielles + kit d’urgence 72h.
+- [Que faire pendant et après un séisme](https://tousprets.fr/seisme-que-faire.html): Les bons réflexes pendant et après un séisme, les zones sismiques en France et la préparation spécifique aux Antilles selon Géorisques et le guide officiel.
+- [Cyclone : les alertes et les bons réflexes](https://tousprets.fr/cyclone-que-faire.html): Les niveaux d'alerte cyclonique de Météo-France en outre-mer, préparer sa maison avant l'arrivée du cyclone et les bons réflexes après son passage.
+- [Que faire en cas de tempête](https://tousprets.fr/tempete-que-faire.html): Consignes pratiques face à une tempête ou à des vents violents : vigilance, mise à l'abri, vérifications après le passage et kit d'urgence 72h.
+- [Se protéger pendant une canicule](https://tousprets.fr/canicule-que-faire.html): Réflexes anti-canicule : hydratation, logement frais, personnes vulnérables. Différence pic de chaleur / canicule + préparation du kit d’urgence.
+- [Se protéger d'une vague de froid](https://tousprets.fr/vague-de-froid-que-faire.html): Bons réflexes face au grand froid : maintenir la chaleur en sécurité, s'habiller et se déplacer prudemment, veiller aux plus fragiles et préparer 72h.
+- [Que faire en cas de coupure d'électricité](https://tousprets.fr/coupure-electricite-que-faire.html): Que faire dès les premières minutes d’une coupure de courant. Conservation des aliments, chauffage, sécurité. + checklist du kit d’urgence 72h.
+- [Que faire en cas de cyberattaque](https://tousprets.fr/cyberattaque-que-faire.html): Piratage, rançongiciel, panne d'internet : les bons réflexes en cas de cyberattaque, qui contacter (17Cyber, Cybermalveillance) et comment s'y préparer.
+- [Panne numérique : tenir 72 h sans réseau ni carte](https://tousprets.fr/panne-numerique-cyberattaque-72h.html): Paiement par carte bloqué, réseau coupé, rumeurs : les 4 réflexes simples pour tenir 72 h pendant une panne numérique ou une cyberattaque, sans paniquer.
+- [Se préparer calmement aux tensions internationales](https://tousprets.fr/tensions-internationales-se-preparer.html): Tensions internationales : comment se préparer calmement, comme le recommande le guide « Tous responsables » ? Kit 72 h, informations fiables, entraide.
+- [Se préparer à une catastrophe naturelle](https://tousprets.fr/preparation-catastrophe-naturelle.html): Inondation, tempête, séisme, feu de forêt, canicule : connaître les risques près de chez vous, préparer son kit 72 h et savoir réagir à l'alerte.
+- [Couper le gaz, l'eau et l'électricité : où, quand et comment](https://tousprets.fr/couper-gaz-eau-electricite.html): Où trouver le disjoncteur, le robinet de gaz et la vanne d'eau, quand les couper (inondation, fuite, séisme) et qui appeler : GRDF 0 800 47 33 33, Enedis.
+- [Bloqué dans un ascenseur : que faire ?](https://tousprets.fr/bloque-ascenseur-que-faire.html): Panne ou coupure de courant : appuyez sur l'alarme (cloche jaune), ne forcez jamais les portes, patientez. Si personne ne répond ou en cas de malaise : le 112.
+- [Coupure d'eau : que faire ?](https://tousprets.fr/coupure-eau-que-faire.html): Plus d'eau au robinet ou eau déclarée non potable : qui prévenir, comment économiser, où trouver de l'eau, et en bord de mer, l'entraide des bateaux.
+- [Tempête solaire : que faire ?](https://tousprets.fr/tempete-solaire-que-faire.html): Tempête solaire : panne d'électricité, GPS et radio perturbés, aucun danger pour la santé au sol. Ce qui peut arriver en France et comment préparer son foyer.
+
+## Selon votre foyer
+- [Adapter le kit à la famille, à l'appartement, à la voiture](https://tousprets.fr/kit-urgence-72h-famille-appartement-voiture.html): Que mettre dans son kit 72h selon votre situation : enfants, bébé, appartement, voiture, animaux. Liste officielle + ajouts concrets. Checklist gratuite.
+- [Le kit d'urgence pour un bébé](https://tousprets.fr/kit-urgence-bebe.html): Couches, lait infantile, eau pour les biberons, petits pots, carnet de santé : ce qu'il faut ajouter au kit d'urgence 72h quand on a un bébé.
+- [Les enfants et l'école en cas de crise](https://tousprets.fr/kit-urgence-enfants-ecole.html): Comprendre le PPMS à l'école, ne pas aller chercher ses enfants en crise, parler aux enfants et adapter le kit d'urgence 72 h aux besoins du foyer.
+- [Préparer une personne âgée](https://tousprets.fr/kit-urgence-personne-agee.html): Préparer l'autonomie 72 h d'une personne âgée : traitements, ordonnances, registre communal du CCAS, canicule, grand froid et téléassistance.
+- [Se préparer en situation de handicap](https://tousprets.fr/kit-urgence-handicap.html): Préparer une crise de 72 h en situation de handicap : numéro d'urgence 114 (SMS, visio, appli), matériel médical électrique et coordination avec les aidants.
+- [Le kit d'urgence pour chien et chat](https://tousprets.fr/kit-urgence-animaux.html): Nourriture, eau, médicaments, carnet de santé, identification, caisse de transport : le kit d'urgence de votre chien ou chat et le plan d'évacuation.
+- [Le kit d'urgence de la voiture](https://tousprets.fr/kit-urgence-voiture.html): Gilet et triangle, équipements hivernaux loi Montagne, affaires utiles dans le coffre et bons réflexes si vous êtes immobilisé par la neige.
+- [Le plan familial de mise en sûreté](https://tousprets.fr/plan-familial-mise-en-surete.html): Organiser son plan familial de mise en sûreté : qui fait quoi, point de rendez-vous, contacts utiles et articulation avec le kit d'urgence 72 h.
+
+## Bien s’équiper
+- [Choisir une radio à piles](https://tousprets.fr/radio-a-piles-kit-urgence.html): Pourquoi le guide officiel recommande une radio à piles dans le kit 72h. Critères de choix, stations à écouter et alternatives (manivelle, solaire).
+- [S'éclairer sans bougie : lampe frontale ou lanterne](https://tousprets.fr/lampe-frontale-lanterne-kit-urgence.html): Pourquoi préférer une lampe frontale ou une lanterne aux bougies dans un kit d'urgence ? Risques incendie, autonomie, piles : les critères objectifs.
+- [Choisir et stocker ses piles](https://tousprets.fr/piles-kit-urgence.html): Alcalines ou lithium ? Combien en stocker ? Comment les conserver et les faire tourner dans un kit d'urgence 72 h. Conseils factuels et sans marques.
+- [Batterie externe ou station électrique : mAh et Wh](https://tousprets.fr/batterie-externe-station-electrique.html): Comprendre les mAh et les Wh d'une batterie externe, choisir la capacité utile et éviter les risques de surchauffe ou de gonflement.
+- [Recharger son téléphone sans courant](https://tousprets.fr/recharger-telephone-coupure-courant.html): Batterie externe, voiture, manivelle, solaire : comment garder un téléphone chargé pendant une coupure longue, et comment économiser la batterie.
+- [Ce que fait vraiment une couverture de survie](https://tousprets.fr/couverture-de-survie.html): À quoi sert vraiment une couverture de survie ? Prévention de l'hypothermie, protection contre le vent, mythes à déconstruire.
+- [Installer et tester un détecteur de fumée](https://tousprets.fr/detecteur-de-fumee.html): Détecteur de fumée (DAAF) obligatoire depuis 2015 : où l'installer, comment le tester. Et pourquoi ajouter un détecteur de monoxyde de carbone.
+- [Le contenu de la trousse de secours](https://tousprets.fr/trousse-de-secours-kit-urgence.html): Contenu de base d'une trousse de secours pour le kit 72 h, et pourquoi se former aux gestes qui sauvent (GQS, PSC1) avant d'en avoir besoin.
+- [Purifier l'eau : ébullition, pastilles, filtres](https://tousprets.fr/purifier-eau-pastilles-filtre.html): Ébullition, pastilles de chlore ou filtre : ce qui marche contre les bactéries, les virus et les parasites. Durées et limites.
+- [Utiliser un groupe électrogène sans danger](https://tousprets.fr/groupe-electrogene-securite.html): Prévenir l'intoxication au monoxyde de carbone avec un groupe électrogène : usage extérieur uniquement, signes d'alerte et réflexes sûrs.
+- [Combien de temps tient le congélateur sans courant](https://tousprets.fr/frigo-congelateur-coupure-electricite.html): Frigo fermé : environ 4 h. Congélateur plein : environ 48 h, à moitié plein : 24 h. Les bons gestes pendant la coupure et quoi jeter ensuite.
+- [Feu de casserole, début d'incendie : que faire ?](https://tousprets.fr/feu-casserole-debut-incendie.html): Feu d'huile : jamais d'eau, coupez la chaleur et couvrez. Feu naissant, extincteur, couverture anti-feu, quand sortir et appeler le 18.
+- [Toilettes sèches d'urgence et hygiène sans eau](https://tousprets.fr/toilettes-seches-hygiene-sans-eau.html): Coupure d'eau, inondation ou séisme : fabriquer des toilettes sèches avec un seau et des sacs, rester propre sans eau et éviter les maladies.
+
+## Anticiper
+- [Le test « Suis-je prêt ? »](https://tousprets.fr/diagnostic-suis-je-pret.html): 10 questions pour savoir si votre foyer est prêt à tenir 72 heures : eau, nourriture, santé, papiers, alerte. Votre niveau et 3 actions prioritaires, gratuit.
+- [S'organiser entre voisins](https://tousprets.fr/entraide-voisins-crise.html): Comment créer un réseau d’entraide de voisinage avant une crise. Ce que recommande le guide « Tous responsables » + outils concrets pour s’organiser.
+- [Le plan familial de mise en sûreté](https://tousprets.fr/plan-familial-mise-en-surete.html): Organiser son plan familial de mise en sûreté : qui fait quoi, point de rendez-vous, contacts utiles et articulation avec le kit d'urgence 72 h.
+- [Repérer l'arnaque au faux kit gratuit](https://tousprets.fr/arnaque-kit-urgence-gratuit.html): Faux « kit gratuit du gouvernement » par SMS ou site trompeur : comment vérifier et où signaler (33700, internet-signalement.gouv.fr). L'État ne vend aucun kit.
+
+## Outre-mer
+- [Le kit d'urgence en Guadeloupe](https://tousprets.fr/kit-urgence-guadeloupe.html): Kit 72 h adapté à la Guadeloupe : cyclones de juin à novembre, séismes, La Soufrière, inondations. Risques, contenu du kit et sites d'alerte officiels.
+- [Le kit d'urgence en Martinique](https://tousprets.fr/kit-urgence-martinique.html): Kit 72 h en Martinique : saison cyclonique de juin à novembre, séismes, Montagne Pelée, inondations. Contenu du kit et canaux d'alerte officiels.
+- [Le kit d'urgence en Guyane](https://tousprets.fr/kit-urgence-guyane.html): Préparer le kit 72h en Guyane face aux fortes pluies, inondations et coupures d'eau ou d'électricité, avec les alertes officielles.
+- [Le kit d'urgence à La Réunion](https://tousprets.fr/kit-urgence-la-reunion.html): Kit 72 h à La Réunion : saison cyclonique de novembre à avril, Piton de la Fournaise, séismes, inondations. Contenu du kit et alertes officielles.
+- [Le kit d'urgence à Mayotte](https://tousprets.fr/kit-urgence-mayotte.html): Kit 72 h à Mayotte : cyclones violents comme Chido en 2024, séismes, pénurie d'eau chronique. Risques, contenu du kit et canaux d'alerte officiels.
+- [Le kit d'urgence à Saint-Martin et Saint-Barthélemy](https://tousprets.fr/kit-urgence-saint-martin-saint-barthelemy.html): Kit d'urgence 72 h pour Saint-Martin et Saint-Barthélemy : cyclones violents (Irma 2017), séismes, tsunamis, eau. Risques, contenu du kit et canaux officiels.
+
+## Comprendre
+- [Le résumé du guide « Tous responsables »](https://tousprets.fr/guide-tous-responsables-resume.html): Résumé du guide « Tous responsables » publié par le Gouvernement : se préparer, connaître les risques, réagir à l’alerte, s’entraider. L’essentiel en 5 minutes.
+- [Les questions pratiques sur le kit d'urgence](https://tousprets.fr/questions-reponses-kit-urgence.html): Plus de réseau, toilettes sèches avec un seau, chauffe-eau comme réserve d'eau, talkies, rangement : réponses claires et visuels à partager.
+- [Le glossaire de la préparation aux crises](https://tousprets.fr/glossaire-preparation-crise.html): 30 termes de la préparation aux crises expliqués simplement : 112, FR-Alert, DICRIM, PPMS, délestage, iode stable, monoxyde de carbone, vigilance météo…
+- [sources](https://tousprets.fr/sources.html): Toutes les sources officielles utilisées par Tous prêts (SGDSN, info.gouv.fr, Géorisques…). Méthode de mise à jour et engagement d’indépendance.
+- [charte-editoriale](https://tousprets.fr/charte-editoriale.html): Comment Tous prêts rédige et vérifie ses guides : sources officielles, dates de mise à jour, consignes officielles distinguées de nos conseils, corrections.
+- [aide-application](https://tousprets.fr/aide-application.html): Installer Tous prêts sur Android ou iPhone, l'utiliser sans réseau, le mettre à jour et protéger vos données : toutes les réponses sur l'application.
+- [pourquoi](https://tousprets.fr/pourquoi.html): Tous prêts transforme le guide officiel « Tous responsables » en checklist interactive. Gratuit, sans pub, sans collecte de données, entièrement hors ligne.
+- [licence-visuels](https://tousprets.fr/licence-visuels.html): Textes, infographies, logo et application Tous prêts sont protégés par le droit d'auteur : ce qui est permis et comment demander une autorisation.

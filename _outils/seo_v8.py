@@ -261,7 +261,9 @@ def build_sitemap(order):
         for q in re.findall(r'<img [^>]*src="(img/qr/[a-z0-9-]+\.png)"', s):  # infographies originales
             if q not in ims and os.path.exists(os.path.join(SITE, q)): ims.append(q)
         img = "".join(f"<image:image><image:loc>{BASE}{q}</image:loc></image:image>" for q in ims)
-        rows.append(f"  <url><loc>{url_of(f)}</loc><lastmod>{git_date(f)}</lastmod>{img}</url>")
+        dm = sorted(re.findall(r'"dateModified":\s*"(\d{4}-\d{2}-\d{2})', s))
+        lm = dm[-1] if dm else git_date(f)  # date de la dernière modification du contenu, pas du dernier passage du pipeline
+        rows.append(f"  <url><loc>{url_of(f)}</loc><lastmod>{lm}</lastmod>{img}</url>")
     x = ('<?xml version="1.0" encoding="UTF-8"?>\n'
          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
          + "\n".join(rows) + "\n</urlset>\n")

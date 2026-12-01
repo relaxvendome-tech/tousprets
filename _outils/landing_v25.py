@@ -187,6 +187,12 @@ APP_JS = r"""<script id="v25-app">/* v25 : l'appli reprend les coches de la chec
 </script>"""
 
 
+PRE = ('<script id="v25-pre">/* préférences d\'affichage appliquées avant le premier rendu (évite un décalage de mise en page) */'
+       '(function(){try{var h=document.documentElement,t=localStorage.getItem("tp_a11y_textsize");'
+       'if(t==="large"||t==="xlarge")h.classList.add("ts-"+t);var m=localStorage.getItem("theme_v1");'
+       'if(m){try{m=JSON.parse(m);}catch(e){}if(m&&m!=="auto"&&/^[a-z0-9-]{1,20}$/.test(m))h.setAttribute("data-theme",m);}}catch(e){}})();</script>')
+
+
 def main():
     s = open(F, encoding='utf-8').read()
     o = s
@@ -204,6 +210,8 @@ def main():
     if k < 0:
         sys.exit('landing_v25 : lancer landing_v24 avant')
     s = s[:k] + '<script id="v25-js">' + JS + '</script>' + s[k:]
+    s = re.sub(r'<script id="v25-pre">.*?</script>', '', s, flags=re.S)
+    s = re.sub(r'(<meta http-equiv="Content-Security-Policy"[^>]*>)', lambda m: m.group(1) + PRE, s, count=1)
     s = re.sub(r'<script id="v25-app">.*?</script>\n?', '', s, flags=re.S)
     b = s.rfind('</body>')
     s = s[:b] + APP_JS + '\n' + s[b:]
