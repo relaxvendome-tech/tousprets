@@ -140,7 +140,7 @@ def main():
     o = s
     # 1. Hero
     s = re.sub(r'<p class="v15-kicker">[^<]*</p>', f'<p class="v15-kicker">Préparation 72{NB}h</p>', s, count=1)
-    s = re.sub(r'<h1 id="lpT">.*?</h1>', '<h1 id="lpT">Calculez les quantités exactes pour votre foyer</h1>', s, count=1, flags=re.S)
+    s = re.sub(r'<h1 id="lpT">.*?</h1>', '<h1 id="lpT">Kit d’urgence 72 h : calculez les quantités exactes pour votre foyer</h1>', s, count=1, flags=re.S)
     s = re.sub(r'<p class="lp-value">.*?</p>',
                '<p class="lp-value">Indiquez le nombre de personnes. Les quantités s’affichent immédiatement.</p>', s, count=1, flags=re.S)
     s = re.sub(r'(<a class="lp-btn lp-btn1" href="#v22-calc">)[^<]*(</a>)', r'\1Calculer ma liste\2', s, count=1)
