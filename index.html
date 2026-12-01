@@ -841,7 +841,7 @@ details.v14-feat>summary{cursor:pointer;font-weight:700;min-height:48px;display:
 .v24-n{font-weight:700}.v24-b{color:var(--text-dim);font-size:.9rem}
 .v24-rm{margin-left:auto;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:8px;background:var(--bg-raised);color:var(--text);cursor:pointer}
 .v24-rm:focus-visible,.v24-go:focus-visible{outline:3px solid var(--gold);outline-offset:2px}.v24-go{color:var(--teal);font-weight:700}</style>
-<style id="v25-css">#v22-calc .v22-res>li:nth-child(-n+2){display:none!important}
+<style id="v25-css">#v22-calc{scroll-margin-top:12px}#v22-calc .v22-res>li:nth-child(-n+2){display:none!important}
 .k72{margin:16px 0 16px;padding:18px;border:1px solid var(--line);border-radius:14px;background:var(--bg-raised)}
 .k72-title{margin:0 0 4px;font-size:1.25rem;line-height:1.25}.k72-for{margin:0 0 12px;color:var(--text-dim)}
 .k72-prog{display:flex;align-items:center;gap:12px;margin:0 0 6px}.k72-bar{flex:1;height:8px;border-radius:8px;background:var(--line);overflow:hidden}
@@ -888,7 +888,7 @@ details.v14-feat>summary{cursor:pointer;font-weight:700;min-height:48px;display:
           <p class="v15-kicker">Être prêt change tout.</p>
           <h1 id="lpT">Kit d’urgence 72 h : préparez votre famille sereinement</h1>
           <p class="lp-value">Préparez votre foyer d’après le guide « Tous responsables », apprenez les bons réflexes et avancez à votre rythme.</p>
-          <p class="lp-cta v14-cta"><a class="lp-btn lp-btn1" href="#app-start" data-v14go="prep">Préparer mon foyer</a><a class="lp-btn lp-btn2" href="reagir-en-cas-de-crise.html" data-v14go="guides">Découvrir les bons réflexes</a></p>
+          <p class="lp-cta v14-cta"><a class="lp-btn lp-btn1" href="#v22-calc">Calculer ma liste pour mon foyer</a><a class="lp-btn lp-btn2" href="reagir-en-cas-de-crise.html" data-v14go="guides">Découvrir les bons réflexes</a></p>
           <ul class="v14-engage" role="list" aria-label="Nos engagements"><li>Gratuit</li><li>Sans inscription</li><li>Fonctionne hors ligne</li></ul>
         </div>
       </div>
@@ -920,21 +920,6 @@ details.v14-feat>summary{cursor:pointer;font-weight:700;min-height:48px;display:
  }
  if(calc){calc.addEventListener('click',function(e){var b=e.target.closest('.v22-b');if(!b||b.disabled)return;var k=b.dataset.k;st[k]=Math.max(min[k],Math.min(max[k],st[k]+ +b.dataset.d));
   b.classList.remove('v22-pop');void b.offsetWidth;b.classList.add('v22-pop');draw();});draw();}
- /* 8 indispensables cochables (la liste est plus bas dans la page : on attend le DOM) */
- function ess(){
- var ol=document.querySelector('ol.v15-ess');if(!ol||ol.classList.contains('v22-ess'))return;var K='tp_v22_ess',got={};try{got=JSON.parse(localStorage.getItem(K)||'{}')||{};}catch(e){}
- var lis=[].slice.call(ol.children),bar=document.createElement('div');bar.className='v22-prog';
- bar.innerHTML='<div class="v22-track" role="progressbar" aria-valuemin="0" aria-valuemax="'+lis.length+'" aria-label="Indispensables déjà prêts"><span></span></div><p class="v22-msg" aria-live="polite"></p>';
- ol.parentNode.insertBefore(bar,ol.nextSibling);
- function prog(){var c=0;lis.forEach(function(li,i){var on=!!got[i];li.classList.toggle('v22-ok',on);li.querySelector('.v22-tick').setAttribute('aria-pressed',on);if(on)c++;});
-  var tr=bar.querySelector('.v22-track');tr.setAttribute('aria-valuenow',c);tr.querySelector('span').style.width=(c/lis.length*100)+'%';
-  bar.querySelector('.v22-msg').textContent=c===lis.length?'Bravo, l’essentiel est prêt. Complétez avec la checklist détaillée de votre foyer.':c+' sur '+lis.length+' déjà prêts chez vous. Cochez ce que vous avez.';
-  bar.classList.toggle('v22-full',c===lis.length);}
- lis.forEach(function(li,i){var nm=(li.querySelector('strong')||li).textContent.trim(),b=document.createElement('button');b.type='button';b.className='v22-tick';
-  b.setAttribute('aria-label','J’ai déjà : '+nm);b.addEventListener('click',function(){got[i]=!got[i];try{localStorage.setItem(K,JSON.stringify(got));}catch(e){}prog();});li.insertBefore(b,li.firstChild);});
- ol.classList.add('v22-ess');prog();
- }
- if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',ess);else ess();
 })();
 </script>
 <ul class="v14-doors" role="list" aria-label="Trois façons de commencer">
@@ -960,19 +945,8 @@ details.v14-feat>summary{cursor:pointer;font-weight:700;min-height:48px;display:
           <div><h3>Pourquoi 72 heures ?</h3><p>Le guide officiel « Tous responsables » (SGDSN, novembre 2025) et la stratégie européenne de préparation (mars 2025) recommandent de pouvoir tenir 72 heures en autonomie. Pendant ce temps, les secours s’occupent des situations les plus urgentes.</p></div>
           <div><h3>Pour qui ?</h3><p>Pour tous les foyers, à adapter : <a href="kit-urgence-bebe.html">bébé</a>, <a href="kit-urgence-enfants-ecole.html">enfants</a>, <a href="kit-urgence-personne-agee.html">personnes âgées</a>, <a href="kit-urgence-handicap.html">handicap</a>, <a href="kit-urgence-animaux.html">animaux</a>, <a href="kit-urgence-72h-famille-appartement-voiture.html">appartement ou voiture</a>.</p></div>
         </div>
-        <h3 class="v15-h3">Les 8 indispensables</h3>
-        <ol class="v15-ess">
-          <li><a href="combien-eau-stocker-par-personne.html"><span><strong>Eau</strong> : 6 litres par personne</span></a></li>
-          <li><a href="aliments-sans-cuisson-kit-urgence.html"><span><strong>Nourriture</strong> qui se mange sans cuisson</span></a></li>
-          <li><a href="que-mettre-dans-un-kit-d-urgence.html"><span><strong>Médicaments</strong> et copies des ordonnances</span></a></li>
-          <li><a href="trousse-de-secours-kit-urgence.html"><span><strong>Trousse</strong> de premiers secours</span></a></li>
-          <li><a href="radio-a-piles-kit-urgence.html"><span><strong>Radio</strong> à piles ou à manivelle</span></a></li>
-          <li><a href="lampe-frontale-lanterne-kit-urgence.html"><span><strong>Lampe</strong> et piles de rechange</span></a></li>
-          <li><a href="kit-de-survie-72h.html"><span><strong>Copies</strong> des papiers importants</span></a></li>
-          <li><a href="kit-de-survie-72h.html"><span><strong>Argent liquide</strong> en petites coupures</span></a></li>
-        </ol>
         <h3 class="v15-h3">Utiliser la checklist en 3 étapes</h3>
-        <ol class="v15-steps"><li>Indiquez combien vous êtes : les quantités se calculent.</li><li>Cochez ce que vous avez déjà : « à prévoir », « en partie » ou « disponible ».</li><li>Complétez à votre rythme et vérifiez votre kit deux fois par an.</li></ol>
+        <ol class="v15-steps"><li><a href="#v22-calc">Indiquez combien vous êtes</a> : les quantités se calculent.</li><li>Cochez ce que vous avez déjà : « à prévoir », « en partie » ou « disponible ».</li><li>Complétez à votre rythme et vérifiez votre kit deux fois par an.</li></ol>
         <p class="v15-cta"><a class="btn-primary v15-btn" href="#app-start" data-v14go="kit">Ouvrir ma checklist</a> <a class="v15-link" href="checklist-kit-urgence-72h.html">l’imprimer</a> · <a class="v15-link" href="checklist-kit-urgence-72h.pdf" download>la télécharger en PDF</a></p>
         <h3 class="v15-h3">Questions fréquentes</h3>
         <div class="v15-faq">
