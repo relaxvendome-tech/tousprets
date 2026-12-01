@@ -28,7 +28,8 @@ def traite(path, d):
         j = s.rfind("<section", 0, s.find('id="faq"'))
     inte = (f'{M_INT}<aside class="box box--interdit"><p class="box-t">À ne surtout pas faire</p>'
             f'<ul>{lis(d["interdit"])}</ul></aside>\n')
-    s = s[:j] + inte + s[j:]
+    if M_INT not in s:  # v28 : ne jamais dupliquer le bloc « À ne surtout pas faire »
+        s = s[:j] + inte + s[j:]
     t = s.find('class="toc"')
     if t >= 0:
         o = s.find("<ol>", t) + 4

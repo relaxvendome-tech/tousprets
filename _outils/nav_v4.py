@@ -15,7 +15,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 MAIN = [
     ("./", "Accueil"),
     ("kit-de-survie-72h.html", "Se préparer"),
-    ("comprendre-s-informer.html", "Comprendre les risques"),
+    ("s-equiper-kit-urgence.html", "S'équiper"),
+    ("comprendre-s-informer.html", "Comprendre"),
     ("reagir-en-cas-de-crise.html", "Réagir en cas de crise"),
     ("proteger-son-foyer.html", "Protéger sa famille"),
     ("anticiper-s-entraider.html", "S'entraider"),
@@ -31,7 +32,7 @@ TOOLS = [
 # univers (3e lien du fil d'Ariane, ou page hub hors menu) -> entrée du menu
 UNIVERS = {
     "kit-de-survie-72h.html": "kit-de-survie-72h.html",
-    "s-equiper-kit-urgence.html": "kit-de-survie-72h.html",
+    "s-equiper-kit-urgence.html": "s-equiper-kit-urgence.html",
     "comprendre-s-informer.html": "comprendre-s-informer.html",
     "reagir-en-cas-de-crise.html": "reagir-en-cas-de-crise.html",
     "proteger-son-foyer.html": "proteger-son-foyer.html",

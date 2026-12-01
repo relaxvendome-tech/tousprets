@@ -354,9 +354,9 @@
    "alt_hero": "Bouteille d'eau en plastique posée sur une table",
    "complementaires": [
     "purifier-eau-pastilles-filtre",
+    "coupure-eau-que-faire",
+    "kit-urgence-mayotte",
     "aliments-sans-cuisson-kit-urgence",
-    "kit-de-survie-72h",
-    "coupure-electricite-que-faire",
     "kit-7-jours-strategie-europeenne-72h"
    ],
    "date_verifiee": "2026-11-23",
@@ -458,13 +458,10 @@
    "alt_hero": "Bougies allumées dans l'obscurité",
    "complementaires": [
     "black-out-que-faire",
-    "tempete-solaire-que-faire",
+    "groupe-electrogene-securite",
     "frigo-congelateur-coupure-electricite",
     "recharger-telephone-coupure-courant",
-    "combien-eau-stocker-par-personne",
-    "lampe-frontale-lanterne-kit-urgence",
-    "radio-a-piles-kit-urgence",
-    "vague-de-froid-que-faire"
+    "batterie-externe-station-electrique"
    ],
    "date_verifiee": "2026-11-23",
    "_commit_texte": "5d6783d"
@@ -545,14 +542,12 @@
    "date_publiee": "2026-11-23",
    "date_modifiee": "2026-11-23",
    "complementaires": [
-    "combien-eau-stocker-par-personne",
-    "radio-a-piles-kit-urgence",
-    "preparation-outre-mer",
-    "purifier-eau-pastilles-filtre",
-    "kit-urgence-saint-martin-saint-barthelemy",
+    "kit-urgence-guadeloupe",
+    "kit-urgence-martinique",
     "kit-urgence-la-reunion",
-    "kit-urgence-guyane",
-    "lampe-frontale-lanterne-kit-urgence"
+    "kit-urgence-mayotte",
+    "kit-urgence-saint-martin-saint-barthelemy",
+    "preparation-outre-mer"
    ],
    "date_verifiee": "2026-11-23",
    "_commit_texte": "5d6783d"
@@ -577,9 +572,9 @@
    "date_publiee": "2026-11-23",
    "date_modifiee": "2026-11-30",
    "complementaires": [
+    "feu-casserole-debut-incendie",
     "feu-de-foret-que-faire",
     "groupe-electrogene-securite",
-    "lampe-frontale-lanterne-kit-urgence",
     "plan-familial-mise-en-surete",
     "piles-kit-urgence"
    ],
@@ -662,11 +657,11 @@
    "date_publiee": "2026-11-23",
    "date_modifiee": "2026-11-23",
    "complementaires": [
-    "combien-eau-stocker-par-personne",
+    "detecteur-de-fumee",
+    "feu-casserole-debut-incendie",
     "sac-de-secours",
-    "radio-a-piles-kit-urgence",
     "canicule-que-faire",
-    "detecteur-de-fumee"
+    "radio-a-piles-kit-urgence"
    ],
    "date_verifiee": "2026-11-23",
    "_commit_texte": "5d6783d"
@@ -692,9 +687,9 @@
    "alt_hero": "Mains tenant un smartphone au-dessus de documents et de graphiques",
    "complementaires": [
     "signal-alerte-sirene",
-    "radio-a-piles-kit-urgence",
     "confinement-que-faire",
-    "combien-eau-stocker-par-personne",
+    "accident-nucleaire-iode",
+    "radio-a-piles-kit-urgence",
     "plan-familial-mise-en-surete"
    ],
    "date_verifiee": "2026-11-23",
@@ -860,12 +855,11 @@
    "date_modifiee": "2026-11-30",
    "alt_hero": "Rue inondée devant une maison, panneau stop à moitié dans l'eau",
    "complementaires": [
-    "combien-eau-stocker-par-personne",
-    "radio-a-piles-kit-urgence",
-    "purifier-eau-pastilles-filtre",
-    "sac-de-secours",
+    "couper-gaz-eau-electricite",
     "kit-urgence-guyane",
-    "plan-familial-mise-en-surete"
+    "kit-urgence-la-reunion",
+    "sac-de-secours",
+    "purifier-eau-pastilles-filtre"
    ],
    "date_verifiee": "2026-11-23",
    "_commit_texte": "5d6783d"
@@ -1010,14 +1004,11 @@
    "date_modifiee": "2026-11-23",
    "alt_hero": "Immeuble d'habitation en briques rouges entouré de palmiers",
    "complementaires": [
-    "combien-eau-stocker-par-personne",
-    "plan-familial-mise-en-surete",
-    "sac-de-secours",
-    "aliments-sans-cuisson-kit-urgence",
-    "kit-urgence-bebe",
     "kit-urgence-enfants-ecole",
+    "kit-urgence-bebe",
     "kit-urgence-animaux",
-    "kit-urgence-voiture"
+    "kit-urgence-voiture",
+    "kit-urgence-personne-agee"
    ],
    "date_verifiee": "2026-11-23",
    "_commit_texte": "5d6783d"
@@ -1670,11 +1661,11 @@
    "date_publiee": "2026-11-19",
    "date_modifiee": "2026-11-23",
    "complementaires": [
-    "kit-de-survie-72h",
-    "combien-eau-stocker-par-personne",
-    "aliments-sans-cuisson-kit-urgence",
+    "argent-liquide-kit-urgence",
+    "toilettes-seches-hygiene-sans-eau",
     "trousse-de-secours-kit-urgence",
-    "radio-a-piles-kit-urgence"
+    "radio-a-piles-kit-urgence",
+    "aliments-sans-cuisson-kit-urgence"
    ],
    "date_verifiee": "2026-11-23",
    "_commit_texte": "5d6783d"
@@ -1871,11 +1862,11 @@
    "date_modifiee": "2026-11-23",
    "alt_hero": "Bâtiments effondrés, photo ancienne en noir et blanc",
    "complementaires": [
-    "combien-eau-stocker-par-personne",
-    "sac-de-secours",
-    "trousse-de-secours-kit-urgence",
-    "lampe-frontale-lanterne-kit-urgence",
+    "kit-urgence-guadeloupe",
+    "kit-urgence-martinique",
+    "kit-urgence-mayotte",
     "kit-urgence-la-reunion",
+    "sac-de-secours",
     "plan-familial-mise-en-surete"
    ],
    "date_verifiee": "2026-11-23",
@@ -1948,11 +1939,11 @@
    "date_modifiee": "2026-11-23",
    "alt_hero": "Arbre déraciné tombé en travers d'un chemin forestier",
    "complementaires": [
-    "combien-eau-stocker-par-personne",
-    "lampe-frontale-lanterne-kit-urgence",
-    "radio-a-piles-kit-urgence",
+    "cyclone-que-faire",
+    "preparation-catastrophe-naturelle",
     "coupure-electricite-que-faire",
-    "frigo-congelateur-coupure-electricite"
+    "lampe-frontale-lanterne-kit-urgence",
+    "radio-a-piles-kit-urgence"
    ],
    "date_verifiee": "2026-11-23",
    "_commit_texte": "5d6783d"
@@ -2255,10 +2246,11 @@
    "date_publiee": "2026-11-30",
    "date_modifiee": "2026-11-30",
    "complementaires": [
-    "combien-eau-stocker-par-personne",
     "toilettes-seches-hygiene-sans-eau",
     "purifier-eau-pastilles-filtre",
-    "couper-gaz-eau-electricite"
+    "couper-gaz-eau-electricite",
+    "kit-urgence-mayotte",
+    "combien-eau-stocker-par-personne"
    ],
    "date_verifiee": "2026-11-30"
   },

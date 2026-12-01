@@ -118,7 +118,7 @@ UNIV = {
   "tensions-internationales-se-preparer","preparation-catastrophe-naturelle","couper-gaz-eau-electricite","bloque-ascenseur-que-faire","coupure-eau-que-faire","tempete-solaire-que-faire","black-out-que-faire"],
  "foyer": ["kit-urgence-72h-famille-appartement-voiture","kit-urgence-bebe","kit-urgence-enfants-ecole","kit-urgence-personne-agee","kit-urgence-handicap","kit-urgence-animaux","kit-urgence-voiture","plan-familial-mise-en-surete"],
  "equiper": ["radio-a-piles-kit-urgence","lampe-frontale-lanterne-kit-urgence","piles-kit-urgence","batterie-externe-station-electrique","recharger-telephone-coupure-courant","couverture-de-survie","detecteur-de-fumee","trousse-de-secours-kit-urgence","purifier-eau-pastilles-filtre","groupe-electrogene-securite","frigo-congelateur-coupure-electricite","feu-casserole-debut-incendie","toilettes-seches-hygiene-sans-eau"],
- "anticiper": ["diagnostic-suis-je-pret","entraide-voisins-crise","plan-familial-mise-en-surete","arnaque-kit-urgence-gratuit"],
+ "anticiper": ["diagnostic-suis-je-pret","entraide-voisins-crise","arnaque-kit-urgence-gratuit"],
  "outremer": ["kit-urgence-guadeloupe","kit-urgence-martinique","kit-urgence-guyane","kit-urgence-la-reunion","kit-urgence-mayotte","kit-urgence-saint-martin-saint-barthelemy"],
  "comprendre": ["guide-tous-responsables-resume","questions-reponses-kit-urgence","glossaire-preparation-crise","sources","charte-editoriale","aide-application","pourquoi","licence-visuels"],
 }
@@ -368,7 +368,7 @@ if __name__ == "__main__":
     # v17 : images_v17 (alt avec mot-clé, ImageObject name/caption/keywords, toutes les images dans sitemap.xml)
     # v8 : seo_v8 (titles, descriptions, JSON-LD, Guides complémentaires, sitemap ; données dans seo_v8.json)
     for _cmd in (["legal_v5.py"], ["nav_v4.py"], ["template_v4.py"], ["essentiels.py"], ["merge_now.py"], ["template_v4.py"],
-                 ["prevnext_v5.py"], ["v6_structure.py"], ["apply_landing.py", "@index"], ["webp.py", "--lazy"], ["typo_fr.py"], ["brand_v7.py"], ["seo_v8.py"], ["us_v10.py"], ["lisibilite_v9.py"], ["goatcounter.py"], ["droits_v11.py"], ["v13.py"], ["v14.py"], ["photos_v14.py"], ["seo15.py"], ["images_v16.py"], ["images_v17.py"], ["pilier_v18.py"], ["landing_v21.py"], ["landing_v22.py"], ["landing_v23.py"], ["landing_v24.py"], ["landing_v25.py"], ["app_v19.py"]):
+                 ["prevnext_v5.py"], ["v6_structure.py"], ["apply_landing.py", "@index"], ["webp.py", "--lazy"], ["typo_fr.py"], ["brand_v7.py"], ["seo_v8.py"], ["us_v10.py"], ["lisibilite_v9.py"], ["goatcounter.py"], ["droits_v11.py"], ["v13.py"], ["v14.py"], ["photos_v14.py"], ["seo15.py"], ["images_v16.py"], ["images_v17.py"], ["pilier_v18.py"], ["landing_v21.py"], ["landing_v22.py"], ["landing_v23.py"], ["landing_v24.py"], ["landing_v25.py"], ["app_v19.py"], ["org_v28.py"]):
         _f = os.path.join(_o, _cmd[0])
         if os.path.exists(_f):
             _args = [os.path.join(SITE, "index.html")] if _cmd[1:] == ["@index"] else [SITE] + _cmd[1:]
