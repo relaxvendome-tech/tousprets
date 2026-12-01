@@ -108,7 +108,7 @@ def fix_ld(s, f, e):
             n = m
         elif t == "BreadcrumbList" and crumbs:
             n = {"@type": "BreadcrumbList", "itemListElement": crumbs}
-        key = (t if t != "ImageObject" else json.dumps(n, sort_keys=True))
+        key = (json.dumps(t) if isinstance(t, list) else t if t != "ImageObject" else json.dumps(n, sort_keys=True))
         if key in seen: continue  # doublon de schéma
         seen.add(key); out.append(n)
     if crumbs and not any(n.get("@type") == "BreadcrumbList" for n in out):
