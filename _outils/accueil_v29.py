@@ -165,6 +165,12 @@ def main():
         body = body.replace('<a href="kit-de-survie-72h.html">' + icon("banknote", 24) + '<span><strong>Argent liquide</strong>',
                             '<a href="argent-liquide-kit-urgence.html">' + icon("banknote", 24) + '<span><strong>Argent liquide</strong>')
         s = s[:m.start(1)] + "\n          " + body + "\n        " + s[m.end(1):]
+    # --- retrait des « 8 indispensables » (doublon de la liste détaillée avec quantités, demande du 01/12/2026) ---
+    i = s.find('<h3 class="v15-h3">Les 8 indispensables</h3>')
+    if i >= 0:
+        j = s.find('<h3 class="v15-h3">Utiliser la checklist', i)
+        if j > i:
+            s = s[:i] + s[j:]
     # --- J6 répertoire replié, encart calme ---
     s = re.sub(r'<p class="stock-warn" role="note" style="[^"]*">⚠️ ', '<p class="stock-warn v29-note" role="note">', s, count=1)
     if 'class="v29-az"' not in s:
