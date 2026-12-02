@@ -33,7 +33,8 @@ P = dict(
 <ul class="check">
 <li>1 sac de survie de 26 litres, réfléchissant, avec plusieurs poches et un filet intérieur.</li>
 <li>1 sac de couchage de survie en Mylar (plus épais et plus chaud qu'une couverture de survie classique).</li>
-<li>1 masque de protection FFP2 et 1 rouleau de ruban adhésif (48 mm × 6 m) : ensemble, ils servent surtout à se protéger d'un nuage toxique ou de fumées.</li>
+<li>1 masque de protection FFP2, qui filtre les particules (fumées, poussières) mais <strong>pas les gaz</strong> : face à un nuage toxique, on se met à l'abri et on calfeutre.</li>
+<li>1 rouleau de ruban adhésif (48 mm × 6 m), pour calfeutrer portes et fenêtres pendant une <a href="confinement-que-faire.html">mise à l'abri</a>.</li>
 <li>2 paires de gants de protection (nitrile, dessus en nylon).</li>
 <li>1 corde de 5 mètres et 2 mousquetons, pour tendre une bâche ou attacher du matériel.</li>
 <li>1 couteau multifonction (lame, ciseaux, tournevis, pince à épiler).</li>
@@ -81,11 +82,16 @@ P = dict(
 <li><strong>Des vêtements chauds</strong> : bonnet, chaussettes, gants, un poncho de pluie.</li>
 <li><strong>L'hygiène</strong> : papier toilette ou mouchoirs, lingettes, savon, brosse à dents, protections périodiques, sacs poubelle.</li>
 <li><strong>Un briquet</strong>, plus simple que les allumettes par temps humide.</li>
-<li>Des compresses et des pansements en plus, et vos besoins propres : bébé, animal, appareil médical.</li>
+<li><strong>Des chaussures fermées et confortables</strong>, une paire de chaussettes de rechange.</li>
+<li><strong>Une bâche légère</strong> : la corde et les mousquetons du sac servent surtout à la tendre pour s'abriter.</li>
+<li>Un ouvre-boîtes si vous emportez des conserves, un chapeau et de la crème solaire l'été, un anti-moustiques.</li>
+<li>Pour la trousse : un antiseptique, du paracétamol, des compresses et des pansements en plus.</li>
+<li>Le double des clés de la voiture, une carte papier de la région.</li>
+<li>Les besoins propres à votre foyer : <a href="kit-urgence-bebe.html">bébé</a>, <a href="kit-urgence-animaux.html">animal</a>, <a href="kit-urgence-handicap.html">handicap ou appareil médical</a>.</li>
 <li>Un carnet, un stylo, la liste des numéros importants sur papier, un jeu de cartes pour les enfants.</li>
 </ul>"""),
   ("leger", "Un sac d'évacuation doit rester léger", """
-<p>Un sac d'évacuation sert à partir vite et parfois à marcher longtemps. Visez un sac de 30 à 40 litres qui ne dépasse pas une dizaine de kilos, et testez-le en le portant une heure.</p>
+<p>Un sac d'évacuation sert à partir vite et parfois à marcher longtemps. Le sac de 26 litres du Catakit suffit pour son contenu ; avec l'eau, la nourriture et les vêtements ajoutés, un sac de 30 à 40 litres est plus confortable. Dans tous les cas, ne dépassez pas une dizaine de kilos et testez le sac en le portant une heure.</p>
 <ul class="check">
 <li><strong>Ne confondez pas les deux réserves.</strong> Les 6 litres d'eau par personne du guide officiel sont pour la réserve à la maison ; dans le sac, on emporte 1,5 à 2 litres et de quoi rendre l'eau potable.</li>
 <li><strong>Pensez à deux.</strong> À plusieurs, on partage la lampe, le couteau et la trousse, et chacun porte moins.</li>
@@ -103,19 +109,21 @@ P = dict(
   ("chaleur", "Se signaler et garder la chaleur", """
 <ul class="check">
 <li><strong>Emportez deux ou trois couvertures de survie</strong> : une pour vous couvrir, une pour isoler du sol, une comme bâche ou pour réfléchir la lumière vers les secours (<a href="couverture-de-survie.html">mode d'emploi</a>).</li>
-<li>Le froid passe d'abord par la tête, les mains et les pieds : bonnet, gants et chaussettes de rechange valent plus qu'un gros manteau.</li>
+<li>Les mains, les pieds et la tête se refroidissent vite : un bonnet, des gants et des chaussettes sèches comptent autant qu'un manteau.</li>
+<li>En hiver, rangez l'eau et les piles à l'abri du gel : une bouteille gelée peut éclater et une pile froide se décharge vite.</li>
 <li>Les sachets chauffants se glissent dans les poches ou les gants, <strong>jamais directement contre la peau</strong> (risque de brûlure).</li>
 <li>La nuit, un bâton lumineux agité fait repérer un groupe de très loin ; le jour, un miroir ou la couverture de survie renvoie un éclat visible d'un hélicoptère.</li>
 <li>Une bougie ne chauffe pas une pièce et ne sert jamais à se chauffer dans un espace fermé avec un réchaud : risque d'incendie et de monoxyde de carbone.</li>
 </ul>"""),
   ("acheter", "Faut-il l'acheter ou le faire soi-même ?", """
 <p>Les deux se valent si le contenu est bon. Le Catakit convient à ceux qui veulent un sac complet en une fois ; le faire soi-même permet d'étaler la dépense et d'adapter chaque objet à votre foyer (<a href="kit-de-survie-72h-pas-cher.html">un kit pas cher, étape par étape</a>).</p>
-<p>Dans tous les cas : vérifiez le contenu deux fois par an (dates, piles, médicaments), rangez le sac près de la sortie, et apprenez les gestes qui sauvent. La Croix-Rouge propose une initiation gratuite de 2 heures, « Gestes qui sauvent ».</p>"""),
+<p>Le Catakit se commande sur le site de la Croix-Rouge française. Dans tous les cas : vérifiez le contenu deux fois par an (dates des pastilles, des médicaments et du matériel stérile, piles), notez la date du prochain contrôle sur une étiquette, rangez le sac près de la sortie, convenez avec vos proches d'un <a href="plan-familial-mise-en-surete.html">point de rendez-vous</a>, et apprenez les gestes qui sauvent. La Croix-Rouge propose une initiation gratuite de 2 heures, « Gestes qui sauvent ».</p>"""),
  ],
  faq=[
   ("Que contient le sac d'urgence de la Croix-Rouge ?", "Le Catakit contient un sac de 26 litres, un sac de couchage de survie, une lampe multifonction avec radio, une bougie de 40 heures, un couteau multifonction, un récipient à eau de 3 litres, 10 pastilles de purification, un sifflet, deux bâtons lumineux, un panneau SOS, un masque FFP2, du ruban adhésif, une corde, des allumettes et une trousse de secours avec pansement compressif, garrot et sérum physiologique."),
   ("Combien coûte le Catakit de la Croix-Rouge ?", "79,90 € pour la version solo et 149,90 € pour la version famille, vendues sur le site de la Croix-Rouge française depuis avril 2026."),
   ("Que manque-t-il dans le Catakit ?", "L'eau à boire, la nourriture, vos médicaments, la copie de vos papiers, de l'argent liquide, une batterie pour le téléphone, une lampe frontale, des vêtements chauds et de quoi faire sa toilette. Il faut les ajouter pour tenir 72 heures."),
+  ("Le masque FFP2 du Catakit protège-t-il d'un nuage toxique ?", "Non. Un masque FFP2 filtre les particules, comme les fumées ou les poussières, mais pas les gaz. Face à un nuage toxique, la consigne est de se mettre à l'abri dans un bâtiment, de fermer portes et fenêtres, de couper la ventilation et de calfeutrer les ouvertures avec du ruban adhésif."),
   ("Le Catakit suffit-il pour 72 heures ?", "Non, pas tel quel : c'est un sac d'évacuation sans eau ni nourriture. Il faut le compléter, et garder à la maison la réserve du kit 72 h recommandée par le guide « Tous responsables » (6 litres d'eau par personne, aliments sans cuisson, lampe, radio)."),
   ("Combien d'eau mettre dans un sac d'évacuation ?", "1,5 à 2 litres par personne en bouteilles, plus des pastilles de purification. Les 6 litres par personne du guide officiel concernent la réserve à la maison : un sac contenant toute cette eau serait trop lourd pour évacuer à pied."),
   ("Combien doit peser un sac d'évacuation ?", "Le moins possible : une dizaine de kilos au maximum pour un adulte, dans un sac de 30 à 40 litres. Testez-le en le portant une heure."),
