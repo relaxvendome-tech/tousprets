@@ -19,7 +19,7 @@ def sel():
     for x in s:
         if x['k'] in EXCLUS:
             continue
-        out.append({'k': x['k'], 'i': x['i'], 't': x['titre'], 'lic': x['licence'], 'by': re.sub(r'\s*\(talk.*$', '', (x.get('auteur') or '').strip()).strip()})
+        out.append({'k': x['k'], 'i': x['i'], 't': x['titre'], 'lic': x['licence'], 'ia': x.get('ia', False), 'by': re.sub(r'\s*\(talk.*$', '', (x.get('auteur') or '').strip()).strip()})
     return out
 
 def pages(S):
@@ -43,5 +43,10 @@ def pages(S):
 
 if __name__ == '__main__':
     S = sel()
-    base.images(S); n = pages(S); base.credits(S)
+    base.images(S); n = pages(S); base.credits([x for x in S if not x.get('ia')])
+    p = os.path.join(base.P, 'credits.json'); c = json.load(open(p, encoding='utf-8')); have = {x['slug'] for x in c}
+    for x in S:
+        if x.get('ia') and x['k'] not in have:
+            c.append({'slug': x['k'], 'titre': x['t'], 'auteur': x['by'], 'licence': x['lic'], 'source': 'illustration générée par IA', 'page': ''})
+    json.dump(c, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('photos_v36 :', len(S), 'photos ;', n, 'pages modifiées')

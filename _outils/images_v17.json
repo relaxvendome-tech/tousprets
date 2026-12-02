@@ -61,7 +61,18 @@
   "generateur-electrique-panneau-solaire": "Panneau solaire posé dans l'herbe : générateur solaire et panneau solaire portable",
   "trousse-de-secours-kit-urgence": "Rouleau de compresses de gaze et gant médical : composer sa trousse de secours",
   "kit-urgence-handicap": "Fauteuil roulant tout-terrain sur un sentier en forêt : kit d'urgence et handicap",
-  "que-mettre-dans-un-kit-d-urgence": "Sac de premiers secours rouge ouvert sur une table : que mettre dans un kit d'urgence"
+  "que-mettre-dans-un-kit-d-urgence": "Sac de premiers secours rouge ouvert sur une table : que mettre dans un kit d'urgence",
+  "kit-de-survie-72h": "Illustration : kit de survie 72h posé sur une table de cuisine, eau, conserves, radio, trousse de secours et lampe frontale",
+  "couverture-de-survie": "Illustration : couverture de survie dorée et argentée posée sur un sac à dos en forêt",
+  "lampe-frontale-lanterne-kit-urgence": "Illustration : lanterne LED et lampe frontale allumées sur une table pendant une coupure de courant",
+  "kit-urgence-guyane": "Illustration : fleuve et forêt amazonienne en Guyane, pirogue amarrée : kit d'urgence en Guyane",
+  "preparation-outre-mer": "Illustration : palmiers courbés par le vent et mer agitée aux Antilles avant un cyclone : se préparer en outre-mer",
+  "proteger-son-foyer": "Illustration : maison en pierre aux volets fermés, barrière anti-inondation et sacs de sable : protéger son foyer",
+  "black-out-que-faire": "Illustration : rue de village plongée dans le noir pendant un black-out, fenêtres éclairées à la bougie",
+  "entraide-voisins-crise": "Illustration : deux voisins portant ensemble des packs d'eau dans une cour d'immeuble : entraide entre voisins en cas de crise",
+  "sac-urgence-croix-rouge-catakit": "Illustration : sac à dos d'urgence prêt près de la porte d'entrée : sac d'urgence et d'évacuation",
+  "signal-alerte-sirene": "Illustration : sirène d'alerte de la population sur le toit d'une mairie : reconnaître le signal d'alerte",
+  "anticiper-s-entraider": "Illustration : famille préparant son plan d'urgence autour d'une carte et d'une liste : anticiper et s'entraider"
  },
  "cards": {
   "signal-alerte-sirene": "Illustration : le signal national d'alerte par sirène et les bons réflexes quand il retentit",
