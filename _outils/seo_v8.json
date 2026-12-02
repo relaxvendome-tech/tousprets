@@ -119,10 +119,10 @@
    "_commit_texte": "5d6783d"
   },
   "aliments-sans-cuisson-kit-urgence.html": {
-   "title": "Stock de nourriture d'urgence en famille : la liste 72 h",
-   "description": "Quel stock de nourriture d'urgence pour une famille ? Aliments sans cuisson ni frigo pour 72 heures, 6 litres d'eau par personne et ouvre-boîte.",
-   "source_title": "équipe SEO 1er déc. 2026",
-   "source_description": "équipe SEO 1er déc. 2026",
+   "title": "Aliments sans cuisson : stock d'urgence 72h pour la famille",
+   "description": "Quelle nourriture sans cuisson ni frigo stocker pour 72 heures en famille ? La liste, les quantités, 6 litres d'eau par personne et l'ouvre-boîte.",
+   "source_title": "CTR v38 (Gemini+DeepSeek+Claude)",
+   "source_description": "CTR v38 (Gemini+DeepSeek+Claude)",
    "intention": "pratique",
    "requete": "aliments sans cuisson kit d'urgence",
    "secondaires": [
@@ -199,10 +199,10 @@
    "_commit_texte": "5d6783d"
   },
   "attaque-terroriste-que-faire.html": {
-   "title": "Attaque terroriste : s'échapper, se cacher, alerter",
+   "title": "Attaque terroriste : que faire ? Les 3 réflexes officiels",
    "description": "Attaque terroriste : la consigne officielle s'échapper, se cacher, alerter. Les bons gestes expliqués simplement pour se protéger et protéger les autres.",
-   "source_title": "corrigé",
-   "source_description": "actuel conservé",
+   "source_title": "CTR v38 (Gemini+DeepSeek+Claude)",
+   "source_description": "CTR v38 (Gemini+DeepSeek+Claude)",
    "intention": "pratique",
    "requete": "que faire en cas d'attaque terroriste",
    "secondaires": [
@@ -306,10 +306,10 @@
    "_commit_texte": "5d6783d"
   },
   "checklist-kit-urgence-72h.html": {
-   "title": "Kit d'urgence 72h : liste à imprimer, checklist gratuite",
+   "title": "Checklist kit d'urgence 72h : liste à imprimer gratuitement",
    "description": "Checklist gratuite du kit d'urgence 72h à imprimer, tirée du guide public « Tous responsables ». Ou cochez-la en ligne, quantités adaptées à votre foyer.",
-   "source_title": "équipe SEO 1er déc. 2026",
-   "source_description": "corrigé",
+   "source_title": "CTR v38 (Gemini+DeepSeek+Claude)",
+   "source_description": "CTR v38 (Gemini+DeepSeek+Claude)",
    "intention": "outil",
    "requete": "checklist kit d'urgence 72h à imprimer",
    "secondaires": [
@@ -339,10 +339,10 @@
    "_commit_texte": "5d6783d"
   },
   "combien-eau-stocker-par-personne.html": {
-   "title": "Réserve d'eau en crise : combien de litres par personne ?",
-   "description": "Réserve d'eau en cas de crise : le guide « Tous responsables » prévoit 6 litres par personne en bouteilles pour 72 h. Tableau par foyer et conseils.",
-   "source_title": "équipe SEO 1er déc. 2026",
-   "source_description": "équipe SEO 1er déc. 2026",
+   "title": "Combien d'eau stocker par personne en cas de crise ? 6 L",
+   "description": "Le guide « Tous responsables » prévoit 6 litres d'eau par personne pour 72 h. Tableau par foyer et conseils pour stocker et renouveler sans se tromper.",
+   "source_title": "CTR v38 (Gemini+DeepSeek+Claude)",
+   "source_description": "CTR v38 (Gemini+DeepSeek+Claude)",
    "intention": "informationnelle",
    "requete": "combien d'eau stocker par personne",
    "secondaires": [
@@ -442,10 +442,10 @@
    "_commit_texte": "e242d22"
   },
   "coupure-electricite-que-faire.html": {
-   "title": "Coupure d'électricité longue : que faire ? Guide 72 h",
-   "description": "Que faire dès les premières minutes d’une coupure de courant. Conservation des aliments, chauffage, sécurité. + checklist du kit d’urgence 72h.",
-   "source_title": "équipe SEO 1er déc. 2026",
-   "source_description": "actuel conservé",
+   "title": "Coupure d'électricité longue : que faire pendant 72h ?",
+   "description": "Que faire dès les premières minutes d'une coupure de courant : conservation des aliments, chauffage, sécurité et checklist du kit d'urgence 72h.",
+   "source_title": "CTR v38 (Gemini+DeepSeek+Claude)",
+   "source_description": "CTR v38 (Gemini+DeepSeek+Claude)",
    "intention": "pratique",
    "requete": "que faire en cas de coupure d'électricité",
    "secondaires": [
@@ -619,10 +619,10 @@
    "_commit_texte": "5d6783d"
   },
   "entraide-voisins-crise.html": {
-   "title": "Préparation crise : entraide entre voisins, mode d’emploi",
-   "description": "Comment créer un réseau d’entraide de voisinage avant une crise. Ce que recommande le guide « Tous responsables » + outils concrets pour s’organiser.",
-   "source_title": "équipe SEO 1er déc. 2026",
-   "source_description": "actuel conservé",
+   "title": "Entraide entre voisins en crise : mode d'emploi simple",
+   "description": "Comment créer un réseau d'entraide de voisinage avant une crise. Ce que recommande le guide « Tous responsables » et des outils concrets pour s'organiser.",
+   "source_title": "CTR v38 (Gemini+DeepSeek+Claude)",
+   "source_description": "CTR v38 (Gemini+DeepSeek+Claude)",
    "intention": "pratique",
    "requete": "entraide entre voisins en cas de crise",
    "secondaires": [
@@ -705,9 +705,9 @@
   },
   "frigo-congelateur-coupure-electricite.html": {
    "title": "Combien de temps tient un frigo sans électricité ? 4 h",
-   "description": "Frigo fermé : environ 4 h. Congélateur plein : environ 48 h, à moitié plein : 24 h. Les bons gestes pendant la coupure et quoi jeter ensuite.",
-   "source_title": "équipe SEO 1er déc. 2026",
-   "source_description": "actuel conservé",
+   "description": "Un frigo fermé tient environ 4 heures, un congélateur plein jusqu'à 48 heures. Les bons réflexes pendant la coupure et les aliments à jeter ensuite.",
+   "source_title": "CTR v38 (Gemini+DeepSeek+Claude)",
+   "source_description": "CTR v38 (Gemini+DeepSeek+Claude)",
    "intention": "informationnelle",
    "requete": "combien de temps tient un frigo sans électricité",
    "secondaires": [
@@ -789,10 +789,10 @@
    "_commit_texte": "5d6783d"
   },
   "guide-tous-responsables-resume.html": {
-   "title": "Guide « Tous responsables » : le résumé clair et pratique",
-   "description": "Résumé du guide « Tous responsables » publié par le Gouvernement : se préparer, connaître les risques, réagir à l’alerte, s’entraider. L’essentiel en 5 minutes.",
-   "source_title": "actuel conservé",
-   "source_description": "actuel conservé",
+   "title": "Guide « Tous responsables » : le résumé clair en 5 minutes",
+   "description": "Résumé du guide officiel « Tous responsables » : se préparer, connaître les risques, réagir à l'alerte et s'entraider. L'essentiel en 5 minutes.",
+   "source_title": "CTR v38 (Gemini+DeepSeek+Claude)",
+   "source_description": "CTR v38 (Gemini+DeepSeek+Claude)",
    "intention": "informationnelle",
    "requete": "guide tous responsables résumé",
    "secondaires": [
@@ -822,10 +822,10 @@
    "_commit_texte": "5d6783d"
   },
   "index.html": {
-   "title": "Checklist kit d'urgence 72h gratuite et hors ligne | Tous prêts",
-   "description": "Checklist interactive et gratuite du kit d'urgence 72h : quantités d'eau et de vivres calculées selon votre foyer, hors ligne, aucune donnée envoyée.",
-   "source_title": "corrigé",
-   "source_description": "corrigé",
+   "title": "Kit d'urgence 72h : checklist gratuite et calcul par foyer",
+   "description": "Checklist 72h gratuite à cocher ou à imprimer : eau, nourriture, radio, papiers. Calcul automatique des quantités pour votre foyer, même hors ligne.",
+   "source_title": "CTR v38 (Gemini+DeepSeek+Claude)",
+   "source_description": "CTR v38 (Gemini+DeepSeek+Claude)",
    "intention": "outil",
    "requete": "checklist kit d'urgence 72h interactive",
    "secondaires": [
@@ -904,10 +904,10 @@
    "_commit_texte": "c03bb90"
   },
   "kit-de-survie-72h-pas-cher.html": {
-   "title": "Kit de survie 72h pas cher : le faire soi-même",
-   "description": "Comment constituer un vrai kit d’urgence 72h à moindre coût avec ce que vous avez déjà. Liste officielle + ce qu’il faut vraiment acheter. Sans gaspillage.",
-   "source_title": "actuel conservé",
-   "source_description": "actuel conservé",
+   "title": "Kit de survie 72h pas cher : le constituer sans gaspillage",
+   "description": "Constituer un vrai kit d'urgence 72h à moindre coût avec ce que vous avez déjà. Liste officielle et achats utiles, sans gaspillage ni matériel superflu.",
+   "source_title": "CTR v38 (Gemini+DeepSeek+Claude)",
+   "source_description": "CTR v38 (Gemini+DeepSeek+Claude)",
    "intention": "pratique",
    "requete": "kit de survie 72h pas cher",
    "secondaires": [
@@ -933,10 +933,10 @@
    "_commit_texte": "5d6783d"
   },
   "kit-de-survie-72h.html": {
-   "title": "Liste kit de survie 72h : complète, besoin par besoin",
-   "description": "Kit de survie 72h : la liste complète, besoin par besoin. Eau (6 L par personne), nourriture sans cuisson, radio, lampe, trousse et papiers importants.",
-   "source_title": "équipe SEO 1er déc. 2026",
-   "source_description": "actuel conservé",
+   "title": "Kit de survie 72h : liste complète, besoin par besoin",
+   "description": "Constituez votre kit de survie 72h : 6 L d'eau par personne, aliments sans cuisson, radio à piles, lampe, trousse et papiers. La liste complète par besoin.",
+   "source_title": "CTR v38 (Gemini+DeepSeek+Claude)",
+   "source_description": "CTR v38 (Gemini+DeepSeek+Claude)",
    "intention": "informationnelle",
    "requete": "kit de survie 72h liste complète",
    "secondaires": [
@@ -966,10 +966,10 @@
    "_commit_texte": "5d6783d"
   },
   "kit-de-survie-gouvernement-pdf.html": {
-   "title": "Kit de survie gouvernement PDF : guide officiel + liste 72h",
-   "description": "Guide officiel « Tous responsables » (SGDSN) en PDF gratuit sur .gouv.fr : liens directs, contenu du kit 72h et checklist gratuite à imprimer.",
-   "source_title": "actuel conservé",
-   "source_description": "actuel conservé",
+   "title": "Kit de survie gouvernement PDF : guide officiel et liste 72h",
+   "description": "Guide officiel « Tous responsables » du SGDSN en PDF gratuit sur .gouv.fr : liens directs, contenu du kit 72h et checklist gratuite à imprimer.",
+   "source_title": "CTR v38 (Gemini+DeepSeek+Claude)",
+   "source_description": "CTR v38 (Gemini+DeepSeek+Claude)",
    "intention": "informationnelle",
    "requete": "kit de survie gouvernement pdf",
    "secondaires": [
@@ -1026,10 +1026,10 @@
    "_commit_texte": "5d6783d"
   },
   "kit-urgence-72h-gouvernement.html": {
-   "title": "Kit d'urgence 72h gouvernement gratuit : vrai ou faux ?",
-   "description": "L'État ne distribue aucun kit 72h gratuit : seul le guide « Tous responsables » (SGDSN) l'est. Pourquoi 72 heures, quoi stocker, quelles arnaques.",
-   "source_title": "équipe SEO 1er déc. 2026",
-   "source_description": "actuel conservé",
+   "title": "Kit d'urgence 72h gouvernement : gratuit, vrai ou arnaque ?",
+   "description": "L'État ne distribue pas de kit 72h gratuit : le guide « Tous responsables » du SGDSN, lui, est gratuit. Pourquoi 72 h, quoi stocker, quelles arnaques éviter.",
+   "source_title": "CTR v38 (Gemini+DeepSeek+Claude)",
+   "source_description": "CTR v38 (Gemini+DeepSeek+Claude)",
    "intention": "informationnelle",
    "requete": "kit d'urgence 72h gouvernement gratuit pourquoi",
    "secondaires": [
@@ -1534,10 +1534,10 @@
    "_commit_texte": "5d6783d"
   },
   "preparation-catastrophe-naturelle.html": {
-   "title": "Checklist préparation catastrophe naturelle : kit 72 h",
-   "description": "Inondation, tempête, séisme, feu de forêt, canicule : connaître les risques près de chez vous, préparer son kit 72 h et savoir réagir à l'alerte.",
-   "source_title": "équipe SEO 1er déc. 2026",
-   "source_description": "actuel conservé",
+   "title": "Préparation catastrophe naturelle : kit 72h et bons réflexes",
+   "description": "Inondation, tempête, séisme, feu de forêt ou canicule : connaître les risques près de chez vous, préparer un kit 72h et savoir réagir à l'alerte.",
+   "source_title": "CTR v38 (Gemini+DeepSeek+Claude)",
+   "source_description": "CTR v38 (Gemini+DeepSeek+Claude)",
    "intention": "pratique",
    "requete": "se préparer à une catastrophe naturelle",
    "secondaires": [
@@ -1683,10 +1683,10 @@
    "_commit_texte": "5d6783d"
   },
   "questions-reponses-kit-urgence.html": {
-   "title": "Kit d'urgence : vos questions pratiques, nos réponses",
-   "description": "Plus de réseau, toilettes sèches avec un seau, chauffe-eau comme réserve d'eau, talkies, rangement : réponses claires et visuels à partager.",
-   "source_title": "actuel conservé",
-   "source_description": "actuel conservé",
+   "title": "Questions fréquentes kit d'urgence 72h : réponses pratiques",
+   "description": "Coupure réseau, toilettes sèches, réserve d'eau du chauffe-eau, talkies, rangement : des réponses concrètes pour organiser votre kit 72h sans rien oublier.",
+   "source_title": "CTR v38 (Gemini+DeepSeek+Claude)",
+   "source_description": "CTR v38 (Gemini+DeepSeek+Claude)",
    "intention": "informationnelle",
    "requete": "questions kit d'urgence",
    "secondaires": [
@@ -1713,10 +1713,10 @@
    "_commit_texte": "5d6783d"
   },
   "radio-a-piles-kit-urgence.html": {
-   "title": "Radio à piles kit d’urgence : pourquoi c’est indispensable",
-   "description": "Pourquoi le guide officiel recommande une radio à piles dans le kit 72h. Critères de choix, stations à écouter et alternatives (manivelle, solaire).",
-   "source_title": "actuel conservé",
-   "source_description": "actuel conservé",
+   "title": "Radio à piles kit d'urgence : bien la choisir et l'utiliser",
+   "description": "Pourquoi le guide officiel recommande une radio à piles dans le kit 72h. Critères de choix, stations à écouter et alternatives manivelle ou solaire.",
+   "source_title": "CTR v38 (Gemini+DeepSeek+Claude)",
+   "source_description": "CTR v38 (Gemini+DeepSeek+Claude)",
    "intention": "informationnelle",
    "requete": "radio à piles kit d'urgence",
    "secondaires": [
@@ -1934,10 +1934,10 @@
    "date_modifiee": "2026-11-23"
   },
   "tempete-que-faire.html": {
-   "title": "Tempête : que faire avant, pendant et après ? Bons réflexes",
-   "description": "Consignes pratiques face à une tempête ou à des vents violents : vigilance, mise à l'abri, vérifications après le passage et kit d'urgence 72h.",
-   "source_title": "actuel conservé",
-   "source_description": "Gemini",
+   "title": "Tempête : que faire avant, pendant et après vents violents",
+   "description": "Comment protéger votre logement et votre famille face à une tempête ? Vigilance, mise à l'abri, kit 72h et vérifications après le passage.",
+   "source_title": "CTR v38 (Gemini+DeepSeek+Claude)",
+   "source_description": "CTR v38 (Gemini+DeepSeek+Claude)",
    "intention": "pratique",
    "requete": "que faire en cas de tempête",
    "secondaires": [
@@ -1964,9 +1964,9 @@
   },
   "tensions-internationales-se-preparer.html": {
    "title": "Tensions internationales : se préparer sans paniquer",
-   "description": "Tensions internationales : comment se préparer calmement, comme le recommande le guide « Tous responsables » ? Kit 72 h, informations fiables, entraide.",
-   "source_title": "actuel conservé",
-   "source_description": "actuel conservé",
+   "description": "Face aux tensions internationales, une préparation citoyenne calme, comme le recommande le guide « Tous responsables » : kit 72h, infos fiables, entraide.",
+   "source_title": "CTR v38 (Gemini+DeepSeek+Claude)",
+   "source_description": "CTR v38 (Gemini+DeepSeek+Claude)",
    "intention": "informationnelle",
    "requete": "tensions internationales comment se préparer",
    "secondaires": [
@@ -2076,10 +2076,10 @@
    "_commit_texte": "5d6783d"
   },
   "panne-numerique-cyberattaque-72h.html": {
-   "title": "Panne numérique, cyberattaque : tenir 72 h sans réseau",
-   "description": "Paiement par carte bloqué, réseau coupé, rumeurs : les 4 réflexes simples pour tenir 72 h pendant une panne numérique ou une cyberattaque, sans paniquer.",
-   "source_title": "rédaction v9",
-   "source_description": "rédaction v9",
+   "title": "Panne numérique : tenir 72h sans réseau ni carte bancaire",
+   "description": "Paiement par carte bloqué, réseau coupé, rumeurs : les réflexes simples pour tenir 72h pendant une panne numérique ou une cyberattaque, sans paniquer.",
+   "source_title": "CTR v38 (Gemini+DeepSeek+Claude)",
+   "source_description": "CTR v38 (Gemini+DeepSeek+Claude)",
    "intention": "pratique",
    "requete": "panne numérique que faire",
    "secondaires": [
