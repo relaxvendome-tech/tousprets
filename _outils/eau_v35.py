@@ -55,7 +55,39 @@ SECTIONS = f"""<!--v35-eau--><section id="tissu" aria-labelledby="tissu-t"><h2 i
 <p><strong>Le bon ordre</strong>{NB}: laisser reposer, préfiltrer au linge, filtrer, puis désinfecter (ébullition ou pastille) si l’eau peut contenir des virus.</p>
 </section><!--/v35-eau-->"""
 
+CHLORE = f"""<!--v35-chlore--><section id="javel-chlore" aria-labelledby="javel-chlore-t"><h2 id="javel-chlore-t">Eau de Javel et chlore de piscine : les doses pour l’eau de boisson</h2>
+<p>Sans pastilles, l’eau de Javel ordinaire ou certains produits de piscine permettent de désinfecter l’eau. C’est la méthode qu’utilisent l’Organisation mondiale de la santé (agence de l’ONU) et les organisations humanitaires dans les camps et les zones de catastrophe{NB}: on vise une petite quantité de chlore qui reste dans l’eau après 30{NB}minutes, preuve que les microbes ont été détruits.</p>
+<h3>Trois conditions avant de doser</h3>
+<ul class="check">
+<li><strong>Une eau claire</strong>{NB}: laissez reposer et passez-la au tissu. Dans une eau trouble, le chlore est «{NB}consommé{NB}» par les saletés et agit mal. Si elle reste un peu trouble, doublez la dose.</li>
+<li><strong>Un produit sans parfum, sans détergent, sans additif</strong>, et pas périmé (la Javel perd de sa force avec le temps et la chaleur).</li>
+<li><strong>30{NB}minutes d’attente</strong> avant de boire, à l’abri, récipient fermé (60{NB}minutes si l’eau est très froide).</li>
+</ul>
+<h3>Les doses</h3>
+<div class="cards"><div class="card"><h4><strong>Eau de Javel à 2,6{NB}%</strong> (bouteille «{NB}prête à l’emploi{NB}»)</h4><ul><li><strong>Préparation{NB}:</strong> directement</li><li><strong>Dose{NB}:</strong> <strong>2 gouttes par litre</strong>, soit 1{NB}ml pour 10{NB}litres (2{NB}ml pour un jerrican de 20{NB}litres)</li></ul></div><div class="card"><h4><strong>Berlingot de Javel concentrée à 9,6{NB}%</strong></h4><ul><li><strong>Préparation{NB}:</strong> <strong>jamais directement</strong>{NB}: versez le berlingot de 250{NB}ml dans une bouteille d’1{NB}litre et complétez avec 750{NB}ml d’eau{NB}: vous obtenez de la Javel à 2,6{NB}%</li><li><strong>Dose{NB}:</strong> ensuite comme la Javel à 2,6{NB}%</li></ul></div><div class="card"><h4><strong>Méthode des préfectures d’outre-mer</strong></h4><ul><li><strong>Préparation{NB}:</strong> un verre de 250{NB}ml de Javel à 2,6{NB}% dans 1{NB}litre d’eau (mélange à utiliser dans les 24{NB}h)</li><li><strong>Dose{NB}:</strong> <strong>6 gouttes de ce mélange par litre</strong></li></ul></div><div class="card"><h4><strong>Chlore de piscine «{NB}choc{NB}» en granulés : hypochlorite de calcium 65 à 70{NB}%</strong>, non stabilisé</h4><ul><li><strong>Préparation{NB}:</strong> solution-mère à 1{NB}%{NB}: 15{NB}g (une cuillère-doseuse de 20{NB}ml rase) dans 1{NB}litre d’eau{NB}; laissez reposer et ne prenez que le liquide clair du dessus</li><li><strong>Dose{NB}:</strong> <strong>2{NB}ml de solution-mère pour 10{NB}litres</strong> (une seringue sans aiguille aide à doser)</li></ul></div><div class="card"><h4><strong>Granulés de dichloroisocyanurate de sodium (NaDCC) à 55{NB}%</strong>, seulement si c’est le seul composant</h4><ul><li><strong>Préparation{NB}:</strong> solution-mère à 1{NB}%{NB}: 18{NB}g (une cuillère-doseuse de 20{NB}ml rase) dans 1{NB}litre d’eau</li><li><strong>Dose{NB}:</strong> <strong>2{NB}ml de solution-mère pour 10{NB}litres</strong></li></ul></div></div>
+<p>Ces doses apportent environ 1,5 à 2,5{NB}mg de chlore par litre. Les solutions-mères se préparent dans un récipient en plastique (le métal neutralise le chlore), à l’extérieur ou dans une pièce aérée, en versant le produit dans l’eau et jamais l’inverse{NB}; refaites-les chaque jour, étiquetez-les et rangez-les hors de portée des enfants. <strong>Une solution-mère ne se boit jamais.</strong></p>
+<h3>Vérifier que c’est bon</h3>
+<ul class="check">
+<li><strong>Après 30{NB}minutes, l’eau doit sentir légèrement le chlore.</strong> Si elle ne sent rien, remettez la même dose et attendez encore 15{NB}minutes.</li>
+<li><strong>Les bandelettes de test de piscine</strong> mesurent le «{NB}chlore libre{NB}»{NB}: les organisations humanitaires visent 0,5{NB}mg par litre après 30{NB}minutes (1{NB}mg si l’eau est calcaire, au pH supérieur à 8), et au moins 0,2{NB}mg.</li>
+<li>Si le goût est trop fort, laissez la bouteille ouverte quelques heures ou transvasez l’eau d’un récipient à l’autre.</li>
+<li>Le chlore disparaît en un jour environ{NB}: consommez l’eau traitée dans les 24{NB}heures ou retraitez-la.</li>
+</ul>
+<h3>Les produits de piscine à ne jamais utiliser pour boire</h3>
+<ul class="check">
+<li><strong>Les galets ou pastilles de chlore «{NB}lent{NB}»</strong> (acide trichloroisocyanurique){NB}: ils ne sont pas faits pour l’eau de boisson.</li>
+<li><strong>Les produits «{NB}multi-actions{NB}», anti-algues, floculants, au brome, à l’oxygène actif ou les correcteurs de pH</strong>{NB}: ils contiennent d’autres substances.</li>
+<li>Tout produit dont l’étiquette indique plusieurs substances actives ou un parfum.</li>
+</ul>
+<p class="warn"><strong>Danger{NB}:</strong> ne mélangez jamais deux produits chlorés entre eux (hypochlorite de calcium et dichloroisocyanurate, par exemple), ni du chlore avec du vinaigre, un acide, un détartrant ou de l’ammoniaque{NB}: risque de gaz toxique ou d’explosion. Stockez le chlore de piscine au sec, fermé, loin de la chaleur, des carburants et des produits ménagers.</p>
+<p><strong>Ce que le chlore ne fait pas</strong>{NB}: il ne retire ni les produits chimiques ni les métaux, et certains parasites (comme Cryptosporidium) lui résistent. Pour une eau de surface (rivière, citerne), le plus sûr est de la filtrer puis de la chlorer, ou de la faire bouillir. Si les autorités déclarent l’eau du robinet non consommable à cause d’une pollution chimique, ni le chlore ni l’ébullition ne la rendent potable{NB}: suivez leurs consignes.</p>
+</section><!--/v35-chlore-->"""
+
 FAQ = [
+    ("Combien de gouttes d’eau de Javel par litre d’eau pour la rendre potable ?",
+     "Avec de l’eau de Javel à 2,6 % sans parfum ni détergent : 2 gouttes par litre, soit 1 ml pour 10 litres, dans une eau claire. Mélangez, fermez et attendez 30 minutes : l’eau doit sentir légèrement le chlore. Un berlingot concentré à 9,6 % se dilue d’abord (250 ml dans 750 ml d’eau)."),
+    ("Peut-on utiliser du chlore de piscine pour l’eau de boisson ?",
+     "Seulement l’hypochlorite de calcium en granulés (65 à 70 %, non stabilisé) ou le dichloroisocyanurate de sodium pur, comme le font les organisations humanitaires : on prépare une solution-mère à 1 % (15 g d’hypochlorite de calcium par litre), puis on en met 2 ml pour 10 litres d’eau claire et on attend 30 minutes. Jamais de galets de chlore lent, de produits multi-actions ou anti-algues."),
     ("Un simple tissu suffit-il à rendre l’eau potable ?",
      "Non. Passer l’eau dans un tissu propre plié en plusieurs épaisseurs enlève le sable, la terre, les feuilles et les plus grosses saletés, ce qui aide à la désinfecter et protège les filtres. Mais il ne retient ni les microbes, ni les virus, ni les produits chimiques : il faut ensuite faire bouillir l’eau, utiliser une pastille ou un filtre."),
     ("Peut-on utiliser un filtre à eau avec de l’eau trouble ?",
@@ -75,13 +107,17 @@ def patch_page():
     rest = "<!--v35-eau-->" + SECTIONS[k:]
     j = s.index('<section id="ebullition"')
     s = s[:j] + tissu + s[j:]
+    s = re.sub(r"<!--v35-chlore-->.*?<!--/v35-chlore-->", "", s, flags=re.S)
+    i2 = s.index("</section>", s.index('<section id="pastilles"')) + len("</section>")
+    s = s[:i2] + CHLORE + s[i2:]
     i = s.index("</section>", s.index('<section id="filtres"')) + len("</section>")
     s = s[:i] + rest + s[i:]
     # sommaire
-    s = re.sub(r'<li><a href="#tissu">[^<]*</a></li>|<li><a href="#filtre-portable">[^<]*</a></li>|<li><a href="#gravitation">[^<]*</a></li>', '', s)
+    s = re.sub(r'<li><a href="#javel-chlore">[^<]*</a></li>|<li><a href="#tissu">[^<]*</a></li>|<li><a href="#filtre-portable">[^<]*</a></li>|<li><a href="#gravitation">[^<]*</a></li>', '', s)
     if 'href="#filtre-portable"' not in s:
         s = re.sub(r'(<li><a href="#filtres">[^<]*</a></li>)',
                    r'\1<li><a href="#filtre-portable">Le filtre à eau portable</a></li><li><a href="#gravitation">Les filtres à gravitation</a></li>', s, count=1)
+        s = re.sub(r'(<li><a href="#pastilles">[^<]*</a></li>)', r'\1<li><a href="#javel-chlore">Eau de Javel et chlore de piscine : les doses</a></li>', s, count=1)
         s = s.replace('<li><a href="#ebullition">', '<li><a href="#tissu">Avant tout : passer l’eau dans un tissu</a></li><li><a href="#ebullition">', 1)
     # FAQ visible
     fq = "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in FAQ)
@@ -118,6 +154,11 @@ def patch_app():
         a = t.index("const GEAR_ITEMS = [")
         b = t.index("];", a)
         t = t[:a] + t[a:b].rstrip() + ",\n  {name:'Filtre à eau (eau claire uniquement)', unit:'unités', target:1}\n" + t[b:]
+        d["js"][0]["t"] = t
+    if "Eau de Javel 2,6 % sans parfum" not in t:
+        a = t.index("const HEALTH_ITEMS = [")
+        b = t.index("];", a)
+        t = t[:a] + t[a:b].rstrip() + ",\n  {name:'Eau de Javel 2,6 % sans parfum (désinfecter l’eau : 2 gouttes/litre)', unit:'bouteilles', target:1}\n" + t[b:]
         d["js"][0]["t"] = t
     payload = json.dumps(d, ensure_ascii=False, separators=(",", ":"))
     if payload != raw:
