@@ -23,6 +23,11 @@ NEW_HEALTH = [
     "  {name:'Sciure ou litière pour chat (toilettes sèches, animaux)', unit:'sacs', target:1, perWeek:true},",
     "  {name:'Sacs poubelle épais (toilettes sèches, déchets)', unit:'rouleaux', target:1, perWeek:true}",
 ]
+NEW_GEAR = [
+    "  {name:'Sifflet (se signaler aux secours)', unit:'unités', target:1},",
+    "  {name:'Pastilles de purification de l’eau', unit:'boîtes', target:1},",
+    "  {name:'Ruban adhésif large (calfeutrer portes et fenêtres)', unit:'rouleaux', target:1}",
+]
 DUR = [(3, "72 h", "72 heures"), (7, "1 semaine", "1 semaine"), (14, "2 semaines", "2 semaines"),
        (30, "1 mois", "1 mois"), (90, "3 mois", "3 mois")]
 DIETS = [("", "Aucune préférence"), ("halal", "Halal"), ("sans-porc", "Sans porc"), ("vege", "Végétarien")]
@@ -39,6 +44,11 @@ def patch_app():
         b = t.index("];", a)
         body = t[a:b].rstrip()
         t = t[:a] + body + ",\n" + "\n".join(NEW_HEALTH) + "\n" + t[b:]
+        d["js"][0]["t"] = t
+    if "Sifflet (se signaler aux secours)" not in t:
+        a = t.index("const GEAR_ITEMS = [")
+        b = t.index("];", a)
+        t = t[:a] + t[a:b].rstrip() + ",\n" + "\n".join(NEW_GEAR) + "\n" + t[b:]
         d["js"][0]["t"] = t
     payload = json.dumps(d, ensure_ascii=False, separators=(",", ":"))
     if payload != raw:

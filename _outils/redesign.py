@@ -17,6 +17,7 @@ CAT = {
  "combien-eau-stocker-par-personne": ("bases", "droplets", "#1F5C8A", "#3C86B8", "Combien d'eau stocker"),
  "aliments-sans-cuisson-kit-urgence": ("bases", "utensils", "#8A5A1F", "#B98236", "Aliments sans cuisson"),
  "sac-de-secours": ("bases", "briefcase-medical", "#7A3B2E", "#A85A45", "Le sac de secours"),
+ "sac-urgence-croix-rouge-catakit": ("bases", "backpack", "#8A2E2E", "#B84A3F", "Le sac de la Croix-Rouge"),
  "kit-de-survie-72h-pas-cher": ("bases", "piggy-bank", "#5B6B2E", "#7E9142", "Un kit pas cher"),
  # Guide officiel
  "kit-de-survie-gouvernement-pdf": ("guide", "file-text", "#1E3A64", "#3462A3", "Le guide officiel en PDF"),
@@ -110,7 +111,7 @@ PILLARS = {"kit": "kit-de-survie-72h", "reagir": "reagir-en-cas-de-crise", "foye
            "equiper": "s-equiper-kit-urgence", "anticiper": "anticiper-s-entraider", "outremer": "preparation-outre-mer",
            "comprendre": "comprendre-s-informer"}
 UNIV = {
- "kit": ["kit-de-survie-72h","kit-urgence-72h-gouvernement","checklist-kit-urgence-72h","que-mettre-dans-un-kit-d-urgence","combien-eau-stocker-par-personne","aliments-sans-cuisson-kit-urgence","sac-de-secours","kit-de-survie-72h-pas-cher","kit-7-jours-strategie-europeenne-72h","kit-de-survie-gouvernement-pdf","argent-liquide-kit-urgence"],
+ "kit": ["kit-de-survie-72h","kit-urgence-72h-gouvernement","checklist-kit-urgence-72h","que-mettre-dans-un-kit-d-urgence","combien-eau-stocker-par-personne","aliments-sans-cuisson-kit-urgence","sac-de-secours","sac-urgence-croix-rouge-catakit","kit-de-survie-72h-pas-cher","kit-7-jours-strategie-europeenne-72h","kit-de-survie-gouvernement-pdf","argent-liquide-kit-urgence"],
  "reagir": [  # v6 : situations les plus urgentes d'abord (alerte, mise à l'abri, danger immédiat), puis les autres
   "signal-alerte-sirene","fr-alert-que-faire","confinement-que-faire","attaque-terroriste-que-faire","accident-nucleaire-iode",
   "feu-de-foret-que-faire","inondation-que-faire","seisme-que-faire","cyclone-que-faire","tempete-que-faire",
