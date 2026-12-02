@@ -72,7 +72,8 @@
   "entraide-voisins-crise": "Illustration : deux voisins portant ensemble des packs d'eau dans une cour d'immeuble : entraide entre voisins en cas de crise",
   "sac-urgence-croix-rouge-catakit": "Illustration : sac à dos d'urgence prêt près de la porte d'entrée : sac d'urgence et d'évacuation",
   "signal-alerte-sirene": "Illustration : sirène d'alerte de la population sur le toit d'une mairie : reconnaître le signal d'alerte",
-  "anticiper-s-entraider": "Illustration : famille préparant son plan d'urgence autour d'une carte et d'une liste : anticiper et s'entraider"
+  "anticiper-s-entraider": "Illustration : famille préparant son plan d'urgence autour d'une carte et d'une liste : anticiper et s'entraider",
+  "monoxyde-de-carbone-detecteur": "Illustration générée par IA : détecteur de monoxyde de carbone fixé au mur près d'une chaudière"
  },
  "cards": {
   "signal-alerte-sirene": "Illustration : le signal national d'alerte par sirène et les bons réflexes quand il retentit",
@@ -107,7 +108,8 @@
   "feu-casserole-debut-incendie": "Illustration : feu de casserole et début d'incendie, les bons gestes et l'extincteur",
   "toilettes-seches-hygiene-sans-eau": "Illustration : toilettes sèches d'urgence et hygiène sans eau pendant une coupure",
   "bloque-ascenseur-que-faire": "Illustration : bloqué dans un ascenseur, appuyer sur l'alarme et attendre les secours sans forcer les portes",
-  "coupure-eau-que-faire": "Illustration : coupure d'eau, que faire, économiser sa réserve et trouver de l'eau potable"
+  "coupure-eau-que-faire": "Illustration : coupure d'eau, que faire, économiser sa réserve et trouver de l'eau potable",
+  "monoxyde-de-carbone-detecteur": "Illustration : détecteur de monoxyde de carbone, gaz invisible et inodore"
  },
  "tempete-solaire-que-faire": "Illustration : tempête solaire, soleil et réseau électrique, les bons réflexes en cas de coupure",
  "black-out-que-faire": "Illustration : black-out, coupure de courant généralisée, les réflexes et le kit 72 h",

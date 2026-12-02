@@ -90,6 +90,7 @@ CAT = {
  "batterie-externe-station-electrique": ("materiel", "plug", "#2E4A5B", "#466E86", "Batterie et station électrique"),
  "couverture-de-survie": ("materiel", "thermometer-snowflake", "#6B5A2E", "#968046", "Couverture de survie"),
  "detecteur-de-fumee": ("materiel", "alarm-smoke", "#4A4A4A", "#6E6E6E", "Détecteur de fumée"),
+ "monoxyde-de-carbone-detecteur": ("materiel", "alarm-smoke", "#6B2E1F", "#9A4A35", "Monoxyde de carbone"),
  "purifier-eau-pastilles-filtre": ("materiel", "glass-water", "#1F5C8A", "#3C86B8", "Purifier l'eau"),
  "kit-7-jours-strategie-europeenne-72h": ("bases", "calendar-days", "#1E3A64", "#3462A3", "Tenir 7 jours"),
  "kit-urgence-guadeloupe": ("outremer", "tree-palm", "#1F6B6B", "#3A9494", "Guadeloupe"),
@@ -120,7 +121,7 @@ UNIV = {
   "canicule-que-faire","vague-de-froid-que-faire","coupure-electricite-que-faire","cyberattaque-que-faire","panne-numerique-cyberattaque-72h",
   "tensions-internationales-se-preparer","preparation-catastrophe-naturelle","couper-gaz-eau-electricite","bloque-ascenseur-que-faire","coupure-eau-que-faire","tempete-solaire-que-faire","black-out-que-faire"],
  "foyer": ["kit-urgence-72h-famille-appartement-voiture","kit-urgence-bebe","kit-urgence-enfants-ecole","kit-urgence-personne-agee","kit-urgence-handicap","kit-urgence-animaux","kit-urgence-voiture","plan-familial-mise-en-surete"],
- "equiper": ["radio-a-piles-kit-urgence","lampe-frontale-lanterne-kit-urgence","piles-kit-urgence","batterie-externe-station-electrique","recharger-telephone-coupure-courant","couverture-de-survie","detecteur-de-fumee","trousse-de-secours-kit-urgence","purifier-eau-pastilles-filtre","groupe-electrogene-securite","generateur-electrique-panneau-solaire","frigo-congelateur-coupure-electricite","feu-casserole-debut-incendie","toilettes-seches-hygiene-sans-eau"],
+ "equiper": ["radio-a-piles-kit-urgence","lampe-frontale-lanterne-kit-urgence","piles-kit-urgence","batterie-externe-station-electrique","recharger-telephone-coupure-courant","couverture-de-survie","detecteur-de-fumee","monoxyde-de-carbone-detecteur","trousse-de-secours-kit-urgence","purifier-eau-pastilles-filtre","groupe-electrogene-securite","generateur-electrique-panneau-solaire","frigo-congelateur-coupure-electricite","feu-casserole-debut-incendie","toilettes-seches-hygiene-sans-eau"],
  "anticiper": ["diagnostic-suis-je-pret","entraide-voisins-crise","arnaque-kit-urgence-gratuit"],
  "outremer": ["kit-urgence-guadeloupe","kit-urgence-martinique","kit-urgence-guyane","kit-urgence-la-reunion","kit-urgence-mayotte","kit-urgence-saint-martin-saint-barthelemy"],
  "comprendre": ["guide-tous-responsables-resume","questions-reponses-kit-urgence","glossaire-preparation-crise","sources","charte-editoriale","aide-application","pourquoi","licence-visuels"],
@@ -371,7 +372,7 @@ if __name__ == "__main__":
     # v17 : images_v17 (alt avec mot-clé, ImageObject name/caption/keywords, toutes les images dans sitemap.xml)
     # v8 : seo_v8 (titles, descriptions, JSON-LD, Guides complémentaires, sitemap ; données dans seo_v8.json)
     for _cmd in (["legal_v5.py"], ["nav_v4.py"], ["template_v4.py"], ["essentiels.py"], ["merge_now.py"], ["template_v4.py"],
-                 ["prevnext_v5.py"], ["v6_structure.py"], ["apply_landing.py", "@index"], ["webp.py", "--lazy"], ["typo_fr.py"], ["brand_v7.py"], ["seo_v8.py"], ["us_v10.py"], ["lisibilite_v9.py"], ["goatcounter.py"], ["droits_v11.py"], ["v13.py"], ["v14.py"], ["photos_v14.py"], ["photos_v36.py"], ["seo15.py"], ["images_v16.py"], ["images_v17.py"], ["pilier_v18.py"], ["landing_v21.py"], ["landing_v22.py"], ["landing_v23.py"], ["landing_v24.py"], ["landing_v25.py"], ["app_v19.py"], ["accueil_v30.py"], ["eau_v35.py"], ["accueil_v31.py"], ["seveso_v32.py"], ["org_v28.py"], ["ctr_v38.py"]):
+                 ["prevnext_v5.py"], ["v6_structure.py"], ["apply_landing.py", "@index"], ["webp.py", "--lazy"], ["typo_fr.py"], ["brand_v7.py"], ["seo_v8.py"], ["us_v10.py"], ["lisibilite_v9.py"], ["goatcounter.py"], ["droits_v11.py"], ["v13.py"], ["v14.py"], ["photos_v14.py"], ["photos_v36.py"], ["seo15.py"], ["images_v16.py"], ["images_v17.py"], ["pilier_v18.py"], ["landing_v21.py"], ["landing_v22.py"], ["landing_v23.py"], ["landing_v24.py"], ["landing_v25.py"], ["app_v19.py"], ["accueil_v30.py"], ["eau_v35.py"], ["accueil_v31.py"], ["seveso_v32.py"], ["org_v28.py"], ["ctr_v38.py"], ["newpages_v39.py", "--app", "--liens"]):
         _f = os.path.join(_o, _cmd[0])
         if os.path.exists(_f):
             _args = [os.path.join(SITE, "index.html")] if _cmd[1:] == ["@index"] else [SITE] + _cmd[1:]

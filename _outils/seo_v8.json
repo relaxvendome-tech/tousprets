@@ -70,7 +70,8 @@
   "black-out-que-faire": "Black-out : que faire ?",
   "sac-urgence-croix-rouge-catakit": "Le sac d'urgence de la Croix-Rouge (Catakit)",
   "generateur-electrique-panneau-solaire": "Générateur électrique ou panneau solaire : que choisir",
-  "accident-industriel-nuage-toxique": "Accident industriel, nuage toxique : que faire"
+  "accident-industriel-nuage-toxique": "Accident industriel, nuage toxique : que faire",
+  "monoxyde-de-carbone-detecteur": "Monoxyde de carbone et détecteur CO"
  },
  "pages": {
   "accessibilite.html": {
@@ -463,6 +464,7 @@
    "date_modifiee": "2026-12-01",
    "alt_hero": "Bougies allumées dans l'obscurité",
    "complementaires": [
+    "monoxyde-de-carbone-detecteur",
     "generateur-electrique-panneau-solaire",
     "black-out-que-faire",
     "groupe-electrogene-securite",
@@ -579,6 +581,7 @@
    "date_publiee": "2026-11-23",
    "date_modifiee": "2026-11-30",
    "complementaires": [
+    "monoxyde-de-carbone-detecteur",
     "feu-casserole-debut-incendie",
     "feu-de-foret-que-faire",
     "groupe-electrogene-securite",
@@ -777,6 +780,7 @@
    "date_publiee": "2026-11-23",
    "date_modifiee": "2026-11-23",
    "complementaires": [
+    "monoxyde-de-carbone-detecteur",
     "generateur-electrique-panneau-solaire",
     "black-out-que-faire",
     "coupure-electricite-que-faire",
@@ -2066,6 +2070,7 @@
    "date_modifiee": "2026-11-23",
    "alt_hero": "Village enneigé sous un ciel d'hiver",
    "complementaires": [
+    "monoxyde-de-carbone-detecteur",
     "combien-eau-stocker-par-personne",
     "couverture-de-survie",
     "coupure-electricite-que-faire",
@@ -2405,6 +2410,34 @@
     "radio-a-piles-kit-urgence"
    ],
    "date_verifiee": "2026-12-02"
+  },
+  "monoxyde-de-carbone-detecteur.html": {
+   "title": "Monoxyde de carbone : symptômes, dangers et détecteur CO",
+   "description": "Gaz invisible et inodore, le monoxyde de carbone tue une centaine de personnes par an en France. Symptômes, bons gestes et où placer un détecteur CO.",
+   "source_title": "Claude",
+   "source_description": "Claude (relu par Gemini et DeepSeek)",
+   "intention": "pratique",
+   "requete": "monoxyde de carbone",
+   "secondaires": [
+    "détecteur de monoxyde de carbone",
+    "symptômes intoxication monoxyde de carbone",
+    "détecteur CO obligatoire",
+    "où placer détecteur monoxyde de carbone",
+    "intoxication monoxyde de carbone que faire"
+   ],
+   "cannibalisation": [
+    "groupe-electrogene-securite",
+    "detecteur-de-fumee"
+   ],
+   "date_publiee": "2026-12-02",
+   "date_modifiee": "2026-12-02",
+   "complementaires": [
+    "detecteur-de-fumee",
+    "groupe-electrogene-securite",
+    "coupure-electricite-que-faire",
+    "vague-de-froid-que-faire"
+   ],
+   "date_verifiee": "2026-12-02"
   }
  },
  "familles": {
@@ -2471,7 +2504,8 @@
    "generateur-electrique-panneau-solaire",
    "frigo-congelateur-coupure-electricite",
    "feu-casserole-debut-incendie",
-   "toilettes-seches-hygiene-sans-eau"
+   "toilettes-seches-hygiene-sans-eau",
+   "monoxyde-de-carbone-detecteur"
   ],
   "anticiper": [
    "diagnostic-suis-je-pret",

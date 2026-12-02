@@ -57,7 +57,7 @@ SUBGROUPS = {
              ("Soins", ["trousse-de-secours-kit-urgence"]),
              ("Chaleur", ["couverture-de-survie"]),
              ("Hygiène", ["toilettes-seches-hygiene-sans-eau"]),
-             ("Sécurité incendie", ["detecteur-de-fumee", "feu-casserole-debut-incendie"])],
+             ("Sécurité incendie et monoxyde de carbone", ["detecteur-de-fumee", "monoxyde-de-carbone-detecteur", "feu-casserole-debut-incendie"])],
 }
 def grid(key, slugs):
     if key not in SUBGROUPS: return R.cards(slugs, short=True, eager=3)

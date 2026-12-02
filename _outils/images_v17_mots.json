@@ -743,5 +743,13 @@
   "accident industriel",
   "risque industriel",
   "site Seveso"
+ ],
+ "monoxyde-de-carbone-detecteur": [
+  "monoxyde de carbone",
+  "détecteur de monoxyde de carbone",
+  "détecteur CO",
+  "intoxication monoxyde de carbone",
+  "symptômes monoxyde de carbone",
+  "détecteur monoxyde de carbone obligatoire"
  ]
 }
