@@ -657,5 +657,11 @@
   "catakit croix rouge",
   "catakit contenu",
   "sac d'évacuation"
+ ],
+ "generateur-electrique-panneau-solaire": [
+  "générateur électrique",
+  "groupe électrogène",
+  "station électrique portable",
+  "panneau solaire portable"
  ]
 }

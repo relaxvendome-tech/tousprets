@@ -68,7 +68,8 @@
   "coupure-eau-que-faire": "Coupure d'eau : que faire ?",
   "tempete-solaire-que-faire": "Tempête solaire : que faire ?",
   "black-out-que-faire": "Black-out : que faire ?",
-  "sac-urgence-croix-rouge-catakit": "Le sac d'urgence de la Croix-Rouge (Catakit)"
+  "sac-urgence-croix-rouge-catakit": "Le sac d'urgence de la Croix-Rouge (Catakit)",
+  "generateur-electrique-panneau-solaire": "Générateur électrique ou panneau solaire : que choisir"
  },
  "pages": {
   "accessibilite.html": {
@@ -241,6 +242,7 @@
    "date_publiee": "2026-11-23",
    "date_modifiee": "2026-11-23",
    "complementaires": [
+    "generateur-electrique-panneau-solaire",
     "recharger-telephone-coupure-courant",
     "groupe-electrogene-securite",
     "coupure-electricite-que-faire",
@@ -458,6 +460,7 @@
    "date_modifiee": "2026-12-01",
    "alt_hero": "Bougies allumées dans l'obscurité",
    "complementaires": [
+    "generateur-electrique-panneau-solaire",
     "black-out-que-faire",
     "groupe-electrogene-securite",
     "frigo-congelateur-coupure-electricite",
@@ -714,6 +717,7 @@
    "date_publiee": "2026-11-23",
    "date_modifiee": "2026-11-30",
    "complementaires": [
+    "generateur-electrique-panneau-solaire",
     "black-out-que-faire",
     "coupure-electricite-que-faire",
     "aliments-sans-cuisson-kit-urgence",
@@ -769,6 +773,7 @@
    "date_publiee": "2026-11-23",
    "date_modifiee": "2026-11-23",
    "complementaires": [
+    "generateur-electrique-panneau-solaire",
     "black-out-que-faire",
     "coupure-electricite-que-faire",
     "batterie-externe-station-electrique",
@@ -2305,6 +2310,7 @@
    "date_publiee": "2026-12-01",
    "date_modifiee": "2026-12-01",
    "complementaires": [
+    "generateur-electrique-panneau-solaire",
     "coupure-electricite-que-faire",
     "kit-de-survie-72h",
     "frigo-congelateur-coupure-electricite",
@@ -2336,6 +2342,34 @@
     "kit-de-survie-72h",
     "trousse-de-secours-kit-urgence",
     "purifier-eau-pastilles-filtre"
+   ],
+   "date_verifiee": "2026-12-02"
+  },
+  "generateur-electrique-panneau-solaire.html": {
+   "title": "Générateur électrique ou panneau solaire : que choisir ?",
+   "description": "Groupe électrogène, station électrique, panneau solaire : lequel choisir en cas de coupure de courant, quelle puissance et les règles de sécurité.",
+   "source_title": "Claude",
+   "source_description": "Claude",
+   "intention": "commerciale-info",
+   "requete": "générateur électrique coupure de courant",
+   "secondaires": [
+    "groupe électrogène quelle puissance",
+    "station électrique portable",
+    "panneau solaire portable",
+    "générateur solaire",
+    "groupe électrogène inverter"
+   ],
+   "cannibalisation": [
+    "groupe-electrogene-securite",
+    "batterie-externe-station-electrique"
+   ],
+   "date_publiee": "2026-12-02",
+   "date_modifiee": "2026-12-02",
+   "complementaires": [
+    "groupe-electrogene-securite",
+    "batterie-externe-station-electrique",
+    "coupure-electricite-que-faire",
+    "black-out-que-faire"
    ],
    "date_verifiee": "2026-12-02"
   }
@@ -2400,6 +2434,7 @@
    "trousse-de-secours-kit-urgence",
    "purifier-eau-pastilles-filtre",
    "groupe-electrogene-securite",
+   "generateur-electrique-panneau-solaire",
    "frigo-congelateur-coupure-electricite",
    "feu-casserole-debut-incendie",
    "toilettes-seches-hygiene-sans-eau"

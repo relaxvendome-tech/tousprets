@@ -52,7 +52,7 @@ SUBGROUPS = {
  "reagir": [("Alerte et danger immédiat : les premiers gestes", R.UNIV["reagir"][:8]),
             ("Les autres situations", R.UNIV["reagir"][8:])],
  "equiper": [("Eau et aliments", ["purifier-eau-pastilles-filtre", "frigo-congelateur-coupure-electricite"]),
-             ("Lumière et énergie", ["lampe-frontale-lanterne-kit-urgence", "piles-kit-urgence", "batterie-externe-station-electrique", "groupe-electrogene-securite"]),
+             ("Lumière et énergie", ["lampe-frontale-lanterne-kit-urgence", "piles-kit-urgence", "batterie-externe-station-electrique", "groupe-electrogene-securite", "generateur-electrique-panneau-solaire"]),
              ("Communication", ["radio-a-piles-kit-urgence", "recharger-telephone-coupure-courant"]),
              ("Soins", ["trousse-de-secours-kit-urgence"]),
              ("Chaleur", ["couverture-de-survie"]),
