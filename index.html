@@ -890,6 +890,46 @@ details.v14-feat>summary{cursor:pointer;font-weight:700;min-height:48px;display:
 .v30-final .lp-btn{display:inline-block;width:auto;min-width:240px}
 .v30-final-t{font-size:1.25rem;font-weight:700;margin:0 0 12px}.v30-g{margin:10px 0 0;color:#4A5568;font-size:.95rem}
 </style>
+<style id="v42-css">
+/* v42 : accueil épuré (_outils/accueil_v42.py) */
+#screen-home .lp-hero.v42-hero{position:relative;background:var(--night,#0F2440);color:#fff;border-radius:20px;padding:44px 22px 36px;margin:0 0 22px;min-height:0;overflow:hidden}
+#screen-home .lp-hero.v42-hero::before,#screen-home .lp-hero.v42-hero::after{display:none}
+#screen-home .v42-hero .lp-hero-in{position:static;max-width:44rem;margin:0 auto;padding:0;background:none;text-align:left}
+#screen-home .v42-hero .v15-kicker{margin:0 0 14px;color:#F4B37A;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+#screen-home .v42-hero h1{margin:0 0 16px;color:#fff;font-size:clamp(2rem,1.2rem + 4.2vw,3.6rem);line-height:1.06;letter-spacing:-.02em;font-weight:800}
+#screen-home .v42-hl{color:#F0923A;display:block}
+#screen-home .v42-hero .lp-value{margin:0 0 24px;color:#D6DEE8;font-size:1.08rem;line-height:1.55;max-width:36rem;font-weight:400}
+#screen-home .v42-hero .lp-cta{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px}
+#screen-home .v42-hero .lp-btn{min-height:48px;display:inline-flex;align-items:center;padding:0 22px;border-radius:12px;font-weight:700;text-decoration:none}
+#screen-home .v42-hero .lp-btn1{background:var(--accent,#D9731A);color:#fff;border:0}
+#screen-home .v42-hero .lp-btn2{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+#screen-home .v42-hero .lp-btn2:hover{background:rgba(255,255,255,.1)}
+#screen-home .v42-hero .v30-mention{margin:0;color:#AEBBCD;font-size:13.5px}
+#screen-home .v42-hero .v30-mention a{color:#fff}
+#screen-home .v42-hero .v30-garanties{display:none}
+#screen-home .v30-sec{margin:46px 0 0}
+#screen-home .v30-sec .lp-h{font-size:clamp(1.35rem,1.1rem + 1vw,1.75rem);margin:0 0 14px;letter-spacing:-.01em}
+.v42-cards{display:grid;grid-template-columns:1fr;gap:10px;list-style:none;margin:0;padding:0}
+.v42-cards li{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;align-items:start;padding:16px;border:1px solid var(--line,#D6DEE8);border-radius:14px;background:var(--bg-raised,#fff)}
+.v42-cards .v42-em{grid-row:span 2;font-size:24px;line-height:1.2}
+.v42-cards b{font-size:16.5px}
+.v42-cards li>span:last-child{color:var(--text-dim,#4A5B72);font-size:15px;line-height:1.45}
+.v42-src{margin:10px 2px 0;font-size:13.5px;color:var(--text-dim,#4A5B72)}
+@media (min-width:700px){.v42-cards{grid-template-columns:repeat(3,1fr)}.v42-cards li{grid-template-columns:1fr}.v42-cards .v42-em{grid-row:auto}#screen-home .lp-hero.v42-hero{padding:64px 48px 52px}}
+#screen-home .v30-links{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#screen-home .v30-links li{margin:0}
+#screen-home .v30-links li a{display:flex;align-items:center;min-height:48px;height:100%;box-sizing:border-box}
+#screen-home .v30-links li.v30-two{grid-column:span 2}
+@media (min-width:700px){#screen-home .v30-links{grid-template-columns:repeat(3,1fr)}#screen-home .v30-links li.v30-two{grid-column:auto}}
+#screen-home .v30-paths{gap:10px}
+.v42-support{text-align:center}
+.v42-support p{margin:0;padding:14px 16px;border-radius:14px;background:var(--bg-soft,#EAF0F7);font-size:15px}
+.v42-support span{color:#D64545}
+.v42-support a{font-weight:700}
+#screen-home .v30-links{grid-auto-flow:row dense}
+@media (max-width:699px){#screen-home .v42-hero .lp-btn{flex:1 1 auto;justify-content:center}}
+@media (min-width:700px){#screen-home .v31-menu,#screen-home #v30-home{--v42w:min(1120px,calc(100vw - 48px));width:var(--v42w);max-width:none;margin-left:calc((100% - var(--v42w))/2)}#screen-home .v31-menu ul{width:100%}#screen-home .v31-menu ul{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}#screen-home .v31-menu a{flex-direction:row;min-height:44px;padding:8px 14px;font-size:14px;white-space:nowrap}}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#contenu">Aller au contenu</a>
@@ -910,14 +950,13 @@ details.v14-feat>summary{cursor:pointer;font-weight:700;min-height:48px;display:
 <!--v31-menu--><nav class="v31-menu" aria-label="Menu de l’application"><ul role="list"><li><a href="#app-start" data-v14go="prep"><svg aria-hidden="true" focusable="false" class="v31-ic" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <rect width="20" height="20" x="8" y="2" rx="1" ry="1" /> <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /> <path d="m9 14 2 2 4-4" /> </svg><span>Ma préparation</span></a></li><li><a href="#screen-scenarios" data-v14go="kit"><svg aria-hidden="true" focusable="false" class="v31-ic" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M13 5h8" /> <path d="M13 12h8" /> <path d="M13 19h8" /> <path d="m3 17 2 2 4-4" /> <path d="m3 7 2 2 4-4" /> </svg><span>Checklist 72 h</span></a></li><li><a href="#screen-profils" data-v14go="profils"><svg aria-hidden="true" focusable="false" class="v31-ic" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /> </svg><span>Mon foyer</span></a></li><li><a href="#screen-contacts" data-v14go="contacts"><svg aria-hidden="true" focusable="false" class="v31-ic" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /> </svg><span>Contacts</span></a></li><li><a href="#screen-guides" data-v14go="guides"><svg aria-hidden="true" focusable="false" class="v31-ic" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <circle cx="12" cy="12" r="10" /> <path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z" /> </svg><span>Bons réflexes</span></a></li><li><a href="tous-les-guides.html"><svg aria-hidden="true" focusable="false" class="v31-ic" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M12 5v16" /> <path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z" /> </svg><span>Guides</span></a></li></ul></nav><!--/v31-menu-->
 
     <section class="lp" id="landing" aria-labelledby="lpT">
-      <div class="lp-hero">
-        <picture><source srcset="img/photos/640/kit-7-jours-strategie-europeenne-72h.webp 640w, img/photos/kit-7-jours-strategie-europeenne-72h.webp 960w" sizes="100vw" type="image/webp"><img class="lp-hero-bg" src="img/photos/kit-7-jours-strategie-europeenne-72h.jpg" alt="Étagère de provisions dans un placard : kit 7 jours, stratégie européenne et kit 72 h" width="960" height="540" fetchpriority="high" decoding="async"></picture>
+      <div class="lp-hero v42-hero">
         <div class="lp-hero-in">
-          <p class="v15-kicker">Préparation 72 h</p>
-          <h1 id="lpT">Kit d’urgence 72 h : calculez les quantités exactes pour votre foyer</h1>
-          <p class="lp-value">Indiquez le nombre de personnes. Les quantités s’affichent immédiatement.</p>
+          <p class="v15-kicker">Gratuit · Hors ligne · Sans compte</p>
+          <h1 id="lpT">Votre kit d’urgence 72 h, <span class="v42-hl">calculé pour votre foyer.</span></h1>
+          <p class="lp-value">Indiquez qui vit chez vous : les quantités d’eau, de nourriture et d’équipement s’affichent tout de suite. Cochez ensuite ce que vous avez déjà.</p>
           <p class="lp-cta v14-cta"><a class="lp-btn lp-btn1" href="#v22-calc">Calculer ma liste</a><a class="lp-btn lp-btn2" href="reagir-en-cas-de-crise.html" data-v14go="guides">Bons réflexes</a></p>
-          <ul class="v30-garanties" role="list" aria-label="Garanties"><li>Gratuit</li><li>Sans inscription</li><li>Hors ligne</li><li>Sources officielles</li></ul><p class="v30-mention">Outil indépendant – Guide <a href="https://www.sgdsn.gouv.fr/publications/guide-tous-responsables">« Tous responsables »</a> (SGDSN)</p>
+          <p class="v30-mention">Outil citoyen indépendant, d’après le guide public <a href="https://www.sgdsn.gouv.fr/publications/guide-tous-responsables">« Tous responsables »</a> (SGDSN).</p>
         </div>
       </div>
 
@@ -1091,16 +1130,13 @@ details.v14-feat>summary{cursor:pointer;font-weight:700;min-height:48px;display:
  paint();
 })();
 </script>
-<!--/v31-stock--><p class="v22-cta"><a class="lp-btn lp-btn1 v22-go" href="#app-start" data-v14go="prep">Créer la checklist complète</a><small>Gratuit, sans inscription, vos réponses restent sur votre appareil.</small></p>
-</section>
-<!--/v31-stock--><p class="v22-cta"><a class="lp-btn lp-btn1 v22-go" href="#app-start" data-v14go="prep">Créer la checklist complète</a><small>Gratuit, sans inscription, vos réponses restent sur votre appareil.</small></p>
-</section>
 <div id="v30-home">
-<div class="lp-sec v30-sec" aria-labelledby="v30-72"><h2 class="lp-h" id="v30-72">Pourquoi 72 heures</h2><dl class="v30-dl"><div><dt>Définition</dt><dd>Réserve pour tenir 3 jours en autonomie (eau, électricité ou commerces coupés) ou évacuer.</dd></div><div><dt>Justification</dt><dd>Recommandation <a href="https://www.sgdsn.gouv.fr/publications/guide-tous-responsables">SGDSN</a> et <a href="https://commission.europa.eu/topics/preparedness_fr">stratégie européenne</a>. Délai pendant lequel les secours traitent les priorités.</dd></div><div><dt>Public</dt><dd>Tous les foyers. À adapter selon la composition.</dd></div></dl></div>
+<div class="lp-sec v30-sec" aria-labelledby="v30-72"><h2 class="lp-h" id="v30-72">Pourquoi 72 heures</h2><ul class="v42-cards" role="list"><li><span class="v42-em" aria-hidden="true">🚒</span><b>Les secours priorisent</b><span>Pendant une crise, ils vont d’abord vers les situations les plus graves.</span></li><li><span class="v42-em" aria-hidden="true">💧</span><b>Tenir sans réseau</b><span>Eau, repas, lumière et soins, le temps que l’électricité ou les commerces reviennent.</span></li><li><span class="v42-em" aria-hidden="true">🧭</span><b>Garder la tête froide</b><span>Ce qui est préparé à l’avance n’est plus à improviser dans l’urgence.</span></li></ul><p class="v42-src">Durée recommandée par le <a href="https://www.sgdsn.gouv.fr/publications/guide-tous-responsables">SGDSN</a> et la <a href="https://commission.europa.eu/topics/preparedness_fr">stratégie européenne de préparation</a>.</p></div>
 <div class="lp-sec v30-sec" aria-labelledby="v30-paths"><h2 class="lp-h" id="v30-paths">Par où commencer</h2><ol class="v30-paths" role="list"><li><a href="kit-de-survie-72h.html"><svg aria-hidden="true" focusable="false" class="v30-ic" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" > <path d="M4 10a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z" /> <path d="M8 10h8" /> <path d="M8 18h8" /> <path d="M8 22v-6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v6" /> <path d="M9 6V4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2" /> </svg><b>1. Préparer</b><span>Constituer le kit et organiser le foyer.</span><span class="v30-go">Préparation →</span></a></li><li><a href="reagir-en-cas-de-crise.html"><svg aria-hidden="true" focusable="false" class="v30-ic" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" > <circle cx="12" cy="12" r="10" /> <path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z" /> </svg><b>2. Réagir</b><span>Réflexes selon la situation.</span><span class="v30-go">Réflexes →</span></a></li><li><a href="comprendre-s-informer.html"><svg aria-hidden="true" focusable="false" class="v30-ic" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" > <path d="M12 5v16" /> <path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z" /> </svg><b>3. Comprendre</b><span>Risques et information.</span><span class="v30-go">Risques →</span></a></li></ol></div>
 <div class="lp-sec v30-sec" aria-labelledby="v30-sit"><h2 class="lp-h" id="v30-sit">Que faire en cas de</h2><ul class="v30-links" role="list"><li><a href="coupure-electricite-que-faire.html">Coupure d’électricité</a></li><li><a href="inondation-que-faire.html">Inondation</a></li><li><a href="canicule-que-faire.html">Canicule</a></li><li class="v30-two"><a href="tempete-que-faire.html">Tempête</a><span aria-hidden="true">/</span><a href="vague-de-froid-que-faire.html">Grand froid</a></li><li><a href="preparation-catastrophe-naturelle.html">Catastrophe naturelle</a></li><li><a href="entraide-voisins-crise.html">Entraide voisins</a></li></ul><p class="v30-more"><a href="reagir-en-cas-de-crise.html">Toutes les situations →</a></p></div>
 <div class="lp-sec v30-sec" aria-labelledby="v30-pub"><h2 class="lp-h" id="v30-pub">Adapter le kit</h2><ul class="v30-links" role="list"><li><a href="kit-urgence-bebe.html">Bébé</a></li><li><a href="kit-urgence-enfants-ecole.html">Enfants</a></li><li><a href="kit-urgence-personne-agee.html">Personnes âgées</a></li><li><a href="kit-urgence-handicap.html">Handicap</a></li><li><a href="kit-urgence-animaux.html">Animaux</a></li><li class="v30-two"><a href="kit-urgence-72h-famille-appartement-voiture.html">Appartement</a><span aria-hidden="true">/</span><a href="kit-urgence-voiture.html">Voiture</a></li></ul></div>
 <div class="lp-sec v30-sec" aria-labelledby="v30-res"><h2 class="lp-h" id="v30-res">Ressources</h2><ul class="v30-links" role="list"><li><a href="checklist-kit-urgence-72h.html">Checklist imprimable</a></li><li><a href="sac-de-secours.html">Sac d’évacuation</a></li><li><a href="combien-eau-stocker-par-personne.html">Quantité d’eau</a></li><li><a href="aliments-sans-cuisson-kit-urgence.html">Aliments sans cuisson</a></li><li><a href="plan-familial-mise-en-surete.html">Plan familial</a></li></ul></div>
+<div class="lp-sec v30-sec v42-support"><p><span aria-hidden="true">♥</span> Tous prêts est gratuit, sans publicité, tenu par une seule personne. <a href="soutenir.html">Soutenir le projet</a></p></div>
 <div class="lp-sec v30-sec v30-final"><p class="v30-final-t">Quantités calculées selon votre foyer.</p><p><a class="lp-btn lp-btn1" href="#v22-calc" data-v30="cta-final">Calculer ma liste</a></p><p class="v30-g">Gratuit · Sans inscription · Hors ligne</p></div>
 </div>
 <script id="v24-js">(function(){
@@ -1257,8 +1293,8 @@ window.tpAz={init:init};
 
   <style>.seo-about a{color:var(--text);text-decoration:underline}.seo-about h3{font-family:inherit;font-weight:700;margin:18px 0 6px}.seo-about .sa-list{display:grid;gap:4px 24px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}.seo-about .sa-cat h3{font-size:15px;margin:10px 0 2px}.seo-about .sa-cat ul{margin:0;padding-left:20px}</style><p class="note home-foot-note">Appli citoyenne indépendante, qui s'appuie sur le guide public « Tous responsables » (source citée). Ce n'est pas une application de l'État et elle n'est pas validée par lui. Information générale : ne remplace ni les consignes des autorités ni un avis médical. Urgence : 112.</p>
 <footer class="legal">
-    V1 gratuite — tout reste enregistré uniquement sur cet appareil, rien n'est envoyé en ligne, aucune publicité.<br>
-    Contenu inspiré des recommandations publiques de la Croix-Rouge / CICR et de guides officiels de protection civile. En cas de doute, suis toujours les consignes des autorités locales.<br>
+    Gratuit — tout reste enregistré uniquement sur cet appareil, rien n'est envoyé en ligne, aucune publicité.<br>
+    Contenu inspiré des recommandations publiques de la Croix-Rouge / CICR et de guides officiels de protection civile. En cas de doute, suivez toujours les consignes des autorités locales.<br>
     <a href="confidentialite.html">Confidentialité</a> · <a href="mentions-legales.html">Mentions légales</a> · <a href="accessibilite.html">Accessibilité</a> · <a href="soutenir.html">Soutenir</a> · <a href="licence-visuels.html">Droits d'auteur</a> · <a href="sources.html">Sources et méthode</a> · <a href="pourquoi.html">Pourquoi cette appli</a><br><a href="diagnostic-suis-je-pret.html">Test : suis-je prêt ?</a> · <a href="tous-les-guides.html">Tous nos guides</a> · <a href="kit-de-survie-72h.html">Kit de survie 72h : la liste</a> · <a href="kit-urgence-72h-gouvernement.html">Le guide du gouvernement</a> · <a href="kit-de-survie-gouvernement-pdf.html">Kit de survie du gouvernement (PDF)</a> · <a href="fr-alert-que-faire.html">Alerte FR-Alert : que faire</a> · <a href="checklist-kit-urgence-72h.html">Checklist à imprimer</a> · <a href="kit-urgence-72h-famille-appartement-voiture.html">Kit selon votre situation</a> · <a href="kit-de-survie-72h-pas-cher.html">Kit pas cher</a><br><a href="coupure-electricite-que-faire.html">Coupure d'électricité</a> · <a href="inondation-que-faire.html">Inondation</a> · <a href="canicule-que-faire.html">Canicule</a> · <a href="sac-de-secours.html">Sac de secours</a> · <a href="radio-a-piles-kit-urgence.html">Radio à piles</a> · <a href="entraide-voisins-crise.html">Entraide entre voisins</a>
   </footer>
 </main>
