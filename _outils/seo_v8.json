@@ -71,7 +71,8 @@
   "sac-urgence-croix-rouge-catakit": "Le sac d'urgence de la Croix-Rouge (Catakit)",
   "generateur-electrique-panneau-solaire": "Générateur électrique ou panneau solaire : que choisir",
   "accident-industriel-nuage-toxique": "Accident industriel, nuage toxique : que faire",
-  "monoxyde-de-carbone-detecteur": "Monoxyde de carbone et détecteur CO"
+  "monoxyde-de-carbone-detecteur": "Monoxyde de carbone et détecteur CO",
+  "radioamateurs-adrasec-black-out": "Radioamateurs et ADRASEC en cas de black-out"
  },
  "pages": {
   "accessibilite.html": {
@@ -1736,6 +1737,7 @@
    "date_modifiee": "2026-11-23",
    "alt_hero": "Main allumant une petite radio portable posée sur un bureau",
    "complementaires": [
+    "radioamateurs-adrasec-black-out",
     "tempete-solaire-que-faire",
     "piles-kit-urgence",
     "lampe-frontale-lanterne-kit-urgence",
@@ -2099,6 +2101,7 @@
    "date_modifiee": "2026-11-30",
    "alt_hero": "Écran d'ordinateur affichant des lignes de code",
    "complementaires": [
+    "radioamateurs-adrasec-black-out",
     "tempete-solaire-que-faire",
     "cyberattaque-que-faire",
     "coupure-electricite-que-faire",
@@ -2320,6 +2323,7 @@
    "date_publiee": "2026-12-01",
    "date_modifiee": "2026-12-01",
    "complementaires": [
+    "radioamateurs-adrasec-black-out",
     "generateur-electrique-panneau-solaire",
     "coupure-electricite-que-faire",
     "kit-de-survie-72h",
@@ -2438,6 +2442,35 @@
     "vague-de-froid-que-faire"
    ],
    "date_verifiee": "2026-12-02"
+  },
+  "radioamateurs-adrasec-black-out.html": {
+   "title": "Radioamateurs et ADRASEC : communiquer en cas de black-out",
+   "description": "Quand téléphone et internet tombent, les radioamateurs des ADRASEC assurent des liaisons pour le préfet. Leur rôle, comment les rejoindre, CB et PMR446.",
+   "source_title": "Claude",
+   "source_description": "Claude (relu par Gemini et DeepSeek)",
+   "intention": "informationnelle",
+   "requete": "radioamateur black-out",
+   "secondaires": [
+    "ADRASEC",
+    "FNRASEC",
+    "radioamateur sécurité civile",
+    "devenir radioamateur",
+    "talkie-walkie PMR446 sans licence",
+    "CB canal 9 urgence",
+    "communiquer sans réseau"
+   ],
+   "cannibalisation": [
+    "radio-a-piles-kit-urgence"
+   ],
+   "date_publiee": "2026-12-02",
+   "date_modifiee": "2026-12-02",
+   "complementaires": [
+    "radio-a-piles-kit-urgence",
+    "black-out-que-faire",
+    "panne-numerique-cyberattaque-72h",
+    "entraide-voisins-crise"
+   ],
+   "date_verifiee": "2026-12-02"
   }
  },
  "familles": {
@@ -2505,7 +2538,8 @@
    "frigo-congelateur-coupure-electricite",
    "feu-casserole-debut-incendie",
    "toilettes-seches-hygiene-sans-eau",
-   "monoxyde-de-carbone-detecteur"
+   "monoxyde-de-carbone-detecteur",
+   "radioamateurs-adrasec-black-out"
   ],
   "anticiper": [
    "diagnostic-suis-je-pret",

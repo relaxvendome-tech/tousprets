@@ -751,5 +751,13 @@
   "intoxication monoxyde de carbone",
   "symptômes monoxyde de carbone",
   "détecteur monoxyde de carbone obligatoire"
+ ],
+ "radioamateurs-adrasec-black-out": [
+  "radioamateur",
+  "ADRASEC",
+  "FNRASEC",
+  "radioamateur sécurité civile",
+  "talkie-walkie PMR446",
+  "communiquer sans réseau black-out"
  ]
 }
