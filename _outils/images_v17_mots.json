@@ -663,5 +663,11 @@
   "groupe électrogène",
   "station électrique portable",
   "panneau solaire portable"
+ ],
+ "accident-industriel-nuage-toxique": [
+  "nuage toxique",
+  "accident industriel",
+  "risque industriel",
+  "site Seveso"
  ]
 }

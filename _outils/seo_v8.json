@@ -69,7 +69,8 @@
   "tempete-solaire-que-faire": "Tempête solaire : que faire ?",
   "black-out-que-faire": "Black-out : que faire ?",
   "sac-urgence-croix-rouge-catakit": "Le sac d'urgence de la Croix-Rouge (Catakit)",
-  "generateur-electrique-panneau-solaire": "Générateur électrique ou panneau solaire : que choisir"
+  "generateur-electrique-panneau-solaire": "Générateur électrique ou panneau solaire : que choisir",
+  "accident-industriel-nuage-toxique": "Accident industriel, nuage toxique : que faire"
  },
  "pages": {
   "accessibilite.html": {
@@ -107,6 +108,7 @@
    "date_modifiee": "2026-11-23",
    "alt_hero": "Centrale nucléaire avec ses tours de refroidissement, derrière des lignes à haute tension",
    "complementaires": [
+    "accident-industriel-nuage-toxique",
     "confinement-que-faire",
     "combien-eau-stocker-par-personne",
     "radio-a-piles-kit-urgence",
@@ -429,6 +431,7 @@
    "date_modifiee": "2026-11-23",
    "alt_hero": "Gouttes de pluie sur une vitre fermée",
    "complementaires": [
+    "accident-industriel-nuage-toxique",
     "combien-eau-stocker-par-personne",
     "radio-a-piles-kit-urgence",
     "aliments-sans-cuisson-kit-urgence",
@@ -690,6 +693,7 @@
    "date_modifiee": "2026-11-23",
    "alt_hero": "Mains tenant un smartphone au-dessus de documents et de graphiques",
    "complementaires": [
+    "accident-industriel-nuage-toxique",
     "signal-alerte-sirene",
     "confinement-que-faire",
     "accident-nucleaire-iode",
@@ -1900,6 +1904,7 @@
    "date_publiee": "2026-11-23",
    "date_modifiee": "2026-11-23",
    "complementaires": [
+    "accident-industriel-nuage-toxique",
     "fr-alert-que-faire",
     "confinement-que-faire",
     "radio-a-piles-kit-urgence",
@@ -2372,6 +2377,34 @@
     "black-out-que-faire"
    ],
    "date_verifiee": "2026-12-02"
+  },
+  "accident-industriel-nuage-toxique.html": {
+   "title": "Accident industriel, nuage toxique : que faire ?",
+   "description": "Nuage toxique ou accident industriel : reconnaître l'alerte, se mettre à l'abri, calfeutrer, ne pas chercher les enfants, et que faire après l'alerte.",
+   "source_title": "Claude",
+   "source_description": "Claude",
+   "intention": "pratique",
+   "requete": "nuage toxique que faire",
+   "secondaires": [
+    "accident industriel que faire",
+    "risque industriel consignes",
+    "site seveso alerte",
+    "mise à l'abri nuage toxique",
+    "fin d'alerte sirène"
+   ],
+   "cannibalisation": [
+    "confinement-que-faire"
+   ],
+   "date_publiee": "2026-12-02",
+   "date_modifiee": "2026-12-02",
+   "complementaires": [
+    "confinement-que-faire",
+    "signal-alerte-sirene",
+    "fr-alert-que-faire",
+    "plan-familial-mise-en-surete",
+    "radio-a-piles-kit-urgence"
+   ],
+   "date_verifiee": "2026-12-02"
   }
  },
  "familles": {
@@ -2394,6 +2427,7 @@
    "signal-alerte-sirene",
    "fr-alert-que-faire",
    "confinement-que-faire",
+   "accident-industriel-nuage-toxique",
    "attaque-terroriste-que-faire",
    "accident-nucleaire-iode",
    "feu-de-foret-que-faire",

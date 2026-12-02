@@ -80,6 +80,7 @@ CAT = {
  "feu-de-foret-que-faire": ("risques", "flame", "#A8461F", "#D0673A", "Feu de forêt"),
  "seisme-que-faire": ("risques", "activity", "#5B4A3A", "#836B56", "Séisme"),
  "accident-nucleaire-iode": ("risques", "radiation", "#6B6B1F", "#949436", "Accident nucléaire et iode"),
+ "accident-industriel-nuage-toxique": ("risques", "factory", "#5E4B6B", "#836A94", "Accident industriel et nuage toxique"),
  "cyclone-que-faire": ("risques", "tornado", "#2E4F6B", "#4A7396", "Cyclone"),
  "groupe-electrogene-securite": ("materiel", "plug-zap", "#3A3F4A", "#5D6576", "Groupe électrogène"),
  "generateur-electrique-panneau-solaire": ("equiper", "battery-charging", "#5B4A1E", "#8A7230", "Générateur et panneau solaire"),
@@ -114,7 +115,7 @@ PILLARS = {"kit": "kit-de-survie-72h", "reagir": "reagir-en-cas-de-crise", "foye
 UNIV = {
  "kit": ["kit-de-survie-72h","kit-urgence-72h-gouvernement","checklist-kit-urgence-72h","que-mettre-dans-un-kit-d-urgence","combien-eau-stocker-par-personne","aliments-sans-cuisson-kit-urgence","sac-de-secours","sac-urgence-croix-rouge-catakit","kit-de-survie-72h-pas-cher","kit-7-jours-strategie-europeenne-72h","kit-de-survie-gouvernement-pdf","argent-liquide-kit-urgence"],
  "reagir": [  # v6 : situations les plus urgentes d'abord (alerte, mise à l'abri, danger immédiat), puis les autres
-  "signal-alerte-sirene","fr-alert-que-faire","confinement-que-faire","attaque-terroriste-que-faire","accident-nucleaire-iode",
+  "signal-alerte-sirene","fr-alert-que-faire","confinement-que-faire","accident-industriel-nuage-toxique","attaque-terroriste-que-faire","accident-nucleaire-iode",
   "feu-de-foret-que-faire","inondation-que-faire","seisme-que-faire","cyclone-que-faire","tempete-que-faire",
   "canicule-que-faire","vague-de-froid-que-faire","coupure-electricite-que-faire","cyberattaque-que-faire","panne-numerique-cyberattaque-72h",
   "tensions-internationales-se-preparer","preparation-catastrophe-naturelle","couper-gaz-eau-electricite","bloque-ascenseur-que-faire","coupure-eau-que-faire","tempete-solaire-que-faire","black-out-que-faire"],
