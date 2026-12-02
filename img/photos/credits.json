@@ -296,14 +296,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Plecak_Hiker_50_L_HiMountain.jpg"
  },
  {
-  "slug": "frigo-congelateur-coupure-electricite",
-  "titre": "Food into a refrigerator - 20111002.jpg",
-  "auteur": "Bretwa",
-  "licence": "CC0",
-  "source": "wikimedia commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Food_into_a_refrigerator_-_20111002.jpg"
- },
- {
   "slug": "kit-urgence-saint-martin-saint-barthelemy",
   "titre": "Gustavia Harbour St Barthelemy.JPG",
   "auteur": "Kevin Gabbert",
@@ -472,14 +464,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:272_weather_solarpanel.JPG"
  },
  {
-  "slug": "trousse-de-secours-kit-urgence",
-  "titre": "Gauze bandage.png",
-  "auteur": "im_tau",
-  "licence": "CC0",
-  "source": "wikimedia commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Gauze_bandage.png"
- },
- {
   "slug": "kit-urgence-handicap",
   "titre": "Mobility aid in trail.jpg",
   "auteur": "New Brunswick / Nouveau-Brunswick",
@@ -577,6 +561,22 @@
  },
  {
   "slug": "anticiper-s-entraider",
+  "titre": "Illustration générée par intelligence artificielle",
+  "auteur": "Illustration générée par intelligence artificielle (Gemini)",
+  "licence": "Illustration générée par IA",
+  "source": "illustration générée par IA",
+  "page": ""
+ },
+ {
+  "slug": "trousse-de-secours-kit-urgence",
+  "titre": "Illustration générée par intelligence artificielle",
+  "auteur": "Illustration générée par intelligence artificielle (Gemini)",
+  "licence": "Illustration générée par IA",
+  "source": "illustration générée par IA",
+  "page": ""
+ },
+ {
+  "slug": "frigo-congelateur-coupure-electricite",
   "titre": "Illustration générée par intelligence artificielle",
   "auteur": "Illustration générée par intelligence artificielle (Gemini)",
   "licence": "Illustration générée par IA",

@@ -46,7 +46,8 @@ if __name__ == '__main__':
     base.images(S); n = pages(S); base.credits([x for x in S if not x.get('ia')])
     p = os.path.join(base.P, 'credits.json'); c = json.load(open(p, encoding='utf-8')); have = {x['slug'] for x in c}
     for x in S:
-        if x.get('ia') and x['k'] not in have:
+        if x.get('ia'):
+            c = [y for y in c if y['slug'] != x['k']]
             c.append({'slug': x['k'], 'titre': x['t'], 'auteur': x['by'], 'licence': x['lic'], 'source': 'illustration générée par IA', 'page': ''})
     json.dump(c, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('photos_v36 :', len(S), 'photos ;', n, 'pages modifiées')

@@ -128,14 +128,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:272_weather_solarpanel.JPG"
  },
  {
-  "k": "trousse-de-secours-kit-urgence",
-  "i": 2,
-  "titre": "Gauze bandage.png",
-  "licence": "CC0",
-  "auteur": "im_tau",
-  "page": "https://commons.wikimedia.org/wiki/File:Gauze_bandage.png"
- },
- {
   "k": "kit-urgence-handicap",
   "i": 1,
   "titre": "Mobility aid in trail.jpg",
@@ -243,6 +235,24 @@
  },
  {
   "k": "anticiper-s-entraider",
+  "i": 9,
+  "titre": "Illustration générée par intelligence artificielle",
+  "licence": "Illustration générée par IA",
+  "auteur": "Illustration générée par intelligence artificielle (Gemini)",
+  "page": "",
+  "ia": true
+ },
+ {
+  "k": "trousse-de-secours-kit-urgence",
+  "i": 9,
+  "titre": "Illustration générée par intelligence artificielle",
+  "licence": "Illustration générée par IA",
+  "auteur": "Illustration générée par intelligence artificielle (Gemini)",
+  "page": "",
+  "ia": true
+ },
+ {
+  "k": "frigo-congelateur-coupure-electricite",
   "i": 9,
   "titre": "Illustration générée par intelligence artificielle",
   "licence": "Illustration générée par IA",
