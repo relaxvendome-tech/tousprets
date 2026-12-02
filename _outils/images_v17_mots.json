@@ -43,7 +43,12 @@
   "signal d'alerte",
   "sirène d'alerte",
   "son sirène alerte",
-  "premier mercredi du mois sirène"
+  "premier mercredi du mois sirène",
+  "signal alerte sirène",
+  "sirène alerte France",
+  "test sirène mensuel",
+  "sirène nucléaire signification",
+  "alerte population sirène"
  ],
  "aide-application": [
   "application kit de survie",
@@ -116,7 +121,12 @@
   "anticiper une crise",
   "solidarité crise",
   "se préparer ensemble",
-  "entraide voisins"
+  "entraide voisins",
+  "anticiper et s'entraider",
+  "préparation crise France",
+  "plan familial urgence",
+  "entraide crise",
+  "résilience communauté"
  ],
  "diagnostic-suis-je-pret": [
   "test suis-je prêt",
@@ -130,7 +140,11 @@
   "entraide voisins",
   "entraide entre voisins crise",
   "solidarité voisinage",
-  "voisins coupure de courant"
+  "voisins coupure de courant",
+  "entraide voisins crise",
+  "réseau entraide quartier",
+  "solidarité de proximité",
+  "plan familial de mise en sécurité"
  ],
  "plan-familial-mise-en-surete": [
   "plan familial de mise en sécurité",
@@ -157,7 +171,11 @@
   "kit de survie",
   "liste kit de survie",
   "kit de survie 72h liste",
-  "sac de survie 72h"
+  "sac de survie 72h",
+  "kit de survie 72h",
+  "kit de survie france",
+  "kit d'urgence 72h",
+  "que mettre dans un kit de survie"
  ],
  "checklist-kit-urgence-72h": [
   "guide kit de survie",
@@ -278,7 +296,12 @@
   "kit de survie senior",
   "personne âgée canicule",
   "sénior coupure de courant",
-  "aide personne âgée crise"
+  "aide personne âgée crise",
+  "kit urgence personne âgée",
+  "aide personne âgée urgence",
+  "téléalarme senior",
+  "médicaments personne âgée urgence",
+  "plan urgence senior"
  ],
  "charte-editoriale": [
   "charte éditoriale",
@@ -293,7 +316,12 @@
   "contenu kit de survie",
   "kit de survie",
   "kit d'urgence",
-  "kit survie 72h"
+  "kit survie 72h",
+  "que mettre dans un kit d'urgence",
+  "kit d'urgence liste",
+  "contenu kit d'urgence",
+  "kit d'urgence 72h liste",
+  "préparer kit d'urgence"
  ],
  "purifier-eau-pastilles-filtre": [
   "purifier l'eau du robinet",
@@ -340,7 +368,12 @@
   "lampe frontale",
   "lanterne",
   "lampe kit de survie",
-  "lampe dynamo"
+  "lampe dynamo",
+  "lampe frontale rechargeable",
+  "lampe frontale puissante",
+  "lanterne de camping",
+  "lampe frontale led",
+  "lanterne urgence rechargeable"
  ],
  "couverture-de-survie": [
   "couverture de survie sens",
@@ -349,7 +382,10 @@
   "couverture de survie",
   "couverture de survie utilisation",
   "couverture thermique",
-  "couverture survie kit"
+  "couverture survie kit",
+  "couverture de survie mylar",
+  "couverture de survie prix",
+  "couverture de survie utilité"
  ],
  "trousse-de-secours-kit-urgence": [
   "trousse de secours complète",
@@ -360,7 +396,10 @@
   "trousse de premiers secours",
   "contenu trousse de secours",
   "trousse de secours maison",
-  "trousse kit de survie"
+  "trousse kit de survie",
+  "trousse premiers secours contenu",
+  "trousse secours maison",
+  "trousse premiers secours prix"
  ],
  "vague-de-froid-que-faire": [
   "vague de froid france",
@@ -459,7 +498,12 @@
   "handicap crise",
   "personne handicapée urgence",
   "kit de survie handicap",
-  "accessibilité urgence"
+  "accessibilité urgence",
+  "kit urgence handicap",
+  "urgence personne handicapée",
+  "plan d'évacuation handicap",
+  "batterie fauteuil roulant",
+  "matériel médical urgence"
  ],
  "kit-urgence-voiture": [
   "kit de survie voiture hiver",
@@ -515,7 +559,11 @@
   "risques guyane",
   "inondation guyane",
   "kit de survie guyane",
-  "préparation guyane"
+  "préparation guyane",
+  "kit urgence Guyane",
+  "préparation cyclone Guyane",
+  "inondation Guyane urgence",
+  "sécurité civile Guyane"
  ],
  "kit-urgence-la-reunion": [
   "kit d'urgence la réunion",
@@ -544,14 +592,23 @@
   "piles aa",
   "piles alcalines",
   "stock de piles",
-  "piles lampe radio"
+  "piles lampe radio",
+  "piles aa rechargeables",
+  "piles aaa",
+  "piles lithium",
+  "batterie externe",
+  "chargeur piles rechargeables"
  ],
  "preparation-outre-mer": [
   "kit d'urgence outre-mer",
   "cyclone outre-mer",
   "risques outre-mer",
   "préparation outre-mer",
-  "kit de survie antilles"
+  "kit de survie antilles",
+  "préparation cyclone outre-mer",
+  "kit urgence outre-mer",
+  "cyclone préparation",
+  "sécurité civile outre-mer"
  ],
  "proteger-son-foyer": [
   "protéger sa maison des incendies",
@@ -560,7 +617,12 @@
   "sécuriser son logement",
   "protéger son foyer",
   "prévention risques maison",
-  "maison sécurité crise"
+  "maison sécurité crise",
+  "protéger son logement inondation",
+  "protection habitation tempête",
+  "sécuriser son domicile",
+  "prévention incendie maison",
+  "protection contre le vent"
  ],
  "tensions-internationales-se-preparer": [
   "tensions internationales actuelles",
@@ -650,19 +712,31 @@
   "black-out que faire",
   "coupure de courant généralisée",
   "black-out France",
-  "kit black-out"
+  "kit black-out",
+  "blackout que faire",
+  "panne électrique que faire",
+  "coupure courant urgence",
+  "préparer blackout",
+  "blackout France conseils"
  ],
  "sac-urgence-croix-rouge-catakit": [
   "sac d'urgence croix rouge",
   "catakit croix rouge",
   "catakit contenu",
-  "sac d'évacuation"
+  "sac d'évacuation",
+  "sac urgence Croix-Rouge",
+  "Catakit Croix-Rouge",
+  "kit urgence Croix-Rouge",
+  "sac évacuation urgence",
+  "trousse premiers secours Croix-Rouge"
  ],
  "generateur-electrique-panneau-solaire": [
   "générateur électrique",
   "groupe électrogène",
   "station électrique portable",
-  "panneau solaire portable"
+  "panneau solaire portable",
+  "générateur solaire",
+  "groupe électrogène prix"
  ],
  "accident-industriel-nuage-toxique": [
   "nuage toxique",

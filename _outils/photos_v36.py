@@ -11,9 +11,7 @@ ROOT = sys.argv[1] if len(sys.argv) > 1 else base.ROOT
 base.ROOT = ROOT
 base.P = os.path.join(ROOT, 'img', 'photos')
 base.SRC = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'photos_v36')
-EXCLUS = {'trousse-de-secours-kit-urgence',  # emblème de la croix rouge : protégé, on garde le dessin
-          'generateur-electrique-panneau-solaire',  # photo d'origine américaine : on garde le dessin
-          'sac-urgence-croix-rouge-catakit'}  # même photo déjà utilisée par kit-de-survie-72h-pas-cher
+EXCLUS = set()  # les photos écartées (croix rouge, origine américaine, doublon) ont été retirées de sel_v36.json
 
 def sel():
     s = json.load(open(os.path.join(base.SRC, 'sel_v36.json'), encoding='utf-8'))

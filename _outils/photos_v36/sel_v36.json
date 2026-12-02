@@ -72,14 +72,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Toilet_paper_20101110.jpg"
  },
  {
-  "k": "trousse-de-secours-kit-urgence",
-  "i": 0,
-  "titre": "Plastic First-aid box.jpg",
-  "licence": "CC0",
-  "auteur": "Beendy234",
-  "page": "https://commons.wikimedia.org/wiki/File:Plastic_First-aid_box.jpg"
- },
- {
   "k": "comprendre-s-informer",
   "i": 2,
   "titre": "Geolog portable radio.jpg",
@@ -96,14 +88,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Incendie_for%C3%AAt_de_Fontainebleau,_23-7-11_-_btv1b6916645n.jpg"
  },
  {
-  "k": "generateur-electrique-panneau-solaire",
-  "i": 1,
-  "titre": "F6 Camp, Lake Fryxell 2013 03.jpg",
-  "licence": "Public domain",
-  "auteur": "Peter Rejcek, NSF",
-  "page": "https://commons.wikimedia.org/wiki/File:F6_Camp,_Lake_Fryxell_2013_03.jpg"
- },
- {
   "k": "reagir-en-cas-de-crise",
   "i": 2,
   "titre": "Renault Sapeurs-Pompiers de Paris.JPG",
@@ -112,19 +96,59 @@
   "page": "https://commons.wikimedia.org/wiki/File:Renault_Sapeurs-Pompiers_de_Paris.JPG"
  },
  {
-  "k": "sac-urgence-croix-rouge-catakit",
-  "i": 0,
-  "titre": "Plecak Hiker 50 L HiMountain.jpg",
-  "licence": "CC0",
-  "auteur": "WrS.tm.pl",
-  "page": "https://commons.wikimedia.org/wiki/File:Plecak_Hiker_50_L_HiMountain.jpg"
- },
- {
   "k": "tempete-solaire-que-faire",
   "i": 1,
   "titre": "Lofoten, Norway (Unsplash).jpg",
   "licence": "CC0",
   "auteur": "Johannes Groll followhansi",
   "page": "https://commons.wikimedia.org/wiki/File:Lofoten,_Norway_(Unsplash).jpg"
+ },
+ {
+  "k": "kit-urgence-personne-agee",
+  "i": 1,
+  "titre": "Pill organising safe.png",
+  "licence": "CC0",
+  "auteur": "Ashashyou",
+  "page": "https://commons.wikimedia.org/wiki/File:Pill_organising_safe.png"
+ },
+ {
+  "k": "piles-kit-urgence",
+  "i": 1,
+  "titre": "Versch. Batterien.JPG",
+  "licence": "Public domain",
+  "auteur": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Versch._Batterien.JPG"
+ },
+ {
+  "k": "generateur-electrique-panneau-solaire",
+  "i": 4,
+  "titre": "272 weather solarpanel.JPG",
+  "licence": "CC0",
+  "auteur": "Christianjhart1",
+  "page": "https://commons.wikimedia.org/wiki/File:272_weather_solarpanel.JPG"
+ },
+ {
+  "k": "trousse-de-secours-kit-urgence",
+  "i": 2,
+  "titre": "Gauze bandage.png",
+  "licence": "CC0",
+  "auteur": "im_tau",
+  "page": "https://commons.wikimedia.org/wiki/File:Gauze_bandage.png"
+ },
+ {
+  "k": "kit-urgence-handicap",
+  "i": 1,
+  "titre": "Mobility aid in trail.jpg",
+  "licence": "Public domain",
+  "auteur": "New Brunswick / Nouveau-Brunswick",
+  "page": "https://commons.wikimedia.org/wiki/File:Mobility_aid_in_trail.jpg"
+ },
+ {
+  "k": "que-mettre-dans-un-kit-d-urgence",
+  "i": 0,
+  "titre": "First Aid Kit for Immediate Emergency Response 01.jpg",
+  "licence": "CC0",
+  "auteur": "ABORISADEADETONA",
+  "page": "https://commons.wikimedia.org/wiki/File:First_Aid_Kit_for_Immediate_Emergency_Response_01.jpg"
  }
 ]
