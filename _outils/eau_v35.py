@@ -15,7 +15,18 @@ APP = os.path.join(SITE, "app-v19.json")
 IDX = os.path.join(SITE, "index.html")
 NB = " "
 
-SECTIONS = f"""<!--v35-eau--><section id="filtre-portable" aria-labelledby="filtre-portable-t"><h2 id="filtre-portable-t">Le filtre à eau portable : toujours avec de l’eau claire</h2>
+SECTIONS = f"""<!--v35-eau--><section id="tissu" aria-labelledby="tissu-t"><h2 id="tissu-t">Avant tout : passer l’eau dans un simple tissu</h2>
+<p>Avant de faire bouillir l’eau, d’y mettre une pastille ou de la passer dans un filtre, <strong>commencez toujours par la verser à travers un simple tissu propre</strong>. C’est gratuit, ça prend une minute, et ça change tout.</p>
+<ul class="check">
+<li><strong>Ce que le tissu enlève</strong>{NB}: le sable, la terre, les feuilles, les brindilles, les insectes et une bonne partie des particules qui rendent l’eau trouble et sale.</li>
+<li><strong>Quel tissu</strong>{NB}: un torchon, un tee-shirt en coton, un mouchoir en tissu ou un filtre à café, plié en deux ou quatre épaisseurs. Plus il y a d’épaisseurs, mieux il retient.</li>
+<li><strong>Comment faire</strong>{NB}: laissez d’abord l’eau reposer quelques minutes pour que la terre tombe au fond, puis versez doucement le dessus à travers le tissu tendu sur un récipient propre, avec un élastique ou une ficelle.</li>
+<li><strong>Pourquoi c’est utile</strong>{NB}: une eau plus claire se désinfecte mieux (les pastilles et l’ébullition agissent moins bien dans une eau trouble) et elle ne bouche pas les filtres.</li>
+<li><strong>Après usage</strong>{NB}: rincez le tissu, faites-le sécher et gardez-le uniquement pour cet usage.</li>
+</ul>
+<p class="warn"><strong>Attention</strong>{NB}: le tissu nettoie l’eau, il ne la rend <strong>pas potable</strong>. Il ne retient ni les microbes, ni les virus, ni les produits chimiques. Il faut toujours la faire bouillir, la traiter avec une pastille ou la passer dans un filtre ensuite.</p>
+</section>
+<section id="filtre-portable" aria-labelledby="filtre-portable-t"><h2 id="filtre-portable-t">Le filtre à eau portable : toujours avec de l’eau claire</h2>
 <p>Paille, gourde ou petite pompe filtrante : ces filtres de randonnée contiennent une membrane très fine (environ 0,1 à 0,2{NB}micron) qui retient les bactéries et les parasites. Ils sont légers et ne demandent ni électricité ni produit. Mais ils ont une règle absolue{NB}: <strong>ils ne s’utilisent qu’avec de l’eau claire</strong>.</p>
 <ul class="check">
 <li><strong>Eau claire uniquement</strong>{NB}: une eau trouble ou boueuse bouche le filtre en quelques litres. Laissez-la d’abord reposer pour que la terre tombe au fond, puis versez le dessus à travers un filtre à café, un essuie-tout ou un linge propre, et seulement ensuite passez-la dans le filtre.</li>
@@ -45,6 +56,8 @@ SECTIONS = f"""<!--v35-eau--><section id="filtre-portable" aria-labelledby="filt
 </section><!--/v35-eau-->"""
 
 FAQ = [
+    ("Un simple tissu suffit-il à rendre l’eau potable ?",
+     "Non. Passer l’eau dans un tissu propre plié en plusieurs épaisseurs enlève le sable, la terre, les feuilles et les plus grosses saletés, ce qui aide à la désinfecter et protège les filtres. Mais il ne retient ni les microbes, ni les virus, ni les produits chimiques : il faut ensuite faire bouillir l’eau, utiliser une pastille ou un filtre."),
     ("Peut-on utiliser un filtre à eau avec de l’eau trouble ?",
      "Non. Un filtre à eau s’utilise toujours avec de l’eau claire : une eau trouble le bouche en quelques litres. Laissez-la reposer, préfiltrez-la à travers un filtre à café ou un linge propre, puis passez-la dans le filtre."),
     ("Qu’est-ce qu’un filtre à eau à gravitation ?",
@@ -56,23 +69,33 @@ def patch_page():
     s = open(PAGE, encoding="utf-8").read()
     o = s
     s = re.sub(r"<!--v35-eau-->.*?<!--/v35-eau-->", "", s, flags=re.S)
+    s = re.sub(r"<!--v35-tissu-->.*?<!--/v35-tissu-->", "", s, flags=re.S)
+    k = SECTIONS.index('<section id="filtre-portable"')
+    tissu = "<!--v35-tissu-->" + SECTIONS[len("<!--v35-eau-->"):k].rstrip() + "<!--/v35-tissu-->"
+    rest = "<!--v35-eau-->" + SECTIONS[k:]
+    j = s.index('<section id="ebullition"')
+    s = s[:j] + tissu + s[j:]
     i = s.index("</section>", s.index('<section id="filtres"')) + len("</section>")
-    s = s[:i] + SECTIONS + s[i:]
+    s = s[:i] + rest + s[i:]
     # sommaire
+    s = re.sub(r'<li><a href="#tissu">[^<]*</a></li>|<li><a href="#filtre-portable">[^<]*</a></li>|<li><a href="#gravitation">[^<]*</a></li>', '', s)
     if 'href="#filtre-portable"' not in s:
         s = re.sub(r'(<li><a href="#filtres">[^<]*</a></li>)',
                    r'\1<li><a href="#filtre-portable">Le filtre à eau portable</a></li><li><a href="#gravitation">Les filtres à gravitation</a></li>', s, count=1)
+        s = s.replace('<li><a href="#ebullition">', '<li><a href="#tissu">Avant tout : passer l’eau dans un tissu</a></li><li><a href="#ebullition">', 1)
     # FAQ visible
     fq = "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in FAQ)
-    if FAQ[0][0] not in s.split('id="faq"')[-1][:20000]:
+    fq = "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in FAQ if q not in s)
+    if fq:
         k = s.index('<h2 id="faq-t">')
         k = s.index("</h2>", k) + 5
         s = s[:k] + fq + s[k:]
     # FAQ JSON-LD
-    if '"name": "' + FAQ[0][0] not in s and '"name":"' + FAQ[0][0] not in s:
+    todo = [(q, a) for q, a in FAQ if '"name": "' + q not in s and '"name":"' + q not in s]
+    if todo:
         m = re.search(r'"@type": ?"FAQPage", ?"mainEntity": ?\[', s)
         if m:
-            add = "".join(json.dumps({"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}, ensure_ascii=False) + ", " for q, a in FAQ)
+            add = "".join(json.dumps({"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}, ensure_ascii=False) + ", " for q, a in todo)
             s = s[:m.end()] + add + s[m.end():]
     if s != o:
         open(PAGE, "w", encoding="utf-8").write(s)
