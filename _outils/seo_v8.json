@@ -72,7 +72,11 @@
   "generateur-electrique-panneau-solaire": "Générateur électrique ou panneau solaire : que choisir",
   "accident-industriel-nuage-toxique": "Accident industriel, nuage toxique : que faire",
   "monoxyde-de-carbone-detecteur": "Monoxyde de carbone et détecteur CO",
-  "radioamateurs-adrasec-black-out": "Radioamateurs et ADRASEC en cas de black-out"
+  "radioamateurs-adrasec-black-out": "Radioamateurs et ADRASEC en cas de black-out",
+  "se-chauffer-sans-electricite": "Se chauffer sans électricité",
+  "medicaments-traitement-crise": "Médicaments en crise",
+  "communiquer-sans-reseau": "Communiquer sans réseau",
+  "gerer-stress-crise": "Gérer le stress et les rumeurs en crise"
  },
  "pages": {
   "accessibilite.html": {
@@ -640,6 +644,7 @@
    "date_publiee": "2026-11-19",
    "date_modifiee": "2026-11-23",
    "complementaires": [
+    "gerer-stress-crise",
     "kit-urgence-personne-agee",
     "kit-urgence-handicap",
     "plan-familial-mise-en-surete",
@@ -1221,6 +1226,7 @@
    "date_publiee": "2026-11-23",
    "date_modifiee": "2026-11-23",
    "complementaires": [
+    "medicaments-traitement-crise",
     "recharger-telephone-coupure-courant",
     "batterie-externe-station-electrique",
     "entraide-voisins-crise",
@@ -1336,6 +1342,7 @@
    "date_publiee": "2026-11-23",
    "date_modifiee": "2026-11-23",
    "complementaires": [
+    "medicaments-traitement-crise",
     "canicule-que-faire",
     "vague-de-froid-que-faire",
     "entraide-voisins-crise",
@@ -1737,6 +1744,7 @@
    "date_modifiee": "2026-11-23",
    "alt_hero": "Main allumant une petite radio portable posée sur un bureau",
    "complementaires": [
+    "communiquer-sans-reseau",
     "radioamateurs-adrasec-black-out",
     "tempete-solaire-que-faire",
     "piles-kit-urgence",
@@ -1987,6 +1995,7 @@
    "date_modifiee": "2026-11-23",
    "alt_hero": "Carte de l'Europe reliée par des fils tendus entre des épingles",
    "complementaires": [
+    "gerer-stress-crise",
     "kit-7-jours-strategie-europeenne-72h",
     "combien-eau-stocker-par-personne",
     "radio-a-piles-kit-urgence",
@@ -2041,6 +2050,7 @@
    "date_publiee": "2026-11-23",
    "date_modifiee": "2026-11-23",
    "complementaires": [
+    "medicaments-traitement-crise",
     "sac-urgence-croix-rouge-catakit",
     "kit-urgence-bebe",
     "sac-de-secours",
@@ -2072,6 +2082,7 @@
    "date_modifiee": "2026-11-23",
    "alt_hero": "Village enneigé sous un ciel d'hiver",
    "complementaires": [
+    "se-chauffer-sans-electricite",
     "monoxyde-de-carbone-detecteur",
     "combien-eau-stocker-par-personne",
     "couverture-de-survie",
@@ -2323,6 +2334,8 @@
    "date_publiee": "2026-12-01",
    "date_modifiee": "2026-12-01",
    "complementaires": [
+    "communiquer-sans-reseau",
+    "se-chauffer-sans-electricite",
     "radioamateurs-adrasec-black-out",
     "generateur-electrique-panneau-solaire",
     "coupure-electricite-que-faire",
@@ -2436,6 +2449,7 @@
    "date_publiee": "2026-12-02",
    "date_modifiee": "2026-12-02",
    "complementaires": [
+    "se-chauffer-sans-electricite",
     "detecteur-de-fumee",
     "groupe-electrogene-securite",
     "coupure-electricite-que-faire",
@@ -2465,10 +2479,107 @@
    "date_publiee": "2026-12-02",
    "date_modifiee": "2026-12-02",
    "complementaires": [
+    "communiquer-sans-reseau",
     "radio-a-piles-kit-urgence",
     "black-out-que-faire",
     "panne-numerique-cyberattaque-72h",
     "entraide-voisins-crise"
+   ],
+   "date_verifiee": "2026-12-02"
+  },
+  "se-chauffer-sans-electricite.html": {
+   "title": "Se chauffer sans électricité : méthodes sûres en hiver",
+   "description": "Comment se chauffer sans électricité en hiver ou lors d'un black-out : pièce refuge, gestes sûrs, risques du monoxyde de carbone et signes d'hypothermie.",
+   "source_title": "Gemini/DeepSeek relu par Claude",
+   "source_description": "Gemini/DeepSeek relu par Claude",
+   "intention": "pratique",
+   "requete": "se chauffer sans électricité",
+   "secondaires": [
+    "chauffage sans électricité",
+    "black-out hiver chauffage",
+    "pièce refuge froid",
+    "hypothermie signes"
+   ],
+   "cannibalisation": [],
+   "date_publiee": "2026-12-02",
+   "date_modifiee": "2026-12-02",
+   "complementaires": [
+    "monoxyde-de-carbone-detecteur",
+    "vague-de-froid-que-faire",
+    "black-out-que-faire",
+    "couverture-de-survie"
+   ],
+   "date_verifiee": "2026-12-02"
+  },
+  "medicaments-traitement-crise.html": {
+   "title": "Médicaments en crise : réserve et gestion du traitement",
+   "description": "Comment constituer et gérer une réserve de médicaments vitaux en cas de crise : traitements chroniques, ordonnances, conservation et réflexes.",
+   "source_title": "Gemini/DeepSeek relu par Claude",
+   "source_description": "Gemini/DeepSeek relu par Claude",
+   "intention": "pratique",
+   "requete": "réserve de médicaments crise",
+   "secondaires": [
+    "médicaments kit d'urgence",
+    "ordonnance expirée pharmacien",
+    "insuline coupure de courant",
+    "traitement chronique crise"
+   ],
+   "cannibalisation": [],
+   "date_publiee": "2026-12-02",
+   "date_modifiee": "2026-12-02",
+   "complementaires": [
+    "trousse-de-secours-kit-urgence",
+    "kit-urgence-personne-agee",
+    "kit-urgence-handicap",
+    "kit-de-survie-72h"
+   ],
+   "date_verifiee": "2026-12-02"
+  },
+  "communiquer-sans-reseau.html": {
+   "title": "Communiquer sans réseau : solutions et organisation en crise",
+   "description": "Comment garder le contact sans mobile ni internet en crise : radio, talkies-walkies, organisation familiale et recours auprès des autorités en France.",
+   "source_title": "Gemini/DeepSeek relu par Claude",
+   "source_description": "Gemini/DeepSeek relu par Claude",
+   "intention": "pratique",
+   "requete": "communiquer sans réseau",
+   "secondaires": [
+    "talkie-walkie PMR446",
+    "réseau maillé LoRa Meshtastic",
+    "message satellite SOS",
+    "communication black-out famille"
+   ],
+   "cannibalisation": [],
+   "date_publiee": "2026-12-02",
+   "date_modifiee": "2026-12-02",
+   "complementaires": [
+    "radioamateurs-adrasec-black-out",
+    "radio-a-piles-kit-urgence",
+    "entraide-voisins-crise",
+    "black-out-que-faire"
+   ],
+   "date_verifiee": "2026-12-02"
+  },
+  "gerer-stress-crise.html": {
+   "title": "Gérer le stress et les rumeurs en crise : rester lucide",
+   "description": "Peur, anxiété, rumeurs : des réactions normales en crise. Adoptez des réflexes simples pour rester lucide, protéger vos proches et savoir demander de l'aide.",
+   "source_title": "Gemini/DeepSeek relu par Claude",
+   "source_description": "Gemini/DeepSeek relu par Claude",
+   "intention": "pratique",
+   "requete": "gérer le stress en crise",
+   "secondaires": [
+    "rumeurs crise",
+    "parler aux enfants crise",
+    "cellule d'urgence médico-psychologique",
+    "anxiété catastrophe"
+   ],
+   "cannibalisation": [],
+   "date_publiee": "2026-12-02",
+   "date_modifiee": "2026-12-02",
+   "complementaires": [
+    "entraide-voisins-crise",
+    "tensions-internationales-se-preparer",
+    "black-out-que-faire",
+    "plan-familial-mise-en-surete"
    ],
    "date_verifiee": "2026-12-02"
   }
@@ -2511,7 +2622,9 @@
    "couper-gaz-eau-electricite",
    "bloque-ascenseur-que-faire",
    "coupure-eau-que-faire",
-   "tempete-solaire-que-faire"
+   "tempete-solaire-que-faire",
+   "se-chauffer-sans-electricite",
+   "gerer-stress-crise"
   ],
   "foyer": [
    "kit-urgence-72h-famille-appartement-voiture",
@@ -2539,7 +2652,9 @@
    "feu-casserole-debut-incendie",
    "toilettes-seches-hygiene-sans-eau",
    "monoxyde-de-carbone-detecteur",
-   "radioamateurs-adrasec-black-out"
+   "radioamateurs-adrasec-black-out",
+   "medicaments-traitement-crise",
+   "communiquer-sans-reseau"
   ],
   "anticiper": [
    "diagnostic-suis-je-pret",

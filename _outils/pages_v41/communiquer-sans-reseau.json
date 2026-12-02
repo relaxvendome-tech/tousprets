@@ -1,0 +1,85 @@
+{
+ "slug": "communiquer-sans-reseau",
+ "title": "Communiquer sans réseau : solutions et organisation en crise",
+ "desc": "Comment garder le contact sans mobile ni internet en crise : radio, talkies-walkies, organisation familiale et recours auprès des autorités en France.",
+ "h1": "Communiquer sans réseau mobile ni internet",
+ "lead": "En cas de crise ou de coupure prolongée, les réseaux téléphoniques et internet peuvent s'interrompre rapidement. Anticiper des moyens simples et convenir de règles claires avec vos proches aide à garder le lien. Privilégiez toujours la simplicité, car un outil fiable et maîtrisé vaut mieux qu'un système complexe.",
+ "source": "Guide « Tous responsables » (SGDSN), service-public.fr, ANFR, pompiers, Croix-Rouge française",
+ "sections": [
+  [
+   "pourquoi-reseaux-coupent",
+   "Pourquoi les réseaux tombent vite en crise",
+   "\n\nLors d'un black-out ou d'une coupure d'électricité, les communications s'arrêtent souvent plus tôt que prévu. Votre box internet et votre téléphone fixe branché sur box cessent de fonctionner dès l'absence de courant.\n\nLes antennes relais disposent de batteries ou de groupes de secours, mais leur autonomie reste limitée. De plus, une panne numérique ou cyberattaque ou la saturation des appels peut bloquer les échanges en quelques minutes.\n\nÀ retenir : en situation tendue, gardez vos appels courts et privilégiez les SMS lorsque le réseau fonctionne encore partiellement.\n\n"
+  ],
+  [
+   "ecouter-radio",
+   "Écouter d'abord les informations officielles",
+   "\n\nAvant même de chercher à émettre, vous devez pouvoir recevoir les consignes des autorités. En cas de coupure durable, la radio reste un moyen essentiel pour suivre l'évolution de la situation.\n\nPrévoyez un récepteur autonome alimenté par piles ou dynamo, avec des piles de rechange. Retrouvez nos conseils détaillés sur la radio à piles dans le kit d'urgence et intégrez-la à votre kit de survie de 72 heures.\n\n"
+  ],
+  [
+   "talkies-pmr446",
+   "Talkies-walkies PMR446 sans licence",
+   "\n\nLes talkies-walkies PMR446 fonctionnent sans licence en France et en Europe. Ils utilisent la bande autour de 446 MHz avec une puissance limitée à 0,5 W et une antenne non amovible.\n\nPortée courte : quelques centaines de mètres en ville, davantage en terrain dégagé, variable selon le relief et les bâtiments.\n\nConformité : choisissez des appareils conformes à la réglementation européenne, vérifiée notamment auprès de l'ANFR.\n\nÉnergie : prévoyez des piles ou accus chargés et notez le canal choisi à l'avance.\n\n"
+  ],
+  [
+   "cb-et-lora",
+   "CB 27 MHz et réseaux maillés LoRa",
+   "\n\nD'autres solutions de proximité existent sans dépendre des opérateurs mobiles, chacune avec ses contraintes concrètes.\n\nSolution\tFonctionnement\tLimite principale\nCB (27 MHz)\tÉchanges vocaux sur la bande citoyenne 27 MHz sans licence.\tEncombrement des postes, taille du matériel et alimentation électrique à prévoir.\nRéseaux maillés LoRa\tPetits boîtiers échangeant de courts messages texte sur la bande 868 MHz à faible puissance en Europe.\tNécessite une préparation technique en amont, des batteries chargées et un maillage local suffisant.\n\nSi vous optez pour un système LoRa ou une CB, testez-le avant la crise. Une solution non maîtrisée sous tension risque de ne pas fonctionner le jour venu.\n\n"
+  ],
+  [
+   "satellite-limites",
+   "Messagerie et SOS par satellite : quelles limites ?",
+   "\n\nCertains téléphones récents et certains boîtiers dédiés permettent d'envoyer des messages courts ou une alerte SOS par satellite. Ce moyen peut dépanner lorsque les réseaux terrestres sont absents.\n\nLimites à connaître : il faut un ciel dégagé, un abonnement souvent requis et une transmission parfois lente. Ce n'est pas un réseau de secours universel pour toute la population.\n\n"
+  ],
+  [
+   "organisation-proches",
+   "S'organiser en famille et entre voisins",
+   "\n\nSans réseau, la coordination repose sur des accords simples pris à froid. Intégrez ces règles à votre plan familial de mise en sûreté et partagez-les avec votre entourage.\n\nFixer un canal et des horaires : convenez d'un canal radio ou talkie-walkie et de créneaux d'écoute courts (par exemple à heure fixe) pour économiser les batteries.\n\nDéfinir un point de rendez-vous : choisissez un lieu précis si chacun ne peut pas rentrer directement au domicile.\n\nLaisser un message écrit : convenez d'un endroit abrité et discret (chez un voisin de confiance ou sur un point convenu) pour déposer une note datée.\n\nDésigner un contact hors zone : choisissez un proche éloigné géographiquement qui centralise les nouvelles de chacun.\n\nL'entraide entre voisins en crise facilite aussi le repérage des personnes isolées, notamment via un kit d'urgence pour personne âgée, un kit d'urgence adapté au handicap ou un kit d'urgence pour bébé.\n\n"
+  ],
+  [
+   "secours-et-relais",
+   "Ce que les secours n'écoutent pas et qui relaye",
+   "\n\nLes services de secours n'assurent pas d'écoute permanente sur les talkies-walkies PMR446, la CB ou les réseaux LoRa personnels. Ne comptez pas sur ces canaux pour joindre directement les pompiers ou les forces de l'ordre.\n\nSi le 112 ou les numéros d'urgence ne répondent pas, déplacez-vous vers la mairie, une caserne de pompiers ou une brigade de gendarmerie lorsque la situation le permet. Pour les transmissions d'urgence organisées en lien avec les autorités, renseignez-vous sur les radioamateurs et l'ADRASEC en cas de black-out.\n\n"
+  ],
+  [
+   "autonomie-energie",
+   "Préserver l'énergie des appareils de communication",
+   "\n\nMême le meilleur moyen de communication devient inutile sans énergie. Éteignez les écrans et appareils non indispensables et limitez l'usage de la lampe du téléphone. Voir aussi : <a href=\"recharger-telephone-coupure-courant.html\">recharger son téléphone pendant une coupure de courant</a>.\n"
+  ]
+ ],
+ "faq": [
+  [
+   "Que faire si le téléphone mobile et internet ne fonctionnent plus ?",
+   "Commencez par allumer une radio à piles pour écouter les consignes officielles. Appliquez ensuite les règles convenues avec vos proches : horaires d'écoute, point de rendez-vous ou message écrit à un endroit prévu à l'avance."
+  ],
+  [
+   "Les secours écoutent-ils les talkies-walkies PMR446 ou la CB en cas de crise ?",
+   "Non, les services de secours n'assurent pas de veille sur les talkies-walkies PMR446, la CB ou les réseaux LoRa privés. Si le 112 est inaccessible et qu'il y a une urgence, rendez-vous à la mairie, chez les pompiers ou à la gendarmerie."
+  ],
+  [
+   "Quelle est la portée réelle d'un talkie-walkie PMR446 ?",
+   "La portée reste courte, souvent de quelques centaines de mètres en zone urbaine et davantage en espace dégagé. Les immeubles, les collines et la végétation réduisent fortement la distance de liaison."
+  ],
+  [
+   "Faut-il acheter un boîtier LoRa ou un téléphone satellite pour être prêt ?",
+   "Ce n'est pas indispensable si vous avez déjà une radio à piles et un plan d'organisation simple avec vos proches. Un boîtier LoRa demande une préparation technique et un téléphone satellite a des limites de couverture et de coût."
+  ],
+  [
+   "Comment prévenir sa famille si personne n'a de réseau ?",
+   "Désignez un contact extérieur à la zone touchée qui pourra recevoir des nouvelles par un canal encore actif. Prévoyez aussi un lieu de rendez-vous et un endroit convenu pour laisser un message écrit daté."
+  ],
+  [
+   "La simplicité est-elle vraiment préférable à du matériel sophistiqué ?",
+   "Oui, en situation de stress ou de coupure d'électricité, un moyen simple, robuste et déjà testé reste le plus fiable. Moins il y a de réglages, de comptes ou de dépendances techniques, plus vous gardez vos repères."
+  ]
+ ],
+ "nav_label": "Communiquer sans réseau",
+ "related": [
+  "radioamateurs-adrasec-black-out",
+  "radio-a-piles-kit-urgence",
+  "entraide-voisins-crise",
+  "black-out-que-faire",
+  "panne-numerique-cyberattaque-72h",
+  "plan-familial-mise-en-surete"
+ ]
+}

@@ -759,5 +759,34 @@
   "radioamateur sécurité civile",
   "talkie-walkie PMR446",
   "communiquer sans réseau black-out"
+ ],
+ "se-chauffer-sans-electricite": [
+  "se chauffer sans électricité",
+  "chauffage sans électricité",
+  "black-out hiver",
+  "comment se chauffer sans chauffage",
+  "pièce refuge froid",
+  "hypothermie"
+ ],
+ "medicaments-traitement-crise": [
+  "médicaments kit d'urgence",
+  "réserve de médicaments",
+  "ordonnance expirée pharmacie",
+  "insuline coupure de courant",
+  "traitement chronique crise"
+ ],
+ "communiquer-sans-reseau": [
+  "communiquer sans réseau",
+  "talkie-walkie PMR446",
+  "Meshtastic",
+  "SOS satellite",
+  "communication black-out"
+ ],
+ "gerer-stress-crise": [
+  "gérer le stress en crise",
+  "rumeurs fausses informations crise",
+  "parler aux enfants d'une crise",
+  "CUMP",
+  "anxiété"
  ]
 }

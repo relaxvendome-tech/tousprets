@@ -36,15 +36,18 @@ CAT = {
  "tempete-que-faire": ("risques", "wind", "#465A6B", "#6B8496", "Tempête"),
  "canicule-que-faire": ("risques", "sun", "#A8561F", "#D07B35", "Canicule"),
  "vague-de-froid-que-faire": ("risques", "snowflake", "#2E6B8A", "#5A9CBD", "Vague de froid"),
+ "se-chauffer-sans-electricite": ("risques", "flame", "#7A3B12", "#A65A24", "Se chauffer sans électricité"),
  "confinement-que-faire": ("risques", "house", "#4E4A6B", "#706A96", "Confinement"),
  "attaque-terroriste-que-faire": ("risques", "shield-alert", "#6B2E2E", "#934545", "Attaque terroriste"),
  "cyberattaque-que-faire": ("risques", "laptop", "#2E3A5B", "#4A5A86", "Cyberattaque"),
  "panne-numerique-cyberattaque-72h": ("risques", "wifi-off", "#2E3A5B", "#4A5A86", "Panne numérique : tenir 72 h"),
  "tensions-internationales-se-preparer": ("risques", "globe", "#2E5B5B", "#468686", "Tensions internationales"),
+ "gerer-stress-crise": ("risques", "brain", "#3E2F5B", "#5E4A8A", "Gérer le stress en crise"),
  "preparation-catastrophe-naturelle": ("risques", "mountain", "#4E5B2E", "#718446", "Catastrophe naturelle"),
  # Matériel et pratique
  "radio-a-piles-kit-urgence": ("materiel", "radio", "#5B3A2E", "#875845", "Radio à piles"),
  "radioamateurs-adrasec-black-out": ("materiel", "radio-tower", "#1F3A5B", "#2F5A8A", "Radioamateurs et ADRASEC"),
+ "communiquer-sans-reseau": ("materiel", "antenna", "#1F3A5B", "#2F5A8A", "Communiquer sans réseau"),
  "recharger-telephone-coupure-courant": ("materiel", "battery-charging", "#2E5B3A", "#468657", "Recharger son téléphone"),
  "frigo-congelateur-coupure-electricite": ("materiel", "refrigerator", "#2E4F6B", "#4A7396", "Frigo et congélateur"),
  "feu-casserole-debut-incendie": ("materiel", "fire-extinguisher", "#8A2E2E", "#B84A3F", "Feu de casserole"),
@@ -88,6 +91,7 @@ CAT = {
  "lampe-frontale-lanterne-kit-urgence": ("materiel", "flashlight", "#5B4A2E", "#866E45", "Lampe frontale et lanterne"),
  "piles-kit-urgence": ("materiel", "battery-full", "#2E5B3A", "#468657", "Les piles"),
  "trousse-de-secours-kit-urgence": ("materiel", "cross", "#8A2E2E", "#B84A3F", "Trousse de secours"),
+ "medicaments-traitement-crise": ("materiel", "pill", "#1F5B4A", "#2F8A70", "Médicaments en crise"),
  "batterie-externe-station-electrique": ("materiel", "plug", "#2E4A5B", "#466E86", "Batterie et station électrique"),
  "couverture-de-survie": ("materiel", "thermometer-snowflake", "#6B5A2E", "#968046", "Couverture de survie"),
  "detecteur-de-fumee": ("materiel", "alarm-smoke", "#4A4A4A", "#6E6E6E", "Détecteur de fumée"),
@@ -119,10 +123,10 @@ UNIV = {
  "reagir": [  # v6 : situations les plus urgentes d'abord (alerte, mise à l'abri, danger immédiat), puis les autres
   "signal-alerte-sirene","fr-alert-que-faire","confinement-que-faire","accident-industriel-nuage-toxique","attaque-terroriste-que-faire","accident-nucleaire-iode",
   "feu-de-foret-que-faire","inondation-que-faire","seisme-que-faire","cyclone-que-faire","tempete-que-faire",
-  "canicule-que-faire","vague-de-froid-que-faire","coupure-electricite-que-faire","cyberattaque-que-faire","panne-numerique-cyberattaque-72h",
-  "tensions-internationales-se-preparer","preparation-catastrophe-naturelle","couper-gaz-eau-electricite","bloque-ascenseur-que-faire","coupure-eau-que-faire","tempete-solaire-que-faire","black-out-que-faire"],
+  "canicule-que-faire","vague-de-froid-que-faire","se-chauffer-sans-electricite","coupure-electricite-que-faire","cyberattaque-que-faire","panne-numerique-cyberattaque-72h",
+  "tensions-internationales-se-preparer","gerer-stress-crise","preparation-catastrophe-naturelle","couper-gaz-eau-electricite","bloque-ascenseur-que-faire","coupure-eau-que-faire","tempete-solaire-que-faire","black-out-que-faire"],
  "foyer": ["kit-urgence-72h-famille-appartement-voiture","kit-urgence-bebe","kit-urgence-enfants-ecole","kit-urgence-personne-agee","kit-urgence-handicap","kit-urgence-animaux","kit-urgence-voiture","plan-familial-mise-en-surete"],
- "equiper": ["radio-a-piles-kit-urgence","radioamateurs-adrasec-black-out","lampe-frontale-lanterne-kit-urgence","piles-kit-urgence","batterie-externe-station-electrique","recharger-telephone-coupure-courant","couverture-de-survie","detecteur-de-fumee","monoxyde-de-carbone-detecteur","trousse-de-secours-kit-urgence","purifier-eau-pastilles-filtre","groupe-electrogene-securite","generateur-electrique-panneau-solaire","frigo-congelateur-coupure-electricite","feu-casserole-debut-incendie","toilettes-seches-hygiene-sans-eau"],
+ "equiper": ["radio-a-piles-kit-urgence","radioamateurs-adrasec-black-out","communiquer-sans-reseau","lampe-frontale-lanterne-kit-urgence","piles-kit-urgence","batterie-externe-station-electrique","recharger-telephone-coupure-courant","couverture-de-survie","detecteur-de-fumee","monoxyde-de-carbone-detecteur","trousse-de-secours-kit-urgence","medicaments-traitement-crise","purifier-eau-pastilles-filtre","groupe-electrogene-securite","generateur-electrique-panneau-solaire","frigo-congelateur-coupure-electricite","feu-casserole-debut-incendie","toilettes-seches-hygiene-sans-eau"],
  "anticiper": ["diagnostic-suis-je-pret","entraide-voisins-crise","arnaque-kit-urgence-gratuit"],
  "outremer": ["kit-urgence-guadeloupe","kit-urgence-martinique","kit-urgence-guyane","kit-urgence-la-reunion","kit-urgence-mayotte","kit-urgence-saint-martin-saint-barthelemy"],
  "comprendre": ["guide-tous-responsables-resume","questions-reponses-kit-urgence","glossaire-preparation-crise","sources","charte-editoriale","aide-application","pourquoi","licence-visuels"],
@@ -373,7 +377,7 @@ if __name__ == "__main__":
     # v17 : images_v17 (alt avec mot-clé, ImageObject name/caption/keywords, toutes les images dans sitemap.xml)
     # v8 : seo_v8 (titles, descriptions, JSON-LD, Guides complémentaires, sitemap ; données dans seo_v8.json)
     for _cmd in (["legal_v5.py"], ["nav_v4.py"], ["template_v4.py"], ["essentiels.py"], ["merge_now.py"], ["template_v4.py"],
-                 ["prevnext_v5.py"], ["v6_structure.py"], ["apply_landing.py", "@index"], ["webp.py", "--lazy"], ["typo_fr.py"], ["brand_v7.py"], ["seo_v8.py"], ["us_v10.py"], ["lisibilite_v9.py"], ["goatcounter.py"], ["droits_v11.py"], ["v13.py"], ["v14.py"], ["photos_v14.py"], ["photos_v36.py"], ["seo15.py"], ["images_v16.py"], ["images_v17.py"], ["pilier_v18.py"], ["landing_v21.py"], ["landing_v22.py"], ["landing_v23.py"], ["landing_v24.py"], ["landing_v25.py"], ["app_v19.py"], ["accueil_v30.py"], ["eau_v35.py"], ["accueil_v31.py"], ["seveso_v32.py"], ["org_v28.py"], ["ctr_v38.py"], ["newpages_v39.py", "--app", "--liens"], ["newpages_v40.py", "--liens"]):
+                 ["prevnext_v5.py"], ["v6_structure.py"], ["apply_landing.py", "@index"], ["webp.py", "--lazy"], ["typo_fr.py"], ["brand_v7.py"], ["seo_v8.py"], ["us_v10.py"], ["lisibilite_v9.py"], ["goatcounter.py"], ["droits_v11.py"], ["v13.py"], ["v14.py"], ["photos_v14.py"], ["photos_v36.py"], ["seo15.py"], ["images_v16.py"], ["images_v17.py"], ["pilier_v18.py"], ["landing_v21.py"], ["landing_v22.py"], ["landing_v23.py"], ["landing_v24.py"], ["landing_v25.py"], ["app_v19.py"], ["accueil_v30.py"], ["eau_v35.py"], ["accueil_v31.py"], ["seveso_v32.py"], ["org_v28.py"], ["ctr_v38.py"], ["newpages_v39.py", "--app", "--liens"], ["newpages_v40.py", "--liens"], ["newpages_v41.py"]):
         _f = os.path.join(_o, _cmd[0])
         if os.path.exists(_f):
             _args = [os.path.join(SITE, "index.html")] if _cmd[1:] == ["@index"] else [SITE] + _cmd[1:]
