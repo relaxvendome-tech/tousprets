@@ -9,6 +9,7 @@ CARD = ('<a class="gcard" href="radioamateurs-adrasec-black-out.html"><picture><
 for f, after in (("reagir-en-cas-de-crise.html", "black-out-que-faire.html"), ("tous-les-guides.html", "radio-a-piles-kit-urgence.html")):
     p = os.path.join(SITE, f); s = open(p, encoding="utf-8").read()
     if 'class="gcard" href="radioamateurs-adrasec-black-out.html"' in s: print(f, ": déjà"); continue
-    i = s.find(f'<a class="gcard" href="{after}">'); j = s.find("</a>", i) + 4
+    i = s.find(f'<a class="gcard" href="{after}"'); j = s.find("</a>", i) + 4
+    card = CARD.replace('href="radioamateurs-adrasec-black-out.html">', 'href="radioamateurs-adrasec-black-out.html" data-u="equiper" data-p="">', 1) if f == "tous-les-guides.html" else CARD
     if i < 0: print(f, ": ancre absente"); continue
-    open(p, "w", encoding="utf-8").write(s[:j] + CARD + s[j:]); print(f, ": ajouté")
+    open(p, "w", encoding="utf-8").write(s[:j] + card + s[j:]); print(f, ": ajouté")
