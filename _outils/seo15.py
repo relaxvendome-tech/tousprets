@@ -135,7 +135,7 @@ def home_schema():
     wr('index.html', s)
 
 def titles():
-    T = {'frigo-congelateur-coupure-electricite.html': 'Combien de temps tient un frigo sans électricité ? 4 h',
+    T = {'frigo-congelateur-coupure-electricite.html': 'Frigo et congélateur sans électricité : combien de temps ?',
          'sac-de-secours.html': 'Sac d\'évacuation : contenu et liste à préparer (72 h)'}
     for p, t in T.items():
         s = rd(p)

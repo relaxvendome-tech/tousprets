@@ -36,8 +36,8 @@ N = {
   "Le guide « Tous responsables » prévoit 6 litres d'eau par personne pour 72 h. Tableau par foyer et conseils pour stocker et renouveler sans se tromper."),
  "panne-numerique-cyberattaque-72h": ("Panne numérique : tenir 72h sans réseau ni carte bancaire",
   "Paiement par carte bloqué, réseau coupé, rumeurs : les réflexes simples pour tenir 72h pendant une panne numérique ou une cyberattaque, sans paniquer."),
- "frigo-congelateur-coupure-electricite": ("Combien de temps tient un frigo sans électricité ? 4 h",
-  "Un frigo fermé tient environ 4 heures, un congélateur plein jusqu'à 48 heures. Les bons réflexes pendant la coupure et les aliments à jeter ensuite."),
+ "frigo-congelateur-coupure-electricite": ("Frigo et congélateur sans électricité : combien de temps ?",
+  "Sans électricité, un frigo fermé tient environ 4 h, un congélateur plein 48 h (24 h à moitié plein). Gestes utiles et aliments à jeter."),
  "kit-de-survie-gouvernement-pdf": ("Kit de survie gouvernement PDF : guide officiel et liste 72h",
   "Guide officiel « Tous responsables » du SGDSN en PDF gratuit sur .gouv.fr : liens directs, contenu du kit 72h et checklist gratuite à imprimer."),
 }

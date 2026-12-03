@@ -44,8 +44,9 @@ page(
 <p class="note">Ces règles valent pour un foyer. Pour les médicaments qui se conservent au froid (insuline par exemple), demandez conseil à votre pharmacien avant toute coupure prévisible.</p>"""),
  ],
  faq=[
-  ("Combien de temps un congélateur tient-il sans électricité ?", "Environ 48 heures s'il est plein et environ 24 heures s'il est à moitié rempli, à condition de ne pas l'ouvrir."),
+  ("Combien de temps tient un congélateur sans courant ?", "Environ 48 heures s'il est plein et environ 24 heures s'il est à moitié rempli, à condition de ne pas l'ouvrir."),
   ("Combien de temps un réfrigérateur tient-il sans électricité ?", "Environ 4 heures porte fermée. Au-delà, mettez les aliments sensibles dans une glacière."),
+  ("Que faire si la coupure dure plus de 4 heures ?", "Laissez le congélateur fermé et regroupez les produits congelés. Transférez les aliments sensibles du frigo dans une glacière avec des pains de glace ou des bouteilles d'eau congelées."),
   ("Peut-on recongeler un aliment après une coupure ?", "Non : un aliment décongelé ne se recongèle pas. S'il est encore très froid, cuisinez-le et mangez-le rapidement ; s'il s'est réchauffé, jetez-le."),
   ('Quelle température doivent garder le frigo et le congélateur ?', "+4 °C au maximum pour le réfrigérateur et -18 °C pour le congélateur, selon les services de l'État. Un thermomètre permet de vérifier après une coupure."),
   ('Une coupure de 2 heures abîme-t-elle les aliments du frigo ?', "Non, si la porte reste fermée : le réfrigérateur garde le froid environ 4 heures. En cas de délestage, le Gouvernement prévoit des coupures ciblées d'environ 2 heures."),
