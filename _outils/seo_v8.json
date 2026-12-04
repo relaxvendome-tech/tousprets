@@ -125,8 +125,8 @@
    "_commit_texte": "5d6783d"
   },
   "aliments-sans-cuisson-kit-urgence.html": {
-   "title": "Aliments sans cuisson : stock d'urgence 72h pour la famille",
-   "description": "Quelle nourriture sans cuisson ni frigo stocker pour 72 heures en famille ? La liste, les quantités, 6 litres d'eau par personne et l'ouvre-boîte.",
+   "title": "Aliments sans cuisson pour 72 h : la liste du kit d’urgence",
+   "description": "Que manger pendant une coupure de courant ? Conserves, légumineuses, crackers et fruits secs : composez votre réserve de 72 h avec des aliments prêts à manger.",
    "source_title": "CTR v38 (Gemini+DeepSeek+Claude)",
    "source_description": "CTR v38 (Gemini+DeepSeek+Claude)",
    "intention": "pratique",
@@ -713,8 +713,8 @@
    "_commit_texte": "5d6783d"
   },
   "frigo-congelateur-coupure-electricite.html": {
-   "title": "Combien de temps tient un frigo sans électricité ? 4 h",
-   "description": "Un frigo fermé tient environ 4 heures, un congélateur plein jusqu'à 48 heures. Les bons réflexes pendant la coupure et les aliments à jeter ensuite.",
+   "title": "Frigo et congélateur sans électricité : combien de temps ?",
+   "description": "Sans électricité, un frigo fermé tient environ 4 h, un congélateur plein 48 h (24 h à moitié plein). Gestes utiles et aliments à jeter.",
    "source_title": "CTR v38 (Gemini+DeepSeek+Claude)",
    "source_description": "CTR v38 (Gemini+DeepSeek+Claude)",
    "intention": "informationnelle",

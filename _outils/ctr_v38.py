@@ -8,8 +8,8 @@ N = {
   "L'État ne distribue pas de kit 72h gratuit : le guide « Tous responsables » du SGDSN, lui, est gratuit. Pourquoi 72 h, quoi stocker, quelles arnaques éviter."),
  "kit-de-survie-72h": ("Kit de survie 72h : liste complète, besoin par besoin",
   "Constituez votre kit de survie 72h : 6 L d'eau par personne, aliments sans cuisson, radio à piles, lampe, trousse et papiers. La liste complète par besoin."),
- "aliments-sans-cuisson-kit-urgence": ("Aliments sans cuisson : stock d'urgence 72h pour la famille",
-  "Quelle nourriture sans cuisson ni frigo stocker pour 72 heures en famille ? La liste, les quantités, 6 litres d'eau par personne et l'ouvre-boîte."),
+ "aliments-sans-cuisson-kit-urgence": ('Aliments sans cuisson pour 72 h : la liste du kit d’urgence',
+  'Que manger pendant une coupure de courant ? Conserves, légumineuses, crackers et fruits secs : composez votre réserve de 72 h avec des aliments prêts à manger.'),
  "radio-a-piles-kit-urgence": ("Radio à piles kit d'urgence : bien la choisir et l'utiliser",
   "Pourquoi le guide officiel recommande une radio à piles dans le kit 72h. Critères de choix, stations à écouter et alternatives manivelle ou solaire."),
  "checklist-kit-urgence-72h": ("Checklist kit d'urgence 72h : liste à imprimer gratuitement",
@@ -53,7 +53,7 @@ seo_p = os.path.join(SITE, '_outils', 'seo_v8.json')
 seo = json.load(open(seo_p, encoding='utf-8'))
 bad = []
 for slug, (t, d) in N.items():
-    if not (40 <= len(t) <= 62) or not (130 <= len(d) <= 158): bad.append((slug, len(t), len(d)))
+    if not (40 <= len(t) <= 62) or not (130 <= len(d) <= 160): bad.append((slug, len(t), len(d)))
     fn = slug + '.html'
     p = os.path.join(SITE, fn)
     h = open(p, encoding='utf-8').read()

@@ -123,7 +123,7 @@ TIP_H = ('<p class="v31-tip">Toilettes sèches : un seau, des sacs poubelle épa
 TIP_G = ('<p class="v31-tip v31-tipw">Réchaud, barbecue et groupe électrogène : jamais à l’intérieur (monoxyde de carbone). '
          '<a href="groupe-electrogene-securite.html">Les règles</a></p>')
 TIP_F = ('<p class="v31-tip">Sans courant ni gaz, il faut pouvoir manger froid : conserves et aliments sans cuisson. '
-         '<a href="aliments-sans-cuisson-kit-urgence.html">Le guide</a></p>')
+         '<a href="aliments-sans-cuisson-kit-urgence.html">Voir la liste des aliments sans cuisson</a></p>')
 
 
 def det(gid, icon_, label, rows, tot, tip=""):
