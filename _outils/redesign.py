@@ -117,6 +117,7 @@ CAT = {
  "noyade-prevention-premiers-secours": ("reagir", "life-buoy", "#1F5C8A", "#3C86B8", "Noyade"),
  "intoxication-alimentaire-rappel-produits": ("reagir", "utensils", "#6B3A1F", "#94573A", "Intoxication alimentaire"),
  "orage-violent-foudre-tornade": ("reagir", "cloud-lightning", "#2E3A6B", "#465894", "Orage et tornade"),
+ "tsunami-que-faire": ("reagir", "waves", "#1F4A6B", "#3A6E94", "Tsunami"),
  "pollution-air-pic-pollution-que-faire": ("reagir", "siren", "#8A1F2E", "#B83A4A", "Pollution de l'air"),
  "intoxication-produits-menagers-centre-antipoison": ("reagir", "siren", "#8A1F2E", "#B83A4A", "Intoxication domestique"),
  "neige-verglas-deplacements-securite": ("reagir", "siren", "#8A1F2E", "#B83A4A", "Neige et verglas"),
