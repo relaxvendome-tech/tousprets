@@ -67,6 +67,7 @@ CSS = '''<style id="v52-css">
 .v52-shield:hover{background:rgba(255,255,255,.1)}
 .v52-shield:focus-visible{outline:3px solid #fff;outline-offset:4px}
 .v52-art{width:64px;height:auto;display:block;overflow:visible}
+@media (max-width:819px){#screen-home .lp-hero.v42-hero{flex-direction:column;align-items:stretch;flex-wrap:nowrap}#screen-home .v42-hero .lp-hero-in{max-width:none;width:auto}}
 .v52-fill{transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(calc(var(--p) / 100));transition:transform .6s cubic-bezier(.22,1,.36,1)}
 .v52-txt{display:flex;flex-direction:column;gap:2px;min-width:0}
 .v52-pct{font-size:1.6rem;font-weight:800;line-height:1.1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
