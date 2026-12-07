@@ -43,7 +43,7 @@ p = dict(
   ("Qu'est-ce que FR-Alert ?", "Le dispositif national d'alerte des populations : un message envoyé sur les téléphones présents dans une zone en danger, avec un son spécifique, même en mode silencieux."),
   ("Faut-il installer une application pour recevoir FR-Alert ?", "Non. Aucune application, aucun compte, aucun numéro à donner. Tous les téléphones présents dans la zone le reçoivent."),
   ("Pourquoi FR-Alert sonne même en mode silencieux ?", "C'est voulu : l'alerte doit être perçue immédiatement, y compris la nuit."),
-  ("Reçoit-on FR-Alert en mode avion ?", "Non. Un téléphone éteint ou en mode avion ne reçoit pas l'alerte. Gardez une radio à piles."),
+  ("Reçoit-on FR-Alert si le téléphone est éteint ou en mode avion ?", "Non. Un téléphone éteint ou en mode avion ne reçoit pas l'alerte, car le message passe par les antennes relais du réseau mobile. Laissez votre téléphone allumé et chargé, y compris la nuit, et gardez une radio à piles pour suivre les consignes si le réseau ne fonctionne plus."),
   ("Qui envoie les alertes FR-Alert ?", "Le préfet, qui peut agir à la demande du maire."),
   ("Que faire après avoir reçu FR-Alert ?", "Suivre la consigne du message, écouter la radio, ne pas encombrer les lignes d'urgence et prévenir ses voisins vulnérables."),
  ],
