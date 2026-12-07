@@ -24,7 +24,7 @@ html:not(.in-app):has(#screen-home.active) .topbar .v21-site a:not(.v21-cta){dis
 #screen-home .v42-hero .lp-cta{margin:0 0 12px}
 .v51-ess{--v51w:min(1120px,calc(100vw / var(--zf,1) - 48px));width:var(--v51w);max-width:none;box-sizing:border-box;margin:0 0 22px calc((100% - var(--v51w))/2);padding:16px 20px;border:1px solid var(--line,#D6DEE8);border-radius:16px;background:var(--bg-soft,#F2F5F9)}
 .v51-ess h2{font-size:1.05rem;margin:0 0 12px;font-weight:800;letter-spacing:0}
-.v51-ess ul{list-style:none;margin:0;padding:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr))}
+.v51-ess ul{list-style:none;margin:0;padding:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr))}
 .v51-ess li{margin:0}
 .v51-ess .v51-q{display:block;font-size:13px;font-weight:700;color:var(--text-dim,#4A5B72);text-transform:uppercase;letter-spacing:.04em;margin:0 0 4px}
 .v51-ess p{margin:0;font-size:14.5px;line-height:1.45;color:var(--text,#1F2D3D)}
