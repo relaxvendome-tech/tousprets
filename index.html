@@ -1030,6 +1030,8 @@ html:not(.in-app):has(#screen-home.active) .topbar .v21-site a:not(.v21-cta){dis
 #screen-home .v30-links a{color:var(--teal,#173F70);font-size:1.0625rem}
 #screen-home .v30-links a:hover{color:#A64C0A;text-decoration:underline;text-underline-offset:4px}
 :root[data-theme="dark"] #screen-home .v30-links a:hover{color:#F0A055}
+:root[data-theme="dark"] #screen-home :is(.v30-go,.v30-more a,.v42-src a),:root[data-theme="red"] #screen-home :is(.v30-go,.v30-more a,.v42-src a){color:var(--teal,#8DB8F0)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) #screen-home :is(.v30-go,.v30-more a,.v42-src a){color:var(--teal,#8DB8F0)}}
 @media (prefers-reduced-motion:reduce){.v52-fill,#screen-home .v30-paths a,#screen-home .v42-hero .lp-btn1{transition:none}#screen-home .v30-paths a:hover{transform:none}}
 </style>
 </head>
