@@ -541,6 +541,31 @@ input.ck:checked+label{color:var(--muted);text-decoration:line-through;text-deco
 :root[data-theme="dark"] .tp-chiffres span{color:#c9d4e0}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .tp-chiffres li{background:#13243a;border-color:#2b3f58}:root:not([data-theme="light"]) .tp-chiffres strong{color:#ff8a80}:root:not([data-theme="light"]) .tp-chiffres span{color:#c9d4e0}}
 @media print{.tp-chiffres li{box-shadow:none;border-color:#000}.tp-chiffres strong{color:#000}}
+
+
+/* Navigation des guides et sommaires tactiles */
+@media screen {
+  .layout > .risks { min-width: 0; background: var(--surface); padding: 1rem; }
+  .risks .risks-t { font-weight: 700; margin: .5rem 0; }
+  .risks ul { list-style: none; margin: 0; padding: 0; }
+  .risks a { display: flex; align-items: center; gap: .5rem; padding: .5rem; }
+}
+@media screen and (min-width: 75rem) {
+  .layout:has(> .risks) { display: grid; grid-template-columns: 14rem minmax(0, 1fr); align-items: start; }
+}
+@media screen and (max-width: 74.999rem) {
+  .layout > .risks { box-sizing: border-box; max-width: 100%; overflow-x: auto; padding: .25rem .75rem; }
+  .risks .risks-in, .risks ul { display: flex; align-items: center; gap: .5rem; }
+  .risks .risks-in { width: max-content; }
+  .risks a { box-sizing: border-box; min-height: 2.75rem; }
+}
+@media screen and (max-width: 900px) {
+  .toc li > a { display: flex; align-items: center; min-height: 2.75rem; }
+}
+@media print {
+  .layout > .risks { display: none; }
+  main section > h2 { break-after: avoid; }
+}
 /* v8 : Guides complémentaires */
 .gcompl{margin:2rem 0 1.4rem;padding:1rem 1.2rem;border:1px solid var(--border,#D6DEE8);border-radius:var(--r,12px);background:var(--surface,#fff)}
 .gcompl h2{font-size:1.05rem;margin:0 0 .5rem}
@@ -875,28 +900,3 @@ details.v14-cat[open]>summary::after{transform:rotate(-135deg);margin-top:4px}
 details.v14-feat{margin:14px 0 0}
 details.v14-feat>summary{cursor:pointer;font-weight:700;min-height:48px;display:flex;align-items:center;color:inherit;text-decoration:underline;text-underline-offset:3px}
 /* /v14 */
-
-
-/* Navigation des guides et sommaires tactiles */
-@media screen {
-  .layout > .risks { min-width: 0; background: var(--surface); padding: 1rem; }
-  .risks .risks-t { font-weight: 700; margin: .5rem 0; }
-  .risks ul { list-style: none; margin: 0; padding: 0; }
-  .risks a { display: flex; align-items: center; gap: .5rem; padding: .5rem; }
-}
-@media screen and (min-width: 75rem) {
-  .layout:has(> .risks) { display: grid; grid-template-columns: 14rem minmax(0, 1fr); align-items: start; }
-}
-@media screen and (max-width: 74.999rem) {
-  .layout > .risks { box-sizing: border-box; max-width: 100%; overflow-x: auto; padding: .25rem .75rem; }
-  .risks .risks-in, .risks ul { display: flex; align-items: center; gap: .5rem; }
-  .risks .risks-in { width: max-content; }
-  .risks a { box-sizing: border-box; min-height: 2.75rem; }
-}
-@media screen and (max-width: 900px) {
-  .toc li > a { display: flex; align-items: center; min-height: 2.75rem; }
-}
-@media print {
-  .layout > .risks { display: none; }
-  main section > h2 { break-after: avoid; }
-}
