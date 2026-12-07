@@ -121,6 +121,10 @@ CAT = {
  "intoxication-produits-menagers-centre-antipoison": ("reagir", "siren", "#8A1F2E", "#B83A4A", "Intoxication domestique"),
  "neige-verglas-deplacements-securite": ("reagir", "siren", "#8A1F2E", "#B83A4A", "Neige et verglas"),
  "penurie-alimentaire-approvisionnement": ("reagir", "siren", "#8A1F2E", "#B83A4A", "Approvisionnement alimentaire"),
+ "retour-logement-apres-catastrophe": ("reagir", "siren", "#8A1F2E", "#B83A4A", "Retour au logement"),
+ "glissement-terrain-effondrement-eboulement": ("reagir", "siren", "#8A1F2E", "#B83A4A", "Mouvements de terrain"),
+ "avalanche-prevention-alerte-secours": ("reagir", "siren", "#8A1F2E", "#B83A4A", "Risque d'avalanche"),
+ "transport-matieres-dangereuses-accident": ("reagir", "siren", "#8A1F2E", "#B83A4A", "Transport matières dangereuses"),
 }
 GROUPS = [
  ("kit", "Le kit d'urgence 72 h", "L'eau, les repas sans cuisson, la liste à cocher, le sac à emporter, le guide officiel et un kit à petit prix."),
@@ -142,7 +146,7 @@ UNIV = {
   "feu-de-foret-que-faire","inondation-que-faire","seisme-que-faire","cyclone-que-faire","tempete-que-faire",
   "canicule-que-faire","vague-de-froid-que-faire","se-chauffer-sans-electricite","coupure-electricite-que-faire","cyberattaque-que-faire","panne-numerique-cyberattaque-72h",
   "tensions-internationales-se-preparer","gerer-stress-crise","preparation-catastrophe-naturelle","couper-gaz-eau-electricite","bloque-ascenseur-que-faire","coupure-eau-que-faire","tempete-solaire-que-faire","black-out-que-faire","gestes-premiers-secours-urgence","incendie-habitation-evacuation","fuite-gaz-odeur-gaz-que-faire","catastrophe-naturelle-assurance-indemnisation","epidemie-pandemie-que-faire","noyade-prevention-premiers-secours","intoxication-alimentaire-rappel-produits","orage-violent-foudre-tornade"
- ,"pollution-air-pic-pollution-que-faire","intoxication-produits-menagers-centre-antipoison","neige-verglas-deplacements-securite","penurie-alimentaire-approvisionnement"],
+ ,"pollution-air-pic-pollution-que-faire","intoxication-produits-menagers-centre-antipoison","neige-verglas-deplacements-securite","penurie-alimentaire-approvisionnement","retour-logement-apres-catastrophe","glissement-terrain-effondrement-eboulement","avalanche-prevention-alerte-secours","transport-matieres-dangereuses-accident"],
  "foyer": ["kit-urgence-72h-famille-appartement-voiture","kit-urgence-bebe","kit-urgence-enfants-ecole","kit-urgence-personne-agee","kit-urgence-handicap","kit-urgence-animaux","kit-urgence-voiture","plan-familial-mise-en-surete"],
  "equiper": ["radio-a-piles-kit-urgence","radioamateurs-adrasec-black-out","communiquer-sans-reseau","lampe-frontale-lanterne-kit-urgence","piles-kit-urgence","batterie-externe-station-electrique","recharger-telephone-coupure-courant","couverture-de-survie","detecteur-de-fumee","monoxyde-de-carbone-detecteur","trousse-de-secours-kit-urgence","medicaments-traitement-crise","purifier-eau-pastilles-filtre","groupe-electrogene-securite","generateur-electrique-panneau-solaire","frigo-congelateur-coupure-electricite","feu-casserole-debut-incendie","toilettes-seches-hygiene-sans-eau"],
  "anticiper": ["diagnostic-suis-je-pret","entraide-voisins-crise","arnaque-kit-urgence-gratuit"],
