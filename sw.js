@@ -6,7 +6,7 @@
   IMPORTANT : incrémente CACHE_VERSION à chaque mise à jour.
 */
 
-const CACHE_VERSION = 'tous-prets-v189';
+const CACHE_VERSION = 'tous-prets-v190';
 // Indispensables au démarrage hors ligne : leur échec fait échouer l'installation (l'ancien SW reste actif).
 const CRITICAL_URLS = [
   './',
@@ -40,6 +40,35 @@ const OPTIONAL_URLS = [
   './tous-les-guides.html'
 ];
 const PRECACHE_URLS = CRITICAL_URLS.concat(OPTIONAL_URLS);
+// v190 « bible hors ligne » : tous les guides sont enregistrés sur l'appareil, dans un cache
+// qui survit aux changements de version (re-téléchargés seulement s'ils ont plus de 7 jours).
+const GUIDES_CACHE = 'tous-prets-guides';
+const GUIDES_MAX_AGE = 7 * 24 * 3600 * 1000;
+let guidesFilling = null;
+async function fillGuides() {
+  try {
+    const cache = await caches.open(GUIDES_CACHE);
+    let list = [];
+    try { list = await (await fetch('./search-index.json', { cache: 'no-cache' })).json(); }
+    catch (e) { const c = await caches.match('./search-index.json'); if (c) list = await c.json(); }
+    const urls = [...new Set(list.map((x) => './' + x.u).filter((u) => /\.html$/.test(u)))];
+    const todo = [];
+    for (const u of urls) {
+      const c = await cache.match(u);
+      const d = c && Date.parse(c.headers.get('date') || '');
+      if (!c || !d || Date.now() - d > GUIDES_MAX_AGE) todo.push(u);
+    }
+    let i = 0;
+    const worker = async () => {
+      while (i < todo.length) {
+        const u = todo[i++];
+        try { const r = await fetch(new Request(u, { cache: 'no-cache' })); if (r.ok) await cache.put(u, await cleanResponse(r)); }
+        catch (e) { return; } // hors ligne : on réessaiera plus tard
+      }
+    };
+    await Promise.all([worker(), worker(), worker()]);
+  } catch (e) { /* silencieux */ }
+}
 
 async function precacheOne(cache, u) {
   // cache: 'reload' contourne le cache HTTP pour ne pas pré-cacher une version périmée
@@ -66,7 +95,7 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE_VERSION).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE_VERSION && k !== GUIDES_CACHE).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
@@ -81,7 +110,8 @@ async function cleanResponse(res) {
 function putInCache(request, response) {
   if (response && response.ok && response.status === 200 && response.type === 'basic') {
     const copy = response.clone();
-    caches.open(CACHE_VERSION).then(async (cache) => cache.put(request, await cleanResponse(copy))).catch(() => {});
+    const isHtml = /\.html$/.test(new URL(request.url || request, self.location.href).pathname);
+    caches.open(isHtml ? GUIDES_CACHE : CACHE_VERSION).then(async (cache) => cache.put(request, await cleanResponse(copy))).catch(() => {});
   }
   return response;
 }
@@ -102,6 +132,8 @@ self.addEventListener('fetch', (event) => {
   const isPage = req.mode === 'navigate' || url.pathname.endsWith('/') || url.pathname.endsWith('/index.html');
 
   if (isPage) {
+    // v190 : à la première visite en ligne, télécharge en tâche de fond tous les guides pour l'usage sans internet
+    if (!guidesFilling && navigator.onLine !== false) { guidesFilling = fillGuides(); event.waitUntil(guidesFilling); }
     // Réseau d'abord, repli cache
     event.respondWith(
       fetch(req)
