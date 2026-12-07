@@ -105,6 +105,10 @@ CAT = {
  "kit-urgence-guyane": ("outremer", "trees", "#2E5B2E", "#468646", "Guyane"),
  "kit-urgence-mayotte": ("outremer", "waves", "#1F5C8A", "#3C86B8", "Mayotte"),
  "kit-urgence-saint-martin-saint-barthelemy": ("outremer", "sun", "#A8561F", "#D07B35", "Saint-Martin et Saint-Barthélemy"),
+ "restrictions-eau-secheresse-outre-mer": ("outremer", "droplets", "#1F5C8A", "#3C86B8", "Restrictions d'eau"),
+ "dengue-chikungunya-outre-mer": ("outremer", "bug", "#5B2E4A", "#86466E", "Dengue et chikungunya"),
+ "eruption-volcanique-que-faire": ("outremer", "mountain", "#8A2E1F", "#B84A35", "Éruption volcanique"),
+ "submersion-marine-houle-cyclonique": ("outremer", "waves", "#1F4A6B", "#3A6E94", "Submersion marine"),
 }
 GROUPS = [
  ("kit", "Le kit d'urgence 72 h", "L'eau, les repas sans cuisson, la liste à cocher, le sac à emporter, le guide officiel et un kit à petit prix."),
@@ -129,7 +133,7 @@ UNIV = {
  "foyer": ["kit-urgence-72h-famille-appartement-voiture","kit-urgence-bebe","kit-urgence-enfants-ecole","kit-urgence-personne-agee","kit-urgence-handicap","kit-urgence-animaux","kit-urgence-voiture","plan-familial-mise-en-surete"],
  "equiper": ["radio-a-piles-kit-urgence","radioamateurs-adrasec-black-out","communiquer-sans-reseau","lampe-frontale-lanterne-kit-urgence","piles-kit-urgence","batterie-externe-station-electrique","recharger-telephone-coupure-courant","couverture-de-survie","detecteur-de-fumee","monoxyde-de-carbone-detecteur","trousse-de-secours-kit-urgence","medicaments-traitement-crise","purifier-eau-pastilles-filtre","groupe-electrogene-securite","generateur-electrique-panneau-solaire","frigo-congelateur-coupure-electricite","feu-casserole-debut-incendie","toilettes-seches-hygiene-sans-eau"],
  "anticiper": ["diagnostic-suis-je-pret","entraide-voisins-crise","arnaque-kit-urgence-gratuit"],
- "outremer": ["kit-urgence-guadeloupe","kit-urgence-martinique","kit-urgence-guyane","kit-urgence-la-reunion","kit-urgence-mayotte","kit-urgence-saint-martin-saint-barthelemy"],
+ "outremer": ["kit-urgence-guadeloupe","kit-urgence-martinique","kit-urgence-guyane","kit-urgence-la-reunion","kit-urgence-mayotte","kit-urgence-saint-martin-saint-barthelemy","restrictions-eau-secheresse-outre-mer","dengue-chikungunya-outre-mer","eruption-volcanique-que-faire","submersion-marine-houle-cyclonique"],
  "comprendre": ["guide-tous-responsables-resume","questions-reponses-kit-urgence","glossaire-preparation-crise","sources","charte-editoriale","aide-application","pourquoi","licence-visuels"],
 }
 NAV = [("diagnostic-suis-je-pret.html", "Suis-je prêt ?"), ("kit-de-survie-72h.html", "Kit 72 h"), ("reagir-en-cas-de-crise.html", "Réagir aux crises"),
