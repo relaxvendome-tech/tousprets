@@ -16,7 +16,7 @@ BLOCK = '''<div class="v48-src" id="v48-src">
 <li><strong>Eau : 6 litres par personne pour 72 h</strong>, en bouteilles. Repère officiel du guide « Tous responsables » (SGDSN), repris sur <a href="https://www.info.gouv.fr/risques/se-preparer-a-une-situation-durgence" rel="noopener" target="_blank">info.gouv.fr</a>. Au-delà de 72 h, l’outil garde le même rythme, soit 2 litres par personne et par jour.</li>
 <li><strong>Liste des objets</strong> (radio et lampe à piles, trousse de secours, médicaments, copies des papiers, double des clés, argent liquide) : guide « Tous responsables ».</li>
 <li><strong>Nourriture, piles, hygiène</strong> : les autorités ne donnent pas de quantité. Les cibles affichées sont des <strong>estimations de la rédaction</strong> de Tous prêts, à adapter à vos habitudes.</li>
-<li><strong>Entretien</strong> : vérifier le kit deux fois par an (dates de péremption et piles), comme le conseille info.gouv.fr.</li>
+<li><strong>Entretien</strong> : vérifier le kit au moins une fois par an (info.gouv.fr), idéalement deux fois (guide « Tous responsables ») : dates de péremption et piles.</li>
 </ul>
 <p class="v48-date">Sources consultées le 7 décembre 2026. <a href="sources.html">Toutes nos sources</a></p>
 </details>
@@ -60,7 +60,7 @@ JS = '''<script id="v48-js">/* v48 : impression de la liste du calculateur (_out
   var sum='';[].some.call(calc.querySelectorAll('p,span,div'),function(e){var t=e.textContent.trim();if(e.children.length<3&&/personnes?\\s·/.test(t)&&t.length<60){sum=t.replace(/^\\d+\\s*\\/\\s*\\d+\\s*·\\s*/,'');return true;}});
   var h='<h1>Mon kit d’urgence — Tous prêts</h1><p>'+esc(sum)+' · imprimé le '+new Date().toLocaleDateString('fr-FR')+'</p>';
   groups.forEach(function(g){h+='<h2>'+esc(g.n)+'</h2><ul>'+g.i.map(function(x){return '<li>☐ '+esc(x.n)+' <span class="q">— '+esc(x.u)+(x.v!=='0'?' · déjà : '+esc(x.v):'')+'</span></li>';}).join('')+'</ul>';});
-  h+='<footer>Eau : 6 L par personne pour 72 h (guide « Tous responsables »). Autres quantités : estimations de la rédaction. Vérifiez le kit deux fois par an. tousprets.fr — site citoyen indépendant, non officiel.</footer>';
+  h+='<footer>Eau : 6 L par personne pour 72 h (guide « Tous responsables »). Autres quantités : estimations de la rédaction. Vérifiez le kit au moins une fois par an, idéalement deux. tousprets.fr — site citoyen indépendant, non officiel.</footer>';
   var box=document.getElementById('v48-pr');if(!box){box=document.createElement('div');box.id='v48-pr';document.body.appendChild(box);}
   box.innerHTML=h;
  }
