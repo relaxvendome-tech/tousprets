@@ -1,0 +1,259 @@
+[
+  {
+    "slug": "panne-telecommunications-internet",
+    "title": "Panne de téléphone et d’Internet : que faire ?",
+    "desc": "Réseau mobile indisponible, Internet coupé, téléphone fixe hors service : découvrez comment joindre les secours, vous informer et organiser votre foyer.",
+    "nav_label": "Panne de télécommunications",
+    "h1": "Que faire en cas de panne des réseaux de télécommunications ?",
+    "lead": "En cas de panne des télécommunications, économisez la batterie de votre téléphone, vérifiez les moyens de communication encore disponibles et utilisez une radio autonome pour vous informer. En situation d’urgence, tentez de joindre le 112, qui peut utiliser un autre réseau mobile disponible. Organisez-vous avec vos proches et votre voisinage.",
+    "source": "ARCEP ; Ministère de l’Intérieur ; Service-Public.fr ; Sécurité civile ; Agence nationale des fréquences",
+    "sections": [
+      [
+        "identifier-panne",
+        "Comment identifier l’origine et l’étendue de la panne ?",
+        "<p>Une interruption des télécommunications peut toucher uniquement votre logement, votre opérateur ou plusieurs réseaux simultanément. Elle peut résulter d’une défaillance technique, de travaux, d’intempéries, d’une coupure électrique ou d’un incident informatique. L’absence de connexion ne permet pas, à elle seule, de déterminer la nature de l’événement.</p><ul><li>Vérifiez que le mode avion de votre téléphone est désactivé.</li><li>Vérifiez l’alimentation électrique et les branchements de votre équipement Internet.</li><li>Demandez à un voisin si ses communications fonctionnent, notamment s’il utilise un autre opérateur.</li><li>Essayez séparément les appels, les SMS et l’accès à Internet.</li><li>Si une connexion reste disponible, consultez les informations de votre opérateur et les données de l’ARCEP concernant les installations mobiles indisponibles.</li></ul><p>Un téléphone fixe raccordé à une box Internet peut devenir inutilisable lorsque celle-ci n’est plus alimentée. Ne supposez donc pas que votre ligne fixe constitue nécessairement une solution de secours indépendante du réseau électrique.</p>"
+      ],
+      [
+        "joindre-secours",
+        "Comment appeler les secours lorsque le réseau mobile est indisponible ?",
+        "<p>En présence d’un danger immédiat, d’un accident ou d’une urgence médicale, essayez de composer le <strong>112</strong>. Cet appel est gratuit. Lorsque votre réseau habituel est indisponible, votre téléphone peut, sous réserve de compatibilité et de couverture, utiliser un autre réseau mobile accessible pour transmettre cet appel d’urgence.</p><p>Cette possibilité ne signifie pas que le 112 fonctionne partout. Si aucun réseau compatible n’est accessible, l’appel ne pourra pas être acheminé.</p><ul><li>Utilisez un autre téléphone ou une ligne fixe encore opérationnelle.</li><li>Si votre environnement est sûr, recherchez un emplacement bénéficiant d’une meilleure réception.</li><li>Demandez à une personne disposant d’une connexion fonctionnelle de transmettre l’alerte.</li><li>Si aucun appel n’aboutit, cherchez une possibilité d’alerter physiquement les secours sans vous exposer à un danger supplémentaire.</li><li>Communiquez votre localisation précise, la nature de l’urgence et les informations nécessaires à l’intervention.</li></ul><p>Le 114 constitue le dispositif d’urgence accessible notamment aux personnes sourdes, malentendantes, sourdaveugles ou aphasiques. Ses différents modes de communication nécessitent un moyen de transmission fonctionnel. N’appelez jamais les services d’urgence uniquement pour vérifier l’état du réseau.</p>"
+      ],
+      [
+        "information-radio",
+        "Comment rester informé sans Internet ni téléphone ?",
+        "<p>Une radio fonctionnant sur piles ou disposant d’une alimentation autonome permet de recevoir des informations sans dépendre de votre connexion Internet personnelle. Elle constitue un équipement particulièrement utile lors d’une interruption simultanée de l’électricité et des télécommunications.</p><ul><li>Repérez à l’avance les fréquences des stations locales diffusant les informations publiques.</li><li>Conservez des piles compatibles en bon état.</li><li>Écoutez les consignes des autorités et les informations concernant votre territoire.</li><li>Notez sur papier les instructions importantes, les lieux d’accueil et les restrictions éventuelles.</li><li>Consultez les affichages municipaux lorsqu’ils sont accessibles sans danger.</li></ul><p>Les dispositifs d’alerte sur téléphone mobile dépendent eux aussi de la disponibilité des infrastructures nécessaires à leur diffusion. L’absence de notification ne prouve donc pas l’absence de danger. Ne relayez pas de rumeurs sur l’origine de la panne, sa durée ou ses conséquences.</p>"
+      ],
+      [
+        "organisation-foyer",
+        "Comment organiser les communications avec ses proches ?",
+        "<p>Préparez un fonctionnement familial qui ne dépend pas exclusivement des applications de messagerie. Un accord défini avant la crise évite des déplacements inutiles et limite les inquiétudes lorsque les communications deviennent impossibles.</p><ul><li>Déterminez un lieu de rendez-vous principal et une solution de repli.</li><li>Conservez les coordonnées essentielles sur papier.</li><li>Convenez d’horaires auxquels chacun tentera de donner des nouvelles.</li><li>Privilégiez les messages courts lorsque les communications sont intermittentes.</li><li>Identifiez les personnes isolées susceptibles d’avoir besoin d’assistance.</li><li>Prévoyez une solution particulière pour les personnes dépendantes d’un dispositif de téléassistance.</li></ul><p>Lorsque plusieurs membres du foyer se trouvent dans des lieux différents, respectez prioritairement les consignes de sécurité applicables à chacun. Un rendez-vous familial ne doit jamais conduire à traverser une zone dangereuse ou à enfreindre une instruction de confinement ou d’évacuation.</p>"
+      ],
+      [
+        "anticiper-panne",
+        "Quels équipements préparer avant une interruption des réseaux ?",
+        "<p>La préparation consiste à conserver plusieurs moyens complémentaires plutôt qu’à rechercher un appareil supposé fonctionner dans toutes les circonstances. Vérifiez régulièrement que vous savez utiliser votre matériel.</p><ul><li>Une batterie externe chargée et des câbles compatibles avec vos téléphones.</li><li>Une radio autonome et ses piles de réserve.</li><li>Un carnet contenant les coordonnées des proches et les numéros d’urgence.</li><li>Une carte routière ou des plans utilisables hors connexion.</li><li>Les informations essentielles relatives aux traitements médicaux du foyer.</li></ul><p>Pendant la panne, réduisez la luminosité de votre écran et limitez les applications énergivores. Lorsque le service revient, transmettez les informations essentielles à vos proches et vérifiez que les dispositifs de téléassistance fonctionnent de nouveau. Signalez une panne persistante à votre opérateur dès que vous disposez d’un moyen de communication approprié.</p>"
+      ]
+    ],
+    "faq": [
+      [
+        "Le 112 fonctionne-t-il lorsque mon téléphone affiche aucun réseau ?",
+        "Le 112 peut être accessible par un autre opérateur lorsque votre réseau habituel est indisponible. Il ne fonctionne toutefois pas en l’absence totale de couverture compatible. Essayez l’appel en situation d’urgence, puis recherchez un autre moyen d’alerte s’il échoue."
+      ],
+      [
+        "Les SMS fonctionnent-ils lorsque Internet est coupé ?",
+        "Une panne d’accès à Internet n’interrompt pas nécessairement les SMS classiques. Leur fonctionnement dépend de l’état du service mobile. Les applications de messagerie utilisant Internet peuvent, en revanche, devenir indisponibles. Essayez les différents moyens de communication sans multiplier inutilement les tentatives."
+      ],
+      [
+        "Mon téléphone fixe fonctionne-t-il pendant une coupure électrique ?",
+        "Un téléphone raccordé à une box Internet dépend généralement de son alimentation électrique et du bon fonctionnement du réseau. Une coupure de courant peut donc interrompre la téléphonie fixe. Une alimentation de secours ne garantit pas non plus que les infrastructures extérieures restent opérationnelles."
+      ],
+      [
+        "Comment recevoir les consignes officielles sans connexion Internet ?",
+        "Utilisez une radio autonome pour écouter les informations diffusées sur votre territoire. Les autorités locales peuvent également transmettre des consignes par affichage, messages sonores ou d’autres moyens adaptés à la situation. Respectez les instructions officielles et évitez les déplacements non indispensables."
+      ],
+      [
+        "Que faire si une personne fragile ne répond plus pendant la panne ?",
+        "Essayez les moyens de communication encore disponibles et contactez, si possible, une personne située à proximité. Une vérification sur place peut être envisagée si les conditions sont sûres. En présence d’indices laissant craindre un danger immédiat, recherchez sans attendre un moyen d’alerter les secours."
+      ]
+    ],
+    "related": [
+      "communiquer-sans-reseau",
+      "radio-a-piles-kit-urgence",
+      "recharger-telephone-coupure-courant",
+      "plan-familial-mise-en-surete",
+      "black-out-que-faire"
+    ]
+  },
+  {
+    "slug": "accident-route-que-faire",
+    "title": "Accident de la route : les gestes qui sauvent",
+    "desc": "Victime ou témoin d’un accident de la route, apprenez à sécuriser les lieux, alerter les secours, aider les blessés et remplir un constat amiable.",
+    "nav_label": "Accident de la route",
+    "h1": "Que faire en cas d’accident de la route ?",
+    "lead": "En cas d’accident de la route, appliquez les principes protéger, alerter et secourir. Sécurisez votre position, évitez tout risque de suraccident et appelez le 112 ou le 18 en présence de blessés. Ne déplacez pas une victime, sauf danger immédiat et incontrôlable. Suivez les instructions des services de secours.",
+    "source": "Sécurité routière ; Ministère de l’Intérieur ; Service-Public.fr ; Assurance Maladie ; Croix-Rouge française",
+    "sections": [
+      [
+        "proteger",
+        "Protéger les lieux et prévenir un suraccident",
+        "<p>Lorsqu’un accident survient, la circulation représente souvent un danger supplémentaire pour les victimes et les témoins. Votre première responsabilité consiste à ne pas aggraver la situation. Observez les lieux avant de vous approcher, notamment lorsque la visibilité est réduite.</p><ul><li>Ralentissez progressivement et évitez les manœuvres brusques.</li><li>Immobilisez votre véhicule dans un emplacement qui ne crée pas de danger supplémentaire.</li><li>Activez les feux de détresse.</li><li>Enfilez votre gilet de haute visibilité avant de sortir du véhicule.</li><li>Éloignez les personnes valides de la circulation.</li><li>Placez le triangle de présignalisation à au moins 30 mètres du véhicule immobilisé lorsque cette opération peut être réalisée sans danger.</li></ul><p>Sur autoroute, privilégiez la mise à l’abri derrière les dispositifs de retenue. Sortez du véhicule du côté opposé à la circulation lorsque cela est possible. Ne vous exposez pas au trafic pour installer un triangle. La protection des personnes reste prioritaire sur celle des véhicules et des biens matériels.</p>"
+      ],
+      [
+        "alerter",
+        "Comment transmettre une alerte efficace aux secours ?",
+        "<p>En présence de victimes, d’un véhicule en feu, d’une personne incarcérée ou d’un danger important pour la circulation, contactez les services d’urgence. Le 112 et le 18 permettent notamment de signaler un accident nécessitant une intervention. Le 15 permet d’obtenir une régulation médicale.</p><ul><li>Indiquez le nom de la route, la commune et le sens de circulation.</li><li>Sur autoroute, précisez le point kilométrique ou le repère disponible le plus proche.</li><li>Indiquez le nombre de véhicules concernés et le nombre apparent de victimes.</li><li>Signalez les personnes inconscientes, les difficultés respiratoires et les saignements importants.</li><li>Mentionnez la présence éventuelle d’un incendie, de fumées, de carburant répandu ou de marchandises dangereuses.</li><li>Donnez votre numéro de téléphone et restez disponible pour répondre aux questions.</li></ul><p>Une borne d’appel d’urgence, lorsqu’elle est accessible en sécurité, permet notamment de faciliter la localisation sur autoroute. Ne raccrochez pas avant d’y être invité. Si plusieurs témoins sont présents, répartissez les tâches afin qu’une personne puisse communiquer avec les secours pendant qu’une autre surveille les victimes.</p>"
+      ],
+      [
+        "secourir",
+        "Quels gestes effectuer auprès des blessés ?",
+        "<p>Intervenez uniquement lorsque les conditions permettent de le faire sans vous mettre en danger. Parlez aux victimes conscientes, rassurez-les et demandez-leur de limiter leurs mouvements. Une personne peut présenter une blessure interne ou vertébrale sans signe immédiatement visible.</p><ul><li>Ne déplacez pas une victime sauf si un danger réel, immédiat et impossible à maîtriser impose son dégagement.</li><li>Ne retirez pas systématiquement le casque d’un motocycliste. Suivez les instructions des secours lorsque la respiration ou la réanimation nécessite une intervention particulière.</li><li>Ne donnez ni nourriture, ni boisson, ni médicament de votre propre initiative.</li><li>En cas de saignement abondant, exercez une pression directe sur la plaie lorsque cela est possible, sans appuyer sur un objet planté.</li><li>Protégez les blessés du froid et surveillez régulièrement leur conscience et leur respiration.</li><li>Si une personne ne répond pas et ne respire pas normalement, alertez les secours, commencez les compressions thoraciques et faites rechercher un défibrillateur.</li></ul><p>Pour une victime inconsciente qui respire après un accident traumatique, demandez au service d’urgence comment maintenir ses voies respiratoires dégagées en limitant les mouvements inutiles. Les instructions du professionnel de secours doivent primer sur toute fiche générale.</p>"
+      ],
+      [
+        "constat",
+        "Que faire après un accident uniquement matériel ?",
+        "<p>En l’absence de blessé et de danger immédiat, la priorité consiste à sécuriser la circulation puis à recueillir les renseignements nécessaires à la déclaration du sinistre. Ne remplissez jamais un constat au milieu d’une voie ouverte à la circulation.</p><ul><li>Échangez vos coordonnées et les informations relatives aux véhicules et aux assurances.</li><li>Relevez les coordonnées des témoins éventuels.</li><li>Prenez des photographies utiles lorsque cela peut être fait depuis un emplacement sûr.</li><li>Remplissez un constat amiable en décrivant précisément les circonstances de l’accident.</li><li>Relisez les informations, les cases cochées et le croquis avant toute signature.</li><li>Contactez votre assureur conformément aux modalités et délais prévus par votre contrat.</li></ul><p>Si l’autre conducteur refuse de remplir ou de signer le constat, notez les éléments dont vous disposez et transmettez votre propre déclaration à votre assureur. Ne tentez pas de retenir physiquement un conducteur qui souhaite quitter les lieux. Si une personne est blessée ou si la situation présente un danger, les démarches administratives passent au second plan.</p>"
+      ],
+      [
+        "preparation",
+        "Comment préparer son véhicule aux situations d’urgence ?",
+        "<p>Un équipement accessible facilite la réaction lorsqu’un accident ou une immobilisation imprévue se produit. Le matériel ne doit pas devenir un projectile lors d’un choc ni gêner l’utilisation normale du véhicule.</p><ul><li>Conservez le gilet de haute visibilité à portée de main.</li><li>Vérifiez la présence du triangle réglementaire.</li><li>Préparez une trousse de premiers secours, des gants de protection et une couverture de survie.</li><li>Emportez une lampe autonome et un moyen de recharger votre téléphone.</li><li>Conservez les coordonnées de votre assurance et de votre assistance.</li></ul><p>Apprenez à reconnaître un arrêt cardiaque, à contrôler une hémorragie et à transmettre une alerte précise. Une lecture préalable facilite la mémorisation des principes essentiels, mais rien ne remplace une formation pratique aux premiers secours dispensée par un organisme habilité.</p>"
+      ]
+    ],
+    "faq": [
+      [
+        "Faut-il s’arrêter lorsque l’on est témoin d’un accident ?",
+        "Vous devez porter assistance à une personne en danger lorsque cela est possible sans risque pour vous-même ou pour autrui. Cette assistance peut notamment consister à prévenir les secours. Ne vous arrêtez jamais brutalement dans une position susceptible de provoquer un nouvel accident."
+      ],
+      [
+        "Le triangle de signalisation est-il obligatoire sur autoroute ?",
+        "Le triangle fait partie des équipements réglementaires des voitures, mais son installation n’est pas obligatoire lorsqu’elle expose le conducteur à un danger. Sur autoroute, ne prenez pas le risque de marcher à proximité des véhicules en circulation pour le placer."
+      ],
+      [
+        "Peut-on sortir une personne blessée de sa voiture ?",
+        "Une victime ne doit généralement pas être déplacée après un accident, car des lésions peuvent être aggravées par les mouvements. Un dégagement d’urgence peut être nécessaire face à un danger immédiat et incontrôlable, comme un incendie menaçant directement la personne."
+      ],
+      [
+        "Faut-il retirer le casque d’un motocycliste accidenté ?",
+        "Ne retirez pas systématiquement son casque. Surveillez son état de conscience et sa respiration, puis demandez conseil aux secours. Si la victime ne respire pas normalement, la nécessité de dégager les voies respiratoires et de commencer la réanimation peut modifier la conduite à tenir."
+      ],
+      [
+        "Que faire si une douleur apparaît après un accident de voiture ?",
+        "Certaines blessures se manifestent après le choc initial. Consultez rapidement un professionnel de santé si une douleur apparaît ou persiste. En présence de difficultés respiratoires, de troubles neurologiques, d’un malaise important ou d’une aggravation rapide, appelez immédiatement le 15 ou le 112."
+      ]
+    ],
+    "related": [
+      "gestes-premiers-secours-urgence",
+      "trousse-de-secours-kit-urgence",
+      "kit-urgence-voiture",
+      "reagir-en-cas-de-crise"
+    ]
+  },
+  {
+    "slug": "malaise-cardiaque-avc-reconnaitre",
+    "title": "Infarctus et AVC : reconnaître les signes d’urgence",
+    "desc": "Apprenez à reconnaître les symptômes d’un infarctus ou d’un AVC, à alerter immédiatement le SAMU et à effectuer les gestes adaptés avant les secours.",
+    "nav_label": "Infarctus et AVC",
+    "h1": "Comment reconnaître un infarctus ou un AVC et réagir immédiatement ?",
+    "lead": "Une douleur thoracique inhabituelle, une faiblesse soudaine d’un bras, une déformation du visage ou une difficulté à parler peuvent signaler une urgence cardiovasculaire. Appelez immédiatement le 15 ou le 112, même si les symptômes disparaissent. Maintenez la personne au repos et appliquez les instructions du médecin régulateur.",
+    "source": "Assurance Maladie ; Santé publique France ; Ministère de la Santé ; Service-Public.fr ; Croix-Rouge française",
+    "sections": [
+      [
+        "signes-infarctus",
+        "Quels sont les signes d’un infarctus du myocarde ?",
+        "<p>L’infarctus du myocarde correspond à une interruption de l’irrigation sanguine d’une partie du muscle cardiaque. Il nécessite une prise en charge médicale urgente afin de limiter les lésions du cœur et les complications potentiellement mortelles.</p><p>Les manifestations ne sont pas identiques chez toutes les personnes. Certains symptômes doivent particulièrement attirer votre attention.</p><ul><li>Une sensation d’oppression, de serrement ou de poids dans la poitrine.</li><li>Une douleur pouvant s’étendre vers les bras, les épaules, la mâchoire ou le dos.</li><li>Un essoufflement soudain et inhabituel.</li><li>Des sueurs, des nausées, une pâleur ou une sensation de malaise important.</li><li>Une fatigue brutale et inexpliquée, notamment lorsqu’elle accompagne d’autres signes inhabituels.</li></ul><p>Un infarctus peut survenir sans douleur thoracique caractéristique, notamment chez les femmes, les personnes âgées et les personnes diabétiques. Ne cherchez pas à confirmer vous-même le diagnostic. Une manifestation inhabituelle pouvant évoquer un infarctus justifie un appel immédiat au SAMU.</p>"
+      ],
+      [
+        "signes-avc",
+        "Comment reconnaître rapidement un accident vasculaire cérébral ?",
+        "<p>L’accident vasculaire cérébral, ou AVC, résulte d’une perturbation de la circulation sanguine dans le cerveau, liée notamment à l’obstruction ou à la rupture d’un vaisseau. Les manifestations apparaissent généralement de manière soudaine.</p><ul><li><strong>Visage :</strong> une asymétrie apparaît, notamment lorsqu’une personne essaie de sourire.</li><li><strong>Bras :</strong> une faiblesse, une paralysie ou une perte de sensibilité empêche de lever normalement un bras.</li><li><strong>Parole :</strong> la personne éprouve des difficultés à prononcer ou à comprendre une phrase simple.</li><li><strong>Vision :</strong> une perte visuelle ou un trouble soudain de la vue peut survenir.</li><li><strong>Équilibre :</strong> des difficultés brutales à marcher ou à coordonner les mouvements peuvent apparaître.</li><li><strong>Mal de tête :</strong> une céphalée brutale, intense et inhabituelle peut également constituer un signe d’alerte.</li></ul><p>Un seul de ces signes peut suffire à suspecter un AVC. Même lorsque les manifestations disparaissent rapidement, un accident ischémique transitoire reste possible. L’amélioration apparente ne doit jamais conduire à annuler ou à reporter l’appel aux secours.</p>"
+      ],
+      [
+        "alerter-samu",
+        "Pourquoi appeler immédiatement le 15 ou le 112 ?",
+        "<p>Lors d’un infarctus ou d’un AVC, la rapidité de la prise en charge influence les possibilités de traitement et de récupération. Le SAMU évalue la situation, détermine les moyens nécessaires et organise, si besoin, l’orientation vers un établissement adapté.</p><ul><li>Précisez l’adresse exacte, les conditions d’accès et votre numéro de téléphone.</li><li>Décrivez les manifestations observées sans chercher à établir un diagnostic.</li><li>Indiquez l’heure de début des symptômes ou la dernière heure à laquelle la personne était dans son état habituel.</li><li>Précisez si la personne répond normalement et si elle respire.</li><li>Signalez les maladies et traitements connus lorsqu’ils sont pertinents.</li><li>Restez en communication jusqu’à ce que votre interlocuteur vous autorise à raccrocher.</li></ul><p>N’attendez pas de pouvoir joindre votre médecin traitant avant d’appeler le SAMU. Ne conduisez pas vous-même jusqu’à l’hôpital si vous présentez des symptômes. Une aggravation brutale pendant le trajet pourrait compromettre votre sécurité et celle des autres usagers.</p>"
+      ],
+      [
+        "attendre-secours",
+        "Que faire et que faut-il éviter avant l’arrivée des secours ?",
+        "<p>Installez la personne consciente dans une position confortable, adaptée à son état. Évitez les efforts physiques, les déplacements inutiles et toute intervention susceptible de retarder les soins. Votre présence permet de rassurer la victime et de détecter une éventuelle aggravation.</p><ul><li>Maintenez la personne au repos et parlez-lui calmement.</li><li>En cas de suspicion d’AVC, ne lui donnez rien à manger ou à boire, en raison notamment du risque de troubles de la déglutition.</li><li>N’administrez aucun médicament de votre propre initiative, notamment de l’aspirine.</li><li>Préparez les ordonnances et documents médicaux disponibles sans interrompre la surveillance.</li><li>Si la personne devient inconsciente mais respire normalement, placez-la en position latérale de sécurité en suivant les consignes des secours.</li><li>Facilitez l’accès au logement lorsque cela peut être réalisé sans laisser la victime sans surveillance.</li></ul><p>Ne cherchez pas à faire marcher la personne pour vérifier son état. Une mesure de tension artérielle ou l’utilisation d’un appareil connecté ne permettent pas d’écarter un infarctus ou un AVC et ne doivent jamais retarder l’alerte.</p>"
+      ],
+      [
+        "arret-cardiaque",
+        "Comment réagir si la personne fait un arrêt cardiaque ?",
+        "<p>L’arrêt cardiaque se distingue du simple malaise par une absence de réaction associée à une respiration absente ou anormale. Des mouvements respiratoires irréguliers et inefficaces ne constituent pas une respiration normale. Cette situation exige une réanimation immédiate.</p><ul><li>Appelez le 15 ou le 112, ou demandez à un témoin de le faire.</li><li>Placez la victime sur le dos, sur une surface ferme.</li><li>Commencez les compressions thoraciques au centre de la poitrine, en suivant les indications des secours.</li><li>Demandez à une autre personne de rechercher un défibrillateur automatisé externe.</li><li>Utilisez le défibrillateur conformément à ses instructions vocales.</li><li>Poursuivez la réanimation selon les indications des secours jusqu’à leur prise en charge ou à la reprise d’une respiration normale.</li></ul><p>Si vous êtes seul, utilisez le haut-parleur de votre téléphone pour recevoir les instructions tout en intervenant. Même sans formation préalable, ne restez pas inactif devant un arrêt cardiaque. Rien ne remplace toutefois une formation pratique aux premiers secours pour apprendre et entretenir les gestes de réanimation.</p>"
+      ]
+    ],
+    "faq": [
+      [
+        "Un infarctus peut-il survenir sans douleur dans la poitrine ?",
+        "Oui. Un infarctus peut se manifester principalement par un essoufflement, un malaise, des nausées ou une fatigue inhabituelle. Ces manifestations peuvent notamment concerner les femmes, les personnes âgées et les personnes diabétiques. En cas de suspicion, appelez immédiatement le 15."
+      ],
+      [
+        "Faut-il appeler les secours si les symptômes d’un AVC disparaissent ?",
+        "Oui. La disparition spontanée des symptômes peut correspondre à un accident ischémique transitoire. Celui-ci constitue une urgence médicale malgré le retour apparent à la normale. Appelez immédiatement le 15 ou le 112 et indiquez quand les manifestations ont commencé."
+      ],
+      [
+        "Peut-on donner de l’aspirine en cas de suspicion d’infarctus ou d’AVC ?",
+        "Ne donnez pas d’aspirine sans instruction médicale. Certains AVC résultent d’une hémorragie cérébrale et ce médicament pourrait aggraver le saignement. Le médecin régulateur du SAMU déterminera la conduite adaptée à la situation et aux traitements habituels de la personne."
+      ],
+      [
+        "Quelle est la différence entre un infarctus et un arrêt cardiaque ?",
+        "L’infarctus correspond à une atteinte du muscle cardiaque liée à un défaut d’irrigation sanguine. L’arrêt cardiaque correspond à l’interruption de l’activité circulatoire efficace du cœur. Un infarctus peut provoquer un arrêt cardiaque, mais les deux situations ne sont pas systématiquement associées."
+      ],
+      [
+        "Que faire si je ressens les symptômes alors que je suis seul ?",
+        "Appelez immédiatement le 15 ou le 112, indiquez votre adresse et installez-vous au repos. Si votre état le permet sans effort important, facilitez l’accès aux secours et prévenez une personne proche. Ne conduisez pas et n’attendez pas une amélioration spontanée."
+      ]
+    ],
+    "related": [
+      "gestes-premiers-secours-urgence",
+      "trousse-de-secours-kit-urgence",
+      "medicaments-traitement-crise",
+      "plan-familial-mise-en-surete"
+    ]
+  },
+  {
+    "slug": "morsures-piqures-que-faire",
+    "title": "Morsures et piqûres : les bons gestes d’urgence",
+    "desc": "Morsure de chien, de vipère, piqûre de guêpe ou de tique : découvrez les gestes adaptés, les signes de gravité et les situations nécessitant les secours.",
+    "nav_label": "Morsures et piqûres",
+    "h1": "Que faire en cas de morsure d’animal ou de piqûre ?",
+    "lead": "Après une morsure ou une piqûre, éloignez-vous du danger et adaptez les premiers gestes à l’animal concerné. Une morsure de serpent, une difficulté respiratoire, un malaise ou une réaction allergique généralisée nécessitent une alerte immédiate au 15 ou au 112. Certaines blessures apparemment bénignes exigent également une consultation médicale.",
+    "source": "Assurance Maladie ; Santé publique France ; Association des centres antipoison et de toxicovigilance ; ANSES ; Ministère de la Santé",
+    "sections": [
+      [
+        "morsure-animal",
+        "Que faire après une morsure de chien, de chat ou d’un autre mammifère ?",
+        "<p>Les morsures d’animaux présentent un risque de blessure profonde et d’infection. Une petite plaie peut dissimuler une atteinte des tissus sous-jacents, particulièrement au niveau des mains et des articulations. Ne sous-estimez pas une morsure de chat sous prétexte que les marques sont peu visibles.</p><ul><li>Éloignez-vous de l’animal sans chercher à le maîtriser.</li><li>Lavez soigneusement la blessure avec de l’eau et du savon.</li><li>En cas de saignement important, exercez une pression directe à l’aide d’un tissu propre, sauf présence d’un objet planté.</li><li>Désinfectez la plaie après son nettoyage et protégez-la avec un pansement propre.</li><li>Faites vérifier votre protection vaccinale contre le tétanos.</li><li>Demandez rapidement un avis médical, notamment en cas de morsure profonde, de morsure de chat ou de blessure située sur une zone sensible.</li></ul><p>Une morsure par une chauve-souris ou un animal susceptible de transmettre la rage nécessite une évaluation médicale urgente. Ne tentez pas de capturer un animal sauvage pour l’identifier. Une blessure grave, un saignement incontrôlable ou une altération de la conscience justifient un appel au 15 ou au 112.</p>"
+      ],
+      [
+        "morsure-vipere",
+        "Comment réagir après une morsure de vipère ou de serpent ?",
+        "<p>Toute morsure de serpent nécessite un avis médical urgent, même lorsque la victime ne présente pas immédiatement de manifestation importante. Les conséquences d’une envenimation peuvent apparaître progressivement. En France métropolitaine, les vipères représentent le principal danger lié aux serpents venimeux autochtones.</p><ul><li>Éloignez la victime du serpent et appelez immédiatement le 15 ou le 112.</li><li>Installez la personne allongée, rassurez-la et limitez ses mouvements.</li><li>Immobilisez le membre atteint sans appliquer de compression.</li><li>Retirez les bijoux, chaussures ou accessoires susceptibles de serrer la zone lorsqu’elle gonflera.</li><li>Si possible, nettoyez délicatement la blessure et protégez-la avec un linge propre.</li><li>Ne posez aucun garrot et n’appliquez pas de glace sur la morsure.</li><li>N’incisez pas la plaie et ne tentez pas d’extraire le venin par aspiration.</li></ul><p>Ne faites pas marcher inutilement la victime et ne lui administrez pas d’aspirine ou d’anti-inflammatoire. L’identification du serpent ne doit jamais retarder l’alerte. Un centre antipoison peut également apporter une expertise toxicologique, mais l’appel aux secours reste prioritaire.</p>"
+      ],
+      [
+        "piqures-insectes",
+        "Que faire après une piqûre de guêpe, d’abeille ou de frelon ?",
+        "<p>Une piqûre d’hyménoptère entraîne fréquemment une réaction limitée à la zone touchée. Une rougeur, une douleur et un gonflement local peuvent apparaître. Toutefois, une réaction allergique sévère ou une accumulation de venin après des piqûres multiples peut provoquer une urgence vitale.</p><ul><li>Éloignez-vous calmement des insectes et de leur nid.</li><li>Si un aiguillon d’abeille reste visible, retirez-le rapidement en le raclant sans comprimer la poche à venin.</li><li>Nettoyez la peau à l’eau et au savon, puis désinfectez-la.</li><li>Retirez les bagues ou bracelets proches de la zone susceptible de gonfler.</li><li>Appliquez du froid à travers un tissu pour soulager une réaction locale.</li><li>Surveillez l’apparition de manifestations dépassant la zone de piqûre.</li></ul><p>Appelez le 15 ou le 112 en cas de piqûres nombreuses, de piqûre dans la bouche ou la gorge, ou de signes évocateurs d’une réaction allergique grave. Chez les enfants, une vigilance particulière est nécessaire après des piqûres multiples. N’attendez pas l’apparition de difficultés respiratoires pour demander une évaluation urgente lorsque la bouche ou la gorge est atteinte.</p>"
+      ],
+      [
+        "allergie-grave",
+        "Comment reconnaître et prendre en charge une réaction allergique grave ?",
+        "<p>L’anaphylaxie est une réaction allergique générale pouvant engager rapidement le pronostic vital. Elle peut survenir après une seule piqûre ou morsure. L’intensité de la réaction ne dépend pas nécessairement de la taille de l’animal ou de l’importance de la blessure.</p><ul><li>Un gonflement de la langue, des lèvres ou de la gorge.</li><li>Une difficulté respiratoire, une voix modifiée ou une sensation d’étouffement.</li><li>Une urticaire étendue associée à d’autres manifestations.</li><li>Un malaise marqué, des vertiges ou une perte de connaissance.</li><li>Des manifestations digestives importantes associées à des signes respiratoires ou circulatoires.</li></ul><p>En présence de tels symptômes, <strong>appelez immédiatement le 15 ou le 112</strong>. Si la personne dispose d’un auto-injecteur d’adrénaline prescrit pour cette situation, utilisez-le sans délai conformément à sa notice et aux instructions médicales. Ne laissez pas la victime se lever ou marcher. Adaptez sa position à son état et aux indications du SAMU.</p><p>Une surveillance médicale reste indispensable, même lorsque les symptômes s’améliorent après l’injection. Si la personne ne répond plus et ne respire pas normalement, commencez la réanimation guidée par les secours.</p>"
+      ],
+      [
+        "morsure-tique",
+        "Comment retirer une tique et prévenir les complications ?",
+        "<p>Les tiques peuvent transmettre différents agents infectieux, notamment les bactéries responsables de la maladie de Lyme. Leur retrait rapide limite le risque de transmission de certaines infections. Inspectez votre peau après les activités en forêt, dans les herbes hautes ou au jardin.</p><ul><li>Retirez la tique avec un tire-tique adapté, en suivant son mode d’emploi.</li><li>N’appliquez ni huile, ni éther, ni alcool avant le retrait.</li><li>Désinfectez la peau après avoir retiré le parasite.</li><li>Notez la date de la morsure et surveillez la zone pendant le mois suivant.</li><li>Consultez un médecin si une rougeur s’étend progressivement ou si des symptômes inhabituels apparaissent, notamment de la fièvre, des douleurs ou des troubles neurologiques.</li></ul><p>Pour prévenir les morsures, portez des vêtements couvrants lors des activités exposées et examinez attentivement les zones difficiles à observer. Conservez un tire-tique dans votre trousse de secours. En cas de suspicion d’envenimation, un centre antipoison peut préciser la conduite à tenir. Pour une urgence vitale, contactez directement le SAMU. Rien ne remplace une formation pratique aux premiers secours.</p>"
+      ]
+    ],
+    "faq": [
+      [
+        "Quand faut-il appeler le 15 après une morsure ou une piqûre ?",
+        "Appelez immédiatement en cas de morsure de serpent, de gêne respiratoire, de malaise important, de perte de connaissance, de réaction allergique grave, de piqûres nombreuses ou de piqûre dans la bouche ou la gorge. Un saignement incontrôlable nécessite également une intervention urgente."
+      ],
+      [
+        "Peut-on aspirer le venin après une morsure de vipère ?",
+        "Non. L’aspiration du venin, l’incision de la plaie et la pose d’un garrot sont déconseillées et peuvent aggraver les lésions ou retarder la prise en charge. Maintenez la victime au repos, immobilisez le membre sans compression et appelez les secours."
+      ],
+      [
+        "Une morsure de chien vacciné nécessite-t-elle une consultation ?",
+        "La vaccination de l’animal ne supprime pas les risques de blessure profonde, d’infection bactérienne ou de tétanos. Nettoyez immédiatement la plaie et demandez un avis médical selon sa localisation, sa profondeur et votre état de santé. Le médecin évaluera également le risque de rage."
+      ],
+      [
+        "Quand faut-il consulter après avoir retiré une tique ?",
+        "Consultez si une plaque rouge s’étend autour de la morsure ou si une fièvre, des douleurs, une fatigue inhabituelle ou des manifestations neurologiques apparaissent. Une consultation est également recommandée dans certaines situations particulières, notamment chez les personnes immunodéprimées ou pendant la grossesse."
+      ],
+      [
+        "Quelle différence existe-t-il entre un centre antipoison et le SAMU ?",
+        "Les centres antipoison apportent une expertise médicale sur les risques toxiques et les envenimations. Le SAMU organise la réponse aux urgences médicales. En présence de signes graves ou d’une menace vitale, appelez prioritairement le 15 ou le 112, sans retarder la prise en charge."
+      ]
+    ],
+    "related": [
+      "gestes-premiers-secours-urgence",
+      "trousse-de-secours-kit-urgence",
+      "intoxication-produits-menagers-centre-antipoison",
+      "medicaments-traitement-crise"
+    ]
+  }
+]
