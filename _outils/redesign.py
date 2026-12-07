@@ -109,6 +109,10 @@ CAT = {
  "dengue-chikungunya-outre-mer": ("outremer", "bug", "#5B2E4A", "#86466E", "Dengue et chikungunya"),
  "eruption-volcanique-que-faire": ("outremer", "mountain", "#8A2E1F", "#B84A35", "Éruption volcanique"),
  "submersion-marine-houle-cyclonique": ("outremer", "waves", "#1F4A6B", "#3A6E94", "Submersion marine"),
+ "gestes-premiers-secours-urgence": ("reagir", "heart-pulse", "#8A1F2E", "#B83A4A", "Gestes de premiers secours"),
+ "incendie-habitation-evacuation": ("reagir", "flame", "#A8361F", "#D0553A", "Incendie d'habitation"),
+ "catastrophe-naturelle-assurance-indemnisation": ("reagir", "file-text", "#2E4A6B", "#466E94", "Assurance catastrophe naturelle"),
+ "fuite-gaz-odeur-gaz-que-faire": ("reagir", "triangle-alert", "#8A5A1F", "#B8803A", "Fuite de gaz"),
 }
 GROUPS = [
  ("kit", "Le kit d'urgence 72 h", "L'eau, les repas sans cuisson, la liste à cocher, le sac à emporter, le guide officiel et un kit à petit prix."),
@@ -129,7 +133,8 @@ UNIV = {
   "signal-alerte-sirene","fr-alert-que-faire","confinement-que-faire","accident-industriel-nuage-toxique","attaque-terroriste-que-faire","accident-nucleaire-iode",
   "feu-de-foret-que-faire","inondation-que-faire","seisme-que-faire","cyclone-que-faire","tempete-que-faire",
   "canicule-que-faire","vague-de-froid-que-faire","se-chauffer-sans-electricite","coupure-electricite-que-faire","cyberattaque-que-faire","panne-numerique-cyberattaque-72h",
-  "tensions-internationales-se-preparer","gerer-stress-crise","preparation-catastrophe-naturelle","couper-gaz-eau-electricite","bloque-ascenseur-que-faire","coupure-eau-que-faire","tempete-solaire-que-faire","black-out-que-faire"],
+  "tensions-internationales-se-preparer","gerer-stress-crise","preparation-catastrophe-naturelle","couper-gaz-eau-electricite","bloque-ascenseur-que-faire","coupure-eau-que-faire","tempete-solaire-que-faire","black-out-que-faire","gestes-premiers-secours-urgence","incendie-habitation-evacuation","fuite-gaz-odeur-gaz-que-faire","catastrophe-naturelle-assurance-indemnisation"
+ ],
  "foyer": ["kit-urgence-72h-famille-appartement-voiture","kit-urgence-bebe","kit-urgence-enfants-ecole","kit-urgence-personne-agee","kit-urgence-handicap","kit-urgence-animaux","kit-urgence-voiture","plan-familial-mise-en-surete"],
  "equiper": ["radio-a-piles-kit-urgence","radioamateurs-adrasec-black-out","communiquer-sans-reseau","lampe-frontale-lanterne-kit-urgence","piles-kit-urgence","batterie-externe-station-electrique","recharger-telephone-coupure-courant","couverture-de-survie","detecteur-de-fumee","monoxyde-de-carbone-detecteur","trousse-de-secours-kit-urgence","medicaments-traitement-crise","purifier-eau-pastilles-filtre","groupe-electrogene-securite","generateur-electrique-panneau-solaire","frigo-congelateur-coupure-electricite","feu-casserole-debut-incendie","toilettes-seches-hygiene-sans-eau"],
  "anticiper": ["diagnostic-suis-je-pret","entraide-voisins-crise","arnaque-kit-urgence-gratuit"],
