@@ -133,6 +133,10 @@ CAT = {
  "accident-route-que-faire": ("reagir", "siren", "#8A1F2E", "#B83A4A", "Accident de la route"),
  "malaise-cardiaque-avc-reconnaitre": ("reagir", "siren", "#8A1F2E", "#B83A4A", "Infarctus et AVC"),
  "morsures-piqures-que-faire": ("reagir", "siren", "#8A1F2E", "#B83A4A", "Morsures et piqûres"),
+ "electrocution-accident-electrique": ("reagir", "siren", "#8A1F2E", "#B83A4A", "Accident électrique"),
+ "radon-maison-risque": ("reagir", "siren", "#8A1F2E", "#B83A4A", "Radon dans l’habitat"),
+ "personne-disparue-crise": ("reagir", "siren", "#8A1F2E", "#B83A4A", "Rechercher un proche"),
+ "fortes-chaleurs-travail": ("reagir", "siren", "#8A1F2E", "#B83A4A", "Chaleur au travail"),
 }
 GROUPS = [
  ("kit", "Le kit d'urgence 72 h", "L'eau, les repas sans cuisson, la liste à cocher, le sac à emporter, le guide officiel et un kit à petit prix."),
@@ -154,7 +158,7 @@ UNIV = {
   "feu-de-foret-que-faire","inondation-que-faire","seisme-que-faire","cyclone-que-faire","tempete-que-faire",
   "canicule-que-faire","vague-de-froid-que-faire","se-chauffer-sans-electricite","coupure-electricite-que-faire","cyberattaque-que-faire","panne-numerique-cyberattaque-72h",
   "tensions-internationales-se-preparer","gerer-stress-crise","preparation-catastrophe-naturelle","couper-gaz-eau-electricite","bloque-ascenseur-que-faire","coupure-eau-que-faire","tempete-solaire-que-faire","black-out-que-faire","gestes-premiers-secours-urgence","incendie-habitation-evacuation","fuite-gaz-odeur-gaz-que-faire","catastrophe-naturelle-assurance-indemnisation","epidemie-pandemie-que-faire","noyade-prevention-premiers-secours","intoxication-alimentaire-rappel-produits","orage-violent-foudre-tornade"
- ,"pollution-air-pic-pollution-que-faire","intoxication-produits-menagers-centre-antipoison","neige-verglas-deplacements-securite","penurie-alimentaire-approvisionnement","retour-logement-apres-catastrophe","glissement-terrain-effondrement-eboulement","avalanche-prevention-alerte-secours","transport-matieres-dangereuses-accident","rupture-barrage-alerte-evacuation","emeutes-violences-urbaines-couvre-feu","soutien-psychologique-apres-catastrophe","panne-telecommunications-internet","accident-route-que-faire","malaise-cardiaque-avc-reconnaitre","morsures-piqures-que-faire"],
+ ,"pollution-air-pic-pollution-que-faire","intoxication-produits-menagers-centre-antipoison","neige-verglas-deplacements-securite","penurie-alimentaire-approvisionnement","retour-logement-apres-catastrophe","glissement-terrain-effondrement-eboulement","avalanche-prevention-alerte-secours","transport-matieres-dangereuses-accident","rupture-barrage-alerte-evacuation","emeutes-violences-urbaines-couvre-feu","soutien-psychologique-apres-catastrophe","panne-telecommunications-internet","accident-route-que-faire","malaise-cardiaque-avc-reconnaitre","morsures-piqures-que-faire","electrocution-accident-electrique","radon-maison-risque","personne-disparue-crise","fortes-chaleurs-travail"],
  "foyer": ["kit-urgence-72h-famille-appartement-voiture","kit-urgence-bebe","kit-urgence-enfants-ecole","kit-urgence-personne-agee","kit-urgence-handicap","kit-urgence-animaux","kit-urgence-voiture","plan-familial-mise-en-surete"],
  "equiper": ["radio-a-piles-kit-urgence","radioamateurs-adrasec-black-out","communiquer-sans-reseau","lampe-frontale-lanterne-kit-urgence","piles-kit-urgence","batterie-externe-station-electrique","recharger-telephone-coupure-courant","couverture-de-survie","detecteur-de-fumee","monoxyde-de-carbone-detecteur","trousse-de-secours-kit-urgence","medicaments-traitement-crise","purifier-eau-pastilles-filtre","groupe-electrogene-securite","generateur-electrique-panneau-solaire","frigo-congelateur-coupure-electricite","feu-casserole-debut-incendie","toilettes-seches-hygiene-sans-eau"],
  "anticiper": ["diagnostic-suis-je-pret","entraide-voisins-crise","arnaque-kit-urgence-gratuit"],
