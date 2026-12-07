@@ -354,6 +354,16 @@ def search_index():
     return len(out)
 
 if __name__ == "__main__":
+    # v53 (déc. 2026) : les pages ont été retouchées à la main depuis les générateurs ;
+    # la chaîne historique les ramènerait à d'anciennes versions (accueil, FAQ, dates).
+    # Par défaut on protège toutes les pages HTML existantes et le sitemap : instantané
+    # avant, restauration après. Seuls search-index.json et les NOUVELLES pages passent.
+    # TP_FULL=1 pour laisser la chaîne tout réécrire (à vérifier ensuite avec git diff).
+    _protect = {}
+    if os.environ.get("TP_FULL") != "1":
+        for _f in os.listdir(SITE):
+            if _f.endswith(".html") or _f in ("sitemap.xml", "app-v19.json"):
+                _protect[_f] = open(os.path.join(SITE, _f), "rb").read()
     # v19 : remettre l'accueil sous sa forme d'origine avant toute transformation (réappliqué en fin de chaîne)
     import subprocess as _sp0, sys as _s0
     _v19 = os.path.join(os.path.dirname(os.path.abspath(__file__)), "app_v19.py")
@@ -391,3 +401,7 @@ if __name__ == "__main__":
             _r = subprocess.run([_s.executable, _f] + _args, check=not (_v30 and _vit))
             if _r.returncode:
                 print(f"  ({_cmd[0]} : repères de l'ancienne vitrine absents, ignoré — accueil_v30)")
+    for _f, _c in _protect.items():
+        open(os.path.join(SITE, _f), "wb").write(_c)
+    if _protect:
+        print(f"v53 : {len(_protect)} fichiers existants restaurés tels quels (TP_FULL=1 pour tout régénérer)")
