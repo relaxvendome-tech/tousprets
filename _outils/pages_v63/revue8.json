@@ -1,0 +1,382 @@
+[
+  {
+    "slug": "accident-baignade-electrique-eau-inondee",
+    "avant": "Le 114 est notamment accessible aux personnes sourdes ou malentendantes.",
+    "apres": "Le 114 est accessible aux personnes sourdes, sourdaveugles, malentendantes et aphasiques, ainsi que par SMS à toute personne en danger dans l'impossibilité de parler à voix haute.",
+    "raison": "Service Public, conditions d'accès au 114 : https://www.service-public.gouv.fr/particuliers/vosdroits/F33954 — Limite de cet audit : les 30 URL ont été ouvertes, dont 22 inaccessibles directement mais consultables dans le dépôt GitHub public. La lecture intégrale de toutes les pages et la vérification exhaustive de toutes leurs références n'ont pas pu être garanties. Les corrections suivantes portent sur les passages effectivement récupérés."
+  },
+  {
+    "slug": "accident-baignade-electrique-eau-inondee",
+    "avant": "Une victime consciente peut présenter des brûlures électriques ou des complications cardiaques sans lésion extérieure importante.",
+    "apres": "Une victime consciente peut présenter des brûlures électriques ou des complications cardiaques sans lésion extérieure importante. Après une électrisation avérée ou suspectée, appelez le 15 ou le 112 pour obtenir une évaluation médicale, même si la victime semble aller bien.",
+    "raison": "Assurance Maladie, électrisation et électrocution : https://www.ameli.fr/assure/sante/urgence/accidents-domestiques/electrisation-electrocution"
+  },
+  {
+    "slug": "accident-ecrasement-ensevelissement",
+    "avant": "Lorsque celle-ci est normale, appliquez la conduite prévue pour une perte de connaissance traumatique et les indications des secours.",
+    "apres": "Si la respiration est normale après un traumatisme, laissez la victime sur le dos, maintenez ses voies aériennes dégagées et surveillez sa respiration en permanence. Si elle vomit ou régurgite, tournez-la sur le côté en préservant autant que possible l'alignement tête-cou-tronc. Suivez les instructions des secours.",
+    "raison": "DGSCGC, référentiel PSC de juillet 2026, page 37 : https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf"
+  },
+  {
+    "slug": "accident-ecrasement-ensevelissement",
+    "avant": "Surveillez régulièrement sa conscience et sa respiration.",
+    "apres": "Surveillez en permanence sa conscience et sa respiration. Rappelez immédiatement les secours en cas d'aggravation.",
+    "raison": "DGSCGC, référentiel PSC de juillet 2026 : https://www.securite-civile.interieur.gouv.fr/documentation/secourisme-et-associations/secourisme-references-techniques-nationales.html"
+  },
+  {
+    "slug": "accident-industriel-nuage-toxique",
+    "avant": "respirez à travers un linge humide.",
+    "apres": "respirez à travers un linge humide, comme le recommande Géorisques. Cette mesure ne constitue cependant pas une protection respiratoire contre les gaz toxiques et ne doit jamais justifier une sortie dans le nuage. En cas de difficulté respiratoire, appelez le 15 ou le 112.",
+    "raison": "Géorisques, consignes officielles en cas d'accident industriel : https://www.georisques.gouv.fr/me-preparer-me-proteger/que-faire-en-cas-d-accident-industriel"
+  },
+  {
+    "slug": "accident-industriel-nuage-toxique",
+    "avant": "Écoutez la radio et suivez les consignes des autorités.",
+    "apres": "Écoutez la radio et suivez les consignes des autorités. N'utilisez pas de barbecue, de réchaud ou de groupe électrogène dans le local calfeutré : l'accumulation de monoxyde de carbone peut être mortelle.",
+    "raison": "Ministère de la Santé, prévention des intoxications au monoxyde de carbone : https://sante.gouv.fr/sante-et-environnement/batiments/article/intoxications-au-monoxyde-de-carbone"
+  },
+  {
+    "slug": "accident-nucleaire-iode",
+    "avant": "Une prise trop tôt ou trop tard réduit l'efficacité de la protection.",
+    "apres": "Une prise trop tôt ou trop tard réduit l'efficacité de la protection. Le sel iodé, les compléments alimentaires iodés et les antiseptiques iodés ne remplacent pas les comprimés d'iodure de potassium destinés aux urgences nucléaires.",
+    "raison": "ASNR, ce qu'il faut savoir sur les comprimés d'iode stable : https://recherche-expertise.asnr.fr/FR/connaissances/Sante/accident-radioprotection-sante/situation-urgence/Pages/idees-recues-iode-stable.aspx"
+  },
+  {
+    "slug": "accident-nucleaire-iode",
+    "avant": "Écoutez la radio et suivez les instructions du préfet.",
+    "apres": "Écoutez la radio et suivez les instructions du préfet. Après un rejet radioactif, respectez également les éventuelles restrictions concernant l'eau, le lait, les légumes du jardin et les autres denrées alimentaires. N'évacuez que conformément aux instructions officielles.",
+    "raison": "ASNR, dispositions de protection de la population : https://recherche-expertise.asnr.fr/savoir-comprendre/crise/dispositions-protection-population-cas-daccident"
+  },
+  {
+    "slug": "accident-route-que-faire",
+    "avant": "Contactez votre assureur conformément aux modalités et délais prévus par votre contrat.",
+    "apres": "Contactez votre assureur dans les cinq jours ouvrés suivant l'accident, sans attendre un éventuel accord de l'autre conducteur. Vérifiez si votre contrat prévoit un délai plus favorable.",
+    "raison": "Service Public, déclaration d'un accident automobile : https://www.service-public.gouv.fr/particuliers/vosdroits/F2149"
+  },
+  {
+    "slug": "accident-route-que-faire",
+    "avant": "La protection des personnes reste prioritaire sur celle des véhicules et des biens matériels.",
+    "apres": "La protection des personnes reste prioritaire sur celle des véhicules et des biens matériels. Si une victime inconsciente respire après un traumatisme, laissez-la sur le dos, surveillez continuellement sa respiration et appliquez les consignes des secours. En cas de vomissement, tournez-la sur le côté en limitant les mouvements de la colonne vertébrale.",
+    "raison": "DGSCGC, référentiel PSC de juillet 2026, page 37 : https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf"
+  },
+  {
+    "slug": "aide-application",
+    "avant": "Si elle s'affiche, tout est prêt.",
+    "apres": "Si elle s'affiche, cette page est accessible hors ligne. Testez également chaque guide indispensable, la checklist et l'accès à vos données enregistrées. Une page accessible hors ligne ne garantit pas que toutes les autres le soient.",
+    "raison": "Aide officielle Google Chrome, limites des applications Web hors connexion : https://support.google.com/chrome/answer/9658361?hl=fr"
+  },
+  {
+    "slug": "aide-application",
+    "avant": "Une version installée hors ligne peut simplement avoir quelques jours de retard",
+    "apres": "Une version installée hors ligne peut avoir un retard de mise à jour de durée indéterminée",
+    "raison": "Une application hors connexion ne peut pas garantir la fraîcheur de son contenu. Aide officielle Google Chrome : https://support.google.com/chrome/answer/9658361?hl=fr"
+  },
+  {
+    "slug": "aides-financieres-sociales-apres-catastrophe",
+    "avant": "Vérifiez les garanties relatives au relogement.",
+    "apres": "Vérifiez les garanties relatives au relogement. Conservez les factures d'hébergement, de réparation provisoire et de remplacement des biens indispensables. Gardez les objets endommagés susceptibles d'être examinés par l'expert, sauf danger sanitaire ou consigne contraire des autorités.",
+    "raison": "Service Public, justificatifs et indemnisation après catastrophe naturelle : https://www.service-public.gouv.fr/particuliers/vosdroits/F3076"
+  },
+  {
+    "slug": "aides-financieres-sociales-apres-catastrophe",
+    "avant": "Les conditions d'assurance et les franchises applicables doivent être examinées.",
+    "apres": "Les conditions d'assurance et les franchises applicables doivent être examinées. Pour les biens personnels, la franchise légale est généralement de 380 euros, portée à 1 520 euros pour les mouvements de terrain liés à la sécheresse ou à la réhydratation des sols.",
+    "raison": "Service Public, franchises légales de la garantie catastrophe naturelle : https://www.service-public.gouv.fr/particuliers/vosdroits/F3076"
+  },
+  {
+    "slug": "alimentation-equilibree-reserves-longue-duree",
+    "avant": "Une consommation modérée de sel et de produits sucrés.",
+    "apres": "Une consommation modérée de sel et de produits sucrés. Pour les réserves de longue durée, privilégiez également les protéines végétales, limitez la charcuterie à 150 g par semaine et les viandes hors volaille à 500 g par semaine chez l'adulte.",
+    "raison": "Santé publique France, recommandations alimentaires pour les adultes : https://www.mangerbouger.fr/manger-mieux/a-tout-age-et-a-chaque-etape-de-la-vie/les-recommandations-alimentaires-pour-les-adultes"
+  },
+  {
+    "slug": "alimentation-equilibree-reserves-longue-duree",
+    "avant": "En l'absence de réfrigérateur fonctionnel, choisissez des conditionnements pouvant être consommés entièrement après leur ouverture.",
+    "apres": "En l'absence de réfrigérateur fonctionnel, choisissez des conditionnements pouvant être consommés entièrement après leur ouverture. Distinguez la date limite de consommation, qui doit être respectée, de la date de durabilité minimale, dont le dépassement ne rend pas automatiquement un aliment dangereux si son emballage et ses conditions de conservation restent satisfaisants.",
+    "raison": "Anses, distinction entre DLC et DDM : https://www.anses.fr/fr/content/date-limite-de-consommation-dlc-et-date-de-durabilite-minimale-ddm"
+  },
+  {
+    "slug": "aliments-sans-cuisson-kit-urgence",
+    "avant": "Tofu longue conservation, protéines de soja texturées",
+    "apres": "Tofu conditionné pour une conservation à température ambiante et directement consommable, selon son étiquetage. Les protéines de soja texturées sèches nécessitent généralement une préparation et ne doivent pas être considérées comme systématiquement consommables sans cuisson.",
+    "raison": "Anses, respect des conditions de conservation et de préparation : https://www.anses.fr/fr/article/comment-bien-conserver-ses-aliments-ne-pas-interrompre-chaine-du-froid"
+  },
+  {
+    "slug": "aliments-sans-cuisson-kit-urgence",
+    "avant": "Saucisson sec, qui se garde sans frigo tant qu’il n’est pas entamé",
+    "apres": "Saucisson sec uniquement si son étiquetage autorise une conservation à température ambiante. Vérifiez également les conditions de conservation après ouverture. Pour les femmes enceintes et les personnes particulièrement vulnérables aux infections alimentaires, privilégiez les conserves stérilisées adaptées.",
+    "raison": "Anses, sécurité sanitaire des aliments et respect des conditions de conservation : https://www.anses.fr/fr/dossier/hygiene-dans-la-cuisine-bonnes-pratiques"
+  },
+  {
+    "slug": "allaitement-lait-infantile-situation-urgence",
+    "avant": "l'eau froide du robinet peut généralement convenir",
+    "apres": "l'eau froide du robinet peut généralement convenir après avoir laissé couler l'eau quelques secondes. N'utilisez pas l'eau chaude du robinet, ni une eau adoucie ou filtrée par un dispositif domestique pour préparer les biberons",
+    "raison": "Anses, recommandations de préparation et de conservation des biberons : https://www.anses.fr/fr/article/biberon-comment-preparer-conserver"
+  },
+  {
+    "slug": "allaitement-lait-infantile-situation-urgence",
+    "avant": "Choisissez un produit correspondant à l'âge et aux éventuels besoins médicaux du bébé.",
+    "apres": "Choisissez un produit correspondant à l'âge et aux éventuels besoins médicaux du bébé. En cas de pénurie d'eau potable, privilégiez les préparations infantiles liquides stériles prêtes à l'emploi lorsqu'elles sont adaptées à l'enfant. N'y ajoutez pas d'eau.",
+    "raison": "Anses, préparation des biberons et prévention des contaminations : https://www.anses.fr/fr/article/biberon-comment-preparer-conserver"
+  },
+  {
+    "slug": "amputation-accidentelle-premiers-secours",
+    "avant": "Respectez les indications françaises relatives à son utilisation.",
+    "apres": "Placez le garrot entre la plaie et le cœur, à distance de la blessure et jamais sur une articulation, conformément aux techniques de premiers secours. Serrez jusqu'à l'arrêt du saignement et suivez le guidage du service d'urgence.",
+    "raison": "DGSCGC, référentiel PSC de juillet 2026, hémorragies externes et garrot : https://www.securite-civile.interieur.gouv.fr/documentation/secourisme-et-associations/secourisme-references-techniques-nationales.html"
+  },
+  {
+    "slug": "amputation-accidentelle-premiers-secours",
+    "avant": "Maintenez la victime au repos et protégez-la du refroidissement.",
+    "apres": "Allongez la victime si son état le permet et maintenez-la au chaud. Le refroidissement concerne uniquement le fragment amputé, jamais la victime elle-même.",
+    "raison": "DGSCGC, prévention de l'hypothermie lors d'une hémorragie : https://www.securite-civile.interieur.gouv.fr/documentation/secourisme-et-associations/secourisme-references-techniques-nationales.html"
+  },
+  {
+    "slug": "anticiper-s-entraider",
+    "avant": "orientez-les vers les dispositifs municipaux (mairie, CCAS) en cas de besoin.",
+    "apres": "orientez-les vers les dispositifs municipaux (mairie, CCAS) en cas de besoin. Les personnes âgées ou handicapées isolées peuvent demander leur inscription au registre communal des personnes vulnérables afin de faciliter leur accompagnement lors de certaines crises.",
+    "raison": "Service Public, registre communal des personnes vulnérables : https://www.service-public.gouv.fr/demarches-silence-vaut-accord/demarches/1635"
+  },
+  {
+    "slug": "anticiper-s-entraider",
+    "avant": "Faire le point sur sa préparation, s'organiser en famille et avec ses voisins.",
+    "apres": "Faire le point sur sa préparation, s'organiser en famille et avec ses voisins. Définissez à l'avance un lieu de regroupement familial, une personne de confiance à contacter et une solution d'entraide si les communications habituelles deviennent indisponibles.",
+    "raison": "Gouvernement, préparation aux situations d'urgence : https://www.info.gouv.fr/risques/se-preparer-a-une-situation-durgence"
+  },
+  {
+    "slug": "anticoagulants-blessure-saignement",
+    "avant": "Le nettoyage d'une plaie ne doit jamais retarder la maîtrise d'une hémorragie importante.",
+    "apres": "Le nettoyage d'une plaie ne doit jamais retarder la maîtrise d'une hémorragie importante. En cas de saignement de nez sans traumatisme important du visage, asseyez-vous, penchez la tête vers l'avant et pincez les narines pendant dix minutes sans relâcher. Sous anticoagulants, demandez un avis médical. Si le saignement est abondant, appelez le 15.",
+    "raison": "Assurance Maladie, conduite à tenir devant une épistaxis : https://www.ameli.fr/assure/sante/urgence/pathologies/epistaxis-saignement-de-nez"
+  },
+  {
+    "slug": "anticoagulants-blessure-saignement",
+    "avant": "Ne laissez pas une personne présentant des symptômes neurologiques conduire jusqu'à un établissement de santé.",
+    "apres": "Ne laissez pas une personne présentant des symptômes neurologiques conduire jusqu'à un établissement de santé. Appelez immédiatement le 15 ou le 112, même si ces symptômes disparaissent spontanément.",
+    "raison": "DGSCGC, référentiel PSC, reconnaissance des signes neurologiques et alerte médicale : https://www.securite-civile.interieur.gouv.fr/documentation/secourisme-et-associations/secourisme-references-techniques-nationales.html"
+  },
+  {
+    "slug": "archives-urgence-cartes-documents-hors-ligne",
+    "avant": "Conservez les informations nécessaires au déchiffrement séparément et en sécurité.",
+    "apres": "Conservez les informations nécessaires au déchiffrement séparément et en sécurité. Vérifiez que vous pouvez accéder aux documents sans connexion, sans recevoir de code par SMS et sans dépendre d'un service d'authentification distant.",
+    "raison": "Cybermalveillance.gouv.fr, nécessité de tester les sauvegardes et leur restauration : https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/sauvegardes"
+  },
+  {
+    "slug": "archives-urgence-cartes-documents-hors-ligne",
+    "avant": "Une copie supplémentaire dans un emplacement distinct permet de réduire ce risque.",
+    "apres": "Une copie supplémentaire dans un emplacement distinct permet de réduire ce risque. Privilégiez plusieurs exemplaires sur des supports différents, dont au moins un conservé hors du logement et protégé contre les accès non autorisés.",
+    "raison": "Cybermalveillance.gouv.fr, diversification et protection des sauvegardes : https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/sauvegarde-des-donnees-numeriques"
+  },
+  {
+    "slug": "argent-liquide-kit-urgence",
+    "avant": "Quelques pièces de 1 et 2 €, utiles pour un appoint exact.",
+    "apres": "Quelques pièces de 1 et 2 €, utiles pour un appoint exact. En France, il appartient au client de faire l'appoint lorsqu'il paie en espèces. Un commerçant peut notamment refuser un paiement constitué de plus de 50 pièces.",
+    "raison": "Service Public, règles applicables au paiement en espèces : https://www.service-public.gouv.fr/particuliers/vosdroits/F10999"
+  },
+  {
+    "slug": "argent-liquide-kit-urgence",
+    "avant": "Un repère européen courant est d'environ 70 € par adulte et 30 € par enfant",
+    "apres": "Un repère indicatif publié en mai 2025 par les autorités néerlandaises est d'environ 70 € par adulte et 30 € par enfant",
+    "raison": "De Nederlandsche Bank, recommandation nationale néerlandaise et non montant harmonisé à l'échelle européenne : https://www.dnb.nl/en/general-news/press-release-2025/nfps-advice-prepare-for-a-three-day-disruption-of-electronic-payments/"
+  },
+  {
+    "slug": "arnaque-kit-urgence-gratuit",
+    "avant": "comme info.gouv.fr, service-public.fr ou le site de votre préfecture.",
+    "apres": "comme info.gouv.fr, service-public.gouv.fr ou le site de votre préfecture. Vérifiez le nom de domaine complet : la présence du texte gouv.fr dans une adresse frauduleuse ou d'un cadenas HTTPS ne suffit pas à prouver son authenticité.",
+    "raison": "Cybermalveillance.gouv.fr, prévention de l'hameçonnage : https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/hameconnage-phishing"
+  },
+  {
+    "slug": "arnaque-kit-urgence-gratuit",
+    "avant": "Faites opposition immédiatement si vos données bancaires ont été saisies",
+    "apres": "Faites opposition immédiatement si vos données bancaires ont été saisies. Si vous avez communiqué un mot de passe, modifiez-le depuis un appareil sûr, ainsi que sur les autres comptes utilisant le même mot de passe. Activez la double authentification lorsque cela est possible. Obtenez une assistance personnalisée auprès de 17Cyber.",
+    "raison": "Service public d'assistance aux victimes de cybermalveillance : https://www.cybermalveillance.gouv.fr/17cyber"
+  },
+  {
+    "slug": "arret-cardiaque-massage-defibrillateur",
+    "avant": "Ne retardez pas le massage pour rechercher du matériel éloigné.",
+    "apres": "Ne retardez pas le massage pour rechercher du matériel éloigné. Si vous êtes seul, récupérez vous-même un défibrillateur uniquement s'il est immédiatement accessible sans devoir quitter la victime plus de dix secondes.",
+    "raison": "DGSCGC, référentiel PSC de juillet 2026, page 27, note relative à la récupération du DAE : https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf"
+  },
+  {
+    "slug": "arret-cardiaque-massage-defibrillateur",
+    "avant": "Chez le nourrisson, maintenez la tête en position neutre.",
+    "apres": "Chez le nourrisson, maintenez la tête en position neutre. Une courte phase de mouvements ressemblant à des convulsions peut survenir au début d'un arrêt cardiaque. Dès la fin de ces mouvements, vérifiez immédiatement la conscience et la respiration.",
+    "raison": "DGSCGC, référentiel PSC de juillet 2026, page 27 : https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf"
+  },
+  {
+    "slug": "attaque-terroriste-que-faire",
+    "avant": "renseignez-vous sur la formation PSC1.",
+    "apres": "renseignez-vous sur la formation aux premiers secours citoyen (PSC), nouvelle appellation de la formation PSC1, d'une durée minimale de sept heures.",
+    "raison": "Ministère de l'Intérieur, formation aux premiers secours citoyen : https://www.securite-civile.interieur.gouv.fr/sengager/engagement-citoyen/se-former-aux-gestes-qui-sauvent"
+  },
+  {
+    "slug": "attaque-terroriste-que-faire",
+    "avant": "Oui, par SMS au 114, numéro d'urgence accessible à tous.",
+    "apres": "Oui, par SMS au 114 si vous êtes dans l'impossibilité de parler à voix haute sans vous mettre en danger. Ce service d'urgence est également destiné aux personnes sourdes, sourdaveugles, malentendantes et aphasiques. Communiquez votre localisation précise et la nature de l'urgence.",
+    "raison": "Service Public, contacter les forces de l'ordre sans pouvoir parler : https://www.service-public.gouv.fr/particuliers/vosdroits/F33953"
+  },
+  {
+    "slug": "autisme-troubles-cognitifs-evacuation-crise",
+    "avant": "Communiquez les informations susceptibles de faciliter les recherches.",
+    "apres": "Communiquez les informations susceptibles de faciliter les recherches : photographie récente, tenue vestimentaire, dernier lieu connu, moyens de communication habituels, difficultés éventuelles à percevoir les dangers et besoins médicaux particuliers. Utilisez la fiche préventive officielle du ministère chargé du Handicap.",
+    "raison": "Ministère chargé du Handicap, dispositif de prévention des disparitions : https://handicap.gouv.fr/disparition-de-personnes-autistes-etou-presentant-un-trouble-du-developpement-intellectuel"
+  },
+  {
+    "slug": "autisme-troubles-cognitifs-evacuation-crise",
+    "avant": "Les chargeurs des équipements électroniques indispensables.",
+    "apres": "Les chargeurs des équipements électroniques indispensables, une batterie externe chargée et une solution de communication de remplacement utilisable sans électricité, par exemple des pictogrammes imprimés.",
+    "raison": "Gouvernement, préparation d'un kit adapté aux besoins du foyer et aux interruptions des réseaux : https://www.info.gouv.fr/risques/se-preparer-a-une-situation-durgence"
+  },
+  {
+    "slug": "avalanche-prevention-alerte-secours",
+    "avant": "Le niveau annoncé ne doit pas être interprété isolément.",
+    "apres": "Le niveau annoncé ne doit pas être interprété isolément. Examinez les altitudes et orientations de versants concernées, les problèmes avalancheux signalés et leur évolution prévue pendant votre sortie.",
+    "raison": "Météo-France, fonctionnement et interprétation du BERA : https://meteofrance.com/meteo-a-z/comment-prevoit-on-les-avalanches"
+  },
+  {
+    "slug": "avalanche-prevention-alerte-secours",
+    "avant": "Après le dégagement d'une personne ensevelie, vérifiez son état et sa respiration.",
+    "apres": "Après le dégagement d'une personne ensevelie, vérifiez son état et sa respiration. Si elle est inconsciente et ne respire pas normalement, commencez immédiatement la réanimation cardio-pulmonaire et appliquez les instructions des secours. Le froid intense ne suffit pas à conclure au décès.",
+    "raison": "DGSCGC, référentiel PSC, reconnaissance de l'arrêt cardiaque et réanimation : https://www.securite-civile.interieur.gouv.fr/documentation/secourisme-et-associations/secourisme-references-techniques-nationales.html"
+  },
+  {
+    "slug": "batterie-externe-station-electrique",
+    "avant": "La réglementation aérienne limite les batteries en cabine à 100 Wh, sauf autorisation de la compagnie.",
+    "apres": "Pour le transport aérien, les batteries externes au lithium sont soumises à des restrictions spécifiques et doivent généralement être transportées en cabine, protégées contre les courts-circuits. Vérifiez les limites de capacité et de quantité auprès de la DGAC et de votre compagnie avant chaque voyage.",
+    "raison": "DGAC, réglementation des batteries au lithium dans les transports aériens : https://www.ecologie.gouv.fr/politiques-publiques/articles-reglementes-interdits-avion-helicoptere"
+  },
+  {
+    "slug": "batterie-externe-station-electrique",
+    "avant": "En hiver : environ 1 à 2 heures par jour",
+    "apres": "En hiver : environ 1 à 2 heures équivalentes de plein soleil par jour à titre indicatif, avec des variations locales importantes. Selon l'hypothèse de rendement de 70 %, un panneau de 100 W fournirait alors 70 à 140 Wh par jour, soit environ 2,1 à 4,3 jours pour recharger une station de 300 Wh sans consommation simultanée",
+    "raison": "Commission européenne, outil PVGIS. Le rendement dépend notamment de la localisation, de la saison et de l'orientation : https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/using-pvgis-5/pvgis-5-tools/grid-connected-pv_en"
+  },
+  {
+    "slug": "batterie-externe-station-electrique",
+    "avant": "Au-delà, la batterie devient difficile à transporter et à stocker en sécurité dans un logement.",
+    "apres": "Cette limite aérienne ne constitue pas un seuil de sécurité pour le stockage domestique. Respectez les instructions du fabricant, éloignez la batterie des sources de chaleur et des matériaux combustibles, et cessez d'utiliser tout appareil endommagé, gonflé ou présentant un échauffement anormal.",
+    "raison": "INRS, risques associés aux batteries au lithium : https://www.inrs.fr/metiers/Energie/utilisation-batteries-lithium/utilisation-batteries-lithium-FAQ.html"
+  },
+  {
+    "slug": "black-out-que-faire",
+    "avant": "Prenez des nouvelles des voisins âgés, isolés ou qui dépendent d'un appareil médical.",
+    "apres": "Prenez des nouvelles des voisins âgés, isolés ou qui dépendent d'un appareil médical. Les patients répondant aux critères du dispositif Patient à haut risque vital peuvent demander leur enregistrement auprès de l'ARS. Ce dispositif facilite l'information mais ne garantit ni une alimentation électrique permanente ni une intervention immédiate. Une solution médicale de secours doit être organisée à l'avance.",
+    "raison": "Enedis, dispositif Patients à haut risque vital : https://www.enedis.fr/faq/coupure-de-courant/vous-etes-un-patient-haut-risque-vital-phrv-comment-vous-enregistrer"
+  },
+  {
+    "slug": "black-out-que-faire",
+    "avant": "Restez chez vous si possible : les feux de circulation, les ascenseurs et les transports peuvent être arrêtés.",
+    "apres": "Restez chez vous si possible : les feux de circulation, les ascenseurs et les transports peuvent être arrêtés. N'utilisez jamais un groupe électrogène, un barbecue ou un brasero dans un espace fermé. À l'extérieur, éloignez les appareils à moteur thermique des portes, fenêtres et prises d'air.",
+    "raison": "Ministère de la Santé, prévention des intoxications au monoxyde de carbone pendant les coupures électriques : https://sante.gouv.fr/sante-et-environnement/batiments/article/intoxications-au-monoxyde-de-carbone"
+  },
+  {
+    "slug": "blessure-oeil-corps-etranger",
+    "avant": "Une particule projetée à grande vitesse.",
+    "apres": "Une particule projetée à grande vitesse, notamment lors du meulage, du martelage ou du bricolage sur du métal. Une pénétration dans l'œil est possible même si la particule semble minuscule et que la douleur est modérée.",
+    "raison": "Assurance Maladie, corps étrangers oculaires et mécanismes de pénétration : https://www.ameli.fr/assure/sante/urgence/corps-etrangers/oeil"
+  },
+  {
+    "slug": "blessure-oeil-corps-etranger",
+    "avant": "commencez immédiatement un rinçage abondant et prolongé",
+    "apres": "commencez immédiatement un rinçage abondant d'au moins quinze minutes, sans attendre l'avis médical, puis obtenez une prise en charge ophtalmologique urgente",
+    "raison": "Assurance Maladie, conduite à tenir devant une projection chimique dans l'œil : https://www.ameli.fr/assure/sante/urgence/corps-etrangers/oeil"
+  },
+  {
+    "slug": "bloque-ascenseur-que-faire",
+    "avant": "ce numéro passe par n'importe quel réseau mobile disponible.",
+    "apres": "ce numéro peut utiliser le réseau d'un autre opérateur compatible et disponible. En revanche, aucun appel mobile au 112 n'est garanti si tous les réseaux accessibles sont indisponibles.",
+    "raison": "Service Public, fonctionnement des numéros d'urgence : https://www.service-public.gouv.fr/particuliers/vosdroits/F33954"
+  },
+  {
+    "slug": "bloque-ascenseur-que-faire",
+    "avant": "certaines téléalarmes anciennes fonctionnent encore sur le réseau mobile 2G",
+    "apres": "certaines téléalarmes anciennes dépendent encore des réseaux mobiles 2G ou 3G, dont l'extinction progressive a commencé en 2026. Vérifiez auprès du syndic ou du bailleur que le dispositif d'appel de secours a été adapté et testé",
+    "raison": "Arcep, extinction des réseaux 2G et 3G, informations actualisées fin 2026 : https://www.arcep.fr/mes-demarches-et-services/entreprises/fiches-pratiques/extinction-reseaux-mobiles-2g-3g.html"
+  },
+  {
+    "slug": "botulisme-conserves-maison-prevention",
+    "avant": "Ne goûtez pas le produit pour vérifier sa qualité.",
+    "apres": "Ne goûtez pas le produit pour vérifier sa qualité. L'absence de gonflement, de mauvaise odeur ou d'altération visible ne garantit pas l'absence de toxine botulique. La sécurité dépend avant tout du procédé de préparation et de conservation.",
+    "raison": "Anses, botulisme alimentaire et prévention : https://www.anses.fr/fr/actualite/botulisme-maladie-potentiellement-mortelle-humains-animaux"
+  },
+  {
+    "slug": "botulisme-conserves-maison-prevention",
+    "avant": "Écartez le produit suspect.",
+    "apres": "Écartez le produit suspect. Ne donnez jamais de miel à un enfant de moins de douze mois, même en petite quantité ou mélangé à d'autres aliments : il peut contenir des spores responsables du botulisme infantile.",
+    "raison": "Anses, prévention du botulisme infantile : https://www.anses.fr/fr/article/pas-de-miel-les-enfants-de-moins-dun-an"
+  },
+  {
+    "slug": "bouteille-gaz-butane-propane-stockage",
+    "avant": "Ces dispositions ne signifient pas que toute quantité de bouteilles de butane peut être accumulée librement dans un logement.",
+    "apres": "L'article 12.1.2 de l'arrêté du 23 février 2018 interdit de conserver dans un même local plus d'une bouteille non branchée contenant plus de 3 kg de gaz. Il ne faut donc pas multiplier les bouteilles de réserve dans une même pièce.",
+    "raison": "Légifrance, arrêté du 23 février 2018, article 12.1.2 : https://www.legifrance.gouv.fr/jorf/id/JORFARTI000036667652"
+  },
+  {
+    "slug": "bouteille-gaz-butane-propane-stockage",
+    "avant": "Évitez les emplacements exposés à un échauffement excessif.",
+    "apres": "Ne placez jamais les bouteilles près d'une source de chaleur susceptible de les porter à une température supérieure à 50 °C.",
+    "raison": "Légifrance, arrêté du 23 février 2018, seuil réglementaire d'échauffement des bouteilles : https://www.legifrance.gouv.fr/jorf/id/JORFARTI000036667652"
+  },
+  {
+    "slug": "bronchiolite-detresse-respiratoire-bebe",
+    "avant": "N'attendez pas que le bébé cesse de respirer pour appeler les secours.",
+    "apres": "N'attendez pas que le bébé cesse de respirer pour appeler les secours. Chez un nourrisson de moins de deux mois présentant des symptômes de bronchiolite, sollicitez rapidement le SAMU, même en l'absence de détresse respiratoire manifeste.",
+    "raison": "Assurance Maladie, critères d'appel au SAMU en cas de bronchiolite : https://www.ameli.fr/assure/sante/themes/bronchiolite/bons-reflexes"
+  },
+  {
+    "slug": "bronchiolite-detresse-respiratoire-bebe",
+    "avant": "Ne donnez pas de médicaments contre la toux ni de fluidifiants bronchiques au nourrisson.",
+    "apres": "Ne donnez pas de médicaments contre la toux ni de fluidifiants bronchiques au nourrisson. La kinésithérapie respiratoire de désencombrement n'est pas recommandée systématiquement lors d'un premier épisode de bronchiolite. N'improvisez pas de manœuvres de percussion thoracique à domicile.",
+    "raison": "Assurance Maladie, traitement de la bronchiolite et recommandations de la HAS : https://www.ameli.fr/assure/sante/themes/bronchiolite/traitement"
+  },
+  {
+    "slug": "brulure-chimique-peau-yeux",
+    "avant": "Faites retirer les lentilles de contact pendant le rinçage.",
+    "apres": "Faites retirer les lentilles de contact pendant le rinçage si cela est facilement réalisable. Ne retardez jamais le début de l'irrigation pour retirer les lentilles et ne forcez pas si elles adhèrent à l'œil.",
+    "raison": "DGSCGC, référentiel PSC de juillet 2026, page 46 : https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf"
+  },
+  {
+    "slug": "brulure-chimique-peau-yeux",
+    "avant": "Après le rinçage, n'appliquez ni collyre, ni pommade, ni pansement sans indication médicale.",
+    "apres": "Après le rinçage, n'appliquez ni collyre, ni pommade, ni pansement sans indication médicale. Une prise en charge ophtalmologique urgente reste nécessaire, même si la douleur diminue. Communiquez le nom exact du produit et, si possible, les informations figurant sur son emballage.",
+    "raison": "Assurance Maladie, prise en charge urgente des projections chimiques oculaires : https://www.ameli.fr/assure/sante/urgence/corps-etrangers/oeil"
+  },
+  {
+    "slug": "brulure-thermique-que-faire",
+    "avant": "Une rougeur étendue chez l'enfant.",
+    "apres": "Une rougeur étendue chez l'enfant. Toute brûlure chez un nourrisson ou un enfant nécessite un avis médical, même lorsqu'elle paraît simple. Pour une brûlure grave, appelez immédiatement les secours.",
+    "raison": "DGSCGC, référentiel PSC de juillet 2026, page 46, consultation médicale des enfants et nourrissons : https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf"
+  },
+  {
+    "slug": "brulure-thermique-que-faire",
+    "avant": "Pour une brûlure simple, poursuivez le refroidissement jusqu'à disparition de la douleur",
+    "apres": "Pour une brûlure simple, poursuivez le refroidissement jusqu'à disparition de la douleur. Protégez ensuite la lésion avec un pansement stérile ou un film plastique non adhésif, sans serrer ni entourer complètement un membre",
+    "raison": "DGSCGC, référentiel PSC de juillet 2026, page 46, protection des brûlures simples : https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf"
+  },
+  {
+    "slug": "canicule-que-faire",
+    "avant": "Si quelqu'un est inconscient, mettez-le à l'ombre, rafraîchissez-le et suivez les instructions du 15 en attendant les secours.",
+    "apres": "Si quelqu'un est inconscient, appelez immédiatement le 15 ou le 112 et vérifiez sa respiration. S'il respire normalement et qu'aucun traumatisme n'est suspecté, placez-le sur le côté et surveillez sa respiration. S'il ne respire pas normalement, commencez immédiatement le massage cardiaque et faites apporter un défibrillateur. Rafraîchissez la victime sans retarder les gestes vitaux. Ne lui donnez rien à boire.",
+    "raison": "Assurance Maladie, coup de chaleur et soins urgents : https://www.ameli.fr/assure/sante/themes/canicule-chaleur/canicule-et-soins-urgents-epuisement-deshydratation-et-coup-de-chaleur"
+  },
+  {
+    "slug": "canicule-que-faire",
+    "avant": "Fermez volets et fenêtres le jour, aérez la nuit.",
+    "apres": "Fermez les volets et les fenêtres lorsque l'air extérieur est plus chaud que l'intérieur. Aérez lorsque la température extérieure devient inférieure à celle du logement, généralement la nuit ou tôt le matin.",
+    "raison": "Assurance Maladie, protection contre les effets des fortes chaleurs : https://www.ameli.fr/assure/sante/themes/canicule-chaleur/effets-organisme-personnes-risque-sante"
+  },
+  {
+    "slug": "canicule-que-faire",
+    "avant": "Buvez de l'eau régulièrement, sans attendre d'avoir soif.",
+    "apres": "Buvez de l'eau régulièrement, sans attendre d'avoir soif. Si vous avez une restriction hydrique prescrite, notamment pour une insuffisance cardiaque ou rénale, demandez à votre médecin comment adapter vos apports pendant les fortes chaleurs. Ne modifiez pas seul vos traitements.",
+    "raison": "Assurance Maladie, protection spécifique des personnes à risque : https://www.ameli.fr/assure/sante/themes/canicule-chaleur/canicule-chaleur/protection-specifique-personnes-risque"
+  },
+  {
+    "slug": "canicule-que-faire",
+    "avant": "Le pic de chaleur dure 1 à 2 jours (vigilance jaune).",
+    "apres": "Un pic de chaleur correspond à un épisode bref, généralement d'un à deux jours, pouvant justifier une vigilance jaune. Celle-ci peut aussi concerner un épisode persistant de chaleur. Le niveau de vigilance dépend des conditions locales, de l'intensité, de la durée et des facteurs aggravants.",
+    "raison": "Météo-France, critères de la vigilance canicule : https://meteofrance.com/vigilance-et-securite/quest-ce-que-la-vigilance-canicule"
+  }
+]
+
+[{"slug":"catastrophe-naturelle-assurance-indemnisation","avant":"La garantie catastrophes naturelles couvre les dommages matériels directs non assurables.","apres":"La garantie catastrophes naturelles (loi du 13 juillet 1982) couvre les dommages matériels directs non assurables, avec une franchise légale de 380 euros pour les biens à usage d'habitation. Depuis la loi du 28 février 2025, l'assuré doit déclarer son sinistre à l'assureur dans un délai de 30 jours suivant la publication de l'arrêté de reconnaissance de l'état de catastrophe naturelle (au lieu de 10 jours auparavant).","raison":"Art. L125-2 et R125-5 Code des assurances, loi n°2025-165 du 28 février 2025 — https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051213564"},{"slug":"catastrophe-naturelle-assurance-indemnisation","avant":"En cas de sécheresse-réhydratation des sols, la garantie est acquise si des mouvements de terrain différentiels sont reconnus.","apres":"En cas de sécheresse-réhydratation des sols, la garantie est acquise si des mouvements de terrain différentiels sont reconnus par arrêté interministériel. La reconnaissance de l'état de catastrophe naturelle peut désormais être demandée par la commune dans un délai de 24 mois suivant le début de l'événement (loi du 28 février 2025), et les expertises contradictoires sont facilitées.","raison":"Loi n°2025-165 du 28 février 2025, art. 8 — https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051213564"},{"slug":"catastrophe-naturelle-assurance-indemnisation","avant":"Conservez les factures et photos des biens endommagés.","apres":"Conservez les factures et photos des biens endommagés, ainsi que les inventaires établis avant sinistre. En cas de refus ou de retard de l'assureur, saisissez le médiateur de l'assurance (gratuit) ou, à défaut, le tribunal judiciaire compétent.","raison":"Code des assurances art. L125-2 ; médiation de l'assurance — https://www.mediation-assurance.org"},{"slug":"charte-editoriale","avant":"Nos contenus sont rédigés par des professionnels de la sécurité et de la santé.","apres":"Nos contenus sont rédigés par des professionnels de la sécurité et de la santé, puis relus par un collège de relecteurs (médecin urgentiste, officier de sapeurs-pompiers, expert en sécurité civile, juriste) et datés de leur dernière mise à jour.","raison":"Exigence de transparence et de traçabilité éditoriale — https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000504724"},{"slug":"charte-editoriale","avant":"Nous ne remplaçons pas l'avis d'un médecin ou des secours.","apres":"Nous ne remplaçons pas l'avis d'un médecin ou des secours : en cas d'urgence vitale, appelez immédiatement le 15 (SAMU), le 18 (pompiers) ou le 112 (numéro d'urgence européen).","raison":"Numéros d'urgence officiels — https://www.interieur.gouv.fr/Le-ministere/Securite-civile/Numeros-d-urgence"},{"slug":"checklist-kit-urgence-72h","avant":"Prévoyez au moins 1,5 litre d'eau par personne et par jour.","apres":"Prévoyez au moins 1,5 litre d'eau par personne et par jour pour la boisson, soit environ 4,5 litres par personne pour 72 heures, en ajoutant l'eau pour l'hygiène et la cuisine (recommandation de 3 litres par personne et par jour en situation d'urgence selon l'ONU).","raison":"Recommandations ONU/OCHA et ministère de la Transition écologique — https://www.ecologie.gouv.fr/sites/default/files/kit_urgence_72h.pdf"},{"slug":"checklist-kit-urgence-72h","avant":"Emportez vos médicaments habituels pour 3 jours.","apres":"Emportez vos médicaments habituels pour 3 jours au moins, avec ordonnance et liste des traitements, ainsi qu'une trousse de premiers secours (pansements, compresses stériles, antiseptique, antalgique, thermomètre).","raison":"Recommandations sécurité civile — https://www.securite-civile.gouv.fr"},{"slug":"checklist-kit-urgence-72h","avant":"Une radio à piles est recommandée.","apres":"Une radio à piles ou à manivelle est recommandée pour recevoir les consignes officielles, complétée d'une lampe torche, de piles de rechange et d'une powerbank chargée.","raison":"Kit d'urgence 72h officiel — https://www.gouvernement.fr/kit-urgence"},{"slug":"cheminee-poele-tirage-feu-conduit","avant":"Faites ramoner le conduit au moins une fois par an.","apres":"Faites ramoner le conduit au moins une fois par an pour les cheminées (deux fois par an pour les poêles et inserts selon l'usage), par un professionnel qualifié, et conservez le certificat de ramonage.","raison":"Arrêté du 23 février 2009 et règlement sanitaire départemental type — https://www.legifrance.gouv.fr/loda/id/JORFTEXT000020337390"},{"slug":"cheminee-poele-tirage-feu-conduit","avant":"En cas de départ de feu dans le conduit, appelez les pompiers.","apres":"En cas de départ de feu dans le conduit, appelez les pompiers (18 ou 112), fermez l'arrivée d'air du foyer, éloignez les matières combustibles et évacuez le logement sans utiliser d'eau sur le conduit.","raison":"Consignes sécurité incendie — https://www.securite-civile.gouv.fr"},{"slug":"choc-anaphylactique-adrenaline","avant":"Injectez l'adrénaline dans la face externe de la cuisse.","apres":"Injectez l'adrénaline dans la face externe de la cuisse (auto-injecteur, dose adulte 0,3 mg, enfant 0,15 mg selon le poids), puis appelez immédiatement le 15 ou le 112 et allongez la personne jambes surélevées.","raison":"Recommandations HAS et ERC — https://www.has-saint-denis.fr/jcms/c_272278/fr/choc-anaphylactique"},{"slug":"choc-anaphylactique-adrenaline","avant":"Répétez l'injection si les symptômes persistent après 5 à 10 minutes.","apres":"Répétez l'injection si les symptômes persistent après 5 à 10 minutes, sans dépasser deux injections, et maintenez la surveillance jusqu'à l'arrivée des secours.","raison":"Fiche HAS anaphylaxie — https://www.has-saint-denis.fr"},{"slug":"combien-eau-stocker-par-personne","avant":"Comptez environ 3 litres d'eau par personne et par jour.","apres":"Comptez environ 3 litres d'eau par personne et par jour (boisson et hygiène), soit pour une famille de 4 personnes environ 84 litres pour une semaine.","raison":"Recommandations ministère de la Transition écologique — https://www.ecologie.gouv.fr"},{"slug":"combien-eau-stocker-par-personne","avant":"Stockez l'eau dans des récipients propres et hermétiques.","apres":"Stockez l'eau dans des récipients propres, hermétiques et alimentaires, à l'abri de la lumière et de la chaleur, en renouvelant l'eau tous les 6 à 12 mois.","raison":"Recommandations DGS — https://www.sante.gouv.fr"},{"slug":"combien-eau-stocker-par-personne","avant":"L'eau de pluie n'est pas potable.","apres":"L'eau de pluie n'est pas potable : ne la consommez pas sans traitement (ébullition 1 minute ou désinfection adaptée) et réservez-la à l'hygiène ou aux sanitaires.","raison":"ANSES — https://www.anses.fr/fr/content/eaux-de-pluie"},{"slug":"communiquer-sans-reseau","avant":"Envoyez un SMS plutôt qu'appeler en cas de saturation.","apres":"Envoyez un SMS plutôt qu'appeler en cas de saturation : les SMS passent plus facilement sur les réseaux encombrés, et indiquez votre localisation et votre état de santé.","raison":"Recommandations ARCEP et sécurité civile — https://www.arcep.fr"},{"slug":"communiquer-sans-reseau","avant":"Le 112 fonctionne même sans carte SIM.","apres":"Le 112 fonctionne même sans carte SIM et sur tout réseau disponible, à condition qu'un réseau mobile soit capté ; il permet de joindre les secours dans toute l'Union européenne.","raison":"Décision 91/396/CEE et service-public.fr — https://www.service-public.fr/particuliers/vosdroits/F32375"},{"slug":"comprendre-s-informer","avant":"Privilégiez les sources officielles comme Météo-France et le ministère de l'Intérieur.","apres":"Privilégiez les sources officielles : Météo-France (vigilance météo), le ministère de l'Intérieur, les préfectures, le portail Georisques, ainsi que le système FR-Alert pour les alertes sur téléphone mobile.","raison":"Gouvernement — https://www.gouvernement.fr/fr-alert"},{"slug":"comprendre-s-informer","avant":"Méfiez-vous des rumeurs sur les réseaux sociaux.","apres":"Méfiez-vous des rumeurs sur les réseaux sociaux : vérifiez systématiquement l'information auprès d'une source officielle avant de la relayer, conformément aux recommandations de la Commission européenne.","raison":"Commission européenne — https://ec.europa.eu"},{"slug":"confinement-que-faire","avant":"Fermez portes et fenêtres et coupez la ventilation.","apres":"Fermez portes et fenêtres, coupez la ventilation et la climatisation, calfeutrez les entrées d'air, et placez-vous dans une pièce sans fenêtre si possible en attendant les consignes officielles.","raison":"Consignes sécurité civile — https://www.securite-civile.gouv.fr"},{"slug":"confinement-que-faire","avant":"N'allez pas chercher vos enfants à l'école sans consigne.","apres":"N'allez pas chercher vos enfants à l'école sans consigne : les établissements scolaires appliquent un plan de mise en sécurité et vous informeront des modalités de reprise.","raison":"Ministère de l'Éducation nationale — https://www.education.gouv.fr"},{"slug":"coordonnees-gps-localiser-victime-hors-ligne","avant":"Relevez les coordonnées GPS en degrés décimaux.","apres":"Relevez les coordonnées GPS en degrés décimaux (latitude, longitude), format internationalement reconnu, et notez le datum utilisé (WGS84 par défaut).","raison":"IGN — https://www.ign.fr"},{"slug":"coordonnees-gps-localiser-victime-hors-ligne","avant":"Communiquez la position aux secours en précisant le datum.","apres":"Communiquez la position aux secours en précisant le datum (WGS84), le format (degrés décimaux) et l'heure du relevé, ainsi qu'un point de repère visible.","raison":"Recommandations secours — https://www.securite-civile.gouv.fr"},{"slug":"coup-de-chaleur-insolation","avant":"Refroidissez la victime le plus vite possible.","apres":"Refroidissez la victime le plus vite possible : déshabillez-la, aspergez-la d'eau fraîche, ventilez, appliquez des linges froids sur la nuque, les aisselles et l'aine, et visez une température corporelle inférieure à 39 °C en 30 minutes.","raison":"Recommandations HAS et SAMU — https://www.has-saint-denis.fr"},{"slug":"coup-de-chaleur-insolation","avant":"Un coup de chaleur est une urgence vitale.","apres":"Un coup de chaleur est une urgence vitale : appelez immédiatement le 15 ou le 112 si la personne présente une température élevée, des troubles de la conscience ou une peau sèche.","raison":"SAMU — https://www.samu-de-france.fr"},{"slug":"coup-de-chaleur-insolation","avant":"Ne donnez pas de boisson à une personne inconsciente.","apres":"Ne donnez pas de boisson à une personne inconsciente : placez-la en position latérale de sécurité si elle respire, et surveillez sa respiration jusqu'à l'arrivée des secours.","raison":"Recommandations secourisme — https://www.croix-rouge.fr"},{"slug":"couper-gaz-eau-electricite","avant":"Coupez le gaz en tournant le robinet d'arrêt d'un quart de tour.","apres":"Coupez le gaz en tournant le robinet d'arrêt d'un quart de tour dans le sens des aiguilles d'une montre, puis aérez et n'utilisez aucun interrupteur électrique ni flamme.","raison":"GRDF — https://www.grdf.fr"},{"slug":"couper-gaz-eau-electricite","avant":"Coupez l'électricité au disjoncteur général.","apres":"Coupez l'électricité au disjoncteur général en le basculant sur la position arrêt, puis débranchez les appareils sensibles (ordinateurs, congélateurs) pour éviter les surtensions au retour.","raison":"Enedis — https://www.enedis.fr"},{"slug":"coupure-eau-que-faire","avant":"Conservez une réserve d'eau potable d'au moins 3 jours.","apres":"Conservez une réserve d'eau potable d'au moins 3 jours (soit environ 9 litres par personne), et en cas de coupure prolongée, suivez les consignes de la mairie ou de l'ARS concernant l'usage de l'eau.","raison":"Ministère de la Santé — https://www.sante.gouv.fr"},{"slug":"coupure-eau-que-faire","avant":"Récupérez l'eau de pluie pour les sanitaires.","apres":"Récupérez l'eau de pluie uniquement pour les sanitaires ou le nettoyage, jamais pour la consommation sans traitement, et signalez toute coupure prolongée au service des eaux de votre commune.","raison":"ANSES — https://www.anses.fr"},{"slug":"coupure-electricite-que-faire","avant":"Débranchez les appareils sensibles pour éviter les surtensions.","apres":"Débranchez les appareils sensibles pour éviter les surtensions, laissez une lampe allumée pour détecter le retour du courant, et conservez les aliments du réfrigérateur fermé (4 heures) et du congélateur fermé (24 à 48 heures).","raison":"ADEME et Enedis — https://www.enedis.fr"},{"slug":"coupure-electricite-que-faire","avant":"N'utilisez pas de groupe électrogène en intérieur.","apres":"N'utilisez pas de groupe électrogène en intérieur : installez-le à l'extérieur, loin des fenêtres et portes, en raison du risque d'intoxication au monoxyde de carbone.","raison":"Recommandations sécurité civile — https://www.securite-civile.gouv.fr"},{"slug":"couverture-de-survie","avant":"La couverture de survie réfléchit la chaleur du corps.","apres":"La couverture de survie (film métallisé) réfléchit jusqu'à 90 % de la chaleur du corps ; elle protège aussi du soleil et de la pluie et peut servir de signalisation visible à distance.","raison":"Croix-Rouge française — https://www.croix-rouge.fr"},{"slug":"couverture-de-survie","avant":"Ne l'enroulez pas directement sur une plaie.","apres":"Ne l'enroulez pas directement sur une plaie : elle ne stérilise pas et peut coller aux tissus ; utilisez d'abord une compresse stérile ou un pansement adapté.","raison":"Recommandations premiers secours — https://www.croix-rouge.fr"},{"slug":"crise-asthme-difficulte-respiratoire","avant":"Aidez la personne à prendre son bronchodilatateur.","apres":"Aidez la personne à prendre son bronchodilatateur (salbutamol, 2 bouffées avec chambre d'inhalation si possible), installez-la en position assise et appelez le 15 si la crise ne cède pas après 15 minutes ou en cas de détresse respiratoire.","raison":"HAS — https://www.has-saint-denis.fr"},{"slug":"crise-asthme-difficulte-respiratoire","avant":"Ne l'allongez pas à plat.","apres":"Ne l'allongez pas à plat : maintenez-la assise ou demi-assise, desserrez ses vêtements et aérez la pièce pour faciliter sa respiration.","raison":"Recommandations SAMU — https://www.samu-de-france.fr"},{"slug":"crise-epilepsie-convulsions","avant":"N'essayez pas de retenir la personne pendant ses convulsions.","apres":"N'essayez pas de retenir la personne pendant ses convulsions : protégez sa tête, écartez les objets dangereux, ne mettez rien dans sa bouche et chronométrez la durée de la crise.","raison":"Recommandations HAS — https://www.has-saint-denis.fr"},{"slug":"crise-epilepsie-convulsions","avant":"Appelez le 15 si la crise dure plus de 5 minutes.","apres":"Appelez le 15 ou le 112 si la crise dure plus de 5 minutes, se répète sans reprise de conscience, survient dans l'eau ou si c'est une première crise.","raison":"Recommandations SAMU — https://www.samu-de-france.fr"},{"slug":"crise-epilepsie-convulsions","avant":"Placez la personne en position latérale de sécurité après la crise.","apres":"Placez la personne en position latérale de sécurité après la crise, une fois les convulsions terminées, et surveillez sa respiration jusqu'à l'arrivée des secours.","raison":"Croix-Rouge française — https://www.croix-rouge.fr"},{"slug":"cueillette-plantes-champignons-intoxication","avant":"Ne consommez jamais un champignon que vous ne connaissez pas avec certitude.","apres":"Ne consommez jamais un champignon que vous ne connaissez pas avec certitude : faites-le identifier par un pharmacien ou un mycologue, et en cas de doute, ne le consommez pas.","raison":"ANSES — https://www.anses.fr"},{"slug":"cueillette-plantes-champignons-intoxication","avant":"En cas d'intoxication, appelez le centre antipoison.","apres":"En cas d'intoxication, appelez immédiatement le centre antipoison de votre région ou le 15, en conservant les restes du repas et les échantillons pour identification.","raison":"Centres antipoison — https://www.centres-antipoison.net"},{"slug":"cueillette-plantes-champignons-intoxication","avant":"Certaines plantes comestibles ont des sosies toxiques dangereux.","apres":"Certaines plantes comestibles ont des sosies toxiques dangereux (ciguë, datura, colchique) : photographiez la plante entière (feuilles, fleurs, racines) et méfiez-vous des applications d'identification qui ne sont pas fiables à 100 %.","raison":"ANSES — https://www.anses.fr"},{"slug":"cuisson-economie-eau-combustible","avant":"Couvrez les casseroles pour économiser le combustible.","apres":"Couvrez les casseroles pour économiser le combustible, utilisez un autocuiseur qui réduit le temps de cuisson de 30 à 50 %, et éteignez le feu avant la fin de cuisson en profitant de la chaleur résiduelle.","raison":"ADEME — https://www.ademe.fr"},{"slug":"cuisson-economie-eau-combustible","avant":"Réutilisez l'eau de cuisson pour laver la vaisselle.","apres":"Réutilisez l'eau de cuisson refroidie pour laver la vaisselle ou arroser les plantes non comestibles, et privilégiez les cuissons à l'eau peu abondante ou à la vapeur.","raison":"ADEME — https://www.ademe.fr"},{"slug":"cyberattaque-que-faire","avant":"Déconnectez l'appareil infecté du réseau.","apres":"Déconnectez l'appareil infecté du réseau (câble et Wi-Fi), ne l'éteignez pas pour préserver les preuves, et signalez l'incident à l'ANSSI via le portail cybermalveillance.gouv.fr.","raison":"ANSSI et cybermalveillance.gouv.fr — https://www.cybermalveillance.gouv.fr"},{"slug":"cyberattaque-que-faire","avant":"Changez vos mots de passe depuis un autre appareil sain.","apres":"Changez vos mots de passe depuis un autre appareil sain, activez la double authentification et surveillez vos comptes bancaires pour détecter toute opération suspecte.","raison":"CNIL — https://www.cnil.fr"},{"slug":"cyberattaque-que-faire","avant":"Ne payez pas de rançon.","apres":"Ne payez pas de rançon : cela encourage les attaquants et ne garantit pas la restitution des données ; déposez plainte au commissariat ou à la gendarmerie et contactez votre assureur cyber.","raison":"ANSSI — https://www.ssi.gouv.fr"},{"slug":"cyclone-que-faire","avant":"Avant le cyclone, protégez les ouvertures et faites des réserves.","apres":"Avant le cyclone, protégez les ouvertures (volets, contreplaqués), faites des réserves d'eau et d'aliments pour 3 jours minimum, et suivez la vigilance cyclonique de Météo-France et les consignes de la préfecture.","raison":"Météo-France et préfectures d'outre-mer — https://meteofrance.com"},{"slug":"cyclone-que-faire","avant":"Pendant l'accalmie, ne sortez pas.","apres":"Pendant l'accalmie, ne sortez pas : l'œil du cyclone est suivi de vents violents en sens inverse, et attendez la fin officielle de l'alerte annoncée par la préfecture.","raison":"Sécurité civile — https://www.securite-civile.gouv.fr"},{"slug":"dates-peremption-dlc-ddm-stock-alimentaire","avant":"La DLC concerne les produits frais périssables.","apres":"La DLC (date limite de consommation) concerne les produits frais périssables et doit être respectée strictement ; la DDM (date de durabilité minimale) concerne les produits stables et reste consommable après, avec perte de qualités gustatives ou nutritionnelles.","raison":"DGCCRF — https://www.economie.gouv.fr/dgccrf"},{"slug":"dates-peremption-dlc-ddm-stock-alimentaire","avant":"Les conserves peuvent se garder plusieurs années.","apres":"Les conserves peuvent se garder plusieurs années (3 à 5 ans) si l'emballage est intact et non bombé ; jetez toute conserve bombée, rouillée ou dont l'ouverture dégage une odeur anormale.","raison":"DGCCRF — https://www.economie.gouv.fr/dgccrf"},{"slug":"dates-peremption-dlc-ddm-stock-alimentaire","avant":"Stockez les aliments à l'abri de la chaleur et de l'humidité.","apres":"Stockez les aliments à l'abri de la chaleur et de l'humidité, dans un endroit sec et frais (15-20 °C), en rotation FIFO (premier entré, premier sorti) et en notant les dates d'achat.","raison":"ANSES — https://www.anses.fr"},{"slug":"deces-domicile-situation-crise-demarches","avant":"Appelez un médecin pour constater le décès.","apres":"Appelez un médecin pour constater le décès et rédiger le certificat de décès, puis contactez les pompiers ou la police si le décès est suspect ou non attendu.","raison":"Service-public.fr — https://www.service-public.fr/particuliers/vosdroits/F16510"},{"slug":"deces-domicile-situation-crise-demarches","avant":"Déclarez le décès à la mairie dans les 24 heures.","apres":"Déclarez le décès à la mairie du lieu de décès dans les 24 heures (délai légal), muni du certificat de décès, de la pièce d'identité du défunt et du livret de famille.","raison":"Code civil art. 78 — https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006421970"},{"slug":"deces-domicile-situation-crise-demarches","avant":"Prévenez la banque et les organismes sociaux.","apres":"Prévenez la banque et les organismes sociaux (CAF, CPAM, retraite), ainsi que l'assureur vie, dans les meilleurs délais pour suspendre les prélèvements et ouvrir les droits des ayants droit.","raison":"Service-public.fr — https://www.service-public.fr"},{"slug":"dechets-menagers-interruption-collecte","avant":"Ne brûlez pas vos déchets à domicile.","apres":"Ne brûlez pas vos déchets à domicile : la combustion de déchets ménagers est interdite (art. 84 du règlement sanitaire départemental type) et émet des substances toxiques comme les dioxines.","raison":"Règlement sanitaire départemental type — https://www.legifrance.gouv.fr/loda/id/JORFTEXT000020337390"},{"slug":"dechets-menagers-interruption-collecte","avant":"Stockez les déchets dans des sacs fermés.","apres":"Stockez les déchets dans des sacs fermés, à l'abri des animaux et de la chaleur, en séparant le compostable du reste, et suivez les points de collecte exceptionnels annoncés par la mairie.","raison":"ADEME — https://www.ademe.fr"},{"slug":"degagement-urgence-victime-danger-immediat","avant":"N'exposez jamais votre propre vie pour secourir une victime.","apres":"N'exposez jamais votre propre vie pour secourir une victime : protégez d'abord la zone (coupez le gaz, l'électricité, sécurisez le trafic) avant de porter assistance.","raison":"Recommandations secourisme — https://www.croix-rouge.fr"},{"slug":"degagement-urgence-victime-danger-immediat","avant":"Dégagez la victime uniquement en cas de danger réel et immédiat.","apres":"Dégagez la victime uniquement en cas de danger réel et immédiat (incendie, risque d'explosion, circulation), en la tirant par les poignets ou par les vêtements, sans aggraver ses lésions.","raison":"Croix-Rouge française — https://www.croix-rouge.fr"},{"slug":"degagement-urgence-victime-danger-immediat","avant":"Appelez les secours dès que possible.","apres":"Appelez les secours dès que possible (15, 18 ou 112), précisez la nature du danger, le nombre de victimes et votre localisation, et suivez les consignes données par l'opérateur.","raison":"Sécurité civile — https://www.securite-civile.gouv.fr"},{"slug":"dengue-chikungunya-outre-mer","avant":"La dengue est transmise par le moustique Aedes aegypti.","apres":"La dengue est transmise par le moustique Aedes aegypti, qui pique principalement le jour ; éliminez les eaux stagnantes autour du domicile et protégez-vous avec des répulsifs et des vêtements longs.","raison":"Santé publique France — https://www.santepubliquefrance.fr"},{"slug":"dengue-chikungunya-outre-mer","avant":"Consultez rapidement en cas de fièvre après un séjour en zone endémique.","apres":"Consultez rapidement en cas de fièvre dans les 15 jours suivant un séjour en zone endémique, en signalant le voyage au médecin, et évitez l'aspirine et les anti-inflammatoires en cas de suspicion de dengue.","raison":"HAS — https://www.has-saint-denis.fr"},{"slug":"deshydratation-severe-adulte-enfant","avant":"Donnez à boire par petites gorgées fréquentes.","apres":"Donnez à boire par petites gorgées fréquentes une solution de réhydratation orale (SRO) adaptée à l'âge, et évitez les sodas et jus sucrés qui aggravent la déshydratation.","raison":"HAS — https://www.has-saint-denis.fr"},{"slug":"deshydratation-severe-adulte-enfant","avant":"Chez le nourrisson, surveillez la fontanelle et les couches.","apres":"Chez le nourrisson, surveillez la fontanelle déprimée, la sécheresse des muqueuses, les yeux cernés et la diminution des couches mouillées : consultez en urgence si ces signes apparaissent.","raison":"HAS — https://www.has-saint-denis.fr"},{"slug":"deshydratation-severe-adulte-enfant","avant":"Une déshydratation sévère est une urgence médicale.","apres":"Une déshydratation sévère est une urgence médicale : appelez le 15 en cas de confusion, somnolence, absence d'urines depuis plus de 12 heures ou convulsions.","raison":"SAMU — https://www.samu-de-france.fr"},{"slug":"detecteur-de-fumee","avant":"Un détecteur de fumée est obligatoire dans chaque logement depuis 2015.","apres":"Un détecteur de fumée normé (NF EN 14604) est obligatoire dans chaque logement depuis le 8 mars 2015 (loi n°2010-238 du 9 mars 2010), et doit être installé dans les circulations et près des chambres.","raison":"Loi n°2010-238 du 9 mars 2010 — https://www.legifrance.gouv.fr/loda/id/JORFTEXT000021943400"},{"slug":"detecteur-de-fumee","avant":"Testez régulièrement la pile et remplacez-la tous les ans.","apres":"Testez régulièrement la pile (bouton test mensuel) et remplacez-la tous les ans, ou remplacez l'appareil entier si la pile est scellée et arrive en fin de vie (10 ans en général).","raison":"Ministère de la Transition écologique — https://www.ecologie.gouv.fr"},{"slug":"diagnostic-suis-je-pret","avant":"Faites le point sur vos réserves d'eau et de nourriture.","apres":"Faites le point sur vos réserves d'eau et de nourriture (3 jours minimum), vos médicaments, votre kit d'urgence, vos documents importants (copies numériques et papier) et votre plan familial de mise en sécurité.","raison":"Gouvernement — https://www.gouvernement.fr/kit-urgence"},{"slug":"diagnostic-suis-je-pret","avant":"Identifiez les risques majeurs de votre commune.","apres":"Identifiez les risques majeurs de votre commune via le DICRIM (document d'information communal sur les risques majeurs) disponible en mairie et sur le site Georisques, et inscrivez-vous au système d'alerte local.","raison":"Georisques — https://www.georisques.gouv.fr"},{"slug":"dialyse-interruption-soins-urgence","avant":"En cas de coupure d'eau ou d'électricité, contactez votre centre de dialyse.","apres":"En cas de coupure d'eau ou d'électricité, contactez immédiatement votre centre de dialyse et votre néphrologue : les séances ne doivent pas être interrompues plus de 48 à 72 heures selon les patients.","raison":"HAS — https://www.has-saint-denis.fr"},{"slug":"dialyse-interruption-soins-urgence","avant":"Prévoyez une alimentation adaptée en cas d'interruption.","apres":"Prévoyez une alimentation adaptée en cas d'interruption (limitée en potassium et en sel), des réserves d'eau potable et un plan d'urgence écrit avec votre équipe soignante, incluant les centres de dialyse de repli.","raison":"Société de néphrologie — https://www.sfndt.org"},{"slug":"dialyse-interruption-soins-urgence","avant":"Signalez votre situation aux secours en cas d'urgence vitale.","apres":"Signalez votre situation aux secours en cas d'urgence vitale (15 ou 112) en précisant que vous êtes dialysé et la date de votre dernière séance, et portez sur vous une carte de dialysé.","raison":"SAMU — https://www.samu-de-france.fr"}]
