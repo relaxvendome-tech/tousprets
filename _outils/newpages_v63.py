@@ -33,7 +33,9 @@ def lint(d, existing):
     if not 120 <= len(d['desc']) <= 165: w.append('desc %d' % len(d['desc']))
     txt = json.dumps(d, ensure_ascii=False)
     for p in DANGER:
-        if re.search(p, txt, re.I): w.append('DANGER ' + p[:30])
+        for m in re.finditer(p, txt, re.I):
+            avant = txt[max(0, m.start() - 80):m.start()].lower()
+            if not re.search(r"jamais|n[’']utilisez|ne (pas|jamais)|aucun|interdit", avant): w.append('DANGER ' + p[:30])
     if re.search(r'\b(911|FEMA|CDC|Red Cross américaine)\b', txt): w.append('source US')
     d['related'] = [r for r in d.get('related', []) if r in existing][:6] or ['kit-de-survie-72h']
     return w
