@@ -1,66 +1,62 @@
 [
-  {
-    "slug": "black-out-espagne-portugal-28-avril-2025",
-    "avant": "Factual Report on the Grid Incident in Spain and Portugal, 3 octobre 2025, même dossier",
-    "apres": "Factual Report on the Grid Incident in Spain and Portugal on 28 April 2025, 3 octobre 2025, https://www.entsoe.eu/publications/blackout/28-april-2025-iberian-blackout/",
-    "raison": "PRÉCISION BIBLIOGRAPHIQUE — Rapport authentique, titre complet et date confirmés sur le site officiel d'ENTSO-E. Le rapport final du 20 mars 2026 est également confirmé."
-  },
-  {
-    "slug": "black-out-espagne-portugal-28-avril-2025",
-    "avant": "Actuación de Red Eléctrica ante el incidente del 28 de abril, 28-29 avril 2025",
-    "apres": "Actuación de Red Eléctrica ante el incidente del 28 de abril, publié le 28 avril 2025, complété ultérieurement",
-    "raison": "DATE IMPRÉCISE — La publication officielle est datée du 28 avril 2025 et comporte des informations complémentaires, notamment du 1er mai. Le rétablissement de 99,95 % de la demande à 7 h le 29 avril est confirmé. https://www.ree.es/es/sala-de-prensa/actualidad/nota-de-prensa/2025/04/proceso-de-recuperacion-de-la-tension-en-el-sistema-electrico-peninsular"
-  },
-  {
-    "slug": "black-out-espagne-portugal-28-avril-2025",
-    "avant": "Intervención del presidente del Gobierno ante el Congreso sobre la crisis energética",
-    "apres": "Intervención del presidente del Gobierno ante el Congreso para informar sobre las nuevas necesidades de seguridad y defensa y sobre la crisis energética del 28 de abril",
-    "raison": "TITRE ABRÉGÉ — La référence existe bien et sa date du 7 mai 2025 est exacte. Les données concernant les 116 trains, les 35 000 voyageurs évacués et la reprise ferroviaire à 16 h 30 sont confirmées. https://www.lamoncloa.gob.es/presidente/intervenciones/paginas/2025/20250507-sanchez-congreso-crisis-energetica.aspx"
-  },
-  {
-    "slug": "black-out-espagne-portugal-28-avril-2025",
-    "avant": "The impact of the 28 April 2025 blackout on payment systems in Spain",
-    "apres": "The impact of the 28 April 2025 blackout on Spain’s payment systems",
-    "raison": "TITRE INEXACT — Article authentique publié dans la Financial Stability Review, numéro 49, automne 2025. Ajouter le DOI https://doi.org/10.53479/41868 et préciser que les conclusions engagent les auteurs, pas nécessairement la Banque d'Espagne. https://www.bde.es/wbe/en/publicaciones/estabilidad-financiera-politica-macroprudencial/revista-estabilidad-financiera/revista-de-estabilidad-financiera-numero-49-otono-2025.html"
-  },
-  {
-    "slug": "black-out-espagne-portugal-28-avril-2025",
-    "avant": "ne pas attendre l'épuisement des batteries pour demander de l'aide.",
-    "apres": "contacter immédiatement le prestataire médical si l'autonomie risque d'être insuffisante. Si l'interruption du dispositif menace la santé ou la vie du patient, appeler immédiatement le 15 ou le 112, sans attendre l'épuisement des batteries.",
-    "raison": "PRIORITÉ MÉDICALE — Une interruption de ventilation ou d'oxygénothérapie indispensable peut constituer une urgence vitale. Enedis, Dépannage et urgences, rubrique Patients à haut risque vital, consultée le 8 décembre 2026. https://www.enedis.fr/aide-contact/depannage-et-urgences"
-  },
-  {
-    "slug": "black-out-espagne-portugal-28-avril-2025",
-    "avant": "Un groupe électrogène doit rester à l'extérieur, loin des ouvertures et prises d'air.",
-    "apres": "Un groupe électrogène doit fonctionner exclusivement à l'extérieur, à distance des portes, fenêtres et prises d'air, conformément aux distances de sécurité du fabricant. Ne jamais l'utiliser dans un garage, même porte ouverte. En cas de suspicion d'intoxication au monoxyde de carbone, évacuer immédiatement et appeler le 15, le 18 ou le 112 depuis l'extérieur.",
-    "raison": "SÉCURITÉ VITALE — Renforcement de la prévention et ajout de la conduite à tenir en cas d'intoxication. Ministère de la Santé, Intoxications au monoxyde de carbone ; Assurance maladie, Effets indirects du froid : intoxication au monoxyde de carbone et accidents, consultés le 8 décembre 2026. https://www.ameli.fr/assure/sante/themes/froid-pathologies-sante/intoxication-accidents-effets-indirects-froid"
-  },
-  {
-    "slug": "black-out-tempetes-retour-experience-etats-unis",
-    "avant": "Generator safety reminders as carbon monoxide poisonings increase",
-    "apres": "Louisiana Department of Health shares generator safety reminders as carbon monoxide poisonings increase",
-    "raison": "TITRE INCOMPLET — Publication du 6 septembre 2021 retrouvée dans l'index officiel du département de la Santé de Louisiane. Les 141 passages aux urgences sont confirmés. L'ouverture directe est bloquée, mais le contenu indexé est accessible. https://ldh.la.gov/news/6305"
-  },
-  {
-    "slug": "black-out-tempetes-retour-experience-etats-unis",
-    "avant": "Ville de La Nouvelle-Orléans, Dialysis Updates, septembre 2021",
-    "apres": "Ville de La Nouvelle-Orléans, NOLA Ready, Dialysis Updates, 31 août 2021",
-    "raison": "ERREUR DE DATE CONFIRMÉE — La publication officielle est datée du mardi 31 août 2021 à 7 h 15, et non de septembre. Elle précise que l'ouverture des centres dépend de la disponibilité de l'eau et de l'assainissement. https://ready.nola.gov/incident/hurricane-ida/dialysis-updates/"
-  },
-  {
-    "slug": "black-out-tempetes-retour-experience-etats-unis",
-    "avant": "FPL restores power to 99% of customers affected by Hurricane Ian",
-    "apres": "FPL restores power to 99% of customers affected by Hurricane Ian; remains on track to essentially complete restoration by end of today",
-    "raison": "TITRE ABRÉGÉ — Communiqué authentique du 7 octobre 2022. Le chiffre de 99 % correspond au titre officiel de l'opérateur. Environ 31 000 clients restaient néanmoins privés de courant à 16 h. https://newsroom.fpl.com/2022-10-07-FPL-restores-power-to-99-of-customers-affected-by-Hurricane-Ian-remains-on-track-to-essentially-complete-restoration-by-end-of-today"
-  },
-  {
-    "slug": "black-out-tempetes-retour-experience-etats-unis",
-    "avant": "Analyse de surveillance sanitaire, Analysis of Emergency Department Use in Houston During Power Outages After Hurricane Beryl, 2025",
-    "apres": "Analysis of Emergency Department Use in Houston During Power Outages After Hurricane Beryl to Inform Targeted Interventions, 2025, PMID 40545799",
-    "raison": "RÉFÉRENCE SCIENTIFIQUE INCOMPLÈTE — L'étude existe réellement et son identifiant PubMed est exact. Son résumé indexé confirme une augmentation des recours aux urgences pour intoxication au CO, besoins de dialyse, pathologies liées à la chaleur et renouvellements médicamenteux. L'ouverture directe de PubMed est bloquée par une vérification automatique. https://pubmed.ncbi.nlm.nih.gov/40545799/"
-  },
-  {
-    "slug": "black-out-tempetes-retour-experience-etats-unis",
-    "avant": "Disruptions in Availability of Peritoneal Dialysis and Intravenous Solutions, octobre 2024",
-    "apres": "Disruptions in Availability of Peritoneal Dialysis and Intravenous Solutions from Baxter International Facility in North Carolina, 30 octobre 2024",
-    "raison": "PRÉCISION BIBLIOGRAPHIQUE — Titre intégral et date confirmés sur
+ {
+  "slug": "black-out-espagne-portugal-28-avril-2025",
+  "avant": "Factual Report on the Grid Incident in Spain and Portugal, 3 octobre 2025, même dossier",
+  "apres": "Factual Report on the Grid Incident in Spain and Portugal on 28 April 2025, 3 octobre 2025, https://www.entsoe.eu/publications/blackout/28-april-2025-iberian-blackout/",
+  "raison": "PRÉCISION BIBLIOGRAPHIQUE — Rapport authentique, titre complet et date confirmés sur le site officiel d'ENTSO-E. Le rapport final du 20 mars 2026 est également confirmé."
+ },
+ {
+  "slug": "black-out-espagne-portugal-28-avril-2025",
+  "avant": "Actuación de Red Eléctrica ante el incidente del 28 de abril, 28-29 avril 2025",
+  "apres": "Actuación de Red Eléctrica ante el incidente del 28 de abril, publié le 28 avril 2025, complété ultérieurement",
+  "raison": "DATE IMPRÉCISE — La publication officielle est datée du 28 avril 2025 et comporte des informations complémentaires, notamment du 1er mai. Le rétablissement de 99,95 % de la demande à 7 h le 29 avril est confirmé. https://www.ree.es/es/sala-de-prensa/actualidad/nota-de-prensa/2025/04/proceso-de-recuperacion-de-la-tension-en-el-sistema-electrico-peninsular"
+ },
+ {
+  "slug": "black-out-espagne-portugal-28-avril-2025",
+  "avant": "Intervención del presidente del Gobierno ante el Congreso sobre la crisis energética",
+  "apres": "Intervención del presidente del Gobierno ante el Congreso para informar sobre las nuevas necesidades de seguridad y defensa y sobre la crisis energética del 28 de abril",
+  "raison": "TITRE ABRÉGÉ — La référence existe bien et sa date du 7 mai 2025 est exacte. Les données concernant les 116 trains, les 35 000 voyageurs évacués et la reprise ferroviaire à 16 h 30 sont confirmées. https://www.lamoncloa.gob.es/presidente/intervenciones/paginas/2025/20250507-sanchez-congreso-crisis-energetica.aspx"
+ },
+ {
+  "slug": "black-out-espagne-portugal-28-avril-2025",
+  "avant": "The impact of the 28 April 2025 blackout on payment systems in Spain",
+  "apres": "The impact of the 28 April 2025 blackout on Spain’s payment systems",
+  "raison": "TITRE INEXACT — Article authentique publié dans la Financial Stability Review, numéro 49, automne 2025. Ajouter le DOI https://doi.org/10.53479/41868 et préciser que les conclusions engagent les auteurs, pas nécessairement la Banque d'Espagne. https://www.bde.es/wbe/en/publicaciones/estabilidad-financiera-politica-macroprudencial/revista-estabilidad-financiera/revista-de-estabilidad-financiera-numero-49-otono-2025.html"
+ },
+ {
+  "slug": "black-out-espagne-portugal-28-avril-2025",
+  "avant": "ne pas attendre l'épuisement des batteries pour demander de l'aide.",
+  "apres": "contacter immédiatement le prestataire médical si l'autonomie risque d'être insuffisante. Si l'interruption du dispositif menace la santé ou la vie du patient, appeler immédiatement le 15 ou le 112, sans attendre l'épuisement des batteries.",
+  "raison": "PRIORITÉ MÉDICALE — Une interruption de ventilation ou d'oxygénothérapie indispensable peut constituer une urgence vitale. Enedis, Dépannage et urgences, rubrique Patients à haut risque vital, consultée le 8 décembre 2026. https://www.enedis.fr/aide-contact/depannage-et-urgences"
+ },
+ {
+  "slug": "black-out-espagne-portugal-28-avril-2025",
+  "avant": "Un groupe électrogène doit rester à l'extérieur, loin des ouvertures et prises d'air.",
+  "apres": "Un groupe électrogène doit fonctionner exclusivement à l'extérieur, à distance des portes, fenêtres et prises d'air, conformément aux distances de sécurité du fabricant. Ne jamais l'utiliser dans un garage, même porte ouverte. En cas de suspicion d'intoxication au monoxyde de carbone, évacuer immédiatement et appeler le 15, le 18 ou le 112 depuis l'extérieur.",
+  "raison": "SÉCURITÉ VITALE — Renforcement de la prévention et ajout de la conduite à tenir en cas d'intoxication. Ministère de la Santé, Intoxications au monoxyde de carbone ; Assurance maladie, Effets indirects du froid : intoxication au monoxyde de carbone et accidents, consultés le 8 décembre 2026. https://www.ameli.fr/assure/sante/themes/froid-pathologies-sante/intoxication-accidents-effets-indirects-froid"
+ },
+ {
+  "slug": "black-out-tempetes-retour-experience-etats-unis",
+  "avant": "Generator safety reminders as carbon monoxide poisonings increase",
+  "apres": "Louisiana Department of Health shares generator safety reminders as carbon monoxide poisonings increase",
+  "raison": "TITRE INCOMPLET — Publication du 6 septembre 2021 retrouvée dans l'index officiel du département de la Santé de Louisiane. Les 141 passages aux urgences sont confirmés. L'ouverture directe est bloquée, mais le contenu indexé est accessible. https://ldh.la.gov/news/6305"
+ },
+ {
+  "slug": "black-out-tempetes-retour-experience-etats-unis",
+  "avant": "Ville de La Nouvelle-Orléans, Dialysis Updates, septembre 2021",
+  "apres": "Ville de La Nouvelle-Orléans, NOLA Ready, Dialysis Updates, 31 août 2021",
+  "raison": "ERREUR DE DATE CONFIRMÉE — La publication officielle est datée du mardi 31 août 2021 à 7 h 15, et non de septembre. Elle précise que l'ouverture des centres dépend de la disponibilité de l'eau et de l'assainissement. https://ready.nola.gov/incident/hurricane-ida/dialysis-updates/"
+ },
+ {
+  "slug": "black-out-tempetes-retour-experience-etats-unis",
+  "avant": "FPL restores power to 99% of customers affected by Hurricane Ian",
+  "apres": "FPL restores power to 99% of customers affected by Hurricane Ian; remains on track to essentially complete restoration by end of today",
+  "raison": "TITRE ABRÉGÉ — Communiqué authentique du 7 octobre 2022. Le chiffre de 99 % correspond au titre officiel de l'opérateur. Environ 31 000 clients restaient néanmoins privés de courant à 16 h. https://newsroom.fpl.com/2022-10-07-FPL-restores-power-to-99-of-customers-affected-by-Hurricane-Ian-remains-on-track-to-essentially-complete-restoration-by-end-of-today"
+ },
+ {
+  "slug": "black-out-tempetes-retour-experience-etats-unis",
+  "avant": "Analyse de surveillance sanitaire, Analysis of Emergency Department Use in Houston During Power Outages After Hurricane Beryl, 2025",
+  "apres": "Analysis of Emergency Department Use in Houston During Power Outages After Hurricane Beryl to Inform Targeted Interventions, 2025, PMID 40545799",
+  "raison": "RÉFÉRENCE SCIENTIFIQUE INCOMPLÈTE — L'étude existe réellement et son identifiant PubMed est exact. Son résumé indexé confirme une augmentation des recours aux urgences pour intoxication au CO, besoins de dialyse, pathologies liées à la chaleur et renouvellements médicamenteux. L'ouverture directe de PubMed est bloquée par une vérification automatique. https://pubmed.ncbi.nlm.nih.gov/40545799/"
+ }
+]

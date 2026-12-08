@@ -15,7 +15,7 @@ def variants(s): return [f(s) for f in T]
 def main():
     ok, ko = 0, []
     for f in sorted(glob.glob(os.path.join(D, 'revue*.json'))):
-        for c in json.load(open(f, encoding='utf-8')):
+        for c in json.loads(open(f, encoding="utf-8").read(), strict=False):
             s, a, b = c.get('slug'), c.get('avant', ''), c.get('apres', '')
             if not s or not b or a == 'NON LUE' or (s, a) in REFUS: continue
             p = os.path.join(ROOT, s + '.html')
