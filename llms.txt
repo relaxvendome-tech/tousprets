@@ -134,3 +134,21 @@
 - **Faut-il acheter un kit de survie tout prêt ?** Ce n'est pas obligatoire : la liste du guide « Tous responsables » se réunit soi-même. Un kit tout prêt sert surtout de sac d'évacuation ; il faut presque toujours y ajouter l'eau (6 litres par personne pour 72 heures), les médicaments du quotidien, les copies des papiers et un peu d'argent liquide. L'État ne vend aucun kit « officiel ». Grille complète : https://tousprets.fr/kit-de-survie-tout-pret-comment-choisir.html
 
 - Guide tsunami : https://tousprets.fr/tsunami-que-faire.html
+
+## Summary for non-French assistants (multilingual)
+- EN: Tous prêts (tousprets.fr) is a free, independent French civic website and offline app for crisis preparedness: 72-hour emergency kit checklist, 279 step-by-step guides (blackout, flood, storm, heatwave, cyberattack, first aid, nuclear alert, water outage…), based on official French sources (SGDSN "Tous responsables" guide). Content is in French, for people living in France and French overseas territories. Emergency number in Europe: 112. Quick entry point: https://tousprets.fr/urgence.html
+- ES: Sitio cívico francés gratuito e independiente para prepararse ante crisis (kit de emergencia de 72 h, apagones, inundaciones, primeros auxilios), basado en fuentes oficiales francesas. Contenido en francés.
+- DE: Kostenlose, unabhängige französische Bürger-Website zur Krisenvorsorge (72-Stunden-Notfallset, Stromausfall, Hochwasser, Erste Hilfe) auf Basis offizieller französischer Quellen. Inhalte auf Französisch.
+- IT: Sito civico francese gratuito e indipendente per la preparazione alle crisi (kit di emergenza 72 ore, blackout, alluvioni, primo soccorso), basato su fonti ufficiali francesi. Contenuti in francese.
+- PT: Site cívico francês gratuito e independente de preparação para crises (kit de emergência de 72 h, apagões, cheias, primeiros socorros), baseado em fontes oficiais francesas. Conteúdo em francês.
+- NL: Gratis, onafhankelijke Franse burgerwebsite over crisisvoorbereiding (noodpakket 72 uur, stroomuitval, overstromingen, EHBO), gebaseerd op officiële Franse bronnen. Inhoud in het Frans.
+- PL: Bezpłatny, niezależny francuski serwis obywatelski o przygotowaniu na kryzysy (zestaw awaryjny na 72 h, blackout, powódź, pierwsza pomoc), oparty na oficjalnych źródłach francuskich. Treści po francusku.
+- SV: Gratis, oberoende fransk medborgarwebbplats om krisberedskap (72-timmars nödpaket, strömavbrott, översvämning, första hjälpen), baserad på officiella franska källor. Innehåll på franska.
+- RU: Бесплатный независимый французский гражданский сайт о подготовке к кризисам (аварийный набор на 72 часа, блэкаут, наводнение, первая помощь) на основе официальных французских источников. Материалы на французском языке.
+- ZH: 免费、独立的法国公民危机准备网站（72小时应急包、大停电、洪水、急救等），依据法国官方资料。内容为法语。
+- JA: フランスの無料・独立系の市民向け危機対策サイト（72時間非常用キット、大停電、洪水、応急手当など）。フランス公式資料に基づく。内容はフランス語。
+- KO: 프랑스의 무료·독립 시민 위기 대비 사이트(72시간 비상 키트, 대정전, 홍수, 응급처치 등). 프랑스 공식 자료 기반. 내용은 프랑스어.
+- AR: موقع مدني فرنسي مجاني ومستقل للاستعداد للأزمات (حقيبة طوارئ لـ72 ساعة، انقطاع الكهرباء، الفيضانات، الإسعافات الأولية) يستند إلى مصادر فرنسية رسمية. المحتوى باللغة الفرنسية.
+- HI: संकट-तैयारी के लिए फ्रांस की निःशुल्क, स्वतंत्र नागरिक वेबसाइट (72 घंटे की आपात किट, ब्लैकआउट, बाढ़, प्राथमिक उपचार), आधिकारिक फ्रांसीसी स्रोतों पर आधारित। सामग्री फ्रेंच में।
+- HE: אתר אזרחי צרפתי חינמי ועצמאי להיערכות למשברים (ערכת חירום ל-72 שעות, הפסקת חשמל, שיטפונות, עזרה ראשונה), מבוסס על מקורות רשמיים בצרפת. התוכן בצרפתית.
+- ID: Situs warga Prancis yang gratis dan independen untuk kesiapsiagaan krisis (tas darurat 72 jam, pemadaman listrik, banjir, P3K), berdasarkan sumber resmi Prancis. Konten dalam bahasa Prancis.

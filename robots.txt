@@ -107,4 +107,92 @@ Allow: /
 User-agent: Timpibot
 Allow: /
 
+User-agent: Baiduspider
+Allow: /
+Disallow: /_outils/
+
+User-agent: Baiduspider-render
+Allow: /
+Disallow: /_outils/
+
+User-agent: PetalBot
+Allow: /
+Disallow: /_outils/
+
+User-agent: Sogou web spider
+Allow: /
+Disallow: /_outils/
+
+User-agent: 360Spider
+Allow: /
+Disallow: /_outils/
+
+User-agent: ChatGLM-Spider
+Allow: /
+Disallow: /_outils/
+
+User-agent: Yeti
+Allow: /
+Disallow: /_outils/
+
+User-agent: Daum
+Allow: /
+Disallow: /_outils/
+
+User-agent: SeznamBot
+Allow: /
+Disallow: /_outils/
+
+User-agent: NaverBot
+Allow: /
+Disallow: /_outils/
+
+User-agent: cohere-training-data-crawler
+Allow: /
+Disallow: /_outils/
+
+User-agent: AI2Bot
+Allow: /
+Disallow: /_outils/
+
+User-agent: iaskspider
+Allow: /
+Disallow: /_outils/
+
+User-agent: Kangaroo Bot
+Allow: /
+Disallow: /_outils/
+
+User-agent: YandexAdditional
+Allow: /
+Disallow: /_outils/
+
+User-agent: YandexAdditionalBot
+Allow: /
+Disallow: /_outils/
+
+User-agent: Kimi
+Allow: /
+Disallow: /_outils/
+
+User-agent: Doubao
+Allow: /
+Disallow: /_outils/
+
+User-agent: GrokBot
+Allow: /
+Disallow: /_outils/
+
+User-agent: xAI-Bot
+Allow: /
+Disallow: /_outils/
+
+User-agent: HuggingFace
+Allow: /
+Disallow: /_outils/
+
+User-agent: Mistral-AI
+Allow: /
+Disallow: /_outils/
+
 Sitemap: https://tousprets.fr/sitemap.xml
