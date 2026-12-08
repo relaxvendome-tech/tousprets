@@ -1,0 +1,194 @@
+[
+  {
+    "slug": "sargasses-risques-sante",
+    "avant": "Éloignez-vous de la source d’exposition et consultez un médecin si les symptômes persistent.",
+    "apres": "Éloignez-vous de la source d’exposition et consultez un médecin dès l’apparition de symptômes. En cas de difficulté respiratoire importante, de perte de connaissance ou de malaise grave, appelez immédiatement le 15 ou le 112.",
+    "raison": "SÉCURITÉ SANITAIRE — la préfecture de la Guadeloupe recommande une consultation en cas de symptômes irritatifs, sans imposer d’attendre leur persistance. https://www.guadeloupe.gouv.fr/Actions-de-l-Etat/Securite/Risques-naturels-et-technologiques/Dossier-sargasses/Sargasses-recommandations-sanitaires-et-mesures-de-gestion"
+  },
+  {
+    "slug": "sargasses-risques-sante",
+    "avant": "Respectez les recommandations locales concernant leur collecte, leur traitement et leur valorisation.",
+    "apres": "Respectez les recommandations locales concernant leur collecte, leur traitement et leur valorisation. N’utilisez pas les sargasses échouées pour l’alimentation humaine ou animale.",
+    "raison": "OMISSION SANITAIRE — l’ANSES recommande de proscrire ces usages alimentaires en raison notamment des risques de contamination par les métaux lourds. https://www.anses.fr/fr/article/algues-sargasses-limiter-exposition-des-riverains-et-des-travailleurs"
+  },
+  {
+    "slug": "ciguatera-intoxication-poisson-tropical",
+    "avant": "En cas de ralentissement cardiaque, de malaise important ou de difficulté respiratoire, appelez immédiatement les secours médicaux.",
+    "apres": "En cas de ralentissement cardiaque, de chute de la tension artérielle, de malaise important ou de difficulté respiratoire, appelez immédiatement le 15 ou le 112.",
+    "raison": "OMISSION MÉDICALE IMPORTANTE — l’hypotension artérielle figure explicitement parmi les indications d’appel immédiat aux secours selon l’ANSES. Les chiffres de 67 espèces à risque aux Antilles françaises et de 3 à 4 jours pour certains troubles cardiaques sont confirmés. https://www.anses.fr/fr/actualite/ciguatera-aux-antilles-francaises-renforcer-linformation-sur-les-especes-de-poissons-intoxication"
+  },
+  {
+    "slug": "paludisme-guyane-prevention-urgence",
+    "avant": "Le paludisme est une maladie parasitaire transmise par certains moustiques, principalement actifs entre le crépuscule et l’aube.",
+    "apres": "Le paludisme est une maladie parasitaire due à des parasites du genre Plasmodium, transmis par la piqûre de moustiques anophèles femelles infectés, principalement actifs entre le crépuscule et l’aube.",
+    "raison": "PRÉCISION SCIENTIFIQUE — identifier explicitement le vecteur du paludisme pour éviter toute confusion avec les moustiques transmettant la dengue ou le chikungunya. https://www.ameli.fr/assure/sante/themes/piqure-moustique-maladies/maladies-parasitaires-moustiques"
+  },
+  {
+    "slug": "paludisme-guyane-prevention-urgence",
+    "avant": "Moustique tigre Aedes albopictus : Paludisme en Guyane",
+    "apres": "Moustique du genre Anopheles : vecteur du paludisme",
+    "raison": "ERREUR SCIENTIFIQUE DU VISUEL — remplacer impérativement la photographie elle-même ainsi que son texte alternatif. Le moustique tigre Aedes albopictus n’est pas le vecteur du paludisme humain. Une simple modification de la légende serait insuffisante. https://www.ameli.fr/assure/sante/themes/piqure-moustique-maladies/maladies-parasitaires-moustiques"
+  },
+  {
+    "slug": "paludisme-guyane-prevention-urgence",
+    "avant": "Dormez sous une moustiquaire adaptée.",
+    "apres": "Dormez sous une moustiquaire imprégnée d’insecticide adaptée à la prévention du paludisme et correctement installée. Maintenez les autres protections contre les piqûres dès la tombée de la nuit.",
+    "raison": "PRÉCISION PRÉVENTIVE — l’Assurance maladie recommande une moustiquaire imprégnée d’insecticide dans les zones exposées au paludisme. https://www.ameli.fr/assure/sante/themes/piqure-moustique-maladies/prevention-commune"
+  },
+  {
+    "slug": "urgence-114-sms-sans-parler",
+    "avant": "Indiquez votre adresse précise et la nature de l’urgence.",
+    "apres": "Indiquez votre nom, votre adresse précise et la nature de l’urgence. Précisez également, si possible, le nom et l’âge des victimes, leur état et les dangers présents.",
+    "raison": "OMISSION OPÉRATIONNELLE — Service Public indique que le nom, l’adresse précise et le motif de l’alerte sont nécessaires. Le service officiel Urgence 114 demande également le nom et l’âge de la victime. L’accès par SMS à toute personne en danger ne pouvant pas parler est correctement présenté dans le guide. https://www.service-public.gouv.fr/particuliers/vosdroits/F33954 ; https://info.urgence114.fr/mode-emploi/"
+  },
+  {
+    "slug": "urgence-114-sms-sans-parler",
+    "avant": "Répondez aux questions des agents si vous pouvez le faire sans danger.",
+    "apres": "Si aucune réponse ne vous parvient après une minute, renvoyez votre SMS si cela ne vous expose pas davantage. Répondez ensuite aux questions des agents lorsque vous pouvez le faire sans danger.",
+    "raison": "OMISSION OPÉRATIONNELLE IMPORTANTE — le mode d’emploi officiel du 114 prévoit explicitement le renvoi du SMS après une minute sans réponse. https://info.urgence114.fr/mode-emploi/"
+  },
+  {
+    "slug": "defibrillateur-trouver-proximite",
+    "avant": "Si la victime ne répond pas, appelez immédiatement le 15 ou le 112 et vérifiez sa respiration.",
+    "apres": "Si la victime ne répond pas et ne réagit pas, libérez ses voies aériennes et vérifiez rapidement sa respiration. Si elle est absente ou anormale, notamment en présence de gasps, considérez qu’il s’agit d’un arrêt cardiaque. Alertez immédiatement le 15 ou le 112.",
+    "raison": "DANGER POTENTIEL — la libération des voies aériennes est absente et l’ordre des gestes doit correspondre au référentiel national de premiers secours citoyen de juillet 2026. Les respirations agonales ne doivent pas être confondues avec une respiration normale. https://www.securite-civile.interieur.gouv.fr/documentation/secourisme-et-associations/secourisme-references-techniques-nationales.html"
+  },
+  {
+    "slug": "defibrillateur-trouver-proximite",
+    "avant": "Le Conseil français de réanimation cardiopulmonaire recommande chez l’adulte une fréquence de 100 à 120 compressions par minute.",
+    "apres": "Chez l’adulte, effectuez 100 à 120 compressions par minute au centre de la poitrine, avec une profondeur de 5 à 6 cm. Laissez la poitrine reprendre sa forme entre les compressions. Alternez 30 compressions et 2 insufflations si vous maîtrisez cette technique. Sinon, poursuivez les compressions seules.",
+    "raison": "OMISSION TECHNIQUE IMPORTANTE — la fréquence indiquée est exacte, mais la profondeur, le relâchement thoracique et les modalités de réanimation doivent être précisés pour permettre un massage efficace. https://www.ameli.fr/assure/sante/urgence/pathologies/infarctus-myocarde-reagir"
+  },
+  {
+    "slug": "secours-mer-cross-196",
+    "avant": "Prévenez les sauveteurs présents et appelez le 196 si nécessaire.",
+    "apres": "Prévenez immédiatement les sauveteurs présents. En l’absence de sauveteurs ou si la détresse maritime nécessite une intervention supplémentaire, appelez sans délai le 196.",
+    "raison": "PRÉCISION OPÉRATIONNELLE — éviter toute hésitation devant une détresse maritime. Le ministère chargé de la Mer demande aux témoins depuis le littoral de composer le 196. La priorité donnée au canal 16 VHF en mer est confirmée. https://www.mer.gouv.fr/comment-alerter-les-secours-en-mer"
+  },
+  {
+    "slug": "reserve-communale-securite-civile",
+    "avant": "Les activités accomplies au titre de la réserve ne peuvent dépasser 15 jours ouvrables par année civile.",
+    "apres": "Les activités accomplies au titre de la réserve ne peuvent dépasser 15 jours ouvrables par année civile. Service Public précise également une limite de 24 heures par semaine.",
+    "raison": "PRÉCISION ADMINISTRATIVE — la durée annuelle et l’engagement renouvelable de 1 à 5 ans sont confirmés par l’article L724-4 du Code de la sécurité intérieure. Service Public mentionne également la limite hebdomadaire. https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046119126 ; https://www.service-public.gouv.fr/particuliers/vosdroits/F34283"
+  },
+  {
+    "slug": "reserve-communale-securite-civile",
+    "avant": "Les réservistes interviennent dans le cadre des missions définies par la commune.",
+    "apres": "Les réservistes interviennent sous l’autorité du maire, dans le cadre des missions définies par la commune. Ils sont notamment chargés du soutien aux populations, de la préparation aux risques et de l’appui logistique, sans se substituer aux services de secours.",
+    "raison": "PRÉCISION JURIDIQUE ET OPÉRATIONNELLE — rappeler les limites des missions afin d’éviter des interventions spontanées relevant des services professionnels de secours. Code de la sécurité intérieure, articles L724-1 et suivants : https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000025503132/LEGISCTA000044371468/2026-08-24"
+  },
+  {
+    "slug": "hygiene-corporelle-sans-douche",
+    "avant": "Cela dépend de la nature de la contamination et des restrictions sanitaires locales.",
+    "apres": "Respectez strictement les restrictions sanitaires de l’ARS. Une eau du réseau temporairement déclarée non potable peut, selon la contamination, rester autorisée pour certains usages corporels. En revanche, l’utilisation domestique d’eau de pluie récupérée pour l’hygiène corporelle est interdite.",
+    "raison": "OMISSION RÉGLEMENTAIRE — distinguer une restriction temporaire concernant le réseau public des usages domestiques réglementés des eaux impropres à la consommation humaine. Ministère de la Santé : https://sante.gouv.fr/sante-et-environnement/eaux/article/usage-domestique-d-eau-de-pluie"
+  },
+  {
+    "slug": "hygiene-corporelle-sans-douche",
+    "avant": "Le gel hydroalcoolique constitue une solution complémentaire lorsque les mains ne sont pas visiblement sales.",
+    "apres": "En l’absence d’eau et de savon, utilisez une solution hydroalcoolique par friction pendant 30 secondes, uniquement si les mains ne sont pas visiblement souillées. Privilégiez le lavage à l’eau et au savon après les toilettes et en présence de salissures.",
+    "raison": "PRÉCISION SANITAIRE — l’Assurance maladie recommande également une durée de friction de 30 secondes. Le lavage au savon pendant au moins 30 secondes indiqué dans le guide est exact. https://www.ameli.fr/assure/sante/themes/gestes-barrieres/les-gestes-barrieres-adopter"
+  },
+  {
+    "slug": "laver-linge-sans-electricite",
+    "avant": "En France, cet usage est encadré par des conditions sanitaires et techniques.",
+    "apres": "En France, le lavage du linge avec de l’eau de pluie est autorisé sous certaines conditions sanitaires et techniques. N’utilisez pas directement une eau provenant d’une cuve de récupération ordinaire non adaptée à cet usage. Respectez les exigences applicables à l’installation, à la qualité de l’eau et à son entretien.",
+    "raison": "PRÉCISION RÉGLEMENTAIRE — le cadre juridique a évolué avec le décret n° 2024-796 et l’arrêté du 12 juillet 2024, complétés par l’arrêté du 29 juillet 2026. https://sante.gouv.fr/sante-et-environnement/eaux/article/usage-domestique-d-eau-de-pluie ; https://www.service-public.gouv.fr/particuliers/vosdroits/F31481"
+  },
+  {
+    "slug": "laver-linge-sans-electricite",
+    "avant": "En cas de choléra confirmé, l’OMS prévoit notamment un lavage mécanique entre 60 et 90 °C",
+    "apres": "En cas de choléra suspecté ou confirmé, appliquez les consignes spécifiques de lavage et de désinfection communiquées par les autorités sanitaires. Ne lavez pas les textiles contaminés avec le linge courant et demandez un protocole adapté si aucune machine à laver n’est disponible.",
+    "raison": "PRUDENCE DOCUMENTAIRE — la plage de température attribuée à l’OMS n’a pas été indépendamment confirmée dans le corpus institutionnel français demandé. Elle n’est pas déclarée fausse, mais une consigne générale de température ne constitue pas à elle seule un protocole de décontamination. https://sante.gouv.fr/"
+  },
+  {
+    "slug": "conservation-eau-bouteille-longue-duree",
+    "avant": "Géorisques recommande 6 litres d’eau potable par personne pour 72 heures.",
+    "apres": "Le kit officiel de 72 heures prévoit 6 litres d’eau potable en bouteilles par personne. Prévoyez des quantités supplémentaires selon les besoins médicaux, la température ambiante, la préparation des repas et l’hygiène.",
+    "raison": "PRÉCISION SANITAIRE — le chiffre officiel est exact, tout comme le calcul de 24 litres pour quatre personnes. Cette réserve ne doit toutefois pas être présentée comme couvrant systématiquement l’ensemble des besoins domestiques. https://www.georisques.gouv.fr/me-preparer-me-proteger/mon-kit-durgence-72h ; https://www.anses.fr/fr/article/eau-bouteille-eau-du-robinet-bonnes-pratiques-consommation"
+  },
+  {
+    "slug": "mites-alimentaires-charancons-proteger-stock",
+    "avant": "Ne pulvérisez pas d’insecticide sur les aliments.",
+    "apres": "Privilégiez les méthodes de lutte non chimiques. Ne pulvérisez jamais d’insecticide sur les aliments ni sur les surfaces en contact avec eux, sauf usage expressément autorisé par la notice du produit. Retirez les denrées avant tout traitement.",
+    "raison": "RISQUE D’INTOXICATION — préciser les précautions concernant les surfaces alimentaires et limiter le recours aux biocides. https://www.anses.fr/fr/article/biocides-limiter-usages"
+  },
+  {
+    "slug": "mites-alimentaires-charancons-proteger-stock",
+    "avant": "L’agence allemande décrit également une lutte biologique par parasitoïdes dont le traitement peut durer environ 10 semaines, selon le dispositif employé.",
+    "apres": "Une lutte biologique par parasitoïdes peut être envisagée contre certaines mites alimentaires. Demandez conseil à un professionnel et respectez les conditions d’utilisation du dispositif retenu.",
+    "raison": "VÉRIFICATION DOCUMENTAIRE LIMITÉE — le délai de 10 semaines n’a pas été confirmé par une source institutionnelle française. Il dépend du dispositif biologique employé et ne constitue pas une durée universelle. L’ANSES recommande de privilégier les méthodes non chimiques. https://www.anses.fr/fr/article/biocides-limiter-usages"
+  },
+  {
+    "slug": "reserves-alimentaires-allergies-regimes-specifiques",
+    "avant": "Conservez les prescriptions, les références des aliments médicaux et les traitements d’urgence.",
+    "apres": "Conservez les prescriptions, les références des aliments médicaux et les traitements d’urgence. Si vous êtes exposé à un risque de choc anaphylactique et disposez d’une prescription d’adrénaline, prévoyez deux stylos auto-injecteurs, vérifiez leur date de péremption et respectez leurs conditions de conservation.",
+    "raison": "OMISSION MÉDICALE IMPORTANTE — l’Assurance maladie recommande de disposer de deux stylos d’adrénaline, une seconde injection pouvant être nécessaire. https://www.ameli.fr/assure/sante/themes/allergie/traitement-allergie"
+  },
+  {
+    "slug": "reserves-alimentaires-allergies-regimes-specifiques",
+    "avant": "En cas de réaction allergique grave, utilisez l’adrénaline prescrite conformément à votre protocole et appelez immédiatement le 15 ou le 112.",
+    "apres": "En cas de suspicion de réaction anaphylactique, utilisez immédiatement le stylo d’adrénaline prescrit conformément à votre protocole et appelez le 15 ou le 112. Une seconde injection peut être nécessaire selon l’évolution et les instructions médicales. Une surveillance médicale reste indispensable, même si les symptômes disparaissent.",
+    "raison": "DANGER POTENTIEL — une amélioration après injection ne dispense jamais d’une surveillance médicale. L’Assurance maladie prévoit également la possibilité d’une seconde injection en cas d’amélioration insuffisante. https://www.ameli.fr/assure/sante/themes/allergie/traitement-allergie"
+  },
+  {
+    "slug": "patient-haut-risque-vital-enedis-ars",
+    "avant": "Signalez tout changement d’adresse, de téléphone ou de situation médicale.",
+    "apres": "Signalez rapidement tout changement de téléphone ou de situation médicale à votre ARS et à votre gestionnaire de réseau. En cas de changement de domicile, même temporaire, contactez l’ARS afin de déposer une nouvelle demande et d’assurer la continuité du dispositif.",
+    "raison": "OMISSION ADMINISTRATIVE IMPORTANTE — le ministère chargé de la Santé précise qu’un changement provisoire ou définitif de domicile nécessite une nouvelle demande. https://questions.assemblee-nationale.fr/q17/17-680QE.htm"
+  },
+  {
+    "slug": "patient-haut-risque-vital-enedis-ars",
+    "avant": "Conservez les coordonnées prioritaires communiquées par votre gestionnaire de réseau.",
+    "apres": "Conservez les coordonnées prioritaires communiquées par votre gestionnaire de réseau. En cas de coupure programmée, le gestionnaire vous informe aux coordonnées enregistrées. En cas de panne imprévue, utilisez le numéro prioritaire pour connaître la durée probable de l’interruption. Ne comptez pas sur une alerte individuelle systématique lors d’une panne soudaine.",
+    "raison": "SÉCURITÉ VITALE — distinguer les modalités d’information lors d’une coupure programmée et lors d’un incident imprévu. Les références Cerfa 10401 et 10402, les deux catégories de patients et le renouvellement annuel sont confirmés. https://sante.gouv.fr/ministere/formulaires/formulaires-sante-10497/certificats-medicaux/article/malades-a-haut-risque-vital ; https://www.enedis.fr/faq/delestage/comment-les-patients-haut-risque-vital-sont-ils-avertis"
+  },
+  {
+    "slug": "appareil-apnee-sommeil-ppc-coupure-courant",
+    "avant": "Contactez votre médecin ou votre prestataire si l’interruption se prolonge.",
+    "apres": "Si la panne interrompt votre traitement nocturne, contactez votre prestataire dès que possible pour organiser sa reprise. Demandez rapidement conseil à votre médecin si vous souffrez d’une apnée sévère, d’une maladie cardiovasculaire ou respiratoire associée, ou si des symptômes importants apparaissent.",
+    "raison": "PRUDENCE MÉDICALE — l’Assurance maladie rappelle que la PPC nécessite une observance régulière et qu’une seule nuit sans traitement peut suffire à faire réapparaître la somnolence diurne. https://www.ameli.fr/assure/sante/themes/apnee-du-sommeil/traitement-apnee-sommeil"
+  },
+  {
+    "slug": "appareil-apnee-sommeil-ppc-coupure-courant",
+    "avant": "Les apnées peuvent réapparaître dès l’interruption du traitement.",
+    "apres": "Les apnées peuvent réapparaître dès l’interruption du traitement. Une seule nuit sans PPC peut également entraîner le retour de la somnolence pendant la journée. Ne conduisez pas et n’utilisez pas de machine dangereuse si vous présentez une somnolence.",
+    "raison": "SÉCURITÉ ROUTIÈRE ET PROFESSIONNELLE — l’Assurance maladie confirme explicitement le risque de réapparition de la somnolence après une seule nuit sans PPC. Les calculs électriques de 320 Wh pour une nuit et 960 Wh pour trois nuits sont arithmétiquement exacts, avant prise en compte des pertes. https://www.ameli.fr/assure/sante/themes/apnee-du-sommeil/traitement-apnee-sommeil"
+  },
+  {
+    "slug": "grossesse-preparation-kit-urgence",
+    "avant": "En cas de saignement, de douleur intense ou de complication, contactez rapidement les professionnels de santé.",
+    "apres": "En cas de saignement vaginal, de douleur abdominale intense, de perte de liquide ou de diminution inhabituelle des mouvements du bébé, contactez immédiatement votre maternité. En cas de saignement abondant, de malaise grave, de convulsions ou d’impossibilité de déplacement sûr, appelez le 15 ou le 112.",
+    "raison": "DANGER POTENTIEL — la formulation introductive doit exprimer clairement l’urgence. Tout saignement après le premier trimestre nécessite notamment un bilan urgent. https://www.ameli.fr/assure/sante/devenir-parent/grossesse/difficultes-et-maladies-pendant-la-grossesse/saignements-gynecologiques-grossesse/saignements-lors-du-deuxieme-et-du-troisieme-trimestre-de-la-grossesse"
+  },
+  {
+    "slug": "grossesse-preparation-kit-urgence",
+    "avant": "Maux de tête intenses ou troubles visuels.",
+    "apres": "Maux de tête intenses, troubles visuels, douleurs persistantes dans le haut de l’abdomen, gonflement soudain du visage ou diminution importante des urines : ces symptômes peuvent notamment évoquer une pré-éclampsie et nécessitent une évaluation médicale urgente.",
+    "raison": "OMISSION OBSTÉTRICALE IMPORTANTE — plusieurs signes évocateurs d’une pré-éclampsie sont absents. Cette complication peut engager le pronostic vital de la mère et de l’enfant. https://www.ameli.fr/assure/sante/devenir-parent/grossesse/difficultes-et-maladies-pendant-la-grossesse/preeclampsie/diagnostic-evolution"
+  },
+  {
+    "slug": "alzheimer-desorientation-crise-domicile",
+    "avant": "Demandez rapidement un avis médical. En présence de troubles de conscience ou de signes neurologiques soudains, appelez le 15.",
+    "apres": "Une confusion nouvelle ou une aggravation brutale et inhabituelle de la confusion constitue une urgence médicale. Demandez immédiatement une évaluation médicale. Appelez le 15 ou le 112 en présence de troubles de conscience, de signes neurologiques soudains, d’un malaise grave ou si aucune évaluation rapide ne peut être organisée.",
+    "raison": "DANGER POTENTIEL — la HAS qualifie explicitement la confusion aiguë de la personne âgée d’urgence médicale, y compris lorsqu’une démence est déjà connue. https://www.has-sante.fr/jcms/c_819557/fr/confusion-aigue-chez-la-personne-agee-prise-en-charge-initiale-de-l-agitation"
+  },
+  {
+    "slug": "stomie-materiel-soins-situation-crise",
+    "avant": "N’utilisez pas de produits désinfectants agressifs ou d’eau non potable sans avis professionnel.",
+    "apres": "Pour les soins habituels de la stomie, utilisez de l’eau potable et respectez les techniques enseignées par votre stomathérapeute. N’appliquez pas d’antiseptique de votre propre initiative. En cas de lésion cutanée ou de complication, demandez un protocole personnalisé.",
+    "raison": "PRÉCISION MÉDICALE — le CHU de Montpellier indique que les antiseptiques sont contre-indiqués dans les soins habituels de stomie. La restriction ne concerne donc pas uniquement les désinfectants agressifs. https://www.chu-montpellier.fr/fileadmin/medias/Publications/patient-porteur-ileostomie.pdf"
+  },
+  {
+    "slug": "stomie-materiel-soins-situation-crise",
+    "avant": "Les recommandations françaises de chirurgie digestive retiennent notamment un débit stomial inférieur à 1 litre par 24 heures comme repère dans le suivi des patients à risque de déshydratation.",
+    "apres": "Surveillez quotidiennement le débit de votre iléostomie selon les consignes de votre équipe soignante. Le repère inférieur à 1 litre par 24 heures concerne notamment certains suivis postopératoires de patients à risque de déshydratation. Toute augmentation inhabituelle du débit, particulièrement lorsqu’elle s’accompagne d’une diminution des urines, nécessite un avis médical rapide.",
+    "raison": "PRÉCISION MÉDICALE IMPORTANTE — le seuil de 1 litre par jour ne constitue pas une limite universelle de normalité. Les recommandations françaises de chirurgie digestive de 2023 situent le débit habituel entre 600 mL et 1,2 litre par jour et l’hyperdébit généralement entre 1,5 et 2 litres par jour. Source spécialisée complémentaire, hors corpus administratif strict : https://www.sfchirurgiedigestive.fr/wp-content/uploads/2024/07/Gestion-des-stomies-digestives-de-ladulte-recommandations-francaises-2023.pdf#page=13"
+  },
+  {
+    "slug": "stomie-materiel-soins-situation-crise",
+    "avant": "Une augmentation importante du débit doit conduire à contacter rapidement votre équipe médicale.",
+    "apres": "Une augmentation importante du débit doit conduire à contacter rapidement votre équipe médicale. Ne tentez pas de compenser systématiquement toutes les pertes en buvant uniquement de grandes quantités d’eau pure. Respectez votre protocole personnalisé de réhydratation, notamment les apports en sodium et les solutions de réhydratation prescrites.",
+    "raison": "DANGER MÉDICAL POTENTIEL — en situation d’hyperdébit d’iléostomie, une consommation excessive de liquides hypotoniques peut aggraver les pertes digestives et les déséquilibres hydroélectrolytiques. Recommandations françaises de chirurgie digestive, source spécialisée complémentaire : https://www.sfchirurgiedigestive.fr/wp-content/uploads/2024/07/Gestion-des-stomies-digestives-de-ladulte-recommandations-francaises-2023.pdf#page=13"
+  }
+]
