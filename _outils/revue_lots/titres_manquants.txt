@@ -1,0 +1,61 @@
+aide-application | Aide : l'application Tous prêts, hors ligne et installation
+anticiper-s-entraider | Anticiper et s'entraider : se préparer ensemble, à son rythme
+charte-editoriale | Notre charte éditoriale : comment nous vérifions chaque conseil
+comprendre-s-informer | Comprendre et s'informer : le guide officiel, les mots, nos sources
+licence-visuels | Droits d'auteur et réutilisation des contenus
+pourquoi | Pourquoi cette appli existe
+preparation-outre-mer | Se préparer en outre-mer : les risques et le kit, territoire par territoire
+proteger-son-foyer | Protéger son foyer : adapter la préparation à chaque membre de la famille
+reagir-en-cas-de-crise | Réagir en cas de crise : les bons réflexes, situation par situation
+s-equiper-kit-urgence | S'équiper intelligemment : le matériel vraiment utile en cas de crise
+securiser-portes-fenetres-vitres-brisees | Comment sécuriser des portes, fenêtres et vitres endommagées après un sinistre ?
+seisme-que-faire | Séisme : les bons réflexes pendant et après la secousse
+sepsis-infection-grave-signes-alerte | Comment reconnaître un sepsis et réagir devant une infection qui s'aggrave ?
+sevrage-medicaments-alcool-risques | Que faire lorsqu'une situation de crise provoque un sevrage brutal de médicaments ou d'alcool ?
+signal-alerte-sirene | Signal national d'alerte (sirène) : reconnaître et réagir
+signaux-detresse-sifflet-lampe-visuels | Comment signaler sa présence aux secours avec un sifflet, une lampe ou des signaux visuels ?
+sources | Sources et méthode
+soutien-psychologique-apres-catastrophe | Comment obtenir un soutien psychologique après une catastrophe ?
+stockage-carburant-essence-gazole-securite | Comment stocker de l'essence ou du gazole sans mettre en danger son habitation ?
+submersion-marine-houle-cyclonique | Comment se protéger d'une submersion marine ou d'une houle cyclonique en outre-mer ?
+surdose-medicaments-opioides | Que faire en cas de surdose médicamenteuse ou de surdose d'opioïdes ?
+tempete-que-faire | Tempête : que faire ?
+tempete-solaire-que-faire | Tempête solaire : que faire ? Les risques réels et les bons réflexes
+tensions-internationales-se-preparer | Tensions internationales : se préparer sans paniquer
+tetanos-plaie-souillee-vaccination | Que faire après une plaie souillée pour prévenir le tétanos ?
+toilettes-seches-hygiene-sans-eau | Toilettes sèches d'urgence et hygiène sans eau
+transport-matieres-dangereuses-accident | Que faire en cas d'accident de transport de matières dangereuses ?
+traumatisme-abdominal-hemorragie-interne | Que faire après un traumatisme abdominal ou en cas de suspicion d'hémorragie interne ?
+traumatisme-colonne-vertebrale | Que faire en cas de traumatisme du dos, du cou ou de la colonne vertébrale ?
+traumatisme-cranien-chute | Que faire après un choc à la tête ou un traumatisme crânien ?
+trousse-de-secours-kit-urgence | Trousse de secours du kit d’urgence : le contenu de base
+tsunami-que-faire | Tsunami : que faire avant, pendant et après l'alerte ?
+urgence-dentaire-dent-cassee-expulsee | Que faire lorsqu'une dent est cassée, déplacée ou expulsée après un accident ?
+urgence-obstetricale-accouchement-imprevu | Que faire si un accouchement survient avant l'arrivée des secours ?
+vague-de-froid-que-faire | Vague de froid : que faire ?
+violences-conjugales-familiales-urgence | Comment se protéger des violences conjugales ou familiales pendant une situation de crise ?
+voiture-immobilisee-route-isolee-panne | Que faire lorsque votre voiture est immobilisée sur une route isolée ?
+telephone-hors-ligne-applis-cartes-documents | Comment préparer son téléphone et ses applis pour une coupure internet prolongée ?
+sante-sans-internet-ordonnances-ameli | Comment accéder aux soins et à ses ordonnances pendant une coupure internet prolongée ?
+demarches-administratives-argent-sans-internet | Comment faire ses démarches administratives et gérer son argent pendant une coupure internet prolongée ?
+s-informer-rumeurs-sans-internet | Comment s'informer et vérifier les rumeurs pendant une coupure internet prolongée ?
+passage-niveau-voiture-bloquee-urgence | Que faire si votre voiture est bloquée sur un passage à niveau ?
+amiante-debris-toiture-sinistre-que-faire | Que faire si une toiture ou des matériaux contenant de l'amiante sont endommagés après un sinistre ?
+grippe-aviaire-oiseaux-morts-basse-cour | Que faire si vous trouvez un oiseau mort ou suspectez la grippe aviaire dans votre basse-cour ?
+garde-enfants-parents-separes-crise | Comment gérer la garde d'un enfant entre parents séparés pendant une situation de crise ?
+penurie-carburant-essence-gazole-que-faire | Que faire en cas de pénurie d'essence ou de gazole en France ?
+canicule-animaux-elevage-compagnie-protection | Comment protéger les animaux domestiques et d'élevage pendant une canicule ?
+apres-tempete-arbres-toiture-deblaiement | Que faire après une tempête pour sécuriser sa maison sans se blesser ?
+black-out-besoins-heure-par-heure-jour-par-jour | De quoi a-t-on besoin heure par heure et jour par jour pendant un black-out ?
+black-out-espagne-portugal-28-avril-2025 | Quelles leçons tirer du black-out du 28 avril 2025 en Espagne et au Portugal ?
+black-out-tempetes-retour-experience-etats-unis | Que nous apprennent les grandes coupures électriques provoquées par les tempêtes aux États-Unis ?
+coupure-electricite-prolongee-hiver-survivre | Comment survivre plusieurs jours sans électricité en plein hiver ?
+cyberattaque-particulier-premiers-reflexes | Que faire immédiatement si vous êtes victime d'une cyberattaque ?
+isole-plusieurs-jours-apres-tempete | Comment survivre plusieurs jours lorsqu'on est isolé après une tempête ?
+se-proteger-cyberattaques-avant-crise | Comment protéger ses données et ses comptes avant une cyberattaque ?
+secours-mer-cross-196 | Quel numéro appeler en cas d’urgence en mer ?
+stomie-materiel-soins-situation-crise | Comment gérer une stomie en situation de crise ?
+submersion-marine-tempete-cotiere-xynthia | Que faire en cas de submersion marine ou de tempête sur le littoral ?
+urgence-114-sms-sans-parler | Comment appeler les secours par SMS sans pouvoir parler ?
+vigicrues-carte-alerte-inondation | Comment consulter les alertes et la carte Vigicrues ?
+vigilance-meteo-orange-rouge | Que faire en cas de vigilance orange ou rouge Météo-France ?
