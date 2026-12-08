@@ -1,0 +1,416 @@
+===== PAGE slug=se-proteger-cyberattaques-avant-crise =====
+Tous prêts › Comment protéger ses données et ses comptes avant une cyberattaque ?
+📘
+Comment protéger ses données et ses comptes avant une cyberattaque ?
+Pour réduire les conséquences d'une cyberattaque, utilisez des mots de passe uniques, activez la double authentification et installez rapidement les mises à jour de sécurité. Constituez plusieurs sauvegardes de vos données, dont une déconnectée du réseau. Conservez également vos documents essentiels sur papier. Cette préparation permet de préserver vos informations et de poursuivre certaines démarches même lorsque les services numériques sont indisponibles.
+Mis à jour le 8 décembre 2026Sources : ANSSI, Sauvegarde des systèmes d'information : les fondamentaux, ANSSI-BP-100, 18/10/2023, recommandation R11 ; Cybermalveillance.gouv.fr, Les 10 mesures essentielles pour votre cybersécurité, 27/10/2026 ; Cybermalveillance.gouv.fr, Comment protéger ses comptes en ligne avec la double authentification ?, 06/09/2023 ;
+Appliquer la règle de sauvegarde 3-2-1
+Adaptez au foyer la règle dite 3-2-1, communément recommandée en sécurité des sauvegardes.
+3 copies : les données originales et deux sauvegardes distinctes.
+2 supports différents : par exemple un disque externe et un stockage distant sécurisé.
+1 copie hors ligne : déconnectée après chaque sauvegarde.
+Conservez si possible une copie dans un autre lieu sécurisé pour vous protéger également contre le vol, l'incendie et l'inondation. Testez régulièrement la restauration de vos fichiers.
+Utiliser un gestionnaire de mots de passe
+Attribuez un mot de passe long et différent à chaque compte.
+Utilisez un gestionnaire reconnu, régulièrement mis à jour.
+Protégez-le par une phrase secrète robuste et unique.
+Remplacez immédiatement les identifiants soupçonnés d'être compromis.
+Prévoyez une procédure sécurisée de récupération de votre coffre numérique.
+Activer la double authentification
+Activez cette protection en priorité pour votre messagerie, votre banque, vos comptes administratifs et vos espaces de stockage.
+Privilégiez, lorsque cela est possible, une clé de sécurité (FIDO2), une application d'authentification ou une clé d'accès ; le SMS reste un facteur de double authentification plus vulnérable à l'interception. La validation par SMS reste préférable à l'absence de protection supplémentaire.
+Conservez les codes de récupération dans un emplacement sécurisé, indépendant du téléphone utilisé.
+Sécuriser les appareils et le réseau domestique
+Activez les mises à jour automatiques des systèmes et applications.
+Maintenez l'antivirus et le pare-feu actifs.
+Remplacez les équipements qui ne reçoivent plus de correctifs de sécurité.
+Modifiez les identifiants administrateur par défaut de votre box Internet.
+Installez vos logiciels depuis leurs sources officielles.
+Protégez vos appareils par un verrouillage et un chiffrement adaptés.
+Reconnaître les tentatives de fraude pendant une crise
+Les situations d'urgence peuvent être exploitées par des escrocs : fausses aides publiques, collectes frauduleuses, faux conseillers bancaires et messages imitant les administrations.
+Accédez directement aux sites officiels, sans utiliser les liens reçus.
+Vérifiez toute demande urgente auprès de l'organisme concerné.
+Refusez les demandes inattendues de codes secrets ou de prise de contrôle à distance.
+Préparer un dossier d'urgence accessible sans Internet
+Conservez dans une pochette protégée de l'eau :
+Copies des documents d'identité et d'assurance.
+Ordonnances et informations médicales indispensables.
+Coordonnées des proches, du médecin, de la mairie et des organismes essentiels.
+Plan familial et références utiles aux démarches administratives.
+Protégez ces informations contre le vol. Ne placez pas vos codes bancaires avec vos documents courants. Vérifiez régulièrement que vos fichiers essentiels restent accessibles sans connexion.
+Questions fréquentes
+Une sauvegarde dans le cloud suffit-elle contre un rançongiciel ?
+Non. Un compte de stockage distant compromis ou une synchronisation automatique peuvent entraîner la perte de fichiers. Prévoyez une sauvegarde indépendante, déconnectée du réseau, et vérifiez régulièrement que vous pouvez effectivement restaurer vos documents.
+La double authentification fonctionne-t-elle sans Internet ?
+Certaines applications génèrent des codes sans connexion Internet, mais le service auquel vous souhaitez accéder peut rester indisponible. Prévoyez des codes de récupération sécurisés pour faire face à la perte ou à la panne de votre téléphone.
+À quelle fréquence faut-il sauvegarder ses données ?
+Adaptez la fréquence à l'importance des fichiers et à leur évolution. Sauvegardez notamment après chaque modification importante de vos documents. Une vérification régulière de la restauration est aussi importante que la création des sauvegardes.
+Un gestionnaire de mots de passe est-il suffisamment sûr ?
+Un gestionnaire fiable facilite l'utilisation de mots de passe uniques et robustes. Protégez son accès par une phrase secrète, activez les protections supplémentaires disponibles et maintenez-le à jour. Aucun outil ne garantit toutefois une sécurité absolue.
+Ce guide peut aider un proche ?
+Partager ce guideImprimer cette fiche
+À lire aussi
+Cyberattaque : que faire ?
+Pannes numériques et cyberattaques : comment tenir 72 h sans réseau ni paiement par carte
+Comment préparer des documents et des cartes accessibles hors ligne en situation de crise ?
+Que faire en cas de panne des réseaux de télécommunications ?
+Checklist du kit d'urgence 72h (appli gratuite)
+Cochez votre liste, adaptez-la à votre foyer, même hors ligne.
+Préparer mon kit dans l'appli gratuite
+
+===== PAGE slug=secours-mer-cross-196 =====
+Tous prêts › Quel numéro appeler en cas d’urgence en mer ?
+📘
+Quel numéro appeler en cas d’urgence en mer ?
+En France, le 196 permet de joindre gratuitement le Centre régional opérationnel de surveillance et de sauvetage, appelé CROSS, pour signaler une détresse en mer. Depuis une embarcation, le canal 16 de la radio VHF reste prioritaire. Depuis le littoral, appelez le 196 et communiquez précisément la localisation, la nature du danger et le nombre de personnes concernées.
+Mis à jour le 8 décembre 2026Sources : Ministère chargé de la Mer ; Service Public ; Société nationale de sauvetage en mer
+Quels moyens utiliser pour alerter les secours en mer ?
+196 : numéro national gratuit dédié au sauvetage maritime, accessible 24 heures sur 24.
+Canal 16 VHF : moyen prioritaire d’alerte depuis une embarcation.
+112 : numéro européen d’urgence utilisable si nécessaire.
+Dans quelles situations contacter le CROSS ?
+Nageur emporté au large.
+Personne tombée à la mer.
+Embarcation en difficulté ou en train de couler.
+Accident de plongée.
+Personne isolée par la montée des eaux.
+N’attendez pas une aggravation manifeste avant de signaler une situation de détresse.
+Quelles informations communiquer aux secours ?
+Votre position ou celle de la victime.
+La nature de l’accident.
+Le nombre de personnes concernées et leur état.
+La description de l’embarcation ou de la victime.
+Les conditions météorologiques et moyens de communication disponibles.
+Suivez les instructions du CROSS.
+Comment aider une personne en difficulté depuis la plage ?
+Prévenez immédiatement les sauveteurs présents. En l’absence de sauveteurs ou si la détresse maritime nécessite une intervention supplémentaire, appelez sans délai le 196. Gardez la victime en vue et indiquez sa position. Lancez une aide à la flottabilité si cela reste possible depuis un emplacement sûr. Ne vous mettez pas vous-même en danger en entrant dans l’eau.
+Comment préparer une sortie en mer ?
+Consultez la météo marine et les horaires de marée.
+Portez un équipement individuel de flottabilité adapté.
+Informez un proche de votre programme.
+Prévoyez des moyens d’alerte adaptés à la navigation.
+Le ministère chargé de la Mer recommande de privilégier la VHF en navigation plutôt que de dépendre uniquement du téléphone portable.
+Questions fréquentes
+Le 196 fonctionne-t-il sans réseau téléphonique ?
+Non. L’appel nécessite un réseau téléphonique accessible. Au large, la couverture mobile peut disparaître. Une radio VHF maritime adaptée permet de communiquer avec les secours et les embarcations situées à portée radio.
+Quelle différence existe-t-il entre le CROSS et la SNSM ?
+Le CROSS reçoit les alertes et coordonne les opérations de sauvetage maritime. La SNSM intervient notamment avec ses équipages bénévoles et ses moyens nautiques. En cas de détresse, contactez prioritairement le CROSS.
+Faut-il payer pour appeler le 196 ?
+Non. Le numéro 196 est gratuit et accessible en permanence. Les opérations de sauvetage des personnes doivent être distinguées des prestations d’assistance ou de remorquage des biens, qui peuvent relever de modalités différentes.
+Ce guide peut aider un proche ?
+Partager ce guideImprimer cette fiche
+À lire aussi
+Comment prévenir une noyade et que faire face à une personne en difficulté dans l'eau ?
+Comment obtenir et transmettre les coordonnées GPS d'une victime sans connexion Internet ?
+Comment se protéger d'une submersion marine ou d'une houle cyclonique en outre-mer ?
+Quels sont les numéros d’urgence en France ?
+Checklist du kit d'urgence 72h (appli gratuite)
+Cochez votre liste, adaptez-la à votre foyer, même hors ligne.
+Préparer mon kit dans l'appli gratuite
+
+===== PAGE slug=sevrage-medicaments-alcool-risques =====
+Tous prêts › Que faire lorsqu'une situation de crise provoque un sevrage brutal de médicaments ou d'alcool ?
+📘
+Que faire lorsqu'une situation de crise provoque un sevrage brutal de médicaments ou d'alcool ?
+L'arrêt brutal de certains médicaments ou de l'alcool chez une personne dépendante peut provoquer des complications graves. Demandez rapidement une assistance médicale pour organiser un sevrage sécurisé. En présence de convulsions, d'hallucinations ou de troubles de la conscience, appelez le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+Mis à jour le 7 décembre 2026Sources : Haute Autorité de santé – Arrêt des benzodiazépines et médicaments apparentés ; Ministère de la Santé ; Assurance Maladie ; Santé publique France – Alcool Info Service
+Pourquoi un arrêt brutal peut-il provoquer un syndrome de sevrage ?
+Lorsqu'une personne utilise régulièrement certaines substances, son organisme peut progressivement s'adapter à leur présence. Une interruption soudaine peut alors entraîner un ensemble de manifestations appelé syndrome de sevrage.
+Une dépendance physique peut notamment apparaître au cours d'un traitement médical correctement prescrit. Elle ne signifie pas nécessairement que la personne présente un trouble addictif.
+Les circonstances susceptibles de provoquer une interruption involontaire comprennent :
+Une rupture d'approvisionnement pharmaceutique.
+Une ordonnance arrivée à expiration.
+Une évacuation précipitée du domicile.
+Une perte ou une détérioration des médicaments.
+Une hospitalisation sans transmission complète des traitements habituels.
+Une interruption brutale de la consommation d'alcool chez une personne dépendante.
+Certains traitements peuvent également provoquer une réapparition des symptômes initiaux, parfois de manière plus intense. Ce phénomène peut être difficile à distinguer d'un véritable syndrome de sevrage sans évaluation médicale.
+La gravité d'un sevrage ne peut pas être déterminée uniquement à partir de la durée du traitement ou de l'intensité des premiers symptômes. Une prise en charge individualisée est nécessaire.
+Quels médicaments nécessitent des précautions particulières avant leur arrêt ?
+Les benzodiazépines et certains médicaments apparentés utilisés notamment contre l'anxiété ou les troubles du sommeil peuvent provoquer des symptômes de sevrage lorsqu'ils sont interrompus trop rapidement après un usage prolongé.
+D'autres catégories de médicaments peuvent également nécessiter une diminution progressive ou un protocole médical particulier, notamment certains antidépresseurs, opioïdes et corticoïdes pris au long cours.
+Les manifestations possibles après une interruption peuvent comprendre :
+Une anxiété inhabituelle.
+Des tremblements et une transpiration importante.
+Des troubles du sommeil.
+Des nausées ou des troubles digestifs.
+Une agitation ou une irritabilité importante.
+Des troubles de la perception.
+Des convulsions dans certaines formes graves.
+La Haute Autorité de santé recommande une diminution progressive et individualisée des benzodiazépines utilisées au long cours, sous accompagnement médical.
+Ne rationnez pas arbitrairement vos médicaments pour prolonger une réserve. Ne remplacez pas un tranquillisant indisponible par un autre médicament appartenant à la même famille sans validation professionnelle.
+Après une interruption, la reprise de certains traitements peut également nécessiter une adaptation. Contactez votre médecin ou votre pharmacien avant de modifier les modalités habituelles de prise.
+Reconnaître les dangers du sevrage alcoolique
+Chez une personne présentant une dépendance physique à l'alcool, une interruption brutale de la consommation peut entraîner un syndrome de sevrage nécessitant une prise en charge médicale.
+Les manifestations possibles comprennent notamment :
+Des tremblements.
+Une transpiration excessive.
+Une anxiété importante.
+Des nausées ou des vomissements.
+Des palpitations.
+Une agitation et des troubles du sommeil.
+Une complication particulièrement grave, appelée delirium tremens, peut associer une confusion importante, des hallucinations, des tremblements intenses et une altération de l'état général. Des convulsions peuvent également survenir au cours du sevrage alcoolique.
+Cette situation peut engager le pronostic vital et nécessite une intervention hospitalière urgente.
+Ne tentez pas de traiter seul un sevrage alcoolique avec des médicaments conservés à domicile. L'association de l'alcool et de certains médicaments sédatifs peut provoquer des complications respiratoires graves.
+Si vous souhaitez interrompre votre consommation ou si une situation de crise rend celle-ci brutalement impossible, sollicitez rapidement un médecin ou un professionnel spécialisé en addictologie. Un accompagnement médical permet de réduire les risques et de préparer une prise en charge appropriée.
+Reconnaître les signes graves et appeler les secours
+Certains symptômes peuvent révéler un syndrome de sevrage grave ou une autre urgence médicale. Faites immédiatement alerter les secours devant :
+Des convulsions.
+Une confusion importante ou une désorientation soudaine.
+Des hallucinations accompagnées d'une agitation inhabituelle.
+Une perte de connaissance.
+Une difficulté respiratoire.
+Un malaise grave ou une dégradation rapide de l'état général.
+Une souffrance psychologique accompagnée d'un danger suicidaire immédiat.
+Appelez le 15, le 18 ou le 112. Les personnes sourdes ou malentendantes peuvent joindre le 114.
+Communiquez les traitements concernés, l'heure approximative de leur dernière prise, les consommations habituelles et les symptômes observés. Ces informations permettent d'adapter la prise en charge médicale.
+En cas de convulsions, protégez la tête de la victime et éloignez les objets dangereux. Ne retenez pas ses mouvements et ne placez rien dans sa bouche.
+Si la victime perd connaissance, vérifiez immédiatement sa respiration. Commencez une réanimation cardio-pulmonaire en l'absence
+
+===== PAGE slug=signaux-detresse-sifflet-lampe-visuels =====
+Tous prêts › Comment signaler sa présence aux secours avec un sifflet, une lampe ou des signaux visuels ?
+📘
+Comment signaler sa présence aux secours avec un sifflet, une lampe ou des signaux visuels ?
+Si vous êtes isolé ou blessé, appelez prioritairement les secours lorsqu'un moyen de communication est disponible. Un sifflet, une lampe ou un vêtement visible peut ensuite faciliter votre repérage. Répétez vos signaux à intervalles réguliers, économisez votre énergie et ne quittez pas un emplacement sûr uniquement pour tenter d'attirer l'attention.
+Mis à jour le 7 décembre 2026Sources : Fédération française de la randonnée pédestre – Recommandations pour la randonnée en montagne ; Gendarmerie nationale – Activités en montagne : les bons réflexes ; Ministère de l'Intérieur – Références techniques nationales PSC de juillet 2026 ; Ministère de la Transition écologique – Secours maritimes
+Distinguer l'alerte des secours et le signalement de sa présence
+Lorsqu'une personne est blessée, perdue ou immobilisée dans un environnement isolé, deux objectifs doivent être distingués : transmettre une alerte permettant de déclencher les secours et faciliter ensuite la localisation de la victime.
+Un signal sonore ou lumineux peut attirer l'attention d'une personne située à proximité. Il ne garantit toutefois pas qu'un service de secours a été informé de la situation.
+Plusieurs circonstances peuvent nécessiter ces moyens complémentaires :
+Une randonnée interrompue par une blessure.
+Une panne de véhicule dans une zone isolée.
+Une interruption des réseaux téléphoniques.
+Une personne bloquée dans un bâtiment.
+Une évacuation rendue difficile par les conditions météorologiques.
+Une recherche de victime dans un environnement présentant une faible visibilité.
+La Fédération française de la randonnée pédestre recommande notamment d'emporter un sifflet et un téléphone portable lors des activités en montagne.
+Un sifflet ou une lampe ne remplace pas un moyen de communication permettant de transmettre une alerte complète.
+Lorsque vous pouvez joindre les services d'urgence, communiquez votre position, votre état et les dangers présents. Demandez ensuite si un moyen de signalisation particulier peut faciliter leur intervention.
+Utiliser un sifflet pour signaler une détresse
+Un sifflet de secours constitue un équipement léger, autonome et utilisable lorsque les moyens de communication habituels sont indisponibles. Il peut permettre d'attirer l'attention sans devoir crier continuellement.
+Conservez le sifflet dans un emplacement facilement accessible.
+Utilisez des séries de coups de sifflet clairement séparées.
+Interrompez régulièrement les émissions pour écouter une éventuelle réponse.
+Renouvelez les signaux lorsque vous entendez des personnes approcher.
+Économisez votre souffle si vous êtes blessé ou fortement fatigué.
+La portée réelle d'un signal sonore dépend notamment du vent, de la végétation, du relief, de l'humidité et des bruits environnants.
+Une personne située relativement près peut ne pas entendre un sifflet lorsqu'un obstacle important sépare les deux emplacements.
+Les conventions sonores peuvent varier selon les activités et les contextes. Ne considérez pas qu'une séquence particulière sera systématiquement reconnue par toutes les personnes présentes.
+Lorsqu'une personne répond à votre signal, essayez de lui transmettre clairement votre besoin d'assistance. Si elle peut rejoindre un moyen de communication, demandez-lui de contacter les secours en précisant votre localisation.
+N'utilisez pas votre sifflet sans nécessité dans un environnement où il pourrait être confondu avec une véritable demande de secours.
+Signaler sa présence avec une lampe ou un équipement réfléchissant
+Une lampe autonome peut faciliter le repérage d'une personne lorsque la visibilité est réduite. Une lampe frontale présente également l'intérêt de laisser les mains disponibles pour certains gestes de protection ou de premiers secours.
+Utilisez une lampe fonctionnelle et suffisamment chargée.
+Dirigez les signaux vers un emplacement depuis lequel ils peuvent être observés.
+Effectuez des signaux lumineux intermittents.
+Préservez une partie de l'autonomie pour les besoins indispensables.
+Utilisez un mode de signalisation prévu par le fabricant lorsqu'il est disponible.
+Évitez d'éblouir les conducteurs ou les pilotes.
+En journée, un vêtement de couleur visible ou un équipement réfléchissant peut faciliter le repérage depuis un chemin, une route ou un emplacement dégagé.
+Une couverture de survie peut également présenter une visibilité importante dans certaines conditions. Sa fonction première reste cependant la protection thermique de la victime.
+Ne retirez pas une protection indispensable contre le froid uniquement pour tenter de produire un signal visuel.
+Ne déclenchez pas de feu ou de fumée pour vous signaler dans un environnement présentant un risque d'incendie. N'utilisez pas de dispositif pyrotechnique improvisé.
+Faciliter l'intervention des équipes de secours
+Lorsque des secours sont attendus, privilégiez la stabilité de votre localisation et la transmission d'informations précises. Un déplacement imprévu peut compliquer les recherches.
+Restez dans l'emplacement communiqué si celui-ci demeure sûr.
+Signalez tout déplacement devenu indispensable.
+Indiquez les obstacles et les dangers environnants.
+Gardez votre téléphone disponible pour les rappels.
+Préparez vos moyens de signalisation à l'approche des intervenants.
+Suivez les consignes transmises par les professionnels.
+Le ministère de l'Intérieur indique que les services d'urgence peuvent rappeler les personnes ayant donné une alerte depuis le numéro 0800 112 112. Ce numéro de rappel ne permet pas de déclencher directement une nouvelle intervention.
+Lorsqu'un hélicoptère intervient, restez à distance des rotors et ne vous approchez jamais de l'appareil sans autorisation. Rangez les objets légers susceptibles d'être emportés par le souffle des pales.
+En mer, des procédures spécifiques s'app
+
+===== PAGE slug=sante-sans-internet-ordonnances-ameli =====
+Tous prêts › Comment accéder aux soins et à ses ordonnances pendant une coupure internet prolongée ?
+📘
+Comment accéder aux soins et à ses ordonnances pendant une coupure internet prolongée ?
+Pendant une coupure internet, conservez vos ordonnances en cours en version papier, notez les coordonnées de votre médecin et de votre pharmacie, et gardez vos cartes Vitale et de mutuelle sur vous. Les services de prise de rendez-vous en ligne, dont Doctolib, et les téléconsultations par internet peuvent devenir inaccessibles. Contactez votre médecin par téléphone si possible. Pour une urgence médicale ou un besoin de soins rapides sans solution disponible, appelez le 15. Le 114 par SMS est destiné aux personnes sourdes, sourdaveugles, malentendantes, aphasiques et aux personnes en danger ne pouvant pas parler.
+Mis à jour le 8 décembre 2026Sources : Assurance Maladie, Ordonnance numérique : un service qui facilite les échanges et le suivi des patients ; service Public, Télésanté : télémédecine (téléconsultation, télésurveillance...), vérifié le 27 juin 2026 ; Assurance Maladie, Délivrance exceptionnelle sur la base d'une ordonnance expirée ; Santé publique France ; assurance Maladie, Mon espace santé ; Service Public, Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ?, vérifié le 3 décembre 2026.
+Garder ses ordonnances en papier
+Une ordonnance numérique n'est pas toujours accessible sans internet. Conservez l'exemplaire papier remis par votre prescripteur, y compris lorsqu'une ordonnance numérique est établie. Vérifiez sa validité et conservez également une copie de secours.
+Conservez l'ordonnance originale et une photocopie.
+Notez la posologie sur une fiche à part. Indiquez également les noms et dosages des médicaments, vos allergies connues, vos maladies importantes et les coordonnées de vos professionnels de santé.
+Anticipez le renouvellement de vos traitements avec votre médecin et votre pharmacien. Constituez une réserve adaptée à vos besoins dans le respect des prescriptions et des règles de délivrance, sans accumulation excessive.
+Le renouvellement d'une ordonnance doit respecter la réglementation : ne modifiez jamais seul un traitement.
+Contacter sa pharmacie
+La pharmacie peut délivrer certains médicaments sur présentation d'une ordonnance papier. Elle peut aussi joindre votre médecin par téléphone si le réseau téléphonique fonctionne encore.
+Appelez votre pharmacie habituelle.
+Présentez l'ordonnance papier et la carte Vitale. Si la facturation électronique est impossible, demandez au professionnel les modalités de remboursement différé ou de délivrance d'une feuille de soins papier. Conservez les justificatifs.
+Demandez conseil en cas de doute sur un traitement.
+En cas d'urgence vitale, appelez le 15 ou le 18.
+Ameli et téléconsultation indisponibles
+Le site Ameli et les services de téléconsultation nécessitent une connexion internet. Pendant la coupure, ils peuvent être inaccessibles.
+Utilisez le téléphone pour joindre votre médecin traitant.
+Ne stockez pas vos mots de passe ameli dans une note non protégée. Utilisez un gestionnaire de mots de passe sécurisé et conservez séparément vos documents médicaux indispensables.
+Notez les coordonnées de votre caisse primaire d'assurance maladie. En France métropolitaine, vous pouvez joindre l'Assurance Maladie au 3646, si le réseau téléphonique fonctionne, pour les questions administratives et non les urgences médicales.
+En cas d'urgence médicale, appelez le 15. Si vous avez besoin de soins rapidement et que votre médecin est indisponible, le Service d'accès aux soins (SAS), également accessible au 15, peut vous orienter.
+Urgences médicales sans internet
+SituationNuméroUrgence vitale15 ou 112Personne sourde, sourdaveugle, malentendante, aphasique ou en danger ne pouvant pas parler114 par SMSPolice17Pompiers18 ou 112Indiquez votre adresse précise, le nombre de personnes et la nature de l'urgence. Précisez l'état des victimes, les dangers éventuels et votre numéro de rappel. Suivez les instructions du service de secours et ne raccrochez pas avant d'y être invité.
+Personnes fragiles et traitements
+Surveillez les personnes âgées et les personnes dépendantes d'un traitement.
+Vérifiez l'autonomie des dispositifs médicaux électriques. Définissez à l'avance avec votre équipe soignante et votre prestataire une solution de secours adaptée, notamment pour l'oxygénothérapie, la ventilation assistée et les équipements indispensables au maintien des fonctions vitales.
+Contactez le prestataire médical en cas de doute. Si vous dépendez d'un dispositif vital électrique à domicile, demandez à votre médecin si vous êtes éligible au dispositif d'information des patients à haut risque vital auprès de l'ARS. Ce dispositif ne garantit ni une alimentation électrique permanente ni un rétablissement prioritaire. Si vous dépendez d’un dispositif vital électrique à domicile, demandez à votre médecin si vous êtes éligible au dispositif d’information des patients à haut risque vital auprès de l’ARS. Ce dispositif ne garantit ni une alimentation électrique permanente ni un rétablissement prioritaire. Si vous dépendez d'un dispositif vital électrique à domicile, demandez à votre médecin si vous êtes éligible au dispositif d'information des patients à haut risque vital auprès de l'ARS. Ce dispositif ne garantit ni une alimentation électrique permanente ni un rétablissement prioritaire. Si vous dépendez d'un dispositif vital électrique à domicile, demandez à votre médecin si vous êtes éligible au dispositif d'information des patients à haut risque vital auprès de l'ARS. Ce dispositif ne garantit ni une alimentation électrique permanente ni un rétablissement prioritaire. Si vous dépendez d’un dispositif vital électrique à domicile, demandez à votre médecin si vous êtes éligible au dispositif d’information des patients à haut risque vital auprès de l’ARS. Ce dispositif ne garantit ni une alimentation électrique permanente ni un rétablissement priorit
+
+===== PAGE slug=se-chauffer-sans-electricite =====
+Tous prêts › Tous les guides › Réagir en cas de crise › Se chauffer sans électricité : les méthodes sûres
+Se chauffer sans électricité : les méthodes sûres
+En plein hiver ou lors d'un black-out prolongé, perdre le chauffage devient vite une urgence. La priorité consiste à garder la chaleur de votre corps et à éviter les intoxications domestiques. Voici comment vous organiser calmement et en sécurité.
+Par la rédaction de Tous prêts · Mis à jour le 2 décembre 2026
+Catégorie : Réagir en cas de crise
+Lecture : 7 min
+Vérifié le 2 décembre 2026
+Cocher ma liste dans l'appliImprimer la checklist
+La liste se coche sur votre appareil, même hors ligne. Rien n'est envoyé.
+Pourquoi la perte de chauffage est critique
+Sans électricité, les chaudières modernes, pompes à chaleur et radiateurs s'arrêtent. Dans un logement mal isolé, la température intérieure baisse rapidement pendant une vague de froid ou un black-out prolongé.
+Le froid fatigue l'organisme et favorise l'hypothermie, surtout la nuit. Anticiper dès les premières heures d'une coupure d'électricité limite les risques.
+Ce qu'il ne faut jamais faire à l'intérieur
+Danger mortel : le monoxyde de carbone est invisible, inodore et peut tuer en moins d'une heure sans alerte.
+N'utilisez jamais un groupe électrogène à l'intérieur, ni dans un garage ou une cave attenante.
+N'utilisez pas de réchaud de camping, brasero, barbecue ou four à gaz pour chauffer une pièce.
+Évitez le chauffage à la bougie sous pot en terre cuite : il chauffe très peu, crée un risque d'incendie et peut dégager des fumées toxiques.
+Consultez nos recommandations dédiées sur les risques du monoxyde de carbone et le détecteur.Regrouper la vie dans une seule pièce refuge
+Chauffer tout un logement sans énergie est souvent impossible. Concentrez votre présence dans une pièce petite, bien orientée et facile à protéger du froid.
+Choisissez une pièce compacte : un salon ou une chambre de taille réduite retient mieux la chaleur qu'un grand volume.
+Limitez les courants d'air : fermez portes et fenêtres, et placez des boudins ou du tissu au bas des ouvrants.
+Gardez une aération minimale sûre : n'obstruez jamais les grilles de ventilation prévues pour le renouvellement de l'air.Les méthodes passives les plus efficaces
+Quand le chauffage est coupé, protéger votre corps et limiter les pertes de chaleur de la pièce sont les leviers les plus fiables.
+Superposez les couches de vêtements : privilégiez plusieurs épaisseurs souples plutôt qu'un seul vêtement serré qui coupe la circulation.
+Couvrez la tête et les extrémités : portez un bonnet, des chaussettes chaudes et des gants si besoin.
+Utilisez couverture de survie et duvet : glissez-vous dans un sac de couchage ou sous plusieurs couvertures la nuit.
+Isolez les surfaces froides : tirez les rideaux épais, suspendez des couvertures devant les fenêtres et posez des tapis sur les sols nus.
+Regroupez-vous : dormir ou rester dans la même pièce aide à partager la chaleur ambiante.
+Hydratez-vous et mangez : buvez des boissons chaudes sans alcool et prenez des repas réguliers pour soutenir l'apport énergétique.
+Bougez légèrement : faites quelques mouvements doux en journée pour relancer la chaleur musculaire, sans provoquer de transpiration excessive.Chaleur d'appoint : ce qui est sûr ou à éviter
+Solution	Usage recommandé	Précaution principale
+Bouillotte	Oui, pour le lit ou les mains	Remplir avec de l'eau chaude mais jamais bouillante ; vérifier l'étanchéité.
+Poêle ou cheminée	Oui, si conçus pour cet usage et entretenus	Conduit ramoné, bois sec, foyer fermé et ventilation respectée.
+Bougie sous pot en terre cuite	Non conseillé	Efficacité très faible, risque d'incendie et de brûlure.
+Intégrez vos moyens de chaleur et d'éclairage dans votre kit de survie de 72 heures.Protéger les personnes vulnérables et repérer l'hypothermie
+Les nourrissons, les personnes âgées et les personnes malades régulent plus difficilement leur température corporelle. Surveillez-les fréquemment et adaptez leur équipement pour bébé, leur organisation pour personne âgée ou leur dispositif adapté au handicap.
+Signes d'hypothermie : frissons marqués, confusion, troubles de l'élocution, maladresse ou somnolence inhabituelle. Appelez immédiatement le 15 (SAMU) ou le 112.
+En cas de malaise ou de blessure, appuyez-vous sur votre trousse de secours et votre plan familial de mise en sûreté.Checklist rapide pour votre pièce refuge
+Sélectionnez la pièce : choisissez une pièce peu exposée aux vents froids et fermez les pièces inutilisées.
+Calfeutrez et isolez : baissez les volets, tirez les rideaux et posez des tapis ou couvertures au sol.
+Préparez le couchage : rassemblez couvertures, duvets, bonnets et chaussettes à portée de main.
+Rassemblez l'essentiel : gardez eau potable, aliments prêts à consommer, lampe, radio à piles et de quoi recharger le téléphone.
+Organisez l'entraide : prévoyez le contact avec vos proches et l'entraide entre voisins.S'organiser si la coupure dure plusieurs jours
+Si l'épisode se prolonge, surveillez les bulletins de Météo-France et les consignes des autorités locales via une radio à piles ou la chaîne radioamateur et ADRASEC.
+Pensez aussi à préserver vos denrées au frais dans le cadre de la gestion du réfrigérateur et du congélateur et à limiter les impacts d'une éventuelle panne numérique.
+Informations pratiques, sources officielles (Guide « Tous responsables » du SGDSN, Santé publique France, ministère de la Santé, service-public.fr, Météo-France, pompiers, Croix-Rouge française). Elles ne remplacent pas les consignes des autorités. En cas d'urgence, appelez le 112 et suivez les consignes de la préfecture, de la radio et de FR-Alert.
+Tout est plus simple avec un kit d'urgence 72h prêt à la maison : cochez la liste gratuite, même hors ligne.
+À lire aussi :
+Prévenir les feux de cheminée
+Questions fréquentes
+Peut-on utiliser un réchaud à gaz pour chauffer une pièce ?
+Non, jamais. Un réchaud, même de camping, produit du monoxyde de carbone, un gaz invisible et mortel,
+
+===== PAGE slug=stockage-carburant-essence-gazole-securite =====
+Tous prêts › Comment stocker de l'essence ou du gazole sans mettre en danger son habitation ?
+📘
+Comment stocker de l'essence ou du gazole sans mettre en danger son habitation ?
+Limitez vos réserves de carburant aux besoins indispensables et utilisez uniquement des récipients spécialement adaptés. Conservez-les dans un emplacement autorisé, ventilé et éloigné des sources d'inflammation. En cas de fuite importante, d'incendie ou d'intoxication, éloignez-vous du danger et appelez le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+Mis à jour le 7 décembre 2026Sources : Légifrance – Arrêté du 1er juillet 2004, articles 2 et 22 ; Institut national de recherche et de sécurité – Stockage des produits chimiques ; Centres antipoison français ; Ministère de l'Intérieur – Références techniques nationales PSC de juillet 2026
+Comprendre les différences de danger entre essence et gazole
+Les carburants utilisés par les véhicules, certains outils et les groupes électrogènes présentent des risques chimiques, sanitaires et d'incendie. Leur stockage domestique nécessite des précautions particulières.
+L'essence produit facilement des vapeurs inflammables. Ces vapeurs peuvent se disperser ou s'accumuler dans certaines parties d'un local insuffisamment ventilé.
+Le gazole est généralement moins volatil que l'essence dans les conditions ordinaires de stockage. Il demeure néanmoins un produit combustible présentant des risques pour les personnes et l'environnement.
+Les principaux dangers comprennent :
+Un incendie provoqué par une source d'inflammation.
+Une inflammation de vapeurs accumulées.
+Une intoxication par inhalation ou ingestion.
+Une irritation après un contact cutané.
+Une contamination des sols et des ressources en eau.
+Une dégradation des contenants inadaptés.
+Une petite réserve de carburant peut présenter un danger important lorsque ses conditions de stockage sont inadaptées. La quantité conservée ne constitue donc pas le seul critère de sécurité.
+Une réserve destinée à un groupe électrogène ne doit pas être considérée comme indispensable lorsque son stockage ou son utilisation ne peuvent pas être réalisés dans des conditions sûres.
+Quelles règles françaises encadrent le stockage domestique du carburant ?
+La réglementation dépend notamment du produit stocké, des quantités, des caractéristiques de l'installation et du type de bâtiment.
+L'arrêté du 1er juillet 2004 réglemente notamment certaines installations de stockage de gazole, de fioul domestique et d'autres produits pétroliers expressément désignés dans son article 2.
+Pour les stockages en récipients transportables relevant de son article 22, les dispositions prévoient notamment :
+Des récipients fermés d'une capacité individuelle maximale de 50 litres.
+Une capacité cumulée strictement inférieure à 120 litres par étage, pour une même famille ou entreprise.
+Une rétention étanche et incombustible pouvant contenir au moins le volume du plus grand récipient.
+Des restrictions concernant les combles, les balcons, les terrasses et les parties communes non destinées au stockage.
+Ces limites ne doivent pas être présentées comme une autorisation générale de stocker les mêmes quantités d'essence. L'essence automobile ne figure pas parmi les produits énumérés dans l'article 2 de cet arrêté.
+Aucun plafond national unique applicable à toutes les situations domestiques de stockage d'essence n'est retenu dans cette fiche. Vérifiez les prescriptions locales et les conditions propres à votre bâtiment auprès des professionnels compétents.
+Le règlement de copropriété, le bail, le contrat d'assurance et d'éventuelles mesures préfectorales peuvent également imposer des restrictions.
+Choisir des jerricans adaptés et prévenir les fuites
+Les carburants doivent être conservés dans des récipients spécialement conçus pour les produits concernés. Un contenant destiné à l'eau ou aux aliments ne constitue pas un équipement adapté.
+Vérifiez la compatibilité du récipient avec le carburant.
+Respectez les indications de remplissage du fabricant.
+Maintenez les bouchons correctement fermés.
+Identifiez clairement le contenu de chaque récipient.
+Ne réutilisez pas de contenants fissurés ou détériorés.
+Maintenez les jerricans dans une position stable.
+Éloignez les récipients des flammes et sources de chaleur.
+Empêchez leur accès aux enfants et aux animaux.
+Évitez les espaces habitables, les locaux insuffisamment ventilés et les passages servant à l'évacuation du bâtiment. Respectez impérativement les restrictions réglementaires propres au produit.
+Ne transvasez pas de carburant dans une bouteille de boisson. Une confusion peut entraîner une ingestion accidentelle particulièrement dangereuse.
+Ne conservez pas durablement des jerricans dans l'habitacle ou le coffre d'un véhicule.
+Limitez les manipulations et respectez les consignes de sécurité du fournisseur, notamment lors du remplissage des récipients et de leur transport.
+Une réserve de carburant ne doit jamais être entreposée à proximité des aliments, des médicaments ou des réserves d'eau potable.
+Que faire en cas de fuite, d'incendie ou d'intoxication ?
+Une fuite de carburant peut créer une atmosphère dangereuse, notamment dans un espace fermé. L'absence de flammes ne garantit pas la sécurité de la zone.
+Éloignez immédiatement les personnes exposées.
+Ne fumez pas et n'allumez aucune flamme.
+Évitez d'actionner des interrupteurs ou appareils électriques dans la zone dangereuse.
+Ne tentez pas de récupérer un carburant répandu si l'intervention vous expose à un risque.
+Appelez les sapeurs-pompiers depuis un emplacement sûr lorsque le danger est important.
+Ne déversez jamais le carburant dans les égouts ou dans un cours d'eau.
+Une ingestion accidentelle de carburant peut provoquer une atteinte pulmonaire grave, notamment lorsque le liquide pénètre dans les voies respiratoires.
+Ne faites pas vomir la victime. Contactez immédiatement un centre antipoison en l'absence de détresse vitale
+
+===== PAGE slug=secheresse-restrictions-eau-france =====
+Tous prêts › Quelles sont les restrictions d’eau en cas de sécheresse ?
+📘
+Quelles sont les restrictions d’eau en cas de sécheresse ?
+En période de sécheresse, les préfets peuvent limiter temporairement certains usages de l’eau afin de préserver les ressources disponibles. Les restrictions concernent notamment l’arrosage, le lavage des véhicules et le remplissage des piscines. Le service public VigiEau permet de connaître les mesures applicables à votre adresse. Leur intensité dépend de la situation hydrologique et des arrêtés préfectoraux en vigueur.
+Mis à jour le 8 décembre 2026Sources : Ministère de la Transition écologique ; VigiEau ; Géorisques ; Légifrance
+Quels sont les quatre niveaux de sécheresse ?
+Le ministère de la Transition écologique distingue 4 niveaux de gravité :
+Vigilance : sensibilisation aux économies d’eau.
+Alerte : premières restrictions obligatoires.
+Alerte renforcée : limitation accrue des usages non prioritaires.
+Crise : restrictions maximales destinées à préserver notamment l’alimentation en eau potable, la santé et la sécurité civile.
+Comment connaître les restrictions à son adresse ?
+Accédez à vigieau.gouv.fr.
+Renseignez votre adresse.
+Indiquez votre catégorie d’usager et l’origine de l’eau utilisée lorsque ces informations sont demandées.
+Consultez les restrictions affichées et l’arrêté préfectoral correspondant.
+Les mesures peuvent différer entre deux communes proches. Consultez régulièrement les mises à jour.
+Quels usages de l’eau peuvent être interdits ?
+Arrosage des pelouses, jardins et espaces verts.
+Remplissage ou vidange des piscines.
+Lavage des véhicules et nettoyage des surfaces extérieures.
+Prélèvements dans certains cours d’eau ou nappes souterraines.
+Les horaires autorisés et les éventuelles dérogations dépendent des arrêtés locaux. Un puits privé n’exempte pas automatiquement des restrictions.
+Comment économiser l’eau sans compromettre sa santé ?
+Réparez rapidement les fuites.
+Privilégiez les douches courtes.
+Faites fonctionner les appareils de lavage lorsqu’ils sont suffisamment remplis.
+Récupérez l’eau de pluie pour les usages autorisés.
+Maintenez une hydratation suffisante et les mesures essentielles d’hygiène. Ne réduisez pas votre consommation d’eau potable au détriment de votre santé.
+Comment se préparer à une interruption d’eau potable ?
+Le kit d’urgence officiel de 72 heures prévoit 6 litres d’eau potable en bouteilles par personne. Augmentez cette quantité selon les besoins du foyer, les conditions climatiques et les besoins d’hygiène. Cette quantité ne couvre pas tous les besoins domestiques.
+Adaptez votre réserve aux besoins médicaux, aux fortes chaleurs et aux animaux. En cas de coupure, consultez votre distributeur d’eau et votre mairie pour connaître les solutions organisées localement.
+Questions fréquentes
+Peut-on arroser son potager pendant une sécheresse ?
+Cela dépend du niveau de restriction et de l’arrêté préfectoral applicable. Certains usages peuvent rester autorisés à des horaires déterminés. Consultez VigiEau et les dispositions locales avant d’utiliser l’eau pour votre potager.
+L’eau de pluie récupérée est-elle concernée par les restrictions ?
+L’eau de pluie stockée peut généralement servir à certains usages autorisés, sous réserve des dispositions locales et sanitaires. Vérifiez l’arrêté applicable. Elle ne doit pas être considérée comme potable ni remplacer l’eau destinée à la boisson.
+Une sécheresse signifie-t-elle que l’eau du robinet est dangereuse ?
+Non. Une restriction quantitative ne signifie pas automatiquement que l’eau distribuée est impropre à la consommation. Respectez les éventuelles consignes sanitaires communiquées par l’agence régionale de santé, la mairie ou votre distributeur d’eau.
+Ce guide peut aider un proche ?
+Partager ce guideImprimer cette fiche
+À lire aussi
+Coupure d'eau : que faire ?
+Combien d'eau stocker par personne pour 72 heures ?
+Comment récupérer et utiliser l'eau de pluie pendant une coupure d'eau sans risque sanitaire ?
+Peut-on boire l'eau d'un puits ou d'une source naturelle pendant une situation de crise ?
+Checklist du kit d'urgence 72h (appli gratuite)
+Cochez votre liste, adaptez-la à votre foyer, même hors ligne.
+Préparer mon kit dans l'appli gratuite

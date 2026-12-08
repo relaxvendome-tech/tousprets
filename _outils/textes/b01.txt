@@ -1,0 +1,368 @@
+===== PAGE slug=anticoagulants-blessure-saignement =====
+Tous prêts › Que faire en cas de blessure ou de saignement sous traitement anticoagulant ?
+📘
+Que faire en cas de blessure ou de saignement sous traitement anticoagulant ?
+Un traitement anticoagulant augmente le risque de saignement. En cas de blessure, comprimez la zone qui saigne lorsque cela est possible. N'interrompez pas seul votre traitement. Une hémorragie abondante, un malaise ou des troubles neurologiques imposent d'appeler immédiatement le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+Mis à jour le 7 décembre 2026Sources : Assurance Maladie – Anticoagulants et coupure cutanée ; Agence nationale de sécurité du médicament et des produits de santé ; Ministère de l'Intérieur – Références techniques nationales PSC de juillet 2026
+Comprendre le risque hémorragique sous anticoagulants
+Les médicaments anticoagulants réduisent la capacité du sang à former certains caillots. Ils permettent notamment de prévenir ou de traiter des complications thromboemboliques, comme les thromboses veineuses et certaines embolies.
+Plusieurs catégories de traitements existent :
+Les antivitamines K, également appelées AVK.
+Les anticoagulants oraux directs.
+Les héparines et certains autres anticoagulants injectables.
+Les médicaments antiagrégants plaquettaires agissent différemment, mais peuvent également augmenter le risque de saignement.
+Lorsqu'une blessure survient, la formation du caillot peut être moins efficace. Un saignement habituellement bénin peut alors durer davantage ou devenir plus important.
+Une hémorragie peut également survenir à l'intérieur de l'organisme, sans écoulement de sang visible. Les traumatismes crâniens et abdominaux nécessitent donc une attention particulière.
+La prise d'un anticoagulant ne signifie pas que toute petite blessure constitue une urgence vitale. Elle justifie néanmoins une vigilance renforcée et un recours précoce aux professionnels lorsque le saignement persiste ou que les circonstances sont préoccupantes.
+Le risque dépend notamment du traitement, de son dosage, des maladies associées et des éventuelles interactions médicamenteuses.
+Comment arrêter un saignement externe ?
+Les principes de maîtrise d'une hémorragie externe restent applicables aux personnes traitées par anticoagulants. La priorité consiste à interrompre une perte sanguine importante.
+Installez la victime dans un emplacement sûr.
+Protégez-vous avec des gants si vous en disposez immédiatement.
+Comprimez fermement la zone qui saigne avec la main ou une compresse propre, lorsque cette compression est possible.
+Maintenez une pression continue sans soulever régulièrement la compresse.
+Faites immédiatement alerter les secours si le saignement est abondant.
+Allongez la victime lorsque son état le permet et surveillez sa conscience.
+Un pansement compressif peut maintenir une compression efficace lorsque les conditions permettent son utilisation. Respectez les indications enseignées dans les formations françaises de premiers secours.
+En présence d'une hémorragie grave d'un membre, un garrot peut être nécessaire lorsque la compression directe est impossible ou inefficace. Notez son heure de pose et ne le desserrez jamais de votre propre initiative.
+Ne retirez pas un objet profondément planté dans une plaie. Demandez le guidage des secours lorsque la compression est difficile ou risque d'aggraver une blessure.
+Le nettoyage d'une plaie ne doit jamais retarder la maîtrise d'une hémorragie importante. En cas de saignement de nez sans traumatisme important du visage, asseyez-vous, penchez la tête vers l'avant et pincez les narines pendant dix minutes sans relâcher. Sous anticoagulants, demandez un avis médical. Si le saignement est abondant, appelez le 15.
+Reconnaître les signes d'une hémorragie interne
+Une hémorragie interne peut survenir après un traumatisme ou parfois spontanément. Les symptômes dépendent de la localisation du saignement et de son importance.
+Plusieurs manifestations doivent conduire à demander une aide médicale urgente :
+Une pâleur inhabituelle, des sueurs froides ou un malaise.
+Une douleur abdominale intense ou croissante.
+Des vomissements contenant du sang.
+Des selles noires, goudronneuses ou contenant une quantité importante de sang.
+Une présence inhabituelle de sang dans les urines.
+Des maux de tête intenses ou inhabituels.
+Une faiblesse soudaine d'un membre, une confusion ou des troubles de la parole.
+Une perte de connaissance.
+Après un choc à la tête, contactez rapidement le 15 pour déterminer les modalités d'évaluation médicale, même si les symptômes paraissent initialement limités.
+Une hémorragie intracrânienne peut se manifester secondairement. Ne laissez pas une personne présentant des symptômes neurologiques conduire jusqu'à un établissement de santé. Appelez immédiatement le 15 ou le 112, même si ces symptômes disparaissent spontanément.
+Des ecchymoses nombreuses, étendues ou apparaissant sans traumatisme identifiable nécessitent également un avis médical. Elles peuvent notamment signaler un problème lié au traitement ou à la coagulation.
+Ne pas interrompre ou modifier seul son anticoagulant
+Lorsqu'un saignement survient, il peut être tentant de supprimer une prise ou de diminuer la dose du médicament. Cette décision peut toutefois exposer la personne à des complications thrombotiques.
+Contactez votre médecin ou votre pharmacien en cas de saignement inhabituel.
+Communiquez le nom exact du traitement et l'heure de la dernière prise.
+Respectez les instructions médicales concernant la poursuite ou l'interruption temporaire du médicament.
+Pour les antivitamines K, communiquez le dernier résultat d'INR disponible.
+Ne prenez pas d'aspirine ou d'anti-inflammatoire sans vérifier sa compatibilité avec votre traitement.
+Signalez également les médicaments sans ordonnance et les compléments alimentaires utilisés.
+Certains anticoagulants disposent de traitements permettant de neutraliser ou de limiter leurs effets dans des situations hé
+
+===== PAGE slug=aide-application =====
+Tous prêts › Tous les guides › Comprendre et s'informer › Aide sur l’application
+Aide : l'application Tous prêts, hors ligne et installation
+Installer Tous prêts sur votre téléphone, l'utiliser sans réseau, protéger vos données : les réponses aux questions sur le site, la PWA et l'application Android.
+Tous prêts est une application gratuite de préparation aux crises : sans publicité, sans compte, sans abonnement. Elle s'installe depuis votre navigateur (Android, iPhone) et sa checklist du kit 72 h fonctionne hors ligne après une première visite. Une version Android sur Google Play est en cours de publication.
+Par la rédaction de Tous prêts · Mis à jour le 23 novembre 2026
+Catégorie : Comprendre et s'informer
+Lecture : 7 min
+Vérifié le 23 novembre 2026
+Cocher ma liste dans l'appliImprimer la checklist
+La liste se coche sur votre appareil, même hors ligne. Rien n'est envoyé.
+Calculez les quantités exactes pour votre foyer (adultes, enfants, bébés, animaux) : ouvrez le calculateur gratuit, utilisable hors ligne.
+Questions générales
+Existe-t-il une application gratuite pour se préparer aux crises ?
+Oui : Tous prêts est gratuite, sans publicité et sans compte. Elle s'installe depuis le navigateur (Android, iPhone) et fonctionne hors ligne après une première visite. C'est un outil citoyen indépendant, qui ne remplace pas les consignes officielles.
+Le site Tous prêts est-il gratuit ?
+Oui, entièrement. Le site, la checklist, les guides et l'application sont gratuits, sans publicité et sans compte. Le but est de rendre la préparation accessible à tous.
+Qu'est-ce qu'une PWA ?
+PWA veut dire « application web progressive ». C'est le site tousprets.fr installé sur l'écran d'accueil de votre téléphone : il a son icône, s'ouvre en plein écran comme une application, et reste utilisable sans réseau une fois ouvert avec Internet.
+Quelle différence entre le site, la PWA et l'application Android ?
+Le contenu est le même partout. Le site s'ouvre dans votre navigateur ; la PWA est ce même site installé sur votre écran d'accueil ; l'application Android est une version à installer depuis Google Play, en cours de publication.
+Faut-il installer quelque chose ?
+Non. Tout fonctionne dans le navigateur. L'installation est simplement plus pratique : vous retrouvez la checklist en un geste, et elle reste disponible sans réseau.
+Utilisation hors ligne
+La checklist fonctionne-t-elle vraiment hors ligne ?
+Oui, après une première visite avec Internet. L'application et les pages que vous avez déjà ouvertes sont alors enregistrées sur votre appareil et s'affichent sans réseau. Un guide que vous n'avez jamais ouvert ne s'affichera pas hors ligne : ouvrez à l'avance ceux qui vous concernent.
+Pourquoi ouvrir le site une première fois avec Internet ?
+Parce que votre navigateur doit d'abord télécharger et enregistrer les pages. C'est ce qui lui permet ensuite de les afficher sans connexion. Le plus simple : ouvrez le site chez vous avec Internet et laissez-le ouvert une minute : la checklist et tous les guides seront enregistrés.
+Comment vérifier que le mode hors ligne fonctionne ?
+Ouvrez le site une fois avec Internet, passez en mode avion, puis rouvrez l'application ou rechargez la page. Si elle s'affiche, cette page est accessible hors ligne. Testez également chaque guide indispensable, la checklist et l'accès à vos données enregistrées. Une page accessible hors ligne ne garantit pas que toutes les autres le soient. Sinon, rouvrez-la avec Internet et recommencez.
+Que faire si la checklist ne s'affiche pas hors ligne ?
+Rouvrez le site avec une connexion, puis réessayez. Le navigateur a peut-être vidé ses données (mode navigation privée, nettoyage automatique, stockage plein). Par précaution, gardez aussi la checklist imprimée dans votre kit.
+Installer l'application
+Comment installer la PWA sur Android ?
+Ouvrez tousprets.fr dans Chrome, touchez le menu ⋮ puis « Installer l'application » ou « Ajouter à l'écran d'accueil ». Le libellé varie selon le navigateur et la version d'Android.
+Comment l'installer sur iPhone ?
+Ouvrez tousprets.fr dans Safari, touchez le bouton Partager, puis « Sur l'écran d'accueil ». L'icône Tous prêts apparaît alors avec vos autres applications.
+L'installation prend-elle de la place ?
+Très peu : l'application enregistre surtout du texte, quelques images et vos listes. C'est bien plus léger qu'une application classique.
+Comment la désinstaller ?
+Comme une application : appui long sur l'icône, puis « Désinstaller » ou « Supprimer ». Le site reste accessible dans votre navigateur. Attention : selon le téléphone, cela peut aussi effacer vos listes ; exportez une sauvegarde avant si vous voulez les garder.
+Application Android
+L'application Android est-elle disponible ?
+Elle est en cours de publication sur Google Play. En attendant, la PWA offre le même contenu et les mêmes fonctions : installez-la depuis votre navigateur.
+Sera-t-elle gratuite ?
+Oui, comme tout Tous prêts : gratuite, sans publicité et sans compte.
+Faut-il installer la PWA et l'application Android ?
+Non, une seule suffit. Le contenu est le même ; choisissez simplement le mode d'installation que vous préférez.
+Mises à jour et fiabilité
+Comment savoir si une information est à jour ?
+Chaque guide affiche sa date de mise à jour et la mention « Vérifié le », ainsi que ses sources. La méthode de vérification est expliquée dans la charte éditoriale.
+Comment mettre à jour l'application ?
+Rien à faire : à chaque ouverture avec Internet, elle récupère automatiquement la dernière version. Si un changement tarde à apparaître, fermez complètement l'application puis rouvrez-la avec une connexion.
+Le contenu est-il le même partout ?
+Oui. Le site, la PWA et l'application Android affichent le même contenu, issu d'une seule source. Une version installée hors ligne peut avoir un retard de mise à jour de durée indéterminée tant qu'elle n'a pas été rouverte avec Internet.
+Données personnelles
+Faut-il créer un compte ?
+Non, jamais. Aucune inscription, aucun mot de p
+
+===== PAGE slug=alimentation-equilibree-reserves-longue-duree =====
+Tous prêts › Comment maintenir une alimentation équilibrée avec des réserves alimentaires de longue durée ?
+📘
+Comment maintenir une alimentation équilibrée avec des réserves alimentaires de longue durée ?
+Une réserve alimentaire équilibrée doit associer des féculents, des légumes secs, des fruits et légumes, des sources de protéines et des matières grasses adaptées. Privilégiez les aliments habituellement consommés par votre foyer, organisez leur rotation et prévoyez des repas pouvant être préparés avec peu d'eau, de combustible ou d'électricité.
+Mis à jour le 7 décembre 2026Sources : Santé publique France – Manger Bouger, recommandations alimentaires pour les adultes ; Programme national nutrition santé ; Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail ; Ministère de l'Intérieur – Sécurité civile
+Pourquoi une réserve alimentaire doit-elle rester diversifiée ?
+Une réserve alimentaire ne doit pas uniquement permettre de disposer de suffisamment de calories. Elle doit également contribuer à maintenir des apports adaptés en protéines, fibres, acides gras essentiels, vitamines et minéraux.
+Pendant une interruption prolongée de l'approvisionnement, une alimentation reposant exclusivement sur quelques produits secs peut devenir insuffisamment diversifiée.
+Organisez vos réserves autour de plusieurs familles alimentaires :
+Les féculents, notamment le riz, les pâtes et les céréales complètes.
+Les légumes secs, comme les lentilles, les pois chiches et les haricots.
+Les légumes conditionnés en conserve.
+Les fruits en conserve et les compotes sans sucres ajoutés.
+Les poissons, viandes et autres sources de protéines adaptés à la conservation.
+Les huiles végétales et les fruits à coque non salés.
+Les produits laitiers pouvant être conservés à température ambiante avant ouverture.
+La diversité alimentaire doit être recherchée dès la constitution des réserves. Elle sera plus difficile à maintenir si les possibilités d'achat deviennent temporairement limitées.
+Les besoins nutritionnels varient selon l'âge, la corpulence, l'activité physique et l'état de santé. Une quantité identique de nourriture ne convient donc pas nécessairement à tous les membres du foyer.
+Adapter les recommandations nutritionnelles françaises aux réserves
+Les recommandations du Programme national nutrition santé constituent des repères utiles pour organiser les achats et préparer des repas équilibrés pendant une perturbation des approvisionnements.
+Pour les adultes, Santé publique France recommande notamment :
+Au moins cinq portions quotidiennes de fruits et légumes.
+Des légumes secs au minimum deux fois par semaine.
+Des féculents complets au moins une fois par jour.
+Du poisson deux fois par semaine, dont un poisson gras.
+Deux produits laitiers par jour.
+Une petite poignée quotidienne de fruits à coque non salés.
+Une consommation modérée de sel et de produits sucrés. Pour les réserves de longue durée, privilégiez également les protéines végétales, limitez la charcuterie à 150 g par semaine et les viandes hors volaille à 500 g par semaine chez l'adulte. Pour les réserves de longue durée, privilégiez également les protéines végétales, limitez la charcuterie à 150 g par semaine et les viandes hors volaille à 500 g par semaine chez l’adulte. Pour les réserves de longue durée, privilégiez également les protéines végétales, limitez la charcuterie à 150 g par semaine et les viandes hors volaille à 500 g par semaine chez l'adulte. Pour les réserves de longue durée, privilégiez également les protéines végétales, limitez la charcuterie à 150 g par semaine et les viandes hors volaille à 500 g par semaine chez l'adulte. Pour les réserves de longue durée, privilégiez également les protéines végétales, limitez la charcuterie à 150 g par semaine et les viandes hors volaille à 500 g par semaine chez l’adulte. Pour les réserves de longue durée, privilégiez également les protéines végétales, limitez la charcuterie à 150 g par semaine et les viandes hors volaille à 500 g par semaine chez l'adulte.
+Ces repères concernent l'alimentation habituelle des adultes. Ils ne constituent pas une ration d'urgence universelle et doivent être adaptés aux besoins particuliers de chaque personne.
+Les légumes en conserve, les sardines, les maquereaux, les lentilles déjà cuites et les compotes permettent notamment de maintenir une certaine diversité lorsque les produits frais deviennent moins accessibles.
+Comparez les informations nutritionnelles figurant sur les emballages. Privilégiez les produits nature, peu salés et sans sucres ajoutés lorsque ces options correspondent à vos besoins.
+Les huiles de colza, de noix et d'olive peuvent compléter les apports alimentaires, sous réserve de respecter leurs conditions de conservation.
+Composer des repas équilibrés avec des aliments de conservation
+Pour vérifier la cohérence de votre stock, préparez à l'avance quelques exemples de repas réalisables avec les produits disponibles.
+Des flocons d'avoine accompagnés de lait UHT, d'une compote et de quelques noix.
+Du riz complet avec des lentilles et des légumes en conserve.
+Des sardines accompagnées de pain complet de conservation et de légumes.
+Une salade de pois chiches, de haricots verts et d'huile végétale.
+De la semoule avec des légumes cuits et une source de protéines adaptée.
+Ces exemples constituent des idées de menus et non des prescriptions nutritionnelles individuelles. Adaptez les portions aux besoins des occupants.
+Les aliments déjà cuits présentent un intérêt particulier pendant une coupure d'électricité. Ils limitent les besoins en eau et en énergie.
+Les produits secs nécessitant une cuisson prolongée restent utiles lorsque vous disposez d'une réserve suffisante d'eau potable et d'un appareil utilisable en sécurité.
+Ne réduisez pas les durées de cuisson indispensables à la sécurité alimentaire. Les légumineuses sèches doivent notamment être préparées conformément aux indications figurant sur leur emballage.
+En l'absence de 
+
+===== PAGE slug=allaitement-lait-infantile-situation-urgence =====
+Tous prêts › Comment nourrir un nourrisson pendant une coupure d'eau, une panne électrique ou une évacuation ?
+📘
+Comment nourrir un nourrisson pendant une coupure d'eau, une panne électrique ou une évacuation ?
+En situation de crise, poursuivez l'allaitement lorsqu'il est possible ou utilisez une préparation infantile adaptée à l'âge du bébé. Respectez les proportions de dilution et utilisez une eau potable sûre. En présence de signes graves de déshydratation ou de détresse respiratoire, appelez le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+Mis à jour le 7 décembre 2026Sources : Assurance Maladie ; Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail – Biberon : préparation et conservation ; Santé publique France – 1000 premiers jours ; Ministère de l'Intérieur – Références techniques nationales PSC de juillet 2026
+Poursuivre l'allaitement pendant une situation d'urgence
+L'allaitement maternel constitue une solution particulièrement adaptée lorsque l'approvisionnement en eau potable, en électricité ou en matériel de préparation des biberons devient difficile.
+Une situation stressante ne rend pas automatiquement le lait maternel impropre à la consommation. Un soutien adapté peut faciliter la poursuite de l'allaitement malgré les perturbations du quotidien.
+Proposez le sein régulièrement, selon les besoins du bébé.
+Favorisez les contacts et les moments calmes.
+Maintenez une alimentation suffisante pour la mère.
+Veillez à ce qu'elle puisse boire selon ses besoins.
+Organisez une assistance pour les autres tâches quotidiennes.
+Sollicitez une sage-femme ou un professionnel compétent en allaitement en cas de difficulté.
+Si un tire-lait électrique ne peut plus fonctionner, le recours à un modèle manuel ou à l'expression manuelle peut constituer une solution après apprentissage de la technique.
+Une coupure électrique peut compromettre la conservation du lait recueilli. Respectez les conditions de conservation recommandées et demandez conseil en cas de doute sur une rupture de la chaîne du froid.
+Une maladie maternelle ou un traitement médical ne justifie pas systématiquement l'arrêt de l'allaitement. Demandez une évaluation professionnelle de la situation avant de modifier l'alimentation du nourrisson.
+Préparer un biberon avec une eau potable sûre
+Lorsque le nourrisson reçoit une préparation infantile en poudre, l'hygiène et la qualité de l'eau revêtent une importance particulière. La poudre de lait infantile n'est pas nécessairement stérile.
+Nettoyez la surface utilisée pour la préparation.
+Lavez-vous les mains avec de l'eau et du savon.
+Utilisez un biberon propre et une tétine adaptée.
+Choisissez une eau potable dont la qualité est assurée.
+Mesurez le volume d'eau demandé par la notice.
+Ajoutez la quantité exacte de poudre avec la mesurette prévue.
+Mélangez selon les instructions du fabricant.
+Lorsque le réseau public est déclaré potable, l'eau froide du robinet peut généralement convenir après avoir laissé couler l'eau quelques secondes. N'utilisez pas l'eau chaude du robinet, ni une eau adoucie ou filtrée par un dispositif domestique pour préparer les biberons, sous réserve des précautions recommandées par l'Anses.
+En cas de restriction sanitaire, privilégiez une eau plate conditionnée, faiblement minéralisée et portant la mention indiquant qu'elle convient à l'alimentation des nourrissons.
+Évitez les eaux gazeuses, les eaux de pluie, les eaux de puits non contrôlées et les eaux ayant subi un traitement domestique inadapté.
+Ne diluez jamais davantage le lait pour économiser la poudre. Une dilution excessive ou insuffisante peut provoquer des déséquilibres graves chez le nourrisson.
+Pour un bébé prématuré, fragile ou bénéficiant d'une alimentation thérapeutique, respectez les instructions spécifiques de l'équipe médicale.
+Conserver le lait infantile sans réfrigérateur
+Une coupure électrique peut empêcher la conservation sûre des préparations lactées. Il est donc préférable de préparer chaque biberon immédiatement avant sa consommation.
+Selon les recommandations de l'Anses :
+Un biberon préparé et maintenu à température ambiante doit être consommé dans l'heure.
+Un biberon réchauffé doit être utilisé dans les trente minutes.
+Les restes d'un biberon entamé doivent être jetés.
+Lors des déplacements, transportez séparément l'eau et la poudre.
+Un biberon peut être donné à température ambiante sans réchauffage préalable, lorsqu'il vient d'être préparé.
+Les préparations infantiles liquides prêtes à l'emploi peuvent faciliter l'alimentation pendant une interruption de l'approvisionnement en eau. Choisissez un produit correspondant à l'âge et aux éventuels besoins médicaux du bébé. En cas de pénurie d'eau potable, privilégiez les préparations infantiles liquides stériles prêtes à l'emploi lorsqu'elles sont adaptées à l'enfant. N'y ajoutez pas d'eau.
+Après ouverture, respectez strictement les conditions de conservation figurant sur l'emballage. En l'absence de réfrigérateur fonctionnel, ne conservez pas un reste nécessitant une réfrigération.
+Ne réchauffez pas un biberon au four à micro-ondes, en raison du risque de brûlure lié à une répartition inégale de la chaleur.
+Nettoyez le matériel après chaque utilisation avec de l'eau sûre et du liquide vaisselle, puis rincez-le et laissez-le sécher à l'air libre.
+Que faire en cas de pénurie de lait infantile ?
+Lorsque votre préparation infantile habituelle devient indisponible, sollicitez rapidement un pharmacien, un pédiatre ou une sage-femme pour identifier une alternative compatible avec les besoins de l'enfant.
+Ne fabriquez pas de lait infantile maison.
+Ne remplacez pas une préparation infantile par une boisson végétale ordinaire.
+N'utilisez pas du lait de vache ou de chèvre ordinaire comme substitut improvisé chez un jeune nourrisson.
+Ne réduisez pas arbitrairement les quantités alimentaires.
+Ne modifiez pas les proportions de préparation.
+Ne changez pas s
+
+===== PAGE slug=amiante-debris-toiture-sinistre-que-faire =====
+Tous prêts › Que faire si une toiture ou des matériaux contenant de l'amiante sont endommagés après un sinistre ?
+📘
+Que faire si une toiture ou des matériaux contenant de l'amiante sont endommagés après un sinistre ?
+Après une tempête, un incendie ou un effondrement, des matériaux anciens contenant de l'amiante peuvent libérer des fibres dangereuses. Éloignez les occupants, empêchez l'accès aux débris et ne tentez pas de nettoyer vous-même les surfaces contaminées. Contactez votre assurance et un professionnel compétent en amiante. En présence d'un danger immédiat pour les personnes, appelez les sapeurs-pompiers.
+Mis à jour le 8 décembre 2026Sources : Service Public, Habitat contenant de l'amiante, https://www.service-public.gouv.fr/particuliers/vosdroits/F288 ; INRS, Repérage amiante avant travaux : les règles essentielles à connaître, https://sante.gouv.fr/sante-et-environnement/batiments/article/le-reperage-de-l-amiante-dans-les-batiments ; carsat Auvergne, Amiante, consulté le 8 décembre 2026, https://www.carsat-auvergne.fr/home/entreprises/prevenir-risques-professionnels/par-type-risque/amiante.html ; Ministère de la Transition écologique, Amiante dans le bâtiment, consulté le 8 décembre 2026, https://www.ecologie.gouv.fr/politiques-publiques/amiante-batiment ; ADEME, Que faire de mon amiante ?, consulté le 8 décembre 2026, https://quefairedemesdechets.ademe.fr/dechet/amiante/ ;
+Quels bâtiments peuvent contenir de l'amiante ?
+L'utilisation de l'amiante est interdite en France depuis le 1er janvier 1997. Les obligations de repérage concernent notamment les immeubles bâtis dont le permis de construire a été délivré avant le 1er juillet 1997.
+Dans les bâtiments anciens, l'amiante peut notamment être présent dans :
+Les plaques ondulées et ardoises en fibrociment.
+Les conduits et certaines canalisations.
+Les calorifugeages et flocages.
+Les faux plafonds, revêtements de sol et anciennes colles.
+Certains joints et matériaux isolants.
+L'aspect extérieur d'un matériau ne permet pas de confirmer ou d'exclure la présence d'amiante. Un repérage professionnel est nécessaire en cas de doute. Un diagnostic amiante réalisé antérieurement, notamment lors d'une vente, ne remplace pas nécessairement le repérage avant travaux exigé par la réglementation. Un diagnostic amiante réalisé antérieurement, notamment lors d’une vente, ne remplace pas nécessairement le repérage avant travaux exigé par la réglementation. Un diagnostic amiante réalisé antérieurement, notamment lors d'une vente, ne remplace pas nécessairement le repérage avant travaux exigé par la réglementation. Un diagnostic amiante réalisé antérieurement, notamment lors d'une vente, ne remplace pas nécessairement le repérage avant travaux exigé par la réglementation. Un diagnostic amiante réalisé antérieurement, notamment lors d’une vente, ne remplace pas nécessairement le repérage avant travaux exigé par la réglementation. Un diagnostic amiante réalisé antérieurement, notamment lors d'une vente, ne remplace pas nécessairement le repérage avant travaux exigé par la réglementation. Un diagnostic amiante réalisé antérieurement, notamment lors d'une vente, ne remplace pas nécessairement le repérage avant travaux exigé par la réglementation. Un diagnostic amiante réalisé antérieurement, notamment lors d’une vente, ne remplace pas nécessairement le repérage avant travaux exigé par la réglementation. Un diagnostic amiante réalisé antérieurement, notamment lors d'une vente, ne remplace pas nécessairement le repérage avant travaux exigé par la réglementation.
+Pourquoi une tempête ou un incendie augmente-t-il le risque ?
+La rupture, l'érosion et la manipulation de matériaux amiantés peuvent provoquer une dispersion de fibres microscopiques dans l'air. Un sinistre peut également projeter des fragments sur les propriétés voisines.
+L'inhalation de fibres d'amiante peut entraîner des maladies graves, notamment certains cancers, dont l'apparition peut être très tardive.
+L'absence d'odeur, de poussière visible ou de symptômes immédiats ne démontre pas l'absence d'exposition.
+La sécurité structurelle du bâtiment doit également être évaluée : une toiture endommagée peut présenter un risque de chute ou d'effondrement.
+Quels gestes adopter immédiatement devant des débris suspects ?
+Éloignez les enfants, les adultes et les animaux de la zone concernée.
+Limitez l'accès sans manipuler les fragments.
+Si des poussières extérieures menacent le logement, fermez les ouvertures exposées lorsque cela peut être fait sans danger.
+Prévenez le propriétaire, le syndic ou la mairie selon l'emplacement des dommages.
+Contactez votre assurance et demandez une évaluation spécialisée.
+En présence d'un incendie actif, d'une menace d'effondrement ou de matériaux susceptibles de tomber sur des personnes, appelez le 18 ou le 112 depuis un emplacement sûr.
+Pourquoi ne faut-il pas nettoyer soi-même les matériaux suspects ?
+Les opérations de nettoyage improvisées peuvent mettre les fibres en suspension ou les disperser dans des espaces jusque-là épargnés.
+N'utilisez pas d'aspirateur domestique.
+Ne balayez pas les débris suspects.
+N'utilisez ni souffleur ni nettoyeur haute pression.
+Ne cassez, ne découpez et ne percez pas les fragments.
+Ne montez pas sur une toiture en fibrociment pour la bâcher. Ces plaques peuvent céder sous votre poids, même lorsqu'elles paraissent intactes. Confiez la sécurisation de la toiture à des professionnels équipés contre les chutes et le risque amiante. Ces plaques peuvent céder sous votre poids, même lorsqu’elles paraissent intactes. Confiez la sécurisation de la toiture à des professionnels équipés contre les chutes et le risque amiante. Ces plaques peuvent céder sous votre poids, même lorsqu'elles paraissent intactes. Confiez la sécurisation de la toiture à des professionnels équipés contre les chutes et le risque amiante. Ces plaques peuvent céder sous votre poids, même lorsqu'elles paraissent intactes. Confiez la sécurisation de la toiture à des professionn
+
+===== PAGE slug=appareil-apnee-sommeil-ppc-coupure-courant =====
+Tous prêts › Que faire avec un appareil PPC en cas de coupure de courant ?
+📘
+Que faire avec un appareil PPC en cas de coupure de courant ?
+Un appareil de pression positive continue, appelé PPC ou CPAP, nécessite une alimentation électrique pour traiter les apnées obstructives du sommeil. En cas de coupure, retirez le masque si l’appareil s’arrête et contactez votre prestataire pour organiser la continuité du traitement. Une batterie compatible peut constituer une solution de secours, dont l’autonomie doit être vérifiée préalablement.
+Mis à jour le 8 décembre 2026Sources : Assurance maladie ; Haute Autorité de santé ; Enedis ; Géorisques
+Que faire lorsque la PPC s’arrête ?
+Retirez le masque si l’appareil cesse de fonctionner. Vérifiez l’origine de la panne sans démonter le matériel. Contactez votre prestataire de santé à domicile et suivez le protocole établi avec votre médecin. Ne modifiez pas les réglages de pression prescrits.
+Quelle batterie utiliser pour alimenter une PPC ?
+Choisissez uniquement une alimentation compatible avec votre modèle et validée par votre prestataire. Vérifiez la tension, les connecteurs et la puissance nécessaire. L’humidificateur chauffant peut augmenter sensiblement la consommation électrique.
+Comment calculer l’autonomie nécessaire ?
+Multipliez la puissance moyenne mesurée en watts par la durée d’utilisation en heures. Exemple théorique : 40 W pendant 8 heures représentent 320 Wh. Pour 3 nuits, cela représente 960 Wh avant les pertes électriques.
+Ce calcul de préparation sur 72 heures, durée recommandée par Géorisques, ne garantit pas l’autonomie réelle de l’appareil.
+Comment limiter les risques si le traitement est interrompu ?
+Selon l’Assurance maladie, dormir sur le côté peut réduire les apnées chez certains patients. Évitez l’alcool et ne prenez pas de sédatif supplémentaire en automédication. Ne conduisez pas en cas de somnolence. Ces mesures ne remplacent pas la PPC prescrite.
+Quand faut-il demander une assistance médicale ?
+Si la panne interrompt votre traitement nocturne, contactez votre prestataire dès que possible pour organiser sa reprise. Demandez rapidement conseil à votre médecin si vous souffrez d’une apnée sévère, d’une maladie cardiovasculaire ou respiratoire associée, ou si des symptômes importants apparaissent. En présence d’une difficulté respiratoire importante, d’une douleur thoracique ou d’un malaise grave, appelez le 15 ou le 112. Une PPC pour apnée obstructive ne doit pas être confondue avec un dispositif de ventilation vitale.
+Questions fréquentes
+Peut-on dormir une nuit sans appareil PPC ?
+Les apnées peuvent réapparaître dès l’interruption du traitement. Une seule nuit sans PPC peut également entraîner le retour de la somnolence pendant la journée. Ne conduisez pas et n’utilisez pas de machine dangereuse si vous présentez une somnolence. Le risque dépend notamment de leur gravité et des maladies associées. Demandez à votre médecin une conduite personnalisée plutôt que de considérer une interruption comme systématiquement sans danger.
+Une station électrique portable peut-elle alimenter une PPC ?
+Oui, sous réserve de compatibilité électrique confirmée par le prestataire et d’une autonomie suffisante. Testez votre installation avant une crise, sans modifier les réglages thérapeutiques, et tenez compte des pertes et des accessoires chauffants.
+Faut-il déclarer son appareil PPC à Enedis ?
+Une PPC nocturne ne donne généralement pas accès au dispositif réservé aux patients à haut risque vital. Votre médecin peut vérifier votre éligibilité et vous aider à organiser une alimentation de secours adaptée.
+Ce guide peut aider un proche ?
+Partager ce guideImprimer cette fiche
+À lire aussi
+Comment se déclarer patient à haut risque vital auprès d’Enedis ?
+Batterie externe et station électrique : comprendre mAh et Wh
+Que faire si une coupure électrique interrompt l'oxygène médical ou l'assistance respiratoire ?
+Coupure d'électricité : que faire ?
+Checklist du kit d'urgence 72h (appli gratuite)
+Cochez votre liste, adaptez-la à votre foyer, même hors ligne.
+Préparer mon kit dans l'appli gratuite
+
+===== PAGE slug=archives-urgence-cartes-documents-hors-ligne =====
+Tous prêts › Comment préparer des documents et des cartes accessibles hors ligne en situation de crise ?
+📘
+Comment préparer des documents et des cartes accessibles hors ligne en situation de crise ?
+Constituez un dossier d'urgence réunissant vos documents administratifs, informations médicales, contacts essentiels et cartes locales. Conservez des copies papier protégées et des sauvegardes numériques chiffrées accessibles sans Internet. Cette organisation facilite les démarches, les déplacements et la continuité des soins lorsque les réseaux, les équipements informatiques ou votre logement deviennent temporairement indisponibles.
+Mis à jour le 7 décembre 2026Sources : Ministère de l'Intérieur – Sécurité civile, kit d'urgence 72 heures ; Gouvernement – Géorisques ; Cybermalveillance.gouv.fr – Sauvegardes ; Commission nationale de l'informatique et des libertés ; Agence nationale de la sécurité des systèmes d'information ; Institut national de l'information géographique et forestière
+Quels documents essentiels conserver dans un dossier d'urgence ?
+Une catastrophe peut rendre temporairement inaccessible un logement, un ordinateur ou un service administratif. La préparation de copies des documents essentiels facilite alors la continuité des démarches et l'identification des besoins du foyer.
+La Sécurité civile recommande notamment d'intégrer des photocopies des papiers importants, protégées de l'eau, au kit d'urgence de 72 heures.
+Constituez un dossier comprenant, selon votre situation :
+Les copies des cartes nationales d'identité et passeports.
+Le livret de famille et les justificatifs administratifs essentiels.
+Les ordonnances et la liste actualisée des traitements médicaux.
+Les informations relatives aux allergies et aux besoins médicaux particuliers.
+Les références des contrats d'assurance.
+Les justificatifs relatifs au logement.
+Les coordonnées des proches et des professionnels indispensables.
+Les documents d'identification des animaux domestiques.
+Les documents médicaux doivent notamment permettre aux professionnels de connaître les traitements indispensables, leurs dosages et les éventuelles précautions particulières.
+Une copie de document ne remplace pas nécessairement un original valide. Elle facilite néanmoins l'identification des informations utiles et certaines démarches de renouvellement.
+Limitez les informations conservées à celles réellement nécessaires. Ne placez pas vos codes bancaires confidentiels dans un dossier facilement accessible.
+Préparer des archives papier résistantes aux situations de crise
+Les documents papier restent consultables sans électricité, sans connexion Internet et sans équipement informatique. Ils constituent une solution complémentaire aux sauvegardes numériques.
+Imprimez des copies lisibles des documents prioritaires.
+Regroupez-les dans une pochette étanche adaptée.
+Classez les documents par catégorie.
+Préparez une liste des numéros d'urgence et des contacts personnels.
+Ajoutez les informations nécessaires à votre plan familial de mise en sécurité.
+Placez le dossier dans un emplacement protégé et rapidement accessible.
+Conservez éventuellement un second exemplaire dans un lieu distinct et sécurisé.
+Une pochette étanche protège principalement contre certaines expositions à l'eau. Elle ne constitue pas nécessairement une protection contre un incendie, une immersion prolongée ou un écrasement.
+Les documents comportant des données personnelles doivent rester protégés contre le vol et les consultations non autorisées.
+Informez les membres du foyer concernés de l'emplacement du dossier et des modalités permettant d'y accéder en cas de besoin.
+Lors d'une évacuation immédiate, ne retardez jamais votre départ pour rechercher vos archives. Les documents administratifs peuvent généralement être remplacés. La protection des personnes demeure prioritaire.
+Organiser des sauvegardes numériques réellement accessibles hors ligne
+Une sauvegarde numérique permet de conserver de nombreux documents dans un espace réduit. Toutefois, un fichier uniquement disponible sur un service en ligne peut devenir inaccessible pendant une panne de télécommunications.
+Cybermalveillance.gouv.fr recommande notamment de réaliser des sauvegardes régulières, de conserver des supports déconnectés et de vérifier leur bon fonctionnement.
+Numérisez les documents essentiels dans des formats courants.
+Conservez une copie locale accessible sans connexion.
+Utilisez un support de sauvegarde indépendant de votre appareil principal.
+Déconnectez ce support après son utilisation.
+Protégez les documents sensibles par un chiffrement approprié.
+Conservez les informations nécessaires au déchiffrement séparément et en sécurité. Vérifiez que vous pouvez accéder aux documents sans connexion, sans recevoir de code par SMS et sans dépendre d'un service d'authentification distant. Vérifiez que vous pouvez accéder aux documents sans connexion, sans recevoir de code par SMS et sans dépendre d’un service d’authentification distant. Vérifiez que vous pouvez accéder aux documents sans connexion, sans recevoir de code par SMS et sans dépendre d'un service d'authentification distant. Vérifiez que vous pouvez accéder aux documents sans connexion, sans recevoir de code par SMS et sans dépendre d'un service d'authentification distant. Vérifiez que vous pouvez accéder aux documents sans connexion, sans recevoir de code par SMS et sans dépendre d’un service d’authentification distant. Vérifiez que vous pouvez accéder aux documents sans connexion, sans recevoir de code par SMS et sans dépendre d'un service d'authentification distant.
+Vérifiez régulièrement que les fichiers peuvent être ouverts et restaurés.
+Un disque externe ou une clé USB peut constituer un support complémentaire. Aucun support informatique ne garantit toutefois une conservation illimitée des données.
+Une sauvegarde conservée uniquement dans le logement peut être détruite lors du même sinistre que les documents originaux. Une copie supplémentaire dans un empl
+
+===== PAGE slug=assurance-incendie-habitation-indemnisation =====
+Tous prêts › Comment être indemnisé après un incendie de maison ?
+📘
+Comment être indemnisé après un incendie de maison ?
+Après un incendie d’habitation, ne retournez pas dans le bâtiment sans autorisation. Contactez rapidement votre assureur, rassemblez les justificatifs disponibles et établissez un inventaire des biens endommagés. Le délai habituel de déclaration est de cinq jours ouvrés. Selon votre contrat, une prise en charge des dommages matériels et des frais temporaires de relogement peut être prévue.
+Mis à jour le 8 décembre 2026Sources : Service Public ; France Assureurs ; Ministère de l’Intérieur ; Code des assurances
+Que faire immédiatement après un incendie ?
+Respectez les consignes des sapeurs-pompiers. Ne pénétrez pas dans un bâtiment fragilisé ou contenant des fumées résiduelles. En présence de difficultés respiratoires après exposition aux fumées, demandez rapidement un avis médical. En cas de détresse, appelez le 15 ou le 112.
+Quand déclarer l’incendie à son assurance ?
+Selon Service Public, déclarez l’incendie à votre assureur dès que vous en avez connaissance, dans le délai contractuel qui ne peut être inférieur à 5 jours ouvrés. Le contrat peut prévoir un délai supérieur.
+Indiquez les circonstances connues, les dommages constatés et vos coordonnées temporaires si votre logement est inhabitable.
+Quels documents préparer pour l’indemnisation ?
+Photographies des dommages prises sans danger.
+Inventaire des biens détruits ou détériorés.
+Factures, garanties et preuves d’achat disponibles.
+Documents relatifs au logement.
+Justificatifs des dépenses d’urgence.
+Ne jetez pas les biens endommagés avant d’avoir reçu les instructions de l’assureur, sauf nécessité sanitaire ou de sécurité.
+Comment se déroule l’expertise après un incendie ?
+L’assureur peut désigner un expert afin d’évaluer l’origine du sinistre et le montant des dommages. Présentez les justificatifs disponibles et vérifiez les conclusions. En cas de désaccord, une contre-expertise peut être envisagée selon les conditions applicables.
+L’assurance peut-elle financer un hébergement temporaire ?
+Selon France Assureurs, certains contrats couvrent les frais temporaires de relogement. Vérifiez les plafonds, la durée de prise en charge et les modalités d’accord préalable.
+Si vous êtes sans solution d’hébergement, contactez votre mairie, les services sociaux ou le 115.
+Questions fréquentes
+L’assurance rembourse-t-elle les meubles détruits à leur prix neuf ?
+Cela dépend des garanties souscrites. Certains contrats prévoient une indemnisation tenant compte de la vétusté, tandis que d’autres proposent une garantie de remplacement à neuf sous certaines conditions. Vérifiez les modalités contractuelles.
+Comment prouver la valeur de biens dont les factures ont brûlé ?
+Rassemblez les photographies anciennes, relevés bancaires, courriels de commande, garanties et duplicatas de factures disponibles. Ces éléments peuvent contribuer à établir l’existence et la valeur des biens, sous réserve de leur appréciation par l’assureur.
+Peut-on nettoyer le logement avant le passage de l’expert ?
+Limitez-vous aux mesures urgentes autorisées et nécessaires à la sécurité. Les résidus d’incendie peuvent présenter des risques sanitaires. Demandez l’accord de votre assureur avant les travaux importants et faites intervenir des professionnels qualifiés si nécessaire.
+Ce guide peut aider un proche ?
+Partager ce guideImprimer cette fiche
+À lire aussi
+Que faire en cas d'incendie dans votre logement ou votre immeuble ?
+Que faire après avoir respiré des fumées lors d'un incendie ?
+Comment obtenir un hébergement d'urgence lorsque son logement devient inhabitable ?
+Quelles aides financières et sociales peut-on demander après une catastrophe ou un sinistre ?
+Checklist du kit d'urgence 72h (appli gratuite)
+Cochez votre liste, adaptez-la à votre foyer, même hors ligne.
+Préparer mon kit dans l'appli gratuite

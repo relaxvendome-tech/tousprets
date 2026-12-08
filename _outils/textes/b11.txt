@@ -1,0 +1,385 @@
+===== PAGE slug=disjoncteur-saute-panne-electrique =====
+Tous prêts › Que faire quand le disjoncteur saute sans arrêt ?
+📘
+Que faire quand le disjoncteur saute sans arrêt ?
+Un disjoncteur qui se déclenche protège généralement l’installation contre une anomalie électrique, notamment une surcharge ou un court-circuit. D’autres dispositifs protègent contre les défauts d’isolement. Débranchez les appareils suspects si cela est possible sans danger. Si les déclenchements persistent, laissez le circuit concerné hors tension et contactez un électricien. Ne neutralisez jamais un dispositif de protection électrique.
+Mis à jour le 8 décembre 2026Sources : Enedis ; INRS ; Consuel ; Ministère de l’Intérieur
+Pourquoi un disjoncteur se déclenche-t-il ?
+Surcharge liée à plusieurs appareils énergivores.
+Court-circuit dans un appareil ou une canalisation électrique.
+Défaut d’isolement détecté par une protection différentielle.
+Installation ou matériel électrique endommagé.
+Un déclenchement répété ne doit pas être considéré comme normal.
+Comment vérifier l’origine du problème sans danger ?
+En l’absence d’humidité, de fumée, d’échauffement ou de matériel endommagé, arrêtez et débranchez les appareils récemment utilisés. Vous pouvez effectuer une tentative de réarmement depuis les commandes accessibles du tableau.
+Si la protection se déclenche de nouveau, interrompez les essais et faites intervenir un électricien.
+Que signifie le message PUISS DEPASSEE sur Linky ?
+Selon Enedis, ce message indique un dépassement de la puissance autorisée par le contrat. Arrêtez certains appareils avant de réarmer le compteur conformément à sa notice.
+À titre d’exemple, un contrat de 6 kVA correspond approximativement à 6 000 W pour des appareils présentant un facteur de puissance proche de 1. Cette équivalence n’est pas valable pour tous les équipements.
+Quels signes imposent de ne plus toucher au tableau ?
+Odeur de brûlé ou fumée.
+Étincelles ou grésillements anormaux.
+Traces de carbonisation.
+Présence d’eau près des équipements.
+Conducteurs électriques accessibles.
+Éloignez-vous. En cas d’incendie ou de danger immédiat, appelez le 18 ou le 112. Ne touchez jamais un tableau humide ou détérioré.
+Qui contacter pour une panne électrique ?
+Pour une anomalie de l’installation intérieure, contactez un électricien. Pour un danger lié au réseau public ou aux équipements du distributeur, contactez votre gestionnaire.
+Enedis dispose d’un service de dépannage accessible 24 heures sur 24 au 09 72 67 50 suivi des 2 chiffres du département.
+Questions fréquentes
+Est-il dangereux de réarmer plusieurs fois un disjoncteur ?
+Oui, lorsqu’un défaut persiste. Les déclenchements signalent une anomalie potentielle. Réarmer continuellement une protection peut aggraver la situation. Laissez le circuit hors tension et faites rechercher la cause par un professionnel qualifié.
+Un appareil électroménager peut-il faire sauter le disjoncteur ?
+Oui. Un appareil défectueux peut provoquer un court-circuit ou un défaut d’isolement. Si les déclenchements correspondent systématiquement à son utilisation, débranchez-le lorsque cela est possible sans danger et ne le réutilisez pas avant vérification.
+Faut-il augmenter la puissance de son abonnement électrique ?
+Une augmentation peut être pertinente lorsque les coupures résultent uniquement de dépassements de puissance contractuelle. Elle ne résout pas un court-circuit, un défaut d’isolement ou une installation défectueuse. Demandez conseil avant toute modification.
+Ce guide peut aider un proche ?
+Partager ce guideImprimer cette fiche
+À lire aussi
+Coupure d'électricité : que faire ?
+Que faire face à une électrisation ou à un accident électrique ?
+Couper le gaz, l'eau et l'électricité : où, quand et comment
+Que faire lorsqu'une personne se trouve dans une eau potentiellement électrifiée ?
+Checklist du kit d'urgence 72h (appli gratuite)
+Cochez votre liste, adaptez-la à votre foyer, même hors ligne.
+Préparer mon kit dans l'appli gratuite
+
+===== PAGE slug=evacuation-personne-mobilite-reduite =====
+Tous prêts › Comment évacuer une personne à mobilité réduite pendant une situation d'urgence ?
+📘
+Comment évacuer une personne à mobilité réduite pendant une situation d'urgence ?
+Préparez une évacuation adaptée aux capacités et aux besoins médicaux de la personne. En cas de danger, privilégiez les itinéraires accessibles et sécurisés, sans improviser de portage dangereux. Si l'évacuation est impossible ou qu'une vie est menacée, appelez le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+Mis à jour le 7 décembre 2026Sources : Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises ; Ministère chargé de l'Autonomie et du Handicap ; Service Public
+Préparer un plan d'évacuation adapté au handicap
+Une personne à mobilité réduite peut rencontrer des difficultés particulières lors d'un incendie, d'une inondation, d'une coupure électrique ou d'une évacuation ordonnée par les autorités.
+La préparation doit tenir compte de ses capacités réelles, de son autonomie habituelle, de son matériel et de ses éventuels besoins médicaux.
+Le plan individuel de mise en sûreté recommandé par la Sécurité civile permet notamment d'anticiper les situations nécessitant une évacuation ou une mise à l'abri.
+Identifiez les sorties accessibles depuis les pièces habituellement occupées.
+Repérez les obstacles éventuels, notamment les marches et les portes étroites.
+Prévoyez plusieurs itinéraires lorsque cela est possible.
+Identifiez les personnes susceptibles d'apporter une assistance.
+Repérez un lieu de repli accessible.
+Préparez les solutions nécessaires à la continuité des soins.
+Associez directement la personne concernée à cette préparation. Elle connaît souvent les méthodes de déplacement, de transfert et d'accompagnement les mieux adaptées à sa situation.
+Un plan d'évacuation ne doit pas reposer uniquement sur le fonctionnement d'un ascenseur ou sur la disponibilité d'un aidant unique. Prévoyez des solutions alternatives avec les professionnels compétents.
+Accompagner une personne sans provoquer de blessure
+Avant d'apporter une assistance physique, expliquez la situation et demandez à la personne comment vous pouvez l'aider. Respectez autant que possible ses choix et ses capacités.
+Vérifiez que l'itinéraire est praticable et exempt de danger immédiat.
+Laissez la personne utiliser ses aides habituelles lorsqu'elles restent adaptées.
+Ne saisissez pas brusquement ses bras ou ses vêtements.
+Ne soulevez pas un fauteuil roulant par ses éléments amovibles.
+N'effectuez pas de transfert complexe que vous ne maîtrisez pas.
+Évitez les mouvements susceptibles de débrancher un équipement médical indispensable.
+Une personne en fauteuil roulant ne doit pas être transportée dans un escalier au moyen d'une technique improvisée. Le poids du fauteuil, les caractéristiques du bâtiment et les capacités physiques des accompagnants peuvent rendre cette opération dangereuse.
+Les chaises d'évacuation et autres dispositifs spécialisés nécessitent une prise en main préalable et une utilisation conforme aux instructions du fabricant.
+Si une personne présente également une blessure, appliquez les précautions correspondant à son état. Un déplacement d'urgence ne doit être réalisé que lorsque le maintien sur place présente un danger immédiat et que le déplacement peut être effectué sans exposer les intervenants à un risque disproportionné.
+Évacuer ou se mettre à l'abri pendant un incendie
+Lors d'un incendie, la conduite à tenir dépend de la localisation du feu, de la présence de fumées et des possibilités d'évacuation.
+Utilisez une sortie accessible lorsque l'itinéraire est sûr.
+N'utilisez pas un ascenseur ordinaire pendant un incendie. Seuls certains équipements spécifiquement conçus pour l'évacuation peuvent être utilisés conformément aux consignes de sécurité du bâtiment et sous la conduite des personnes habilitées. Seuls certains équipements spécifiquement conçus pour l'évacuation peuvent être utilisés conformément aux consignes de sécurité du bâtiment et sous la conduite des personnes habilitées. Seuls certains équipements spécifiquement conçus pour l'évacuation peuvent être utilisés conformément aux consignes de sécurité du bâtiment et sous la conduite des personnes habilitées.
+Ne traversez pas une circulation ou une cage d'escalier envahie par les fumées.
+Dans un établissement équipé, suivez les consignes relatives aux espaces d'attente sécurisés ou aux solutions équivalentes.
+Signalez immédiatement aux secours la présence d'une personne ne pouvant pas évacuer seule.
+Un espace d'attente sécurisé est un emplacement aménagé pour permettre à certaines personnes d'attendre une assistance dans des conditions de protection prévues par le bâtiment. Une pièce quelconque ne constitue pas automatiquement un tel espace.
+Dans un immeuble d'habitation, si le feu se situe ailleurs et que les parties communes sont enfumées, maintenez la porte du logement fermée et appelez les sapeurs-pompiers. Signalez votre présence depuis une fenêtre accessible, sans vous exposer aux fumées.
+Communiquez votre étage, le numéro du logement et les besoins particuliers de la personne. Respectez les instructions données par les intervenants.
+Préparer le matériel indispensable à une évacuation
+Le matériel à emporter doit être adapté à la situation médicale et aux besoins quotidiens de la personne. Préparez-le avant la crise afin d'éviter les recherches précipitées.
+Les médicaments prescrits et les ordonnances correspondantes.
+Les aides techniques et leurs accessoires indispensables.
+Les chargeurs et batteries compatibles avec les équipements médicaux.
+Les protections d'hygiène et les produits nécessaires aux soins habituels.
+Une fiche indiquant les allergies et les besoins médicaux particuliers.
+Les coordonnées des aidants et des professionnels de santé.
+Les documents administratifs utiles.
+Un moyen de communication adapté aux capacités de la personne.
+Pour un fauteuil roulan
+
+===== PAGE slug=doigt-coince-porte-ongle-ecrase =====
+Tous prêts › Que faire après s’être coincé un doigt dans une porte ?
+📘
+Que faire après s’être coincé un doigt dans une porte ?
+Après un écrasement du doigt, retirez délicatement les bagues si possible, protégez la blessure et appliquez du froid enveloppé dans un tissu. Une plaie profonde, un ongle arraché, une déformation ou une douleur persistante nécessitent une consultation rapide. Chez l’enfant, une blessure apparemment limitée peut dissimuler une fracture ou une atteinte de la zone de croissance osseuse.
+Mis à jour le 8 décembre 2026Sources : Assurance maladie ; Société française de chirurgie orthopédique et traumatologique
+Comment évaluer la blessure ?
+Observez la coloration du doigt.
+Vérifiez l’existence d’une plaie ou d’une déformation.
+Recherchez une perte de sensibilité.
+Évitez de forcer les mouvements.
+Selon l’Assurance maladie, les écrasements de doigts dans les portes représentent 3,5 % des accidents domestiques chez l’enfant.
+Quels premiers soins pratiquer ?
+Retirez les bijoux si cela reste facile. Nettoyez une petite plaie à l’eau potable et au savon, puis protégez-la avec un pansement propre. Appliquez du froid enveloppé dans un tissu, sans contact direct avec la peau. Surélevez la main si cela soulage la douleur.
+Que faire lorsqu’un ongle devient noir ?
+Un ongle noir après un choc peut correspondre à un hématome sous-unguéal. Si la douleur est importante, un professionnel peut évacuer le sang accumulé après évaluation. Consultez notamment si l’hématome sous l’ongle nécessite une évacuation chez un enfant de moins de 12 ans, si la douleur reste intense, si la personne est diabétique, immunodéprimée, atteinte d’une artériopathie des membres inférieurs ou insuffisamment protégée contre le tétanos.
+Quand faut-il consulter rapidement ?
+Doigt déformé ou difficile à mobiliser.
+Ongle arraché ou plaie profonde.
+Perte de sensibilité, doigt pâle ou froid.
+Douleur intense ou persistante.
+En cas d’amputation ou de saignement incontrôlable, contactez immédiatement le 15 ou le 112.
+Comment éviter les accidents de doigts coincés ?
+Installez des dispositifs anti-pincement adaptés et surveillez les jeunes enfants près des portes. Vérifiez la vaccination antitétanique en présence d’une plaie. Consultez si une rougeur croissante, du pus ou de la fièvre apparaît après la blessure.
+Questions fréquentes
+Faut-il percer soi-même un ongle noir ?
+Il est préférable de faire évaluer un hématome douloureux par un professionnel, notamment chez l’enfant. Une manipulation inadaptée peut provoquer une infection ou aggraver une blessure sous-jacente nécessitant des soins spécifiques.
+Peut-on avoir une fracture si le doigt bouge encore ?
+Oui. La possibilité de bouger un doigt ne permet pas d’exclure une fracture. Une douleur persistante, un gonflement important ou une déformation après un écrasement peuvent justifier un examen médical et une radiographie.
+Un ongle arraché peut-il repousser ?
+Un ongle peut repousser lorsque sa matrice n’a pas été gravement endommagée. La repousse complète nécessite plusieurs mois. Une blessure de la racine de l’ongle peut toutefois provoquer une déformation durable.
+Ce guide peut aider un proche ?
+Partager ce guideImprimer cette fiche
+À lire aussi
+Que faire devant une fracture ouverte ou fermée en attendant les secours ?
+Comment nettoyer, désinfecter et protéger une plaie sans favoriser une infection ?
+Que faire en cas d'amputation accidentelle d'un doigt, d'une main ou d'un membre ?
+Que faire après une plaie souillée pour prévenir le tétanos ?
+Checklist du kit d'urgence 72h (appli gratuite)
+Cochez votre liste, adaptez-la à votre foyer, même hors ligne.
+Préparer mon kit dans l'appli gratuite
+
+===== PAGE slug=eau-contamination-chimique-metaux =====
+Tous prêts › Que faire lorsque l'eau du robinet ou une réserve d'eau est contaminée chimiquement ?
+📘
+Que faire lorsque l'eau du robinet ou une réserve d'eau est contaminée chimiquement ?
+En cas de contamination chimique suspectée, cessez d'utiliser l'eau concernée pour boire, cuisiner et préparer les biberons. Utilisez une source d'eau potable sûre et respectez les restrictions des autorités sanitaires. L'ébullition ne permet pas d'éliminer la plupart des contaminants chimiques et peut augmenter la concentration de certaines substances.
+Mis à jour le 7 décembre 2026Sources : Ministère de la Santé ; Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail ; Agences régionales de santé ; Association des centres antipoison et de toxicovigilance
+Comprendre les différentes contaminations chimiques de l'eau
+L'eau destinée à la consommation humaine fait l'objet de contrôles sanitaires portant notamment sur sa qualité microbiologique, chimique et radiologique. Malgré ces contrôles, une pollution accidentelle ou une dégradation des installations peut entraîner une restriction temporaire de son utilisation.
+Les substances susceptibles d'être présentes comprennent notamment :
+Des hydrocarbures provenant de carburants ou d'huiles.
+Des pesticides et certains produits issus de leur dégradation.
+Des nitrates provenant notamment d'activités agricoles.
+Des métaux ou métalloïdes tels que le plomb ou l'arsenic.
+Des substances issues d'activités industrielles.
+Des substances perfluoroalkylées et polyfluoroalkylées, appelées PFAS.
+Les conséquences sanitaires varient selon le contaminant, sa concentration, la durée de l'exposition et la vulnérabilité des personnes concernées.
+Certaines substances peuvent provoquer une intoxication aiguë. D'autres présentent principalement des risques liés à des expositions répétées ou prolongées.
+Une eau transparente, sans goût ni odeur inhabituelle, peut contenir des contaminants chimiques. À l'inverse, une modification de son aspect ne permet pas d'identifier précisément la substance responsable.
+Seules des analyses adaptées et une évaluation sanitaire permettent de déterminer les restrictions nécessaires.
+Pourquoi faire bouillir une eau polluée chimiquement ne suffit pas
+L'ébullition peut constituer une mesure efficace contre certains agents microbiologiques lorsque les autorités recommandent cette méthode. Elle ne constitue cependant pas une solution universelle de potabilisation.
+En présence d'une contamination chimique, faire bouillir l'eau peut ne pas réduire suffisamment le risque et peut augmenter la concentration de certaines substances non volatiles à mesure que l'eau s'évapore.
+Les pastilles désinfectantes ne permettent pas d'éliminer les métaux dissous.
+Les filtres mécaniques ordinaires retiennent principalement certaines particules.
+Les lampes ultraviolettes agissent principalement sur les micro-organismes.
+Le charbon actif peut retenir certaines substances, mais son efficacité varie selon le contaminant et les caractéristiques du dispositif.
+L'osmose inverse peut réduire la concentration de différents contaminants, sans constituer une garantie universelle de potabilité.
+Un filtre vendu pour la randonnée ou les situations d'urgence n'est pas nécessairement conçu pour traiter une pollution industrielle ou agricole.
+Les performances d'un équipement dépendent notamment des contaminants ciblés, de son installation, de son entretien et des conditions réelles d'utilisation.
+Ne tentez pas de rendre potable une eau chimiquement contaminée par un traitement domestique improvisé. Utilisez une source de remplacement sûre tant que les autorités n'ont pas confirmé les conditions de consommation autorisées.
+Quels usages faut-il interrompre en cas d'alerte sanitaire ?
+Les restrictions décidées par les autorités sanitaires peuvent concerner certains usages de l'eau, certaines zones géographiques ou des catégories particulières de population.
+Lorsqu'une contamination chimique est suspectée et que les consignes précises ne sont pas encore connues, privilégiez une eau potable sûre pour les usages susceptibles d'entraîner une ingestion :
+La consommation directe et la préparation des boissons.
+La préparation des biberons et des aliments pour nourrissons.
+La cuisson des aliments.
+La fabrication de glaçons.
+Le lavage des aliments consommés crus.
+Le brossage des dents.
+L'abreuvement des animaux, dans l'attente de recommandations adaptées.
+Certains contaminants peuvent également présenter des risques lors d'un contact cutané ou d'une inhalation. Les usages liés à la douche, au lavage du linge ou au nettoyage dépendent donc de la nature de la pollution.
+Ne généralisez pas automatiquement les consignes données lors d'un précédent incident sanitaire. Une restriction applicable aux nitrates peut différer des mesures nécessaires après une pollution aux hydrocarbures.
+En présence d'une odeur de carburant ou de solvant, ou d'une contamination industrielle suspectée, évitez également les autres usages domestiques jusqu'à l'obtention d'instructions adaptées.
+Trouver une source d'eau potable sûre pendant une crise
+Lorsqu'une restriction de consommation est annoncée, utilisez de préférence de l'eau conditionnée provenant d'un approvisionnement fiable ou de l'eau distribuée dans le cadre du dispositif organisé par les autorités.
+Conservez les bouteilles et récipients fermés.
+Identifiez clairement les contenants réservés à l'eau potable.
+Ne réutilisez pas un récipient ayant contenu du carburant ou un produit chimique.
+Évitez de mélanger une eau sûre avec une réserve dont la qualité est incertaine.
+Respectez les recommandations particulières concernant l'alimentation des nourrissons.
+Informez les personnes vulnérables et les voisins isolés des restrictions applicables.
+L'eau provenant d'un puits privé, d'une source naturelle ou d'une citerne d'eau de pluie ne constitue pas automatiquement une solution de remplacement potable. Ces ressources peuvent également être tou
+
+===== PAGE slug=eau-puits-source-potabilite-risques =====
+Tous prêts › Peut-on boire l'eau d'un puits ou d'une source naturelle pendant une situation de crise ?
+📘
+Peut-on boire l'eau d'un puits ou d'une source naturelle pendant une situation de crise ?
+Une eau de puits, de forage ou de source naturelle n'est pas nécessairement potable, même lorsqu'elle paraît limpide. Sa consommation nécessite une qualité sanitaire vérifiée par des analyses appropriées. Après une inondation ou une pollution suspectée, interrompez son utilisation alimentaire et privilégiez une source d'eau potable dont la sécurité est assurée.
+Mis à jour le 7 décembre 2026Sources : Service Public – Déclaration d'un puits ou forage domestique ; Ministère de la Transition écologique ; Ministère de la Santé ; Agences régionales de santé ; Légifrance – Arrêté du 17 décembre 2008
+Pourquoi une eau souterraine ou une source peut-elle être contaminée ?
+Les eaux souterraines et les sources naturelles peuvent être influencées par les activités humaines, les caractéristiques géologiques du terrain et les conditions météorologiques. Leur origine naturelle ne garantit pas leur potabilité.
+Plusieurs formes de contamination peuvent être présentes :
+Des bactéries provenant de matières fécales humaines ou animales.
+Des virus et parasites susceptibles de provoquer des infections digestives.
+Des nitrates et des pesticides issus notamment des activités agricoles.
+Des hydrocarbures et autres substances chimiques.
+Des métaux ou métalloïdes naturellement présents dans certains terrains.
+Des polluants provenant d'installations d'assainissement défectueuses.
+Les infiltrations d'eau superficielle, les précipitations importantes et les inondations peuvent modifier rapidement la qualité d'un captage.
+Un puits peu profond, mal protégé ou situé à proximité d'une installation d'assainissement peut présenter des risques supplémentaires.
+La transparence, l'absence d'odeur et le goût agréable de l'eau ne permettent pas d'établir sa potabilité. Une contamination microbiologique ou chimique peut être présente sans modification perceptible.
+Une eau consommée depuis longtemps sans symptôme apparent ne doit pas non plus être considérée comme définitivement sûre. Certains contaminants présentent principalement des risques liés à une exposition prolongée.
+Comment vérifier la potabilité d'une eau de puits ou de forage ?
+Une analyse réalisée par un laboratoire agréé permet d'évaluer différents paramètres microbiologiques et physico-chimiques. Le choix des paramètres doit tenir compte de l'origine de l'eau et des risques environnementaux locaux.
+Dans le cadre d'un puits ou d'un forage domestique destiné à la consommation humaine, la réglementation française prévoit une analyse réglementaire de type P1, hors chlore, lors de la déclaration correspondante.
+Contactez un laboratoire agréé pour le contrôle sanitaire des eaux.
+Précisez l'origine de l'eau et les usages envisagés.
+Respectez les modalités de prélèvement communiquées par le laboratoire.
+Demandez une interprétation des résultats lorsque cela est nécessaire.
+Identifiez les analyses complémentaires adaptées aux risques locaux.
+Organisez une surveillance régulière de la qualité de l'eau.
+Un test domestique rapide ne remplace pas une analyse réglementaire. Les bandelettes et appareils de mesure destinés aux particuliers ne permettent généralement pas de rechercher l'ensemble des contaminants pertinents.
+Une analyse satisfaisante décrit la qualité de l'eau au moment du prélèvement. Elle ne garantit pas que cette qualité restera identique après une inondation, une pollution ou une détérioration du captage.
+Demandez à l'agence régionale de santé les modalités de surveillance adaptées à votre situation.
+Les limites de l'ébullition, des filtres et des désinfectants
+Les méthodes domestiques de traitement de l'eau ne présentent pas toutes la même efficacité. Leur utilisation doit être adaptée aux contaminants réellement présents.
+L'ébullition peut inactiver de nombreux agents microbiologiques, mais ne permet pas d'éliminer la plupart des contaminants chimiques.
+La filtration mécanique retient certaines particules, selon les caractéristiques du filtre.
+Les désinfectants destinés à l'eau peuvent agir sur certains micro-organismes, sans éliminer les métaux dissous.
+Le charbon actif peut retenir certaines substances, mais son efficacité dépend notamment du contaminant et de l'entretien du dispositif.
+Les systèmes de traitement spécialisés nécessitent un dimensionnement et une surveillance adaptés.
+Lorsque la contamination est inconnue, l'association de plusieurs traitements domestiques ne garantit pas automatiquement la potabilité de l'eau.
+Faire bouillir une eau contenant des nitrates ou certains métaux ne permet pas de supprimer ces substances. Leur concentration peut même augmenter en raison de l'évaporation.
+Ne consommez pas une eau chimiquement contaminée après une simple filtration ou désinfection. Utilisez une réserve potable de remplacement.
+Chez les nourrissons, les femmes enceintes et les personnes immunodéprimées, les conséquences d'une exposition peuvent nécessiter des précautions particulières. Pour préparer les biberons, utilisez exclusivement une eau dont la qualité et l'adaptation à cet usage sont établies.
+Que faire après une inondation ou une pollution du captage ?
+Une inondation peut introduire des eaux contaminées dans un puits ou modifier la qualité des ressources souterraines. Une eau auparavant utilisée pour la consommation humaine peut devenir temporairement impropre à cet usage.
+Interrompez sa consommation directe.
+Utilisez une autre source potable pour cuisiner et préparer les boissons.
+Évitez de préparer les biberons avec cette eau.
+Demandez conseil concernant les autres usages domestiques.
+Faites vérifier l'état du captage et des installations.
+Organisez les opérations de nettoyage et de désinfection nécessaires avec un professionnel.
+Faites effectuer de nouvelles analyses avant de reprendre la consommation.
+Ne descendez jamais dans un puits pour inspect
+
+===== PAGE slug=fievre-nourrisson-moins-trois-mois =====
+Tous prêts › Que faire lorsqu'un nourrisson de moins de trois mois a de la fièvre ?
+📘
+Que faire lorsqu'un nourrisson de moins de trois mois a de la fièvre ?
+Une température corporelle de 38 °C ou plus chez un nourrisson de moins de trois mois nécessite une consultation médicale urgente, même si le bébé semble aller bien. En présence de signes graves ou d'un accès impossible aux soins, appelez le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+Mis à jour le 7 décembre 2026Sources : Assurance Maladie ; Haute Autorité de santé ; Collège national des pédiatres universitaires
+Pourquoi une fièvre chez un jeune nourrisson est-elle préoccupante ?
+La fièvre constitue une réaction de l'organisme qui accompagne fréquemment une infection. Chez un nourrisson de moins de trois mois, elle doit faire l'objet d'une évaluation médicale urgente en raison du risque d'infection grave.
+Le système immunitaire du jeune nourrisson est encore immature. Une infection urinaire, une infection respiratoire, une méningite ou une autre maladie infectieuse peut initialement provoquer peu de manifestations visibles.
+Une température de 38 °C ou plus constitue une fièvre.
+Une température légèrement élevée ne permet pas de déterminer la gravité de l'infection.
+Un bébé qui continue à sourire ou à téter peut néanmoins nécessiter des examens médicaux.
+Une diminution de la température après un médicament n'exclut pas une infection grave.
+Une température anormalement basse chez un nouveau-né peut également accompagner une infection ou une autre complication médicale.
+Chez un bébé de moins de trois mois, n'attendez pas que la température atteigne 39 °C ou que d'autres symptômes apparaissent pour consulter. La nécessité d'une évaluation repose notamment sur son jeune âge, et non uniquement sur l'intensité de la fièvre.
+Comment mesurer correctement la température du nourrisson ?
+Disposez si possible d'un thermomètre électronique adapté à l'âge de l'enfant. Une mesure fiable permet de communiquer des informations utiles au professionnel de santé. Ne donnez aucun médicament à un nouveau-né sans avis médical et ne retardez pas son évaluation pour tenter de faire baisser sa température. Ne donnez aucun médicament à un nouveau-né sans avis médical et ne retardez pas son évaluation pour tenter de faire baisser sa température. Ne donnez aucun médicament à un nouveau-né sans avis médical et ne retardez pas son évaluation pour tenter de faire baisser sa température. Ne donnez aucun médicament à un nouveau-né sans avis médical et ne retardez pas son évaluation pour tenter de faire baisser sa température. Ne donnez aucun médicament à un nouveau-né sans avis médical et ne retardez pas son évaluation pour tenter de faire baisser sa température. Ne donnez aucun médicament à un nouveau-né sans avis médical et ne retardez pas son évaluation pour tenter de faire baisser sa température.
+La mesure rectale constitue la méthode de référence chez le jeune enfant selon l'Assurance Maladie. Elle doit être effectuée délicatement, sans jamais forcer, afin d'éviter une blessure.
+Respectez la notice du thermomètre.
+Nettoyez le dispositif conformément aux recommandations du fabricant.
+Maintenez le bébé dans une position stable pendant la mesure.
+Notez la température, l'heure et la méthode utilisée.
+Signalez au professionnel tout médicament administré avant la mesure.
+Les mesures au niveau du front ou de l'aisselle peuvent être moins précises. Les thermomètres auriculaires sont mal adaptés aux très jeunes nourrissons.
+Ne cherchez pas à obtenir une mesure parfaite lorsqu'un bébé présente des signes de détresse. Une difficulté respiratoire, une perte de connaissance ou une coloration bleutée nécessite une réaction immédiate.
+Pendant une panne électrique prolongée, prévoyez un thermomètre autonome et les piles compatibles. Vérifiez régulièrement son fonctionnement, particulièrement si votre foyer accueille un nouveau-né.
+Quels signes imposent d'appeler immédiatement les secours ?
+Une consultation urgente reste nécessaire pour toute fièvre avant trois mois, dès 38 °C. Contactez sans attendre un médecin ou le 15 pour être orienté vers une structure adaptée, particulièrement la nuit, le week-end ou lorsque les services habituels sont indisponibles. Certains symptômes imposent cependant de solliciter immédiatement les secours plutôt que d'attendre un rendez-vous médical.
+Un bébé très mou ou difficile à réveiller.
+Une diminution inhabituelle de ses réactions.
+Des cris faibles ou des gémissements inhabituels.
+Une respiration irrégulière, des pauses respiratoires ou un effort respiratoire important.
+Une coloration bleutée, une pâleur marquée ou des marbrures.
+Des taches rouges ou violacées qui persistent sous la pression.
+Des convulsions.
+Un refus de s'alimenter associé à une dégradation de l'état général.
+Des signes importants de déshydratation.
+Appelez immédiatement le 15, le 18 ou le 112. Les personnes sourdes, sourdaveugles, malentendantes et aphasiques peuvent joindre le 114. Le service est également accessible par SMS aux personnes qui ne peuvent pas parler dans une situation d'urgence.
+Indiquez précisément l'âge du bébé, son terme de naissance s'il est né prématurément, la température mesurée, son comportement et ses capacités d'alimentation.
+Si le nourrisson ne réagit plus et ne respire pas normalement, commencez les gestes de réanimation adaptés à son âge en suivant les instructions du service d'urgence.
+Que faire en attendant l'évaluation médicale ?
+Les mesures de confort ne doivent jamais retarder la consultation urgente. Elles permettent uniquement de limiter l'inconfort et de maintenir les besoins essentiels du bébé pendant l'attente.
+Installez-le dans une pièce normalement chauffée.
+Évitez de le couvrir excessivement.
+Retirez une couche de vêtements si nécessaire, sans provoquer de refroidissement.
+Proposez régulièrement son lait habituel lorsqu'il est suffisamment éveillé et capable de s'alimenter
+
+===== PAGE slug=electrocution-accident-electrique =====
+Tous prêts › Que faire face à une électrisation ou à un accident électrique ?
+📘
+Que faire face à une électrisation ou à un accident électrique ?
+En cas d’accident électrique, ne touchez jamais directement la victime tant qu’elle reste en contact avec une source sous tension. Coupez l’alimentation électrique si cela peut être réalisé sans danger, puis appelez le 15, le 18 ou le 112. Surveillez ensuite la respiration et appliquez les instructions des secours.
+Mis à jour le 7 décembre 2026Sources : Assurance Maladie ; Institut national de recherche et de sécurité ; Ministère de l’Intérieur ; Sécurité civile ; Croix-Rouge française
+Quelle est la différence entre une électrisation et une électrocution ?
+Une électrisation survient lorsqu’un courant électrique traverse le corps humain. Elle peut provoquer des lésions musculaires, des brûlures, des troubles neurologiques, des perturbations du rythme cardiaque ou un arrêt cardiaque. Le terme électrocution désigne spécifiquement un accident électrique entraînant le décès de la victime.
+Un accident peut se produire dans un logement, sur un chantier, dans un environnement professionnel ou à proximité d’une installation électrique endommagée. L’humidité, la détérioration des équipements et le contact avec des éléments conducteurs peuvent augmenter le danger.
+Ne considérez jamais une décharge électrique comme automatiquement bénigne.
+Ne vous fiez pas uniquement à l’apparence extérieure des blessures.
+Considérez toute installation endommagée comme potentiellement sous tension.
+Éloignez les enfants et les autres personnes présentes de la zone dangereuse.
+Des lésions internes peuvent exister malgré l’absence de brûlure importante. Une chute provoquée par la décharge peut également entraîner des blessures supplémentaires nécessitant une prise en charge médicale.
+Comment sécuriser les lieux avant de porter secours ?
+La priorité absolue consiste à interrompre l’exposition au courant électrique sans provoquer une nouvelle victime. Une personne encore en contact avec une installation sous tension peut transmettre le courant à celui qui tente de la saisir.
+Ne touchez pas la victime tant que le danger électrique persiste.
+Coupez l’alimentation au disjoncteur général si celui-ci est accessible sans risque.
+Ne pénétrez pas dans une zone inondée contenant des équipements électriques susceptibles d’être alimentés.
+Ne manipulez pas un câble dénudé ou un appareil électrique endommagé.
+Empêchez toute remise sous tension accidentelle de l’installation.
+Ne tentez pas d’intervention improvisée sur une installation à haute tension.
+À proximité d’une ligne électrique tombée au sol, restez à distance et empêchez les autres personnes de s’approcher. Un danger électrique peut exister sans contact direct avec le conducteur. Attendez l’intervention des professionnels habilités.
+Si vous ne pouvez pas supprimer le danger en toute sécurité, n’essayez pas de dégager physiquement la victime. Alertez immédiatement les secours et expliquez que l’installation peut toujours être sous tension.
+Quand et comment appeler les services d’urgence ?
+Après une électrisation, demandez rapidement un avis médical, même si la victime paraît aller bien. Appelez immédiatement le 15 ou le 112 en présence d’une perte de connaissance, de difficultés respiratoires, de douleurs thoraciques, de brûlures importantes ou d’un autre signe préoccupant. Le 18 permet également de signaler un accident nécessitant une intervention de secours.
+Indiquez précisément l’adresse et les conditions d’accès.
+Précisez la nature de l’accident électrique et l’équipement concerné.
+Signalez si l’alimentation électrique a effectivement été interrompue.
+Décrivez l’état de conscience et la respiration de la victime.
+Mentionnez une éventuelle chute, des brûlures ou une impossibilité de dégagement.
+Suivez les instructions de votre interlocuteur avant de raccrocher.
+Une personne victime d’un accident électrique ne doit pas reprendre immédiatement son activité sous prétexte que les symptômes ont disparu. Le médecin régulateur détermine les mesures nécessaires en fonction des circonstances et de l’état de santé de la personne.
+Quels gestes effectuer lorsque le danger électrique est supprimé ?
+Approchez-vous uniquement après vous être assuré que la source électrique ne présente plus de danger. Vérifiez si la personne répond à vos questions et si elle respire normalement. Adaptez votre intervention à son état et aux indications des secours.
+Si la victime est consciente, maintenez-la au repos et rassurez-la.
+Si elle est inconsciente mais respire normalement, suivez les indications des secours pour préserver sa respiration, notamment en cas de traumatisme associé.
+Si elle ne répond pas et ne respire pas normalement, commencez immédiatement les compressions thoraciques.
+Demandez à un témoin de rechercher un défibrillateur automatisé externe et utilisez-le selon ses instructions.
+Ne percez pas les cloques et n’appliquez pas de crème sur les brûlures.
+Ne donnez aucun médicament de votre propre initiative.
+Surveillez continuellement l’état de la victime jusqu’à sa prise en charge. Des difficultés peuvent apparaître secondairement. Ne retardez jamais une réanimation pour traiter une brûlure ou rechercher des documents administratifs.
+Rien ne remplace une formation pratique aux premiers secours, notamment pour apprendre à reconnaître un arrêt cardiaque et utiliser correctement un défibrillateur.
+Comment prévenir les accidents électriques dans un logement ?
+La prévention repose sur une installation entretenue, des équipements adaptés et des comportements prudents. Une réparation improvisée peut compromettre les dispositifs de protection et créer un danger durable pour les occupants.
+Faites contrôler les installations anciennes ou présentant des anomalies par un professionnel qualifié.
+Repérez le disjoncteur général et apprenez à interrompre l’alimentation électrique.
+Remplacez les câbles, prises et appareils présentant des détériorations visibles.
+
+
+===== PAGE slug=formation-premiers-secours-psc =====
+Tous prêts › Où passer une formation aux premiers secours ?
+📘
+Où passer une formation aux premiers secours ?
+La formation aux premiers secours citoyen, appelée PSC et anciennement PSC1, permet d’apprendre les gestes essentiels pour porter assistance à une victime. Accessible dès 10 ans, elle comprend normalement 7 heures de formation. Les associations et organismes habilités proposent des sessions dans toute la France. Une sensibilisation plus courte aux gestes qui sauvent constitue également une première étape.
+Mis à jour le 8 décembre 2026Sources : Direction générale de la sécurité civile et de la gestion des crises ; Légifrance ; Croix-Rouge française
+Quelle formation aux premiers secours choisir ?
+GQS : sensibilisation aux gestes qui sauvent d’une durée minimale de 2 heures.
+PSC : formation citoyenne de 7 heures permettant d’acquérir les compétences fondamentales de secourisme.
+Ces durées correspondent au cadre défini par la Sécurité civile et la réglementation française, hors aménagements autorisés.
+Quels gestes apprend-on pendant le PSC ?
+Protéger les personnes et transmettre une alerte.
+Intervenir devant une obstruction des voies respiratoires.
+Contrôler un saignement abondant.
+Assister une personne inconsciente.
+Pratiquer une réanimation et utiliser un défibrillateur.
+Réagir devant un malaise, une plaie, une brûlure ou un traumatisme.
+Comment trouver une formation près de chez soi ?
+Consultez les organismes habilités, notamment la Croix-Rouge française, la Protection Civile et les unions départementales de sapeurs-pompiers proposant ces formations.
+Le PSC est accessible à partir de 10 ans, conformément à l’arrêté du 15 juin 2024 modifié. Vérifiez les dates, les tarifs et les modalités d’inscription auprès de l’organisateur.
+Comment obtenir son certificat de secourisme ?
+L’obtention du certificat repose notamment sur la participation à la formation, la réalisation des gestes demandés et la mise en situation pratique, selon les modalités réglementaires.
+Le PSC ne confère pas une qualification professionnelle de soignant. Il permet d’intervenir comme citoyen en attendant les secours spécialisés.
+Comment entretenir ses compétences après la formation ?
+Pratiquez régulièrement les gestes appris et inscrivez-vous à des séances de remise à niveau. La réglementation prévoit une durée minimale de 3 heures en présentiel lorsqu’une formation continue PSC est réalisée.
+Identifiez également les défibrillateurs proches de votre domicile et mémorisez les numéros 15, 18 et 112.
+Questions fréquentes
+Le PSC1 existe-t-il toujours ?
+L’appellation premiers secours citoyen, ou PSC, a remplacé celle de PSC1 dans la réglementation française. Les anciens certificats reconnus restent utilisables. Il demeure recommandé d’actualiser régulièrement ses connaissances et ses gestes pratiques.
+Peut-on suivre gratuitement une formation aux premiers secours ?
+Des sessions gratuites peuvent être organisées par des collectivités, des associations, des établissements scolaires ou des employeurs. Les tarifs des formations ordinaires varient selon les organismes. Renseignez-vous auprès des structures habilitées de votre département.
+Une formation sur Internet suffit-elle pour apprendre les premiers secours ?
+Les ressources numériques permettent de découvrir ou de réviser les gestes de secours. Elles ne remplacent pas les exercices pratiques encadrés. Certaines formations reconnues associent des modules à distance et des séances obligatoires en présentiel.
+Ce guide peut aider un proche ?
+Partager ce guideImprimer cette fiche
+À lire aussi
+Quels gestes de premiers secours pratiquer en situation d'urgence ?
+Que faire face à un arrêt cardiaque chez un adulte, un enfant ou un nourrisson ?
+Comment arrêter une hémorragie et dans quels cas poser un garrot ?
+Que faire lorsqu'un adulte ou un enfant s'étouffe ?
+Checklist du kit d'urgence 72h (appli gratuite)
+Cochez votre liste, adaptez-la à votre foyer, même hors ligne.
+Préparer mon kit dans l'appli gratuite
