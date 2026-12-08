@@ -22,7 +22,11 @@ def main():
             if not os.path.exists(p): ko.append((s, 'page absente')); continue
             t = open(p, encoding='utf-8').read(); done = False
             for va, vb in zip(variants(a), variants(b)):
-                if va in t: t = t.replace(va, vb); done = True
+                if va in t:
+                    i = t.find(va); prev = t[:i].rstrip()[-1:]
+                    if prev and prev not in '.!?>:"' and vb[:1].isupper() and not vb[:3].isupper():
+                        vb = vb[0].lower() + vb[1:]
+                    t = t.replace(va, vb); done = True
             if done: open(p, 'w', encoding='utf-8').write(t); ok += 1
             else: ko.append((s, a[:80]))
     print('corrections appliquées :', ok)
