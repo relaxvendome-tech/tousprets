@@ -1,0 +1,104 @@
+[
+  {
+    "slug": "numeros-urgence-france",
+    "avant": "114 : urgence accessible notamment par SMS aux personnes ne pouvant pas communiquer oralement.",
+    "apres": "114 : service d’urgence gratuit, accessible 24 h/24 et 7 j/7 aux personnes sourdes, sourdaveugles, malentendantes et aphasiques, ainsi qu’à toute personne en danger ne pouvant pas parler. Accessible par SMS et, selon la situation, par application ou Internet.",
+    "raison": "PRÉCISION IMPORTANTE — expliciter tous les publics concernés, notamment les victimes menacées par un agresseur. Service Public : https://www.service-public.gouv.fr/particuliers/vosdroits/F33954 et https://www.service-public.gouv.fr/particuliers/vosdroits/F33953"
+  },
+  {
+    "slug": "numeros-urgence-france",
+    "avant": "196 : secours en mer depuis le littoral ou par téléphone.",
+    "apres": "196 : numéro d’urgence permettant de joindre le CROSS par téléphone. En mer, privilégiez le canal 16 de la radio VHF.",
+    "raison": "SÉCURITÉ — la VHF doit être privilégiée en mer, notamment en raison des limites de couverture du réseau mobile. Ministère chargé de la Mer : https://www.mer.gouv.fr/comment-alerter-les-secours-en-mer"
+  },
+  {
+    "slug": "formation-premiers-secours-psc",
+    "avant": "PSC : formation citoyenne de 7 heures permettant d’acquérir les compétences fondamentales de secourisme.",
+    "apres": "PSC : formation citoyenne d’une durée initiale minimale de 7 heures, sous réserve des allégements réglementaires autorisés.",
+    "raison": "PRÉCISION RÉGLEMENTAIRE — arrêté du 15 juin 2024 modifié, dans sa rédaction applicable depuis le 1er octobre 2026. Légifrance : https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000054606901/2026-10-29"
+  },
+  {
+    "slug": "malaise-vagal-que-faire",
+    "avant": "vérifiez sa respiration pendant 10 secondes au maximum",
+    "apres": "Libérez ses voies aériennes, puis vérifiez si elle respire normalement pendant 10 secondes au maximum.",
+    "raison": "IMPORTANT — la libération des voies aériennes doit précéder l’évaluation de la respiration. Direction générale de la sécurité civile, référentiels PSC : https://www.securite-civile.interieur.gouv.fr/documentation/secourisme-et-associations/secourisme-references-techniques-nationales.html"
+  },
+  {
+    "slug": "malaise-vagal-que-faire",
+    "avant": "appliquez les consignes de mise en sécurité adaptées aux circonstances et surveillez sa respiration.",
+    "apres": "Si l’origine de la perte de connaissance est connue et non traumatique, placez la victime en position latérale de sécurité. Si l’origine est inconnue ou traumatique, maintenez-la allongée, préservez la liberté de ses voies aériennes et suivez les instructions du SAMU. Surveillez continuellement sa respiration.",
+    "raison": "CONSIGNE TROP IMPRÉCISE — le référentiel PSC de juillet 2026 distingue les pertes de connaissance d’origine connue et non traumatique de celles d’origine inconnue ou traumatique. DGSCGC, logigramme 06 : https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-09/Logigrammes%20PSC.pdf#page=6"
+  },
+  {
+    "slug": "malaise-vagal-que-faire",
+    "avant": "commencez immédiatement la réanimation cardiopulmonaire",
+    "apres": "Faites immédiatement appeler le 15 ou le 112 et apporter un défibrillateur. Si vous êtes seul, appelez en utilisant le haut-parleur du téléphone lorsque cela est possible. Commencez la réanimation cardiopulmonaire sans délai.",
+    "raison": "DANGER GRAVE — l’alerte des secours est omise dans la branche consacrée à l’arrêt cardiaque. DGSCGC, logigramme PSC 05 de juillet 2026 : https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-09/Logigrammes%20PSC.pdf#page=6"
+  },
+  {
+    "slug": "degat-des-eaux-assurance-constat",
+    "avant": "le délai habituel de déclaration est de 5 jours ouvrés après la découverte du dégât des eaux.",
+    "apres": "Déclarez le sinistre dès que vous en avez connaissance et au plus tard dans le délai fixé par votre contrat, lequel ne peut être inférieur à 5 jours ouvrés.",
+    "raison": "PRÉCISION JURIDIQUE — il s’agit d’un délai contractuel minimal légal. Code des assurances, article L113-2 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035731302"
+  },
+  {
+    "slug": "assurance-incendie-habitation-indemnisation",
+    "avant": "le délai habituel de déclaration est de 5 jours ouvrés après avoir eu connaissance du sinistre.",
+    "apres": "Déclarez l’incendie à votre assureur dès que vous en avez connaissance, dans le délai contractuel qui ne peut être inférieur à 5 jours ouvrés.",
+    "raison": "PRÉCISION JURIDIQUE — Code des assurances, article L113-2 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035731302"
+  },
+  {
+    "slug": "batardeau-protection-maison-inondation",
+    "avant": "le fonds Barnier peut financer jusqu’à 80 % de certains travaux éligibles de réduction de la vulnérabilité des habitations exposées.",
+    "apres": "Le fonds Barnier peut financer 80 % de certains travaux éligibles. Pour les travaux identifiés par un diagnostic de vulnérabilité et inscrits dans un PAPI, la subvention est plafonnée à 36 000 euros par habitation et à 50 % de sa valeur vénale. Des conditions particulières s’appliquent aux travaux relevant d’un PPR.",
+    "raison": "INFORMATION FINANCIÈRE INCOMPLÈTE — préciser les plafonds et les conditions du financement. Géorisques : https://www.georisques.gouv.fr/etre-accompagne/le-soutien-financier-du-fonds-barnier-0"
+  },
+  {
+    "slug": "phlebite-embolie-pulmonaire-symptomes",
+    "avant": "installez la personne au repos dans une position confortable, évitez les efforts",
+    "apres": "Si la personne est consciente, installez-la en position semi-assise et évitez tout déplacement ou effort.",
+    "raison": "IMPORTANT — l’Assurance maladie recommande spécifiquement la position semi-assise et l’immobilité en attendant les secours. https://www.ameli.fr/assure/sante/urgence/pathologies/embolie-pulmonaire"
+  },
+  {
+    "slug": "colique-nephretique-calcul-renal-urgence",
+    "avant": "Grossesse, rein unique, greffe rénale ou insuffisance rénale.",
+    "apres": "Grossesse, rein unique, greffe rénale, insuffisance rénale, antécédents de maladie de l’appareil urinaire ou traitement en cours pour une infection à VIH.",
+    "raison": "OMISSION MÉDICALE IMPORTANTE — ces situations figurent également parmi les indications d’appel au SAMU données par l’Assurance maladie. https://www.ameli.fr/assure/sante/urgence/pathologies/colique-nephretique-calcul-renal-urinaire"
+  },
+  {
+    "slug": "colique-nephretique-calcul-renal-urgence",
+    "avant": "l’Assurance maladie, environ 50 % des personnes concernées connaissent une récidive dans les 10 ans.",
+    "apres": "l’Assurance maladie, le taux de récidive est de 15 % à un an et de 50 % à dix ans.",
+    "raison": "COMPLÉMENT DOCUMENTAIRE — le chiffre initial de 50 % à dix ans est exact. L’ajout du taux à un an améliore l’information préventive. https://www.ameli.fr/assure/sante/urgence/pathologies/colique-nephretique-calcul-renal-urinaire"
+  },
+  {
+    "slug": "mal-de-tete-brutal-urgence",
+    "avant": "Ne donnez pas d’aspirine de votre propre initiative en cas de suspicion d’AVC ou d’hémorragie.",
+    "apres": "En cas de suspicion d’AVC, ne donnez ni nourriture, ni boisson, ni médicament, y compris les traitements habituels, sauf instruction du médecin régulateur.",
+    "raison": "DANGER POTENTIEL — risque de fausse route lié aux troubles de la déglutition et risque d’aggravation d’une hémorragie. Assurance maladie : https://www.ameli.fr/assure/sante/urgence/pathologies/avc"
+  },
+  {
+    "slug": "mal-de-tete-brutal-urgence",
+    "avant": "ne pas dépasser 3 g de paracétamol par jour en automédication.",
+    "apres": "commencer par 500 mg de paracétamol, sans dépasser 1 g par prise, en espaçant les prises d’au moins 4 heures et sans dépasser 3 g sur 24 heures. Vérifiez que les autres médicaments utilisés ne contiennent pas également du paracétamol. Évitez l’alcool.",
+    "raison": "SÉCURITÉ MÉDICAMENTEUSE — le plafond quotidien seul ne suffit pas à prévenir les surdosages. Risque de toxicité hépatique grave. Assurance maladie : https://www.ameli.fr/assure/sante/themes/mal-tete/calmer-cas-faut-consulter"
+  },
+  {
+    "slug": "palpitations-cardiaques-tachycardie",
+    "avant": "Des palpitations après une électrisation nécessitent également une évaluation urgente.",
+    "apres": "Après une électrisation, appelez le 15 ou le 112, même en l’absence de blessure apparente ou de palpitations. Des complications cardiaques peuvent survenir.",
+    "raison": "DANGER POTENTIEL — une électrisation nécessite une évaluation médicale même lorsque les manifestations initiales paraissent bénignes. Assurance maladie : https://www.ameli.fr/assure/sante/urgence/accidents-domestiques/electrisation-electrocution"
+  },
+  {
+    "slug": "sang-selles-vomissements-urgence",
+    "avant": "Installez la personne au repos.",
+    "apres": "Allongez la personne en cas de saignement important. Si elle vomit du sang et reste consciente, laissez-la adopter la position dans laquelle elle se sent le mieux ou installez-la sur le côté. Surveillez sa conscience et sa respiration.",
+    "raison": "DANGER POTENTIEL — nécessité de limiter les conséquences de l’hémorragie et le risque d’inhalation des vomissements. DGSCGC, référentiels PSC de juillet 2026, hémorragies des orifices naturels : https://www.securite-civile.interieur.gouv.fr/documentation/secourisme-et-associations/secourisme-references-techniques-nationales.html"
+  },
+  {
+    "slug": "sang-selles-vomissements-urgence",
+    "avant": "En cas de suspicion de méléna, demandez un avis médical urgent.",
+    "apres": "En cas de selles noires goudronneuses inhabituelles évoquant un méléna, appelez immédiatement le 15 ou le 112.",
+    "raison": "SÉCURITÉ — éviter toute ambiguïté sur le degré d’urgence et harmoniser cette réponse avec les consignes principales du guide. Assurance maladie : https://www.ameli.fr/assure/sante/themes/rectorragie-sang-dans-les-selles/definition-causes et https://www.ameli.fr/assure/sante/themes/rectorragie-sang-dans-les-selles/que-faire-quand-consulter"
+  }
+]
