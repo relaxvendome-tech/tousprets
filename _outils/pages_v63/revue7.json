@@ -1,0 +1,248 @@
+[
+  {
+    "slug": "passage-niveau-voiture-bloquee-urgence",
+    "avant": "Arrêtez-vous dès le clignotement du feu rouge.",
+    "apres": "Arrêtez-vous dès le clignotement du feu rouge et respectez les panneaux STOP. Ne vous engagez jamais lorsque les barrières sont fermées ou en mouvement.",
+    "raison": "SNCF Réseau, règles de sécurité aux passages à niveau : https://www.sncf-reseau.com/fr/securite-ferroviaire/prevenir-les-prises-de-risque-aux-passages-niveau. Note générale sur cet audit : les six URL de tousprets.fr ont été ouvertes mais étaient inaccessibles à l'outil de consultation. Les six fichiers HTML correspondants ont effectivement été consultés dans le dépôt public https://github.com/relaxvendome-tech/tousprets. Les extraits sont tirés de ces fichiers ; leur conformité avec la version déployée reste à confirmer. Les références officielles accessibles ont été vérifiées."
+  },
+  {
+    "slug": "passage-niveau-voiture-bloquee-urgence",
+    "avant": "Si une barrière bloque votre sortie, franchissez-la : les barrières cassables sont conçues pour permettre ce dégagement d'urgence.",
+    "apres": "Si une barrière bloque votre sortie, franchissez-la : les barrières cassables sont conçues pour permettre ce dégagement d'urgence. Une fois hors des voies et en sécurité, signalez immédiatement le bris de barrière aux agents ferroviaires.",
+    "raison": "Omission d'une consigne explicite de SNCF Réseau : après avoir enfoncé une barrière cassable, il faut signaler sa détérioration. Les statistiques 2025 de 112 accidents, 22 décès et 13 blessés graves ainsi que le repère de 800 mètres à 90 km/h sont confirmés : https://www.sncf-reseau.com/fr/securite-ferroviaire/prevenir-les-prises-de-risque-aux-passages-niveau"
+  },
+  {
+    "slug": "passage-niveau-voiture-bloquee-urgence",
+    "avant": "N'imaginez pas que les circulations sont interrompues tant que cela n'a pas été confirmé par les agents compétents.",
+    "apres": "Ne présumez jamais que les circulations ferroviaires sont interrompues. Ne retournez pas sur les voies pour récupérer votre véhicule ou vos affaires. Attendez les instructions des agents ferroviaires ou des secours.",
+    "raison": "Précision de sécurité : une confirmation d'interruption des circulations ne constitue pas à elle seule une autorisation de pénétrer sur les voies. SNCF Réseau : https://www.sncf-reseau.com/fr/securite-ferroviaire/prevenir-les-prises-de-risque-aux-passages-niveau"
+  },
+  {
+    "slug": "amiante-debris-toiture-sinistre-que-faire",
+    "avant": "Un repérage professionnel est nécessaire en cas de doute.",
+    "apres": "Un repérage professionnel est nécessaire en cas de doute. Un diagnostic amiante réalisé antérieurement, notamment lors d'une vente, ne remplace pas nécessairement le repérage avant travaux exigé par la réglementation.",
+    "raison": "Distinction réglementaire importante entre diagnostic immobilier et repérage avant travaux. INRS, Repérage amiante avant travaux : les règles essentielles à connaître : https://www.inrs.fr/publications/juridique/focus-juridiques/focus-juridique-reperage-amiante-avant-travaux.html"
+  },
+  {
+    "slug": "amiante-debris-toiture-sinistre-que-faire",
+    "avant": "Ne montez pas sur une toiture en fibrociment pour la bâcher.",
+    "apres": "Ne montez pas sur une toiture en fibrociment pour la bâcher. Ces plaques peuvent céder sous votre poids, même lorsqu'elles paraissent intactes. Confiez la sécurisation de la toiture à des professionnels équipés contre les chutes et le risque amiante.",
+    "raison": "RISQUE MORTEL : l'INRS documente notamment un accident mortel lors du bâchage d'une toiture en fibrociment endommagée par la grêle : https://portaildocumentaire.inrs.fr/doc/SYRACUSE/752236"
+  },
+  {
+    "slug": "amiante-debris-toiture-sinistre-que-faire",
+    "avant": "Carsat Auvergne, Amiante : intempéries et toitures endommagées",
+    "apres": "Carsat Auvergne, Amiante",
+    "raison": "RÉFÉRENCE INEXACTE : la page citée existe mais son titre réel est « Amiante ». Elle ne porte pas le titre spécifique annoncé. Les dates d'interdiction du 1er janvier 1997 et de référence du permis de construire du 1er juillet 1997 sont confirmées. https://www.carsat-auvergne.fr/home/entreprises/prevenir-risques-professionnels/par-type-risque/amiante.html ; https://www.service-public.gouv.fr/particuliers/vosdroits/F288"
+  },
+  {
+    "slug": "amiante-debris-toiture-sinistre-que-faire",
+    "avant": "Ministère de la Santé, Le repérage de l'amiante dans les bâtiments, mise à jour du 17 février 2026",
+    "apres": "Service Public, Habitat contenant de l'amiante, https://www.service-public.gouv.fr/particuliers/vosdroits/F288 ; INRS, Repérage amiante avant travaux : les règles essentielles à connaître",
+    "raison": "La référence du ministère de la Santé présente un contrôle de sécurité empêchant de confirmer son contenu et sa date de mise à jour. Préférer les références effectivement accessibles et vérifiées. Remplacer également l'URL ministérielle associée par https://www.inrs.fr/publications/juridique/focus-juridiques/focus-juridique-reperage-amiante-avant-travaux.html"
+  },
+  {
+    "slug": "grippe-aviaire-oiseaux-morts-basse-cour",
+    "avant": "Appliquez les obligations de mise à l'abri correspondant au niveau de risque.",
+    "apres": "Appliquez les obligations de mise à l'abri correspondant au niveau de risque. Au niveau élevé, protégez les oiseaux des basses-cours concernés dans un bâtiment fermé ou par des filets conformément aux prescriptions sanitaires applicables.",
+    "raison": "Précision indispensable pour rendre la consigne opérationnelle. Ministère de l'Agriculture, mesures de biosécurité pour les particuliers : https://agriculture.gouv.fr/influenza-aviaire-les-mesures-de-biosecurite-pour-les-operateurs-professionnels-et-les-particuliers. Le bilan de 156 foyers dont 31 non commerciaux et le passage au niveau élevé le 20 novembre 2026 sont confirmés : https://agriculture.gouv.fr/influenza-aviaire-la-situation-en-france"
+  },
+  {
+    "slug": "grippe-aviaire-oiseaux-morts-basse-cour",
+    "avant": "Contactez votre vétérinaire et signalez les symptômes observés.",
+    "apres": "Contactez immédiatement votre vétérinaire et signalez les symptômes observés. Toute suspicion de grippe aviaire doit faire l'objet d'une déclaration aux services sanitaires compétents.",
+    "raison": "La déclaration d'une suspicion de grippe aviaire est obligatoire et ne constitue pas une simple recommandation. Service Public : https://www.service-public.gouv.fr/particuliers/vosdroits/F34981"
+  },
+  {
+    "slug": "grippe-aviaire-oiseaux-morts-basse-cour",
+    "avant": "Santé publique France recommande de surveiller son état de santé pendant les 10 jours suivant la dernière exposition à risque.",
+    "apres": "Santé publique France recommande de surveiller son état de santé pendant les 10 jours suivant la dernière exposition à risque, y compris lorsque des équipements de protection individuelle adaptés ont été portés.",
+    "raison": "Durée de surveillance confirmée. L'utilisation de protections individuelles ne dispense pas de cette surveillance. https://invs.santepubliquefrance.fr/grippe-aviaire/la-maladie"
+  },
+  {
+    "slug": "grippe-aviaire-oiseaux-morts-basse-cour",
+    "avant": "En présence de symptômes, limitez les contacts, portez un masque en présence d'autres personnes et contactez rapidement un médecin en précisant l'exposition aux oiseaux.",
+    "apres": "En présence de symptômes après une exposition à risque, limitez les contacts, portez un masque chirurgical ou FFP2 en présence d'autres personnes, respectez les gestes barrières et consultez immédiatement un médecin en signalant cette exposition.",
+    "raison": "Santé publique France préconise une consultation immédiate et précise les protections respiratoires et les gestes barrières nécessaires : https://invs.santepubliquefrance.fr/grippe-aviaire/la-maladie"
+  },
+  {
+    "slug": "grippe-aviaire-oiseaux-morts-basse-cour",
+    "avant": "Si une fièvre, une toux, une irritation oculaire ou d'autres symptômes apparaissent, contactez rapidement un médecin et précisez les circonstances de votre exposition.",
+    "apres": "Si une fièvre, une toux, une irritation oculaire ou d'autres symptômes apparaissent, consultez immédiatement un médecin en signalant votre exposition. Limitez vos contacts et portez un masque chirurgical ou FFP2 en présence d'autres personnes.",
+    "raison": "Harmonisation de la FAQ avec les recommandations sanitaires officielles : https://invs.santepubliquefrance.fr/grippe-aviaire/la-maladie"
+  },
+  {
+    "slug": "grippe-aviaire-oiseaux-morts-basse-cour",
+    "avant": "Ministère de l'Agriculture, Déclarer la détention de volailles, consulté le 8 décembre 2026, https://www.mesdemarches.agriculture.gouv.fr/demarches/particulier/effectuer-une-declaration-55/article/declarer-la-detention-de-volailles",
+    "apres": "Service Public, Déclaration en ligne de détention d'oiseaux dans le cadre d'un foyer de maladie aviaire, https://www.service-public.gouv.fr/particuliers/vosdroits/R44627",
+    "raison": "L'URL initiale n'a pas pu être ouverte. Le service officiel de déclaration en ligne est accessible à l'adresse de remplacement : https://www.service-public.gouv.fr/particuliers/vosdroits/R44627"
+  },
+  {
+    "slug": "garde-enfants-parents-separes-crise",
+    "avant": "L'article 371-1 du Code civil confie l'autorité parentale aux deux parents dans l'intérêt de l'enfant.",
+    "apres": "L'article 371-1 du Code civil définit l'autorité parentale comme un ensemble de droits et de devoirs exercés dans l'intérêt de l'enfant. Son exercice est généralement conjoint, mais il peut être confié à un seul parent dans certaines situations légales ou judiciaires.",
+    "raison": "ERREUR JURIDIQUE : l'exercice conjoint de l'autorité parentale n'est pas systématique. Code civil, articles 371-1, 372 et 373-2-1 ; Service Public : https://www.service-public.gouv.fr/particuliers/vosdroits/F3133"
+  },
+  {
+    "slug": "garde-enfants-parents-separes-crise",
+    "avant": "La sécurité et la santé de l'enfant priment sur le planning de garde.",
+    "apres": "La protection immédiate de l'enfant doit guider les décisions prises face au danger. Une crise ne suspend toutefois pas automatiquement le calendrier de résidence ou les décisions judiciaires. Documentez les impossibilités matérielles et reprenez les modalités prévues dès que les conditions de sécurité le permettent.",
+    "raison": "Évite de présenter l'urgence comme une autorisation générale de déroger aux obligations parentales. Code civil, article 373-2 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049294125"
+  },
+  {
+    "slug": "garde-enfants-parents-separes-crise",
+    "avant": "Une entrave durable au droit de l'autre parent peut être constitutive d'un délit.",
+    "apres": "Un refus injustifié de remettre l'enfant à une personne ayant légalement le droit de le réclamer peut constituer le délit de non-représentation d'enfant, même lorsqu'il est ponctuel.",
+    "raison": "ERREUR JURIDIQUE : aucun caractère durable n'est nécessaire. Les peines d'un an d'emprisonnement et de 15 000 euros d'amende mentionnées dans le guide sont confirmées. Service Public, Non-représentation d'enfant : https://www.service-public.gouv.fr/particuliers/vosdroits/F39754"
+  },
+  {
+    "slug": "garde-enfants-parents-separes-crise",
+    "avant": "La bonne foi se démontre par la traçabilité.",
+    "apres": "La conservation des échanges et des justificatifs peut contribuer à établir les circonstances de la situation et les démarches entreprises. Elle ne suffit pas, à elle seule, à établir la bonne foi ni à exclure une responsabilité juridique.",
+    "raison": "Une trace écrite constitue un élément de preuve et non une garantie juridique d'exonération. Service Public, Non-représentation d'enfant : https://www.service-public.gouv.fr/particuliers/vosdroits/F39754"
+  },
+  {
+    "slug": "garde-enfants-parents-separes-crise",
+    "avant": "Envoyez un SMS et un message vocal décrivant la situation et votre localisation.",
+    "apres": "Informez l'autre parent de la situation de l'enfant et de sa mise en sécurité par un canal autorisé. En cas de violences intrafamiliales, respectez les mesures judiciaires de protection et ne communiquez jamais une adresse bénéficiant d'une autorisation de dissimulation.",
+    "raison": "RISQUE GRAVE : la communication systématique de la localisation peut exposer un parent et son enfant à des violences. L'article 373-2 prévoit expressément une exception en cas d'autorisation de dissimulation du domicile dans le cadre d'une ordonnance de protection. https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049294125"
+  },
+  {
+    "slug": "garde-enfants-parents-separes-crise",
+    "avant": "Contactez un proche commun si l'autre parent ne répond pas.",
+    "apres": "Contactez éventuellement un proche commun de confiance si l'autre parent ne répond pas, à condition de ne compromettre la sécurité de personne et de respecter les éventuelles interdictions judiciaires de contact direct ou indirect.",
+    "raison": "Prévenir le contournement des mesures judiciaires de protection contre les violences intrafamiliales. Service Public : https://www.service-public.gouv.fr/particuliers/vosdroits/F3133"
+  },
+  {
+    "slug": "garde-enfants-parents-separes-crise",
+    "avant": "Vérifiez que la fiche de renseignements mentionne bien les deux parents.",
+    "apres": "Vérifiez que l'établissement dispose des coordonnées utiles et des décisions judiciaires applicables concernant l'autorité parentale, la résidence de l'enfant, les restrictions de contact et les personnes autorisées à le récupérer.",
+    "raison": "La mention des deux parents ne suffit pas lorsque des décisions judiciaires limitent l'exercice de l'autorité parentale ou les droits de visite. https://www.service-public.gouv.fr/particuliers/vosdroits/F3133"
+  },
+  {
+    "slug": "garde-enfants-parents-separes-crise",
+    "avant": "En cas de doute, contactez la direction et le référent préfecture.",
+    "apres": "En cas d'activation du PPMS, suivez les consignes officielles, ne vous rendez pas spontanément à l'école et évitez de saturer ses lignes téléphoniques. Attendez les modalités de récupération communiquées par l'établissement ou les autorités.",
+    "raison": "La notion de référent préfecture accessible directement aux parents n'est pas établie comme dispositif national. Ministère de l'Éducation nationale, circulaire du 8 juin 2023 relative au PPMS : https://www.education.gouv.fr/bo/2023/Hebdo26/MENE2307453C"
+  },
+  {
+    "slug": "garde-enfants-parents-separes-crise",
+    "avant": "En cas d'urgence vitale, le parent présent autorise les soins nécessaires.",
+    "apres": "En cas d'urgence médicale, appelez le 15 ou le 112 sans attendre l'accord de l'autre parent. Le médecin doit dispenser les soins nécessaires lorsque les titulaires de l'autorité parentale ne peuvent pas être joints.",
+    "raison": "ERREUR MÉDICO-JURIDIQUE : le consentement préalable d'un parent présent n'est pas indispensable aux soins urgents. Code de la santé publique, article R. 4127-42 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043588175"
+  },
+  {
+    "slug": "garde-enfants-parents-separes-crise",
+    "avant": "Pour les actes non urgents, l'accord des deux parents est requis.",
+    "apres": "Lorsque l'autorité parentale est exercée conjointement, un parent peut consentir seul aux actes médicaux usuels, sous réserve d'un désaccord connu. Les actes non usuels nécessitent en principe l'accord des deux parents, sauf exceptions légales.",
+    "raison": "ERREUR JURIDIQUE : la distinction pertinente concerne les actes usuels et non usuels, et non les actes urgents et non urgents. Code civil, article 372-2 ; https://www.service-public.gouv.fr/particuliers/vosdroits/F3133"
+  },
+  {
+    "slug": "garde-enfants-parents-separes-crise",
+    "avant": "En cas de danger immédiat, appelez le 17 ou le 119 (Enfance en danger).",
+    "apres": "En cas de menace ou de violences immédiates, appelez le 17 ou le 112. Pour une urgence médicale, appelez le 15. Si vous ne pouvez pas parler, utilisez le 114. Le 119 permet de signaler une situation d'enfant en danger ou risquant de l'être, sans retarder une intervention urgente.",
+    "raison": "ERREUR DE HIÉRARCHISATION : le 119 est un dispositif de protection et de signalement de l'enfance ; les services d'intervention doivent être sollicités directement en cas de danger immédiat. https://www.service-public.gouv.fr/particuliers/vosdroits/F33954"
+  },
+  {
+    "slug": "garde-enfants-parents-separes-crise",
+    "avant": "En cas de danger immédiat, oui, mais l'autre parent doit être prévenu sans délai et la décision documentée.",
+    "apres": "Le franchissement d'une limite départementale ne nécessite pas, par principe, l'autorisation de l'autre parent. En cas d'évacuation, protégez l'enfant, respectez les décisions judiciaires et informez l'autre parent dès que possible, sous réserve des mesures de protection applicables.",
+    "raison": "ERREUR JURIDIQUE : aucun régime général d'autorisation parentale ne s'applique au simple déplacement entre départements. Les modalités de résidence et les restrictions judiciaires restent applicables. https://www.service-public.gouv.fr/particuliers/vosdroits/F3133"
+  },
+  {
+    "slug": "garde-enfants-parents-separes-crise",
+    "avant": "Hors urgence, un déplacement durable nécessite l'accord de l'autre parent ou une autorisation du juge aux affaires familiales.",
+    "apres": "Un changement de résidence modifiant les modalités d'exercice de l'autorité parentale impose d'en informer préalablement l'autre parent en temps utile. En cas de désaccord, le juge aux affaires familiales peut être saisi. Une exception légale existe pour certains bénéficiaires d'une ordonnance de protection autorisant la dissimulation du domicile.",
+    "raison": "ERREUR JURIDIQUE : l'article 373-2 impose une information préalable et non une autorisation systématique de déménager. https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049294125"
+  },
+  {
+    "slug": "garde-enfants-parents-separes-crise",
+    "avant": "Pour les soins urgents, non : le parent présent peut autoriser les actes nécessaires.",
+    "apres": "En cas d'urgence, le médecin dispense les soins nécessaires sans attendre que les deux parents soient joignables. L'absence de consentement parental préalable ne doit pas retarder les soins indispensables.",
+    "raison": "Code de la santé publique, article R. 4127-42 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043588175"
+  },
+  {
+    "slug": "garde-enfants-parents-separes-crise",
+    "avant": "Pour les actes non urgents (vaccination, chirurgie programmée, orthodontie), l'accord des deux parents est requis, sauf décision judiciaire contraire.",
+    "apres": "En cas d'exercice conjoint de l'autorité parentale, les soins courants et les vaccinations obligatoires constituent généralement des actes usuels pouvant être réalisés avec l'accord d'un seul parent. Les actes non usuels, notamment certaines interventions chirurgicales programmées, nécessitent en principe l'accord des deux parents.",
+    "raison": "ERREUR JURIDIQUE : les vaccinations obligatoires sont expressément citées parmi les actes usuels. La qualification des autres actes dépend de leur nature et de leur contexte. https://www.service-public.gouv.fr/particuliers/vosdroits/F3133"
+  },
+  {
+    "slug": "garde-enfants-parents-separes-crise",
+    "avant": "Multipliez les canaux (SMS, appel, courriel, proche commun), documentez chaque tentative et informez l'école.",
+    "apres": "Utilisez les canaux de communication autorisés, documentez vos tentatives et informez l'école si nécessaire. Respectez les interdictions de contact, les mesures de protection et les éventuelles autorisations judiciaires de dissimulation d'adresse.",
+    "raison": "Les démarches de communication doivent rester compatibles avec les décisions judiciaires protégeant le parent et l'enfant. https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049294125"
+  },
+  {
+    "slug": "garde-enfants-parents-separes-crise",
+    "avant": "Ministère de la Justice, Guide de l'autorité parentale, 2023",
+    "apres": "Service Public, Autorité parentale en cas de séparation des parents, https://www.service-public.gouv.fr/particuliers/vosdroits/F3133 ; Service Public, Non-représentation d'enfant, https://www.service-public.gouv.fr/particuliers/vosdroits/F39754 ; Code de la santé publique, article R. 4127-42",
+    "raison": "La référence bibliographique initiale est insuffisamment précise et son titre exact ainsi que sa date n'ont pas pu être confirmés. Remplacement par des références officielles effectivement identifiées et directement applicables. https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043588175"
+  },
+  {
+    "slug": "penurie-carburant-essence-gazole-que-faire",
+    "avant": "Une station peut manquer temporairement d'un carburant sans être entièrement à sec.",
+    "apres": "Une station peut manquer temporairement d'un carburant sans être entièrement à sec. Dans les statistiques gouvernementales, une station n'est pas considérée en rupture d'essence si elle dispose encore d'une autre catégorie d'essence parmi celles qu'elle distribue. Vérifiez donc la disponibilité du carburant compatible avec votre véhicule.",
+    "raison": "Précision indispensable pour interpréter les statistiques officielles de rupture. Le suivi d'environ 9 900 stations est confirmé. https://www.prix-carburants.gouv.fr/disponibilites-carburants ; https://www.info.gouv.fr/public/index.php/actualite/prix-des-carburants-500-controles-dans-les-stations-service"
+  },
+  {
+    "slug": "penurie-carburant-essence-gazole-que-faire",
+    "avant": "Après ingestion de carburant, ne provoquez pas de vomissement et contactez immédiatement un centre antipoison ou le 15 en présence de symptômes graves.",
+    "apres": "Après ingestion de carburant, ne provoquez pas de vomissement et ne donnez rien à boire. Si la personne est consciente, rincez sa bouche puis faites-la recracher. Contactez immédiatement un centre antipoison, même en l'absence de symptômes. En cas de difficulté respiratoire, de trouble de conscience ou de détresse grave, appelez le 15 ou le 112.",
+    "raison": "OMISSION MÉDICALE IMPORTANTE : boire ou vomir augmente notamment le risque de passage du carburant dans les poumons et de pneumopathie chimique. ANSES : https://www.anses.fr/fr/actualite/siphonnage-carburant-attention-risque-dintoxication ; Assurance Maladie : https://www.ameli.fr/assure/sante/urgence/accidents-domestiques/intoxication-voie-orale-ingestion"
+  },
+  {
+    "slug": "penurie-carburant-essence-gazole-que-faire",
+    "avant": "Ministère de l'Agriculture, Professionnels, consommateurs : les précautions à prendre en cas de canicule, https://agriculture.gouv.fr/professionnels-particuliers-les-precautions-prendre-en-cas-de-vague-de-chaleur",
+    "apres": "ANSES, Siphonnage de carburant : attention au risque d'intoxication, https://www.anses.fr/fr/actualite/siphonnage-carburant-attention-risque-dintoxication",
+    "raison": "RÉFÉRENCE HORS SUJET : les recommandations relatives à la canicule ne justifient pas les conseils concernant la pénurie de carburant. La référence ANSES apporte une justification directe aux consignes toxicologiques."
+  },
+  {
+    "slug": "canicule-animaux-elevage-compagnie-protection",
+    "avant": "Vérifiez les alarmes et les possibilités de ventilation de remplacement.",
+    "apres": "Vérifiez les alarmes et les possibilités de ventilation de remplacement. Lorsque la santé et le bien-être des animaux dépendent d'une ventilation artificielle, la réglementation impose un système de secours approprié et une alarme de défaillance testée régulièrement.",
+    "raison": "OMISSION RÉGLEMENTAIRE : il ne s'agit pas d'une simple précaution facultative. Arrêté du 25 octobre 1982 relatif à l'élevage, à la garde et à la détention des animaux, annexe I : https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000020874124"
+  },
+  {
+    "slug": "canicule-animaux-elevage-compagnie-protection",
+    "avant": "Surveillez régulièrement le comportement et l'état général des animaux.",
+    "apres": "Surveillez au minimum quotidiennement l'état des animaux et leurs conditions d'hébergement. Renforcez cette surveillance aux heures les plus chaudes et immédiatement en cas de panne de ventilation ou d'abreuvement.",
+    "raison": "Le ministère de l'Agriculture prévoit une surveillance au moins quotidienne des conditions d'hébergement et une vigilance renforcée pendant les heures les plus chaudes. https://agriculture.gouv.fr/canicule-les-detenteurs-danimaux-invites-a-la-plus-grande-vigilance"
+  },
+  {
+    "slug": "canicule-animaux-elevage-compagnie-protection",
+    "avant": "Des dérogations réglementaires existent.",
+    "apres": "Consultez la dernière carte de vigilance publiée la veille du transport. L'interdiction ne s'applique notamment pas aux véhicules équipés des dispositifs réglementaires de régulation thermique, ni aux transports de trois animaux au maximum. Certains déplacements directs justifiés par un avis vétérinaire ou autorisés par le préfet pour la protection animale sont également exemptés.",
+    "raison": "Les horaires de 13 h à 18 h et la date du 22 juillet 2019 sont exacts. Les conditions d'application et exceptions doivent cependant être précisées. Arrêté du 22 juillet 2019, articles 1 et 2 : https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038800051"
+  },
+  {
+    "slug": "canicule-animaux-elevage-compagnie-protection",
+    "avant": "Suivez ses instructions de refroidissement adaptées à l'espèce.",
+    "apres": "Commencez immédiatement un refroidissement adapté à l'espèce, sans attendre l'arrivée du vétérinaire. Pour un chien ou un chat, utilisez de l'eau fraîche et favorisez la ventilation. Organisez une prise en charge vétérinaire urgente, même si l'animal semble récupérer après le refroidissement.",
+    "raison": "OMISSION VÉTÉRINAIRE IMPORTANTE : un coup de chaleur nécessite un refroidissement immédiat et une prise en charge vétérinaire, en raison notamment du risque de complications retardées. École nationale vétérinaire de Toulouse : https://envt.fr/actualites/periode-de-fortes-chaleurs-comment-proteger-son-animal-de-compagnie-2026/"
+  },
+  {
+    "slug": "canicule-animaux-elevage-compagnie-protection",
+    "avant": "En cas de mortalité inhabituelle dans un élevage, contactez le vétérinaire et, selon la situation, la direction départementale chargée de la protection des populations.",
+    "apres": "En cas de mortalité inhabituelle dans un élevage, sollicitez immédiatement votre vétérinaire afin d'évaluer la cause, la gravité et les besoins de collecte. Prévenez sans délai l'équarrisseur selon les modalités sanitaires applicables et contactez les services départementaux compétents si nécessaire.",
+    "raison": "Le ministère de l'Agriculture prévoit expressément l'intervention du vétérinaire et l'information sans délai de l'équarrisseur. FAQ officielle du 29 juin 2026 : https://agriculture.gouv.fr/foire-aux-questions-canicule-et-surmortalite-animale-en-elevage"
+  },
+  {
+    "slug": "canicule-animaux-elevage-compagnie-protection",
+    "avant": "N'enfouissez pas les cadavres d'animaux d'élevage sans autorisation lorsqu'elle est requise.",
+    "apres": "Ne procédez pas de votre propre initiative à l'enfouissement des cadavres d'animaux d'élevage relevant de la filière d'équarrissage. Les dérogations exceptionnelles sont encadrées par les autorités compétentes et soumises à des conditions sanitaires et environnementales.",
+    "raison": "La formulation initiale peut laisser croire que l'enfouissement est libre en dehors de certains cas. Le ministère décrit cette solution comme une dérogation exceptionnelle : https://agriculture.gouv.fr/foire-aux-questions-canicule-et-surmortalite-animale-en-elevage"
+  },
+  {
+    "slug": "canicule-animaux-elevage-compagnie-protection",
+    "avant": "Si vous observez un animal en détresse dans un véhicule, alertez les secours.",
+    "apres": "Si vous observez un animal en détresse dans un véhicule, alertez immédiatement la police ou la gendarmerie au 17 ou au 112, indiquez la localisation exacte et l'immatriculation, puis suivez leurs instructions. Une intervention sur le véhicule est juridiquement encadrée.",
+    "raison": "Précision opérationnelle et juridique : Service Public rappelle les conditions entourant l'intervention lorsqu'un animal est enfermé dans un véhicule en plein soleil. https://www.service-public.gouv.fr/particuliers/vosdroits/F34877 ; https://www.service-public.gouv.fr/particuliers/vosdroits/F33953"
+  },
+  {
+    "slug": "canicule-animaux-elevage-compagnie-protection",
+    "avant": "Ministère de l'Agriculture, Canicule : les détenteurs d'animaux invités à la plus grande vigilance, 2026, https://agriculture.gouv.fr/canicule-les-detenteurs-danimaux-invites-la-plus-grande-vigilance",
+    "apres": "Ministère de l'Agriculture, Canicule : les détenteurs d'animaux invités à la plus grande vigilance, 2026, https://agriculture.gouv.fr/canicule-les-detenteurs-danimaux-invites-a-la-plus-grande-vigilance ; École nationale vétérinaire de Toulouse, Période de fortes chaleurs : comment protéger son animal de compagnie ?, 2026, https://envt.fr/actualites/periode-de-fortes-chaleurs-comment-proteger-son-animal-de-compagnie-2026/",
+    "raison": "URL INCORRECTE : la référence ministérielle initiale omet le segment « a » dans son adresse. L'adresse corrigée a effectivement été ouverte. Ajout d'une source vétérinaire publique spécifiquement consacrée aux animaux de compagnie et aux gestes de premiers secours."
+  }
+]
