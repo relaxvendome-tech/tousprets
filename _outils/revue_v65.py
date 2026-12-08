@@ -63,3 +63,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+    import dedup_v72; dedup_v72.main()
