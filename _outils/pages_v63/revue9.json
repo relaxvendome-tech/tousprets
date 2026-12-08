@@ -1,0 +1,224 @@
+[
+  {
+    "slug": "etouffement-adulte-enfant",
+    "avant": "Demandez simultanément à un témoin de contacter les secours.",
+    "apres": "Demandez simultanément à un témoin de contacter les secours. Si vous êtes seul, commencez immédiatement les manœuvres de désobstruction et utilisez, dès que possible, le haut-parleur de votre téléphone pour obtenir l'assistance du service d'urgence.",
+    "raison": "DGSCGC, référentiel national PSC, conduite à tenir devant une obstruction complète des voies aériennes : https://www.securite-civile.interieur.gouv.fr/documentation/secourisme-et-associations/secourisme-references-techniques-nationales.html"
+  },
+  {
+    "slug": "etouffement-adulte-enfant",
+    "avant": "Si la victime retrouve une respiration normale, une toux efficace ou expulse l'objet, cessez les manœuvres.",
+    "apres": "Si la victime retrouve une respiration normale, une toux efficace ou expulse l'objet, cessez les manœuvres. Une consultation médicale est recommandée après des compressions abdominales ou thoraciques, notamment en raison du risque de lésions internes ou de persistance d'un fragment dans les voies respiratoires.",
+    "raison": "DGSCGC, surveillance après désobstruction des voies aériennes : https://www.securite-civile.interieur.gouv.fr/documentation/secourisme-et-associations/secourisme-references-techniques-nationales.html"
+  },
+  {
+    "slug": "etouffement-bebe-nourrisson",
+    "avant": "Le 114 est destiné notamment aux personnes sourdes ou malentendantes.",
+    "apres": "Le 114 est accessible aux personnes sourdes, sourdaveugles, malentendantes et aphasiques, ainsi que par SMS à toute personne en situation d'urgence qui ne peut pas parler.",
+    "raison": "Service Public, conditions d'accès au 114 : https://www.service-public.gouv.fr/particuliers/vosdroits/F33954"
+  },
+  {
+    "slug": "etouffement-bebe-nourrisson",
+    "avant": "Écartez les aliments ronds, durs ou particulièrement difficiles à mâcher lorsqu'ils sont inadaptés à son âge.",
+    "apres": "Écartez les aliments ronds, durs ou particulièrement difficiles à mâcher lorsqu'ils sont inadaptés à son âge. Ne donnez pas de fruits à coque entiers à un jeune enfant et adaptez la découpe des raisins, tomates cerises et autres aliments de forme arrondie.",
+    "raison": "Assurance Maladie, prévention des accidents domestiques et des étouffements du jeune enfant : https://www.ameli.fr/assure/sante/enfants/situations-urgence"
+  },
+  {
+    "slug": "evacuation-personne-mobilite-reduite",
+    "avant": "N'utilisez pas un ascenseur ordinaire pendant un incendie.",
+    "apres": "N'utilisez pas un ascenseur ordinaire pendant un incendie. Seuls certains équipements spécifiquement conçus pour l'évacuation peuvent être utilisés conformément aux consignes de sécurité du bâtiment et sous la conduite des personnes habilitées.",
+    "raison": "Légifrance, règlement de sécurité contre les risques d'incendie dans les établissements recevant du public : https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000290033"
+  },
+  {
+    "slug": "evacuation-personne-mobilite-reduite",
+    "avant": "Les personnes dépendantes d'une assistance médicale vitale doivent disposer d'un protocole spécifique défini avec leur équipe soignante.",
+    "apres": "Les personnes dépendantes d'une assistance médicale vitale doivent disposer d'un protocole spécifique défini avec leur équipe soignante. Les patients répondant aux critères du dispositif Patient à haut risque vital peuvent demander leur inscription auprès de l'ARS. Cette inscription facilite l'information mais ne garantit pas une alimentation électrique permanente ni une évacuation prioritaire automatique.",
+    "raison": "Enedis, dispositif d'enregistrement des patients à haut risque vital : https://www.enedis.fr/faq/coupure-de-courant/vous-etes-un-patient-haut-risque-vital-phrv-comment-vous-enregistrer"
+  },
+  {
+    "slug": "feu-casserole-debut-incendie",
+    "avant": "Coupez la chaleur sous la casserole, et la hotte si elle fonctionne.",
+    "apres": "Coupez la source de chaleur et la hotte uniquement si leurs commandes restent accessibles sans vous approcher dangereusement des flammes. Si le feu s'étend ou rend cette intervention dangereuse, évacuez immédiatement et appelez les pompiers.",
+    "raison": "INRS, priorité à la sécurité des personnes lors d'une intervention sur un début d'incendie : https://www.inrs.fr/risques/incendie-lieu-travail/evacuation-intervention-consignes-securite.html"
+  },
+  {
+    "slug": "feu-casserole-debut-incendie",
+    "avant": "Jetez de l'eau à la base des flammes, près du sol, pas sur le haut du feu.",
+    "apres": "N'utilisez de l'eau que sur un feu naissant de matériaux solides ordinaires, comme le papier ou le bois, lorsqu'aucun danger électrique, chimique ou lié à des liquides inflammables n'est présent. N'utilisez jamais d'eau sur de l'huile en feu. Au moindre doute sur la nature du combustible, renoncez à intervenir.",
+    "raison": "INRS, classes de feu et agents extincteurs compatibles : https://www.inrs.fr/risques/incendie-lieu-travail/evacuation-intervention-consignes-securite.html"
+  },
+  {
+    "slug": "feu-casserole-debut-incendie",
+    "avant": "Si le feu vient d'un appareil électrique, coupez d'abord le courant au disjoncteur.",
+    "apres": "Si le feu vient d'un appareil électrique, coupez le courant au disjoncteur uniquement si celui-ci est accessible sans danger. Utilisez exclusivement un extincteur adapté à la situation, si vous savez vous en servir. Ne vous exposez jamais aux flammes ou aux fumées pour atteindre le tableau électrique.",
+    "raison": "INRS, choix des moyens d'extinction selon la nature du feu et les risques électriques : https://www.inrs.fr/risques/incendie-lieu-travail/evacuation-intervention-consignes-securite.html"
+  },
+  {
+    "slug": "feu-casserole-debut-incendie",
+    "avant": "Si la fumée passe sous la porte d'entrée et que la porte est chaude",
+    "apres": "Si la porte d'entrée est chaude ou si les parties communes sont envahies par les fumées",
+    "raison": "Les deux conditions ne doivent pas être réunies pour renoncer à traverser une circulation dangereuse. Fédération nationale des sapeurs-pompiers de France, prévention des incendies domestiques : https://www.pompiers.fr/sites/default/files/publications/file/sqv_incendiedom.pdf"
+  },
+  {
+    "slug": "feu-de-foret-que-faire",
+    "avant": "Respirez près du sol à travers un linge humide en cas de fumée",
+    "apres": "En présence de fumée, éloignez-vous autant que possible de la zone enfumée et respirez près du sol si nécessaire. Un linge humide peut limiter certaines irritations, mais ne protège pas du monoxyde de carbone ni de l'ensemble des gaz toxiques. Signalez immédiatement aux secours toute pénétration importante de fumées dans votre abri.",
+    "raison": "Ministère de la Santé, risques sanitaires liés aux fumées des incendies : https://sante.gouv.fr/actualites-presse/actualites-du-ministere/article/foire-aux-questions-sur-les-incendies-en-nouvelle-aquitaine"
+  },
+  {
+    "slug": "feu-de-foret-que-faire",
+    "avant": "Arrosez les abords et la façade avant l'arrivée des fumées si l'eau est disponible",
+    "apres": "N'arrosez les abords du bâtiment avant le passage du feu que si les conditions le permettent sans aucune exposition dangereuse et conformément aux consignes locales. Rentrez le tuyau d'arrosage avant l'arrivée du feu afin de pouvoir l'utiliser après son passage, si les autorités autorisent votre sortie.",
+    "raison": "Service Public, préparation et conduite à tenir face aux feux de forêt : https://www.service-public.gouv.fr/particuliers/actualites/A15819"
+  },
+  {
+    "slug": "feu-de-foret-que-faire",
+    "avant": "et sur 10 mètres de part et d'autre des voies d'accès privées",
+    "apres": "et sur une profondeur pouvant atteindre 10 mètres de part et d'autre des voies d'accès privées, selon les prescriptions préfectorales applicables",
+    "raison": "Service Public, obligation légale de débroussaillement et profondeur maximale le long des voies d'accès : https://www.service-public.gouv.fr/particuliers/vosdroits/F33298"
+  },
+  {
+    "slug": "fievre-adulte-enfant-mesures-surveillance",
+    "avant": "Chez l'enfant, utilisez une dose adaptée à son poids réel.",
+    "apres": "Chez l'enfant, utilisez une dose adaptée à son poids réel, avec le dispositif doseur correspondant exactement au médicament utilisé. Ne réutilisez pas la pipette d'un autre médicament ou d'une présentation de concentration différente.",
+    "raison": "Assurance Maladie, bon usage des médicaments contre la fièvre chez l'enfant : https://www.ameli.fr/assure/sante/themes/fievre-enfant/bons-reflexes-cas-faut-consulter"
+  },
+  {
+    "slug": "fievre-adulte-enfant-mesures-surveillance",
+    "avant": "Des convulsions prolongées ou répétées.",
+    "apres": "Des convulsions prolongées ou répétées. Pendant une convulsion, protégez la personne des chocs, notez l'heure de début, ne bloquez pas ses mouvements et ne placez aucun objet dans sa bouche. Appelez le 15 notamment lors d'une première crise, d'une crise durant plus de cinq minutes ou d'une récupération anormale.",
+    "raison": "Assurance Maladie, convulsions fébriles de l'enfant et signes nécessitant une prise en charge urgente : https://www.ameli.fr/assure/sante/urgence/bebe-enfant/convulsions-febriles-enfant"
+  },
+  {
+    "slug": "fievre-adulte-enfant-mesures-surveillance",
+    "avant": "Ne retardez jamais une consultation nécessaire pour attendre son effet.",
+    "apres": "Ne retardez jamais une consultation nécessaire pour attendre son effet. Une consultation est notamment nécessaire si la fièvre persiste plus de deux jours chez un enfant de moins de deux ans, plus de trois jours chez un enfant plus âgé, ou réapparaît après avoir disparu depuis plus de 24 heures.",
+    "raison": "Assurance Maladie, délais de consultation en cas de fièvre chez l'enfant : https://www.ameli.fr/assure/sante/themes/fievre-enfant/bons-reflexes-cas-faut-consulter"
+  },
+  {
+    "slug": "fievre-nourrisson-moins-trois-mois",
+    "avant": "Une consultation urgente reste nécessaire pour toute fièvre avant trois mois.",
+    "apres": "Une consultation urgente reste nécessaire pour toute fièvre avant trois mois, dès 38 °C. Contactez sans attendre un médecin ou le 15 pour être orienté vers une structure adaptée, particulièrement la nuit, le week-end ou lorsque les services habituels sont indisponibles.",
+    "raison": "Assurance Maladie, consultation urgente pour toute fièvre chez un nourrisson de moins de trois mois : https://www.ameli.fr/assure/sante/themes/fievre-enfant/bons-reflexes-cas-faut-consulter"
+  },
+  {
+    "slug": "fievre-nourrisson-moins-trois-mois",
+    "avant": "Une mesure fiable permet de communiquer des informations utiles au professionnel de santé.",
+    "apres": "Une mesure fiable permet de communiquer des informations utiles au professionnel de santé. Ne donnez aucun médicament à un nouveau-né sans avis médical et ne retardez pas son évaluation pour tenter de faire baisser sa température.",
+    "raison": "Assurance Maladie, précautions médicales propres au nouveau-né : https://www.ameli.fr/assure/sante/themes/suivi-medical-de-l-enfant-et-de-l-adolescent/examen-du-nourrisson-dans-les-8-jours-qui-suivent-sa-naissance"
+  },
+  {
+    "slug": "fievre-nourrisson-moins-trois-mois",
+    "avant": "Les personnes sourdes ou malentendantes peuvent joindre le 114.",
+    "apres": "Les personnes sourdes, sourdaveugles, malentendantes et aphasiques peuvent joindre le 114. Le service est également accessible par SMS aux personnes qui ne peuvent pas parler dans une situation d'urgence.",
+    "raison": "Service Public, accès au service Urgence 114 : https://www.service-public.gouv.fr/particuliers/vosdroits/F33954"
+  },
+  {
+    "slug": "fissures-batiment-risque-effondrement",
+    "avant": "Toutefois, aucun de ces signes ne constitue isolément un diagnostic définitif.",
+    "apres": "Toutefois, aucun de ces signes ne constitue isolément un diagnostic définitif. Un seul signe majeur, notamment un affaissement soudain ou un déplacement visible d'un mur, peut suffire à justifier une évacuation immédiate. N'attendez pas l'apparition de plusieurs signes concordants.",
+    "raison": "Service Public, procédure de mise en sécurité des immeubles présentant un danger : https://www.service-public.gouv.fr/particuliers/vosdroits/F16104"
+  },
+  {
+    "slug": "fissures-batiment-risque-effondrement",
+    "avant": "Cette procédure peut notamment conduire à imposer des travaux, une interdiction temporaire d'accès ou une évacuation.",
+    "apres": "Cette procédure peut notamment conduire à imposer des travaux, une interdiction temporaire d'accès ou une évacuation. Selon le contenu de l'arrêté de mise en sécurité, les occupants peuvent bénéficier d'une suspension du loyer et d'une obligation d'hébergement ou de relogement à la charge de la personne responsable. Demandez conseil à la mairie avant toute interruption unilatérale du paiement du loyer.",
+    "raison": "Service Public, droits des occupants d'un logement faisant l'objet d'un arrêté de mise en sécurité : https://www.service-public.gouv.fr/particuliers/vosdroits/F16104"
+  },
+  {
+    "slug": "fortes-chaleurs-travail",
+    "avant": "Elles concernent les expositions professionnelles en intérieur comme en extérieur.",
+    "apres": "Elles concernent les expositions professionnelles en intérieur comme en extérieur. Les épisodes de chaleur intense visés par ces dispositions correspondent aux niveaux de vigilance jaune, orange et rouge de Météo-France. Les obligations de prévention ne commencent donc pas uniquement lorsque la vigilance orange est déclenchée.",
+    "raison": "Service Public, obligations de l'employeur en période de chaleur intense : https://www.service-public.gouv.fr/particuliers/actualites/A18326"
+  },
+  {
+    "slug": "fortes-chaleurs-travail",
+    "avant": "Il peut évoluer rapidement et nécessite une intervention urgente.",
+    "apres": "Il peut évoluer rapidement et nécessite une intervention urgente. N'administrez pas de paracétamol, d'aspirine ou d'anti-inflammatoires pour traiter l'élévation de température d'un coup de chaleur. Appelez le 15 ou le 112 et commencez immédiatement le refroidissement de la victime.",
+    "raison": "Assurance Maladie, prise en charge du coup de chaleur et médicaments déconseillés : https://www.ameli.fr/assure/sante/themes/canicule-chaleur/canicule-et-soins-urgents-epuisement-deshydratation-et-coup-de-chaleur"
+  },
+  {
+    "slug": "fortes-chaleurs-travail",
+    "avant": "Organisez une surveillance mutuelle et limitez les situations de travail isolé.",
+    "apres": "Organisez une surveillance mutuelle et limitez les situations de travail isolé. L'employeur doit prévoir des modalités de signalement des symptômes et de secours adaptées aux travailleurs isolés ou éloignés des structures de soins.",
+    "raison": "INRS, organisation de la prévention du travail à la chaleur : https://www.inrs.fr/risques/chaleur/ce-qu-il-faut-retenir.html"
+  },
+  {
+    "slug": "foule-mouvement-panique-ecrasement",
+    "avant": "Une évaluation médicale peut être nécessaire après la sortie de la foule.",
+    "apres": "Après une compression thoracique importante, demandez un avis médical même si aucune blessure externe n'est visible. En présence d'une difficulté respiratoire, d'une douleur thoracique, d'un malaise ou d'une perte de connaissance, appelez immédiatement le 15 ou le 112.",
+    "raison": "DGSCGC, reconnaissance des traumatismes graves et détresses vitales : https://www.securite-civile.interieur.gouv.fr/documentation/secourisme-et-associations/secourisme-references-techniques-nationales.html"
+  },
+  {
+    "slug": "foule-mouvement-panique-ecrasement",
+    "avant": "Les personnes sourdes ou malentendantes peuvent joindre le 114.",
+    "apres": "Les personnes sourdes, sourdaveugles, malentendantes et aphasiques peuvent joindre le 114. Le SMS au 114 est également accessible aux personnes qui ne peuvent pas parler dans une situation d'urgence.",
+    "raison": "Service Public, modalités d'accès au 114 : https://www.service-public.gouv.fr/particuliers/vosdroits/F33954"
+  },
+  {
+    "slug": "fr-alert-que-faire",
+    "avant": "Tous les téléphones présents dans la zone le reçoivent.",
+    "apres": "Les téléphones compatibles, allumés, correctement configurés et reliés à un réseau mobile opérationnel dans la zone concernée peuvent recevoir l'alerte. La réception n'est pas garantie sur tous les appareils.",
+    "raison": "Ministère de l'Intérieur, FAQ officielle FR-Alert, compatibilité des terminaux et fonctionnement des réseaux : https://www.fr-alert.gouv.fr/foire-aux-questions"
+  },
+  {
+    "slug": "fr-alert-que-faire",
+    "avant": "Si vous êtes sourd ou malentendant, utilisez le 114, joignable par SMS.",
+    "apres": "En cas d'urgence réelle, utilisez le 114 si vous êtes sourd, sourdaveugle, malentendant ou aphasique. Vous pouvez également envoyer un SMS au 114 si vous êtes dans l'impossibilité de parler.",
+    "raison": "Service Public, publics concernés et situations permettant l'utilisation du 114 : https://www.service-public.gouv.fr/particuliers/vosdroits/F33954"
+  },
+  {
+    "slug": "fr-alert-que-faire",
+    "avant": "Ne téléphonez pas aux secours sans urgence vitale : laissez les lignes libres.",
+    "apres": "Ne téléphonez pas aux secours pour demander des renseignements sur l'alerte : laissez les lignes libres. Appelez néanmoins immédiatement si une personne nécessite des secours, si un incendie se déclare ou si vous êtes directement menacé par un danger nécessitant une intervention.",
+    "raison": "Les numéros d'urgence ne sont pas réservés aux seules détresses vitales. Service Public, missions respectives du SAMU, des pompiers et des forces de l'ordre : https://www.service-public.gouv.fr/particuliers/vosdroits/F33954"
+  },
+  {
+    "slug": "fr-alert-que-faire",
+    "avant": "le message est diffusé par les antennes relais à tous les téléphones présents dans la zone en danger.",
+    "apres": "le message est diffusé par les antennes relais vers les téléphones compatibles présents dans la zone concernée. La diffusion cellulaire ne nécessite ni application, ni connexion Internet mobile active, ni inscription préalable. Le système peut également recourir à des SMS géolocalisés selon les modalités de déploiement.",
+    "raison": "Ministère de l'Intérieur, technologies de diffusion utilisées par FR-Alert : https://www.fr-alert.gouv.fr/foire-aux-questions"
+  },
+  {
+    "slug": "fracture-ouverte-fermee-immobilisation",
+    "avant": "Si la compression est impossible ou inefficace et que l'hémorragie concerne un membre, un garrot peut être indiqué.",
+    "apres": "Si une hémorragie importante d'un membre ne peut pas être maîtrisée par compression directe, ou si cette compression est impossible, posez un garrot conformément aux gestes de premiers secours et aux instructions du service d'urgence. Notez l'heure de pose et ne desserrez jamais vous-même le garrot.",
+    "raison": "DGSCGC, référentiel PSC, indications du garrot lors d'une hémorragie externe : https://www.securite-civile.interieur.gouv.fr/documentation/secourisme-et-associations/secourisme-references-techniques-nationales.html"
+  },
+  {
+    "slug": "fracture-ouverte-fermee-immobilisation",
+    "avant": "Les personnes sourdes ou malentendantes peuvent joindre le 114.",
+    "apres": "Les personnes sourdes, sourdaveugles, malentendantes et aphasiques peuvent joindre le 114. Ce service est également accessible par SMS aux personnes qui ne peuvent pas parler dans une situation d'urgence.",
+    "raison": "Service Public, accès au 114 : https://www.service-public.gouv.fr/particuliers/vosdroits/F33954"
+  },
+  {
+    "slug": "frigo-congelateur-coupure-electricite",
+    "avant": "le réfrigérateur doit rester à +4 °C au maximum",
+    "apres": "la zone la plus froide du réfrigérateur doit être maintenue à +4 °C au maximum",
+    "raison": "Anses, recommandation de température dans la zone la plus froide du réfrigérateur, qui dépend de la conception de l'appareil : https://www.anses.fr/fr/article/comment-bien-conserver-ses-aliments-ne-pas-interrompre-chaine-du-froid"
+  },
+  {
+    "slug": "frigo-congelateur-coupure-electricite",
+    "avant": "Si la coupure dépasse 4 heures, transférez les aliments du frigo dans une glacière avec des pains de glace",
+    "apres": "Si la coupure risque de dépasser quatre heures, transférez suffisamment tôt les aliments périssables dans une glacière contenant des pains de glace en quantité suffisante. Contrôlez sa température avec un thermomètre et maintenez-la à +4 °C au maximum. Une glacière sans réserve de froid suffisante ne garantit pas la sécurité des aliments.",
+    "raison": "Anses, maintien de la chaîne du froid et surveillance des températures : https://www.anses.fr/fr/article/comment-bien-conserver-ses-aliments-ne-pas-interrompre-chaine-du-froid"
+  },
+  {
+    "slug": "frigo-congelateur-coupure-electricite",
+    "avant": "un aliment décongelé ne se recongèle jamais.",
+    "apres": "un aliment décongelé ne doit pas être recongelé en l'état. Une préparation réalisée après cuisson complète d'un aliment décongelé dans des conditions sanitaires satisfaisantes peut éventuellement être congelée. La cuisson ne permet toutefois pas de récupérer un aliment devenu impropre à la consommation après une rupture de la chaîne du froid.",
+    "raison": "Anses, règles de décongélation, cuisson et conservation des aliments : https://www.anses.fr/fr/article/comment-bien-conserver-ses-aliments-ne-pas-interrompre-chaine-du-froid"
+  },
+  {
+    "slug": "frigo-congelateur-coupure-electricite",
+    "avant": "demandez conseil à votre pharmacien avant toute coupure prévisible.",
+    "apres": "demandez conseil à votre pharmacien avant toute coupure prévisible. Après une panne imprévue, communiquez-lui le nom exact du médicament, la durée de la coupure et les températures éventuellement mesurées. Ne jetez pas et n'interrompez pas un traitement indispensable sans avoir organisé une solution de remplacement.",
+    "raison": "Assurance Maladie, conservation des médicaments et risques liés aux températures élevées : https://www.ameli.fr/assure/sante/medicaments/effets-indesirables-et-interactions-lies-aux-medicaments/prevenir-risques-medicaments-canicule"
+  },
+  {
+    "slug": "fuite-gaz-odeur-gaz-que-faire",
+    "avant": "N'utilisez pas votre téléphone à l'intérieur de la zone concernée.",
+    "apres": "N'utilisez pas votre téléphone à l'intérieur de la zone concernée. N'actionnez aucun appareil électrique, même pour tenter de ventiler le logement. Privilégiez une ouverture manuelle des fenêtres uniquement si elle est réalisable immédiatement et sans danger, puis quittez les lieux.",
+    "raison": "EDF, consignes de sécurité en cas d'odeur ou de fuite de gaz : https://particulier.edf.fr/fr/accueil/aide-contact/faq/panne-urgence/fuite-de-gaz.html"
+  }
+]
