@@ -27,6 +27,7 @@ def main():
             p = os.path.join(ROOT, s + '.html')
             if not os.path.exists(p): ko.append((s, 'page absente')); continue
             t = open(p, encoding='utf-8').read(); done = False
+            if any(vb in t for vb in variants(b)) or any((vb[0].lower() + vb[1:]) in t for vb in variants(b) if vb): continue  # déjà appliquée (idempotence)
             for va, vb in zip(variants(a), variants(b)):
                 if va in t:
                     i = t.find(va); prev = t[:i].rstrip()[-1:]
