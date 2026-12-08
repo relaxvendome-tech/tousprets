@@ -10,8 +10,9 @@ françaises déjà traduites, et écrit sitemap-i18n.xml.
 Usage : python3 _outils/i18n/traduire.py [traduire|construire|tout]
 Variables : GEMINI_API_KEY, GEMINI_MODEL (défaut gemini-flash-latest), MAX_PAGES (défaut 40).
 """
-import hashlib, json, os, re, sys, time, urllib.request, urllib.error
+import functools, hashlib, json, os, re, sys, time, urllib.request, urllib.error
 from pathlib import Path
+print = functools.partial(print, flush=True)
 
 RACINE = Path(__file__).resolve().parents[2]
 CACHE = RACINE / "_outils/i18n/cache"
@@ -58,7 +59,7 @@ def appeler_gemini(html, lang):
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{modele}:generateContent"
     corps = {
         "contents": [{"parts": [{"text": PROMPT.format(lang=NOMS_LANGUE[lang]) + html}]}],
-        "generationConfig": {"temperature": 0.2, "maxOutputTokens": 65536},
+        "generationConfig": {"temperature": 0.2, "maxOutputTokens": 65536, "thinkingConfig": {"thinkingBudget": 0}},
     }
     req = urllib.request.Request(url, data=json.dumps(corps).encode(),
                                  headers={"Content-Type": "application/json", "x-goog-api-key": cle})
@@ -98,6 +99,8 @@ def traduire():
             out = appeler_gemini(src, lang)
         except urllib.error.HTTPError as e:
             print(f"  {lang}/{nom} : HTTP {e.code}")
+            if e.code in (500, 502, 503, 504):
+                time.sleep(30)  # surcharge passagère : réessayée au prochain passage
             if e.code == 429:
                 erreurs_quota += 1
                 if erreurs_quota >= 3:
