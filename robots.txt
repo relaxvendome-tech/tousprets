@@ -196,3 +196,4 @@ Allow: /
 Disallow: /_outils/
 
 Sitemap: https://tousprets.fr/sitemap.xml
+Sitemap: https://tousprets.fr/sitemap-i18n.xml
