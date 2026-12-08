@@ -38,8 +38,9 @@ def main():
             if not c:
                 print('carte absente :', g); continue
             c = re.sub(r'data-u="[^"]*"', 'data-u="%s"' % rid, c, count=1)
-            if '<img' not in c and g in P:
+            if g in P and ('<img' not in c or 'img/cards/' in c or 'wikimedia' in c):
                 q = P[g]
+                c = re.sub(r'<picture>.*?</picture>|<img [^>]*>', '', c, flags=re.S)
                 c = c.replace('<span class="gcard-b">', '<img src="%s" alt="%s" width="480" height="%d" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="gcard-b">'
                               % (esc(q['u480']), esc(q['alt']), q['h'] // 2), 1)
             items.append(c); total += 1
@@ -54,6 +55,8 @@ def main():
                          "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": "https://tousprets.fr/%s.html" % g}
                                              for i, g in enumerate([g for g in r['guides'] if g in cards])]})
         faqs += [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": rep}} for q, rep in r['faq']]
+    ap = re.search(r'<section id="apropos".*?</section>', s, re.S)
+    if not reste and ap: out.append(ap.group(0))
     if reste:
         links = ''.join('<li>%s</li>' % re.sub(r'<a class="gcard" href="([^"]+)"[^>]*>.*?<strong>(.*?)</strong>.*?</a>', r'<a href="\1">\2</a>', cards[k], flags=re.S) for k in reste)
         out.append('<section id="apropos" aria-labelledby="apropos-t"><h2 id="apropos-t">À propos de Tous prêts</h2><ul class="rub-links">%s</ul></section>' % links)

@@ -34,7 +34,7 @@ def load():
     out = {}
     for l in open(TSV, encoding='utf-8').read().strip().split('\n'):
         s, t, hh, lic, by, alt = l.split('\t')
-        out[s] = dict(t=t, h=int(hh), lic=lic, by=by, alt=alt, u=thumb(t), u480=thumb(t, 480), pg=page(t), lu=lic_url(lic))
+        out[s] = dict(t=t, h=int(hh), lic=lic, by=by, alt=alt, u=thumb(t), u480=thumb(t, 500), pg=page(t), lu=lic_url(lic))
     return out
 
 def esc(x): return html.escape(x, quote=True)
@@ -92,3 +92,23 @@ def apply_guides(P):
 if __name__ == '__main__':
     P = load()
     print('photos_v60 :', apply_guides(P), 'guides illustrés')
+
+def apply_cards(P):
+    """Cartes et vignettes des autres pages : le dessin img/cards/<slug>.svg devient la photo du guide."""
+    import glob
+    n = 0
+    for f in glob.glob(os.path.join(ROOT, '*.html')):
+        t = open(f, encoding='utf-8').read(); u = t
+        def rep(m):
+            k = m.group(1)
+            if k not in P or k.startswith('R-'): return m.group(0)
+            q = P[k]; attrs = re.sub(r'\s(?:width|height|alt|src)="[^"]*"', '', m.group(2))
+            hero = 'fetchpriority' in attrs
+            return '<img src="%s" alt="%s" width="%d" height="%d"%s referrerpolicy="no-referrer">' % (
+                esc(q['u'] if hero else q['u480']), esc(q['alt']), 960 if hero else 500, q['h'] if hero else round(q['h'] * 500 / 960), attrs.rstrip())
+        t = re.sub(r'<img src="img/cards/([\w-]+)\.svg"([^>]*)>', rep, t)
+        if t != u: open(f, 'w', encoding='utf-8').write(t); n += 1
+    return n
+
+if __name__ == '__main__':
+    print('cartes :', apply_cards(load()), 'pages')
