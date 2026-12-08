@@ -1,0 +1,398 @@
+[
+  {
+    "slug": "telephone-hors-ligne-applis-cartes-documents",
+    "avant": "ANSSI, Guide d'hygiène informatique, 2023",
+    "apres": "ANSSI, Guide d'hygiène informatique, 23 janvier 2017 ; CERT-FR, 10 bonnes pratiques pour l'utilisation des téléphones mobiles, 3 avril 2025",
+    "raison": "Date erronée du guide d'hygiène informatique. Références officielles : https://messervices.cyber.gouv.fr/guides/guide-dhygiene-informatique et https://www.cert.cyber.gouv.fr/dur/CERTFR-2025-DUR-001/"
+  },
+  {
+    "slug": "telephone-hors-ligne-applis-cartes-documents",
+    "avant": "cybermalveillance.gouv.fr, Sauvegarder ses données ; service-public.fr, Kit d'urgence",
+    "apres": "Cybermalveillance.gouv.fr, Pourquoi et comment bien gérer ses sauvegardes ? ; ministère de l'Intérieur, Kit d'urgence 72 h",
+    "raison": "Remplacement des références approximatives par les intitulés des publications officielles : https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/sauvegardes et https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/kit-durgence"
+  },
+  {
+    "slug": "telephone-hors-ligne-applis-cartes-documents",
+    "avant": "ARCEP, rapport qualité services mobiles 2023.",
+    "apres": "Arcep, Qualité des services mobiles en France hexagonale, 17 novembre 2026.",
+    "raison": "Actualisation de la référence avec la campagne de mesures 2026 : https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/qualite-des-services-mobiles-en-france-hexagonale-171126.html"
+  },
+  {
+    "slug": "telephone-hors-ligne-applis-cartes-documents",
+    "avant": "Le smartphone devient alors un simple appareil photo sans données.",
+    "apres": "Le smartphone perd l'accès aux services dépendant d'internet, mais conserve les fonctionnalités locales et, selon l'état des réseaux, les appels et les SMS.",
+    "raison": "Une interruption d'internet n'implique pas nécessairement une interruption de tous les services mobiles. Arcep : https://www.arcep.fr/nos-sujets/monreseaumobile-comparer-couverture-qualite-service-operateurs-mobiles.html"
+  },
+  {
+    "slug": "telephone-hors-ligne-applis-cartes-documents",
+    "avant": "Vérifiez l'espace de stockage disponible (au moins 5 Go libres).",
+    "apres": "Vérifiez que l'espace de stockage disponible suffit pour les cartes, documents et applications à conserver hors connexion.",
+    "raison": "Le seuil de 5 Go n'est étayé par aucune des références officielles citées et dépend des besoins de stockage. https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/sauvegardes"
+  },
+  {
+    "slug": "telephone-hors-ligne-applis-cartes-documents",
+    "avant": "Testez régulièrement le mode avion et la navigation GPS sans données.",
+    "apres": "Testez régulièrement le mode avion et la navigation GPS sans données. Désactivez ensuite le mode avion : il empêche la réception des alertes FR-Alert et des communications mobiles.",
+    "raison": "Omission importante : le mode avion empêche la réception des notifications FR-Alert. https://www.fr-alert.gouv.fr/foire-aux-questions"
+  },
+  {
+    "slug": "telephone-hors-ligne-applis-cartes-documents",
+    "avant": "Utilisez un dossier chiffré si l'appareil le permet.",
+    "apres": "Protégez les documents sensibles par chiffrement et verrouillez votre téléphone avec un code robuste. Conservez également une sauvegarde chiffrée sur un support externe déconnecté.",
+    "raison": "Les copies de pièces d'identité et les documents médicaux exigent une protection contre le vol et les accès non autorisés. https://www.cert.cyber.gouv.fr/dur/CERTFR-2025-DUR-001/ et https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/sauvegarde-des-donnees-numeriques"
+  },
+  {
+    "slug": "telephone-hors-ligne-applis-cartes-documents",
+    "avant": "Notez à la main les numéros essentiels : 15, 17, 18, 112, 114, 17Cyber.",
+    "apres": "Notez à la main les numéros d'urgence : 15, 17, 18, 112 et 114. Le service 17Cyber, accessible sur https://17cyber.gouv.fr, est une assistance en ligne et non un numéro de téléphone.",
+    "raison": "Erreur importante : 17Cyber ne doit jamais être présenté comme un numéro téléphonique. https://www.cybermalveillance.gouv.fr/tous-nos-contenus/17cyber-mon-assistance-en-ligne"
+  },
+  {
+    "slug": "telephone-hors-ligne-applis-cartes-documents",
+    "avant": "Selon l'ANSSI, la sauvegarde doit respecter le principe 3-2-1 : trois copies, deux supports, une hors ligne.",
+    "apres": "L'ANSSI recommande notamment la règle de sauvegarde 3-2-1 : conserver trois copies des données sur deux types de supports différents, dont une copie hors ligne. Vérifiez régulièrement que les fichiers sauvegardés peuvent être restaurés.",
+    "raison": "La règle constitue une bonne pratique de cybersécurité, non une obligation réglementaire générale pour les particuliers. https://monservicesecurise.cyber.gouv.fr/referentiel-mesures et https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/sauvegardes"
+  },
+  {
+    "slug": "telephone-hors-ligne-applis-cartes-documents",
+    "avant": "Radio à piles + SMS 114",
+    "apres": "Radio à piles et consignes des autorités ; FR-Alert si le réseau mobile fonctionne",
+    "raison": "Erreur grave : le 114 est un service d'urgence, pas un service d'information sur les crises. https://www.service-public.gouv.fr/particuliers/vosdroits/F33954 et https://www.fr-alert.gouv.fr/foire-aux-questions"
+  },
+  {
+    "slug": "telephone-hors-ligne-applis-cartes-documents",
+    "avant": "Une batterie externe de 10 000 mAh permet généralement plusieurs recharges partielles d'un smartphone.",
+    "apres": "L'autonomie apportée par une batterie externe dépend de sa capacité utile, du rendement de conversion, de son état et de la consommation du smartphone. Testez votre équipement avant la crise.",
+    "raison": "Aucun nombre de recharges ne peut être garanti à partir de la seule capacité nominale. Le kit officiel recommande un chargeur portable sans imposer de capacité. https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/kit-durgence"
+  },
+  {
+    "slug": "telephone-hors-ligne-applis-cartes-documents",
+    "avant": "Le SMS 114 reste accessible aux personnes sourdes ou malentendantes.",
+    "apres": "Le 114 est accessible gratuitement par SMS aux personnes sourdes, sourdaveugles, malentendantes ou aphasiques, ainsi qu'aux personnes en danger qui ne peuvent pas parler à voix haute, sous réserve que les SMS puissent être acheminés.",
+    "raison": "Public bénéficiaire incomplet et absence de précision sur la disponibilité du réseau. https://www.service-public.gouv.fr/particuliers/vosdroits/F33953"
+  },
+  {
+    "slug": "telephone-hors-ligne-applis-cartes-documents",
+    "avant": "En cas d'urgence vitale, appelez le 15, le 18 ou le 112.",
+    "apres": "En cas d'urgence vitale, appelez le 15, le 18 ou le 112. Si aucun appel ne peut aboutir, demandez à un tiers de chercher un moyen d'alerter les secours ou de rejoindre un point de secours accessible, sans s'exposer au danger.",
+    "raison": "Ajout d'une solution de dernier recours lorsque les communications sont totalement interrompues. https://www.securite-civile.interieur.gouv.fr/reagir"
+  },
+  {
+    "slug": "telephone-hors-ligne-applis-cartes-documents",
+    "avant": "Téléchargez les cartes de vos zones essentielles, un dossier local avec vos documents et ordonnances, un export de vos contacts et une radio.",
+    "apres": "Téléchargez les cartes de vos zones essentielles, enregistrez vos documents et ordonnances dans un dossier local sécurisé, exportez vos contacts et procurez-vous une radio à piles indépendante du smartphone.",
+    "raison": "Une application de radio sur internet ne fonctionne pas lors d'une interruption totale du réseau. https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/kit-durgence"
+  },
+  {
+    "slug": "telephone-hors-ligne-applis-cartes-documents",
+    "avant": "Notez à la main les numéros d'urgence : 15, 17, 18, 112, 114 et 17Cyber.",
+    "apres": "Notez à la main les numéros d'urgence : 15, 17, 18, 112 et 114. Pour une cybermalveillance, utilisez le service en ligne 17cyber.gouv.fr lorsque la connexion est disponible.",
+    "raison": "Seconde occurrence de la confusion entre numéro d'urgence et service numérique. https://www.cybermalveillance.gouv.fr/17cyber"
+  },
+  {
+    "slug": "telephone-hors-ligne-applis-cartes-documents",
+    "avant": "En mode avion et économie d'énergie, un smartphone récent peut tenir plusieurs jours en veille.",
+    "apres": "Le mode économie d'énergie peut prolonger l'autonomie, sans durée garantie. Ne laissez pas votre téléphone en mode avion lorsque vous devez pouvoir recevoir des alertes ou des appels importants.",
+    "raison": "L'autonomie varie selon l'appareil et le mode avion neutralise la réception de FR-Alert. https://www.fr-alert.gouv.fr/foire-aux-questions"
+  },
+  {
+    "slug": "sante-sans-internet-ordonnances-ameli",
+    "avant": "Assurance maladie, Ameli, Ordonnance et tiers payant, 2024",
+    "apres": "Assurance Maladie, Ordonnance numérique : un service qui facilite les échanges et le suivi des patients",
+    "raison": "La référence initiale ne permet pas d'identifier une publication officielle précise sous ce titre et à cette date. Publication identifiable : https://www.ameli.fr/pharmacien/exercice-professionnel/delivrance-produits-sante/regles-delivrance-prise-charge/ordonnance-numerique"
+  },
+  {
+    "slug": "sante-sans-internet-ordonnances-ameli",
+    "avant": "service-public.fr, Téléconsultation, 2024 ; Ordre national des pharmaciens",
+    "apres": "Service Public, Télésanté : télémédecine (téléconsultation, télésurveillance...), vérifié le 27 juin 2026 ; Assurance Maladie, Délivrance exceptionnelle sur la base d'une ordonnance expirée",
+    "raison": "Actualisation et identification précise des publications : https://www.service-public.gouv.fr/particuliers/vosdroits/F34696 et https://www.ameli.fr/pharmacien/exercice-professionnel/dispensation-prise-charge/regles-delivrance-prise-charge/delivrances-derogatoires/dispensation-exceptionnelle-ordonnance-expiree"
+  },
+  {
+    "slug": "sante-sans-internet-ordonnances-ameli",
+    "avant": "ministère de la Santé, Mon espace santé, 2022 ; Samu, numéro 15.",
+    "apres": "Assurance Maladie, Mon espace santé ; Service Public, Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ?, vérifié le 3 décembre 2026.",
+    "raison": "Remplacement de références génériques par des publications précisément identifiables. https://www.ameli.fr/assure/adresses-et-contacts/mon-espace-sante et https://www.service-public.gouv.fr/particuliers/vosdroits/F33954"
+  },
+  {
+    "slug": "sante-sans-internet-ordonnances-ameli",
+    "avant": "Les téléconsultations et Doctolib deviennent indisponibles : privilégiez le téléphone, le 15 en urgence vitale et le 114 pour les personnes sourdes ou malentendantes.",
+    "apres": "Les services de prise de rendez-vous en ligne, dont Doctolib, et les téléconsultations par internet peuvent devenir inaccessibles. Contactez votre médecin par téléphone si possible. Pour une urgence médicale ou un besoin de soins rapides sans solution disponible, appelez le 15. Le 114 par SMS est destiné aux personnes sourdes, sourdaveugles, malentendantes, aphasiques et aux personnes en danger ne pouvant pas parler.",
+    "raison": "Le 15 assure également l'accès au SAS et le 114 concerne un public plus large. Doctolib est une plateforme privée, non un service public de secours. https://www.service-public.gouv.fr/particuliers/vosdroits/F34696 et https://www.service-public.gouv.fr/particuliers/vosdroits/F33954"
+  },
+  {
+    "slug": "sante-sans-internet-ordonnances-ameli",
+    "avant": "Demandez à votre médecin une version papier de toute ordonnance en cours, en particulier pour les traitements chroniques.",
+    "apres": "Conservez l'exemplaire papier remis par votre prescripteur, y compris lorsqu'une ordonnance numérique est établie. Vérifiez sa validité et conservez également une copie de secours.",
+    "raison": "L'Assurance Maladie précise que l'exemplaire papier de l'ordonnance numérique continue d'être remis au patient. https://www.ameli.fr/pharmacien/exercice-professionnel/delivrance-produits-sante/regles-delivrance-prise-charge/ordonnance-numerique"
+  },
+  {
+    "slug": "sante-sans-internet-ordonnances-ameli",
+    "avant": "Gardez une réserve de médicaments adaptée à la durée prévisible de la coupure.",
+    "apres": "Anticipez le renouvellement de vos traitements avec votre médecin et votre pharmacien. Constituez une réserve adaptée à vos besoins dans le respect des prescriptions et des règles de délivrance, sans accumulation excessive.",
+    "raison": "Éviter le stockage excessif et les renouvellements anticipés non autorisés. https://www.ameli.fr/assure/sante/medicaments/utiliser-recycler-medicaments/lire-ordonnance-medicaments"
+  },
+  {
+    "slug": "sante-sans-internet-ordonnances-ameli",
+    "avant": "Notez la posologie sur une fiche à part.",
+    "apres": "Notez la posologie sur une fiche à part. Indiquez également les noms et dosages des médicaments, vos allergies connues, vos maladies importantes et les coordonnées de vos professionnels de santé.",
+    "raison": "Complément essentiel pour sécuriser la continuité des soins lorsque le dossier médical numérique est inaccessible. https://www.ameli.fr/assure/sante/medicaments/utiliser-recycler-medicaments/lire-ordonnance-medicaments"
+  },
+  {
+    "slug": "sante-sans-internet-ordonnances-ameli",
+    "avant": "Présentez l'ordonnance papier et la carte Vitale.",
+    "apres": "Présentez l'ordonnance papier et la carte Vitale. Si la facturation électronique est impossible, demandez au professionnel les modalités de remboursement différé ou de délivrance d'une feuille de soins papier. Conservez les justificatifs.",
+    "raison": "La panne de télétransmission ne supprime pas automatiquement la possibilité de remboursement. https://www.ameli.fr/assure/adresses-et-contacts/l-envoi-d-un-document/envoyer-une-feuille-de-soins"
+  },
+  {
+    "slug": "sante-sans-internet-ordonnances-ameli",
+    "avant": "Conservez vos identifiants Ameli hors ligne si nécessaire.",
+    "apres": "Ne stockez pas vos mots de passe ameli dans une note non protégée. Utilisez un gestionnaire de mots de passe sécurisé et conservez séparément vos documents médicaux indispensables.",
+    "raison": "Conseil initial insuffisamment sécurisé pour des identifiants donnant accès à des données sensibles. https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/51"
+  },
+  {
+    "slug": "sante-sans-internet-ordonnances-ameli",
+    "avant": "Notez les coordonnées de votre caisse primaire d'assurance maladie.",
+    "apres": "Notez les coordonnées de votre caisse primaire d'assurance maladie. En France métropolitaine, vous pouvez joindre l'Assurance Maladie au 3646, si le réseau téléphonique fonctionne, pour les questions administratives et non les urgences médicales.",
+    "raison": "Numéro officiel vérifié. Service gratuit, hors coût éventuel de l'appel. https://www.ameli.fr/assure/adresses-et-contacts/un-autre-sujet"
+  },
+  {
+    "slug": "sante-sans-internet-ordonnances-ameli",
+    "avant": "La téléconsultation ne remplace pas une urgence vitale : appelez le 15.",
+    "apres": "En cas d'urgence médicale, appelez le 15. Si vous avez besoin de soins rapidement et que votre médecin est indisponible, le Service d'accès aux soins (SAS), également accessible au 15, peut vous orienter.",
+    "raison": "Le 15 n'est plus réservé aux seules urgences vitales. https://www.service-public.gouv.fr/particuliers/vosdroits/F33954"
+  },
+  {
+    "slug": "sante-sans-internet-ordonnances-ameli",
+    "avant": "Personne sourde ou malentendante",
+    "apres": "Personne sourde, sourdaveugle, malentendante, aphasique ou en danger ne pouvant pas parler",
+    "raison": "Élargissement nécessaire de la catégorie associée au 114 dans le tableau. https://www.service-public.gouv.fr/particuliers/vosdroits/F33953"
+  },
+  {
+    "slug": "sante-sans-internet-ordonnances-ameli",
+    "avant": "Indiquez votre adresse précise, le nombre de personnes et la nature de l'urgence.",
+    "apres": "Indiquez votre adresse précise, le nombre de personnes et la nature de l'urgence. Précisez l'état des victimes, les dangers éventuels et votre numéro de rappel. Suivez les instructions du service de secours et ne raccrochez pas avant d'y être invité.",
+    "raison": "Informations indispensables à la régulation des secours. https://www.service-public.gouv.fr/particuliers/vosdroits/F33954"
+  },
+  {
+    "slug": "sante-sans-internet-ordonnances-ameli",
+    "avant": "Vérifiez l'autonomie des dispositifs médicaux électriques.",
+    "apres": "Vérifiez l'autonomie des dispositifs médicaux électriques. Définissez à l'avance avec votre équipe soignante et votre prestataire une solution de secours adaptée, notamment pour l'oxygénothérapie, la ventilation assistée et les équipements indispensables au maintien des fonctions vitales.",
+    "raison": "L'autonomie seule ne constitue pas un plan de continuité médicale. https://sante.gouv.fr/ministere/formulaires/formulaires-sante-10497/certificats-medicaux/article/malades-a-haut-risque-vital"
+  },
+  {
+    "slug": "sante-sans-internet-ordonnances-ameli",
+    "avant": "Contactez le prestataire médical en cas de doute.",
+    "apres": "Contactez le prestataire médical en cas de doute. Si vous dépendez d'un dispositif vital électrique à domicile, demandez à votre médecin si vous êtes éligible au dispositif d'information des patients à haut risque vital auprès de l'ARS. Ce dispositif ne garantit ni une alimentation électrique permanente ni un rétablissement prioritaire.",
+    "raison": "Omission majeure du dispositif français d'information des patients à haut risque vital. https://sante.gouv.fr/ministere/formulaires/formulaires-sante-10497/article/patients-a-haut-risque-vital"
+  },
+  {
+    "slug": "sante-sans-internet-ordonnances-ameli",
+    "avant": "En cas d'interruption menaçant la santé, appelez le 15.",
+    "apres": "En cas d'interruption menaçant la santé, appelez le 15. N'attendez pas l'épuisement des batteries d'un appareil vital pour demander de l'aide. Si les communications sont interrompues, faites rechercher un moyen d'alerter les secours sans laisser seule une personne en danger.",
+    "raison": "Anticipation indispensable pour prévenir une interruption critique de traitement. https://sante.gouv.fr/ministere/formulaires/formulaires-sante-10497/certificats-medicaux/article/malades-a-haut-risque-vital"
+  },
+  {
+    "slug": "sante-sans-internet-ordonnances-ameli",
+    "avant": "Certains médicaments peuvent être délivrés sans ordonnance, mais les traitements chroniques nécessitent une prescription.",
+    "apres": "Certains médicaments sont disponibles sans ordonnance. Pour certains traitements chroniques, le pharmacien peut exceptionnellement prolonger une délivrance sur présentation d'une ordonnance expirée, dans la limite de trois mois supplémentaires et sous conditions réglementaires. Certains médicaments sont exclus de ce dispositif.",
+    "raison": "Omission d'une possibilité légale particulièrement importante en situation de crise. https://www.ameli.fr/pharmacien/exercice-professionnel/dispensation-prise-charge/regles-delivrance-prise-charge/delivrances-derogatoires/dispensation-exceptionnelle-ordonnance-expiree"
+  },
+  {
+    "slug": "sante-sans-internet-ordonnances-ameli",
+    "avant": "Le 15 est le numéro du SAMU pour les urgences vitales.",
+    "apres": "Le 15 permet de joindre le SAMU pour les urgences médicales et le Service d'accès aux soins pour une orientation médicale rapide lorsque nécessaire.",
+    "raison": "Correction de la présentation trop restrictive du 15. https://www.service-public.gouv.fr/particuliers/vosdroits/F33954"
+  },
+  {
+    "slug": "sante-sans-internet-ordonnances-ameli",
+    "avant": "Pour les personnes sourdes ou malentendantes, utilisez le 114 par SMS.",
+    "apres": "Les personnes sourdes, sourdaveugles, malentendantes, aphasiques et les personnes en danger ne pouvant pas parler peuvent utiliser le 114 par SMS si le service SMS est disponible.",
+    "raison": "Correction du périmètre des bénéficiaires et précision technique. https://www.service-public.gouv.fr/particuliers/vosdroits/F33953"
+  },
+  {
+    "slug": "demarches-administratives-argent-sans-internet",
+    "avant": "service-public.fr, Démarches administratives, 2024 ; Banque de France, Moyens de paiement, 2023",
+    "apres": "Service Public, site officiel de l'administration française ; Banque de France, Les pièces et les billets en euro et La carte de paiement",
+    "raison": "Les références initiales sont trop génériques et leurs dates ne sont pas suffisamment établies. https://www.service-public.gouv.fr/ et https://www.banque-france.fr/fr/a-votre-service/particuliers/mieux-connaitre-moyens-paiement/pieces-billets-en-euro et https://www.banque-france.fr/fr/a-votre-service/particuliers/mieux-connaitre-moyens-paiement/carte-paiement"
+  },
+  {
+    "slug": "demarches-administratives-argent-sans-internet",
+    "avant": "DGCCRF, Fraude bancaire ; cybermalveillance.gouv.fr, Fraude au faux conseiller bancaire ; ministère de l'Économie, Info escroqueries, 2024.",
+    "apres": "Cybermalveillance.gouv.fr, Que faire en cas de fraude au faux conseiller bancaire ? ; Service Public, Escroquerie ; ministère de l'Intérieur, plateforme Info-Escroqueries.",
+    "raison": "Les intitulés initiaux ne permettent pas tous d'identifier une publication datée précise. Info-Escroqueries relève de la police et de la gendarmerie nationales. https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/fraude-faux-conseiller-bancaire%3E et https://www.service-public.gouv.fr/particuliers/vosdroits/F1520 et https://www.service-public.gouv.fr/P10100"
+  },
+  {
+    "slug": "demarches-administratives-argent-sans-internet",
+    "avant": "Prévoyez un peu d'espèces et vérifiez le fonctionnement des cartes bancaires.",
+    "apres": "Conservez à l'avance une somme raisonnable d'argent liquide, adaptée aux dépenses essentielles de votre foyer, en petites coupures et en pièces. Les distributeurs et terminaux de paiement peuvent être indisponibles.",
+    "raison": "Le kit officiel prévoit de l'argent liquide en raison du risque d'indisponibilité des distributeurs. Aucun montant universel n'est imposé. https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/kit-durgence"
+  },
+  {
+    "slug": "demarches-administratives-argent-sans-internet",
+    "avant": "Consultez le distributeur automatique le plus proche.",
+    "apres": "Ne comptez pas sur un retrait pendant la panne : les distributeurs nécessitent une alimentation électrique et des communications avec les systèmes bancaires. Utilisez prioritairement les espèces préparées avant la crise.",
+    "raison": "Une autorisation bancaire préalable est nécessaire pour les retraits. https://www.banque-france.fr/fr/a-votre-service/particuliers/mieux-connaitre-moyens-paiement/carte-paiement"
+  },
+  {
+    "slug": "demarches-administratives-argent-sans-internet",
+    "avant": "Ne communiquez jamais de code bancaire à un interlocuteur inattendu.",
+    "apres": "Ne communiquez jamais votre code confidentiel, vos mots de passe ou vos codes de validation bancaire à un interlocuteur. Ne validez aucune opération à sa demande pour prétendument sécuriser votre compte et ne remettez jamais votre carte à un coursier.",
+    "raison": "Les fraudeurs peuvent usurper un numéro officiel ou se faire passer pour un interlocuteur attendu. https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/fraude-faux-conseiller-bancaire%3E"
+  },
+  {
+    "slug": "demarches-administratives-argent-sans-internet",
+    "avant": "FranceConnect, impots.gouv.fr, Ameli et les services de l'ANTS peuvent être inaccessibles.",
+    "apres": "FranceConnect, dispositif d'identification aux services publics en ligne, ainsi qu'impots.gouv.fr, le compte ameli et les téléservices de France Titres (ANTS) peuvent devenir inaccessibles.",
+    "raison": "FranceConnect est un dispositif d'identification et non un organisme administratif. France Titres est la dénomination actuelle utilisée pour l'ANTS. https://franceconnect.gouv.fr/ et https://www.france-services.gouv.fr/demarches-et-services"
+  },
+  {
+    "slug": "demarches-administratives-argent-sans-internet",
+    "avant": "Utilisez le téléphone ou les guichets lorsque c'est possible.",
+    "apres": "Utilisez le téléphone ou les guichets lorsque c'est possible. Repérez avant la crise la maison France services la plus proche. Ses conseillers peuvent vous accompagner dans vos démarches, sous réserve de la disponibilité des services concernés.",
+    "raison": "Omission d'un réseau public essentiel d'accompagnement administratif de proximité. https://www.france-services.gouv.fr/demarches-et-services"
+  },
+  {
+    "slug": "demarches-administratives-argent-sans-internet",
+    "avant": "Vérifiez les délais légaux sur service-public.fr dès le retour du réseau.",
+    "apres": "Vérifiez les délais légaux sur service-public.gouv.fr dès le retour du réseau. Si une échéance approche, contactez l'organisme sans attendre par un autre canal disponible.",
+    "raison": "Le domaine officiel est service-public.gouv.fr depuis le 1er octobre 2025. https://www.service-public.gouv.fr/particuliers/actualites/A18473"
+  },
+  {
+    "slug": "demarches-administratives-argent-sans-internet",
+    "avant": "Signalez les tentatives sur internet-signalement.gouv.fr et via 17Cyber.",
+    "apres": "Lorsque la connexion est rétablie, utilisez 17cyber.gouv.fr pour obtenir une assistance. PHAROS, accessible sur internet-signalement.gouv.fr, est destiné aux contenus et comportements illicites relevant de son périmètre. En cas d'escroquerie subie, déposez plainte auprès de la police ou de la gendarmerie, ou utilisez le téléservice adapté.",
+    "raison": "PHAROS, THESEE et 17Cyber ont des fonctions distinctes. Une demande d'assistance ne constitue pas automatiquement un dépôt de plainte. https://www.service-public.gouv.fr/particuliers/vosdroits/N31138 et https://www.cybermalveillance.gouv.fr/17cyber"
+  },
+  {
+    "slug": "demarches-administratives-argent-sans-internet",
+    "avant": "Les délais de recours doivent être respectés : conservez les preuves d'envoi.",
+    "apres": "Les délais de recours doivent être respectés : conservez les preuves d'envoi. En cas d'impossibilité technique, conservez également les captures d'écran horodatées, les messages d'erreur et les preuves de vos tentatives. Demandez à l'organisme les modalités alternatives de transmission ou une éventuelle prolongation.",
+    "raison": "Une panne n'entraîne pas automatiquement une suspension générale des délais. La possibilité d'une régularisation dépend de la procédure concernée. https://www.service-public.gouv.fr/"
+  },
+  {
+    "slug": "demarches-administratives-argent-sans-internet",
+    "avant": "Signalez toute opération frauduleuse sans délai.",
+    "apres": "Signalez toute opération frauduleuse sans délai à votre banque. Faites opposition à votre carte si elle est compromise, conservez les preuves et déposez plainte. N'attendez pas le retour d'internet si un contact téléphonique ou physique est possible.",
+    "raison": "Les mesures de protection bancaire doivent être immédiates et ne pas être reportées après la panne. https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/fraude-faux-conseiller-bancaire%3E"
+  },
+  {
+    "slug": "demarches-administratives-argent-sans-internet",
+    "avant": "Les paiements sans contact peuvent rester possibles si le terminal fonctionne.",
+    "apres": "Certains paiements par carte peuvent rester possibles hors connexion selon la carte, le terminal et les règles d'autorisation bancaire. Le sans-contact ne garantit pas qu'un paiement sera accepté lorsque les communications bancaires sont interrompues.",
+    "raison": "Le fonctionnement du terminal et la technologie NFC ne suffisent pas à garantir l'autorisation d'une transaction. https://www.banque-france.fr/fr/a-votre-service/particuliers/mieux-connaitre-moyens-paiement/carte-paiement et https://www.banque-france.fr/fr/foire-aux-questions-la-carte-de-paiement"
+  },
+  {
+    "slug": "demarches-administratives-argent-sans-internet",
+    "avant": "Dès le retour du réseau, vérifiez les délais sur service-public.fr et régularisez votre situation.",
+    "apres": "Dès le retour du réseau, vérifiez les délais sur service-public.gouv.fr et régularisez votre situation auprès de l'organisme compétent.",
+    "raison": "Actualisation de l'adresse officielle de Service Public. https://www.service-public.gouv.fr/particuliers/actualites/A18473"
+  },
+  {
+    "slug": "demarches-administratives-argent-sans-internet",
+    "avant": "Signalez la tentative sur 17Cyber et internet-signalement.gouv.fr.",
+    "apres": "Demandez une assistance sur 17cyber.gouv.fr lorsque la connexion est disponible. Si vous avez subi une fraude, contactez immédiatement votre banque et déposez plainte. Le service téléphonique Info-Escroqueries est également joignable au 0 805 805 817 lorsque le réseau téléphonique fonctionne.",
+    "raison": "Distinction entre assistance numérique, protection bancaire, dépôt de plainte et information téléphonique. https://www.service-public.gouv.fr/P10100 et https://www.cybermalveillance.gouv.fr/17cyber"
+  },
+  {
+    "slug": "s-informer-rumeurs-sans-internet",
+    "avant": "ministère de l'Intérieur, FR-Alert, 2022 ; préfectures, consignes de sécurité",
+    "apres": "Ministère de l'Intérieur, FR-Alert, dispositif opérationnel depuis juin 2022, foire aux questions ; Direction générale de la sécurité civile et de la gestion des crises, Système d'alerte des populations",
+    "raison": "Références officielles précisément identifiables : https://www.fr-alert.gouv.fr/foire-aux-questions et https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/systeme-dalerte-des"
+  },
+  {
+    "slug": "s-informer-rumeurs-sans-internet",
+    "avant": "Météo-France, Vigilance, 2024 ; service-public.fr, Alertes et consignes",
+    "apres": "Météo-France, dispositif de Vigilance météorologique ; Sécurité civile, Système d'alerte des populations",
+    "raison": "Les références initiales ne désignent pas des publications datées suffisamment précises. https://vigilance.meteofrance.fr/ et https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/systeme-dalerte-des"
+  },
+  {
+    "slug": "s-informer-rumeurs-sans-internet",
+    "avant": "ARCOM, Lutte contre la désinformation, 2023 ; Radio France, France Info.",
+    "apres": "Arcom, Éducation aux médias et citoyenneté numérique ; Radio France, franceinfo et ici.",
+    "raison": "La référence Arcom de 2023 n'est pas identifiable avec certitude sous l'intitulé fourni. Correction des dénominations des médias. https://www.arcom.fr/se-documenter/ressources-pedagogiques/education-aux-medias-et-citoyennete-numerique et https://www.radiofrance.fr/"
+  },
+  {
+    "slug": "s-informer-rumeurs-sans-internet",
+    "avant": "préfecture, mairie, Météo-France, service-public.fr. En urgence",
+    "apres": "préfecture, mairie, Météo-France, Géorisques et service-public.gouv.fr. En urgence",
+    "raison": "Actualisation de l'adresse officielle de Service Public depuis octobre 2025. https://www.service-public.gouv.fr/particuliers/actualites/A18473"
+  },
+  {
+    "slug": "s-informer-rumeurs-sans-internet",
+    "avant": "La radio reste un moyen d'information fiable lorsque internet est coupé.",
+    "apres": "Une radio recevant les émissions hertziennes, notamment en FM, permet de suivre les informations lorsque internet est coupé, à condition que les émetteurs restent opérationnels. Privilégiez les consignes officielles relayées par Radio France et les stations locales.",
+    "raison": "La continuité des émissions n'est pas garantie lors d'un black-out. La radio reste néanmoins un moyen d'information recommandé par la Sécurité civile. https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/systeme-dalerte-des"
+  },
+  {
+    "slug": "s-informer-rumeurs-sans-internet",
+    "avant": "Notez les horaires des bulletins d'information.",
+    "apres": "Notez les horaires des bulletins d'information. En situation de crise, les horaires habituels peuvent changer : écoutez régulièrement les messages des autorités et les éditions spéciales.",
+    "raison": "Les médias peuvent diffuser des messages exceptionnels d'alerte hors des horaires habituels. https://www.fr-alert.gouv.fr/foire-aux-questions"
+  },
+  {
+    "slug": "s-informer-rumeurs-sans-internet",
+    "avant": "FR-Alert diffuse des notifications sur les téléphones compatibles.",
+    "apres": "FR-Alert transmet des consignes aux téléphones présents dans une zone de danger, notamment par diffusion cellulaire sur les appareils compatibles. Aucune inscription ni installation d'application n'est nécessaire. Le téléphone doit être connecté à un réseau mobile opérationnel.",
+    "raison": "Précisions essentielles sur le fonctionnement réel de FR-Alert. https://www.fr-alert.gouv.fr/foire-aux-questions"
+  },
+  {
+    "slug": "s-informer-rumeurs-sans-internet",
+    "avant": "Gardez le téléphone allumé si possible.",
+    "apres": "Gardez le téléphone allumé si possible et désactivez le mode avion pour recevoir les alertes. Une notification FR-Alert par diffusion cellulaire peut émettre un signal sonore même lorsque le téléphone est en mode silencieux.",
+    "raison": "Les téléphones éteints ou en mode avion ne reçoivent pas les notifications FR-Alert. https://www.fr-alert.gouv.fr/foire-aux-questions"
+  },
+  {
+    "slug": "s-informer-rumeurs-sans-internet",
+    "avant": "Le 114 reste accessible par SMS pour les personnes sourdes ou malentendantes.",
+    "apres": "Le 114 est un service d'urgence et non un service d'information. Il est accessible par SMS aux personnes sourdes, sourdaveugles, malentendantes, aphasiques et aux personnes en danger ne pouvant pas parler, si les SMS peuvent être acheminés.",
+    "raison": "Correction du périmètre des bénéficiaires et prévention de l'encombrement du service. https://www.service-public.gouv.fr/particuliers/vosdroits/F33953"
+  },
+  {
+    "slug": "s-informer-rumeurs-sans-internet",
+    "avant": "L'absence de notification ne signifie pas l'absence de danger.",
+    "apres": "L'absence de notification ne signifie pas l'absence de danger. Le système national comprend aussi les sirènes SAIP. Le signal national d'alerte comporte trois séquences modulées de 1 minute et 41 secondes, séparées par 5 secondes de silence. Mettez-vous immédiatement en sécurité et écoutez les consignes officielles. La fin de l'alerte est signalée par un son continu de 30 secondes.",
+    "raison": "Omission majeure des sirènes du système d'alerte et d'information des populations. Durées vérifiées auprès de la Sécurité civile. https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/systeme-dalerte-des"
+  },
+  {
+    "slug": "s-informer-rumeurs-sans-internet",
+    "avant": "Avant de relayer une information, vérifiez sa source et sa date.",
+    "apres": "Avant de relayer une information, vérifiez sa source et sa date. Contrôlez également le lieu concerné et la validité actuelle de la consigne : une ancienne alerte ou une consigne destinée à une autre commune peut être dangereuse si elle est réutilisée hors contexte.",
+    "raison": "La pertinence géographique et temporelle est fondamentale pour les alertes territorialisées. https://www.fr-alert.gouv.fr/foire-aux-questions et https://www.arcom.fr/se-documenter/ressources-pedagogiques/education-aux-medias-et-citoyennete-numerique"
+  },
+  {
+    "slug": "s-informer-rumeurs-sans-internet",
+    "avant": "Les sites de fact-checking et l'ARCOM publient des ressources utiles.",
+    "apres": "Lorsque internet est disponible, les ressources d'éducation aux médias de l'Arcom et les services de vérification journalistique peuvent aider à contrôler une information. Hors connexion, privilégiez les annonces officielles relayées par la radio, les autorités locales et les dispositifs d'alerte.",
+    "raison": "Les outils numériques de vérification ne sont pas directement accessibles lors d'une coupure totale d'internet. https://www.arcom.fr/se-documenter/ressources-pedagogiques/education-aux-medias-et-citoyennete-numerique"
+  },
+  {
+    "slug": "s-informer-rumeurs-sans-internet",
+    "avant": "Suivez les consignes préfectorales et n'encombrez pas les lignes d'urgence.",
+    "apres": "Suivez les consignes préfectorales et n'encombrez pas les lignes d'urgence. Ne téléphonez pas aux secours pour demander des informations générales sur la panne, les horaires de rétablissement ou la véracité d'une rumeur.",
+    "raison": "Les moyens de communication des secours doivent rester disponibles pour les situations nécessitant leur intervention. https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/systeme-dalerte-des"
+  },
+  {
+    "slug": "s-informer-rumeurs-sans-internet",
+    "avant": "Signalez les contenus frauduleux sur internet-signalement.gouv.fr et via 17Cyber.",
+    "apres": "Signalez les contenus publics illicites relevant de PHAROS sur internet-signalement.gouv.fr. En cas de cybermalveillance, demandez une assistance sur 17cyber.gouv.fr. Une information simplement erronée ne relève pas automatiquement d'un signalement pénal.",
+    "raison": "PHAROS traite les contenus et comportements illicites ; 17Cyber fournit une assistance aux victimes de cybermalveillance. Ces services ne sont pas des plateformes générales de vérification des rumeurs. https://www.police-nationale.interieur.gouv.fr/actualite/contenus-illicites-sur-internet-comment-fonctionne-portail-officiel-pharos et https://www.cybermalveillance.gouv.fr/17cyber"
+  },
+  {
+    "slug": "s-informer-rumeurs-sans-internet",
+    "avant": "Écoutez la radio à piles, surveillez les SMS d'alerte et les notifications FR-Alert, et suivez les consignes de la préfecture et de la mairie.",
+    "apres": "Écoutez la radio à piles, surveillez les notifications FR-Alert si le réseau mobile fonctionne et restez attentif aux sirènes d'alerte. Suivez les consignes de la préfecture et de la mairie. En cas de panne totale des communications, consultez les informations diffusées localement si vous pouvez y accéder sans danger.",
+    "raison": "Ajout des moyens d'alerte indépendants du téléphone et des solutions locales de dernier recours. https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/systeme-dalerte-des"
+  },
+  {
+    "slug": "s-informer-rumeurs-sans-internet",
+    "avant": "Croisez l'information avec une source officielle : préfecture, mairie, Météo-France ou service-public.fr.",
+    "apres": "Croisez l'information avec les consignes officielles de la préfecture ou de la mairie relayées par la radio ou les moyens locaux d'information. Dès le rétablissement d'internet, consultez les sites officiels concernés, notamment vigilance.meteofrance.fr et service-public.gouv.fr.",
+    "raison": "La réponse initiale recommande des sites internet dans une FAQ consacrée à l'absence d'internet. https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/systeme-dalerte-des"
+  },
+  {
+    "slug": "s-informer-rumeurs-sans-internet",
+    "avant": "Les personnes sourdes ou malentendantes peuvent utiliser le 114 par SMS.",
+    "apres": "Les personnes sourdes, sourdaveugles, malentendantes, aphasiques et les personnes en danger ne pouvant pas parler peuvent utiliser gratuitement le 114 par SMS, sous réserve que le réseau permette leur acheminement.",
+    "raison": "Correction de la seconde occurrence de la définition incomplète du 114. https://www.service-public.gouv.fr/particuliers/vosdroits/F33954"
+  }
+]
