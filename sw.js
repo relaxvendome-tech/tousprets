@@ -6,7 +6,7 @@
   IMPORTANT : incrémente CACHE_VERSION à chaque mise à jour.
 */
 
-const CACHE_VERSION = 'tous-prets-v204';
+const CACHE_VERSION = 'tous-prets-v205';
 // Indispensables au démarrage hors ligne : leur échec fait échouer l'installation (l'ancien SW reste actif).
 const CRITICAL_URLS = [
   './',
@@ -95,7 +95,7 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE_VERSION && k !== GUIDES_CACHE).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE_VERSION && k !== GUIDES_CACHE && k !== 'tous-prets-photos').map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
@@ -127,6 +127,14 @@ self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
+  // v205 : photos des guides (Wikimedia Commons) gardées sur l'appareil pour la consultation hors ligne
+  if (url.origin === 'https://upload.wikimedia.org' && req.destination === 'image') {
+    event.respondWith(caches.open('tous-prets-photos').then((c) => c.match(req).then((hit) => hit || fetch(req).then((res) => {
+      if (res.ok || res.type === 'opaque') c.put(req, res.clone()).catch(() => {});
+      return res;
+    }))).catch(() => fetch(req)));
+    return;
+  }
   if (url.origin !== self.location.origin) return;
 
   const isPage = req.mode === 'navigate' || url.pathname.endsWith('/') || url.pathname.endsWith('/index.html');

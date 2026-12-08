@@ -900,3 +900,22 @@ details.v14-cat[open]>summary::after{transform:rotate(-135deg);margin-top:4px}
 details.v14-feat{margin:14px 0 0}
 details.v14-feat>summary{cursor:pointer;font-weight:700;min-height:48px;display:flex;align-items:center;color:inherit;text-decoration:underline;text-underline-offset:3px}
 /* /v14 */
+/* v60 : photos des guides et rubriques de « Tous les guides » */
+.guide-photo{margin:0 0 var(--s5,1.5rem)}
+.guide-photo img,.rub-photo img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:var(--r,12px);background:#e9ece8}
+.photo-credit{margin:.35rem 0 0;font-size:.75rem;line-height:1.4;color:#5b6660}
+.photo-credit a{color:inherit}
+.rub{scroll-margin-top:5rem}
+.rub-photo{margin:.6rem 0 1rem}
+.rub-photo img{aspect-ratio:21/9;max-height:300px}
+.rub-intro{font-size:1.05rem}
+.rub-bref{margin:1rem 0 1.25rem;padding:.9rem 1.1rem;border-left:4px solid var(--brand,#2f6b4f);background:#f3f6f3;border-radius:0 var(--r,12px) var(--r,12px) 0}
+.rub-bref strong{display:block;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:.25rem}
+.rub-bref p{margin:0}
+.rub-faq{margin:1.25rem 0 2.5rem}
+.rub-faq h3{font-size:1rem;margin:0 0 .5rem}
+.rub-nav{margin:1rem 0 2rem;padding:1rem 1.2rem;border:1px solid #dfe4df;border-radius:var(--r,12px)}
+.rub-nav ol{display:flex;flex-wrap:wrap;gap:.4rem .9rem;margin:.5rem 0 0;padding:0;list-style:none}
+.rub-nav a{font-weight:600}
+.gcard>img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+@media print{.guide-photo,.rub-photo{display:none}}
