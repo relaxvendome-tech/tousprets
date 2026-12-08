@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "vigilance-meteo-orange-rouge",
+    "avant": "Limitez les déplacements conformément aux consignes officielles. Reportez les activités exposant directement au phénomène dangereux.",
+    "apres": "En vigilance rouge, évitez les déplacements et appliquez strictement les consignes propres au phénomène annoncé. En cas d’orage ou de vent violent, restez chez vous si votre logement constitue un abri sûr.",
+    "raison": "SÉCURITÉ — la simple limitation des déplacements est insuffisante pour certains phénomènes classés en vigilance rouge. Météo-France : https://vigilance.meteofrance.fr/fr/consequences-et-conseils-en-cas-de-vigilance-rouge"
+  },
+  {
+    "slug": "grele-proteger-maison-voiture",
+    "avant": "Selon France Assureurs, les dommages doivent généralement être déclarés dans les 5 jours ouvrés suivant leur découverte.",
+    "apres": "Déclarez les dommages à votre assureur dès leur découverte, dans le délai prévu par votre contrat, lequel ne peut être inférieur à 5 jours ouvrés.",
+    "raison": "PRÉCISION JURIDIQUE — le délai de cinq jours ouvrés constitue un minimum légal pour le délai contractuel applicable. Code des assurances, article L113-2 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035731302"
+  },
+  {
+    "slug": "secheresse-restrictions-eau-france",
+    "avant": "Géorisques recommande une réserve minimale de 6 litres d’eau potable par personne pour le kit d’urgence de 72 heures.",
+    "apres": "Le kit d’urgence officiel de 72 heures prévoit 6 litres d’eau potable en bouteilles par personne. Augmentez cette quantité selon les besoins du foyer, les conditions climatiques et les besoins d’hygiène.",
+    "raison": "PRÉCISION DOCUMENTAIRE — Géorisques indique une quantité de 6 litres par personne, sans employer explicitement le terme minimale. https://www.georisques.gouv.fr/me-preparer-me-proteger/mon-kit-durgence-72h"
+  },
+  {
+    "slug": "retrait-gonflement-argiles-secheresse",
+    "avant": "L’indemnisation dépend notamment de cette reconnaissance, de la garantie souscrite et des dommages éligibles.",
+    "apres": "L’indemnisation au titre du régime des catastrophes naturelles couvre notamment les dommages affectant la solidité du bâtiment, empêchant son usage normal ou susceptibles d’évoluer vers de telles conséquences. Une fissure uniquement esthétique ne donne pas automatiquement droit à une indemnisation.",
+    "raison": "OMISSION JURIDIQUE IMPORTANTE — préciser les critères d’indemnisation introduits par le décret n° 2024-82 du 5 février 2024. Légifrance : https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049092407"
+  },
+  {
+    "slug": "retrait-gonflement-argiles-secheresse",
+    "avant": "Géorisques propose une cartographie distinguant notamment 3 niveaux d’exposition : faible, moyen et fort.",
+    "apres": "Géorisques propose une carte des niveaux d’exposition faible, moyen et fort au retrait-gonflement des argiles. Cette carte a été actualisée en janvier 2026 pour mieux prendre en compte l’évolution du risque.",
+    "raison": "ACTUALISATION DOCUMENTAIRE — les trois niveaux sont exacts. L’arrêté du 9 janvier 2026 a actualisé la cartographie nationale. https://www.georisques.gouv.fr/donnees/bases-de-donnees/retrait-gonflement-des-argiles-version-2026"
+  },
+  {
+    "slug": "vigicrues-carte-alerte-inondation",
+    "avant": "Reportez les déplacements exposés au risque.",
+    "apres": "En cas d’inondation ou de montée dangereuse des eaux, évitez tout déplacement, notamment en voiture. Réfugiez-vous en hauteur et respectez les instructions des autorités.",
+    "raison": "SÉCURITÉ — le ministère recommande de ne pas prendre sa voiture pendant une inondation. Le repère de 30 cm d’eau pouvant emporter un véhicule, également présent dans le guide, est confirmé. https://www.georisques.gouv.fr/minformer-sur-un-risque/inondation"
+  },
+  {
+    "slug": "convulsions-febriles-enfant",
+    "avant": "N’attendez pas en cas de difficulté respiratoire, de doute diagnostique ou de signe grave.",
+    "apres": "Appelez également immédiatement le 15 ou le 112 en cas de première crise dont la nature est incertaine, de difficulté respiratoire, de coloration bleutée, de maladie neurologique connue, de convulsions sans fièvre ou de paralysie après la crise. N’attendez pas 15 minutes en présence de ces signes.",
+    "raison": "DANGER POTENTIEL — plusieurs critères d’appel immédiat au SAMU figurant dans les recommandations de l’Assurance maladie sont absents. Le seuil de 15 minutes est bien mentionné par Ameli pour les convulsions fébriles, mais ne s’applique pas comme délai d’attente en présence de signes de gravité. https://www.ameli.fr/assure/sante/urgence/bebe-enfant/convulsions-febriles-enfant"
+  },
+  {
+    "slug": "enfant-objet-coince-nez-oreille",
+    "avant": "Rassurez l’enfant et encouragez-le à respirer par la bouche.",
+    "apres": "Rassurez l’enfant, encouragez-le à respirer par la bouche et demandez-lui de ne pas renifler afin d’éviter que l’objet ne migre vers les voies respiratoires.",
+    "raison": "SÉCURITÉ — risque d’inhalation du corps étranger et d’obstruction respiratoire. Assurance maladie : https://www.ameli.fr/assure/sante/urgence/corps-etrangers/nez"
+  },
+  {
+    "slug": "enfant-avale-objet-corps-etranger",
+    "avant": "Les piles, aimants, objets pointus et objets volumineux nécessitent une évaluation urgente.",
+    "apres": "Les piles bouton, aimants, objets pointus ou volumineux et perles d’eau superabsorbantes nécessitent une prise en charge urgente, même en l’absence de symptômes. En cas d’ingestion avérée ou suspectée d’une pile bouton, appelez immédiatement le 15 ou un centre antipoison et laissez l’enfant à jeun.",
+    "raison": "OMISSION MÉDICALE IMPORTANTE — les perles d’eau superabsorbantes peuvent augmenter de volume dans le tube digestif et provoquer une obstruction. Une pile bouton bloquée dans l’œsophage peut provoquer des lésions graves en quelques heures. Ministère de la Santé : https://sante.gouv.fr/archives/archives-presse/archives-communiques-de-presse/article/piles-bouton-perles-d-eau-ou-billes-aimantees-attention-aux-risques-d-ingestion ; HAS : https://www.has-sante.fr/jcms/p_3316737/fr/que-faire-quand-un-enfant-a-ingere-une-pile-bouton"
+  },
+  {
+    "slug": "enfant-avale-objet-corps-etranger",
+    "avant": "Difficulté respiratoire ou étouffement.",
+    "apres": "Difficulté respiratoire ou étouffement : appelez immédiatement les secours. Si l’enfant tousse efficacement, encouragez-le à tousser sans pratiquer de manœuvre de désobstruction. S’il ne peut plus respirer, tousser ou émettre de son, pratiquez immédiatement les gestes de désobstruction adaptés à son âge.",
+    "raison": "DANGER GRAVE — une obstruction complète des voies aériennes nécessite des gestes immédiats, sans attendre l’arrivée des secours. Assurance maladie : https://www.ameli.fr/assure/sante/urgence/corps-etrangers/inhale"
+  },
+  {
+    "slug": "doigt-coince-porte-ongle-ecrase",
+    "avant": "L’Assurance maladie recommande notamment une consultation chez les enfants de moins de 12 ans présentant cet hématome.",
+    "apres": "Consultez notamment si l’hématome sous l’ongle nécessite une évacuation chez un enfant de moins de 12 ans, si la douleur reste intense, si la personne est diabétique, immunodéprimée, atteinte d’une artériopathie des membres inférieurs ou insuffisamment protégée contre le tétanos.",
+    "raison": "OMISSION MÉDICALE — plusieurs situations nécessitant une consultation sont absentes du guide. Assurance maladie : https://www.ameli.fr/assure/sante/urgence/accidents-domestiques/traumatisme-ongle-extremite-doigt"
+  },
+  {
+    "slug": "enfant-danger-maltraitance-119",
+    "avant": "Une inquiétude sérieuse justifie de demander conseil, sans attendre de disposer de preuves définitives.",
+    "apres": "Toute personne témoin ou soupçonnant une situation de danger ou de risque de danger pour un enfant doit signaler les faits. Il n’est pas nécessaire de disposer de preuves définitives pour contacter le 119.",
+    "raison": "OMISSION JURIDIQUE IMPORTANTE — le signalement ne constitue pas uniquement une démarche facultative de demande de conseil. Service Public : https://www.service-public.gouv.fr/particuliers/vosdroits/F781"
+  },
+  {
+    "slug": "enfant-danger-maltraitance-119",
+    "avant": "114 : urgence accessible lorsque la communication orale est impossible.",
+    "apres": "114 : service d’urgence accessible aux personnes sourdes, sourdaveugles, malentendantes et aphasiques, ainsi que par SMS à toute personne en danger ne pouvant pas parler, notamment lorsqu’un agresseur se trouve à proximité.",
+    "raison": "PRÉCISION IMPORTANTE — la formulation initiale est correcte mais mérite d’expliciter l’ensemble des publics concernés. Service Public : https://www.service-public.gouv.fr/particuliers/vosdroits/F33954"
+  },
+  {
+    "slug": "coupure-approvisionnement-gaz",
+    "avant": "Aérez si possible, sortez et appelez GRDF depuis l’extérieur.",
+    "apres": "Ouvrez les fenêtres et fermez l’arrivée de gaz uniquement si ces gestes sont possibles sans danger. Quittez immédiatement les lieux sans utiliser d’interrupteur, de téléphone ou d’ascenseur. Depuis l’extérieur, appelez le 0 800 47 33 33 dans les zones desservies par GRDF, ou votre gestionnaire local.",
+    "raison": "DANGER POTENTIEL — la fermeture de l’arrivée de gaz et l’interdiction d’utiliser un téléphone à l’intérieur doivent être explicites. Sécurité civile : https://www.securite-civile.interieur.gouv.fr/reagir/risques-majeurs/seisme ; Ministère de l’Intérieur : https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/numeros-utiles-nationaux ; consignes opérationnelles complémentaires : https://particulier.edf.fr/fr/accueil/aide-contact/faq/panne-urgence/fuite-de-gaz.html"
+  },
+  {
+    "slug": "fuite-eau-importante-logement",
+    "avant": "Fermez le robinet d’arrêt de l’équipement concerné ou l’arrivée générale d’eau.",
+    "apres": "Fermez le robinet d’arrêt de l’équipement concerné ou l’arrivée générale d’eau uniquement si vous pouvez y accéder sans danger électrique ni risque d’effondrement.",
+    "raison": "SÉCURITÉ — la première consigne opérationnelle doit comporter la réserve de sécurité, même si celle-ci apparaît ailleurs dans le guide. Géorisques : https://www.georisques.gouv.fr/minformer-sur-un-risque/inondation"
+  },
+  {
+    "slug": "fuite-eau-importante-logement",
+    "avant": "Selon France Assureurs, un dégât des eaux doit généralement être déclaré dans les 5 jours ouvrés suivant sa découverte.",
+    "apres": "Déclarez le dégât des eaux dès que vous en avez connaissance, dans le délai fixé par votre contrat d’assurance, lequel ne peut être inférieur à 5 jours ouvrés.",
+    "raison": "PRÉCISION JURIDIQUE — article L113-2 du Code des assurances. https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035731302"
+  },
+  {
+    "slug": "fuite-eau-importante-logement",
+    "avant": "Transmettez l’attestation de réparation établie par une entreprise de plomberie dans le délai de 1 mois suivant l’information du service des eaux.",
+    "apres": "Dans le mois suivant la notification de surconsommation, adressez au service des eaux, par courrier recommandé avec avis de réception, l’attestation de réparation précisant la localisation de la fuite et la date de réparation.",
+    "raison": "PRÉCISION ADMINISTRATIVE IMPORTANTE — la démarche, les mentions obligatoires de l’attestation et le mode de transmission doivent être précisés pour faciliter l’obtention du plafonnement légal. Service Public : https://www.service-public.gouv.fr/particuliers/vosdroits/F389"
+  },
+  {
+    "slug": "leptospirose-inondation-outre-mer",
+    "avant": "Selon l’Institut Pasteur, les symptômes apparaissent généralement après une incubation de 5 à 14 jours.",
+    "apres": "Les symptômes apparaissent le plus souvent après plusieurs jours d’incubation. Santé publique France décrit une période typique comprise entre 4 et 19 jours. Une apparition plus tardive des symptômes reste possible.",
+    "raison": "PRÉCISION MÉDICALE — éviter qu’une personne écarte le diagnostic parce que les symptômes apparaissent après le quatorzième jour. Le délai initial n’est pas nécessairement erroné, mais il est trop restrictif comme repère grand public. https://inpes.santepubliquefrance.fr/index.php/leptospirose/la-maladie"
+  },
+  {
+    "slug": "leptospirose-inondation-outre-mer",
+    "avant": "Lavez-vous à l’eau potable et au savon après exposition.",
+    "apres": "Lavez-vous à l’eau potable et au savon après exposition. Nettoyez et désinfectez rapidement toute plaie ayant été en contact avec de l’eau ou de la boue potentiellement contaminée.",
+    "raison": "OMISSION SANITAIRE — Santé publique France recommande explicitement le lavage et la désinfection rapide des plaies exposées. https://www.santepubliquefrance.fr/index.php/presse/leptospirose-appel-a-la-vigilance"
+  },
+  {
+    "slug": "leptospirose-inondation-outre-mer",
+    "avant": "Une consultation rapide permet d’organiser le diagnostic et le traitement.",
+    "apres": "En cas de fièvre, de maux de tête ou de douleurs musculaires après une exposition à risque, consultez rapidement un médecin dès les premiers symptômes et signalez votre contact avec les eaux d’inondation ou la boue. N’attendez pas l’apparition de complications.",
+    "raison": "SÉCURITÉ MÉDICALE — la précocité du diagnostic et du traitement antibiotique réduit le risque de complications graves. Ministère de la Santé : https://sante.gouv.fr/soins-et-maladies/maladies/maladies-vectorielles-et-zoonoses/article/leptospirose"
+  }
+]
