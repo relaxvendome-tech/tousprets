@@ -27,3 +27,5 @@
     });
   });
 })();
+/* v70 : bouton Imprimer cette fiche */
+(function () { [].forEach.call(document.querySelectorAll('.print-btn'), function (b) { b.addEventListener('click', function () { window.print(); }); }); })();
