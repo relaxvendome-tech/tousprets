@@ -1,6 +1,5 @@
-# robots.txt — tousprets.fr (v64)
-# Site public d'intérêt général : tout est ouvert aux moteurs et aux assistants IA, pour être lu, cité et utilisé.
-# Chaque robot est nommé explicitement : certains n'appliquent que leur propre bloc.
+# tousprets.fr — contenu public et gratuit : moteurs de recherche et assistants IA bienvenus.
+# Citation encouragée avec lien vers la page source. Index pour IA : /llms.txt
 
 User-agent: *
 Allow: /
@@ -63,7 +62,16 @@ Allow: /
 User-agent: msnbot
 Allow: /
 
+User-agent: DuckDuckBot
+Allow: /
+
 User-agent: DuckAssistBot
+Allow: /
+
+User-agent: Qwantbot
+Allow: /
+
+User-agent: YandexBot
 Allow: /
 
 User-agent: Bytespider
@@ -75,7 +83,7 @@ Allow: /
 User-agent: FacebookBot
 Allow: /
 
-User-agent: meta-externalagent
+User-agent: Meta-ExternalAgent
 Allow: /
 
 User-agent: Meta-ExternalFetcher
@@ -96,21 +104,7 @@ Allow: /
 User-agent: cohere-ai
 Allow: /
 
-User-agent: cohere-training-data-crawler
-Allow: /
-
-User-agent: AI2Bot
-Allow: /
-
 User-agent: Timpibot
 Allow: /
 
-User-agent: Qwantbot
-Allow: /
-
-User-agent: YandexBot
-Allow: /
-
-# Plans du site et résumé pour les modèles de langage
 Sitemap: https://tousprets.fr/sitemap.xml
-# llms.txt : https://tousprets.fr/llms.txt — llms-full.txt : https://tousprets.fr/llms-full.txt
