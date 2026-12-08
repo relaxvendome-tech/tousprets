@@ -15,7 +15,13 @@ def variants(s): return [f(s) for f in T]
 def main():
     ok, ko = 0, []
     for f in sorted(glob.glob(os.path.join(D, 'revue*.json'))):
-        for c in json.loads(open(f, encoding="utf-8").read(), strict=False):
+        txt = open(f, encoding="utf-8").read(); items = []; dec = json.JSONDecoder(strict=False); i = 0
+        while True:
+            j = txt.find('[', i)
+            if j < 0: break
+            try: arr, i = dec.raw_decode(txt, j); items += arr if isinstance(arr, list) else []
+            except Exception: i = j + 1
+        for c in items:
             s, a, b = c.get('slug'), c.get('avant', ''), c.get('apres', '')
             if not s or not b or a == 'NON LUE' or (s, a) in REFUS: continue
             p = os.path.join(ROOT, s + '.html')
