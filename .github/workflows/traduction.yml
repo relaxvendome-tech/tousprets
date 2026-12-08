@@ -1,0 +1,47 @@
+name: Traduction EN ES DE (Gemini gratuit)
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"   # toutes les 3 h, par petits lots (quota gratuit)
+  workflow_dispatch:
+    inputs:
+      max_pages:
+        description: "Nombre de traductions par passage"
+        default: "40"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: traduction
+  cancel-in-progress: false
+
+jobs:
+  traduire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Branche i18n (relecture avant mise en ligne)
+        run: |
+          git config user.name "tousprets-traduction"
+          git config user.email "actions@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin i18n >/dev/null; then
+            git checkout -B i18n origin/i18n
+            git merge --no-edit -X theirs origin/main || true
+          else
+            git checkout -b i18n
+          fi
+      - name: Traduire puis construire
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MAX_PAGES: ${{ github.event.inputs.max_pages || '40' }}
+        run: python3 _outils/i18n/traduire.py tout
+      - name: Enregistrer
+        run: |
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -m "Traduction automatique : nouveau lot EN/ES/DE"
+          git push origin i18n

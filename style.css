@@ -946,3 +946,14 @@ main .wrap section+.guide-photo{margin-top:1.5rem}
 .tp-pc h3{font-size:1rem;margin:0 0 .5rem;padding-bottom:.35rem;border-bottom:3px solid #1d3557}
 .tp-pc-pendant h3{border-color:#a71926}.tp-pc-apres h3{border-color:#2a7a3b}
 .tp-pc ul{list-style:none;padding:0;margin:0}.tp-pc li{margin:.45rem 0;max-width:none!important;line-height:1.35}
+/* i18n : sélecteur de langue à drapeaux */
+.lang-sel{position:relative;flex:none}
+.lang-sel summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:.35rem;padding:.4rem .55rem;border:1px solid currentColor;border-radius:.5rem;font-weight:700;font-size:.85rem;line-height:1}
+.lang-sel summary::-webkit-details-marker{display:none}
+.lang-sel svg{border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.15);flex:none}
+.lang-sel ul{position:absolute;right:0;top:calc(100% + .35rem);z-index:60;margin:0;padding:.35rem;list-style:none;background:#fff;color:#111;border-radius:.6rem;box-shadow:0 8px 24px rgba(0,0,0,.18);min-width:10rem}
+.lang-sel li a{display:flex;align-items:center;gap:.55rem;padding:.5rem .6rem;border-radius:.4rem;color:inherit;text-decoration:none}
+.lang-sel li a:hover,.lang-sel li a:focus-visible{background:#f1f1f1}
+.lang-sel li a[aria-current]{font-weight:700}
+.lang-fixe{position:fixed;top:.6rem;right:.6rem;z-index:70;background:#fff;border-radius:.5rem}
+@media print{.lang-sel{display:none}}
