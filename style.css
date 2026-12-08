@@ -940,3 +940,9 @@ main .wrap section+.guide-photo{margin-top:1.5rem}
 .print-btn:focus-visible{outline:none;box-shadow:var(--ring)}
 .tp-30{margin:2rem 0;padding:1.2rem 1.4rem;border-radius:12px;background:var(--bg-soft,#f2f5f9);border-inline-start:6px solid #2a7a3b}
 .tp-30 h2{margin-top:0}.tp-30 li{margin:.45rem 0}
+.tp-parcours{margin:2.5rem 0;padding:1.4rem;border-radius:14px;background:var(--bg-soft,#f2f5f9)}
+.tp-parcours h2{margin-top:0}
+.tp-pc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:1rem}
+.tp-pc h3{font-size:1rem;margin:0 0 .5rem;padding-bottom:.35rem;border-bottom:3px solid #1d3557}
+.tp-pc-pendant h3{border-color:#a71926}.tp-pc-apres h3{border-color:#2a7a3b}
+.tp-pc ul{list-style:none;padding:0;margin:0}.tp-pc li{margin:.45rem 0;max-width:none!important;line-height:1.35}
