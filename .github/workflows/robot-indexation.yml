@@ -1,0 +1,16 @@
+# Robot quotidien Tous prets : controles + signalement IndexNow des pages modifiees (1 fois par jour)
+name: Robot indexation quotidien
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  indexation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+      - run: python3 _outils/robot_quotidien.py
