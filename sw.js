@@ -6,7 +6,7 @@
   IMPORTANT : incrémente CACHE_VERSION à chaque mise à jour.
 */
 
-const CACHE_VERSION = 'tous-prets-v211';
+const CACHE_VERSION = 'tous-prets-v212';
 // Indispensables au démarrage hors ligne : leur échec fait échouer l'installation (l'ancien SW reste actif).
 const CRITICAL_URLS = [
   './',
@@ -37,7 +37,8 @@ const OPTIONAL_URLS = [
   './privacy.html',
   './diagnostic-suis-je-pret.html',
   './checklist-kit-urgence-72h.html',
-  './tous-les-guides.html'
+  './tous-les-guides.html',
+  './tous-prets-guide-hors-ligne.pdf'
 ];
 const PRECACHE_URLS = CRITICAL_URLS.concat(OPTIONAL_URLS);
 // v190 « bible hors ligne » : tous les guides sont enregistrés sur l'appareil, dans un cache

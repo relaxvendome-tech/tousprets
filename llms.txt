@@ -5,6 +5,8 @@
 - [Accueil et checklist 72 h](https://tousprets.fr/): calculateur du foyer, liste de courses pour 3 jours à cocher, répertoire des aliments de A à Z.
 - [Tous les guides](https://tousprets.fr/tous-les-guides.html)
 - [Sources](https://tousprets.fr/sources.html)
+- [Contenu intégral de tous les guides en texte brut](https://tousprets.fr/llms-full.txt)
+- [Guide hors ligne à imprimer (PDF gratuit)](https://tousprets.fr/tous-prets-guide-hors-ligne.pdf)
 
 ## Le kit 72 h
 - [La liste complète du kit de survie 72 h](https://tousprets.fr/kit-de-survie-72h.html): Kit de survie 72h : la liste complète, besoin par besoin. Eau (6 L par personne), nourriture sans cuisson, radio, lampe, trousse et papiers importants.

@@ -20,6 +20,7 @@ esc = lambda x: html.escape(x, quote=True)
 def main():
     s = open(F, encoding='utf-8').read()
     P = ph.load()
+    IDX = {x['u'][:-5]: x for x in json.load(open(os.path.join(ROOT, 'search-index.json'), encoding='utf-8'))}
     a = s.find('<!-- /gfilter -->') + len('<!-- /gfilter -->')
     b = s.find('<section id="faq"')
     body = s[a:b]
@@ -35,6 +36,9 @@ def main():
         rid = r['id']; p = P['R-' + rid]; items = []
         for g in r['guides']:
             c = cards.get(g)
+            if not c and g in IDX:
+                e = IDX[g]; c = '<a class="gcard" href="%s.html" data-u="%s" data-p=""><span class="gcard-b"><strong>%s</strong><span>%s</span></span></a>' % (
+                    g, rid, esc(e['t'] if len(e['t']) < 70 else e['t'][:67] + '…'), esc(e['d'][:110] + '…'))
             if not c:
                 print('carte absente :', g); continue
             c = re.sub(r'data-u="[^"]*"', 'data-u="%s"' % rid, c, count=1)
