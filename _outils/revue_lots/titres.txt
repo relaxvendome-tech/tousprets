@@ -1,0 +1,290 @@
+accident-baignade-electrique-eau-inondee | Que faire lorsqu'une personne se trouve dans une eau potentiellement électrifiée ?
+accident-ecrasement-ensevelissement | Que faire lorsqu'une personne est écrasée ou ensevelie sous des débris ?
+accident-industriel-nuage-toxique | Accident industriel, nuage toxique : que faire ?
+accident-nucleaire-iode | Accident nucléaire : comprimés d'iode et mise à l'abri
+accident-route-que-faire | Que faire en cas d’accident de la route ?
+aide-application | Aide : l'application Tous prêts, hors ligne et installation
+aides-financieres-sociales-apres-catastrophe | Quelles aides financières et sociales peut-on demander après une catastrophe ou un sinistre ?
+alimentation-equilibree-reserves-longue-duree | Comment maintenir une alimentation équilibrée avec des réserves alimentaires de longue durée ?
+aliments-sans-cuisson-kit-urgence | Aliments sans cuisson pour le kit d'urgence : la liste
+allaitement-lait-infantile-situation-urgence | Comment nourrir un nourrisson pendant une coupure d'eau, une panne électrique ou une évacuation ?
+amputation-accidentelle-premiers-secours | Que faire en cas d'amputation accidentelle d'un doigt, d'une main ou d'un membre ?
+anticiper-s-entraider | Anticiper et s'entraider : se préparer ensemble, à son rythme
+anticoagulants-blessure-saignement | Que faire en cas de blessure ou de saignement sous traitement anticoagulant ?
+archives-urgence-cartes-documents-hors-ligne | Comment préparer des documents et des cartes accessibles hors ligne en situation de crise ?
+argent-liquide-kit-urgence | Argent liquide dans le kit d'urgence : combien garder et où le ranger
+arnaque-kit-urgence-gratuit | Faux « kit d'urgence gratuit » : vérifier et signaler l'arnaque
+arret-cardiaque-massage-defibrillateur | Que faire face à un arrêt cardiaque chez un adulte, un enfant ou un nourrisson ?
+attaque-terroriste-que-faire | Attaque terroriste : les bons réflexes
+autisme-troubles-cognitifs-evacuation-crise | Comment accompagner une personne autiste ou présentant des troubles cognitifs pendant une évacuation ?
+avalanche-prevention-alerte-secours | Comment prévenir le risque d'avalanche et réagir en cas d'accident ?
+batterie-externe-station-electrique | Batterie externe et station électrique : comprendre mAh et Wh
+black-out-que-faire | Black-out : que faire en cas de coupure de courant généralisée ?
+blessure-oeil-corps-etranger | Que faire en cas de blessure à l'œil ou de présence d'un corps étranger ?
+bloque-ascenseur-que-faire | Bloqué dans un ascenseur : que faire ?
+botulisme-conserves-maison-prevention | Comment prévenir le botulisme lié aux conserves maison et reconnaître une intoxication ?
+bouteille-gaz-butane-propane-stockage | Comment stocker et utiliser des bouteilles de butane ou de propane en toute sécurité ?
+bronchiolite-detresse-respiratoire-bebe | Que faire lorsqu'un bébé atteint de bronchiolite présente des difficultés respiratoires ?
+brulure-chimique-peau-yeux | Que faire en cas de brûlure chimique de la peau ou de projection dans les yeux ?
+brulure-thermique-que-faire | Que faire immédiatement en cas de brûlure thermique ?
+canicule-que-faire | Canicule : que faire ?
+catastrophe-naturelle-assurance-indemnisation | Comment obtenir une indemnisation après une catastrophe naturelle ?
+charte-editoriale | Notre charte éditoriale : comment nous vérifions chaque conseil
+checklist-kit-urgence-72h | Kit d'urgence 72h : la liste à imprimer (checklist)
+cheminee-poele-tirage-feu-conduit | Comment prévenir un feu de cheminée et réagir en cas d'incendie du conduit ?
+choc-anaphylactique-adrenaline | Que faire face à un choc anaphylactique et comment utiliser l'adrénaline ?
+combien-eau-stocker-par-personne | Combien d'eau stocker par personne pour 72 heures ?
+communiquer-sans-reseau | Communiquer sans réseau mobile ni internet
+comprendre-s-informer | Comprendre et s'informer : le guide officiel, les mots, nos sources
+confinement-que-faire | Confinement : que faire en cas d'alerte ?
+coordonnees-gps-localiser-victime-hors-ligne | Comment obtenir et transmettre les coordonnées GPS d'une victime sans connexion Internet ?
+coup-de-chaleur-insolation | Que faire face à un coup de chaleur ou à une insolation ?
+couper-gaz-eau-electricite | Couper le gaz, l'eau et l'électricité : où, quand et comment
+coupure-eau-que-faire | Coupure d'eau : que faire ?
+coupure-electricite-que-faire | Coupure d'électricité : que faire ?
+couverture-de-survie | Couverture de survie : ce qu’elle fait vraiment
+crise-asthme-difficulte-respiratoire | Que faire en cas de crise d'asthme ou de difficulté respiratoire importante ?
+crise-epilepsie-convulsions | Comment réagir devant une crise d'épilepsie ou des convulsions ?
+cueillette-plantes-champignons-intoxication | Comment éviter une intoxication liée à la consommation de plantes ou de champignons sauvages ?
+cuisson-economie-eau-combustible | Comment cuisiner avec peu d'eau et de combustible pendant une situation de crise ?
+cyberattaque-que-faire | Cyberattaque : que faire ?
+cyclone-que-faire | Cyclone en outre-mer : alertes Météo-France et bons réflexes
+dates-peremption-dlc-ddm-stock-alimentaire | Quels aliments peut-on consommer après leur date de péremption dans une réserve d'urgence ?
+deces-domicile-situation-crise-demarches | Que faire lorsqu'une personne décède à domicile pendant une situation de crise ?
+dechets-menagers-interruption-collecte | Comment gérer les déchets ménagers lorsque la collecte des poubelles est interrompue ?
+degagement-urgence-victime-danger-immediat | Quand et comment réaliser un dégagement d'urgence d'une victime ?
+dengue-chikungunya-outre-mer | Comment se protéger de la dengue et du chikungunya en outre-mer ?
+deshydratation-severe-adulte-enfant | Comment reconnaître et prendre en charge une déshydratation sévère ?
+detecteur-de-fumee | Détecteur de fumée : l’obligation et les bons gestes
+diagnostic-suis-je-pret | Suis-je prêt à faire face à une crise ? Le test en 10 questions
+dialyse-interruption-soins-urgence | Que faire lorsqu'une situation de crise empêche de poursuivre une dialyse ?
+diarrhee-vomissements-rehydratation-orale | Comment se réhydrater en cas de diarrhée ou de vomissements ?
+documents-identite-perdus-detruits-sinistre | Comment refaire ses papiers d'identité lorsqu'ils ont été perdus ou détruits après un sinistre ?
+douleur-abdominale-aigue-signes-graves | Que faire devant une douleur abdominale soudaine ou particulièrement intense ?
+eau-contamination-chimique-metaux | Que faire lorsque l'eau du robinet ou une réserve d'eau est contaminée chimiquement ?
+eau-pluie-recuperation-usages-sanitaires | Comment récupérer et utiliser l'eau de pluie pendant une coupure d'eau sans risque sanitaire ?
+eau-puits-source-potabilite-risques | Peut-on boire l'eau d'un puits ou d'une source naturelle pendant une situation de crise ?
+eaux-usees-refoulement-egouts | Que faire lorsque les eaux usées remontent dans les toilettes ou le logement ?
+electrocution-accident-electrique | Que faire face à une électrisation ou à un accident électrique ?
+emeutes-violences-urbaines-couvre-feu | Comment rester en sécurité en cas de violences urbaines ou de couvre-feu ?
+enfant-enferme-voiture-chaleur | Que faire lorsqu'un enfant est enfermé dans une voiture exposée à la chaleur ?
+enfant-pendu-strangulation-accidentelle | Que faire si un enfant subit une strangulation accidentelle ?
+entorse-luxation-traumatisme-articulaire | Que faire en cas d'entorse, de luxation ou de traumatisme articulaire ?
+entraide-voisins-crise | Entraide entre voisins : s'organiser avant la crise
+epidemie-pandemie-que-faire | Que faire en cas d'épidémie ou de pandémie ?
+eruption-volcanique-que-faire | Que faire en cas d'éruption volcanique en outre-mer ?
+escarres-prevention-personne-alitee | Comment prévenir les escarres chez une personne alitée ou à mobilité réduite ?
+etouffement-adulte-enfant | Que faire lorsqu'un adulte ou un enfant s'étouffe ?
+etouffement-bebe-nourrisson | Que faire lorsqu'un bébé ou un nourrisson s'étouffe ?
+evacuation-personne-mobilite-reduite | Comment évacuer une personne à mobilité réduite pendant une situation d'urgence ?
+feu-casserole-debut-incendie | Feu de casserole, début d'incendie : que faire ?
+feu-de-foret-que-faire | Feu de forêt : débroussaillement et réflexes pour se protéger
+fievre-adulte-enfant-mesures-surveillance | Comment réagir devant une fièvre chez l'adulte ou l'enfant ?
+fievre-nourrisson-moins-trois-mois | Que faire lorsqu'un nourrisson de moins de trois mois a de la fièvre ?
+fissures-batiment-risque-effondrement | Comment reconnaître un risque d'effondrement lorsqu'un bâtiment présente des fissures ?
+fortes-chaleurs-travail | Comment protéger les travailleurs lors d’un épisode de fortes chaleurs ?
+foule-mouvement-panique-ecrasement | Comment se protéger lors d'un mouvement de foule ou d'une compression dangereuse ?
+fr-alert-que-faire | FR-Alert : que faire quand l'alerte sonne sur votre téléphone ?
+fracture-ouverte-fermee-immobilisation | Que faire devant une fracture ouverte ou fermée en attendant les secours ?
+frigo-congelateur-coupure-electricite | Combien de temps tient un frigo ou un congélateur sans électricité ?
+fuite-gaz-odeur-gaz-que-faire | Que faire si vous sentez une odeur de gaz dans votre logement ?
+gel-canalisations-degel-fuite-eau | Que faire lorsque les canalisations ou le compteur d'eau sont gelés ?
+gelures-extremites-premiers-secours | Que faire en cas de gelures des mains, des pieds ou du visage ?
+generateur-electrique-panneau-solaire | Générateur électrique et panneau solaire : que choisir pour une coupure de courant ?
+gerer-stress-crise | Rester lucide en crise : gérer le stress et les rumeurs
+gestes-premiers-secours-urgence | Quels gestes de premiers secours pratiquer en situation d'urgence ?
+glissement-terrain-effondrement-eboulement | Que faire en cas de glissement de terrain, d'éboulement ou d'effondrement ?
+glossaire-preparation-crise | Glossaire de la préparation aux crises : 30 définitions utiles
+groupe-electrogene-securite | Groupe électrogène : éviter l'intoxication au monoxyde de carbone
+guide-tous-responsables-resume | Guide « Tous responsables » : le résumé
+hebergement-urgence-sans-logement-apres-sinistre | Comment obtenir un hébergement d'urgence lorsque son logement devient inhabitable ?
+hemorragie-compression-garrot | Comment arrêter une hémorragie et dans quels cas poser un garrot ?
+hemorragie-grossesse-post-partum | Que faire en cas de saignements pendant la grossesse ou après l'accouchement ?
+hyperglycemie-acidocetose-diabetique | Que faire en cas d'hyperglycémie ou de suspicion d'acidocétose diabétique ?
+hypoglycemie-diabete-urgence | Que faire en cas d'hypoglycémie chez une personne diabétique ?
+hypothermie-rechauffement-secours | Que faire face à une personne en hypothermie ?
+incendie-batterie-lithium-trottinette | Que faire lorsqu'une batterie au lithium surchauffe, fume ou prend feu ?
+incendie-habitation-evacuation | Que faire en cas d'incendie dans votre logement ou votre immeuble ?
+infection-urinaire-pyelonephrite-urgence | Comment reconnaître une infection urinaire qui atteint les reins et quand appeler les secours ?
+ingestion-pile-bouton-aimant-enfant | Que faire si un enfant a avalé une pile bouton ou un aimant ?
+inhalation-fumees-incendie | Que faire après avoir respiré des fumées lors d'un incendie ?
+inondation-que-faire | Inondation : que faire ?
+insuline-conservation-sans-refrigerateur | Comment conserver son insuline lorsque le réfrigérateur ne fonctionne plus ?
+interruption-oxygene-medical-respirateur | Que faire si une coupure électrique interrompt l'oxygène médical ou l'assistance respiratoire ?
+intoxication-alimentaire-rappel-produits | Que faire en cas d'intoxication alimentaire ou de rappel de produit ?
+intoxication-produits-menagers-centre-antipoison | Que faire en cas d'intoxication par un produit ménager ?
+jerricans-nettoyage-desinfection-eau | Comment nettoyer, désinfecter et conserver ses jerricans d'eau potable ?
+kit-7-jours-strategie-europeenne-72h | Kit 7 jours : dépasser les 72 heures sans surstockage
+kit-de-survie-72h-pas-cher | Kit de survie 72h pas cher : le faire soi-même
+kit-de-survie-72h | Kit de survie 72h : la liste complète
+kit-de-survie-gouvernement-pdf | Kit de survie du gouvernement en PDF : le guide officiel et la liste à imprimer
+kit-de-survie-tout-pret-comment-choisir | Kit de survie tout prêt : comment savoir s'il vaut le coup ?
+kit-urgence-72h-famille-appartement-voiture | Kit d'urgence 72h : l'adapter à votre situation
+kit-urgence-72h-gouvernement | Kit d'urgence 72h du gouvernement : pourquoi le préparer, et est-il gratuit ?
+kit-urgence-animaux | Kit d'urgence pour animaux : chien, chat, que prévoir ?
+kit-urgence-bebe | Kit d'urgence bébé : quoi prévoir pour 72 heures ?
+kit-urgence-enfants-ecole | Kit d'urgence 72 h et enfants à l'école : préparer sa famille
+kit-urgence-guadeloupe | Kit d'urgence en Guadeloupe : se préparer aux cyclones et aux séismes
+kit-urgence-guyane | Kit d'urgence en Guyane : inondations et coupures en première ligne
+kit-urgence-handicap | Kit d'urgence 72 h et handicap : 114, matériel et aidants
+kit-urgence-la-reunion | Kit d'urgence à La Réunion : cyclone, volcan et inondations
+kit-urgence-martinique | Kit d'urgence en Martinique : cyclones, séismes et Montagne Pelée
+kit-urgence-mayotte | Kit d'urgence à Mayotte : cyclones, séismes et pénurie d'eau
+kit-urgence-personne-agee | Kit d'urgence 72 h et personne âgée : anticiper les crises
+kit-urgence-saint-martin-saint-barthelemy | Kit d'urgence à Saint-Martin et Saint-Barthélemy
+kit-urgence-voiture | Kit d'urgence en voiture : obligations, hiver et neige
+lampe-frontale-lanterne-kit-urgence | Lampe frontale ou lanterne : l'éclairage sûr du kit d'urgence
+lavage-mains-hygiene-sans-eau-courante | Comment se laver efficacement les mains lorsque l'eau courante est indisponible ?
+licence-visuels | Droits d'auteur et réutilisation des contenus
+malaise-cardiaque-avc-reconnaitre | Comment reconnaître un infarctus ou un AVC et réagir immédiatement ?
+medicaments-automedication-sans-medecin | Comment utiliser les médicaments sans ordonnance lorsque l'accès aux soins est perturbé ?
+medicaments-traitement-crise | Médicaments en crise : constituer et gérer sa réserve
+meningite-symptomes-urgence | Comment reconnaître une méningite et quand appeler les secours ?
+moisissures-logement-humide-decontamination | Comment éliminer les moisissures d'un logement humide après un sinistre ?
+monoxyde-de-carbone-detecteur | Monoxyde de carbone : reconnaître le danger et s’équiper d’un détecteur
+morsures-piqures-que-faire | Que faire en cas de morsure d’animal ou de piqûre ?
+neige-verglas-deplacements-securite | Que faire en cas de neige ou de verglas important ?
+noyade-prevention-premiers-secours | Comment prévenir une noyade et que faire face à une personne en difficulté dans l'eau ?
+orage-violent-foudre-tornade | Que faire en cas d'orage violent, de foudre, de grêle ou de tornade ?
+orientation-carte-boussole-sans-gps | Comment s'orienter avec une carte et une boussole lorsque le GPS est indisponible ?
+panne-numerique-cyberattaque-72h | Pannes numériques et cyberattaques : comment tenir 72 h sans réseau ni paiement par carte
+panne-paiements-bancaires-droits-solutions | Que faire lorsque les cartes bancaires et les moyens de paiement électroniques ne fonctionnent plus ?
+panne-telecommunications-internet | Que faire en cas de panne des réseaux de télécommunications ?
+penurie-alimentaire-approvisionnement | Comment se préparer à une pénurie alimentaire ou à des difficultés d'approvisionnement ?
+personne-agee-confusion-aigue-delirium | Que faire lorsqu'une personne âgée devient soudainement confuse ou désorientée ?
+personne-disparue-crise | Comment retrouver un proche disparu après une catastrophe ou un attentat ?
+personne-inconsciente-position-laterale-securite | Que faire devant une personne inconsciente et quand utiliser la position latérale de sécurité ?
+pharmacie-fermee-ordonnance-renouvellement | Comment obtenir ses médicaments si la pharmacie est fermée ou si son ordonnance a expiré ?
+piles-kit-urgence | Piles du kit d’urgence : choisir, stocker et faire tourner
+plaie-desinfection-pansement-infection | Comment nettoyer, désinfecter et protéger une plaie sans favoriser une infection ?
+plaie-thoracique-traumatisme-poitrine | Que faire devant une plaie du thorax ou un traumatisme de la poitrine ?
+plan-familial-mise-en-surete | Plan familial de mise en sûreté (PFMS) : organiser son foyer
+plan-orsec-ppi-pcs-dicrim-comprendre | Que signifient ORSEC, PPI, PCS et DICRIM dans la préparation aux crises ?
+pollution-air-pic-pollution-que-faire | Que faire en cas de pic de pollution de l'air ?
+pourquoi | Pourquoi cette appli existe
+premiers-secours-chien-chat-urgence | Comment porter les premiers secours à un chien ou à un chat en situation d'urgence ?
+preparation-catastrophe-naturelle | Se préparer à une catastrophe naturelle
+preparation-outre-mer | Se préparer en outre-mer : les risques et le kit, territoire par territoire
+protections-hygiene-menstruelle-crise | Comment maintenir une bonne hygiène menstruelle pendant une coupure d'eau ou une évacuation ?
+proteger-son-foyer | Protéger son foyer : adapter la préparation à chaque membre de la famille
+purifier-eau-pastilles-filtre | Purifier l’eau : ébullition, pastilles, filtres — ce qui marche
+que-mettre-dans-un-kit-d-urgence | Que mettre dans un kit d'urgence ?
+questions-reponses-kit-urgence | Kit d'urgence : les questions pratiques, des réponses claires
+radio-a-piles-kit-urgence | Radio à piles : pourquoi elle est indispensable
+radioamateurs-adrasec-black-out | Radioamateurs et ADRASEC : qui communique quand tous les réseaux tombent ?
+radon-maison-risque | Comment détecter le radon dans sa maison et réduire son exposition ?
+reagir-en-cas-de-crise | Réagir en cas de crise : les bons réflexes, situation par situation
+recharger-telephone-coupure-courant | Comment recharger son téléphone pendant une coupure de courant ?
+rechaud-camping-barbecue-risques-interieur | Peut-on utiliser un réchaud de camping ou un barbecue à l'intérieur pendant une coupure électrique ?
+restrictions-eau-secheresse-outre-mer | Que faire en cas de sécheresse ou de restrictions d'eau en outre-mer ?
+retour-logement-apres-catastrophe | Comment regagner son logement en sécurité après une catastrophe naturelle ?
+risque-suicidaire-aider-proche | Comment aider un proche qui présente des pensées suicidaires ?
+rupture-barrage-alerte-evacuation | Que faire en cas d'alerte ou de rupture de barrage ?
+rupture-traitement-maladie-chronique | Que faire lorsqu'une situation de crise empêche de poursuivre son traitement médical ?
+s-equiper-kit-urgence | S'équiper intelligemment : le matériel vraiment utile en cas de crise
+sac-de-secours | Sac de secours : que mettre dedans pour partir vite ?
+sac-urgence-croix-rouge-catakit | Sac d'urgence de la Croix-Rouge (Catakit) : contenu, avis et ce qu'il faut ajouter
+saignement-nez-epistaxis | Comment arrêter un saignement de nez et quand faut-il appeler les secours ?
+se-chauffer-sans-electricite | Se chauffer sans électricité : les méthodes sûres
+securiser-portes-fenetres-vitres-brisees | Comment sécuriser des portes, fenêtres et vitres endommagées après un sinistre ?
+seisme-que-faire | Séisme : les bons réflexes pendant et après la secousse
+sepsis-infection-grave-signes-alerte | Comment reconnaître un sepsis et réagir devant une infection qui s'aggrave ?
+sevrage-medicaments-alcool-risques | Que faire lorsqu'une situation de crise provoque un sevrage brutal de médicaments ou d'alcool ?
+signal-alerte-sirene | Signal national d'alerte (sirène) : reconnaître et réagir
+signaux-detresse-sifflet-lampe-visuels | Comment signaler sa présence aux secours avec un sifflet, une lampe ou des signaux visuels ?
+sources | Sources et méthode
+soutien-psychologique-apres-catastrophe | Comment obtenir un soutien psychologique après une catastrophe ?
+stockage-carburant-essence-gazole-securite | Comment stocker de l'essence ou du gazole sans mettre en danger son habitation ?
+submersion-marine-houle-cyclonique | Comment se protéger d'une submersion marine ou d'une houle cyclonique en outre-mer ?
+surdose-medicaments-opioides | Que faire en cas de surdose médicamenteuse ou de surdose d'opioïdes ?
+tempete-que-faire | Tempête : que faire ?
+tempete-solaire-que-faire | Tempête solaire : que faire ? Les risques réels et les bons réflexes
+tensions-internationales-se-preparer | Tensions internationales : se préparer sans paniquer
+tetanos-plaie-souillee-vaccination | Que faire après une plaie souillée pour prévenir le tétanos ?
+toilettes-seches-hygiene-sans-eau | Toilettes sèches d'urgence et hygiène sans eau
+transport-matieres-dangereuses-accident | Que faire en cas d'accident de transport de matières dangereuses ?
+traumatisme-abdominal-hemorragie-interne | Que faire après un traumatisme abdominal ou en cas de suspicion d'hémorragie interne ?
+traumatisme-colonne-vertebrale | Que faire en cas de traumatisme du dos, du cou ou de la colonne vertébrale ?
+traumatisme-cranien-chute | Que faire après un choc à la tête ou un traumatisme crânien ?
+trousse-de-secours-kit-urgence | Trousse de secours du kit d’urgence : le contenu de base
+tsunami-que-faire | Tsunami : que faire avant, pendant et après l'alerte ?
+urgence-dentaire-dent-cassee-expulsee | Que faire lorsqu'une dent est cassée, déplacée ou expulsée après un accident ?
+urgence-obstetricale-accouchement-imprevu | Que faire si un accouchement survient avant l'arrivée des secours ?
+vague-de-froid-que-faire | Vague de froid : que faire ?
+violences-conjugales-familiales-urgence | Comment se protéger des violences conjugales ou familiales pendant une situation de crise ?
+voiture-immobilisee-route-isolee-panne | Que faire lorsque votre voiture est immobilisée sur une route isolée ?
+telephone-hors-ligne-applis-cartes-documents | Comment préparer son téléphone et ses applis pour une coupure internet prolongée ?
+sante-sans-internet-ordonnances-ameli | Comment accéder aux soins et à ses ordonnances pendant une coupure internet prolongée ?
+demarches-administratives-argent-sans-internet | Comment faire ses démarches administratives et gérer son argent pendant une coupure internet prolongée ?
+s-informer-rumeurs-sans-internet | Comment s'informer et vérifier les rumeurs pendant une coupure internet prolongée ?
+passage-niveau-voiture-bloquee-urgence | Que faire si votre voiture est bloquée sur un passage à niveau ?
+amiante-debris-toiture-sinistre-que-faire | Que faire si une toiture ou des matériaux contenant de l'amiante sont endommagés après un sinistre ?
+grippe-aviaire-oiseaux-morts-basse-cour | Que faire si vous trouvez un oiseau mort ou suspectez la grippe aviaire dans votre basse-cour ?
+garde-enfants-parents-separes-crise | Comment gérer la garde d'un enfant entre parents séparés pendant une situation de crise ?
+penurie-carburant-essence-gazole-que-faire | Que faire en cas de pénurie d'essence ou de gazole en France ?
+canicule-animaux-elevage-compagnie-protection | Comment protéger les animaux domestiques et d'élevage pendant une canicule ?
+alzheimer-desorientation-crise-domicile | Comment protéger une personne atteinte d’Alzheimer pendant une crise ?
+appareil-apnee-sommeil-ppc-coupure-courant | Que faire avec un appareil PPC en cas de coupure de courant ?
+apres-tempete-arbres-toiture-deblaiement | Que faire après une tempête pour sécuriser sa maison sans se blesser ?
+assurance-incendie-habitation-indemnisation | Comment être indemnisé après un incendie de maison ?
+baine-courant-arrachement-que-faire | Comment réagir lorsqu’on est emporté par un courant marin ?
+batardeau-protection-maison-inondation | Comment empêcher l’eau d’entrer dans sa maison lors d’une inondation ?
+black-out-besoins-heure-par-heure-jour-par-jour | De quoi a-t-on besoin heure par heure et jour par jour pendant un black-out ?
+black-out-circulation-feux-carburant-deplacements | Comment se déplacer pendant un black-out sans feux de circulation ni carburant ?
+black-out-espagne-portugal-28-avril-2025 | Quelles leçons tirer du black-out du 28 avril 2025 en Espagne et au Portugal ?
+black-out-immeuble-appartement-que-faire | Que faire en cas de black-out dans un immeuble ou un appartement ?
+black-out-tempetes-retour-experience-etats-unis | Que nous apprennent les grandes coupures électriques provoquées par les tempêtes aux États-Unis ?
+black-out-total-premieres-24-heures | Que faire pendant les premières 24 heures d’un black-out total ?
+cambriolage-que-faire-demarches | Que faire après un cambriolage ?
+ciguatera-intoxication-poisson-tropical | Comment reconnaître une intoxication à la ciguatera ?
+colique-nephretique-calcul-renal-urgence | Que faire en cas de colique néphrétique ?
+conservation-eau-bouteille-longue-duree | Combien de temps peut-on conserver des bouteilles d’eau ?
+convulsions-febriles-enfant | Que faire si mon enfant convulse avec de la fièvre ?
+coupure-approvisionnement-gaz | Que faire en cas de coupure générale de gaz ?
+coupure-electricite-prolongee-hiver-survivre | Comment survivre plusieurs jours sans électricité en plein hiver ?
+crise-humanitaire-alimentation-abri-protection | Comment se nourrir, s’abriter et protéger sa famille pendant une crise prolongée ?
+crise-humanitaire-eau-hygiene-cholera | Comment éviter les maladies liées à l’eau et au manque d’hygiène en cas de crise durable ?
+cyberattaque-particulier-premiers-reflexes | Que faire immédiatement si vous êtes victime d'une cyberattaque ?
+defibrillateur-trouver-proximite | Comment trouver un défibrillateur près de chez soi ?
+degat-des-eaux-assurance-constat | Comment déclarer un dégât des eaux à son assurance ?
+delestage-electrique-ecowatt | Comment savoir si une coupure électrique est programmée ?
+disjoncteur-saute-panne-electrique | Que faire quand le disjoncteur saute sans arrêt ?
+doigt-coince-porte-ongle-ecrase | Que faire après s’être coincé un doigt dans une porte ?
+enfant-avale-objet-corps-etranger | Que faire si mon enfant a avalé un objet ?
+enfant-danger-maltraitance-119 | Comment signaler un enfant en danger ou victime de maltraitance ?
+enfant-objet-coince-nez-oreille | Que faire si un enfant a un objet coincé dans le nez ou l’oreille ?
+evacuation-domicile-ordre-prefecture | Que faire en cas d’ordre d’évacuation de son domicile ?
+formation-premiers-secours-psc | Où passer une formation aux premiers secours ?
+fuite-eau-importante-logement | Que faire en cas de grosse fuite d’eau dans la maison ?
+georisques-risques-adresse-maison | Comment connaître les risques naturels et technologiques à mon adresse ?
+grele-proteger-maison-voiture | Comment protéger sa maison et sa voiture de la grêle ?
+grossesse-preparation-kit-urgence | Comment se préparer à une catastrophe pendant la grossesse ?
+hygiene-corporelle-sans-douche | Comment se laver sans eau courante ?
+isole-plusieurs-jours-apres-tempete | Comment survivre plusieurs jours lorsqu'on est isolé après une tempête ?
+kit-urgence-travail-bureau | Que prévoir dans un kit d’urgence au travail ?
+laver-linge-sans-electricite | Comment laver son linge sans machine à laver ?
+leptospirose-inondation-outre-mer | Comment reconnaître et éviter la leptospirose après une inondation ?
+mal-de-tete-brutal-urgence | Quand un mal de tête devient-il dangereux ?
+malaise-vagal-que-faire | Que faire en cas de malaise vagal ?
+mites-alimentaires-charancons-proteger-stock | Comment protéger ses réserves alimentaires des insectes ?
+numeros-urgence-france | Quels sont les numéros d’urgence en France ?
+objet-suspect-munition-decouverte | Que faire si l’on découvre un objet suspect ou une ancienne munition ?
+palpitations-cardiaques-tachycardie | Que faire quand le cœur bat trop vite ?
+paludisme-guyane-prevention-urgence | Que faire en cas de suspicion de paludisme en Guyane ?
+panneaux-solaires-coupure-reseau | Les panneaux solaires fonctionnent-ils pendant une coupure de courant ?
+patient-haut-risque-vital-enedis-ars | Comment se déclarer patient à haut risque vital auprès d’Enedis ?
+phlebite-embolie-pulmonaire-symptomes | Comment reconnaître une phlébite ou une embolie pulmonaire ?
+reserve-communale-securite-civile | Comment devenir bénévole dans la sécurité civile ?
+reserves-alimentaires-allergies-regimes-specifiques | Quels aliments stocker en cas d’allergie ou de régime médical ?
+retour-courant-apres-black-out-surtension | Que faire quand l’électricité revient après une longue coupure de courant ?
+retrait-gonflement-argiles-secheresse | Que faire si sa maison se fissure à cause de la sécheresse ?
+sang-selles-vomissements-urgence | Que faire en cas de sang dans les selles ou les vomissements ?
+sargasses-risques-sante | Quels sont les dangers des sargasses pour la santé ?
+se-proteger-cyberattaques-avant-crise | Comment protéger ses données et ses comptes avant une cyberattaque ?
+secheresse-restrictions-eau-france | Quelles sont les restrictions d’eau en cas de sécheresse ?
+secours-mer-cross-196 | Quel numéro appeler en cas d’urgence en mer ?
+stomie-materiel-soins-situation-crise | Comment gérer une stomie en situation de crise ?
+submersion-marine-tempete-cotiere-xynthia | Que faire en cas de submersion marine ou de tempête sur le littoral ?
+urgence-114-sms-sans-parler | Comment appeler les secours par SMS sans pouvoir parler ?
+vigicrues-carte-alerte-inondation | Comment consulter les alertes et la carte Vigicrues ?
+vigilance-meteo-orange-rouge | Que faire en cas de vigilance orange ou rouge Météo-France ?
