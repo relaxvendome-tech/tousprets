@@ -4,6 +4,7 @@
 
 - [Accueil et checklist 72 h](https://tousprets.fr/): calculateur du foyer, liste de courses pour 3 jours à cocher, répertoire des aliments de A à Z.
 - [Tous les guides](https://tousprets.fr/tous-les-guides.html)
+- [Urgence : que faire maintenant ?](https://tousprets.fr/urgence.html): numéros (112, 15, 18, 17, SMS 114) et fiche réflexe par situation (arrêt cardiaque, incendie, gaz, inondation, alerte, black-out).
 - [Sources](https://tousprets.fr/sources.html)
 - [Contenu intégral de tous les guides en texte brut](https://tousprets.fr/llms-full.txt)
 - [Guide hors ligne à imprimer (PDF gratuit)](https://tousprets.fr/tous-prets-guide-hors-ligne.pdf)

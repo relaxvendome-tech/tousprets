@@ -6,7 +6,7 @@
   IMPORTANT : incrémente CACHE_VERSION à chaque mise à jour.
 */
 
-const CACHE_VERSION = 'tous-prets-v229';
+const CACHE_VERSION = 'tous-prets-v230';
 // Indispensables au démarrage hors ligne : leur échec fait échouer l'installation (l'ancien SW reste actif).
 const CRITICAL_URLS = [
   './',
@@ -34,6 +34,7 @@ const OPTIONAL_URLS = [
   './mentions-legales.html',
   './accessibilite.html',
   './sources.html',
+  './urgence.html',
   './privacy.html',
   './diagnostic-suis-je-pret.html',
   './checklist-kit-urgence-72h.html',
