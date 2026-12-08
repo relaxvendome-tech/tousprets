@@ -919,6 +919,6 @@ details.v14-feat>summary{cursor:pointer;font-weight:700;min-height:48px;display:
 .rub-nav a{font-weight:600}
 .gcard>img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
 @media print{.guide-photo,.rub-photo{display:none}}
-.hero+.wrap>.guide-photo{grid-column:1/-1!important;grid-row:auto!important;order:0!important;display:block!important;width:100%;max-width:960px;margin:0 0 var(--s5,1.5rem)}
+.hero+.wrap>.guide-photo{grid-column:1!important;grid-row:auto!important;order:0!important;display:block!important;width:100%;max-width:960px;margin:0 0 var(--s5,1.5rem)}
 .hero+.wrap>.guide-photo img{aspect-ratio:21/9;max-height:420px}
 @media print{.hero+.wrap>.guide-photo{display:none!important}}
