@@ -120,14 +120,6 @@
   "page": "https://stocksnap.io/photo/dog-cat-YNI4E0XAAS"
  },
  {
-  "slug": "fr-alert-que-faire",
-  "titre": "Samsung Galaxy",
-  "auteur": "Wilfred Iven",
-  "licence": "CC0 1.0",
-  "source": "stocksnap",
-  "page": "https://stocksnap.io/photo/samsung-galaxy-QVKE96OD36"
- },
- {
   "slug": "sac-de-secours",
   "titre": "Guy Man",
   "auteur": "Nourdine Diouane",
@@ -216,22 +208,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:MultiPurposePocketKnife_7244_03.jpg"
  },
  {
-  "slug": "detecteur-de-fumee",
-  "titre": "Smoke detector (1).JPG",
-  "auteur": "Georg Pik",
-  "licence": "Public domain",
-  "source": "wikimedia commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Smoke_detector_(1).JPG"
- },
- {
-  "slug": "feu-casserole-debut-incendie",
-  "titre": "US fire extinguishers from 1960 and 2010.jpg",
-  "auteur": "Waz8",
-  "licence": "CC0",
-  "source": "wikimedia commons",
-  "page": "https://commons.wikimedia.org/wiki/File:US_fire_extinguishers_from_1960_and_2010.jpg"
- },
- {
   "slug": "plan-familial-mise-en-surete",
   "titre": "Top view of a compass on a map (Unsplash).jpg",
   "auteur": "Himesh Kumar Behera thehopefultraveller",
@@ -246,14 +222,6 @@
   "licence": "Public domain",
   "source": "wikimedia commons",
   "page": "https://commons.wikimedia.org/wiki/File:Toilet_paper_20101110.jpg"
- },
- {
-  "slug": "feu-de-foret-que-faire",
-  "titre": "Incendie forêt de Fontainebleau, 23-7-11 - btv1b6916645n.jpg",
-  "auteur": "Agence Rol. Agence photographique (commanditaire)",
-  "licence": "Public domain",
-  "source": "wikimedia commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Incendie_forêt_de_Fontainebleau,_23-7-11_-_btv1b6916645n.jpg"
  },
  {
   "slug": "reagir-en-cas-de-crise",
@@ -337,14 +305,6 @@
  },
  {
   "slug": "proteger-son-foyer",
-  "titre": "Illustration générée par intelligence artificielle",
-  "auteur": "Illustration générée par intelligence artificielle (Gemini)",
-  "licence": "Illustration générée par IA",
-  "source": "illustration générée par IA",
-  "page": ""
- },
- {
-  "slug": "entraide-voisins-crise",
   "titre": "Illustration générée par intelligence artificielle",
   "auteur": "Illustration générée par intelligence artificielle (Gemini)",
   "licence": "Illustration générée par IA",
@@ -594,6 +554,46 @@
  {
   "slug": "cyclone-que-faire",
   "titre": "Maison créole antillaise volets fermés et renforcés, palmiers courbés par le vent, ciel d'orage",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "detecteur-de-fumee",
+  "titre": "Détecteur de fumée blanc fixé au plafond d'un couloir d'appartement français",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "entraide-voisins-crise",
+  "titre": "Voisins dans une cour d'immeuble français portant des packs d'eau ensemble",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "feu-casserole-debut-incendie",
+  "titre": "Casserole couverte d'un couvercle sur une plaque de cuisson dans une cuisine française, torchon humide, extincteur rouge au mur",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "feu-de-foret-que-faire",
+  "titre": "Forêt de pins méditerranéenne en Provence avec fumée au loin, piste DFCI, panneau de risque incendie",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "fr-alert-que-faire",
+  "titre": "Main tenant un smartphone affichant une alerte d'urgence en français « ALERTE – Mettez-vous à l'abri », rue française floue derrière",
   "auteur": "Tous prêts",
   "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
   "source": "ia",
