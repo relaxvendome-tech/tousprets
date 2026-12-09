@@ -33,7 +33,7 @@ for f in sorted(glob.glob(INC+'/*.jpg')):
             u=fixld(u,slug,alts[slug])
             u=re.sub(r'(<meta (?:property="og|name="twitter):image:alt" content=")[^"]*(">)',lambda x:x.group(1)+alt+x.group(2),u)
         pages[p]=u
-    cred=[c for c in cred if c['slug']!=slug]+[{"slug":slug,"titre":alts[slug],"auteur":"Tous prêts","licence":"Illustration générée par IA (ChatGPT), tous droits réservés","source":"ia","page":"https://tousprets.fr/licence-visuels.html"}]
+    cred=[c for c in cred if c['slug']!=slug]+[{"slug":slug,"titre":alts[slug],"auteur":"Tous prêts","licence":"Illustration générée par IA (IA), tous droits réservés","source":"ia","page":"https://tousprets.fr/licence-visuels.html"}]
     os.remove(f);done.append(slug)
 for p,t in pages.items():
     if open(p).read()!=t: open(p,'w').write(t)
