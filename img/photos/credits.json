@@ -72,14 +72,6 @@
   "page": "https://www.rawpixel.com/image/6052132/free-public-domain-cc0-photo"
  },
  {
-  "slug": "questions-reponses-kit-urgence",
-  "titre": "Close question mark drawn chalk",
-  "auteur": null,
-  "licence": "CC0 1.0",
-  "source": "rawpixel",
-  "page": "https://www.rawpixel.com/image/5917647/image-public-domain-free-question-mark"
- },
- {
   "slug": "sac-de-secours",
   "titre": "Guy Man",
   "auteur": "Nourdine Diouane",
@@ -94,14 +86,6 @@
   "licence": "CC0 1.0",
   "source": "rawpixel",
   "page": "https://www.rawpixel.com/image/6829541/earthquake-damage-the-matson-photo-service"
- },
- {
-  "slug": "purifier-eau-pastilles-filtre",
-  "titre": "A Watched Pot Certainly Boils (44099640352).jpg",
-  "auteur": "Alan Levine",
-  "licence": "CC0",
-  "source": "wikimedia commons",
-  "page": "https://commons.wikimedia.org/wiki/File:A_Watched_Pot_Certainly_Boils_(44099640352).jpg"
  },
  {
   "slug": "kit-urgence-la-reunion",
@@ -153,14 +137,6 @@
  },
  {
   "slug": "kit-urgence-guyane",
-  "titre": "Illustration générée par intelligence artificielle",
-  "auteur": "Illustration générée par intelligence artificielle (Gemini)",
-  "licence": "Illustration générée par IA",
-  "source": "illustration générée par IA",
-  "page": ""
- },
- {
-  "slug": "preparation-outre-mer",
   "titre": "Illustration générée par intelligence artificielle",
   "auteur": "Illustration générée par intelligence artificielle (Gemini)",
   "licence": "Illustration générée par IA",
@@ -594,6 +570,30 @@
  {
   "slug": "preparation-catastrophe-naturelle",
   "titre": "Village français après une tempête, arbres tombés, habitants qui déblaient",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "preparation-outre-mer",
+  "titre": "Côte réunionnaise sous un ciel d'orage, cases créoles, palmiers",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "purifier-eau-pastilles-filtre",
+  "titre": "Carafe filtrante et pastilles de purification à côté d'un bidon d'eau, cuisine française",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "questions-reponses-kit-urgence",
+  "titre": "Carnet ouvert avec des questions manuscrites en français et un stylo, tasse de café, table française",
   "auteur": "Tous prêts",
   "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
   "source": "ia",
