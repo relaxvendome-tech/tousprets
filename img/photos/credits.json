@@ -24,14 +24,6 @@
   "page": "https://www.rawpixel.com/image/5912572/image-public-domain-map-free"
  },
  {
-  "slug": "preparation-catastrophe-naturelle",
-  "titre": "Oak Grove Cemetery / Winter Storm Landon",
-  "auteur": "dankeck",
-  "licence": "CC0 1.0",
-  "source": "flickr",
-  "page": "https://www.flickr.com/photos/140641142@N05/51866537706"
- },
- {
   "slug": "radio-a-piles-kit-urgence",
   "titre": "Free mini black bluetooth speaker",
   "auteur": null,
@@ -136,14 +128,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:MultiPurposePocketKnife_7244_03.jpg"
  },
  {
-  "slug": "plan-familial-mise-en-surete",
-  "titre": "Top view of a compass on a map (Unsplash).jpg",
-  "auteur": "Himesh Kumar Behera thehopefultraveller",
-  "licence": "CC0",
-  "source": "wikimedia commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Top_view_of_a_compass_on_a_map_(Unsplash).jpg"
- },
- {
   "slug": "toilettes-seches-hygiene-sans-eau",
   "titre": "Toilet paper 20101110.jpg",
   "auteur": "Batholith",
@@ -166,14 +150,6 @@
   "licence": "CC0",
   "source": "wikimedia commons",
   "page": "https://commons.wikimedia.org/wiki/File:Lofoten,_Norway_(Unsplash).jpg"
- },
- {
-  "slug": "piles-kit-urgence",
-  "titre": "Versch. Batterien.JPG",
-  "auteur": "",
-  "licence": "Public domain",
-  "source": "wikimedia commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Versch._Batterien.JPG"
  },
  {
   "slug": "kit-urgence-guyane",
@@ -594,6 +570,30 @@
  {
   "slug": "panne-numerique-cyberattaque-72h",
   "titre": "Terminal de paiement affichant « Hors service » dans une boulangerie française, client avec billets",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "piles-kit-urgence",
+  "titre": "Piles AA et AAA dans une boîte de rangement sur une étagère de cellier",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "plan-familial-mise-en-surete",
+  "titre": "Famille autour d'une table regardant un plan de quartier d'une ville française avec un carnet",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "preparation-catastrophe-naturelle",
+  "titre": "Village français après une tempête, arbres tombés, habitants qui déblaient",
   "auteur": "Tous prêts",
   "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
   "source": "ia",
