@@ -56,14 +56,6 @@
   "page": "https://www.flickr.com/photos/100359919@N08/51321034944"
  },
  {
-  "slug": "kit-urgence-voiture",
-  "titre": "Free car snow ground image",
-  "auteur": null,
-  "licence": "CC0 1.0",
-  "source": "rawpixel",
-  "page": "https://www.rawpixel.com/image/5917832/image-public-domain-snow-free"
- },
- {
   "slug": "kit-urgence-guadeloupe",
   "titre": "Bursting wave at the Pointe des Châteaux, Guadeloupe",
   "auteur": "Pierre Lannoy",
@@ -94,14 +86,6 @@
   "licence": "CC0 1.0",
   "source": "rawpixel",
   "page": "https://www.rawpixel.com/image/5917647/image-public-domain-free-question-mark"
- },
- {
-  "slug": "kit-urgence-bebe",
-  "titre": "Baby Bottle",
-  "auteur": "Burst",
-  "licence": "CC0 1.0",
-  "source": "stocksnap",
-  "page": "https://stocksnap.io/photo/baby-bottle-G9JKX5JNKH"
  },
  {
   "slug": "sac-de-secours",
@@ -198,14 +182,6 @@
   "licence": "Public domain",
   "source": "wikimedia commons",
   "page": "https://commons.wikimedia.org/wiki/File:Versch._Batterien.JPG"
- },
- {
-  "slug": "kit-urgence-handicap",
-  "titre": "Mobility aid in trail.jpg",
-  "auteur": "New Brunswick / Nouveau-Brunswick",
-  "licence": "Public domain",
-  "source": "wikimedia commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Mobility_aid_in_trail.jpg"
  },
  {
   "slug": "lampe-frontale-lanterne-kit-urgence",
@@ -594,6 +570,30 @@
  {
   "slug": "kit-urgence-animaux",
   "titre": "Chien et chat près d'un sac d'urgence avec gamelles, croquettes et laisse dans une maison française",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "kit-urgence-bebe",
+  "titre": "Sac d'urgence pour bébé : couches, biberon, lait infantile, doudou, sur une table à langer française",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "kit-urgence-handicap",
+  "titre": "Personne en fauteuil roulant préparant un sac d'urgence dans un appartement français accessible",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "kit-urgence-voiture",
+  "titre": "Coffre de voiture ouvert avec couverture, gilet jaune, triangle, eau et lampe, route de campagne française enneigée",
   "auteur": "Tous prêts",
   "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
   "source": "ia",
