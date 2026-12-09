@@ -8,14 +8,6 @@
   "page": "https://www.flickr.com/photos/147161025@N05/51639916290"
  },
  {
-  "slug": "tous-les-guides",
-  "titre": "Bookshelf Detail",
-  "auteur": "vmokry",
-  "licence": "CC0 1.0",
-  "source": "flickr",
-  "page": "https://www.flickr.com/photos/100359919@N08/51321034944"
- },
- {
   "slug": "kit-urgence-guadeloupe",
   "titre": "Bursting wave at the Pointe des Châteaux, Guadeloupe",
   "auteur": "Pierre Lannoy",
@@ -56,14 +48,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Gustavia_Harbour_St_Barthelemy.JPG"
  },
  {
-  "slug": "toilettes-seches-hygiene-sans-eau",
-  "titre": "Toilet paper 20101110.jpg",
-  "auteur": "Batholith",
-  "licence": "Public domain",
-  "source": "wikimedia commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Toilet_paper_20101110.jpg"
- },
- {
   "slug": "reagir-en-cas-de-crise",
   "titre": "Renault Sapeurs-Pompiers de Paris.JPG",
   "auteur": "AlfvanBeem",
@@ -89,14 +73,6 @@
  },
  {
   "slug": "signal-alerte-sirene",
-  "titre": "Illustration générée par intelligence artificielle",
-  "auteur": "Illustration générée par intelligence artificielle (Gemini)",
-  "licence": "Illustration générée par IA",
-  "source": "illustration générée par IA",
-  "page": ""
- },
- {
-  "slug": "trousse-de-secours-kit-urgence",
   "titre": "Illustration générée par intelligence artificielle",
   "auteur": "Illustration générée par intelligence artificielle (Gemini)",
   "licence": "Illustration générée par IA",
@@ -594,6 +570,30 @@
  {
   "slug": "tensions-internationales-se-preparer",
   "titre": "Famille française regardant le journal télévisé dans un salon, sac d'urgence près du canapé",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "toilettes-seches-hygiene-sans-eau",
+  "titre": "Seau à couvercle, sciure de bois et papier toilette dans une petite salle de bain française",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "tous-les-guides",
+  "titre": "Bibliothèque avec classeurs et guides pratiques étiquetés en français",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "trousse-de-secours-kit-urgence",
+  "titre": "Trousse de premiers secours ouverte et bien rangée sur une table de cuisine française",
   "auteur": "Tous prêts",
   "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
   "source": "ia",
