@@ -48,14 +48,6 @@
   "page": "https://stocksnap.io/photo/rain-drops-A3GM7T9ZDV"
  },
  {
-  "slug": "attaque-terroriste-que-faire",
-  "titre": "Free police car image",
-  "auteur": null,
-  "licence": "CC0 1.0",
-  "source": "rawpixel",
-  "page": "https://www.rawpixel.com/image/5922047/photo-image-light-public-domain-logo"
- },
- {
   "slug": "cyberattaque-que-faire",
   "titre": "Computer Keyboard",
   "auteur": "Luca Bravo",
@@ -594,6 +586,14 @@
  {
   "slug": "arnaque-kit-urgence-gratuit",
   "titre": "Main tenant un smartphone affichant un faux SMS suspect en français « Votre kit d'urgence gratuit vous attend, cliquez ici », ambiance prudente",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "attaque-terroriste-que-faire",
+  "titre": "Véhicule de police français bleu et blanc, gyrophares bleus, dans une rue française, sans inscription lisible, périmètre de sécurité",
   "auteur": "Tous prêts",
   "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
   "source": "ia",
