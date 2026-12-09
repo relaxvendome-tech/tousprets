@@ -120,14 +120,6 @@
   "page": "https://www.rawpixel.com/image/5917832/image-public-domain-snow-free"
  },
  {
-  "slug": "kit-urgence-enfants-ecole",
-  "titre": "Dr. Samuel D. Harris National Museum of Dentistry/Former Dental School Building (1903), 31 S. Greene Street, Baltimore, MD 21201",
-  "auteur": "Baltimore Heritage",
-  "licence": "CC0 1.0",
-  "source": "flickr",
-  "page": "https://www.flickr.com/photos/44034762@N04/53445480886"
- },
- {
   "slug": "kit-urgence-guadeloupe",
   "titre": "Bursting wave at the Pointe des Châteaux, Guadeloupe",
   "auteur": "Pierre Lannoy",
@@ -160,14 +152,6 @@
   "page": "https://www.rawpixel.com/image/6040128/photo-image-christmas-light-public-domain"
  },
  {
-  "slug": "inondation-que-faire",
-  "titre": "stop sign stands flooded street",
-  "auteur": null,
-  "licence": "CC0 1.0",
-  "source": "rawpixel",
-  "page": "https://www.rawpixel.com/image/8723819/photo-image-border-public-domain"
- },
- {
   "slug": "kit-urgence-72h-gouvernement",
   "titre": "Free national French flag image",
   "auteur": null,
@@ -176,28 +160,12 @@
   "page": "https://www.rawpixel.com/image/5905136/photo-image-public-domain-banner-sky"
  },
  {
-  "slug": "guide-tous-responsables-resume",
-  "titre": "Still Items",
-  "auteur": "Aaron Burden",
-  "licence": "CC0 1.0",
-  "source": "stocksnap",
-  "page": "https://stocksnap.io/photo/still-items-0DS255SCBZ"
- },
- {
   "slug": "questions-reponses-kit-urgence",
   "titre": "Close question mark drawn chalk",
   "auteur": null,
   "licence": "CC0 1.0",
   "source": "rawpixel",
   "page": "https://www.rawpixel.com/image/5917647/image-public-domain-free-question-mark"
- },
- {
-  "slug": "kit-urgence-72h-famille-appartement-voiture",
-  "titre": "Melrose Apartment Building",
-  "auteur": "Surely Shirly",
-  "licence": "CC0 1.0",
-  "source": "flickr",
-  "page": "https://www.flickr.com/photos/149130767@N03/50065487938"
  },
  {
   "slug": "kit-urgence-bebe",
@@ -440,14 +408,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Lofoten,_Norway_(Unsplash).jpg"
  },
  {
-  "slug": "kit-urgence-personne-agee",
-  "titre": "Pill organising safe.png",
-  "auteur": "Ashashyou",
-  "licence": "CC0",
-  "source": "wikimedia commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Pill_organising_safe.png"
- },
- {
   "slug": "piles-kit-urgence",
   "titre": "Versch. Batterien.JPG",
   "auteur": "",
@@ -598,5 +558,45 @@
   "licence": "Illustration générée par IA",
   "source": "illustration générée par IA",
   "page": ""
+ },
+ {
+  "slug": "guide-tous-responsables-resume",
+  "titre": "Livret de consignes de sécurité ouvert sur une table de cuisine, avec lampe torche et bouteille d'eau",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "inondation-que-faire",
+  "titre": "Rue pavillonnaire française inondée, un habitant avance dans l'eau boueuse : que faire en cas d'inondation",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "kit-urgence-72h-famille-appartement-voiture",
+  "titre": "Famille chargeant ses sacs d'urgence dans le coffre de la voiture devant un immeuble parisien",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "kit-urgence-enfants-ecole",
+  "titre": "Enfants avec leurs cartables entrant dans une école primaire française",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "kit-urgence-personne-agee",
+  "titre": "Mains d'une personne âgée préparant un pilulier de la semaine étiqueté en français",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
  }
 ]
