@@ -184,14 +184,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Gustavia_Harbour_St_Barthelemy.JPG"
  },
  {
-  "slug": "groupe-electrogene-securite",
-  "titre": "Old engine-generator AB-2.jpg",
-  "auteur": "Игоревич",
-  "licence": "Public domain",
-  "source": "wikimedia commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Old_engine-generator_AB-2.jpg"
- },
- {
   "slug": "panne-numerique-cyberattaque-72h",
   "titre": "EthernetSwitch.jpg",
   "auteur": "Raysonho",
@@ -246,14 +238,6 @@
   "licence": "Public domain",
   "source": "wikimedia commons",
   "page": "https://commons.wikimedia.org/wiki/File:Versch._Batterien.JPG"
- },
- {
-  "slug": "generateur-electrique-panneau-solaire",
-  "titre": "272 weather solarpanel.JPG",
-  "auteur": "Christianjhart1",
-  "licence": "CC0",
-  "source": "wikimedia commons",
-  "page": "https://commons.wikimedia.org/wiki/File:272_weather_solarpanel.JPG"
  },
  {
   "slug": "kit-urgence-handicap",
@@ -329,14 +313,6 @@
  },
  {
   "slug": "trousse-de-secours-kit-urgence",
-  "titre": "Illustration générée par intelligence artificielle",
-  "auteur": "Illustration générée par intelligence artificielle (Gemini)",
-  "licence": "Illustration générée par IA",
-  "source": "illustration générée par IA",
-  "page": ""
- },
- {
-  "slug": "frigo-congelateur-coupure-electricite",
   "titre": "Illustration générée par intelligence artificielle",
   "auteur": "Illustration générée par intelligence artificielle (Gemini)",
   "licence": "Illustration générée par IA",
@@ -594,6 +570,30 @@
  {
   "slug": "fr-alert-que-faire",
   "titre": "Main tenant un smartphone affichant une alerte d'urgence en français « ALERTE – Mettez-vous à l'abri », rue française floue derrière",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "frigo-congelateur-coupure-electricite",
+  "titre": "Réfrigérateur ouvert dans une cuisine française, thermomètre de frigo, aliments",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "generateur-electrique-panneau-solaire",
+  "titre": "Petit panneau solaire pliable dans le jardin d'une maison française, station électrique branchée",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "groupe-electrogene-securite",
+  "titre": "Groupe électrogène posé dehors devant un garage de maison française, à bonne distance des fenêtres",
   "auteur": "Tous prêts",
   "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
   "source": "ia",
