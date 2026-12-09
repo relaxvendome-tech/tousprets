@@ -128,14 +128,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Gustavia_Harbour_St_Barthelemy.JPG"
  },
  {
-  "slug": "panne-numerique-cyberattaque-72h",
-  "titre": "EthernetSwitch.jpg",
-  "auteur": "Raysonho",
-  "licence": "CC0",
-  "source": "wikimedia commons",
-  "page": "https://commons.wikimedia.org/wiki/File:EthernetSwitch.jpg"
- },
- {
   "slug": "s-equiper-kit-urgence",
   "titre": "MultiPurposePocketKnife 7244 03.jpg",
   "auteur": "Esko Jäntti",
@@ -184,14 +176,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Versch._Batterien.JPG"
  },
  {
-  "slug": "lampe-frontale-lanterne-kit-urgence",
-  "titre": "Illustration générée par intelligence artificielle",
-  "auteur": "Illustration générée par intelligence artificielle (Gemini)",
-  "licence": "Illustration générée par IA",
-  "source": "illustration générée par IA",
-  "page": ""
- },
- {
   "slug": "kit-urgence-guyane",
   "titre": "Illustration générée par intelligence artificielle",
   "auteur": "Illustration générée par intelligence artificielle (Gemini)",
@@ -233,14 +217,6 @@
  },
  {
   "slug": "trousse-de-secours-kit-urgence",
-  "titre": "Illustration générée par intelligence artificielle",
-  "auteur": "Illustration générée par intelligence artificielle (Gemini)",
-  "licence": "Illustration générée par IA",
-  "source": "illustration générée par IA",
-  "page": ""
- },
- {
-  "slug": "monoxyde-de-carbone-detecteur",
   "titre": "Illustration générée par intelligence artificielle",
   "auteur": "Illustration générée par intelligence artificielle (Gemini)",
   "licence": "Illustration générée par IA",
@@ -594,6 +570,30 @@
  {
   "slug": "kit-urgence-voiture",
   "titre": "Coffre de voiture ouvert avec couverture, gilet jaune, triangle, eau et lampe, route de campagne française enneigée",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "lampe-frontale-lanterne-kit-urgence",
+  "titre": "Lampe frontale et lanterne à piles allumées sur une table française dans la pénombre",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "monoxyde-de-carbone-detecteur",
+  "titre": "Détecteur de monoxyde de carbone près d'une chaudière murale dans une cuisine française",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "panne-numerique-cyberattaque-72h",
+  "titre": "Terminal de paiement affichant « Hors service » dans une boulangerie française, client avec billets",
   "auteur": "Tous prêts",
   "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
   "source": "ia",
