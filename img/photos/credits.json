@@ -1,21 +1,5 @@
 [
  {
-  "slug": "checklist-kit-urgence-72h",
-  "titre": "Todo List",
-  "auteur": "Freestocks.org",
-  "licence": "CC0 1.0",
-  "source": "stocksnap",
-  "page": "https://stocksnap.io/photo/todo-list-TVEUBLIOSK"
- },
- {
-  "slug": "combien-eau-stocker-par-personne",
-  "titre": "Water Bottle",
-  "auteur": "Steve Johnson",
-  "licence": "CC0 1.0",
-  "source": "stocksnap",
-  "page": "https://stocksnap.io/photo/water-bottle-EBUJNKRBLV"
- },
- {
   "slug": "tempete-que-faire",
   "titre": "nature_uprooted_tree_002",
   "auteur": "Juhele_CZ",
@@ -24,28 +8,12 @@
   "page": "https://www.flickr.com/photos/96541566@N06/51288887322"
  },
  {
-  "slug": "canicule-que-faire",
-  "titre": "White fan",
-  "auteur": null,
-  "licence": "CC0 1.0",
-  "source": "rawpixel",
-  "page": "https://www.rawpixel.com/image/6029896/white-fan-free-public-domain-cc0-photo"
- },
- {
   "slug": "vague-de-froid-que-faire",
   "titre": "Couverture hivernale sur Rosheim",
   "auteur": "Zéphyrios",
   "licence": "CC0 1.0",
   "source": "flickr",
   "page": "https://www.flickr.com/photos/147161025@N05/51639916290"
- },
- {
-  "slug": "confinement-que-faire",
-  "titre": "Rain Drops",
-  "auteur": "AJ Montpetit",
-  "licence": "CC0 1.0",
-  "source": "stocksnap",
-  "page": "https://stocksnap.io/photo/rain-drops-A3GM7T9ZDV"
  },
  {
   "slug": "cyberattaque-que-faire",
@@ -200,14 +168,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Paperlist.jpg"
  },
  {
-  "slug": "batterie-externe-station-electrique",
-  "titre": "Micro USB phone charger.jpg",
-  "auteur": "Reinraum",
-  "licence": "Public domain",
-  "source": "wikimedia commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Micro_USB_phone_charger.jpg"
- },
- {
   "slug": "purifier-eau-pastilles-filtre",
   "titre": "A Watched Pot Certainly Boils (44099640352).jpg",
   "auteur": "Alan Levine",
@@ -280,22 +240,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:MultiPurposePocketKnife_7244_03.jpg"
  },
  {
-  "slug": "bloque-ascenseur-que-faire",
-  "titre": "Dual elevator door buttons - cropped.jpg",
-  "auteur": "Nils R. Barth",
-  "licence": "CC0",
-  "source": "wikimedia commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Dual_elevator_door_buttons_-_cropped.jpg"
- },
- {
-  "slug": "couper-gaz-eau-electricite",
-  "titre": "ABB 230V 16A fuses in fuse box in German shop, 2024.jpg",
-  "auteur": "Pittigrilli",
-  "licence": "CC0",
-  "source": "wikimedia commons",
-  "page": "https://commons.wikimedia.org/wiki/File:ABB_230V_16A_fuses_in_fuse_box_in_German_shop,_2024.jpg"
- },
- {
   "slug": "coupure-eau-que-faire",
   "titre": "Water Fountain Frisch.jpg",
   "auteur": "Andreas Lischka",
@@ -334,14 +278,6 @@
   "licence": "Public domain",
   "source": "wikimedia commons",
   "page": "https://commons.wikimedia.org/wiki/File:Toilet_paper_20101110.jpg"
- },
- {
-  "slug": "comprendre-s-informer",
-  "titre": "Geolog portable radio.jpg",
-  "auteur": "KVK2005",
-  "licence": "CC0",
-  "source": "wikimedia commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Geolog_portable_radio.jpg"
  },
  {
   "slug": "feu-de-foret-que-faire",
@@ -441,14 +377,6 @@
  },
  {
   "slug": "proteger-son-foyer",
-  "titre": "Illustration générée par intelligence artificielle",
-  "auteur": "Illustration générée par intelligence artificielle (Gemini)",
-  "licence": "Illustration générée par IA",
-  "source": "illustration générée par IA",
-  "page": ""
- },
- {
-  "slug": "black-out-que-faire",
   "titre": "Illustration générée par intelligence artificielle",
   "auteur": "Illustration générée par intelligence artificielle (Gemini)",
   "licence": "Illustration générée par IA",
@@ -594,6 +522,78 @@
  {
   "slug": "attaque-terroriste-que-faire",
   "titre": "Véhicule de police français bleu et blanc, gyrophares bleus, dans une rue française, sans inscription lisible, périmètre de sécurité",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "batterie-externe-station-electrique",
+  "titre": "Station électrique portable et batterie externe sur un plan de travail de cuisine française, téléphone en charge",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "black-out-que-faire",
+  "titre": "Rue d'une ville française la nuit totalement privée d'électricité, fenêtres éclairées à la bougie, lampadaires éteints",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "bloque-ascenseur-que-faire",
+  "titre": "Intérieur d'ascenseur d'immeuble français, panneau de boutons avec bouton d'alarme jaune, éclairage de secours",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "canicule-que-faire",
+  "titre": "Appartement français volets mi-clos en plein été, ventilateur, carafe d'eau et verre sur la table",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "checklist-kit-urgence-72h",
+  "titre": "Carnet à spirale avec liste manuscrite en français « Kit 72 h : eau, conserves, lampe, piles, radio, trousse » cochée, stylo",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "combien-eau-stocker-par-personne",
+  "titre": "Packs de bouteilles d'eau rangés dans un cellier de maison française",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "comprendre-s-informer",
+  "titre": "Radio à piles posée sur une table de cuisine française, famille qui écoute",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "confinement-que-faire",
+  "titre": "Salon français fenêtres fermées, rouleau de ruban adhésif et serviettes au pied de la porte, radio sur la table",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "couper-gaz-eau-electricite",
+  "titre": "Main coupant le disjoncteur général d'un tableau électrique français, compteur Linky flou à côté",
   "auteur": "Tous prêts",
   "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
   "source": "ia",
