@@ -104,14 +104,6 @@
   "page": "https://www.flickr.com/photos/100359919@N08/51321034944"
  },
  {
-  "slug": "accident-nucleaire-iode",
-  "titre": "Nuclear power plant Philipsburg",
-  "auteur": null,
-  "licence": "CC0 1.0",
-  "source": "rawpixel",
-  "page": "https://www.rawpixel.com/image/5915985/image-public-domain-free-cc0"
- },
- {
   "slug": "kit-urgence-voiture",
   "titre": "Free car snow ground image",
   "auteur": null,
@@ -280,14 +272,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Old_engine-generator_AB-2.jpg"
  },
  {
-  "slug": "arnaque-kit-urgence-gratuit",
-  "titre": "Smartphone Use.jpg",
-  "auteur": "Océanos y dados",
-  "licence": "CC0",
-  "source": "wikimedia commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Smartphone_Use.jpg"
- },
- {
   "slug": "panne-numerique-cyberattaque-72h",
   "titre": "EthernetSwitch.jpg",
   "auteur": "Raysonho",
@@ -302,22 +286,6 @@
   "licence": "Public domain",
   "source": "wikimedia commons",
   "page": "https://commons.wikimedia.org/wiki/File:MultiPurposePocketKnife_7244_03.jpg"
- },
- {
-  "slug": "aliments-sans-cuisson-kit-urgence",
-  "titre": "Canned Beans on Grocery Shelf.jpg",
-  "auteur": "Born to Barnacle",
-  "licence": "CC0",
-  "source": "wikimedia commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Canned_Beans_on_Grocery_Shelf.jpg"
- },
- {
-  "slug": "argent-liquide-kit-urgence",
-  "titre": "Euro coins and banknotes (cropped).jpg",
-  "auteur": "Avij",
-  "licence": "Public domain",
-  "source": "wikimedia commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Euro_coins_and_banknotes_(cropped).jpg"
  },
  {
   "slug": "bloque-ascenseur-que-faire",
@@ -520,14 +488,6 @@
   "page": ""
  },
  {
-  "slug": "anticiper-s-entraider",
-  "titre": "Illustration générée par intelligence artificielle",
-  "auteur": "Illustration générée par intelligence artificielle (Gemini)",
-  "licence": "Illustration générée par IA",
-  "source": "illustration générée par IA",
-  "page": ""
- },
- {
   "slug": "trousse-de-secours-kit-urgence",
   "titre": "Illustration générée par intelligence artificielle",
   "auteur": "Illustration générée par intelligence artificielle (Gemini)",
@@ -594,6 +554,46 @@
  {
   "slug": "kit-urgence-personne-agee",
   "titre": "Mains d'une personne âgée préparant un pilulier de la semaine étiqueté en français",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "accident-nucleaire-iode",
+  "titre": "Centrale nucléaire française au loin dans la campagne, famille dans un jardin regardant au loin, boîte de comprimés posée sur la table de jardin",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "aliments-sans-cuisson-kit-urgence",
+  "titre": "Placard de cuisine française rempli de conserves , biscottes, compotes, fruits secs, bocaux étiquetés à la main en français",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "anticiper-s-entraider",
+  "titre": "Deux voisins discutant sur un palier d'immeuble français, l'un tend un sac de courses à l'autre",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "argent-liquide-kit-urgence",
+  "titre": "Enveloppe kraft annotée « Argent liquide – urgence » avec billets en euros et pièces sur une commode française",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "arnaque-kit-urgence-gratuit",
+  "titre": "Main tenant un smartphone affichant un faux SMS suspect en français « Votre kit d'urgence gratuit vous attend, cliquez ici », ambiance prudente",
   "auteur": "Tous prêts",
   "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
   "source": "ia",
