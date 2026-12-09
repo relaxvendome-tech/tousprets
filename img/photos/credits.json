@@ -16,14 +16,6 @@
   "page": "https://www.flickr.com/photos/147161025@N05/51639916290"
  },
  {
-  "slug": "cyberattaque-que-faire",
-  "titre": "Computer Keyboard",
-  "auteur": "Luca Bravo",
-  "licence": "CC0 1.0",
-  "source": "stocksnap",
-  "page": "https://stocksnap.io/photo/computer-keyboard-A28WZDTYEY"
- },
- {
   "slug": "tensions-internationales-se-preparer",
   "titre": "Free world map photo",
   "auteur": null,
@@ -94,14 +86,6 @@
   "licence": "CC0 1.0",
   "source": "rawpixel",
   "page": "https://www.rawpixel.com/image/6052132/free-public-domain-cc0-photo"
- },
- {
-  "slug": "coupure-electricite-que-faire",
-  "titre": "Burning candle dark",
-  "auteur": null,
-  "licence": "CC0 1.0",
-  "source": "rawpixel",
-  "page": "https://www.rawpixel.com/image/6040128/photo-image-christmas-light-public-domain"
  },
  {
   "slug": "kit-urgence-72h-gouvernement",
@@ -192,14 +176,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Food_over_a_kitchen_-_20111001.jpg"
  },
  {
-  "slug": "cyclone-que-faire",
-  "titre": "Palm trees wind (Unsplash).jpg",
-  "auteur": "Kelley Bozarth",
-  "licence": "CC0",
-  "source": "wikimedia commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Palm_trees_wind_(Unsplash).jpg"
- },
- {
   "slug": "kit-de-survie-72h-pas-cher",
   "titre": "Plecak Hiker 50 L HiMountain.jpg",
   "auteur": "WrS.tm.pl",
@@ -238,14 +214,6 @@
   "licence": "Public domain",
   "source": "wikimedia commons",
   "page": "https://commons.wikimedia.org/wiki/File:MultiPurposePocketKnife_7244_03.jpg"
- },
- {
-  "slug": "coupure-eau-que-faire",
-  "titre": "Water Fountain Frisch.jpg",
-  "auteur": "Andreas Lischka",
-  "licence": "CC0",
-  "source": "wikimedia commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Water_Fountain_Frisch.jpg"
  },
  {
   "slug": "detecteur-de-fumee",
@@ -337,14 +305,6 @@
  },
  {
   "slug": "kit-de-survie-72h",
-  "titre": "Illustration générée par intelligence artificielle",
-  "auteur": "Illustration générée par intelligence artificielle (Gemini)",
-  "licence": "Illustration générée par IA",
-  "source": "illustration générée par IA",
-  "page": ""
- },
- {
-  "slug": "couverture-de-survie",
   "titre": "Illustration générée par intelligence artificielle",
   "auteur": "Illustration générée par intelligence artificielle (Gemini)",
   "licence": "Illustration générée par IA",
@@ -594,6 +554,46 @@
  {
   "slug": "couper-gaz-eau-electricite",
   "titre": "Main coupant le disjoncteur général d'un tableau électrique français, compteur Linky flou à côté",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "coupure-eau-que-faire",
+  "titre": "Robinet d'évier français sec, bidons d'eau et casseroles remplies d'eau sur le plan de travail",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "coupure-electricite-que-faire",
+  "titre": "Cuisine française éclairée par une lampe à piles et des bougies le soir, famille",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "couverture-de-survie",
+  "titre": "Couverture de survie dorée et argentée pliée dans un sac d'urgence, sur un parquet français",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "cyberattaque-que-faire",
+  "titre": "Écran d'ordinateur portable affichant un message d'erreur en français dans un bureau à domicile français",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "cyclone-que-faire",
+  "titre": "Maison créole antillaise volets fermés et renforcés, palmiers courbés par le vent, ciel d'orage",
   "auteur": "Tous prêts",
   "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
   "source": "ia",
