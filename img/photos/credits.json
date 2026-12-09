@@ -160,22 +160,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Snow_Peak,_Réunion_Island.jpg"
  },
  {
-  "slug": "kit-7-jours-strategie-europeenne-72h",
-  "titre": "Food over a kitchen - 20111001.jpg",
-  "auteur": "Bretwa",
-  "licence": "CC0",
-  "source": "wikimedia commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Food_over_a_kitchen_-_20111001.jpg"
- },
- {
-  "slug": "kit-de-survie-72h-pas-cher",
-  "titre": "Plecak Hiker 50 L HiMountain.jpg",
-  "auteur": "WrS.tm.pl",
-  "licence": "CC0",
-  "source": "wikimedia commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Plecak_Hiker_50_L_HiMountain.jpg"
- },
- {
   "slug": "kit-urgence-saint-martin-saint-barthelemy",
   "titre": "Gustavia Harbour St Barthelemy.JPG",
   "auteur": "Kevin Gabbert",
@@ -246,22 +230,6 @@
   "licence": "Public domain",
   "source": "wikimedia commons",
   "page": "https://commons.wikimedia.org/wiki/File:Mobility_aid_in_trail.jpg"
- },
- {
-  "slug": "que-mettre-dans-un-kit-d-urgence",
-  "titre": "First Aid Kit for Immediate Emergency Response 01.jpg",
-  "auteur": "ABORISADEADETONA",
-  "licence": "CC0",
-  "source": "wikimedia commons",
-  "page": "https://commons.wikimedia.org/wiki/File:First_Aid_Kit_for_Immediate_Emergency_Response_01.jpg"
- },
- {
-  "slug": "kit-de-survie-72h",
-  "titre": "Illustration générée par intelligence artificielle",
-  "auteur": "Illustration générée par intelligence artificielle (Gemini)",
-  "licence": "Illustration générée par IA",
-  "source": "illustration générée par IA",
-  "page": ""
  },
  {
   "slug": "lampe-frontale-lanterne-kit-urgence",
@@ -594,6 +562,38 @@
  {
   "slug": "groupe-electrogene-securite",
   "titre": "Groupe électrogène posé dehors devant un garage de maison française, à bonne distance des fenêtres",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "kit-7-jours-strategie-europeenne-72h",
+  "titre": "Étagère de cellier français bien rangée avec réserves d'eau et de nourriture pour une semaine, étiquettes en français",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "kit-de-survie-72h-pas-cher",
+  "titre": "Contenu d'un kit d'urgence économique étalé sur une table en bois française : lampe, piles, conserves, eau, trousse",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "kit-de-survie-72h",
+  "titre": "Sac à dos d'urgence ouvert avec son contenu soigneusement rangé, dans une entrée de maison française",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "que-mettre-dans-un-kit-d-urgence",
+  "titre": "Contenu d'un kit d'urgence disposé à plat vu du dessus sur un parquet français, étiquettes en français",
   "auteur": "Tous prêts",
   "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
   "source": "ia",
