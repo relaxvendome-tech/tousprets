@@ -56,22 +56,6 @@
   "page": "https://www.rawpixel.com/image/6052132/free-public-domain-cc0-photo"
  },
  {
-  "slug": "sac-de-secours",
-  "titre": "Guy Man",
-  "auteur": "Nourdine Diouane",
-  "licence": "CC0 1.0",
-  "source": "stocksnap",
-  "page": "https://stocksnap.io/photo/guy-man-WM337OAELL"
- },
- {
-  "slug": "seisme-que-faire",
-  "titre": "Earthquake damage Matson Photo Service",
-  "auteur": "libraryofcongress",
-  "licence": "CC0 1.0",
-  "source": "rawpixel",
-  "page": "https://www.rawpixel.com/image/6829541/earthquake-damage-the-matson-photo-service"
- },
- {
   "slug": "kit-urgence-la-reunion",
   "titre": "Snow Peak, Réunion Island.jpg",
   "auteur": "NASA Earth Observatory",
@@ -121,14 +105,6 @@
  },
  {
   "slug": "proteger-son-foyer",
-  "titre": "Illustration générée par intelligence artificielle",
-  "auteur": "Illustration générée par intelligence artificielle (Gemini)",
-  "licence": "Illustration générée par IA",
-  "source": "illustration générée par IA",
-  "page": ""
- },
- {
-  "slug": "sac-urgence-croix-rouge-catakit",
   "titre": "Illustration générée par intelligence artificielle",
   "auteur": "Illustration générée par intelligence artificielle (Gemini)",
   "licence": "Illustration générée par IA",
@@ -594,6 +570,30 @@
  {
   "slug": "s-equiper-kit-urgence",
   "titre": "Outils de base d'un kit d'urgence (couteau multifonction, ruban adhésif, lampe, corde) sur un établi de garage français",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "sac-de-secours",
+  "titre": "Sac d'évacuation prêt posé près de la porte d'entrée d'un appartement français, manteaux sur la patère",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "sac-urgence-croix-rouge-catakit",
+  "titre": "Sac d'urgence rouge sans logo posé dans un placard d'entrée français",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "seisme-que-faire",
+  "titre": "Personne abritée sous une table solide dans une salle à manger française",
   "auteur": "Tous prêts",
   "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
   "source": "ia",
