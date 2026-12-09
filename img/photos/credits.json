@@ -88,14 +88,6 @@
   "page": "https://www.rawpixel.com/image/6052132/free-public-domain-cc0-photo"
  },
  {
-  "slug": "kit-urgence-72h-gouvernement",
-  "titre": "Free national French flag image",
-  "auteur": null,
-  "licence": "CC0 1.0",
-  "source": "rawpixel",
-  "page": "https://www.rawpixel.com/image/5905136/photo-image-public-domain-banner-sky"
- },
- {
   "slug": "questions-reponses-kit-urgence",
   "titre": "Close question mark drawn chalk",
   "auteur": null,
@@ -112,14 +104,6 @@
   "page": "https://stocksnap.io/photo/baby-bottle-G9JKX5JNKH"
  },
  {
-  "slug": "kit-urgence-animaux",
-  "titre": "Dog Cat",
-  "auteur": "Krista Mangulsone",
-  "licence": "CC0 1.0",
-  "source": "stocksnap",
-  "page": "https://stocksnap.io/photo/dog-cat-YNI4E0XAAS"
- },
- {
   "slug": "sac-de-secours",
   "titre": "Guy Man",
   "auteur": "Nourdine Diouane",
@@ -134,14 +118,6 @@
   "licence": "CC0 1.0",
   "source": "rawpixel",
   "page": "https://www.rawpixel.com/image/6829541/earthquake-damage-the-matson-photo-service"
- },
- {
-  "slug": "kit-de-survie-gouvernement-pdf",
-  "titre": "Paperlist.jpg",
-  "auteur": "Glenn Carstens-Peters",
-  "licence": "CC0",
-  "source": "wikimedia commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Paperlist.jpg"
  },
  {
   "slug": "purifier-eau-pastilles-filtre",
@@ -594,6 +570,30 @@
  {
   "slug": "que-mettre-dans-un-kit-d-urgence",
   "titre": "Contenu d'un kit d'urgence disposé à plat vu du dessus sur un parquet français, étiquettes en français",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "kit-de-survie-gouvernement-pdf",
+  "titre": "Guide papier de préparation imprimé posé sur une table avec un crayon, cuisine française",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "kit-urgence-72h-gouvernement",
+  "titre": "Famille française rangeant un kit d'urgence dans un placard de couloir",
+  "auteur": "Tous prêts",
+  "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
+  "source": "ia",
+  "page": "https://tousprets.fr/licence-visuels.html"
+ },
+ {
+  "slug": "kit-urgence-animaux",
+  "titre": "Chien et chat près d'un sac d'urgence avec gamelles, croquettes et laisse dans une maison française",
   "auteur": "Tous prêts",
   "licence": "Illustration générée par IA (ChatGPT), tous droits réservés",
   "source": "ia",
