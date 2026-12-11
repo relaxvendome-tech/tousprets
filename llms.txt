@@ -5,7 +5,9 @@
 - [Accueil et checklist 72 h](https://tousprets.fr/): calculateur du foyer, liste de courses pour 3 jours à cocher, répertoire des aliments de A à Z.
 - [Tous les guides](https://tousprets.fr/tous-les-guides.html)
 - [Urgence : que faire maintenant ?](https://tousprets.fr/urgence.html): numéros (112, 15, 18, 17, SMS 114) et fiche réflexe par situation (arrêt cardiaque, incendie, gaz, inondation, alerte, black-out).
+- [Urgence 114 : contacter les secours sans parler](https://tousprets.fr/urgence-114-sms-sans-parler.html): Accès au service français d’urgence 114 quand la communication orale est impossible.
 - [Sources](https://tousprets.fr/sources.html)
+- [Charte éditoriale](https://tousprets.fr/charte-editoriale.html): méthode de rédaction, choix des sources publiques et corrections.
 - [Contenu intégral de tous les guides en texte brut](https://tousprets.fr/llms-full.txt)
 - [Guide hors ligne à imprimer (PDF gratuit)](https://tousprets.fr/tous-prets-guide-hors-ligne.pdf)
 
@@ -27,6 +29,8 @@
 ## Réagir en cas de crise
 - [Rubrique Réagir en cas de crise](https://tousprets.fr/reagir-en-cas-de-crise.html): page d'accueil de la rubrique
 - [Black-out : que faire ?](https://tousprets.fr/black-out-que-faire.html): Black-out ou coupure de courant généralisée : les réflexes heure par heure, ce qui s'arrête (téléphone, paiement, chauffage) et le kit 72 h pour votre foyer.
+- [Black-out total : les premières 24 heures](https://tousprets.fr/black-out-total-premieres-24-heures.html): Parcours chronologique pour organiser le foyer, s’informer et gérer les réserves.
+- [Panne de téléphone et d’Internet](https://tousprets.fr/panne-telecommunications-internet.html): Identifier l’étendue de la panne, chercher un moyen d’alerte et s’informer sans connexion.
 - [Reconnaître la sirène d'alerte](https://tousprets.fr/signal-alerte-sirene.html): Reconnaître le signal national d'alerte : son modulé, durée, essai mensuel le 1er mercredi à midi, signal de fin d'alerte et complémentarité avec FR-Alert.
 - [Que faire quand FR-Alert sonne](https://tousprets.fr/fr-alert-que-faire.html): Message FR-Alert reçu ? Ce que signifie l'alerte, pourquoi elle sonne même en silencieux, les bons réflexes et pourquoi ne pas la désactiver.
 - [Se mettre à l'abri lors d'un confinement](https://tousprets.fr/confinement-que-faire.html): Alerte, sirène ou accident industriel : comment se confiner chez soi ? Les réflexes officiels, quoi préparer et combien de temps tenir. Guide simple.
@@ -102,7 +106,6 @@
 - [Les questions pratiques sur le kit d'urgence](https://tousprets.fr/questions-reponses-kit-urgence.html): Plus de réseau, toilettes sèches avec un seau, chauffe-eau comme réserve d'eau, talkies, rangement : réponses claires et visuels à partager.
 - [Le glossaire de la préparation aux crises](https://tousprets.fr/glossaire-preparation-crise.html): 30 termes de la préparation aux crises expliqués simplement : 112, FR-Alert, DICRIM, PPMS, délestage, iode stable, monoxyde de carbone, vigilance météo…
 - [sources](https://tousprets.fr/sources.html): Toutes les sources officielles utilisées par Tous prêts (SGDSN, info.gouv.fr, Géorisques…). Méthode de mise à jour et engagement d’indépendance.
-- [charte-editoriale](https://tousprets.fr/charte-editoriale.html): Comment Tous prêts rédige et vérifie ses guides : sources officielles, dates de mise à jour, consignes officielles distinguées de nos conseils, corrections.
 - [aide-application](https://tousprets.fr/aide-application.html): Installer Tous prêts sur Android ou iPhone, l'utiliser sans réseau, le mettre à jour et protéger vos données : toutes les réponses sur l'application.
 - [pourquoi](https://tousprets.fr/pourquoi.html): Tous prêts transforme le guide officiel « Tous responsables » en checklist interactive. Gratuit, sans pub, sans collecte de données, entièrement hors ligne.
 - [licence-visuels](https://tousprets.fr/licence-visuels.html): Textes, infographies, logo et application Tous prêts sont protégés par le droit d'auteur : ce qui est permis et comment demander une autorisation.
