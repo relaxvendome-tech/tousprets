@@ -5,11 +5,10 @@
   - Anciens caches supprimés à l'activation.
   IMPORTANT : incrémente CACHE_VERSION à chaque mise à jour.
 */
-const CACHE_VERSION = 'tous-prets-v266';
+const CACHE_VERSION = 'tous-prets-v267';
 
 // Indispensables au démarrage hors ligne : leur échec fait échouer l'installation (l'ancien SW reste actif).
 const CRITICAL_URLS = [
-  './',
   './index.html',
   './app-v19.json',
   './manifest.json',
@@ -47,6 +46,7 @@ const PRECACHE_URLS = CRITICAL_URLS.concat(OPTIONAL_URLS);
 const GUIDES_CACHE = 'tous-prets-guides';
 const GUIDES_MAX_AGE = 7 * 24 * 3600 * 1000;
 let guidesFilling = null;
+let nextAttempt = 0;
 async function fillGuides() {
   try {
     const cache = await caches.open(GUIDES_CACHE);
@@ -109,11 +109,18 @@ async function cleanResponse(res) {
   return new Response(body, { status: res.status, statusText: res.statusText, headers: res.headers });
 }
 
-function putInCache(request, response) {
+function pageKey(req) {
+  const url = new URL(req.url);
+  if (url.pathname === '/' || url.pathname === '/index.html') return './index.html';
+  if (url.pathname.endsWith('.html')) return url.origin + url.pathname;
+  return req;
+}
+
+function putInCache(event, request, response) {
   if (response && response.ok && response.status === 200 && response.type === 'basic') {
     const copy = response.clone();
-    const isHtml = /\.html$/.test(new URL(request.url || request, self.location.href).pathname);
-    caches.open(isHtml ? GUIDES_CACHE : CACHE_VERSION).then(async (cache) => cache.put(request, await cleanResponse(copy))).catch(() => {});
+    const isHtml = request !== './index.html' && /\.html$/.test(new URL(request.url || request, self.location.href).pathname);
+    event.waitUntil(caches.open(isHtml ? GUIDES_CACHE : CACHE_VERSION).then(async (cache) => cache.put(request, await cleanResponse(copy))).catch(() => {}));
   }
   return response;
 }
@@ -132,7 +139,7 @@ self.addEventListener('fetch', (event) => {
   // v205 : photos des guides (Wikimedia Commons) gardées sur l'appareil pour la consultation hors ligne
   if (url.origin === 'https://upload.wikimedia.org' && req.destination === 'image') {
     event.respondWith(caches.open('tous-prets-photos').then((c) => c.match(req).then((hit) => hit || fetch(req).then((res) => {
-      if (res.ok || res.type === 'opaque') c.put(req, res.clone()).catch(() => {});
+      if (res.ok || res.type === 'opaque') event.waitUntil(c.put(req, res.clone()).catch(() => {}));
       return res;
     }))).catch(() => fetch(req)));
     return;
@@ -143,15 +150,25 @@ self.addEventListener('fetch', (event) => {
 
   if (isPage) {
     // v190 : à la première visite en ligne, télécharge en tâche de fond tous les guides pour l'usage sans internet
-    if (!guidesFilling && navigator.onLine !== false) { guidesFilling = fillGuides(); event.waitUntil(guidesFilling); }
+    if (!guidesFilling && navigator.onLine !== false && Date.now() >= nextAttempt) {
+      guidesFilling = fillGuides().finally(() => {
+        nextAttempt = Date.now() + 15 * 60 * 1000;
+        guidesFilling = null;
+      });
+    }
+    if (guidesFilling) event.waitUntil(guidesFilling);
+    const key = pageKey(req);
     // Réseau d'abord, repli cache
     event.respondWith(
       fetch(req)
-        // En ligne, une erreur HTTP (404…) reste une erreur : on ne sert une copie que pour CETTE page
-        // (jamais index.html à la place d'une page inexistante). Hors ligne : repli inchangé (catch).
-        .then((res) => (res.ok ? putInCache(req, res) : caches.match(req, { ignoreSearch: true }).then((c) => c || res)))
+        .then((res) => {
+          if (res.ok) return putInCache(event, key, res);
+          if (res.status < 500) return res;
+          return caches.match(key).then((c) => c || res);
+        })
+
         .then((res) => cleanResponse(res))
-        .catch(() => offlinePage(req))
+        .catch(() => offlinePage(key))
     );
     return;
   }
@@ -159,7 +176,7 @@ self.addEventListener('fetch', (event) => {
   // CSS / JS / JSON : réseau d'abord (évite une page neuve avec un style périmé), repli cache hors ligne
   if (/\.(css|js|json)$/.test(url.pathname)) {
     event.respondWith(
-      fetch(req).then((res) => (res.ok ? putInCache(req, res) : res))
+      fetch(req).then((res) => (res.ok ? putInCache(event, req, res) : res))
         .catch(() => caches.match(req, { ignoreSearch: true }).then((c) => c || Response.error()))
     );
     return;
@@ -167,7 +184,7 @@ self.addEventListener('fetch', (event) => {
 
   // Cache d'abord pour les autres statiques (images, polices)
   event.respondWith(
-    caches.match(req, { ignoreSearch: true }).then((cached) => cached || fetch(req).then((res) => putInCache(req, res)))
+    caches.match(req, { ignoreSearch: true }).then((cached) => cached || fetch(req).then((res) => putInCache(event, req, res)))
   );
 });
 
