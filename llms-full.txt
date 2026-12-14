@@ -1871,10 +1871,14 @@ Résumé de cette fiche ; en danger immédiat, appelez le
 Notre méthode
 0 élément coché sur 17
 Les cases cochées sont gardées sur cet appareil uniquement : rien n'est envoyé.
+Vous devez partir vite ?
+Utilisez la
+checklist du sac d’évacuation
+, différente de celle-ci.
 La checklist
 💧
 Boire et manger
-Eau potable en bouteilles : 6 litres par personne pour 72 heures. Ce volume couvre la boisson (2 L/jour) mais pas l'hygiène ni la préparation des repas : pour une autonomie réelle, prévoyez 2 litres supplémentaires par personne et par jour si vous devez vous laver ou cuisiner, soit 12 litres par personne pour 72 heures dans ce cas.. Ce volume couvre la boisson (2 L/jour) mais pas l'hygiène ni la préparation des repas : pour une autonomie réelle, prévoyez 2 litres supplémentaires par personne et par jour si vous devez vous laver ou cuisiner, soit 12 litres par personne pour 72 heures dans ce cas.
+Eau potable en bouteilles : 6 litres par personne pour 72 heures. Ce volume couvre la boisson (2 L/jour) mais pas l'hygiène ni la préparation des repas : pour une autonomie réelle, prévoyez 2 litres supplémentaires par personne et par jour si vous devez vous laver ou cuisiner, soit 12 litres par personne pour 72 heures dans ce cas.
 Nourriture non périssable sans cuisson (conserves, petits pots pour bébé, nourriture pour animaux)
 Couteau multifonction et ouvre-boîte
 En dernier recours : pastilles de désinfection de l'eau
@@ -3322,6 +3326,7 @@ Une information vous semble fausse ou dépassée ?
 Signaler une erreur
 ·
 Notre charte éditoriale
+Checklist du sac d’évacuation à cocher et imprimer
 
 ---
 
@@ -25586,6 +25591,80 @@ Une information vous semble fausse ou dépassée ?
 Signaler une erreur
 ·
 Notre charte éditoriale
+
+---
+
+## Que mettre dans son sac d'évacuation ?
+URL : https://tousprets.fr/checklist-sac-evacuation.html · Rubrique : Se préparer
+
+Tous prêts
+›
+Guides
+Que mettre dans son sac d'évacuation ?
+Le sac d’évacuation est ce que vous emportez si vous devez quitter votre logement en quelques minutes : incendie, inondation, ordre de la préfecture. Il est différent du kit 72 h, qui sert à tenir chez soi. Un sac par personne, léger, prêt près de la porte.
+Mis à jour le 14 décembre 2026
+Guide citoyen ·
+Sources françaises
+L’essentiel
+Un sac à dos par personne, prêt près de la porte.
+Papiers, médicaments, lampe, téléphone chargé, eau : le minimum vital pour partir.
+Pour tenir chez soi, utilisez plutôt la
+checklist du kit 72 h
+.
+0 élément coché sur 24
+Les cases cochées sont gardées sur cet appareil uniquement : rien n'est envoyé.
+La checklist du sac
+💊
+Santé et papiers
+Médicaments habituels pour plusieurs jours et ordonnances
+Trousse de premiers secours
+Lunettes de vue ou lentilles de rechange
+Photocopies des papiers (identité, carte Vitale, assurance) dans une pochette étanche
+Clé USB ou photos des documents importants
+Argent liquide en petites coupures
+Double des clés de la maison et de la voiture
+🔦
+S'éclairer et s'informer
+Lampe torche ou frontale et piles de rechange
+Radio à piles ou à manivelle
+Téléphone, chargeur et batterie externe chargée
+Liste papier des numéros utiles et du point de rendez-vous familial
+Sifflet pour se signaler
+💧
+Boire et manger
+Eau en bouteilles pour la route (au moins 1,5 L par personne)
+Aliments qui se mangent sans cuisson : barres, fruits secs, biscuits
+Couverts, gobelet et ouvre-boîte si besoin
+🧥
+Se protéger
+Vêtements de rechange et sous-vêtements
+Veste chaude ou imperméable, bonnet
+Couverture de survie
+Masques et gel hydroalcoolique
+Linge humide ou masque contre les fumées (feu de forêt)
+👶
+Selon votre foyer
+Lait infantile, biberons, couches pour un bébé
+Doudou ou jeu pour un enfant
+Laisse, cage de transport, nourriture et carnet de santé de l'animal
+Appareil auditif, piles, fauteuil ou canne si besoin
+Questions fréquentes
+Quelle différence avec le kit d'urgence 72 h ?
+Le kit 72 h sert à tenir chez soi sans eau ni électricité : réserves d'eau, conserves, réchaud, toilettes sèches. Le sac d'évacuation est léger et se prend en partant, en quelques minutes.
+Où ranger le sac d'évacuation ?
+Près de la porte d'entrée ou dans un placard facile d'accès, connu de tout le foyer. Un sac par personne, porté sur le dos pour garder les mains libres.
+Combien doit peser le sac ?
+Il doit rester portable par la personne qui le porte, sur plusieurs kilomètres. Pour un enfant, gardez-le très léger et complétez avec le sac d'un adulte.
+Quand vérifier le sac ?
+Deux fois par an : dates des médicaments et des aliments, piles, charge de la batterie, tailles des vêtements des enfants.
+Que faire en cas d'ordre d'évacuation ?
+Prenez le sac, fermez le gaz, les volets et les fenêtres, suivez l'itinéraire indiqué par les autorités et rejoignez le lieu d'accueil désigné ou des proches.
+Cette checklist est-elle officielle ?
+Non. C'est une liste de Tous prêts, site citoyen indépendant, établie d'après les recommandations publiques françaises, notamment le guide « Tous responsables ».
+Sources et méthode
+SGDSN — guide « Tous responsables »
+info.gouv.fr — feux de forêt, consignes
+Service-public.fr
 
 ---
 
