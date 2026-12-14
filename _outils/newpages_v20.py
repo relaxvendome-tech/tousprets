@@ -7,7 +7,7 @@ Faits vérifiés sur des sources françaises (guide « Tous responsables », inf
 Usage : python3 newpages_v20.py /chemin/du/site"""
 import os, sys, json, re, html
 
-SITE = sys.argv[1] if len(sys.argv) > 1 else os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
+SITE = (sys.argv[1] if not sys.argv[1].startswith("--") else ".") if len(sys.argv) > 1 else os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 TPL = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'template_old.html'), encoding='utf-8').read()
 DATE, DATE_FR = '2026-11-30', '30 novembre 2026'
 PAGES = []
