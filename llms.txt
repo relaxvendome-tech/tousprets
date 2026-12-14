@@ -26,6 +26,19 @@
 - [Le guide officiel en PDF et la liste à imprimer](https://tousprets.fr/kit-de-survie-gouvernement-pdf.html): Guide officiel « Tous responsables » (SGDSN) en PDF gratuit sur .gouv.fr : liens directs, contenu du kit 72h et checklist gratuite à imprimer.
 - [Argent liquide dans le kit d'urgence : combien garder et où le ranger](https://tousprets.fr/argent-liquide-kit-urgence.html): Distributeurs et paiement par carte en panne : le guide « Tous responsables » conseille d'avoir du liquide. Combien garder, en quelles coupures, où le ranger.
 
+## Vie locale, collectivités et accompagnement
+
+- [Comment lire le DICRIM de sa commune ?](https://tousprets.fr/lire-dicrim-commune.html) — Où trouver le DICRIM de votre commune ? Repérez les risques de votre quartier, les moyens d’alerte et les consignes à conserver hors ligne.
+- [Comment s’inscrire au registre communal des personnes vulnérables ?](https://tousprets.fr/registre-communal-personnes-vulnerables.html) — Découvrez qui peut demander une inscription en mairie, comment aider un proche et ce que prévoit le décret du 3 juillet 2026 sur le registre communal.
+- [Comment participer à un exercice communal de crise ?](https://tousprets.fr/participer-exercice-communal-crise.html) — La mairie annonce un exercice de crise. Vérifiez qui est invité, préparez votre participation et transmettez des observations utiles après le test.
+- [À quoi sert une cellule d’information du public en préfecture ?](https://tousprets.fr/cellule-information-public-prefecture-cip.html) — Une préfecture active une CIP après un événement grave. Retrouvez le numéro annoncé, préparez votre question et distinguez information et urgence.
+- [Comment fonctionne un centre d’accueil des personnes évacuées ?](https://tousprets.fr/centre-accueil-regroupement-evacues-care.html) — Après une évacuation, découvrez où aller, quels besoins signaler au centre d’accueil et de regroupement et comment demander une solution pour la nuit.
+- [Qu’est-ce que le plan bleu dans les EHPAD ?](https://tousprets.fr/plan-bleu-ehpad-familles.html) — Le plan bleu organise la continuité de l’accompagnement en EHPAD lors d’une crise. Découvrez qui contacter et comment préparer une visite à un proche.
+- [Aidant hospitalisé en urgence, qui prend le relais ?](https://tousprets.fr/aidant-hospitalise-urgence-relais.html) — Un proche dépendant se retrouve seul après votre hospitalisation. Identifiez qui prévenir, les solutions de relais et les démarches liées à l’APA.
+- [Comment assurer la continuité du PAI lors d’un changement d’école ?](https://tousprets.fr/pai-changement-ecole-continuite.html) — Votre enfant change d’école ou entre au collège ? Préparez le PAI, les documents médicaux, la trousse et les consignes pour la cantine et les sorties.
+- [Quelles informations afficher dans le hall d’une résidence ?](https://tousprets.fr/affichage-hall-residence-securite.html) — Préparez une affiche utile aux résidents, respectez les consignes incendie de l’immeuble et protégez les coordonnées privées des voisins.
+- [Comment vérifier les fermetures de cols dans le Puy-de-Dôme ?](https://tousprets.fr/fermeture-cols-puy-de-dome-inforoute.html) — Avant de prendre la route dans le Sancy, vérifiez les fermetures de cols, le sens de circulation, les déviations et les équipements nécessaires.
+
 ## Réagir en cas de crise
 
 - [Qu’est-ce que le plan blanc à l’hôpital ?](https://tousprets.fr/plan-blanc-hopital.html) : déclenchement, soins programmés et visites des proches.
