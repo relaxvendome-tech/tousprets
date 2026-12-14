@@ -989,3 +989,11 @@ header :focus-visible,.site-foot :focus-visible,.directory a:focus-visible{outli
  .site-head .nav-toggle{justify-self:end;min-width:6rem}
  .site-head .brand{white-space:normal}
 }
+/* Pictogrammes des rubriques (tous-les-guides) */
+.rub-nav ol{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:.6rem}
+.rub-nav li a{display:flex;flex-direction:column;align-items:center;gap:.4rem;height:100%;padding:.8rem .5rem;border:1px solid #dfe4df;border-radius:var(--r,12px);background:#fff;text-align:center;text-decoration:none;line-height:1.25}
+.rub-nav li a:hover,.rub-nav li a:focus-visible{border-color:currentColor;background:#f6f8f6}
+.rub-nav .rub-ico{width:52px;height:52px}
+.rub-h{display:flex;align-items:center;gap:.7rem}
+.rub-h .rub-ico{flex:0 0 auto;width:48px;height:48px}
+@media print{.rub-ico{display:none}}
