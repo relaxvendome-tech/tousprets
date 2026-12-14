@@ -15,3 +15,4 @@ Ordre :
 2. Attendre ~60 s, JS : superposer en plein écran (position:fixed, object-fit:cover) la plus grande <img> du dernier `model-response`.
 3. Une seule capture à l'échelle 1 (1150x639) → `bash _outils/inst_image_gemini.sh SLUG` (recadre, installe, retire de images_ia_a_faire.json, commit, push).
 Pas de longues boucles JS dans browser_batch (l'extension plante) : utiliser des `wait`.
+# note: lancer _outils/flux_rss.py après redesign.py
