@@ -4,6 +4,8 @@
 
 - [Accueil et checklist 72 h](https://tousprets.fr/): calculateur du foyer, liste de courses pour 3 jours à cocher, répertoire des aliments de A à Z.
 - [Tous les guides](https://tousprets.fr/tous-les-guides.html)
+- [Kit d'urgence par département](https://tousprets.fr/kit-urgence-par-departement.html): les 101 départements, checklist PDF du kit 72 h, préfecture et risques locaux.
+- [Flux RSS des nouveaux guides](https://tousprets.fr/flux.xml)
 - [Urgence : que faire maintenant ?](https://tousprets.fr/urgence.html): numéros (112, 15, 18, 17, SMS 114) et fiche réflexe par situation (arrêt cardiaque, incendie, gaz, inondation, alerte, black-out).
 - [Urgence 114 : contacter les secours sans parler](https://tousprets.fr/urgence-114-sms-sans-parler.html): Accès au service français d’urgence 114 quand la communication orale est impossible.
 - [Sources](https://tousprets.fr/sources.html)
