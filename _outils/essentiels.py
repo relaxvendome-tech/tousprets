@@ -14,20 +14,20 @@ def lis(items):
 
 def traite(path, d):
     s = open(path, encoding="utf-8").read()
-    if M_ESS in s:
+    if M_ESS in s or 'class="essentiel"' in s:
         return "déjà fait"
     i = s.find('class="disclaimer"')
     if i < 0 or s.count('id="faq"') != 1:
         return "ERREUR : repères absents"
     fin = s.find("</p>", i) + 4
     ess = (f'{M_ESS}<section class="essentiel" aria-labelledby="ess-t"><h2 id="ess-t">L\'essentiel</h2>'
-           f'<ol>{lis(d["essentiel"])}</ol></section>')
+           f'<ol>{lis(d["essentiel"] if "essentiel" in d else d["faire"])}</ol></section>')
     s = s[:fin] + ess + s[fin:]
     j = s.find('<section id="faq"')
     if j < 0:
         j = s.rfind("<section", 0, s.find('id="faq"'))
     inte = (f'{M_INT}<aside class="box box--interdit"><p class="box-t">À ne surtout pas faire</p>'
-            f'<ul>{lis(d["interdit"])}</ul></aside>\n')
+            f'<ul>{lis(d["interdit"] if "interdit" in d else d["eviter"])}</ul></aside>\n')
     if M_INT not in s:  # v28 : ne jamais dupliquer le bloc « À ne surtout pas faire »
         s = s[:j] + inte + s[j:]
     t = s.find('class="toc"')

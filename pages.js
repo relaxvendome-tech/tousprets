@@ -77,7 +77,7 @@
     var cards = $$('a.gcard[data-u]'), secs = $$('main section[id]').filter(function (s) { return $('a.gcard[data-u]', s); });
     var f = { u: '', p: '' }, extra = {};
     var recs = cards.map(function (c) {
-      var t = $('strong', c).textContent, d = $('.gcard-b > span', c).textContent;
+      var t = $('strong', c).textContent, d = ($('.gcard-b > span', c) || {}).textContent || '';
       return { c: c, r: rec(t, t + ' ' + d + ' ' + c.getAttribute('href').replace(/[-.]/g, ' '), c.getAttribute('href')) };
     });
     /* enrichit avec les questions des guides (search-index.json), si disponible (pas en file://) */

@@ -957,3 +957,35 @@ main .wrap section+.guide-photo{margin-top:1.5rem}
 .lang-sel li a[aria-current]{font-weight:700}
 .lang-fixe{position:fixed;top:.6rem;right:.6rem;z-index:70;background:#fff;border-radius:.5rem}
 @media print{.lang-sel{display:none}}
+
+/* Navigation et répertoire — v270 */
+.site-head .nav-urg,.site-head .search button,.site-foot li a,.band a{min-height:44px}
+.band a,.site-foot li a{display:inline-flex;align-items:center}
+.site-foot .foot-grid{gap:1.4rem}
+.site-foot .foot-grid a,.site-foot p{font-size:1rem;line-height:1.55}
+.site-foot a{text-underline-offset:.2em}
+.site-foot .foot-grid li{margin:0}
+.site-head .search input{min-width:0;font-size:1rem}
+.site-head .search{min-width:0}
+.site-head .head-in{flex-wrap:wrap}
+.directory a.gcard:not([hidden]){display:block;border-left:4px solid #316398}
+.directory a.gcard[hidden]{display:none}
+.directory.gcards .gcard strong{display:block;padding:1rem;font-size:1.1rem;line-height:1.4;color:var(--primary)}
+header :focus-visible,.site-foot :focus-visible,.directory a:focus-visible{outline:3px solid #1970c2;outline-offset:3px;box-shadow:0 0 0 3px white}
+@media(max-width:900px){
+ header .site-head .head-in{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"brand menu" "search search" "urgent kit";gap:8px;padding:10px 0}
+ .site-head .head-in .nav-sos{display:none}
+ .site-head .head-in .nav-urg{grid-area:urgent;justify-content:center}
+ .site-head .head-in .search{grid-area:search;width:100%;max-width:none;margin:0}
+ .site-head .nav-toggle,.site-head .nav-kit{padding:6px 12px}
+ header .band .wrap{padding-block:0}
+ .hero .crumbs{font-size:1rem}
+}
+@media(max-width:420px){
+ header .site-head .head-in{grid-template-columns:1fr 1fr}
+ .site-head .brand-n{font-size:1.1rem}
+ .site-head .brand img{width:34px;height:34px}
+ .site-head .head-in :is(.nav-kit,.nav-urg,.nav-toggle){padding:6px 4px;white-space:normal;text-align:center;font-size:1rem}
+ .site-head .nav-toggle{justify-self:end;min-width:6rem}
+ .site-head .brand{white-space:normal}
+}

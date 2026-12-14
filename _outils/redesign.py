@@ -399,7 +399,7 @@ def transform(f):
         s = s.replace('<div class="cta-box', sec + '<div class="cta-box', 1)
     # 3 bis. image du héros (photo de la page, sinon illustration)
     if 'class="hero-img"' not in s and '<p class="hero-note' in s:
-        src = f"img/photos/{slug}.jpg" if os.path.exists(f"{SITE}/img/photos/{slug}.jpg") else (f"img/cards/{slug}.svg" if slug in CAT else None)
+        src = f"img/photos/{slug}.jpg" if slug in CAT and os.path.exists(f"{SITE}/img/photos/{slug}.jpg") else (f"img/cards/{slug}.svg" if slug in CAT else None)
         if src:
             s = s.replace('<div class="hero"><div class="wrap">', '<div class="hero hero--img"><div class="wrap">', 1)
             s = re.sub(r'(<p class="hero-note[^>]*>.*?</p>)', lambda m: m.group(1) + f'<figure class="hero-img"><img src="{src}" alt="{html.escape(CAT[slug][4])} : illustration" width="960" height="540" fetchpriority="high"></figure>', s, count=1)
@@ -498,7 +498,9 @@ if __name__ == "__main__":
     _v19 = os.path.join(os.path.dirname(os.path.abspath(__file__)), "app_v19.py")
     if os.path.exists(_v19):
         _sp0.run([_s0.executable, _v19, SITE, "--undo"], check=True)
-    for slug in CAT: thumb(slug)
+    for slug in CAT:
+        if os.path.isdir(ICONS) or not os.path.exists(f"{SITE}/img/cards/{slug}.svg"):
+            thumb(slug)
     n = 0
     for f in sorted(os.listdir(SITE)):
         if f.endswith(".html") and f != "index.html" and '<div class="site-head">' in open(f"{SITE}/{f}").read():
