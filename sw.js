@@ -5,7 +5,7 @@
   - Anciens caches supprimés à l'activation.
   IMPORTANT : incrémente CACHE_VERSION à chaque mise à jour.
 */
-const CACHE_VERSION = 'tous-prets-v277';
+const CACHE_VERSION = 'tous-prets-v278';
 
 // Indispensables au démarrage hors ligne : leur échec fait échouer l'installation (l'ancien SW reste actif).
 const CRITICAL_URLS = [
@@ -20,6 +20,7 @@ const CRITICAL_URLS = [
 ];
 // Utiles mais non bloquants : mis en cache un par un, un échec est consigné sans bloquer l'installation.
 const OPTIONAL_URLS = [
+  './sac-filtre.js',
   './share.js',
   './nav.js',
   './search.js',
