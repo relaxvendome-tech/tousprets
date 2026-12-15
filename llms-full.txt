@@ -23635,7 +23635,7 @@ Il ne remplace pas
 l’entretien annuel de la chaudière et du conduit par un professionnel, ni l’aération quotidienne du logement.
 Si l’alarme sonne, ou si plusieurs personnes ont mal à la tête, des nausées, une grande fatigue ou un malaise :
 ouvrez les fenêtres, arrêtez si possible les appareils à combustion, sortez du logement et appelez le 15, le 18 ou le 112. Ne rentrez pas avant le passage d’un professionnel.
-Ne faites jamais tourner un groupe électrogène ou un barbecue à l’intérieur, même garage ouvert : voir les règles de sécurité du groupe électrogène. Le monoxyde de carbone est plus dense que l’air et s’accumule dans les pièces basses ; placez tout appareil à combustion à l’extérieur, à au moins 1 mètre des portes, fenêtres et prises d’air, et jamais sous un auvent fermé.
+Ne faites jamais tourner un groupe électrogène ou un barbecue à l’intérieur, même garage ouvert : voir les règles de sécurité du groupe électrogène. Le monoxyde de carbone a une densité proche de celle de l’air et se diffuse dans tout le logement ; placez tout appareil à combustion à l’extérieur, à au moins 1 mètre des portes, fenêtres et prises d’air, et jamais sous un auvent fermé.
 Pensez au détecteur de monoxyde de carbone
 : 20 à 40 €, il sonne avant les symptômes graves.
 Symptômes, bons gestes et où placer un détecteur CO
