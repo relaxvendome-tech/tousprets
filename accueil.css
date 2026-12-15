@@ -1125,3 +1125,5 @@ html{scroll-padding-bottom:6rem}
 #screen-home .v30-links a{overflow-wrap:anywhere;min-width:0}
 @media (min-width:700px){#screen-home .v30-links{grid-template-columns:repeat(3,minmax(0,1fr))}}
 html,body{overflow-x:clip}
+/* v289 : zones tactiles d'au moins 44 px pour les petits liens de l'accueil */
+a[data-v14go],#v14Bk{display:inline-flex;align-items:center;min-height:44px;padding:0 .35rem}
