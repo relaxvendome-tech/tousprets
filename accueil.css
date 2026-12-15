@@ -1119,3 +1119,9 @@ html{scroll-padding-bottom:6rem}
  #screen-home .v22-st{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px}
  #screen-home .v22-ctl{margin-left:auto}
 }
+/* v288 : pas de débordement horizontal sur petit écran */
+#screen-home .v30-links{grid-template-columns:repeat(2,minmax(0,1fr))}
+#screen-home .v30-links li{min-width:0}
+#screen-home .v30-links a{overflow-wrap:anywhere;min-width:0}
+@media (min-width:700px){#screen-home .v30-links{grid-template-columns:repeat(3,minmax(0,1fr))}}
+html,body{overflow-x:clip}
