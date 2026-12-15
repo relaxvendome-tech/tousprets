@@ -16546,7 +16546,7 @@ Maintenez la personne consciente dans la position qui facilite sa respiration. N
 Si elle devient inconsciente et ne respire plus normalement, suivez immédiatement les instructions du service d'urgence et commencez les gestes de réanimation nécessaires. Chez une personne trachéotomisée ou dépendante d'une ventilation spécialisée, le guidage médical est particulièrement important.
 S'inscrire au dispositif des patients à haut risque vital
 En France, certains patients dépendant d'équipements médicaux électriques peuvent bénéficier du dispositif des patients à haut risque vital, appelé PHRV.
-Les personnes placées sous respirateur plus de vingt heures par jour font notamment partie des catégories concernées par ce dispositif. Le dispositif PHRV concerne aussi les personnes sous oxygénothérapie à haut débit, les patients dialysés à domicile et certaines personnes sous perfusion continue ; l'inscription se fait auprès de l'ARS via le médecin prescripteur, et l'ARS transmet les coordonnées à Enedis.
+Les personnes placées sous respirateur plus de vingt heures par jour font notamment partie des catégories concernées par ce dispositif. Le dispositif PHRV concerne aussi les personnes sous D'autres situations peuvent être éligibles selon les critères fixés par l'ARS ; l'inscription se fait auprès de l'ARS via le médecin prescripteur, et l'ARS transmet les coordonnées à Enedis.
 Demandez à votre médecin si votre situation correspond aux critères d'éligibilité.
 Effectuez les démarches auprès de votre agence régionale de santé.
 Fournissez les documents administratifs et médicaux demandés.
