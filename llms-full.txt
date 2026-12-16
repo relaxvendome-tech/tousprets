@@ -5647,7 +5647,7 @@ Consultez la préfecture et Météo-France pour les phases d'alerte
 Ce qu’il ne faut pas faire
 Ne vous déplacez pas en alerte rouge cyclone, même pendant l'accalmie
 Ne traversez jamais un radier ou une zone inondée
-Ne respectez pas les périmètres de sécurité volcaniques
+Ne franchissez jamais les périmètres de sécurité volcaniques
 Résumé de cette fiche ; en danger immédiat, appelez le
 112
 .
@@ -25429,7 +25429,7 @@ Préférez les SMS aux appels pour économiser la batterie
 Ce qu’il ne faut pas faire
 Ne laissez jamais le moteur allumé dans un garage fermé
 N'utilisez pas de groupe électrogène à l'intérieur
-Ne gardez pas le téléphone allumé pour suivre l'actualité
+Ne vous servez pas du téléphone pour suivre l'actualité
 Résumé de cette fiche ; en danger immédiat, appelez le
 112
 .
@@ -25455,7 +25455,7 @@ Désactivez le Wi-Fi, le Bluetooth et la localisation si vous ne vous en servez 
 Préférez les
 SMS aux appels
 : ils consomment moins et passent mieux quand le réseau est saturé. Gardez les appels pour les urgences (112).
-Ne gardez pas le téléphone allumé pour suivre l'actualité : une
+Ne vous servez pas du téléphone pour suivre l'actualité : une
 radio à piles
 le fait sans vider la batterie.
 Notez sur papier les numéros importants : si le téléphone s'éteint, vous les aurez encore.
