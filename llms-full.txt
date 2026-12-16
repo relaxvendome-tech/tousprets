@@ -25149,7 +25149,7 @@ Piles de rechange stockées à côté
 Vérification deux fois par an
 📡
 Réception
-FM, et si possible grandes ondes. En pratique, la FM suffit pour capter les radios de service public (France Inter, France Info, radio locale « ici »), mais les grandes ondes ont une portée bien supérieure et traversent mieux les obstacles : elles restent le seul moyen de recevoir France Inter en cas de panne régionale des émetteurs FM.. En pratique, la FM suffit pour capter les radios de service public (France Inter, France Info, radio locale « ici »), mais les grandes ondes ont une portée bien supérieure et traversent mieux les obstacles : elles restent le seul moyen de recevoir France Inter en cas de panne régionale des émetteurs FM.
+FM, et si possible grandes ondes. En pratique, la FM suffit pour capter les radios de service public (France Inter, France Info, radio locale « ici »), ; France Inter n'émet plus en grandes ondes depuis le 31 décembre 2016 : repérez plutôt plusieurs fréquences FM locales.
 Autonomie suffisante pour 72 heures d'écoute
 Quand téléphone et internet tombent
 , les radioamateurs des ADRASEC assurent des liaisons pour le préfet.
