@@ -8081,7 +8081,7 @@ Chaque établissement de santé a un « plan blanc »
 Connaissez à l'avance la procédure de rappel
 de votre service et préparez un petit sac de service (badge, tenue, chargeur, eau, vos médicaments).
 Professionnels libéraux
-: l'État peut mobiliser les professionnels de santé dans le cadre du « plan blanc élargi » du département. Restez à l'écoute de l'ARS et de la préfecture.
+: l'ARS peut mobiliser les professionnels de santé dans le cadre du dispositif ORSAN et de la réserve sanitaire. Restez à l'écoute de l'ARS et de la préfecture.
 Je contacte mon lieu de travail ou je m'y rends si possible
 Contactez votre lieu de travail
 pour savoir si vous êtes attendu, surtout si vous travaillez dans un service essentiel (santé, secours, énergie, eau, transports, alimentation).
@@ -8138,7 +8138,7 @@ Il n'existe pas de durée type : elle dépend de l'ampleur de l'incident. Le ré
 Que faire en premier pendant un black-out ?
 Vérifiez si les voisins sont aussi dans le noir, allumez une lampe plutôt qu'une bougie, débranchez les appareils sensibles, écoutez la radio à piles et gardez le réfrigérateur fermé. N'appelez le 112 qu'en cas d'urgence.
 Combien de temps tient un congélateur pendant un black-out ?
-Repère courant, non officiel : environ 48 heures s'il est plein et environ 24 heures s'il est à moitié rempli, à condition de ne pas l'ouvrir. La notice de l'appareil fait foi.
+Repère indicatif donné par les autorités sanitaires : environ 48 heures s'il est plein et environ 24 heures s'il est à moitié rempli, à condition de ne pas l'ouvrir. La notice de l'appareil fait foi.
 Une date de black-out a-t-elle été annoncée en France ?
 Non, aucune date de black-out n'est annoncée à l'avance : méfiez-vous des rumeurs qui circulent sur les réseaux sociaux. L'application EcoWatt de RTE signale les périodes de tension sur le réseau, et l'information officielle passe par les médias, la préfecture et FR-Alert.
 Que mettre dans un kit de survie pour un black-out ?
@@ -8895,7 +8895,7 @@ Refroidissez la surface brûlée pendant au moins 10 minutes, idéalement 20 min
 Protégez le reste du corps du refroidissement.
 Pour une brûlure grave, demandez l'intervention des secours dès le commencement de l'arrosage et adaptez sa durée à leurs consignes. Interrompez le refroidissement si des signes de refroidissement général apparaissent.
 Chez les nourrissons, les enfants et les personnes présentant des brûlures étendues, soyez particulièrement vigilant au risque d'hypothermie.
-Le référentiel PSC précise qu'un refroidissement commencé plus de 30 minutes après la brûlure n'apporte pas de bénéfice attendu pour limiter son extension. En revanche, un refroidissement même tardif reste utile pour la douleur : ne renoncez pas à arroser une brûlure douloureuse au motif que le délai serait dépassé. Une évaluation médicale reste néanmoins nécessaire selon sa gravité.
+Le référentiel PSC précise qu'un refroidissement commencé plus de 30 minutes après la brûlure n'apporte pas de bénéfice attendu pour limiter son extension. Passé ce délai, ne commencez pas un arrosage prolongé, qui expose au refroidissement du corps : demandez un avis médical (15 ou 112). Une évaluation médicale reste néanmoins nécessaire selon sa gravité.
 Comment reconnaître une brûlure grave ?
 La gravité d'une brûlure dépend de son étendue, de sa profondeur, de sa localisation et de l'état de santé de la victime. Le référentiel PSC recommande de considérer comme graves les situations suivantes :
 Une ou plusieurs cloques dont la surface cumulée dépasse la moitié de la paume de la victime. La paume de la main de la victime, doigts repliés, représente environ 1 % de sa surface corporelle : cette estimation rapide permet d'évaluer l'étendue avant l'arrivée des secours.
@@ -8984,7 +8984,7 @@ Prenez des nouvelles des personnes âgées, isolées, malades ou dépendantes de
 Ce qu’il ne faut pas faire
 Ne pas boire d'alcool.
 Ne pas faire d'efforts aux heures les plus chaudes.
-Ne jamais laisser un enfant, une personne âgée ou un animal dans une voiture. Dans un véhicule stationné au soleil, la température de l'habitacle peut dépasser 50 °C en quelques minutes, même avec une vitre entrouverte : si vous voyez un enfant seul dans une voiture par forte chaleur, faites ouvrir le véhicule et appelez le 15 ou le 112.
+Ne jamais laisser un enfant, une personne âgée ou un animal dans une voiture. Dans un véhicule stationné au soleil, la température de l'habitacle peut dépasser 50 °C en quelques minutes, même avec une vitre entrouverte : si vous voyez un enfant seul dans une voiture par forte chaleur, appelez immédiatement le 112 et suivez les instructions des secours pour le sortir au plus vite.
 Sources officielles :
 Météo-France, ministère de la Santé, info.gouv.fr/risques. Vérifié le 23 novembre 2026.
 Notre méthode
@@ -9021,7 +9021,7 @@ Le conseil en plus
 À ne surtout pas faire
 Ne pas boire d'alcool.
 Ne pas faire d'efforts aux heures les plus chaudes.
-Ne jamais laisser un enfant, une personne âgée ou un animal dans une voiture. Dans un véhicule stationné au soleil, la température de l'habitacle peut dépasser 50 °C en quelques minutes, même avec une vitre entrouverte : si vous voyez un enfant seul dans une voiture par forte chaleur, faites ouvrir le véhicule et appelez le 15 ou le 112.
+Ne jamais laisser un enfant, une personne âgée ou un animal dans une voiture. Dans un véhicule stationné au soleil, la température de l'habitacle peut dépasser 50 °C en quelques minutes, même avec une vitre entrouverte : si vous voyez un enfant seul dans une voiture par forte chaleur, appelez immédiatement le 112 et suivez les instructions des secours pour le sortir au plus vite.
 Informations pratiques, sources officielles
 (Météo-France, ministère de la Santé, info.gouv.fr/risques). Elles ne remplacent pas les consignes des autorités. En cas d'urgence, appelez le
 112
@@ -10134,7 +10134,7 @@ de votre service : qui vous appelle, par quel moyen, où vous présenter.
 Préparez un petit sac de service
 : badge et carte professionnelle, tenue de rechange, chargeur et batterie externe, eau, encas, vos propres médicaments.
 Professionnels libéraux
-: en cas d'afflux de patients, l'État peut mobiliser les professionnels de santé dans le cadre du « plan blanc élargi » du département. Restez à l'écoute de l'ARS et de la préfecture.
+: en cas d'afflux de patients, l'ARS peut mobiliser les professionnels de santé dans le cadre du dispositif ORSAN et de la réserve sanitaire. Restez à l'écoute de l'ARS et de la préfecture.
 Je contacte mon lieu de travail ou je m'y rends si possible
 Pour tous, et surtout si vous travaillez dans un service essentiel (santé, secours, énergie, eau, transports, alimentation) :
 Contactez votre lieu de travail
@@ -15192,7 +15192,7 @@ Placez-le entre la plaie et le tronc, idéalement à une distance de 5 à 7 cm d
 Suivez les instructions du fabricant et serrez jusqu'à l'arrêt du saignement.
 Fixez le dispositif pour empêcher tout desserrage.
 Inscrivez lisiblement l'heure de pose et communiquez-la aux secours.
-En l'absence de matériel dédié, le référentiel français prévoit la possibilité d'un garrot improvisé utilisant une bande textile large, résistante et non élastique, associée si possible à une barre rigide permettant le serrage. Un triangle de tissu, une ceinture ou une cravate peuvent faire l'affaire, mais jamais un lien fin, un élastique ou un fil de fer, qui coupent la peau et les vaisseaux sans comprimer l'artère de façon fiable. Faites-vous guider par les secours.
+En l'absence de matériel dédié, le référentiel français prévoit la possibilité d'un garrot improvisé utilisant une bande textile large, résistante et non élastique, associée si possible à une barre rigide permettant le serrage. Un triangle de tissu ou un foulard plié en bande de 3 à 5 cm de large et d'au moins 1,50 m de long peut faire l'affaire, mais jamais un lien fin, un élastique ou un fil de fer, qui coupent la peau et les vaisseaux sans comprimer l'artère de façon fiable. Faites-vous guider par les secours.
 Ne desserrez jamais un garrot de votre propre initiative, même si la victime souffre.
 N'en posez jamais autour du cou, du thorax ou de l'abdomen. N'utilisez pas un élastique de prise de sang, un fil métallique ou une ficelle fine.
 Alerter, protéger et surveiller la victime
@@ -18193,7 +18193,7 @@ de votre service : qui vous appelle, par quel moyen, où vous présenter.
 Préparez un petit sac de service
 : badge et carte professionnelle, tenue de rechange, chargeur et batterie externe, eau, encas, vos propres médicaments.
 Professionnels libéraux
-: en cas d'afflux de patients, l'État peut mobiliser les professionnels de santé dans le cadre du « plan blanc élargi » du département. Restez à l'écoute de l'ARS et de la préfecture.
+: en cas d'afflux de patients, l'ARS peut mobiliser les professionnels de santé dans le cadre du dispositif ORSAN et de la réserve sanitaire. Restez à l'écoute de l'ARS et de la préfecture.
 Je contacte mon lieu de travail ou je m'y rends si possible
 Pour tous, et surtout si vous travaillez dans un service essentiel (santé, secours, énergie, eau, transports, alimentation) :
 Contactez votre lieu de travail
@@ -21052,7 +21052,7 @@ Fin d'alerte
 Son continu de 30 secondes
 Fin du danger : attendez tout de même les consignes de reprise normale
 Que faire dès que la sirène retentit hors essai
-Si vous entendez trois séquences successives en dehors de l'essai mensuel du premier mercredi à midi, appliquez immédiatement les réflexes de sauvegarde.
+Dès qu'une sirène retentit en dehors de l'essai mensuel, appliquez immédiatement les réflexes de sauvegarde, sans attendre la fin des trois séquences.
 Mettez-vous à l'abri :
 entrez dans le bâtiment fermé le plus proche, fermez portes et fenêtres et coupez la ventilation.
 Informez-vous par les canaux officiels :
@@ -21096,7 +21096,7 @@ Comment regagner son logement en sécurité après une catastrophe naturelle
 Plan familial de mise en sûreté (PFMS) : organiser son foyer
 Questions fréquentes
 Quand ont lieu les essais des sirènes d'alerte en France ?
-Les essais du signal national d'alerte ont lieu chaque premier mercredi du mois à 12 h (midi), avec une seule séquence de 1 minute et 41 secondes.
+Les essais du signal national d'alerte ont lieu chaque premier mercredi du mois à 12 h (midi), avec une seule séquence de 1 minute et 41 secondes. Certaines préfectures décalent légèrement l'horaire (par exemple 12 h 15) : vérifiez celui de votre département.
 Comment distinguer un vrai signal d'alerte de l'essai mensuel ?
 L'essai ne comporte qu'une seule séquence d'une minute et quarante-et-une secondes le premier mercredi du mois à midi. Une vraie alerte répète ce son modulé trois fois de suite. L'essai mensuel du premier mercredi à midi ne comporte qu'une seule séquence de 1 minute et 41 secondes : si vous entendez une seule séquence à un autre moment, il s'agit d'un essai ou d'un dysfonctionnement, pas d'une alerte réelle.
 Quel son annonce la fin de l'alerte ?
@@ -21794,7 +21794,7 @@ de votre service : qui vous appelle, par quel moyen, où vous présenter.
 Préparez un petit sac de service
 : badge et carte professionnelle, tenue de rechange, chargeur et batterie externe, eau, encas, vos propres médicaments.
 Professionnels libéraux
-: en cas d'afflux de patients, l'État peut mobiliser les professionnels de santé dans le cadre du « plan blanc élargi » du département. Restez à l'écoute de l'ARS et de la préfecture.
+: en cas d'afflux de patients, l'ARS peut mobiliser les professionnels de santé dans le cadre du dispositif ORSAN et de la réserve sanitaire. Restez à l'écoute de l'ARS et de la préfecture.
 Je contacte mon lieu de travail ou je m'y rends si possible
 Pour tous, et surtout si vous travaillez dans un service essentiel (santé, secours, énergie, eau, transports, alimentation) :
 Contactez votre lieu de travail
@@ -24621,11 +24621,11 @@ se répand dans toute la pièce
 , puis dans le logement.
 Pourquoi un détecteur de monoxyde de carbone est indispensable
 Vos sens ne vous préviendront pas.
-Le CO n’a ni odeur, ni couleur, ni goût. Les premiers symptômes ressemblent à une grippe ou à une indigestion, et le CO endort : la nuit, on ne se réveille pas. Seul un détecteur sonne avant qu’il ne soit trop tard.
+Le CO n’a ni odeur, ni couleur, ni goût. Les premiers symptômes ressemblent à une grippe ou à une indigestion, et le CO endort : la nuit, on ne se réveille pas. Un détecteur conforme donne l’alerte, même la nuit ; mais si des maux de tête, des nausées ou des vertiges apparaissent, sortez et appelez les secours sans attendre son alarme.
 Pas obligatoire, mais fortement recommandé
 : en France, seul le détecteur de fumée est obligatoire dans les logements (depuis 2015). Le détecteur de CO reste volontaire, mais il est vivement conseillé dès que le logement compte un appareil à combustion : chaudière gaz ou fioul, chauffe-eau gaz, poêle, cheminée, insert, cuisinière à gaz, chauffage d’appoint, garage attenant.
 Un détecteur de fumée ne détecte pas le CO.
-Il faut un détecteur de CO distinct, ou un détecteur combiné fumée et CO conforme aux deux normes (NF EN 14604 pour la fumée, NF EN 50291 pour le CO). Voir aussi notre guide
+Il faut un détecteur de CO distinct (à privilégier, car les deux ne se placent pas au même endroit), ou à défaut un détecteur combiné fumée et CO conforme aux deux normes (NF EN 14604 pour la fumée, NF EN 50291 pour le CO). Voir aussi notre guide
 détecteur de fumée
 .
 Il alerte avant les symptômes graves
@@ -24777,7 +24777,7 @@ Questions fréquentes
 Le détecteur de monoxyde de carbone est-il obligatoire en France ?
 Non. Dans les logements, seul le détecteur de fumée est obligatoire depuis 2015. Le détecteur de monoxyde de carbone est volontaire, mais fortement recommandé dès qu’il y a une chaudière, un chauffe-eau gaz, un poêle, une cheminée, un chauffage d’appoint ou un garage attenant.
 Un détecteur de fumée détecte-t-il le monoxyde de carbone ?
-Non. Le détecteur de fumée (norme NF EN 14604) réagit aux fumées d’incendie, pas au CO. Il faut un détecteur de CO conforme à la norme NF EN 50291, ou un détecteur combiné qui respecte les deux normes.
+Non. Le détecteur de fumée (norme NF EN 14604) réagit aux fumées d’incendie, pas au CO. Il faut un détecteur de CO conforme à la norme NF EN 50291. Comme les deux appareils ne s'installent pas au même endroit, préférez deux détecteurs distincts.
 Où placer un détecteur de monoxyde de carbone ?
 Dans chaque pièce où fonctionne un appareil à combustion, entre 1 et 3 mètres de l’appareil, à hauteur de respiration (environ 1,5 m) ou au plafond selon la notice, et un autre près des chambres. Évitez les courants d’air (fenêtre, VMC, hotte), l’humidité et le dessus des plaques de cuisson.
 Que faire si le détecteur de monoxyde de carbone sonne ?
