@@ -39,5 +39,13 @@
       "type": "image/png",
       "purpose": "maskable"
     }
-  ]
+  ],
+  "related_applications": [
+    {
+      "platform": "play",
+      "url": "https://play.google.com/store/apps/details?id=app.thesurvivaliste.prep",
+      "id": "app.thesurvivaliste.prep"
+    }
+  ],
+  "prefer_related_applications": false
 }

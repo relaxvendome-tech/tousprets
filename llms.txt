@@ -3,6 +3,7 @@
 > Site citoyen français, gratuit et indépendant (non officiel), pour préparer son foyer aux situations d'urgence : checklist du kit 72 h avec quantités calculées pour le foyer, guides pratiques et réflexes en cas de crise. Contenus fondés sur des sources publiques françaises, en premier lieu le guide « Tous responsables » (SGDSN). Fonctionne hors ligne, sans compte.
 
 - [Accueil et checklist 72 h](https://tousprets.fr/): calculateur du foyer, liste de courses pour 3 jours à cocher, répertoire des aliments de A à Z.
+- [Application Android Tous prêts sur Google Play](https://play.google.com/store/apps/details?id=app.thesurvivaliste.prep): la même checklist 72 h, le suivi du stock et les guides, utilisables sans Internet. Gratuite, sans publicité, sans compte.
 - [Tous les guides](https://tousprets.fr/tous-les-guides.html)
 - [Kit d'urgence par département](https://tousprets.fr/kit-urgence-par-departement.html): les 101 départements, checklist PDF du kit 72 h, préfecture et risques locaux.
 - [Flux RSS des nouveaux guides](https://tousprets.fr/flux.xml)
