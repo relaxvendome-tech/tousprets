@@ -205,3 +205,51 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();
+
+/* guides-app.js — catalogue complet des guides dans l'écran « Guides » de l'appli (source : search-index.json). */
+(function () {
+  'use strict';
+  var SECTIONS = [['kit','Kit d’urgence 72 h'],['naturels','Catastrophes naturelles'],['technologiques','Risques technologiques et menaces'],['pannes','Pannes et coupures'],['secours','Premiers secours'],['blessures','Accidents et blessures'],['medical','Urgences médicales'],['enfants','Bébés et enfants'],['vulnerables','Personnes vulnérables'],['maison','Sécurité de la maison'],['eau','Eau et hygiène'],['alimentation','Stock alimentaire'],['energie','Énergie et chauffage'],['apres','Après une catastrophe'],['outremer','Outre-mer'],['alerte','Alerte et information']];
+  var tries = 0;
+  function norm(s) { return (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function css() {
+    if (document.getElementById('tp-allg-css')) return;
+    var s = document.createElement('style'); s.id = 'tp-allg-css';
+    s.textContent = '#tpAllGuides{margin:18px 0}#tpAllGuides h3{font-size:1.05rem;margin:0 0 8px}#tpAllGuides details{border:1px solid #D6DEE8;border-radius:12px;background:#fff;margin:6px 0}#tpAllGuides summary{cursor:pointer;padding:12px 14px;min-height:44px;font-weight:600;list-style-position:inside}#tpAllGuides summary span{color:#4A5B72;font-weight:400}#tpAllGuides ul{margin:0;padding:0 14px 10px;list-style:none}#tpAllGuides li a{display:block;padding:9px 0;min-height:44px;box-sizing:border-box;border-top:1px solid #EAF0F7;color:#1E4F8C;text-decoration:none}#tpAllGuides li a:hover,#tpAllGuides li a:focus-visible{text-decoration:underline}#tpAllHits a{display:block;padding:10px 12px;margin:4px 0;border:1px solid #D6DEE8;border-radius:10px;background:#fff;color:#1E4F8C;text-decoration:none}#tpAllHits small{display:block;color:#4A5B72}';
+    document.head.appendChild(s);
+  }
+  function build(list) {
+    var host = document.getElementById('guideContent');
+    if (!host || document.getElementById('tpAllGuides')) return;
+    css();
+    var by = {}; list.forEach(function (x) { if (x.s) (by[x.s] = by[x.s] || []).push(x); });
+    var n = list.filter(function (x) { return x.s; }).length;
+    var box = document.createElement('div'); box.id = 'tpAllGuides';
+    var html = '<div id="tpAllHits" aria-live="polite"></div><h3>Tous les guides (' + n + ')</h3><p class="v14-hint">Classés par thème. Consultables sans Internet après une première ouverture.</p>';
+    SECTIONS.forEach(function (s) {
+      var L = by[s[0]]; if (!L) return;
+      L.sort(function (a, b) { return a.t.localeCompare(b.t, 'fr'); });
+      html += '<details><summary>' + esc(s[1]) + ' <span>(' + L.length + ')</span></summary><ul>' + L.map(function (x) { return '<li><a href="' + esc(x.u) + '">' + esc(x.t) + '</a></li>'; }).join('') + '</ul></details>';
+    });
+    box.innerHTML = html;
+    host.parentNode.insertBefore(box, host.nextSibling);
+    var input = document.getElementById('guideSearch'), hits = document.getElementById('tpAllHits');
+    if (!input) return;
+    function run() {
+      var q = norm(input.value.trim());
+      if (q.length < 3) { hits.innerHTML = ''; return; }
+      var words = q.split(/\s+/);
+      var r = list.filter(function (x) { if (!x.s) return false; var h = norm(x.t + ' ' + x.d + ' ' + x.k); return words.every(function (w) { return h.indexOf(w) >= 0; }); }).slice(0, 12);
+      hits.innerHTML = r.length ? '<h3>Guides du site (' + r.length + ')</h3>' + r.map(function (x) { return '<a href="' + esc(x.u) + '">' + esc(x.t) + '<small>' + esc(x.d) + '</small></a>'; }).join('') : '';
+    }
+    input.addEventListener('input', run);
+    var clr = document.getElementById('clearGuideSearch'); if (clr) clr.addEventListener('click', function () { setTimeout(run, 0); });
+  }
+  function wait() {
+    if (document.getElementById('guideContent')) {
+      fetch('search-index.json').then(function (r) { return r.json(); }).then(build).catch(function () {});
+    } else if (tries++ < 900 && /(^\/$|index\.html$)/.test(location.pathname)) setTimeout(wait, 1000);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', wait); else wait();
+})();
