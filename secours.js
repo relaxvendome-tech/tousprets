@@ -193,6 +193,7 @@
       '<li>Activez le mode économie d’énergie et baissez la luminosité.</li><li>Fermez les applis inutiles, coupez Wi-Fi, Bluetooth, GPS et données mobiles.</li>' +
       '<li>Allumez le téléphone à heures fixes pour lire les messages, puis éteignez-le.</li><li>Écoutez les consignes à la radio à piles plutôt qu’en ligne.</li>' +
       '<li>Gardez le téléphone au chaud (poche intérieure) : le froid vide la batterie.</li></ol>' +
+      '<button type="button" class="tps-big tps-alt" id="tpsEcoBtn">Activer le mode économie extrême</button><p class="tps-note">Fond noir, sans images ni animations, sur toute l’appli et les guides. Réversible à tout moment.</p>' +
       '<div id="tpsBat" class="tps-note" aria-live="polite"></div><p class="tps-note"><a href="recharger-telephone-coupure-courant.html">Recharger son téléphone sans courant</a></p>';
   }
   function batInfo() { var el = $('tpsBat'); if (el && navigator.getBattery) navigator.getBattery().then(function (b) { el.textContent = 'Batterie actuelle : ' + Math.round(b.level * 100) + ' %' + (b.charging ? ' (en charge)' : ''); }).catch(function () {}); }
@@ -213,7 +214,7 @@
     btns.forEach(function (b) { b.setAttribute('aria-expanded', String(b.getAttribute('data-tps') === which)); });
     p.innerHTML = { cpr: cprPanel, pos: posPanel, ice: icePanel, sos: sosPanel, lamp: lampPanel, bat: batPanel, sms: smsPanel }[which]();
     if (which === 'lamp') $('tpsLampBtn').addEventListener('click', lampToggle);
-    if (which === 'bat') batInfo();
+    if (which === 'bat') { batInfo(); $('tpsEcoBtn').addEventListener('click', function () { if (window.tpEco) window.tpEco(!document.documentElement.classList.contains('tp-eco')); }); }
     if (which === 'sms') $('tpsHelpGps').addEventListener('click', function () {
       var go = function (pos) { location.href = 'sms:?body=' + encodeURIComponent('J’ai besoin d’aide.' + (pos ? ' Ma position : ' + pos : '') + ' Situation : '); };
       if (!navigator.geolocation) return go('');

@@ -285,3 +285,28 @@
   });
   window.addEventListener('pagehide', function () { speechSynthesis.cancel(); });
 })();
+
+/* eco.js — mode économie extrême : fond noir (économe sur écrans OLED), aucune animation, images masquées. Mémorisé sur l'appareil. */
+(function () {
+  'use strict';
+  var K = 'tp_eco_v1', root = document.documentElement;
+  function css() {
+    if (document.getElementById('tp-eco-css')) return;
+    var s = document.createElement('style'); s.id = 'tp-eco-css';
+    s.textContent = 'html.tp-eco,html.tp-eco body{background:#000!important;color:#ddd!important}html.tp-eco *{animation:none!important;transition:none!important;box-shadow:none!important}' +
+      'html.tp-eco :is(main,section,article,div,header,footer,nav,aside,details,form,li,p,ul,ol,dl){background-color:transparent!important;border-color:#333!important;color:#ddd!important}' +
+      'html.tp-eco :is(h1,h2,h3,strong,b,summary,dt,dd,.brand-n,.brand){color:#fff!important}html.tp-eco a{color:#9cc3ff!important}' +
+      'html.tp-eco :is(img,picture,figure,video,svg.deco){display:none!important}html.tp-eco :is(button,input,textarea,select){background:#111!important;color:#fff!important;border-color:#444!important}' +
+      '.tp-eco-btn{position:fixed;left:10px;bottom:10px;z-index:9400;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid #444;background:#000;color:#fff;font:600 14px system-ui,sans-serif;cursor:pointer}';
+    document.head.appendChild(s);
+  }
+  function set(on) {
+    css(); root.classList.toggle('tp-eco', on);
+    try { on ? localStorage.setItem(K, '1') : localStorage.removeItem(K); } catch (e) {}
+    var b = document.getElementById('tpEcoOff');
+    if (on && !b) { b = document.createElement('button'); b.id = 'tpEcoOff'; b.className = 'tp-eco-btn'; b.type = 'button'; b.textContent = '🔋 Quitter le mode économie'; b.addEventListener('click', function () { set(false); }); document.body.appendChild(b); }
+    if (!on && b) b.remove();
+  }
+  window.tpEco = set;
+  try { if (localStorage.getItem(K) === '1') { if (document.body) set(true); else document.addEventListener('DOMContentLoaded', function () { set(true); }); } } catch (e) {}
+})();
