@@ -103,7 +103,7 @@
   }
 
   /* ---------- 3. Fiche santé ---------- */
-  var FIELDS = [['nom', 'Nom et prénom'], ['naissance', 'Année de naissance'], ['sang', 'Groupe sanguin (si connu)'], ['allergies', 'Allergies'], ['traitements', 'Traitements en cours'], ['sante', 'Problèmes de santé à signaler'], ['ice1', 'Personne à prévenir (nom et téléphone)'], ['ice2', 'Deuxième personne à prévenir'], ['medecin', 'Médecin traitant (nom et téléphone)']];
+  var FIELDS = [['nom', 'Nom et prénom'], ['naissance', 'Année de naissance'], ['sang', 'Groupe sanguin (si connu)'], ['allergies', 'Allergies'], ['traitements', 'Traitements en cours'], ['sante', 'Problèmes de santé à signaler'], ['ice1', 'Personne à prévenir (nom et téléphone)'], ['ice2', 'Deuxième personne à prévenir'], ['medecin', 'Médecin traitant (nom et téléphone)'], ['rdv1', 'Point de rassemblement près du logement'], ['rdv2', 'Point de rassemblement hors du quartier']];
   function iceLoad() { try { return JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { return {}; } }
   function icePanel() {
     var d = iceLoad(), has = FIELDS.some(function (f) { return d[f[0]]; });
@@ -112,7 +112,7 @@
       '<p class="tps-note">À montrer aux secours ou à un témoin. Elle reste uniquement sur ce téléphone : rien n’est envoyé.</p>' +
       (has ? card + '<div class="tps-row"><button type="button" class="tps-sec" id="tpsIceEdit">Modifier</button><button type="button" class="tps-sec" id="tpsIcePrint">Imprimer</button></div>' : '') +
       '<form class="tps-form" id="tpsIceForm"' + (has ? ' hidden' : '') + '>' +
-      FIELDS.map(function (f) { var big = /allergies|traitements|sante/.test(f[0]); return '<label for="tpsI_' + f[0] + '">' + esc(f[1]) + '</label>' + (big ? '<textarea id="tpsI_' + f[0] + '" rows="2">' + esc(d[f[0]] || '') + '</textarea>' : '<input id="tpsI_' + f[0] + '" value="' + esc(d[f[0]] || '') + '"' + (/ice|medecin/.test(f[0]) ? ' inputmode="text" autocomplete="off"' : '') + '>'); }).join('') +
+      FIELDS.map(function (f) { var big = /allergies|traitements|sante/.test(f[0]); return '<label for="tpsI_' + f[0] + '">' + esc(f[1]) + '</label>' + (big ? '<textarea id="tpsI_' + f[0] + '" rows="2">' + esc(d[f[0]] || '') + '</textarea>' : '<input id="tpsI_' + f[0] + '" value="' + esc(d[f[0]] || '') + '"' + (/ice|medecin|rdv/.test(f[0]) ? ' inputmode="text" autocomplete="off"' : '') + '>'); }).join('') +
       '<button type="submit" class="tps-big tps-alt">Enregistrer sur ce téléphone</button>' +
       (has ? '<button type="button" class="tps-sec" id="tpsIceDel">Effacer la fiche</button>' : '') + '</form>';
   }
@@ -155,13 +155,52 @@
     step();
   }
 
+
+  /* ---------- 5. Lampe ---------- */
+  var lamp = { track: null };
+  function lampPanel() {
+    return '<h3>Lampe</h3><p class="tps-note">Utilise le flash du téléphone. Si votre téléphone ne le permet pas dans l’appli, l’écran devient blanc à pleine luminosité.</p>' +
+      '<button type="button" class="tps-big tps-alt" id="tpsLampBtn">Allumer la lampe</button>' +
+      '<p class="tps-note">La lampe consomme beaucoup : éteignez-la dès que possible et préférez une lampe à piles ou à dynamo.</p>';
+  }
+  function lampToggle() {
+    var b = $('tpsLampBtn');
+    if (lamp.track) { try { lamp.track.stop(); } catch (e) {} lamp.track = null; b.textContent = 'Allumer la lampe'; return; }
+    var white = function () { var o = document.createElement('div'); o.id = 'tpsFlash'; o.className = 'on lit'; o.style.background = '#fff'; o.innerHTML = '<button type="button">Éteindre</button>'; document.body.appendChild(o); keepAwake(true); o.querySelector('button').addEventListener('click', function () { o.remove(); keepAwake(false); }); };
+    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) { white(); return; }
+    navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment' } }).then(function (s) {
+      var tr = s.getVideoTracks()[0], cap = tr.getCapabilities ? tr.getCapabilities() : {};
+      if (!cap.torch) { tr.stop(); white(); return; }
+      tr.applyConstraints({ advanced: [{ torch: true }] }).then(function () { lamp.track = tr; b.textContent = 'Éteindre la lampe'; }).catch(function () { tr.stop(); white(); });
+    }).catch(white);
+  }
+  /* ---------- 6. Économiser la batterie ---------- */
+  function batPanel() {
+    return '<h3>Économisez au maximum votre batterie</h3><ol>' +
+      '<li><strong>Mettez votre téléphone en mode avion</strong> quand vous n’attendez pas d’appel : c’est le plus efficace. Les appels d’urgence restent possibles dès que vous le désactivez.</li>' +
+      '<li>Activez le mode économie d’énergie et baissez la luminosité.</li><li>Fermez les applis inutiles, coupez Wi-Fi, Bluetooth, GPS et données mobiles.</li>' +
+      '<li>Allumez le téléphone à heures fixes pour lire les messages, puis éteignez-le.</li><li>Écoutez les consignes à la radio à piles plutôt qu’en ligne.</li>' +
+      '<li>Gardez le téléphone au chaud (poche intérieure) : le froid vide la batterie.</li></ol>' +
+      '<div id="tpsBat" class="tps-note" aria-live="polite"></div><p class="tps-note"><a href="recharger-telephone-coupure-courant.html">Recharger son téléphone sans courant</a></p>';
+  }
+  function batInfo() { var el = $('tpsBat'); if (el && navigator.getBattery) navigator.getBattery().then(function (b) { el.textContent = 'Batterie actuelle : ' + Math.round(b.level * 100) + ' %' + (b.charging ? ' (en charge)' : ''); }).catch(function () {}); }
+  /* ---------- 7. Messages types ---------- */
+  var SMS = [['Je vais bien', 'Je vais bien et je suis en sécurité. J’économise ma batterie, je rallume mon téléphone à heures fixes.'], ['J’ai besoin d’aide', 'J’ai besoin d’aide. Je suis à : [lieu]. Situation : [blessé / isolé / sans eau]. Ma batterie est faible.'], ['Rendez-vous', 'Rendez-vous au point de rassemblement prévu. Si impossible, rendez-vous au second point. Je t’attends.'], ['Évacuation', 'Nous évacuons sur ordre des autorités. Nous allons vers : [lieu]. Je te rappelle dès que possible.']];
+  function smsPanel() {
+    return '<h3>Messages à envoyer en un geste</h3><p class="tps-note">Un SMS passe souvent quand les appels ne passent plus. Choisissez le message, puis le destinataire. Complétez les crochets.</p>' +
+      SMS.map(function (m) { return '<a class="tps-sec" style="margin:6px 0" href="sms:?body=' + encodeURIComponent(m[1]) + '">' + esc(m[0]) + '</a>'; }).join('') +
+      '<p class="tps-note">Pour les secours, sans pouvoir parler : <a href="sms:114">SMS au 114</a>.</p>';
+  }
+
   /* ---------- montage ---------- */
   function show(root, which, force) {
     var p = $('tpsPanel'), btns = root.querySelectorAll('button[data-tps]');
     if (!force && p.dataset.open === which) { p.hidden = true; p.dataset.open = ''; stopAll(); btns.forEach(function (b) { b.setAttribute('aria-expanded', 'false'); }); return; }
     stopAll(); p.dataset.open = which; p.hidden = false;
     btns.forEach(function (b) { b.setAttribute('aria-expanded', String(b.getAttribute('data-tps') === which)); });
-    p.innerHTML = { cpr: cprPanel, pos: posPanel, ice: icePanel, sos: sosPanel }[which]();
+    p.innerHTML = { cpr: cprPanel, pos: posPanel, ice: icePanel, sos: sosPanel, lamp: lampPanel, bat: batPanel, sms: smsPanel }[which]();
+    if (which === 'lamp') $('tpsLampBtn').addEventListener('click', lampToggle);
+    if (which === 'bat') batInfo();
     if (which === 'cpr') $('tpsCprBtn').addEventListener('click', cprToggle);
     if (which === 'pos') $('tpsPosBtn').addEventListener('click', posGet);
     if (which === 'ice') iceBind(root);
@@ -172,6 +211,7 @@
     if (cpr.t) { clearInterval(cpr.t); cpr.t = null; }
     if (sos.t) { clearInterval(sos.t); sos.t = null; }
     if (sos.flash) { clearTimeout(sos.flash); sos.flash = null; var o = $('tpsFlash'); if (o) o.className = ''; }
+    if (lamp.track) { try { lamp.track.stop(); } catch (e) {} lamp.track = null; }
     keepAwake(false);
   }
   function mount() {
@@ -179,11 +219,14 @@
     css();
     var body = ov.querySelector('.overlay-body'), grid = ov.querySelector('.num-grid');
     var root = document.createElement('div'); root.id = 'tpsTools';
-    root.innerHTML = '<div class="tps-tools" role="group" aria-label="Outils de secours">' +
+    root.innerHTML = '<p class="tps-panel" style="margin:14px 0 0;border-color:#D9731A;background:#FCEBD9"><strong>🔋 Mettez votre téléphone en mode avion</strong> dès que vous n’attendez pas d’appel et économisez au maximum votre batterie.</p>' + '<div class="tps-tools" role="group" aria-label="Outils de secours">' +
       '<button type="button" data-tps="cpr" aria-expanded="false" aria-controls="tpsPanel">❤️ Massage cardiaque<span>Métronome et gestes</span></button>' +
       '<button type="button" data-tps="pos" aria-expanded="false" aria-controls="tpsPanel">📍 Ma position<span>À dicter aux secours</span></button>' +
       '<button type="button" data-tps="ice" aria-expanded="false" aria-controls="tpsPanel">🩺 Fiche santé<span>Allergies, traitements, proches</span></button>' +
       '<button type="button" data-tps="sos" aria-expanded="false" aria-controls="tpsPanel">📢 Signal SOS<span>Sirène, écran clignotant</span></button>' +
+      '<button type="button" data-tps="lamp" aria-expanded="false" aria-controls="tpsPanel">🔦 Lampe<span>Flash du téléphone</span></button>' +
+      '<button type="button" data-tps="bat" aria-expanded="false" aria-controls="tpsPanel">🔋 Batterie<span>Mode avion, économies</span></button>' +
+      '<button type="button" data-tps="sms" aria-expanded="false" aria-controls="tpsPanel">✉️ Messages types<span>Prévenir ses proches</span></button>' +
       '</div><div class="tps-panel" id="tpsPanel" hidden></div>';
     (grid && grid.nextSibling) ? body.insertBefore(root, grid.nextSibling) : body.appendChild(root);
     root.querySelectorAll('button[data-tps]').forEach(function (b) { b.addEventListener('click', function () { show(root, b.getAttribute('data-tps')); }); });

@@ -253,3 +253,35 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', wait); else wait();
 })();
+
+/* audio.js — « Écouter ce guide » : lecture à voix haute par la synthèse vocale du téléphone (hors ligne, rien n'est envoyé). */
+(function () {
+  'use strict';
+  if (!('speechSynthesis' in window)) return;
+  var main = document.querySelector('main'), h1 = main && main.querySelector('h1');
+  if (!h1 || !document.querySelector('section.essentiel, #faq')) return;
+  var btn = document.createElement('button');
+  btn.type = 'button'; btn.className = 'tp-listen noprint'; btn.setAttribute('aria-pressed', 'false'); btn.textContent = '🔊 Écouter ce guide';
+  btn.style.cssText = 'display:inline-flex;align-items:center;min-height:44px;margin:10px 0;padding:0 16px;border-radius:22px;border:1px solid #1E4F8C;background:#fff;color:#1E4F8C;font:600 15px inherit;cursor:pointer';
+  var lead = main.querySelector('.lead'); (lead || h1).insertAdjacentElement('afterend', btn);
+  function text() {
+    var parts = [h1.textContent];
+    main.querySelectorAll('.lead, section.essentiel li, main section[id]:not(#sources):not(#faq):not(#voir-aussi):not(.tp-parcours) h2, main section[id]:not(#sources):not(#faq):not(#voir-aussi):not(.tp-parcours) p, main section[id]:not(#sources):not(#faq):not(#voir-aussi):not(.tp-parcours) li')
+      .forEach(function (e) { var t = e.textContent.trim(); if (t && parts.indexOf(t) < 0) parts.push(t); });
+    return parts;
+  }
+  var on = false;
+  function stop() { speechSynthesis.cancel(); on = false; btn.textContent = '🔊 Écouter ce guide'; btn.setAttribute('aria-pressed', 'false'); }
+  btn.addEventListener('click', function () {
+    if (on) { stop(); return; }
+    on = true; btn.textContent = '⏹ Arrêter la lecture'; btn.setAttribute('aria-pressed', 'true');
+    var v = speechSynthesis.getVoices().filter(function (x) { return /^fr/i.test(x.lang); })[0];
+    var P = text();
+    P.forEach(function (p, i) {
+      var u = new SpeechSynthesisUtterance(p); u.lang = 'fr-FR'; if (v) u.voice = v; u.rate = 1;
+      if (i === P.length - 1) u.onend = stop;
+      speechSynthesis.speak(u);
+    });
+  });
+  window.addEventListener('pagehide', function () { speechSynthesis.cancel(); });
+})();
