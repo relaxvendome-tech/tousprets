@@ -27146,7 +27146,7 @@ Le retour d'expérience ibérique montre l'intérêt des réserves constituées 
 Risques prioritaires :
 refroidissement ou surchauffe du logement, isolement, dégradation de la chaîne du froid et utilisation dangereuse d'appareils à combustion.
 De 12 à 48 heures : préserver l'eau, la santé et l'hygiène
-Lors de la tempête Uri de février 2021, l'enquête reprise par le Texas Comptroller indique une durée moyenne de 52 heures d'interruption d'eau courante parmi les personnes concernées. L'électricité et l'eau peuvent donc être indisponibles simultanément pendant une période prolongée.
+Lors de grandes tempêtes hivernales à l'étranger, l'eau courante a pu manquer pendant plus de deux jours chez les foyers touchés. L'électricité et l'eau peuvent donc être indisponibles simultanément pendant une période prolongée.
 Eau :
 utiliser une eau dont la potabilité est garantie. Respecter les consignes des autorités si l'eau du robinet devient impropre à la consommation.
 Alimentation :
@@ -27192,7 +27192,7 @@ Il n'est pas nécessaire de disposer systématiquement de sept jours de réserve
 Risques prioritaires :
 épuisement des ressources, rupture des traitements, difficultés d'hygiène, isolement et fatigue physique ou psychologique.
 Au-delà de 7 jours : organiser la continuité de la vie quotidienne
-Après l'ouragan Ida de 2021, une partie des clients d'Entergy reste privée de courant au-delà de quinze jours de travaux. Après Helene en 2024, la pleine potabilité du réseau d'eau d'Asheville n'est rétablie que le 18 novembre, près de huit semaines après la catastrophe. Ces situations résultent notamment de destructions physiques des infrastructures et ne permettent pas de prédire la durée d'un black-out français.
+Après certaines catastrophes majeures à l'étranger, des foyers sont restés privés de courant plus de quinze jours, et la potabilité de l'eau n'a parfois été rétablie qu'après plusieurs semaines. Ces situations résultent notamment de destructions physiques des infrastructures et ne permettent pas de prédire la durée d'un black-out français.
 Une crise prolongée nécessite généralement de compléter l'autonomie individuelle par une organisation collective.
 Disposer d'un accès renouvelable à l'eau potable et à l'alimentation.
 Maintenir les soins, les traitements et l'accompagnement des personnes dépendantes.
