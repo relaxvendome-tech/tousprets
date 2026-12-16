@@ -997,3 +997,5 @@ header :focus-visible,.site-foot :focus-visible,.directory a:focus-visible{outli
 .rub-h{display:flex;align-items:center;gap:.7rem}
 .rub-h .rub-ico{flex:0 0 auto;width:48px;height:48px}
 @media print{.rub-ico{display:none}}
+/* v320 mobile : rubriques de l'annuaire sur une ligne défilante (au lieu de 1 300 px de tuiles) */
+@media (max-width:700px){.rub-nav{padding:.7rem .8rem;margin:.8rem 0 1.2rem}.rub-nav ol{display:flex!important;flex-wrap:nowrap;overflow-x:auto;gap:.5rem;padding:0 0 .4rem;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}.rub-nav li{flex:0 0 auto;scroll-snap-align:start}.rub-nav li a{flex-direction:row!important;gap:.45rem;padding:.5rem .75rem!important;white-space:nowrap;min-height:44px}.rub-nav .rub-ico{width:28px!important;height:28px!important}}
