@@ -66,3 +66,32 @@
   function wait() { if (!mount() && tries++ < 900) setTimeout(wait, 1000); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', wait); else wait();
 })();
+
+/* hors connexion : bandeau rassurant + rappel des péremptions à l'ouverture (une fois par jour) */
+(function () {
+  'use strict';
+  function bar(id, html, bg) {
+    if (document.getElementById(id)) return null;
+    var d = document.createElement('div'); d.id = id; d.setAttribute('role', 'status');
+    d.style.cssText = 'position:sticky;top:0;z-index:9500;padding:10px 44px 10px 14px;font:600 15px/1.4 system-ui,sans-serif;color:#14233A;background:' + bg + ';border-bottom:1px solid #D6DEE8';
+    d.innerHTML = html + '<button type="button" aria-label="Fermer" style="position:absolute;right:4px;top:2px;width:40px;height:40px;border:0;background:none;font-size:22px;cursor:pointer">×</button>';
+    d.querySelector('button').addEventListener('click', function () { d.remove(); });
+    document.body.insertBefore(d, document.body.firstChild); return d;
+  }
+  function offline() {
+    var o = document.getElementById('tpOff');
+    if (navigator.onLine) { if (o) o.remove(); return; }
+    bar('tpOff', '📴 Pas d’Internet : l’appli fonctionne quand même. Guides, mode urgence, fiche santé et lampe restent disponibles. Économisez votre batterie : mode avion dès que possible.', '#FCEBD9');
+  }
+  window.addEventListener('online', offline); window.addEventListener('offline', offline);
+  function remind() {
+    try {
+      var today = new Date().toISOString().slice(0, 10); if (localStorage.getItem('tp_rappel_j') === today) return;
+      var L = JSON.parse(localStorage.getItem('tp_peremptions_v1') || '[]'), n = L.filter(function (x) { return (new Date(x.d + 'T12:00:00') - new Date()) / 864e5 <= 30; }).length;
+      if (!n) return; localStorage.setItem('tp_rappel_j', today);
+      bar('tpRem', '📅 ' + n + ' produit(s) de votre kit périmé(s) ou à remplacer dans les 30 jours. <a href="#screen-stock">Voir le stock</a>', '#FFF4DC');
+    } catch (e) {}
+  }
+  function start() { offline(); remind(); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();

@@ -64,15 +64,18 @@
       '<button type="button" class="tps-big" id="tpsCprBtn">Démarrer le métronome</button>' +
       '<p class="tps-note">Enfant ou nourrisson : suivez les consignes du 15. <a href="arret-cardiaque-massage-defibrillateur.html">Le guide complet</a>.</p>';
   }
+  function say(s) { try { if (!('speechSynthesis' in window)) return; var u = new SpeechSynthesisUtterance(s); u.lang = 'fr-FR'; u.rate = 1.05; speechSynthesis.speak(u); } catch (e) {} }
   function cprToggle() {
     var btn = $('tpsCprBtn'), pulse = $('tpsPulse'), info = $('tpsCprInfo');
     if (cpr.t) { clearInterval(cpr.t); cpr.t = null; keepAwake(false); btn.textContent = 'Démarrer le métronome'; info.textContent = 'Métronome arrêté après ' + cpr.n + ' compressions.'; return; }
     audio(); cpr.n = 0; cpr.start = Date.now(); keepAwake(true);
+    say('Appelez le 15 ou le 112. Mains au centre de la poitrine, bras tendus. Appuyez fort, au rythme du bip.');
     btn.textContent = 'Arrêter le métronome';
     cpr.t = setInterval(function () {
       cpr.n++; beep(cpr.n % 30 === 0 ? 1320 : 880, 0.06, 0.5);
       pulse.classList.add('on'); pulse.textContent = (cpr.n % 30) || 30; setTimeout(function () { pulse.classList.remove('on'); }, 120);
       var s = Math.floor((Date.now() - cpr.start) / 1000);
+      if (cpr.n % 120 === 0) say(s >= 110 && s % 120 >= 100 || s % 120 < 20 ? 'Deux minutes. Relayez-vous si possible. Continuez.' : 'Continuez, appuyez fort.');
       if (cpr.n % 30 === 0) info.textContent = cpr.n + ' compressions · ' + Math.floor(s / 60) + ' min ' + (s % 60) + ' s' + (s >= 120 && s % 120 < 20 ? ' · relayez-vous si quelqu’un peut prendre le relais' : '');
     }, 545);
   }
@@ -110,7 +113,7 @@
     var card = '<dl class="tps-card">' + FIELDS.filter(function (f) { return d[f[0]]; }).map(function (f) { return '<dt>' + esc(f[1]) + '</dt><dd>' + esc(d[f[0]]) + '</dd>'; }).join('') + '</dl>';
     return '<h3>Fiche santé et personnes à prévenir</h3>' +
       '<p class="tps-note">À montrer aux secours ou à un témoin. Elle reste uniquement sur ce téléphone : rien n’est envoyé.</p>' +
-      (has ? card + '<div class="tps-row"><button type="button" class="tps-sec" id="tpsIceEdit">Modifier</button><button type="button" class="tps-sec" id="tpsIcePrint">Imprimer</button></div>' : '') +
+      (has ? card + '<div class="tps-row"><button type="button" class="tps-sec" id="tpsIceEdit">Modifier</button><button type="button" class="tps-sec" id="tpsIcePrint">Imprimer</button></div><button type="button" class="tps-big tps-alt" id="tpsIceImg">Créer l’image pour l’écran verrouillé</button><p class="tps-note">Enregistrez l’image puis choisissez-la comme fond d’écran de verrouillage : les secours la verront sans déverrouiller votre téléphone.</p>' : '') +
       '<form class="tps-form" id="tpsIceForm"' + (has ? ' hidden' : '') + '>' +
       FIELDS.map(function (f) { var big = /allergies|traitements|sante/.test(f[0]); return '<label for="tpsI_' + f[0] + '">' + esc(f[1]) + '</label>' + (big ? '<textarea id="tpsI_' + f[0] + '" rows="2">' + esc(d[f[0]] || '') + '</textarea>' : '<input id="tpsI_' + f[0] + '" value="' + esc(d[f[0]] || '') + '"' + (/ice|medecin|rdv/.test(f[0]) ? ' inputmode="text" autocomplete="off"' : '') + '>'); }).join('') +
       '<button type="submit" class="tps-big tps-alt">Enregistrer sur ce téléphone</button>' +
@@ -125,6 +128,15 @@
       show(root, 'ice', true);
     });
     var ed = $('tpsIceEdit'); if (ed) ed.addEventListener('click', function () { f.hidden = false; ed.parentNode.hidden = true; });
+    var im = $('tpsIceImg'); if (im) im.addEventListener('click', function () {
+      var d = iceLoad(), c = document.createElement('canvas'), W = 1080, H = 2340; c.width = W; c.height = H; var g = c.getContext('2d');
+      g.fillStyle = '#0F2440'; g.fillRect(0, 0, W, H); g.fillStyle = '#B8352A'; g.fillRect(60, 760, W - 120, 120);
+      g.fillStyle = '#fff'; g.font = 'bold 64px sans-serif'; g.fillText('EN CAS D’URGENCE', 90, 842);
+      var y = 960; FIELDS.forEach(function (f) { if (!d[f[0]]) return; g.font = '34px sans-serif'; g.fillStyle = '#9FB3CC'; g.fillText(f[1].toUpperCase(), 90, y); y += 56; g.font = 'bold 48px sans-serif'; g.fillStyle = '#fff';
+        var words = String(d[f[0]]).split(' '), line = ''; words.forEach(function (w) { if (g.measureText(line + w).width > W - 180) { g.fillText(line, 90, y); y += 60; line = ''; } line += w + ' '; }); g.fillText(line, 90, y); y += 84; });
+      g.font = '36px sans-serif'; g.fillStyle = '#9FB3CC'; g.fillText('Urgences : 15 · 17 · 18 · 112 · SMS 114', 90, Math.min(y + 40, H - 120));
+      var a = document.createElement('a'); a.download = 'fiche-urgence-ecran-verrouille.png'; a.href = c.toDataURL('image/png'); document.body.appendChild(a); a.click(); a.remove();
+    });
     var pr = $('tpsIcePrint'); if (pr) pr.addEventListener('click', function () { window.print(); });
     var del = $('tpsIceDel'); if (del) del.addEventListener('click', function () { if (confirm('Effacer la fiche santé de ce téléphone ?')) { try { localStorage.removeItem(KEY); } catch (err) {} show(root, 'ice', true); } });
   }
@@ -189,6 +201,7 @@
   function smsPanel() {
     return '<h3>Messages à envoyer en un geste</h3><p class="tps-note">Un SMS passe souvent quand les appels ne passent plus. Choisissez le message, puis le destinataire. Complétez les crochets.</p>' +
       SMS.map(function (m) { return '<a class="tps-sec" style="margin:6px 0" href="sms:?body=' + encodeURIComponent(m[1]) + '">' + esc(m[0]) + '</a>'; }).join('') +
+      '<button type="button" class="tps-big" id="tpsHelpGps">Demander de l’aide avec ma position</button>' +
       '<p class="tps-note">Pour les secours, sans pouvoir parler : <a href="sms:114">SMS au 114</a>.</p>';
   }
 
@@ -201,6 +214,12 @@
     p.innerHTML = { cpr: cprPanel, pos: posPanel, ice: icePanel, sos: sosPanel, lamp: lampPanel, bat: batPanel, sms: smsPanel }[which]();
     if (which === 'lamp') $('tpsLampBtn').addEventListener('click', lampToggle);
     if (which === 'bat') batInfo();
+    if (which === 'sms') $('tpsHelpGps').addEventListener('click', function () {
+      var go = function (pos) { location.href = 'sms:?body=' + encodeURIComponent('J’ai besoin d’aide.' + (pos ? ' Ma position : ' + pos : '') + ' Situation : '); };
+      if (!navigator.geolocation) return go('');
+      this.textContent = 'Recherche de la position…';
+      navigator.geolocation.getCurrentPosition(function (p) { go(p.coords.latitude.toFixed(5) + ', ' + p.coords.longitude.toFixed(5) + ' (±' + Math.round(p.coords.accuracy) + ' m)'); }, function () { go(''); }, { enableHighAccuracy: true, timeout: 20000, maximumAge: 120000 });
+    });
     if (which === 'cpr') $('tpsCprBtn').addEventListener('click', cprToggle);
     if (which === 'pos') $('tpsPosBtn').addEventListener('click', posGet);
     if (which === 'ice') iceBind(root);
@@ -232,6 +251,8 @@
     root.querySelectorAll('button[data-tps]').forEach(function (b) { b.addEventListener('click', function () { show(root, b.getAttribute('data-tps')); }); });
     var close = $('closeEmergency'); if (close) close.addEventListener('click', stopAll);
   }
-  function wait() { if ($('emergencyOverlay')) mount(); else if (tries++ < 900) setTimeout(wait, 1000); }
+  var wantUrg = /[?&]urgence=1|#urgence/.test(location.href);
+  if (wantUrg && window.tpBoot) { try { window.tpBoot(); } catch (e) {} }
+  function wait() { if ($('emergencyOverlay')) { mount(); if (wantUrg) { wantUrg = false; var o = $('openEmergency'); if (o) o.click(); } } else if (tries++ < 900) setTimeout(wait, 1000); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', wait); else wait();
 })();

@@ -5,7 +5,7 @@
   - Anciens caches supprimés à l'activation.
   IMPORTANT : incrémente CACHE_VERSION à chaque mise à jour.
 */
-const CACHE_VERSION = 'tous-prets-v336';
+const CACHE_VERSION = 'tous-prets-v337';
 
 // Indispensables au démarrage hors ligne : leur échec fait échouer l'installation (l'ancien SW reste actif).
 const CRITICAL_URLS = [
@@ -103,6 +103,7 @@ self.addEventListener('activate', (event) => {
     caches.keys()
       .then((keys) => Promise.all(keys.filter((k) => k !== CACHE_VERSION && k !== GUIDES_CACHE).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
+      .then(() => { guidesFilling = fillGuides().finally(() => { guidesFilling = null; nextAttempt = Date.now() + 15 * 60 * 1000; }); return guidesFilling; })
   );
 });
 

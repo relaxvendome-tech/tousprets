@@ -47,5 +47,44 @@
       "id": "app.thesurvivaliste.prep"
     }
   ],
-  "prefer_related_applications": false
+  "prefer_related_applications": false,
+  "shortcuts": [
+    {
+      "name": "Mode urgence",
+      "short_name": "Urgence",
+      "description": "Numéros, massage cardiaque guidé, position GPS, fiche santé, lampe",
+      "url": "./index.html?urgence=1",
+      "icons": [
+        {
+          "src": "./icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Que faire maintenant ?",
+      "short_name": "Que faire ?",
+      "url": "./urgence.html",
+      "icons": [
+        {
+          "src": "./icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Tous les guides",
+      "short_name": "Guides",
+      "url": "./tous-les-guides.html",
+      "icons": [
+        {
+          "src": "./icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
 }
