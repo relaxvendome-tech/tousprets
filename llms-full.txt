@@ -26780,7 +26780,7 @@ Ne vous approchez pas du câble.
 Ne touchez ni les arbres, ni les clôtures, ni les objets en contact avec celui-ci.
 Ne tentez jamais de déplacer un fil avec un outil.
 Prévenez les personnes alentour depuis une zone sûre.
-Pour signaler un danger sur le réseau Enedis, utilisez le numéro d'urgence Enedis indiqué sur le site officiel ; le numéro complet (09 72 67 50 + numéro de département) doit être vérifié avant diffusion.
+Pour signaler un danger sur le réseau Enedis, utilisez le numéro d'urgence Enedis indiqué sur le site officiel : 09 72 67 50 suivi du numéro de votre département.
 Ce service Enedis est accessible 24 h/24 et 7 j/7. Dans les communes desservies par une entreprise locale de distribution, contactez le gestionnaire concerné. En cas de danger immédiat, appelez le 18 ou le 112.
 Arbres tombés : les dangers invisibles de la tronçonneuse
 Un arbre déraciné ou cassé peut conserver des contraintes mécaniques importantes. Une coupe peut provoquer le déplacement brutal du tronc, d'une branche ou de la souche.
@@ -28354,7 +28354,7 @@ Résumé de cette fiche ; en danger immédiat, appelez le
 .
 Notre méthode
 Dès les premières heures : anticiper plusieurs jours sans courant
-Les tempêtes de décembre 1999, Klaus en 2009 et Ciarán en 2023 ont montré la vulnérabilité des réseaux électriques. Selon Enedis, la tempête Ciarán a privé d'électricité jusqu'à environ 1,2 million de foyers le 2 novembre 2023 ; la quasi-totalité a été réalimentée en quelques jours. Le chiffre exact de 95 % au 7 novembre doit être vérifié dans le bilan officiel Enedis.
+Les tempêtes de décembre 1999, Klaus en 2009 et Ciarán en 2023 ont montré la vulnérabilité des réseaux électriques. Selon Enedis, la tempête Ciarán a privé d'électricité jusqu'à environ 1,2 million de foyers le 2 novembre 2023 ; la quasi-totalité a été réalimentée en quelques jours.
 Mesurez régulièrement la température intérieure.
 Préparez vos réserves d'eau, de nourriture et de médicaments.
 Identifiez immédiatement un hébergement chauffé accessible.
@@ -30015,7 +30015,7 @@ Notre méthode
 Tempête Alex : les enseignements des vallées isolées
 Les 2 et 3 octobre 2020, les précipitations exceptionnelles associées à la tempête Alex ont dévasté plusieurs vallées des Alpes-Maritimes, notamment la Roya, la Vésubie et la Tinée.
 La destruction de routes et de ponts, ainsi que les dommages aux réseaux essentiels, ont compliqué l'accès aux populations. Un pont aérien a été organisé depuis Nice.
-Selon le bilan communiqué par les autorités après la tempête Alex (octobre 2020), environ 1 500 personnes ont été évacuées par hélicoptère dans les vallées isolées des Alpes-Maritimes ; le chiffre exact doit être vérifié dans les communiqués officiels du ministère de l'Intérieur et de la préfecture. Cet événement rappelle l'importance de disposer de réserves autonomes et de solutions de communication indépendantes d'Internet.
+Selon le bilan communiqué par les autorités après la tempête Alex (octobre 2020), environ 1 500 personnes ont été évacuées par hélicoptère dans les vallées isolées des Alpes-Maritimes . Cet événement rappelle l'importance de disposer de réserves autonomes et de solutions de communication indépendantes d'Internet.
 Routes coupées : rester à l'abri sans aggraver le danger
 Restez dans votre logement s'il demeure sûr.
 Éloignez-vous des berges, torrents, talus instables et bâtiments endommagés.
