@@ -240,8 +240,13 @@
       var q = norm(input.value.trim());
       if (q.length < 3) { hits.innerHTML = ''; return; }
       var words = q.split(/\s+/);
-      var r = list.filter(function (x) { if (!x.s) return false; var h = norm(x.t + ' ' + x.d + ' ' + x.k); return words.every(function (w) { return h.indexOf(w) >= 0; }); }).slice(0, 12);
-      hits.innerHTML = r.length ? '<h3>Guides du site (' + r.length + ')</h3>' + r.map(function (x) { return '<a href="' + esc(x.u) + '">' + esc(x.t) + '<small>' + esc(x.d) + '</small></a>'; }).join('') : '';
+      /* v73 : les guides d'abord, puis les autres pages du site (rubriques, aide, sources) */
+      var hit = function (x) { var h = norm(x.t + ' ' + x.d + ' ' + x.k); return words.every(function (w) { return h.indexOf(w) >= 0; }); };
+      var g = list.filter(function (x) { return x.s && hit(x); });
+      var autres = list.filter(function (x) { return !x.s && hit(x); });
+      var r = g.concat(autres).slice(0, 12);
+      var titre = autres.length && !g.length ? 'Pages du site (' : (autres.length ? 'Sur le site (' : 'Guides du site (');
+      hits.innerHTML = r.length ? '<h3>' + titre + r.length + ')</h3>' + r.map(function (x) { return '<a href="' + esc(x.u) + '">' + esc(x.t) + '<small>' + esc(x.d) + '</small></a>'; }).join('') : '';
     }
     input.addEventListener('input', run);
     var clr = document.getElementById('clearGuideSearch'); if (clr) clr.addEventListener('click', function () { setTimeout(run, 0); });
