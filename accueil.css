@@ -1127,12 +1127,3 @@ html{scroll-padding-bottom:6rem}
 html,body{overflow-x:clip}
 /* v289 : zones tactiles d'au moins 44 px pour les petits liens de l'accueil */
 a[data-v14go],#v14Bk{display:inline-flex;align-items:center;min-height:44px;padding:0 .35rem}
-
-/* ===== v73 : guides du site dans la recherche de l'appli (_outils/app_guides_v73.py) ===== */
-.tp73-link{display:block;text-decoration:none;color:inherit;}
-.tp73-link:hover{border-color:var(--teal);}
-.tp73-link .guide-q{align-items:flex-start;}
-.tp73-box{flex:1;min-width:0;}
-.tp73-sub{font-size:14px;font-weight:400;color:var(--text-dim);line-height:1.5;margin-top:4px;}
-.tp73-all{margin-top:14px;}
-/* /v73 */
