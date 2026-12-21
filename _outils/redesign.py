@@ -41,6 +41,7 @@ CAT = {
  "confinement-que-faire": ("risques", "house", "#4E4A6B", "#706A96", "Confinement"),
  "attaque-terroriste-que-faire": ("risques", "shield-alert", "#6B2E2E", "#934545", "Attaque terroriste"),
  "cyberattaque-que-faire": ("risques", "laptop", "#2E3A5B", "#4A5A86", "Cyberattaque"),
+ "dangers-cyberattaques-consequences": ("risques", "laptop", "#2E3A5B", "#4A5A86", "Cyberattaque"),
  "panne-numerique-cyberattaque-72h": ("risques", "wifi-off", "#2E3A5B", "#4A5A86", "Panne numérique : tenir 72 h"),
  "tensions-internationales-se-preparer": ("risques", "globe", "#2E5B5B", "#468686", "Tensions internationales"),
  "gerer-stress-crise": ("risques", "brain", "#3E2F5B", "#5E4A8A", "Gérer le stress en crise"),
