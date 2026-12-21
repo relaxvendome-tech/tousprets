@@ -127,14 +127,13 @@
   var PKG = 'app.thesurvivaliste.prep';
   var STORE = 'https://play.google.com/store/apps/details?id=' + PKG;
   var ls = {}, ss = {};
-  try { ls = window.localStorage; ss = window.sessionStorage; } catch (e) { return; }
+  try { ls = window.localStorage; ss = window.sessionStorage; } catch (e) {}
   function g(s, k) { try { return s.getItem(k); } catch (e) { return null; } }
   function p(s, k, v) { try { s.setItem(k, v); } catch (e) {} }
   var ref = document.referrer || '';
   if (ref.indexOf('android-app://' + PKG) === 0) { p(ss, 'tp_inapp', '1'); p(ls, 'tp_hasapp', '1'); }
-  var inApp = g(ss, 'tp_inapp') === '1' || /appassets\.androidplatform\.net/.test(location.host);
+  var inApp = ref.indexOf('android-app://' + PKG) === 0 || g(ss, 'tp_inapp') === '1' || /appassets\.androidplatform\.net/.test(location.host);
   var standalone = window.matchMedia && window.matchMedia('(display-mode: standalone)').matches;
-  var android = /Android/i.test(navigator.userAgent);
   var now = Date.now(), DAY = 864e5;
   function track(name) { try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: name, title: name, event: true }); } catch (e) {} }
 
@@ -167,17 +166,29 @@
     return d;
   }
 
-  /* 1) Sur le site (navigateur Android) : proposer l'appli Google Play. */
+  /* 1) Lien Google Play avant l’en-tête du site. */
   function storeBanner() {
-    if (inApp || standalone || !android || g(ls, 'tp_hasapp') === '1') return;
-    var until = +g(ls, 'tp_play_x') || 0;
-    if (until > now) return;
-    var href = STORE + '&referrer=' + encodeURIComponent('utm_source=tousprets.fr&utm_medium=banniere&utm_campaign=site');
-    var d = box('<img src="icon-192.png" alt="" width="44" height="44"><p><strong>L’appli Tous prêts</strong>Gratuite, sans publicité, utilisable sans Internet.</p>' +
-      '<a class="tp-go" href="' + href + '" rel="noopener">Installer</a>' +
-      '<button type="button" class="tp-x" aria-label="Fermer la proposition d’installer l’appli">×</button>', 'Application Android');
-    d.querySelector('.tp-go').addEventListener('click', function () { track('play-banniere-clic'); p(ls, 'tp_play_x', String(now + 14 * DAY)); });
-    d.querySelector('.tp-x').addEventListener('click', function () { track('play-banniere-fermee'); p(ls, 'tp_play_x', String(now + 30 * DAY)); d.remove(); });
+    var header = document.querySelector('body > header');
+    if (!header || inApp || standalone || document.querySelector('.tp-dl-bar')) return;
+    var style = document.createElement('style');
+    style.textContent =
+      '.tp-dl-bar{display:flex;align-items:center;justify-content:center;gap:20px;padding:7px 10px;background:#13294b;color:#fff;font:500 .9375rem/1.35 system-ui,sans-serif;text-align:center}' +
+      '.tp-dl-bar .tp-dl-link{display:inline-flex;align-items:center;justify-content:center;gap:8px;box-sizing:border-box;min-height:44px;padding:6px 16px;border-radius:10px;background:#fff;color:#13294b;font-weight:700;text-decoration:none;overflow-wrap:anywhere}' +
+      '.tp-dl-link svg{flex:none}.tp-dl-bar .tp-dl-link:hover{background:#edf4ff;text-decoration:underline}' +
+      '.tp-dl-bar .tp-dl-link:focus-visible{outline:3px solid #ffac56;outline-offset:3px}' +
+      '@media(max-width:48rem){.tp-dl-copy{display:none}.tp-dl-bar .tp-dl-link{font-size:.875rem;padding-inline:10px}}' +
+      '@media print,(display-mode:standalone),(display-mode:fullscreen){.tp-dl-bar{display:none}}';
+    document.head.appendChild(style);
+    var bar = document.createElement('div');
+    bar.className = 'tp-dl-bar';
+    bar.innerHTML = '<span class="tp-dl-copy">Tous prêts, l’appli gratuite utilisable hors ligne</span>' +
+      '<a class="tp-dl-link" aria-label="Télécharger sur Google Play – Tous prêts, appli gratuite pour Android">' +
+      '<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>' +
+      '<span>Télécharger sur Google Play</span></a>';
+    var link = bar.querySelector('a');
+    link.href = STORE + '&referrer=' + encodeURIComponent('utm_source=tousprets.fr&utm_medium=bandeau-haut');
+    link.addEventListener('click', function () { track('play-banniere-clic'); });
+    header.before(bar);
   }
 
   /* 2) Dans l'appli : demander un avis, sans filtrer ni récompenser (règles Google Play). */
@@ -201,7 +212,7 @@
   }
 
   function start() {
-    if (inApp) setTimeout(reviewAsk, 20000); else setTimeout(storeBanner, 6000);
+    if (inApp) setTimeout(reviewAsk, 20000); else storeBanner();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();
