@@ -5,7 +5,7 @@
   - Anciens caches supprimés à l'activation.
   IMPORTANT : incrémente CACHE_VERSION à chaque mise à jour.
 */
-const CACHE_VERSION = 'tous-prets-v351';
+const CACHE_VERSION = 'tous-prets-v352';
 
 // Indispensables au démarrage hors ligne : leur échec fait échouer l'installation (l'ancien SW reste actif).
 const CRITICAL_URLS = [
@@ -16,11 +16,13 @@ const CRITICAL_URLS = [
   './style.css',
   './accueil.css',
   './sitebar.css',
+  './accueil-v78.css',
   './fonts/inter-latin-wght-normal.woff2',
   './icon-192.png'
 ];
 // Utiles mais non bloquants : mis en cache un par un, un échec est consigné sans bloquer l'installation.
 const OPTIONAL_URLS = [
+  './img/accueil-appli.webp',
   './share.js',
   './nav.js',
   './search.js',
