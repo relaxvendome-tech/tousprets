@@ -167,6 +167,31 @@
     return d;
   }
 
+  /* 0) Lien Google Play visible en haut de chaque page, et mesure des clics. Rien dans l'appli ni sur iPhone/iPad. */
+  function topLink() {
+    var ios = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    if (inApp || standalone || ios) { document.documentElement.classList.add('tp-noplay'); return; }
+    var wrap = document.querySelector('header .band .wrap');
+    if (wrap && !document.querySelector('.play-cta')) {
+      var s = document.createElement('style');
+      s.textContent = 'header .band .wrap{align-items:center}header .band a.tp-top{display:inline-flex;align-items:center;gap:6px;min-height:36px;margin:4px 0;padding:0 14px;border-radius:999px;background:#fff;color:#0F2440;font-weight:700;font-size:.9375rem;line-height:1.2;text-decoration:none;white-space:nowrap}header .band a.tp-top:hover{background:#E8F0FA;color:#0F2440;text-decoration:none}header .band a.tp-top:focus-visible{outline:3px solid #F4B37A;outline-offset:2px}@media (max-width:560px){header .band .wrap{justify-content:space-between;gap:6px 8px}header .band a.tp-top{padding:0 12px;font-size:.875rem}header .band a.tp-top svg{display:none}}';
+      document.head.appendChild(s);
+      var a = document.createElement('a');
+      a.className = 'tp-top';
+      a.href = STORE + '&referrer=' + encodeURIComponent('utm_source=tousprets.fr&utm_medium=haut-de-page');
+      a.rel = 'noopener';
+      a.setAttribute('aria-label', 'Installer l’appli Android gratuite depuis Google Play');
+      a.innerHTML = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>Installer l’appli';
+      wrap.appendChild(a);
+    }
+    document.addEventListener('click', function (e) {
+      var l = e.target.closest && e.target.closest('a[href*="play.google.com/store/apps/details"]');
+      if (!l || l.classList.contains('tp-go')) return;
+      track(l.classList.contains('play-cta') ? 'play-clic-accueil' : l.classList.contains('tp-top') ? 'play-clic-haut' : 'play-clic-autre');
+    });
+  }
+  topLink();
+
   /* 1) Sur le site (navigateur Android) : proposer l'appli Google Play. */
   function storeBanner() {
     if (inApp || standalone || !android || g(ls, 'tp_hasapp') === '1') return;

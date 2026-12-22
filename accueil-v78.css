@@ -379,3 +379,14 @@ html.in-app #landing.lp>*:not(.v77-crises){display:none!important}
  html #screen-home .lp-hero.v42-hero .lp-cta{display:flex;flex-wrap:wrap}
  html #screen-home .lp-hero.v42-hero .lp-cta .lp-btn{flex:1 1 max-content;width:auto;max-width:100%;min-width:0}
 }
+
+/* Lien Google Play mis en avant dans le héros */
+#screen-home .v42-hero .play-cta{display:flex;align-items:center;gap:12px;min-height:64px;margin:0 0 16px;padding:10px 16px 10px 10px;box-sizing:border-box;border-radius:14px;background:#fff;color:#0F2440;text-decoration:none;max-width:460px}
+#screen-home .v42-hero .play-cta img{flex:none;width:44px;height:44px}
+#screen-home .v42-hero .play-cta span{flex:1;min-width:0}
+#screen-home .v42-hero .play-cta strong{display:block;font-size:1.0625rem;line-height:1.25;color:#0F2440}
+#screen-home .v42-hero .play-cta small{display:block;margin-top:2px;font-size:.875rem;line-height:1.35;color:#3F5068}
+#screen-home .v42-hero .play-cta svg{flex:none;color:#1E4F8C}
+#screen-home .v42-hero .play-cta:hover{background:#E8F0FA}
+#screen-home .v42-hero .play-cta:focus-visible{outline:3px solid #F4B37A;outline-offset:3px}
+html:is(.in-app,.tp-noplay) #screen-home .v42-hero .play-cta{display:none}
