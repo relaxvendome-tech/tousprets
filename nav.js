@@ -216,7 +216,7 @@
   function css() {
     if (document.getElementById('tp-allg-css')) return;
     var s = document.createElement('style'); s.id = 'tp-allg-css';
-    s.textContent = '#tpAllGuides{margin:18px 0}#tpAllGuides h3{font-size:1.05rem;margin:0 0 8px}#tpAllGuides details{border:1px solid #D6DEE8;border-radius:12px;background:#fff;margin:6px 0}#tpAllGuides summary{cursor:pointer;padding:12px 14px;min-height:44px;font-weight:600;list-style-position:inside}#tpAllGuides summary span{color:#4A5B72;font-weight:400}#tpAllGuides ul{margin:0;padding:0 14px 10px;list-style:none}#tpAllGuides li a{display:block;padding:9px 0;min-height:44px;box-sizing:border-box;border-top:1px solid #EAF0F7;color:#1E4F8C;text-decoration:none}#tpAllGuides li a:hover,#tpAllGuides li a:focus-visible{text-decoration:underline}#tpAllHits a{display:block;padding:10px 12px;margin:4px 0;border:1px solid #D6DEE8;border-radius:10px;background:#fff;color:#1E4F8C;text-decoration:none}#tpAllHits small{display:block;color:#4A5B72}';
+    s.textContent = '#tpAllGuides{margin:18px 0}#tpAllGuides h3{font-size:1.05rem;margin:0 0 8px}#tpAllGuides details{border:1px solid var(--line,#D6DEE8);border-radius:12px;background:var(--bg-raised,#fff);margin:6px 0}#tpAllGuides summary{cursor:pointer;padding:12px 14px;min-height:44px;font-weight:600;list-style-position:inside}#tpAllGuides summary span{color:var(--text-dim,#4A5B72);font-weight:400}#tpAllGuides ul{margin:0;padding:0 14px 10px;list-style:none}#tpAllGuides li a{display:block;padding:9px 0;min-height:44px;box-sizing:border-box;border-top:1px solid #EAF0F7;color:var(--teal,#1E4F8C);text-decoration:none}#tpAllGuides li a:hover,#tpAllGuides li a:focus-visible{text-decoration:underline}#tpAllHits a{display:block;padding:10px 12px;margin:4px 0;border:1px solid var(--line,#D6DEE8);border-radius:10px;background:var(--bg-raised,#fff);color:var(--teal,#1E4F8C);text-decoration:none}#tpAllHits small{display:block;color:var(--text-dim,#4A5B72)}';
     document.head.appendChild(s);
   }
   function build(list) {
@@ -267,7 +267,7 @@
   if (!h1 || !document.querySelector('section.essentiel, #faq')) return;
   var btn = document.createElement('button');
   btn.type = 'button'; btn.className = 'tp-listen noprint'; btn.setAttribute('aria-pressed', 'false'); btn.textContent = '🔊 Écouter ce guide';
-  btn.style.cssText = 'display:inline-flex;align-items:center;min-height:44px;margin:10px 0;padding:0 16px;border-radius:22px;border:1px solid #1E4F8C;background:#fff;color:#1E4F8C;font:600 15px inherit;cursor:pointer';
+  btn.style.cssText = 'display:inline-flex;align-items:center;min-height:44px;margin:10px 0;padding:0 16px;border-radius:22px;border:1px solid var(--teal,#1E4F8C);background:var(--bg-raised,#fff);color:var(--teal,#1E4F8C);font:600 1rem/1.4 var(--sans,Inter,system-ui,sans-serif);cursor:pointer';
   var lead = main.querySelector('.lead'); (lead || h1).insertAdjacentElement('afterend', btn);
   function text() {
     var parts = [h1.textContent];

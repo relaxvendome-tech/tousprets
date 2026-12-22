@@ -94,6 +94,7 @@
         x.c.hidden = !ok; if (ok) shown++;
       });
       secs.forEach(function (s) { s.hidden = !$$('a.gcard[data-u]', s).some(function (c) { return !c.hidden; }); });
+      document.documentElement.classList.toggle('tp-filtre', shown !== cards.length);
       out.textContent = shown === cards.length ? plural(shown, 'guide', 'guides') : plural(shown, 'guide affiché', 'guides affichés') + ' sur ' + cards.length;
       empty.hidden = shown > 0;
       $('.gf-clear', box).hidden = !(input.value.trim() || f.u || f.p);
@@ -118,6 +119,21 @@
     var q = new URLSearchParams(location.search).get('q');
     if (q) { input.value = q; var hq = $('form.search input'); if (hq) hq.value = ''; }
     run();
+    fold();
+  }
+  /* v77 : sur téléphone, 6 guides par rubrique puis un bouton (tous les liens restent dans la page) */
+  function fold() {
+    if (!window.matchMedia || !matchMedia('(max-width:900px)').matches) return;
+    var open = function (s) { s.classList.remove('tp-fold'); var b = $('.tp-more', s); if (b) b.remove(); };
+    $$('main section[id]').forEach(function (s) {
+      var g = $('.directory', s), n = g ? $$('a.gcard', g).length : 0; if (n < 9) return;
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'tp-more';
+      b.textContent = 'Afficher les ' + n + ' guides de la rubrique';
+      b.addEventListener('click', function () { var c = $$('a.gcard', g)[6]; open(s); if (c) c.focus({ preventScroll: true }); });
+      g.after(b); s.classList.add('tp-fold');
+    });
+    var go = function () { var e = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1))); e = e && e.closest('section.tp-fold'); if (e) open(e); };
+    addEventListener('hashchange', go); go();
   }
 
   /* ---------- 3 et 4. Filtre de liste générique (questions-réponses, glossaire) ---------- */

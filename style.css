@@ -999,3 +999,73 @@ header :focus-visible,.site-foot :focus-visible,.directory a:focus-visible{outli
 @media print{.rub-ico{display:none}}
 /* v320 mobile : rubriques de l'annuaire sur une ligne défilante (au lieu de 1 300 px de tuiles) */
 @media (max-width:700px){.rub-nav{padding:.7rem .8rem;margin:.8rem 0 1.2rem}.rub-nav ol{display:flex!important;flex-wrap:nowrap;overflow-x:auto;gap:.5rem;padding:0 0 .4rem;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}.rub-nav li{flex:0 0 auto;scroll-snap-align:start}.rub-nav li a{flex-direction:row!important;gap:.45rem;padding:.5rem .75rem!important;white-space:nowrap;min-height:44px}.rub-nav .rub-ico{width:28px!important;height:28px!important}}
+
+/* ===== v76 : révision de la présentation (relue avec ChatGPT, Gemini et Grok) ===== */
+.meta span{border-radius:var(--r-sm,8px)}
+.rub-nav li a{background:var(--surface);color:var(--primary);border-color:var(--border)}
+.rub-nav li a:hover,.rub-nav li a:focus-visible{background:var(--primary-s);border-color:var(--primary)}
+.tp-parcours{background:var(--alt,var(--primary-s))}
+@media screen{
+ /* L'essentiel : texte continu, jamais découpé en colonnes */
+ .essentiel li{display:block;min-width:0;overflow-wrap:break-word}
+ .essentiel>ul,.essentiel .v14-ess-g :is(ol,ul){list-style:none;padding-left:0;counter-reset:ess}
+ .essentiel>ul{display:grid;gap:var(--s3,.75rem);margin:0}
+ .essentiel .v14-ess-g>div{background:var(--surface);overflow-wrap:break-word}
+ .essentiel .v14-no{border-left-color:var(--danger)}
+ .essentiel .v14-no li::before{content:"×";content:"×"/"";background:var(--danger);color:#fff;font-size:1.25rem;line-height:1}
+ /* Bandeau de titre : plus de pictogramme isolé, métadonnées en texte simple */
+ .hero .emoji[aria-hidden="true"]{display:none}
+ .hero .meta{gap:.35rem 1.1rem;line-height:1.5}
+ .hero .meta>span{display:block;min-width:0;max-width:100%;padding:0;border:0;background:none;overflow-wrap:break-word}
+ .hero .meta>span:nth-of-type(n+3){flex-basis:100%}
+ .tp-listen{align-self:flex-start;justify-self:start;width:fit-content;max-width:100%}
+}
+@media screen and (max-width:900px){
+ header .site-head .head-in{grid-template-columns:repeat(2,minmax(0,1fr))}
+ header .site-head .head-in :is(.nav-urg,.nav-kit){box-sizing:border-box;width:100%;min-height:48px;margin:0;padding:.5rem .6rem;justify-self:stretch;justify-content:center;text-align:center;font-size:1rem;line-height:1.25}
+ header .site-head .nav-toggle{justify-self:end}
+ .gcards--short.directory{gap:.75rem}
+ .gcards--short.directory .gcard{min-height:0;height:auto}
+}
+@media screen and (min-width:901px){
+ header .band .wrap{width:min(100% - 2.5rem,72rem);align-items:center}
+ .site-head .nav-urg{margin-inline-start:0;font-size:.92rem;min-height:44px}
+}
+@media screen and (min-width:75rem){
+ .layout:has(> .risks){column-gap:1.5rem}
+ .layout>.risks{border-inline-end:1px solid var(--border)}
+}
+@media screen and (prefers-color-scheme:dark){
+ .essentiel .v14-no li::before{color:#0B1322}
+ .site-head .nav-urg:not(:hover):not(:focus-visible){color:var(--danger)!important;border-color:var(--danger)}
+}
+/* v76 : couleurs utilisées par les blocs v14 et suivants, absentes de cette feuille (d'où des fonds clairs en mode sombre) */
+:root{--bg-soft:var(--alt);--bg-raised:var(--surface);--text-dim:var(--muted);--line:var(--border);--teal:var(--primary);--teal-soft:var(--primary-s);--gold:var(--focus);--brick:var(--danger)}
+.photo-credit{color:var(--muted);font-size:.8125rem}
+.rub-bref{background:var(--surface);border-left-color:var(--ok)}
+.rub-nav{border-color:var(--border)}
+.pg-urgence{padding-top:1.5rem}
+@media screen and (max-width:560px){
+ .tp-calls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .tp-call{justify-content:center;text-align:center}
+ .tp-call-s{grid-column:1/-1}
+ .hero .crumbs{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+}
+@media print{:root{--bg-raised:#fff;--bg-soft:#fff;--text-dim:#333}}
+main :is(p,li,td,dd,a){overflow-wrap:break-word}
+/* /v76 */
+/* v77 : annuaire replié par rubrique sur téléphone, passage doux d'une page à l'autre */
+.tp-more{display:flex;align-items:center;justify-content:center;width:100%;min-height:48px;margin:.75rem 0 0;padding:.5rem 1rem;border:1.5px solid var(--primary);border-radius:12px;background:var(--surface);color:var(--primary);font:700 1rem/1.3 var(--sans);cursor:pointer}
+.tp-more:hover{background:var(--primary-s)}
+@media screen and (max-width:900px){
+ html:not(.tp-filtre) .tp-fold .directory .gcard:nth-of-type(n+7){display:none}
+ html:not(.tp-filtre) .tp-fold .rub-bref{display:none}
+ html.tp-filtre .tp-more{display:none}
+}
+@media print{.tp-more{display:none}}
+@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){animation-duration:.14s}}
+@media screen and (min-width:1100px){
+ .rub-nav ol{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:.6rem}
+ .rub-nav li a{height:100%;box-sizing:border-box;padding:.75rem .35rem;font-size:.9rem;line-height:1.25;hyphens:auto}
+}
+/* /v77 */

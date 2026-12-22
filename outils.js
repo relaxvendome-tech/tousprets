@@ -6,13 +6,13 @@
   function css() {
     if ($('tp-out-css')) return;
     var s = document.createElement('style'); s.id = 'tp-out-css';
-    s.textContent = '.tpo{border:1px solid #D6DEE8;border-radius:14px;background:#fff;padding:14px;margin:14px 0}.tpo h3{margin:0 0 6px;font-size:17px}' +
-      '.tpo-f{display:flex;gap:8px;flex-wrap:wrap}.tpo-f input{flex:1 1 140px;min-height:44px;border:1px solid #D6DEE8;border-radius:10px;padding:8px;font:16px inherit}' +
-      '.tpo button{min-height:44px;border-radius:10px;border:1px solid #1E4F8C;background:#1E4F8C;color:#fff;font:600 15px inherit;padding:0 14px;cursor:pointer}' +
+    s.textContent = '.tpo{border:1px solid var(--line,#D6DEE8);border-radius:14px;background:var(--bg-raised,#fff);padding:14px;margin:14px 0}.tpo h3{margin:0 0 6px;font-size:17px}' +
+      '.tpo-f{display:flex;gap:8px;flex-wrap:wrap}.tpo-f input{flex:1 1 140px;min-height:44px;border:1px solid var(--line,#D6DEE8);border-radius:10px;padding:8px;font:16px inherit}' +
+      '.tpo button{min-height:44px;border-radius:10px;border:1px solid var(--teal,#1E4F8C);background:#1E4F8C;color:#fff;font:600 15px var(--sans,Inter,system-ui,sans-serif);padding:0 14px;cursor:pointer}' +
       '.tpo ul{list-style:none;margin:10px 0 0;padding:0}.tpo li{display:flex;align-items:center;gap:8px;padding:8px 0;border-top:1px solid #EAF0F7}.tpo li span{flex:1}' +
-      '.tpo .x{background:#fff;color:#B8352A;border-color:#B8352A;min-width:44px;padding:0}.tpo .bad{color:#B8352A;font-weight:700}.tpo .soon{color:#A84E0C;font-weight:700}' +
-      '.tpo-q button.opt{display:block;width:100%;text-align:left;margin:6px 0;background:#fff;color:#14233A;border-color:#D6DEE8}' +
-      '.tpo-q button.ok{background:#E6F4EA;border-color:#2E7D32}.tpo-q button.ko{background:#FBE9E7;border-color:#B8352A}.tpo-n{color:#4A5B72;font-size:14px}';
+      '.tpo .x{background:var(--bg-raised,#fff);color:var(--brick,#B8352A);border-color:var(--brick,#B8352A);min-width:44px;padding:0}.tpo .bad{color:var(--brick,#B8352A);font-weight:700}.tpo .soon{color:var(--v14-warn,#A84E0C);font-weight:700}' +
+      '.tpo-q button.opt{display:block;width:100%;text-align:left;margin:6px 0;background:var(--bg-raised,#fff);color:var(--text,#14233A);border-color:var(--line,#D6DEE8)}' +
+      '.tpo-q button.ok{background:#E6F4EA;color:#14233A;border-color:#2E7D32}.tpo-q button.ko{background:#FBE9E7;color:#14233A;border-color:#B8352A}.tpo-n{color:var(--text-dim,#4A5B72);font-size:14px}';
     document.head.appendChild(s);
   }
   /* ---------- péremptions ---------- */
