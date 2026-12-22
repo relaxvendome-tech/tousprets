@@ -373,3 +373,9 @@ html:not(.in-app) .sb .site-head .nav-urg:not(:hover):not(:focus-visible){color:
 /* Dans l'appli : le bloc d'accueil du site reste masqué, sauf les accès aux crises */
 html.in-app #landing.lp{display:block!important;padding:0;margin:0 0 8px;background:none;border:0;box-shadow:none}
 html.in-app #landing.lp>*:not(.v77-crises){display:none!important}
+
+/* Boutons du héros : côte à côte s'ils sont courts, l'un sous l'autre s'ils sont longs (test A/B) */
+@media screen and (max-width:699px){
+ html #screen-home .lp-hero.v42-hero .lp-cta{display:flex;flex-wrap:wrap}
+ html #screen-home .lp-hero.v42-hero .lp-cta .lp-btn{flex:1 1 max-content;width:auto;max-width:100%;min-width:0}
+}
