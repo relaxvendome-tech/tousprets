@@ -491,7 +491,7 @@ window.tpAz={init:init};
 <script type="text/x-tp-app" data-v19s="16"></script>
 <script id="v19-boot">/* v19 : l'application se charge à la demande depuis app-v19.json (_outils/app_v19.py) */
 (function(){
-  var SRC='app-v19.json?v=01529076f5', data=null, loading=null, done=false, pending=null;
+  var SRC='app-v19.json?v=256ea2250c', data=null, loading=null, done=false, pending=null;
   function fresh(o,skipType){var n=document.createElement('script');for(var i=0;i<o.attributes.length;i++){var a=o.attributes[i];if(!(skipType&&(a.name==='type'||a.name==='data-v19s')))n.setAttribute(a.name,a.value);}n.text=o.text;return n;}
   function load(){if(data)return Promise.resolve(data);if(!loading)loading=fetch(SRC).then(function(r){if(!r.ok)throw new Error('app '+r.status);return r.json();}).then(function(j){data=j;return j;});return loading;}
   function boot(){

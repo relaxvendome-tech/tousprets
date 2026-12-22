@@ -481,7 +481,11 @@ def search_index():
         out.append({"u": slug + ".html", "c": gname, "t": re.sub("<[^>]+>", "", h1.group(1)) if h1 else CAT[slug][4],
                     "d": desc_of(slug), "k": " ".join(qs)[:1500]})
     json.dump(out, open(f"{SITE}/search-index.json", "w"), ensure_ascii=False, separators=(",", ":"))
-    return len(out)
+    # v75 : CAT ne connaît que les anciens guides ; on complète depuis tous-les-guides.html
+    import importlib.util
+    sp = importlib.util.spec_from_file_location("index_v75", os.path.join(os.path.dirname(os.path.abspath(__file__)), "index_v75.py"))
+    m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m)
+    return m.rebuild(SITE)[0]
 
 if __name__ == "__main__":
     # v53 (déc. 2026) : les pages ont été retouchées à la main depuis les générateurs ;
