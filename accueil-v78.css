@@ -370,9 +370,9 @@ html:is(.ts-large,.ts-xlarge):not(.in-app) #screen-home .v51-ess ul{grid-templat
 html:not(.in-app) .sb .site-head .nav-urg:not(:hover):not(:focus-visible){color:#F09488!important;border-color:#F09488}
 }
 
-/* Dans l'appli : le bloc d'accueil du site reste masqué, sauf les accès aux crises */
+/* Dans l'appli : le bloc d'accueil du site reste masqué, sauf la prochaine action, les crises, le foyer et le stock */
 html.in-app #landing.lp{display:block!important;padding:0;margin:0 0 8px;background:none;border:0;box-shadow:none}
-html.in-app #landing.lp>*:not(.v77-crises){display:none!important}
+html.in-app #landing.lp>*:not(.v77-crises):not(#v22-calc):not(#tpNext){display:none!important}
 
 /* Boutons du héros : côte à côte s'ils sont courts, l'un sous l'autre s'ils sont longs (test A/B) */
 @media screen and (max-width:699px){
@@ -390,3 +390,14 @@ html.in-app #landing.lp>*:not(.v77-crises){display:none!important}
 #screen-home .v42-hero .play-cta:hover{background:#E8F0FA}
 #screen-home .v42-hero .play-cta:focus-visible{outline:3px solid #F4B37A;outline-offset:3px}
 html:is(.in-app,.tp-noplay) #screen-home .v42-hero .play-cta{display:none}
+
+/* v367 : prochaine action sur l'accueil de l'appli, saisie directe des quantités */
+.tp-next[hidden]{display:none!important}
+.tp-next{display:grid;gap:6px;margin:12px 0 4px;padding:14px 16px;background:var(--primary-s,#E3ECF8);border-left:4px solid var(--primary,#1E4F8C);border-radius:12px;color:var(--text,#14233A)}
+.tp-next p{margin:0}
+.tpn-k{font-size:.875rem;font-weight:600}
+.tpn-t{font-size:1.0625rem;font-weight:700;line-height:1.35}
+.tpn-b{justify-self:start;min-height:44px;margin-top:4px;padding:8px 16px;border:0;border-radius:10px;background:#1E4F8C;color:#fff;font-family:inherit;font-size:1rem;font-weight:600;line-height:1.2;cursor:pointer}
+.stepper .val[data-q]{min-width:44px;min-height:44px;display:flex;align-items:center;justify-content:center;border-radius:8px;cursor:pointer;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:4px}
+.stepper .val-in{width:58px;min-height:44px;padding:4px;border:2px solid #1E4F8C;border-radius:8px;text-align:center;font-family:inherit;font-size:16px;font-weight:700;background:var(--surface,#fff);color:var(--text,#14233A)}
+@media (prefers-color-scheme:dark){.stepper .val-in{border-color:#8DB4E8}}

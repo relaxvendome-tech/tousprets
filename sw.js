@@ -5,7 +5,7 @@
   - Anciens caches supprimés à l'activation.
   IMPORTANT : incrémente CACHE_VERSION à chaque mise à jour.
 */
-const CACHE_VERSION = 'tous-prets-v367';
+const CACHE_VERSION = 'tous-prets-v368';
 
 // Indispensables au démarrage hors ligne : leur échec fait échouer l'installation (l'ancien SW reste actif).
 const CRITICAL_URLS = [
@@ -17,6 +17,8 @@ const CRITICAL_URLS = [
   './accueil.css',
   './sitebar.css',
   './accueil-v78.css',
+  './secours.js',
+  './outils.js',
   './fonts/inter-latin-wght-normal.woff2',
   './icon-192.png'
 ];
@@ -28,8 +30,6 @@ const OPTIONAL_URLS = [
   './search.js',
   './pages.js',
   './search-index.json',
-  './secours.js',
-  './outils.js',
   './icon-512.png',
   './icon-512-maskable.png',
   './apple-touch-icon.png',
