@@ -1109,3 +1109,28 @@ main :is(p,li,td,dd,a){overflow-wrap:break-word}
  #contenu .hero .hero-img img{aspect-ratio:5/2}
  #contenu .tscroll :is(th,td){padding:.65rem .75rem}
 }
+
+/* Guides cyber (v365) : choix de situation, frise du scénario, décisions mises en valeur */
+.aig{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s3);margin:0 0 var(--s5)}
+.aig a{display:flex;flex-direction:column;gap:4px;min-height:44px;padding:var(--s3) var(--s4);background:var(--surface);border:1px solid var(--border);border-left:4px solid var(--primary);border-radius:var(--r-sm);text-decoration:none;color:var(--text);line-height:1.35}
+.aig a span{font-size:var(--fs-small);color:var(--muted)}
+.aig a:hover{border-color:var(--primary)}
+.aig a:hover strong{text-decoration:underline}
+.tl{display:flex;flex-wrap:wrap;gap:var(--s2);margin:0 0 var(--s5)}
+.tl a{display:inline-flex;align-items:center;justify-content:center;min-width:52px;min-height:44px;padding:0 var(--s3);border:1px solid var(--border);border-radius:var(--r-pill);background:var(--surface);color:var(--primary);font-weight:600;text-decoration:none}
+.tl a:hover{border-color:var(--primary);text-decoration:underline}
+.cle{padding:var(--s3) var(--s4);background:var(--primary-s);border-left:4px solid var(--primary);border-radius:var(--r-xs)}
+.risq{padding:var(--s3) var(--s4);background:var(--warn-s);border-left:4px solid var(--warn);border-radius:var(--r-xs)}
+@media (max-width:719px){.aig{grid-template-columns:1fr;gap:var(--s2)}}
+@media screen and (max-width:719px){
+ .pile thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ #contenu .tscroll>.pile{min-width:0!important;width:100%}
+ #contenu .tscroll>table:not(:has(tr>:nth-child(3))){min-width:0!important;width:100%}
+ .pile,.pile caption,.pile tbody,.pile tr,.pile :is(th,td){display:block}
+ #contenu .pile tr{padding:var(--s3) 0;border-bottom:1px solid var(--border)}
+ #contenu .pile tr:last-child{border-bottom:0}
+ #contenu .pile tbody :is(th,td){padding:2px var(--s4);border:0;background:none}
+ #contenu .pile tbody th{font-size:1.0625rem}
+ .pile td::before{content:attr(data-l) " : ";font-weight:600;color:var(--muted)}
+}
+@media print{.aig,.tl{display:none}}
