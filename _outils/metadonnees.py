@@ -95,6 +95,7 @@ def traiter(f, t, alertes):
     def ld(m):
         J = json.loads(m.group(1)); avant = json.dumps(J, ensure_ascii=False)
         for n in noeuds(J.get('@graph', J) if isinstance(J, dict) else J):
+            if n.get('@type') == 'HowTo' and img and not re.search(r'"@type": ?"(Tech)?Article"', t): n['image'] = img  # page sans Article
             if n.get('@type') in ('Article', 'TechArticle', 'CollectionPage'):
                 if 'datePublished' in n or n['@type'] == 'CollectionPage':
                     n['author'], n['publisher'] = ORG, PUB
