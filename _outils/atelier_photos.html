@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Atelier photos</title>
+<!-- Outil interne : fait créer les photos de photos_ia.json par Z-Image-Turbo (modèle ouvert d'Alibaba, API publique Hugging Face).
+     Sans paramètre : tableau de bord, un bouton crée les photos puis les télécharge sur l'ordinateur sous le nom SLUG.png.
+     ?i=3 ou ?i=3&g=205 : une seule photo, plein cadre (fenêtre 1280×720), pour une capture. g = numéro de tirage. -->
+<style>
+body{margin:0;background:#fff;color:#14213d;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:24px}
+button{font:inherit;padding:10px 16px;border:0;border-radius:8px;background:#14213d;color:#fff;cursor:pointer}
+button:disabled{opacity:.5}
+#g{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:20px}
+figure{margin:0;border:1px solid #d5dbe6;border-radius:10px;overflow:hidden}
+figure img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#eef2f8}
+figcaption{padding:10px;font-size:14px}
+figcaption button{padding:4px 10px;margin-top:6px;background:#e8eef8;color:#14213d}
+.une{background:#0e0e0e}.une img{display:block;width:100vw;height:56.25vw}.une p{color:#fff;padding:20px;font-size:20px}
+</style>
+</head>
+<body>
+<script type="module">
+const API = 'https://mcp-tools-z-image-turbo.hf.space/gradio_api/call/generate';
+const LISTE = 'https://raw.githubusercontent.com/relaxvendome-tech/tousprets/main/_outils/photos_ia.json';
+const el = (n, t = '') => { const e = document.createElement(n); e.textContent = t; return e; };
+
+async function creer(demande, graine) {
+  const r = await fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ data: [demande, '1280x720 ( 16:9 )', graine, 8, 3, false] }) });
+  if (!r.ok) throw new Error('réponse ' + r.status + ' : ' + (await r.text()).slice(0, 300));
+  const { event_id } = await r.json();
+  const flux = await (await fetch(API + '/' + event_id)).text();
+  const fin = flux.match(/event: complete\s*\ndata: (.*)/);
+  if (!fin) throw new Error(flux.slice(-300));
+  const u = fin[1].match(/"url":\s*"([^"]+)"/);
+  if (!u) throw new Error('aucune image dans la réponse : ' + fin[1].slice(0, 300));
+  return u[1];
+}
+
+const liste = await (await fetch(LISTE, { cache: 'no-store' })).json();
+const q = new URLSearchParams(location.search);
+
+if (q.has('i')) {
+  document.body.className = 'une';
+  const x = liste[+q.get('i')], p = el('p', 'Création en cours : ' + x.slug); document.body.append(p);
+  try {
+    const im = new Image(); im.src = await creer(x.demande, +(q.get('g') || 101)); await im.decode();
+    p.replaceWith(im); document.title = 'PRET ' + x.slug;
+  } catch (e) { p.textContent = 'ERREUR ' + x.slug + ' — ' + e.message; document.title = 'ERREUR'; }
+} else {
+  const m = el('main'), g = el('div'), b = el('button', 'Créer les ' + liste.length + ' photos'), t = el('button', 'Tout télécharger'), info = el('p');
+  g.id = 'g'; t.disabled = true; t.style.marginLeft = '10px';
+  m.append(el('h1', 'Atelier photos'), el('p', 'Photos créées gratuitement par Z-Image-Turbo, sur Hugging Face. Rien n’est publié d’ici.'), b, t, info, g); document.body.append(m);
+  const etat = liste.map((x, i) => {
+    const f = el('figure'), im = new Image(), c = el('figcaption', x.slug), r = el('button', 'Refaire'), s = { x, im, graine: 101 + i, url: '' };
+    im.alt = x.alt; c.append(document.createElement('br'), r); f.append(im, c); g.append(f);
+    r.onclick = () => { s.graine += 1000; faire(s); }; return s;
+  });
+  async function faire(s) {
+    info.textContent = 'En cours : ' + s.x.slug;
+    try { s.url = await creer(s.x.demande, s.graine); s.im.src = s.url; t.disabled = false; info.textContent = 'Terminé : ' + s.x.slug; return true; }
+    catch (e) { info.textContent = s.x.slug + ' — ' + e.message; return false; }
+  }
+  b.onclick = async () => { b.disabled = true; for (const s of etat) if (!s.url && !(await faire(s))) break; b.disabled = false; };
+  t.onclick = async () => {
+    for (const s of etat) if (s.url) {
+      const a = el('a'); a.href = URL.createObjectURL(await (await fetch(s.url)).blob()); a.download = s.x.slug + '.png'; a.click();
+      await new Promise(r => setTimeout(r, 700));
+    }
+  };
+}
+</script>
+</body>
+</html>
