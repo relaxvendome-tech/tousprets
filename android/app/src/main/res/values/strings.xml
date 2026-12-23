@@ -2,8 +2,10 @@
 <resources>
     <string name="app_name">Tous prêts</string>
     <string name="share_title">Partager</string>
-    <string name="saved">Sauvegarde enregistrée</string>
+    <string name="saved">Fichier enregistré</string>
     <string name="save_failed">Impossible d\'enregistrer le fichier</string>
+    <string name="no_pdf">Aucun lecteur de PDF sur cet appareil. Le contenu est aussi dans les guides.</string>
+    <string name="no_voice">Voix française non disponible sur cet appareil</string>
     <string name="no_app">Aucune application disponible pour cette action</string>
     <string name="camera_denied">Autorisation caméra refusée : le scan de QR code est indisponible</string>
 </resources>

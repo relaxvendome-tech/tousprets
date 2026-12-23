@@ -6,11 +6,11 @@ on:
   workflow_dispatch:
 
 env:
-  # Branche du site embarquée. À remettre sur « main » pour la version envoyée à Google, une fois la PR 5 fusionnée.
-  SITE_REF: seo-geo-consolidation-2312
+  # Branche du site embarquée
+  SITE_REF: main
 
 permissions:
-  contents: read
+  contents: write # brouillon de version
 
 jobs:
   build:
@@ -43,6 +43,10 @@ jobs:
         with:
           name: tous-prets-android
           path: out/*
+      - name: Version déjà publiée (2.0.2), pour comparaison
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download android-build-6 -R "$GITHUB_REPOSITORY" -p tous-prets-debug.apk -O ancienne.apk || true
       - name: Activer KVM
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
@@ -61,3 +65,10 @@ jobs:
         with:
           name: essai
           path: essai/*
+      # Brouillon : visible seulement par l'éditeur, jamais publié automatiquement
+      - name: Brouillon de version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "android-2.1.0-b${{ github.run_number }}" out/*.aab out/*.apk essai/*.png -R "$GITHUB_REPOSITORY" --draft \
+            --title "Android 2.1.0, essai ${{ github.run_number }}" --notes "AAB non signé. Site : $(git -C site-src rev-parse --short HEAD)."

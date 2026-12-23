@@ -1,29 +1,78 @@
-"""Inspecte la page affichée dans l'appli (téléphone en mode avion) et échoue si quelque chose manque."""
-import json, sys, time, urllib.request, websocket
+"""Inspecte l'appli ouverte sur le téléphone virtuel, en mode avion, et échoue si quelque chose manque.
+--ancienne : simple état des lieux de la version déjà publiée, sans faire échouer l'essai."""
+import json, subprocess, sys, time, urllib.request, websocket
+ANCIENNE = '--ancienne' in sys.argv
+P = 'app.thesurvivaliste.prep'; A = 'https://appassets.androidplatform.net/assets/site/'
+def adb(c): return subprocess.run(['adb', 'shell', c], capture_output=True, text=True, timeout=90).stdout.strip()
 pages = json.load(urllib.request.urlopen('http://127.0.0.1:9222/json'))
-w = websocket.create_connection([p for p in pages if p['type'] == 'page'][0]['webSocketDebuggerUrl'], suppress_origin=True, timeout=30)
+w = websocket.create_connection([p for p in pages if p['type'] == 'page'][0]['webSocketDebuggerUrl'], suppress_origin=True, timeout=40)
 n = 0
-def js(e):
+def js(e, geste=False):
     global n; n += 1
-    w.send(json.dumps({'id': n, 'method': 'Runtime.evaluate', 'params': {'expression': e, 'returnByValue': True, 'awaitPromise': True}}))
+    w.send(json.dumps({'id': n, 'method': 'Runtime.evaluate', 'params': {'expression': e, 'returnByValue': True, 'awaitPromise': True, 'userGesture': geste}}))
     while True:
         r = json.loads(w.recv())
-        if r.get('id') == n: return r['result']['result'].get('value')
+        if r.get('id') == n:
+            r = r.get('result', {})
+            return 'ERREUR ' + r['exceptionDetails'].get('exception', {}).get('description', '')[:150] if 'exceptionDetails' in r else r.get('result', {}).get('value')
 def va(p):
-    js("location.href='https://appassets.androidplatform.net/assets/site/%s'" % p); time.sleep(5)
+    js("location.href=%s" % json.dumps(A + p)); time.sleep(1.5)
+    for _ in range(20):
+        if js("document.readyState==='complete'&&location.href.includes(%s)" % json.dumps(p)) is True: break
+        time.sleep(.5)
+    time.sleep(1)
+def photo(nom): open('essai/%s.png' % nom, 'wb').write(subprocess.run(['adb', 'exec-out', 'screencap', '-p'], capture_output=True, timeout=60).stdout)
+def devant(): return adb("dumpsys activity activities | grep -m1 -E 'topResumedActivity|mResumedActivity'")
+def revenir():
+    if P not in devant(): adb('input keyevent 4'); time.sleep(2)
+    if P not in devant(): adb('am start -n %s/fr.tousprets.app.MainActivity' % P); time.sleep(3)
+def clic(page, sel):
+    """Touche un lien depuis un guide et dit où l'on arrive."""
+    va(page); r = js("(()=>{const a=document.querySelector(%s);if(!a)return 'lien absent';a.click();return ''})()" % json.dumps(sel), True)
+    time.sleep(4)
+    return r or js("(document.querySelector('#screen-home')?'accueil ouvert':'PAGE D’ERREUR')+(document.querySelector('#screen-prep')?.offsetParent?', Ma préparation visible':'')+' ('+location.pathname.split('/').pop()+location.hash+')'")
 IMG = "[...document.images].filter(i=>i.getBoundingClientRect().top<innerHeight&&i.offsetWidth&&!(i.complete&&i.naturalWidth)).map(i=>i.src).join()"
-ko = []
-def verifie(nom, val, ok):
-    print('::notice title=%s::%s' % (nom, str(val).replace('\n', ' ')[:300]))
+BANDEAU = "['home','prep','scenarios','guides','stock','profils','contacts','voisinage'].filter(s=>{try{showScreen(s)}catch(e){return false};const b=document.getElementById('installBanner');return b&&b.offsetParent}).join()"
+lignes, ko = [], []
+def verifie(nom, val, ok=True):
+    lignes.append('%s %s : %s' % ('OK' if ok else 'KO', nom, str(val).replace('\n', ' ')[:160]))
     if not ok: ko.append(nom)
-v = js("document.title+' | '+document.body.innerText.slice(0,160)"); verifie('Accueil', v, v and 'Tous prêts' in v)
-verifie('Réseau coupé', js("fetch('https://tousprets.fr/robots.txt',{mode:'no-cors'}).then(()=>'réseau présent',()=>'hors ligne')"), True)
-v = js(IMG); verifie('Images manquantes, accueil', v or 'aucune', not v)
-v = js("showScreen('stock');document.querySelector('#screen-stock').innerText.slice(0,80)"); verifie('Stock', v, v and 'Stock' in v)
-v = js("document.getElementById('openEmergency').click();document.body.innerText.includes('Mode urgence')"); verifie('Mode urgence', v, v)
+def fin(titre):
+    print('::notice title=%s::%s' % (titre, '%0A'.join(lignes)))
+    if ko and not ANCIENNE: print('::error::Échecs : ' + ', '.join(ko)); sys.exit(1)
+G = 'coupure-electricite-que-faire.html'
+if ANCIENNE:
+    verifie("Bandeau « Installez l'app » sur les écrans", js(BANDEAU) or 'absent')
+    verifie("Logo depuis un guide", clic(G, 'a[href="./"]')); photo('0_ancienne_logo')
+    verifie("Lien vers l'appli depuis un guide", clic(G, 'a[href^="./#"]'))
+    fin('Version publiée 2.0.2'); sys.exit(0)
+
+v = js("document.title+' | '+document.body.innerText.slice(0,120)"); verifie('Accueil', v, v and 'Tous prêts' in v); photo('1_accueil')
+verifie('Réseau', js("fetch('https://tousprets.fr/robots.txt',{mode:'no-cors'}).then(()=>'présent',()=>'coupé')"))
+v = js(IMG); verifie('Images de l’accueil manquantes', v or 'aucune', not v)
+v = js(BANDEAU); verifie("Bandeau « Installez l'app »", v or 'absent', not v)
+js("showScreen('prep')"); time.sleep(1); photo('2_preparation')
+v = js("showScreen('stock');document.querySelector('#screen-stock').innerText.slice(0,60)"); verifie('Stock', v, v and 'Stock' in v)
+v = js("document.getElementById('openEmergency').click();document.body.innerText.includes('Mode urgence')"); verifie('Mode urgence', v, v is True); time.sleep(1); photo('3_urgence')
 js("localStorage.setItem('essai','1')")
-for p in ('coupure-electricite-que-faire.html', 'tous-les-guides.html', 'inondation-que-faire.html'):
-    va(p); v = js("document.querySelector('h1')?.innerText"); verifie(p, v, bool(v)); v = js(IMG); verifie('Images manquantes, ' + p, v or 'aucune', not v)
+for p in (G, 'tous-les-guides.html', 'inondation-que-faire.html', 'faux-conseiller-bancaire-que-faire.html'):
+    va(p); v = js("document.querySelector('h1')?.innerText"); i = js(IMG); verifie(p, '%s ; images manquantes : %s' % (v, i or 'aucune'), bool(v) and not i)
+va(G); photo('4_guide')
+v = js("[!!window.__tpBridge,!!document.querySelector('.tp-listen'),typeof navigator.share].join()"); verifie('Pont, bouton Écouter, partage', v, v == 'true,true,function')
+v = clic(G, 'a.brand[href="./"]'); verifie('Logo depuis un guide', v, 'accueil ouvert' in str(v)); photo('5_retour_logo')
+v = clic(G, 'a[href="./#screen-prep"]'); verifie('Bouton Ma préparation', v, 'Ma préparation visible' in str(v)); photo('6_retour_preparation')
+a = adb("dumpsys window windows | grep -c KEEP_SCREEN_ON"); js("navigator.wakeLock.request('screen').then(l=>{window.__l=l;return 1})"); time.sleep(1); b = adb("dumpsys window windows | grep -c KEEP_SCREEN_ON")
+js("window.__l&&__l.release()"); time.sleep(1); c = adb("dumpsys window windows | grep -c KEEP_SCREEN_ON"); verifie('Écran gardé allumé (avant, pendant, après)', '%s, %s, %s' % (a, b, c), b.isdigit() and int(b) > int(a or 0) and int(c or 0) < int(b))
+va('tous-les-guides.html'); js("document.querySelector('a[download][href$=\".pdf\"]').click()", True); time.sleep(4)
+v = adb("run-as %s ls -l cache/pdf" % P); verifie('PDF copié et envoyé au lecteur', v.split()[-4:] and ' '.join(v.split()[-5:]), '.pdf' in v); revenir()
+verifie('Page conservée après le PDF', js("location.pathname.split('/').pop()"), js("location.pathname.split('/').pop()") == 'tous-les-guides.html')
+js("location.href='flux.xml'"); time.sleep(4); verifie('Fichier absent de l’appli', 'ouvert ailleurs' if P not in devant() else 'page conservée'); revenir()
+verifie('Page conservée après flux.xml', js("location.pathname.split('/').pop()"), js("location.pathname.split('/').pop()") == 'tous-les-guides.html')
+js("(()=>{const a=document.createElement('a');a.download='essai.png';a.href='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==';document.body.appendChild(a);a.click();a.remove()})()", True); time.sleep(4)
+v = devant(); verifie('Image de la fiche santé : choix du dossier', v[-90:], 'documentsui' in v.lower()); revenir()
+js("(()=>{const u=new SpeechSynthesisUtterance('Bonjour');u.onend=()=>{window.__dit=1};speechSynthesis.speak(u)})()", True); time.sleep(10)
+verifie('Lecture vocale', js("window.__dit?'terminée ou voix absente, sans blocage':'pas de retour'"))
 verifie('Données conservées', js("localStorage.getItem('essai')"), js("localStorage.getItem('essai')") == '1')
-v = js("typeof window.goatcounter?.count"); verifie('Statistiques', v, v == 'undefined')
-if ko: print('::error::Échecs : ' + ', '.join(ko)); sys.exit(1)
+v = js("typeof window.goatcounter?.count"); verifie('Statistiques', 'aucune' if v == 'undefined' else v, v == 'undefined')
+verifie('Appli toujours ouverte', bool(adb('pidof ' + P)), bool(adb('pidof ' + P)))
+fin('Version 2.1.0')
