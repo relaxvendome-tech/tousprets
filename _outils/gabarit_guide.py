@@ -42,6 +42,12 @@ def typo(h):
         return re.sub(r'(\d) (%|€|°C|litres?\b|cm\b|mm\b|ml\b|kg\b|km\b|m\b|h\b|W\b|Wh\b|kWh\b|minutes?\b|heures?\b|jours?\b|j\b|semaines?\b|mois\b|ans\b|000\b)', r'\1' + NB + r'\2', s)
     return ''.join(x if x.startswith('<') else f(x) for x in re.split(r'(<[^>]+>)', h))
 
+def photo(base, alt=''):
+    c = next((x for x in json.load(open(os.path.join(ROOT, 'img/photos/credits.json'), encoding='utf-8')) if x['slug'] == base), {})
+    n = 'img/photos/' + base
+    return '<figure class="hero-img guide-photo"><picture><source srcset="%s.webp" type="image/webp"><img src="%s.jpg" alt="%s" width="960" height="540" decoding="async" loading="lazy"></picture><figcaption class="photo-credit"></figcaption></figure>\n' % (n, n, html.escape(c.get('titre', alt), quote=True))
+
+
 def guide(slug, rub, fil, court, emoji, T, H, D, LEAD, ORG, DO, NO, SEC, FAQ, SRC, REL, KW, sante=False, figure='', note='', script='', jour=None):
     j = jour or datetime.date.today().isoformat(); a, m_, d = j.split('-'); fr = '%s %s %s' % ('1er' if d == '01' else int(d), MOIS[int(m_) - 1], a)
     e = lambda x: html.escape(html.unescape(x), quote=True)
@@ -78,10 +84,11 @@ def guide(slug, rub, fil, court, emoji, T, H, D, LEAD, ORG, DO, NO, SEC, FAQ, SR
     m += ('<div class="wrap">' + figure + '<section class="essentiel" aria-labelledby="ess-t"><h2 id="ess-t">L\'essentiel</h2><div class="v14-ess-g"><div class="v14-do"><h3>Ce qu’il faut faire</h3>%s</div>'
           '<div class="v14-no"><h3>Ce qu’il ne faut pas faire</h3>%s</div></div><p class="v14-src">Résumé de cette fiche ; en danger immédiat, appelez le <a href="tel:112">112</a>. '
           '<a href="sources.html">Notre méthode</a></p>%s</section>') % (ul(DO, 'ol'), ul(NO), LIMITE if sante else '')
-    ph = 'img/photos/%s-guide' % slug   # photo posée par pose_image_guide.py : conservée quand on régénère la page
-    if os.path.exists(os.path.join(ROOT, ph + '.jpg')):
-        c = next((x for x in json.load(open(os.path.join(ROOT, 'img/photos/credits.json'), encoding='utf-8')) if x['slug'] == slug + '-guide'), {})
-        m += '<figure class="hero-img guide-photo"><picture><source srcset="%s.webp" type="image/webp"><img src="%s.jpg" alt="%s" width="960" height="540" decoding="async" loading="lazy"></picture><figcaption class="photo-credit"></figcaption></figure>\n' % (ph, ph, e(c.get('titre', brut(H))))
+    # photo du guide : SLUG-guide (posée par pose_image_guide.py), sinon photo du site prêtée par photos_provisoires.json
+    ph = slug + '-guide'
+    if not os.path.exists(os.path.join(ROOT, 'img/photos/%s.jpg' % ph)):
+        ph = json.load(open(os.path.join(ROOT, '_outils/photos_provisoires.json'), encoding='utf-8')).get(slug)
+    if ph: m += photo(ph, brut(H))
     m += ''.join('<section id="%s" aria-labelledby="%s-t"><h2 id="%s-t">%s</h2>%s</section>\n' % (a_, a_, a_, b_, c_) for a_, b_, c_ in SEC)
     m += '<section id="faq" class="faq" aria-labelledby="faq-t"><h2 id="faq-t">Questions fréquentes</h2>' + ''.join('<details><summary>%s</summary><p>%s</p></details>' % x for x in FAQ) + '</section>\n'
     m += '<section id="sources" aria-labelledby="sources-t"><h2 id="sources-t">Sources</h2>' + ul([L(u, x) for u, x in SRC]) + '</section>\n'
