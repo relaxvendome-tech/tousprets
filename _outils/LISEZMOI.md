@@ -3,6 +3,7 @@
 ## Après toute modification ou nouveau guide (procédure unique, déc. 2026)
 ```
 python3 _outils/metadonnees.py                  # auteur, illustration et crédit, limite éditoriale (Pillow requis)
+python3 _outils/balises_images.py               # métadonnées IPTC/XMP dans les fichiers image (exiftool requis)
 python3 _outils/dates_editoriales.py --ecrire   # dates = dernière modification réelle du texte (historique git complet requis)
 python3 _outils/catalogue.py                    # cartes, compteurs, recherche, sitemap, llms.txt, llms-full.txt, flux.xml
 python3 _outils/controle.py                     # doit finir par « 0 erreur(s) »

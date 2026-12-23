@@ -42,15 +42,15 @@ def credit(slug, page):
     if c is None and page.get('visuel') == 'graphique': c = {'licence': 'graphique'}
     if c is None: return None
     if c['licence'] == 'graphique':
-        return False, '', {"creditText": "Tous prêts", "creator": ORG, "copyrightNotice": "© Tous prêts", "acquireLicensePage": B + "licence-visuels.html"}
+        return False, '', {"creditText": "Tous prêts", "creator": ORG, "copyrightNotice": "© Tous prêts", "license": B + "licence-visuels.html", "acquireLicensePage": B + "licence-visuels.html"}
     if 'IA' in c['licence']:
         return True, 'Illustration générée par IA. Tous droits réservés.', {
-            "creditText": "Tous prêts (illustration générée par IA)", "creator": ORG, "copyrightNotice": "© Tous prêts", "acquireLicensePage": B + "licence-visuels.html"}
+            "creditText": "Tous prêts (illustration générée par IA)", "creator": ORG, "copyrightNotice": "© Tous prêts", "license": B + "licence-visuels.html", "acquireLicensePage": B + "licence-visuels.html"}
     lic = {'CC0': 'https://creativecommons.org/publicdomain/zero/1.0/', 'CC0 1.0': 'https://creativecommons.org/publicdomain/zero/1.0/',
            'Public domain': 'https://creativecommons.org/publicdomain/mark/1.0/'}[c['licence']]
     nom = 'domaine public' if c['licence'] == 'Public domain' else 'CC0'
     return False, 'Photo : %s (%s, %s).' % (c['auteur'], c['source'], nom), {
-        "creditText": "%s (%s, %s)" % (c['auteur'], c['source'], nom), "creator": {"@type": "Person", "name": c['auteur']}, "license": lic, "acquireLicensePage": c['page']}
+        "creditText": "%s (%s, %s)" % (c['auteur'], c['source'], nom), "creator": {"@type": "Organization", "name": c['source']} if c['auteur'] == 'auteur non précisé' else {"@type": "Person", "name": c['auteur']}, "license": lic, "acquireLicensePage": c['page']}
 
 def noeuds(o):
     if isinstance(o, dict):
