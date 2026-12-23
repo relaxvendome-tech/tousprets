@@ -1069,3 +1069,43 @@ main :is(p,li,td,dd,a){overflow-wrap:break-word}
  .rub-nav li a{height:100%;box-sizing:border-box;padding:.75rem .35rem;font-size:.9rem;line-height:1.25;hyphens:auto}
 }
 /* /v77 */
+
+/* ===== Présentation des guides (23 déc. 2026) : haut de page compact, sections plus nettes. Écran uniquement ===== */
+@media screen{
+ #contenu .hero{padding-block:var(--s5)}
+ #contenu .hero .crumbs{margin-bottom:var(--s2);font-size:var(--fs-meta)}
+ #contenu .hero h1{margin-bottom:var(--s3);line-height:1.17;text-wrap:balance}
+ #contenu .hero .lead{max-width:65ch;margin-bottom:var(--s2);line-height:1.5}
+ #contenu .hero .byline{margin:0 0 var(--s1);line-height:1.5}
+ #contenu .hero .hero-cta{margin:var(--s3) 0 0;gap:var(--s2) var(--s4)}
+ #contenu .hero .hero-cta .btn{min-height:44px;padding-block:.5rem}
+ #contenu .hero .tp-listen{margin:4px 0 8px!important;min-height:44px}
+ #contenu>.hero+.wrap{padding-top:var(--s5)}
+ #contenu>.hero+.wrap>section:not(.essentiel)>h2{margin:0 0 var(--s4);padding-top:var(--s5);border-top:1px solid var(--border);line-height:1.25}
+ #contenu section>:is(ul,ol):not([class])>li+li{margin-top:.6rem}
+ #contenu section.essentiel{padding:clamp(1rem,3vw,1.5rem)}
+ #contenu .tscroll{box-shadow:none}
+ #contenu .tscroll :is(th,td){padding:.75rem 1rem;vertical-align:top}
+ #contenu .tscroll thead th{background:var(--alt);color:var(--text)}
+ #contenu .tscroll caption{padding:var(--s3) 1rem;text-align:left;font-weight:600;color:var(--text)}
+ #contenu .faq details[open]{border-color:var(--primary)}
+}
+@media screen and (min-width:901px){
+ #contenu>.hero--img>.wrap{grid-template-columns:minmax(0,1fr) minmax(0,23rem);column-gap:2.5rem}
+ #contenu .hero h1{font-size:clamp(1.875rem,2.9vw,2.6rem)}
+ #contenu .hero .lead{font-size:1.125rem}
+}
+@media screen and (max-width:719px){
+ header .site-head .head-in{padding:6px 0;gap:6px 8px}
+ #contenu .hero{padding-block:var(--s3) var(--s4)}
+ #contenu .hero h1{font-size:clamp(1.5rem,6.3vw,1.875rem);margin-bottom:var(--s2)}
+ #contenu .hero .lead{font-size:1rem;color:var(--text)}
+ /* Rubrique déjà dans le fil d'Ariane */
+ #contenu .hero .hero-meta .hm-cat{display:none}
+ #contenu .hero .hero-cta{flex-wrap:nowrap;margin-top:var(--s2);gap:var(--s3)}
+ #contenu .hero .hero-cta .btn{font-size:.9375rem;padding:.5rem .8rem;text-align:center;line-height:1.25}
+ #contenu .hero .hero-cta .btn-2{padding-inline:0}
+ #contenu .hero .hero-img{margin-top:var(--s3)}
+ #contenu .hero .hero-img img{aspect-ratio:5/2}
+ #contenu .tscroll :is(th,td){padding:.65rem .75rem}
+}
