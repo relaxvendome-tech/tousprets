@@ -294,6 +294,8 @@
   btn.type = 'button'; btn.className = 'tp-listen noprint'; btn.setAttribute('aria-pressed', 'false'); btn.textContent = '🔊 Écouter ce guide';
   btn.style.cssText = 'display:flex;align-items:center;min-height:44px;margin:-54px 0 10px;padding:0 16px;border-radius:22px;border:1px solid var(--teal,#1E4F8C);background:var(--bg-raised,#fff);color:var(--teal,#1E4F8C);font:600 1rem/1.4 var(--sans,Inter,system-ui,sans-serif);cursor:pointer';
   var lead = main.querySelector('.lead'); (lead || h1).insertAdjacentElement('afterend', btn);
+  // Navigateur d'avant Chrome 120 : la feuille de style ne réserve pas la place du bouton, on n'empiète pas sur le texte
+  if (parseFloat(getComputedStyle(lead || h1).paddingBottom) < 40) btn.style.setProperty('margin', '8px 0 10px', 'important');
   function text() {
     var parts = [h1.textContent];
     main.querySelectorAll('.lead, section.essentiel li, main section[id]:not(#sources):not(#faq):not(#voir-aussi):not(.tp-parcours) h2, main section[id]:not(#sources):not(#faq):not(#voir-aussi):not(.tp-parcours) p, main section[id]:not(#sources):not(#faq):not(#voir-aussi):not(.tp-parcours) li')
