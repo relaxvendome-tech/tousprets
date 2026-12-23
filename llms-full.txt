@@ -168,6 +168,10 @@ Que doit contenir un kit de survie pour rester autonome pendant 72 heures ?
 
 Prévoyez 6 litres d'eau potable par personne, des aliments consommables sans cuisson, vos médicaments, du matériel de premiers soins, une radio et une lampe avec leurs piles de rechange. Complétez avec des vêtements chauds, une couverture de survie, de l'argent liquide et vos documents importants protégés de l'humidité.
 
+### Sources officielles
+
+- Sécurité civile (ministère de l’Intérieur) — Kit d'urgence
+
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
 
@@ -469,6 +473,10 @@ Gardez les 6 familles d'objets du kit de base et ajoutez les besoins propres à 
 Où ranger son kit d'urgence ?
 
 Dans un sac ou une caisse, à un endroit facile d'accès, à l'abri de l'eau et connu de tous les membres du foyer.
+
+### Sources officielles
+
+- Gouvernement — Se préparer aux situations d’urgence : guide et conseils pratiques
 
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
@@ -1216,6 +1224,10 @@ Quand vérifier le contenu du sac ?
 
 Info.gouv.fr conseille de contrôler le kit au moins une fois par an, et le guide « Tous responsables » deux fois : dates de péremption des médicaments et aliments, piles à remplacer, réassort après usage. Deux vérifications par an sont un bon repère.
 
+### Sources officielles
+
+- Sécurité civile (ministère de l’Intérieur) — Kit d'urgence
+
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
 
@@ -1906,6 +1918,10 @@ Pourquoi faire identifier son animal ?
 
 Une puce ou un tatouage à jour permet de le retrouver si vous êtes séparés pendant une crise.
 
+### Sources officielles
+
+- Sécurité civile (ministère de l’Intérieur) — Kit d'urgence
+
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
 
@@ -2052,7 +2068,7 @@ Parce que les distributeurs peuvent ne pas fonctionner pendant une crise. Une co
 
 Y a-t-il une limite pour garder des espèces chez soi ?
 
-Non, aucun plafond légal ne limite les espèces conservées à domicile. Pour payer un professionnel en espèces, un particulier fiscalement domicilié en France est en revanche limité à 1 000 €, sauf exceptions légales.
+Non, aucun plafond légal ne limite les espèces conservées à domicile. Pour payer un professionnel en espèces, un particulier fiscalement domicilié en France est en revanche limité à 1 000 €, sauf exceptions légales. Autre seuil à connaître : si vous passez une frontière avec 10 000 € ou plus en liquide, vous devez le déclarer à la douane. Sources : Service Public et Douane française.
 
 Faut-il retirer de l'argent avant une tempête annoncée ?
 
@@ -3752,6 +3768,10 @@ Encouragez-la à boire régulièrement, même sans soif, et à garder son logeme
 
 Pour vous préparer à toutes les crises, lisez notre résumé du guide « Tous responsables » publié par le Gouvernement.
 
+### Sources officielles
+
+- Gouvernement — Canicule et vagues de chaleur : conseils et mobilisation de l'État
+
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
 
@@ -4150,6 +4170,10 @@ Que mettre de côté avant une tempête ?
 
 Lampe, piles, radio, téléphone chargé, eau et nourriture pour 72 heures : c'est le kit d'urgence du guide « Tous responsables ».
 
+### Sources officielles
+
+- Météo-France — Conseils en cas de Vigilance orange
+
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
 
@@ -4304,6 +4328,10 @@ Que faire si un câble électrique est tombé après l'orage ?
 
 Considérez-le comme dangereux, ne le touchez pas et restez à distance, y compris des flaques proches. Empêchez les autres d'approcher et prévenez les secours au 18 ou au 112. Ne tentez jamais de le déplacer vous-même.
 
+### Sources officielles
+
+- Météo-France — Orages : quels dangers et comment s’en protéger ?
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -4441,6 +4469,10 @@ Que prévoir si les routes deviennent impraticables pendant plusieurs jours ?
 
 Conservez une réserve raisonnable d'eau, de nourriture, de traitements habituels et de matériel d'éclairage. Anticipez également les besoins des personnes dépendantes. Respectez les consignes des autorités et évitez les déplacements dangereux uniquement destinés à compléter des réserves déjà suffisantes.
 
+### Sources officielles
+
+- Météo-France — Neige-verglas : quels dangers et comment s'en protéger ?
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -4574,6 +4606,10 @@ Une avalanche peut-elle atteindre une route ou un village ?
 
 Oui. Certaines avalanches peuvent atteindre des infrastructures ou des zones habitées. Les autorités peuvent décider de fermer des routes, d'interdire l'accès à certains secteurs ou d'évacuer des bâtiments. Respectez ces mesures et ne franchissez jamais les barrières de sécurité.
 
+### Sources officielles
+
+- Sécurité civile (ministère de l’Intérieur) — Avalanche
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -4686,6 +4722,10 @@ Regroupez-vous dans une pièce, superposez couvertures et vêtements. N'utilisez
 Quel numéro pour une personne sans abri dans le froid ?
 
 Le 115, numéro d'urgence sociale, gratuit et joignable 24 h/24.
+
+### Sources officielles
+
+- Gouvernement — Vagues de froid : conseils et mobilisation de l'État
 
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
@@ -4853,6 +4893,10 @@ Faut-il donner un médicament à un salarié victime d’un coup de chaleur ?
 
 Non. N’administrez pas de médicament pour tenter de faire baisser sa température sans instruction médicale. Le coup de chaleur exige une alerte immédiate et un refroidissement physique. Surveillez la conscience et la respiration de la victime jusqu’à sa prise en charge par les secours.
 
+### Sources officielles
+
+- INRS — Travail à la chaleur : Mesures de prévention
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -4987,6 +5031,10 @@ Un glissement correspond au déplacement d'une masse de terrain le long d'une su
 Une maison fissurée après un glissement de terrain est-elle habitable ?
 
 Cela dépend de la nature des dommages et de la stabilité du terrain. Des fissures importantes ou des déformations nouvelles nécessitent une évaluation compétente. Respectez les éventuelles décisions d'évacuation et ne réintégrez pas un bâtiment déclaré dangereux sans autorisation.
+
+### Sources officielles
+
+- Sécurité civile (ministère de l’Intérieur) — Mouvement de terrain
 
 Préparer mon kit dans l'appli gratuite
 
@@ -5237,6 +5285,10 @@ Faut-il attendre un arrêté de catastrophe naturelle pour déclarer la grêle ?
 
 Non. Les dommages dus à la grêle relèvent généralement des garanties prévues dans les contrats d’assurance. Contactez votre assureur rapidement sans attendre un arrêté de catastrophe naturelle et vérifiez précisément les conditions de prise en charge.
 
+### Sources officielles
+
+- Météo-France — La grêle
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -5339,6 +5391,10 @@ Consultez la carte d’exposition au retrait-gonflement des argiles disponible s
 Peut-on reboucher soi-même une fissure provoquée par la sécheresse ?
 
 Un rebouchage superficiel ne corrige pas nécessairement les mouvements du sol ou des fondations. Documentez les dommages, contactez votre assureur et demandez un diagnostic professionnel avant de réaliser des réparations susceptibles de masquer leur évolution.
+
+### Sources officielles
+
+- Géorisques — Retrait-gonflement des argiles
 
 Préparer mon kit dans l'appli gratuite
 
@@ -5705,6 +5761,10 @@ Une submersion marine est-elle possible en Méditerranée ?
 
 Oui. Malgré des marées généralement moins importantes que sur la façade atlantique, les vents, les dépressions atmosphériques et les vagues peuvent provoquer des submersions dangereuses. L'ensemble du littoral français peut être concerné par ce phénomène.
 
+### Sources officielles
+
+- Météo-France — Vagues-submersion : quels dangers et comment s'en protéger ?
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -5995,6 +6055,10 @@ Combien de temps faut-il surveiller sa santé après un contact avec un oiseau i
 
 Santé publique France recommande une surveillance pendant dix jours après la dernière exposition à risque. Si une fièvre, une toux, une irritation oculaire ou d'autres symptômes apparaissent, consultez immédiatement un médecin en signalant votre exposition. Limitez vos contacts et portez un masque chirurgical ou FFP2 en présence d'autres personnes.
 
+### Sources officielles
+
+- Ministère de l'Agriculture — Infographie - Influenza aviaire : les informations essentielles
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -6141,6 +6205,10 @@ L'arrêté du 22 juillet 2019 vise les transports effectués dans le cadre d'une
 Que faire si plusieurs animaux meurent pendant une canicule ?
 
 Contactez rapidement votre vétérinaire afin d'évaluer les causes et de prévenir d'autres décès. Pour les animaux d'élevage, contactez également les services compétents et la filière d'équarrissage. Ne procédez pas à un enfouissement improvisé susceptible de contaminer l'environnement.
+
+### Sources officielles
+
+- Ministère de l'Agriculture — Professionnels, consommateurs : les précautions à prendre en cas de canicule
 
 Préparer mon kit dans l'appli gratuite
 
@@ -8265,6 +8333,10 @@ Que faire à l'arrivée des policiers ?
 
 Lever les mains bien visibles, ne pas courir vers eux et suivre leurs instructions.
 
+### Sources officielles
+
+- Gouvernement — Attaque terroriste : comment réagir et se protéger
+
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
 
@@ -8913,6 +8985,10 @@ Où consulter les alertes officielles concernant la qualité de l'air ?
 
 Consultez les informations de l'association agréée de surveillance de la qualité de l'air compétente pour votre région, ainsi que les communications de votre préfecture. Les recommandations et les restrictions éventuelles sont adaptées à la situation observée ou prévue localement.
 
+### Sources officielles
+
+- Santé.fr — Recommandations en cas d'épisode de pollution
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -9454,6 +9530,10 @@ Quelle différence entre un accident industriel et un accident de transport de m
 
 Un accident industriel survient généralement dans une installation fixe, tandis qu'un accident de transport concerne l'acheminement de marchandises. Les conséquences peuvent être comparables, notamment en cas d'incendie, d'explosion ou de dégagement toxique. Les consignes dépendent du danger effectivement identifié.
 
+### Sources officielles
+
+- Sécurité civile (ministère de l’Intérieur) — Accident transport de matières dangereuses
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -9993,6 +10073,10 @@ Adaptez la fréquence à l'importance des fichiers et à leur évolution. Sauveg
 Un gestionnaire de mots de passe est-il suffisamment sûr ?
 
 Un gestionnaire fiable facilite l'utilisation de mots de passe uniques et robustes. Protégez son accès par une phrase secrète, activez les protections supplémentaires disponibles et maintenez-le à jour. Aucun outil ne garantit toutefois une sécurité absolue.
+
+### Sources officielles
+
+- Cybermalveillance.gouv.fr — Les 10 mesures essentielles pour votre cybersécurité
 
 Préparer mon kit dans l'appli gratuite
 
@@ -11546,6 +11630,10 @@ L'eau est trouble quand elle revient : peut-on la boire ?
 
 Laissez couler l'eau froide quelques minutes. Si elle reste trouble, colorée ou a un goût inhabituel, ne la buvez pas et appelez le service des eaux. Respectez tout avis de restriction jusqu'à sa levée.
 
+### Sources officielles
+
+- Gouvernement — Se préparer aux situations d'urgence : guide et conseils pratiques
+
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
 
@@ -11767,6 +11855,10 @@ Un black-out correspond à une interruption électrique de grande ampleur. Le d�
 Comment appeler les secours pendant un black-out si le réseau mobile ne fonctionne plus ?
 
 Composez le 112 : ce numéro d'urgence peut passer par le réseau d'un autre opérateur encore disponible. Si toutes les antennes à portée sont hors service, l'appel peut toutefois échouer. Gardez donc votre téléphone chargé et limitez les appels non indispensables.
+
+### Sources officielles
+
+- Enedis — Comment savoir s'il y a une coupure de courant générale ?
 
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
@@ -14421,6 +14513,10 @@ Quel numéro appeler pour une odeur de gaz ?
 
 Le 0 800 47 33 33, Urgence sécurité gaz de GRDF, gratuit et joignable 24 h/24, ou le 18. Appelez toujours depuis l'extérieur du logement.
 
+### Sources officielles
+
+- Gouvernement — Se préparer aux situations d’urgence : guide et conseils pratiques
+
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
 
@@ -14888,6 +14984,10 @@ Une inscription au dispositif destiné aux patients à haut risque vital permet 
 Une alerte EcoWatt rouge signifie-t-elle une coupure certaine ?
 
 Non. Elle indique une situation particulièrement tendue sur le réseau électrique. Une réduction suffisante de la consommation peut contribuer à éviter les coupures. Consultez les informations officielles pour connaître les mesures effectivement décidées.
+
+### Sources officielles
+
+- Gouvernement — Coupures d'électricité organisées
 
 Préparer mon kit dans l'appli gratuite
 
@@ -18118,6 +18218,10 @@ Combien de compressions faut-il faire chez un bébé ?
 
 Le référentiel PSC français de juillet 2026 prévoit des cycles de 15 compressions suivies de 2 insufflations chez le nourrisson. La cadence est de 100 à 120 compressions par minute. Les gestes doivent être adaptés à la taille du thorax.
 
+### Sources officielles
+
+- Sapeurs-pompiers de France — Arrêt cardiaque
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -18262,6 +18366,10 @@ Faut-il déplacer une personne blessée après un accident ?
 Une formation aux premiers secours est-elle indispensable ?
 
 Une formation pratique est fortement recommandée pour apprendre les techniques correctes et savoir les adapter. En l'absence de formation, ne renoncez pas à appeler les secours ou à porter assistance. Le service d'urgence peut vous guider dans les gestes nécessaires.
+
+### Sources officielles
+
+- Croix-Rouge française — Les étapes pour porter secours : protéger, alerter, secourir
 
 Préparer mon kit dans l'appli gratuite
 
@@ -18411,6 +18519,10 @@ Tournez-la sur le côté afin de faciliter l'évacuation des vomissements. Si un
 Peut-on donner du sucre à une personne inconsciente ?
 
 Non. Même lorsqu'une hypoglycémie est suspectée, il ne faut rien introduire dans la bouche d'une personne inconsciente. Elle pourrait inhaler le produit et s'étouffer. Appelez immédiatement les secours, vérifiez sa respiration et appliquez la conduite appropriée.
+
+### Sources officielles
+
+- Assurance Maladie — Perte de connaissance
 
 Préparer mon kit dans l'appli gratuite
 
@@ -18571,6 +18683,10 @@ Faut-il consulter après avoir expulsé l'aliment coincé ?
 
 Oui. Même lorsque la respiration redevient normale, un avis médical est nécessaire. Des fragments peuvent avoir pénétré dans les voies respiratoires et les manœuvres de désobstruction peuvent provoquer des lésions internes. Signalez toute douleur ou difficulté respiratoire persistante.
 
+### Sources officielles
+
+- Sapeurs-pompiers de France — Étouffement / suffocation
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -18699,6 +18815,10 @@ Appuyez fortement et directement sur la plaie avec une compresse ou un tissu pro
 La couverture de survie est-elle obligatoire dans la trousse ?
 
 Elle n’est pas obligatoire au sens légal, mais elle est fortement recommandée pour prévenir l’hypothermie et protéger une victime.
+
+### Sources officielles
+
+- Sécurité civile (ministère de l’Intérieur) — Kit d'urgence
 
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
@@ -18870,6 +18990,10 @@ Faut-il aller à l'hôpital après une injection d'adrénaline ?
 
 Oui. Une évaluation et une surveillance médicales sont nécessaires après une réaction anaphylactique, même lorsque l'adrénaline a rapidement amélioré les symptômes. Une nouvelle réaction reste possible. Ne renoncez pas à la prise en charge et respectez les instructions du SAMU.
 
+### Sources officielles
+
+- Haute Autorité de santé — Conduite à tenir après le traitement d'urgence d'une suspicion d'anaphylaxie
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -19023,6 +19147,10 @@ Comment reconnaître une hémorragie interne ?
 
 Une hémorragie interne peut provoquer une pâleur, des sueurs, une faiblesse importante, une douleur ou une perte de connaissance, notamment après un traumatisme. Elle peut exister sans saignement visible. Appelez immédiatement le 15 et maintenez la victime au repos.
 
+### Sources officielles
+
+- Sapeurs-pompiers de France — Hémorragie
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -19153,6 +19281,10 @@ Le drapeau rouge signale une baignade interdite en raison de conditions dangereu
 Une personne sortie de l'eau consciente doit-elle voir un médecin ?
 
 Oui. Même si elle est consciente et respire, elle doit être examinée. Installez-la dans la position où elle respire le mieux, protégez-la du froid, appelez les secours et suivez leurs instructions en la surveillant jusqu'à leur arrivée.
+
+### Sources officielles
+
+- Croix-Rouge française — Que faire en cas de noyade ?
 
 Préparer mon kit dans l'appli gratuite
 
@@ -19450,6 +19582,10 @@ Non. Un coup de chaleur peut provoquer des complications internes même lorsque 
 Quel numéro appeler pour une urgence vétérinaire la nuit ?
 
 Contactez votre vétérinaire habituel, dont le répondeur peut indiquer les modalités de garde, ou un service d'urgence vétérinaire accessible dans votre secteur. Les numéros d'urgence destinés aux personnes ne remplacent pas une permanence vétérinaire pour un animal malade ou blessé.
+
+### Sources officielles
+
+- ANSES — Prudence avant de donner à un animal un médicament pour humains
 
 Préparer mon kit dans l'appli gratuite
 
@@ -20063,6 +20199,10 @@ Une formation sur Internet suffit-elle pour apprendre les premiers secours ?
 
 Les ressources numériques permettent de découvrir ou de réviser les gestes de secours. Elles ne remplacent pas les exercices pratiques encadrés. Certaines formations reconnues associent des modules à distance et des séances obligatoires en présentiel.
 
+### Sources officielles
+
+- Croix-Rouge française — PSC - Formation premiers secours citoyen (ancien PSC1)
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -20168,6 +20308,10 @@ Un malaise vagal peut-il révéler un problème cardiaque ?
 
 Certains malaises d’origine cardiaque ressemblent initialement à un malaise vagal. Seule une évaluation médicale permet d’en déterminer la cause. Une douleur thoracique, des palpitations ou un malaise pendant un effort doivent particulièrement alerter.
 
+### Sources officielles
+
+- Croix-Rouge française — Comment reconnaître un malaise vagal et y réagir ?
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -20246,6 +20390,10 @@ L’appareil analyse le rythme cardiaque et ne recommande ou ne délivre un choc
 Tous les défibrillateurs recensés sont-ils accessibles en permanence ?
 
 Non. Certains appareils se trouvent dans des bâtiments fermés en dehors des horaires d’ouverture. Vérifiez les conditions d’accès indiquées et repérez plusieurs emplacements. En urgence, ne retardez jamais les compressions pour rechercher un appareil.
+
+### Sources officielles
+
+- Ministère de la Santé — Les défibrillateurs automatisés externes (DAE)
 
 Préparer mon kit dans l'appli gratuite
 
@@ -20348,6 +20496,10 @@ Faut-il payer pour appeler le 196 ?
 
 Non. Le numéro 196 est gratuit et accessible en permanence. Les opérations de sauvetage des personnes doivent être distinguées des prestations d’assistance ou de remorquage des biens, qui peuvent relever de modalités différentes.
 
+### Sources officielles
+
+- Ministère de la Mer — Comment alerter les secours en mer ?
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -20436,6 +20588,10 @@ La réserve communale repose sur le bénévolat et ne constitue pas un emploi sa
 Quelle différence existe-t-il entre un réserviste communal et un pompier volontaire ?
 
 Le réserviste communal apporte principalement un soutien à la population et à l’organisation locale des crises. Le sapeur-pompier volontaire exerce des missions opérationnelles de secours selon un statut, des conditions de recrutement et une formation spécifiques.
+
+### Sources officielles
+
+- Sécurité civile (ministère de l’Intérieur) — Les réserves communales de sécurité civile
 
 Préparer mon kit dans l'appli gratuite
 
@@ -21504,6 +21660,10 @@ Que faire lorsqu'un vêtement reste collé à la brûlure ?
 
 Ne tentez pas de décoller le tissu, car cela pourrait arracher des parties de peau et aggraver la blessure. Refroidissez la zone, retirez uniquement les vêtements non adhérents et les bijoux accessibles, puis appliquez les instructions des secours.
 
+### Sources officielles
+
+- Sapeurs-pompiers de France — Brûlure
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -21850,6 +22010,10 @@ Pourquoi est-ce que je saigne régulièrement du nez en hiver ?
 
 L'air sec des logements chauffés peut fragiliser la muqueuse nasale et favoriser les saignements. D'autres causes restent possibles, notamment certains traitements ou des anomalies locales. Consultez votre médecin lorsque les épisodes deviennent fréquents, abondants ou difficiles à arrêter.
 
+### Sources officielles
+
+- Assurance Maladie — Saignement de nez ou épistaxis
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -21998,6 +22162,10 @@ Consultez si une plaque rouge s’étend autour de la morsure ou si une fièvre,
 Quelle différence existe-t-il entre un centre antipoison et le SAMU ?
 
 Les centres antipoison apportent une expertise médicale sur les risques toxiques et les envenimations. Le SAMU organise la réponse aux urgences médicales. En présence de signes graves ou d’une menace vitale, appelez prioritairement le 15 ou le 112, sans retarder la prise en charge.
+
+### Sources officielles
+
+- Assurance Maladie — Morsures de serpents
 
 Préparer mon kit dans l'appli gratuite
 
@@ -22189,6 +22357,10 @@ Ne forcez pas la marche immédiatement après le traumatisme, particulièrement 
 Des doigts froids après une blessure du poignet sont-ils préoccupants ?
 
 Oui. Une extrémité devenue froide, pâle, bleutée ou insensible peut signaler une atteinte circulatoire ou nerveuse. Une intervention médicale urgente est nécessaire. Ne tentez pas de réaligner le membre et signalez immédiatement ces manifestations aux services de secours.
+
+### Sources officielles
+
+- Santé.fr — Entorse
 
 Préparer mon kit dans l'appli gratuite
 
@@ -22552,6 +22724,10 @@ Une petite plaie peut-elle transmettre le tétanos ?
 
 Oui. Une blessure de petite taille peut permettre une contamination, notamment lorsqu'elle est souillée ou pénétrante. La vaccination constitue la protection essentielle contre le tétanos. Faites vérifier votre statut vaccinal par un professionnel après une blessure présentant un risque.
 
+### Sources officielles
+
+- Assurance Maladie — Comment bien soigner une plaie ?
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -22731,6 +22907,10 @@ Une dent qui noircit après un choc doit-elle être examinée ?
 
 Oui. Une modification de la couleur peut révéler une atteinte des tissus internes de la dent. Consultez un chirurgien-dentiste, même si aucune douleur n'est présente. Des examens et une surveillance prolongée peuvent être nécessaires après un traumatisme.
 
+### Sources officielles
+
+- Assurance Maladie — Traumatisme dentaire : dent contuse, fêlée, cassée ou luxée
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -22906,6 +23086,10 @@ Une fracture fermée peut-elle provoquer une hémorragie interne ?
 
 Oui. Certaines fractures, notamment celles du fémur ou du bassin, peuvent entraîner une perte sanguine importante sans plaie extérieure. Une pâleur, des sueurs, une faiblesse extrême ou des troubles de la conscience imposent une intervention médicale urgente.
 
+### Sources officielles
+
+- Assurance Maladie — Symptômes, diagnostic et évolution d'une fracture de la jambe
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -23056,6 +23240,10 @@ Oui. Le passage du courant électrique peut perturber le fonctionnement du cœur
 Que faire si une ligne électrique tombe pendant une tempête ?
 
 Restez éloigné des câbles et des objets susceptibles d’être en contact avec eux. Ne tentez pas de déplacer les conducteurs, même s’ils semblent hors service. Signalez le danger aux services compétents et appelez le 112 si une personne est menacée ou blessée.
+
+### Sources officielles
+
+- Assurance Maladie — Électrisation et électrocution
 
 Préparer mon kit dans l'appli gratuite
 
@@ -23244,6 +23432,10 @@ Quand faut-il consulter après un coup reçu dans l'œil ?
 
 Une baisse de la vision, une douleur importante, une vision double, des éclairs lumineux ou l'apparition d'un voile sombre nécessite une évaluation urgente. Un traumatisme violent peut provoquer des lésions internes même lorsque l'œil paraît extérieurement intact.
 
+### Sources officielles
+
+- Assurance Maladie — Corps étranger dans l'œil
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -23429,6 +23621,10 @@ Le tétanos est-il contagieux entre les personnes ?
 
 Non. Le tétanos ne se transmet pas directement d'une personne à une autre. La contamination survient principalement lorsque des spores présentes dans l'environnement pénètrent dans l'organisme à travers une blessure. La vaccination individuelle demeure indispensable pour assurer une protection durable.
 
+### Sources officielles
+
+- Assurance Maladie — Les vaccins obligatoires chez le nourrisson, puis recommandés
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -23601,6 +23797,10 @@ Oui. Le référentiel PSC recommande de faire retirer les lentilles de contact p
 Une brûlure chimique peut-elle être grave sans douleur immédiate ?
 
 Oui. Certaines substances provoquent des lésions profondes ou retardées malgré une douleur initialement limitée. Ne vous fiez pas uniquement aux sensations ressenties. Commencez rapidement la décontamination adaptée, identifiez le produit et demandez une évaluation médicale.
+
+### Sources officielles
+
+- Croix-Rouge française — Que faire en cas de brûlure ?
 
 Préparer mon kit dans l'appli gratuite
 
@@ -23782,6 +23982,10 @@ Non. Les cloques peuvent témoigner d'une atteinte tissulaire importante. Les pe
 Une gelure peut-elle apparaître sans température extérieure extrêmement basse ?
 
 Oui. Les conditions locales d'exposition, notamment le vent, l'humidité et le contact avec des objets très froids, influencent le risque. Une exposition prolongée et des vêtements inadaptés peuvent favoriser des lésions, particulièrement au niveau des extrémités.
+
+### Sources officielles
+
+- Assurance Maladie — Les gelures, des lésions à traiter rapidement
 
 Préparer mon kit dans l'appli gratuite
 
@@ -24136,6 +24340,10 @@ Non. Le référentiel PSC de juillet 2026 recommande de maintenir initialement s
 Une suspicion de fracture cervicale interdit-elle le massage cardiaque ?
 
 Non. Si la victime est inconsciente et ne respire pas normalement, la réanimation cardio-pulmonaire est indispensable. Faites alerter les secours et apporter un défibrillateur. La préservation des fonctions vitales est prioritaire sur le risque de mobilisation vertébrale.
+
+### Sources officielles
+
+- Croix-Rouge française — Les tutos Croix-Rouge française : traumatisme
 
 Préparer mon kit dans l'appli gratuite
 
@@ -24751,6 +24959,10 @@ Un ongle arraché peut-il repousser ?
 
 Un ongle peut repousser lorsque sa matrice n’a pas été gravement endommagée. La repousse complète nécessite plusieurs mois. Une blessure de la racine de l’ongle peut toutefois provoquer une déformation durable.
 
+### Sources officielles
+
+- Assurance Maladie — Traumatisme de l'ongle et de l'extrémité des doigts
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -25325,6 +25537,10 @@ Que faire si je ressens les symptômes alors que je suis seul ?
 
 Appelez immédiatement le 15 ou le 112, indiquez votre adresse et installez-vous au repos. Si votre état le permet sans effort important, facilitez l’accès aux secours et prévenez une personne proche. Ne conduisez pas et n’attendez pas une amélioration spontanée.
 
+### Sources officielles
+
+- Assurance Maladie — Reconnaître un infarctus (ou crise cardiaque) et agir au plus vite
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -25501,6 +25717,10 @@ Oui. Les vaccins protègent contre certains agents responsables de méningites, 
 Faut-il prendre des antibiotiques après un contact avec une personne malade ?
 
 Cela dépend de l'agent infectieux et de la nature du contact. Pour certaines infections à méningocoque, les professionnels identifient les personnes nécessitant un traitement préventif. Respectez leurs recommandations et n'utilisez pas d'antibiotiques provenant d'une ancienne prescription.
+
+### Sources officielles
+
+- Assurance Maladie — Méningite : symptômes, diagnostic et évolution
 
 Préparer mon kit dans l'appli gratuite
 
@@ -25687,6 +25907,10 @@ Quand une infection urinaire nécessite-t-elle d'appeler le 15 ?
 
 Appelez immédiatement le 15 si une infection urinaire suspectée s'accompagne d'une confusion, d'une difficulté respiratoire, de marbrures, d'un malaise grave ou d'une dégradation rapide de l'état général. Ces manifestations peuvent révéler une complication infectieuse menaçant les fonctions vitales.
 
+### Sources officielles
+
+- Assurance Maladie — Infection au niveau d'un rein (pyélonéphrite aiguë) : symptômes et diagnostic
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -25870,6 +26094,10 @@ Peut-on associer plusieurs médicaments contenant du paracétamol ?
 
 Cette association expose à un risque de dépassement involontaire des doses autorisées. Vérifiez la composition de tous les médicaments utilisés, notamment ceux destinés au rhume ou aux douleurs. Demandez conseil au pharmacien et contactez un centre antipoison en cas de surdosage suspecté.
 
+### Sources officielles
+
+- Assurance Maladie — Votre enfant a de la fièvre : que faire et quand consulter ?
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -26041,6 +26269,10 @@ Faut-il continuer son traitement de fond pendant une crise majeure ?
 
 Oui, sauf instruction médicale contraire. Le traitement de fond contribue au contrôle de l'inflammation des bronches. Son interruption peut favoriser une aggravation de l'asthme. Conservez vos médicaments et votre ordonnance dans un emplacement accessible et anticipez leur renouvellement.
 
+### Sources officielles
+
+- Assurance Maladie — Je suis brutalement essoufflé et j'ai du mal à respirer : que faire ?
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -26209,6 +26441,10 @@ Une fatigue importante et une confusion temporaire peuvent suivre une crise. Tou
 Peut-on interrompre son traitement antiépileptique pendant une crise majeure ?
 
 Non. Une interruption brutale peut favoriser la réapparition ou l'aggravation des crises. Si vos médicaments deviennent indisponibles, contactez rapidement un pharmacien ou un médecin. Ne modifiez pas les doses et ne remplacez pas vous-même le traitement prescrit.
+
+### Sources officielles
+
+- Assurance Maladie — Symptômes et diagnostic de l'épilepsie de l'enfant et de l'adulte
 
 Préparer mon kit dans l'appli gratuite
 
@@ -26388,6 +26624,10 @@ Le chocolat n'est pas recommandé pour un resucrage rapide, notamment parce que 
 Que faire si l'hypoglycémie revient après le resucrage ?
 
 Contrôlez de nouveau la glycémie et appliquez le protocole médical. Certaines hypoglycémies peuvent récidiver malgré une amélioration initiale. En cas d'épisodes persistants, de confusion ou d'aggravation, contactez immédiatement les secours. Un traitement médical et une surveillance prolongée peuvent être nécessaires.
+
+### Sources officielles
+
+- Assurance Maladie — Diabète : hypoglycémie, hyperglycémie et acidocétose
 
 Préparer mon kit dans l'appli gratuite
 
@@ -26574,6 +26814,10 @@ Une douleur au ventre peut-elle être liée à un infarctus ?
 
 Oui. Certaines atteintes cardiaques peuvent provoquer une douleur dans la partie supérieure de l'abdomen, parfois accompagnée de nausées, de sueurs ou d'un essoufflement. En présence de manifestations évocatrices d'une urgence cardiaque, appelez immédiatement le 15 ou le 112.
 
+### Sources officielles
+
+- Assurance Maladie — Mal de ventre : que faire et quand consulter ?
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -26744,6 +26988,10 @@ Uniquement si elle est pleinement consciente, capable d'avaler normalement et ne
 Comment refroidir une victime si l'électricité est coupée ?
 
 Installez-la dans un endroit ombragé et naturellement ventilé. Retirez les vêtements superflus, humidifiez sa peau avec de l'eau fraîche et renouvelez les linges humides. Alertez immédiatement les secours en cas de suspicion de coup de chaleur, sans attendre le retour de l'électricité.
+
+### Sources officielles
+
+- Assurance Maladie — Chaleur mal supportée : éruption cutanée, jambes enflées, crampes, malaise, insolation
 
 Préparer mon kit dans l'appli gratuite
 
@@ -26930,6 +27178,10 @@ Pourquoi une infection grave provoque-t-elle parfois une confusion ?
 
 Une infection grave peut perturber le fonctionnement du cerveau et d'autres organes. Une confusion soudaine, notamment chez une personne âgée, peut donc constituer un signe d'alerte important. Lorsqu'elle accompagne une infection suspectée, contactez immédiatement le SAMU pour obtenir une évaluation.
 
+### Sources officielles
+
+- Ministère de la Santé — Prévention et prise en charge du sepsis
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -27109,6 +27361,10 @@ Une personne âgée peut-elle être déshydratée sans avoir soif ?
 
 Oui. La perception de la soif peut diminuer avec l'âge. Proposez régulièrement des boissons en respectant les prescriptions médicales éventuelles. Une confusion nouvelle, une fatigue inhabituelle ou une diminution des urines doit faire rechercher rapidement une déshydratation.
 
+### Sources officielles
+
+- Assurance Maladie — Déshydratation
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -27272,6 +27528,10 @@ Une hypothermie peut-elle survenir à l'intérieur d'un logement ?
 
 Oui. Une panne prolongée de chauffage peut entraîner un refroidissement dangereux, particulièrement chez les personnes âgées, les nourrissons et les personnes immobiles. Organisez une solution de mise à l'abri avant l'apparition de symptômes et surveillez régulièrement les occupants vulnérables.
 
+### Sources officielles
+
+- Assurance Maladie — L’hypothermie, un refroidissement parfois dangereux
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -27416,6 +27676,10 @@ Contactez immédiatement un centre antipoison. L'absence de symptômes ne permet
 Pourquoi conserver l'emballage d'un produit après une intoxication ?
 
 L'étiquette fournit des renseignements utiles sur la nature du produit, ses dangers et parfois sa composition. Ces informations permettent au centre antipoison d'évaluer plus précisément le risque. Conservez l'emballage ou photographiez-le si vous pouvez le faire sans danger.
+
+### Sources officielles
+
+- Assurance Maladie — Intoxication par voie orale (par ingestion)
 
 Préparer mon kit dans l'appli gratuite
 
@@ -28075,6 +28339,10 @@ Peut-on faire vomir une personne ayant pris trop de médicaments ?
 
 Non. Provoquer des vomissements peut entraîner des complications, notamment une inhalation du contenu de l'estomac. Ne donnez aucun remède improvisé. Conservez les informations concernant les produits concernés et suivez immédiatement les instructions du centre antipoison ou des secours.
 
+### Sources officielles
+
+- ANSM — Méthadone : l'ANSM rappelle le bon usage de ces médicaments
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -28263,6 +28531,10 @@ Oui. Une hémorragie secondaire peut apparaître après le retour à domicile. U
 Peut-on utiliser un tampon pour arrêter une hémorragie après l'accouchement ?
 
 Non. L'introduction d'un tampon ou d'un tissu dans le vagin ne permet pas de traiter la cause de l'hémorragie et peut entraîner des complications. Utilisez uniquement des protections externes propres, maintenez la femme au repos et contactez immédiatement les secours.
+
+### Sources officielles
+
+- Assurance Maladie — Saignements gynécologiques lors du 2e et du 3e trimestre de la grossesse
 
 Préparer mon kit dans l'appli gratuite
 
@@ -28538,6 +28810,10 @@ Une embolie pulmonaire peut-elle survenir sans phlébite visible ?
 
 Oui. La thrombose à l’origine d’une embolie pulmonaire peut ne provoquer aucun symptôme perceptible dans la jambe. Un essoufflement inexpliqué ou une douleur thoracique évocatrice nécessite donc une évaluation urgente, indépendamment de l’état des jambes.
 
+### Sources officielles
+
+- Assurance Maladie — Embolie pulmonaire
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -28639,6 +28915,10 @@ Faut-il consulter lorsque la douleur a complètement disparu ?
 
 Oui. La disparition de la douleur ne confirme pas toujours l’expulsion du calcul ni la disparition de l’obstruction. Un professionnel de santé peut recommander des examens et un suivi adaptés pour vérifier le fonctionnement urinaire.
 
+### Sources officielles
+
+- Assurance Maladie — Colique néphrétique (calcul rénal ou urinaire)
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -28733,6 +29013,10 @@ Certaines migraines avec aura provoquent des manifestations visuelles temporaire
 Pourquoi plusieurs personnes ont-elles mal à la tête dans la même maison ?
 
 Cette situation peut évoquer une intoxication au monoxyde de carbone, notamment en présence d’un appareil à combustion. Aérez si cela est possible sans danger, évacuez immédiatement le logement et appelez les secours depuis l’extérieur.
+
+### Sources officielles
+
+- Assurance Maladie — Mal de tête : comment être soulagé(e) et quand consulter ?
 
 Préparer mon kit dans l'appli gratuite
 
@@ -28837,6 +29121,10 @@ Une montre connectée peut-elle détecter un trouble du rythme cardiaque ?
 
 Certaines montres peuvent signaler une irrégularité du rythme ou enregistrer un électrocardiogramme simplifié. Elles ne détectent pas toutes les anomalies et ne remplacent ni un examen médical ni une évaluation urgente lorsque des symptômes inquiétants apparaissent.
 
+### Sources officielles
+
+- Santé.fr — Palpitations
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -28935,6 +29223,10 @@ Un saignement limité peut provenir d’une fissure anale ou d’hémorroïdes, 
 Que faire si une personne vomit du sang sous anticoagulants ?
 
 Appelez immédiatement le 15 ou le 112. Indiquez le nom de l’anticoagulant, sa posologie et l’heure de la dernière prise. Ne donnez aucun médicament supplémentaire et suivez les instructions du médecin concernant le traitement habituel.
+
+### Sources officielles
+
+- Assurance Maladie — Sang dans les selles : que faire ?
 
 Préparer mon kit dans l'appli gratuite
 
@@ -31769,6 +32061,10 @@ Une fièvre après une vaccination nécessite-t-elle aussi un avis médical ?
 
 Oui. Chez un nourrisson de moins de trois mois, demandez rapidement un avis médical même si la fièvre apparaît après une vaccination. Une réaction vaccinale est possible, mais elle ne permet pas d'écarter une autre cause. Respectez les instructions du professionnel.
 
+### Sources officielles
+
+- Assurance Maladie — Votre enfant a de la fièvre : que faire et quand consulter ?
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -31954,6 +32250,10 @@ Que faire si un bébé atteint de bronchiolite ne veut plus boire ?
 
 Proposez des repas plus petits et plus fréquents tant qu'il peut boire sans difficulté importante. S'il ne parvient plus à téter, vomit systématiquement ou consomme moins de la moitié de ses biberons pendant trois repas consécutifs, contactez le SAMU.
 
+### Sources officielles
+
+- Assurance Maladie — Bronchiolite : que faire ?
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -32137,6 +32437,10 @@ Quand une gastro-entérite nécessite-t-elle d'appeler le 15 ?
 
 Appelez le 15 en présence de signes préoccupants de déshydratation, de confusion, de somnolence inhabituelle ou de malaise grave. Les nourrissons et les personnes fragiles nécessitent une vigilance renforcée. Ne retardez pas l'alerte pour essayer un nouveau traitement domestique.
 
+### Sources officielles
+
+- Croix-Rouge française — Déshydratation : symptômes et bons réflexes
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -32297,6 +32601,10 @@ Oui. Un avis médical reste nécessaire après un véritable étouffement, même
 Peut-on utiliser un appareil d'aspiration anti-étouffement ?
 
 Ces dispositifs ne font pas partie de la conduite à tenir de référence enseignée dans le PSC français de juillet 2026. Ne retardez jamais les claques dorsales, les compressions thoraciques adaptées ou l'alerte pour rechercher ou utiliser un appareil.
+
+### Sources officielles
+
+- Croix-Rouge française — Que faire si mon bébé s’étouffe ?
 
 Préparer mon kit dans l'appli gratuite
 
@@ -32470,6 +32778,10 @@ Toute ingestion suspectée d'un aimant doit faire l'objet d'un avis toxicologiqu
 Faut-il attendre de retrouver la pile ou l'aimant dans les selles ?
 
 Non, pas avant une évaluation médicale. Une pile ou un aimant peut rester bloqué ou provoquer des lésions internes. Contactez immédiatement les professionnels. Une surveillance des selles ne peut être entreprise que dans le cadre des consignes médicales reçues.
+
+### Sources officielles
+
+- Assurance Maladie — Mon enfant a avalé une pile bouton : agir vite
 
 Préparer mon kit dans l'appli gratuite
 
@@ -32751,6 +33063,10 @@ Tous les combien vérifier le kit bébé ?
 
 Chaque mois, car les besoins d'un bébé changent vite.
 
+### Sources officielles
+
+- Sécurité civile (ministère de l’Intérieur) — Kit d'urgence
+
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
 
@@ -32924,6 +33240,10 @@ Non. Le paracétamol n'est pas un traitement du coup de chaleur. Le refroidissem
 Faut-il consulter si l'enfant semble aller mieux après son refroidissement ?
 
 Oui. Une exposition thermique importante peut provoquer des complications même après une amélioration apparente. Une évaluation médicale permet de déterminer les soins et la surveillance nécessaires. Ne considérez pas le retour à un comportement habituel comme une garantie suffisante.
+
+### Sources officielles
+
+- Sécurité civile (ministère de l’Intérieur) — Fortes chaleurs - canicule : quels sont les bons réflexes à adopter pour préserver sa santé ?
 
 Préparer mon kit dans l'appli gratuite
 
@@ -33299,6 +33619,10 @@ Le paracétamol peut-il empêcher une convulsion fébrile ?
 
 Les médicaments antipyrétiques améliorent le confort de l’enfant mais ne préviennent pas les récidives de convulsions fébriles. Leur utilisation doit respecter le poids de l’enfant, les contre-indications et les recommandations du professionnel de santé.
 
+### Sources officielles
+
+- Assurance Maladie — Convulsions fébriles de l'enfant
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -33379,6 +33703,10 @@ Oui. Une pile bouton peut rapidement provoquer des brûlures chimiques profondes
 Pourquoi une seule narine coule-t-elle avec une mauvaise odeur ?
 
 Un écoulement persistant et malodorant provenant d’une seule narine peut révéler un corps étranger oublié. Une consultation médicale permet de vérifier cette hypothèse et de rechercher une éventuelle infection nécessitant un traitement.
+
+### Sources officielles
+
+- Assurance Maladie — Corps étrangers dans le nez
 
 Préparer mon kit dans l'appli gratuite
 
@@ -33471,6 +33799,10 @@ Faut-il attendre de retrouver l’objet dans les selles ?
 
 Uniquement si un professionnel de santé a confirmé qu’une surveillance à domicile est adaptée. Une pile, un aimant ou un objet dangereux nécessite une évaluation immédiate. N’attendez jamais son élimination spontanée sans avis médical.
 
+### Sources officielles
+
+- Assurance Maladie — Mon enfant a avalé une pile bouton : agir vite
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -33555,6 +33887,10 @@ Non. Une inquiétude sérieuse ou des faits laissant craindre un danger peuvent 
 Un enfant peut-il appeler lui-même le 119 ?
 
 Oui. Le 119 est accessible aux enfants et aux adolescents victimes ou préoccupés par la situation d’un autre mineur. Ils peuvent également utiliser le service de tchat proposé sur le site officiel selon ses horaires.
+
+### Sources officielles
+
+- Gouvernement — Enfance en danger : en cas de doute, contactez le 119
 
 Préparer mon kit dans l'appli gratuite
 
@@ -34870,6 +35206,10 @@ Que faire si aucune pharmacie ne peut délivrer mon traitement indispensable ?
 
 Contactez immédiatement votre prescripteur ou un service de permanence des soins. Si l'interruption risque de compromettre rapidement votre santé et qu'aucune solution n'est accessible, appelez le 15 pour obtenir une orientation médicale. Ne remplacez pas vous-même le médicament.
 
+### Sources officielles
+
+- Assurance Maladie — Délivrance exceptionnelle sur la base d'une ordonnance expirée
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -35232,6 +35572,10 @@ Quand une escarre devient-elle une urgence médicale ?
 
 Une escarre qui s'étend, devient douloureuse, produit un écoulement purulent ou s'accompagne de fièvre nécessite rapidement une consultation. En présence d'une confusion, d'une difficulté respiratoire, de marbrures ou d'un malaise grave, appelez immédiatement les services de secours.
 
+### Sources officielles
+
+- Santé.fr — Escarres et ulcères chroniques de la peau
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -35427,6 +35771,10 @@ Une confusion soudaine peut-elle être un signe d'AVC ?
 
 Oui. Une confusion soudaine peut accompagner un accident vasculaire cérébral, notamment lorsqu'elle est associée à des troubles de la parole, une faiblesse d'un membre ou une déformation du visage. Appelez immédiatement le 15 ou le 112 en présence de tels symptômes.
 
+### Sources officielles
+
+- Haute Autorité de santé — Confusion aiguë chez la personne âgée : prise en charge initiale de l'agitation
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -35614,6 +35962,10 @@ Où obtenir une aide pour préparer un sevrage ?
 
 Votre médecin traitant et les structures spécialisées en addictologie, notamment les CSAPA, peuvent vous accompagner. Alcool Info Service et Drogues Info Service proposent également une écoute et une orientation. En présence de complications graves, contactez immédiatement le SAMU.
 
+### Sources officielles
+
+- Santé.fr — Sevrage : ce qu'il faut savoir pour mieux vous préparer
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -35792,6 +36144,10 @@ L'association peut augmenter le risque hémorragique. Ne prenez pas d'ibuprofèn
 Des selles noires sous anticoagulants peuvent-elles signaler une hémorragie ?
 
 Oui. Des selles noires et goudronneuses peuvent correspondre à un saignement digestif. Une évaluation médicale urgente est nécessaire, particulièrement en présence de faiblesse, de vertiges ou d'un malaise. Indiquez aux secours le nom de votre anticoagulant et vos autres traitements.
+
+### Sources officielles
+
+- Croix-Rouge française — L'hémorragie
 
 Préparer mon kit dans l'appli gratuite
 
@@ -36189,6 +36545,10 @@ Contactez immédiatement un centre antipoison, même si aucun symptôme n'est pr
 Peut-on conserver des antibiotiques dans son kit d'urgence ?
 
 Conservez uniquement les antibiotiques nécessaires à un traitement prescrit en cours ou à un protocole médical anticipé spécifique. Ne constituez pas de réserve destinée à traiter vous-même des infections futures. Le choix d'un antibiotique nécessite une évaluation médicale adaptée.
+
+### Sources officielles
+
+- Assurance Maladie — Se soigner seul avec l'automédication
 
 Préparer mon kit dans l'appli gratuite
 
@@ -37382,6 +37742,10 @@ Enedis fournit-il gratuitement une batterie aux patients inscrits ?
 
 Le dispositif PHRV constitue principalement un service d’information. Il ne prévoit pas automatiquement la fourniture d’une batterie. Les solutions d’alimentation médicale de secours doivent être étudiées avec le prescripteur et le prestataire.
 
+### Sources officielles
+
+- Enedis — Vous êtes un Patient à haut risque vital (PHRV), comment vous enregistrer ?
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -37612,6 +37976,10 @@ Ne donnez pas de médicament sédatif supplémentaire sans avis médical. Recher
 Que faire si une personne atteinte d’Alzheimer refuse d’évacuer ?
 
 Utilisez des explications simples et rassurantes, si possible avec l’aide d’une personne familière. Évitez les contraintes physiques improvisées. Si le refus expose la personne à un danger immédiat, demandez l’assistance des services de secours.
+
+### Sources officielles
+
+- Santé.fr — Les symptômes de la maladie d'Alzheimer : comprendre les troubles pour faire face
 
 Préparer mon kit dans l'appli gratuite
 
@@ -38900,6 +39268,10 @@ Que faire si le détecteur sonne et qu’il y a le feu ?
 
 Évacuez immédiatement sans utiliser l’ascenseur, appelez le 18 ou le 112 depuis un lieu sûr et ne retournez pas dans le logement. Fermez les portes derrière vous si cela peut être fait sans danger.
 
+### Sources officielles
+
+- Service Public — Détecteur de fumée : sécurité incendie dans le logement
+
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
 
@@ -39246,6 +39618,10 @@ Quand peut-on rouvrir le gaz après une fuite ?
 
 Ne rétablissez pas vous-même l'alimentation après une fuite ayant nécessité une intervention de sécurité, sauf instruction explicite du professionnel compétent. L'installation peut nécessiter une réparation ou des vérifications préalables. Respectez les consignes données avant de réintégrer les lieux ou de remettre les appareils en service.
 
+### Sources officielles
+
+- Sapeurs-pompiers de France — Fuite de gaz
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -39389,6 +39765,10 @@ Le radon provoque-t-il des symptômes immédiatement perceptibles ?
 
 L’exposition résidentielle habituelle au radon ne provoque généralement pas de symptômes immédiats permettant de détecter sa présence. Son principal risque sanitaire concerne le développement d’un cancer pulmonaire après une exposition prolongée. Le dépistage repose donc sur une mesure environnementale spécifique.
 
+### Sources officielles
+
+- Géorisques — Radon
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -39531,6 +39911,10 @@ Appelez le 18 ou le 112 depuis un emplacement sûr. Indiquez l'adresse exacte, l
 Un détecteur de fumée est-il obligatoire dans un logement ?
 
 Oui. Chaque logement doit comporter au moins un détecteur avertisseur autonome de fumée. Cet équipement permet d'alerter les occupants, notamment pendant leur sommeil. Son fonctionnement doit être vérifié régulièrement conformément aux instructions du fabricant. Il ne remplace pas les mesures de prévention.
+
+### Sources officielles
+
+- Sécurité civile (ministère de l’Intérieur) — Incendie domestique
 
 Préparer mon kit dans l'appli gratuite
 
@@ -40601,6 +40985,10 @@ Une batterie peut-elle reprendre feu après l'extinction des flammes ?
 
 Oui. Des réactions internes peuvent se poursuivre après la disparition des flammes visibles et provoquer une reprise de l'incendie. Ne manipulez pas la batterie et ne réintégrez pas les lieux avant que les professionnels aient confirmé les conditions de sécurité.
 
+### Sources officielles
+
+- INRS — Batterie lithium-ion : comprendre les risques pour mieux les prévenir
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -41223,6 +41611,10 @@ Peut-on signaler un cambriolage découvert pendant ses vacances ?
 
 Oui. Contactez les forces de l’ordre et votre assureur dès que vous avez connaissance des faits. Demandez les instructions permettant de sécuriser le logement, de préserver les indices et d’organiser le dépôt de plainte.
 
+### Sources officielles
+
+- Ma Sécurité (ministère de l’Intérieur) — Cambriolage : comment réagir ?
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -41314,6 +41706,10 @@ Faut-il pomper immédiatement l’eau d’une cave inondée ?
 
 Non. Un pompage prématuré peut créer une différence de pression dangereuse lorsque le sol extérieur reste saturé. Attendez la baisse des eaux et demandez un avis professionnel avant toute intervention dans un sous-sol inondé.
 
+### Sources officielles
+
+- Géorisques — Réduire la vulnérabilité de ma maison aux inondations
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -41404,6 +41800,10 @@ Oui. Un appareil défectueux peut provoquer un court-circuit ou un défaut d’i
 Faut-il augmenter la puissance de son abonnement électrique ?
 
 Une augmentation peut être pertinente lorsque les coupures résultent uniquement de dépassements de puissance contractuelle. Elle ne résout pas un court-circuit, un défaut d’isolement ou une installation défectueuse. Demandez conseil avant toute modification.
+
+### Sources officielles
+
+- Enedis — Comment identifier une panne électrique ?
 
 Préparer mon kit dans l'appli gratuite
 
@@ -43436,6 +43836,10 @@ L'eau du robinet stockée en bouteille convient-elle ?
 
 Les bouteilles scellées du commerce sont recommandées : elles se conservent mieux et leur date limite est indiquée.
 
+### Sources officielles
+
+- Sécurité civile (ministère de l’Intérieur) — Kit d'urgence
+
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
 
@@ -43640,6 +44044,10 @@ Peut-on fabriquer une solution de réhydratation sans sachet de pharmacie ?
 
 En dépannage uniquement, l’OMS recommande de mélanger un litre d’eau potable, six cuillères à café rases de sucre et une demi-cuillère à café rase de sel. Une SRO pharmaceutique reste préférable. Une déshydratation sévère nécessite une prise en charge médicale urgente.
 
+### Sources officielles
+
+- Santé.fr — Choléra
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -43818,6 +44226,10 @@ Les couvertures en amiante ou en plomb sont exclues des surfaces de collecte pr�
 Une cuve d'eau de pluie peut-elle remplacer entièrement une réserve d'eau potable ?
 
 Non. Une cuve d'eau de pluie peut couvrir certains usages domestiques autorisés, mais elle ne remplace pas l'eau nécessaire à la boisson, à l'alimentation et à l'hygiène corporelle. Maintenez une réserve potable indépendante et adaptée aux besoins de votre foyer.
+
+### Sources officielles
+
+- Santé.fr — Comment utiliser l'eau de pluie ?
 
 Préparer mon kit dans l'appli gratuite
 
@@ -44117,6 +44529,10 @@ Une analyse antérieure ne permet pas de garantir la qualité de l'eau après un
 Peut-on préparer un biberon avec l'eau de son puits ?
 
 Utilisez uniquement une eau dont la qualité sanitaire et l'adaptation à l'alimentation des nourrissons sont établies. Une eau de puits peut contenir des nitrates ou d'autres contaminants dangereux pour les bébés. En cas de doute, privilégiez une eau conditionnée adaptée.
+
+### Sources officielles
+
+- ARS Bretagne — Les ressources en eau privées
 
 Préparer mon kit dans l'appli gratuite
 
@@ -44489,6 +44905,10 @@ Non. L'eau de Javel destinée aux usages ménagers peut irriter ou brûler la pe
 Comment économiser l'eau sans réduire l'efficacité du lavage ?
 
 Interrompez l'écoulement pendant le savonnage et utilisez un dispositif permettant de contrôler le débit. Réservez une quantité suffisante d'eau propre au rinçage. Ne réutilisez pas une bassine d'eau déjà souillée pour laver successivement les mains de plusieurs personnes.
+
+### Sources officielles
+
+- Santé.fr — Pourquoi, quand et comment bien se laver les mains ?
 
 Préparer mon kit dans l'appli gratuite
 
@@ -45417,6 +45837,10 @@ Peut-on utiliser du gel hydroalcoolique pour effectuer une toilette intime ?
 
 Non. Une solution hydroalcoolique destinée aux mains ne doit pas être appliquée sur les muqueuses génitales. Elle peut provoquer une irritation importante. Utilisez une eau de qualité sanitaire adaptée et privilégiez une toilette externe douce, sans produits agressifs.
 
+### Sources officielles
+
+- Assurance Maladie — Protections intimes périodiques : comment les utiliser en toute sécurité ?
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -45520,6 +45944,10 @@ Une sécheresse signifie-t-elle que l’eau du robinet est dangereuse ?
 
 Non. Une restriction quantitative ne signifie pas automatiquement que l’eau distribuée est impropre à la consommation. Respectez les éventuelles consignes sanitaires communiquées par l’agence régionale de santé, la mairie ou votre distributeur d’eau.
 
+### Sources officielles
+
+- Gouvernement — Sécheresse - Préservons notre ressource en eau
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -45527,7 +45955,7 @@ Préparer mon kit dans l'appli gratuite
 ## Comment se laver sans eau courante ?
 URL : https://tousprets.fr/hygiene-corporelle-sans-douche.html · Rubrique : Eau potable et hygiène · Mis à jour : 2026-12-08
 
-Pendant une coupure d’eau prolongée, une toilette au gant avec une bassine d’eau propre permet de maintenir une hygiène corporelle satisfaisante. Privilégiez le visage, les aisselles, les pieds et les parties intimes externes. Utilisez du savon doux et du linge propre, puis séchez soigneusement la peau. Préservez suffisamment d’eau potable pour boire, préparer les repas et assurer les soins indispensables.
+Pendant une coupure d’eau prolongée, une toilette au gant avec une bassine d’eau propre permet de maintenir une hygiène corporelle satisfaisante. Privilégiez le visage, les aisselles, les pieds et les parties intimes externes. Pour la toilette intime, servez-vous de votre main propre plutôt que du gant, qui garde les microbes. Utilisez du savon doux et du linge propre, puis séchez soigneusement la peau. Préservez suffisamment d’eau potable pour boire, préparer les repas et assurer les soins indispensables.
 
 Mis à jour le 8 décembre 2026Sources : OMS ; Assurance maladie ; ANSES ; Solidarités International
 
@@ -45606,6 +46034,10 @@ Non. Les solutions hydroalcooliques sont principalement destinées à l’hygiè
 Peut-on se laver avec de l’eau déclarée non potable ?
 
 Respectez strictement les restrictions sanitaires de l’ARS. Une eau du réseau temporairement déclarée non potable peut, selon la contamination, rester autorisée pour certains usages corporels. En revanche, l’utilisation domestique d’eau de pluie récupérée pour l’hygiène corporelle est interdite. Certaines eaux présentent également un danger par contact cutané. Respectez les consignes de l’ARS et utilisez une eau adaptée aux usages autorisés.
+
+### Sources officielles
+
+- Assurance Maladie — Quelques conseils pour réaliser sa toilette intime
 
 Préparer mon kit dans l'appli gratuite
 
@@ -47211,6 +47643,10 @@ Comment limiter les risques dans une réserve d'urgence ?
 
 Contrôlez régulièrement l'état des emballages, respectez les dates et pratiquez la rotation : consommez d'abord les produits les plus anciens. Maintenez le réfrigérateur à 4 °C maximum dans sa zone la plus froide et consultez RappelConso avant de renouveler votre stock.
 
+### Sources officielles
+
+- Gouvernement — Salmonelle, listeria, E.coli... S’informer sur les produits alimentaires à risque
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -47525,6 +47961,10 @@ Faut-il acheter des rations de survie ?
 
 Non, des aliments du supermarché suffisent. Choisissez ce que votre famille mange déjà.
 
+### Sources officielles
+
+- Sécurité civile (ministère de l’Intérieur) — Kit d'urgence
+
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
 
@@ -47708,6 +48148,10 @@ Des photographies peuvent faciliter l'identification des espèces par les profes
 Peut-on donner des champignons sauvages à de jeunes enfants ?
 
 L'Anses recommande de ne pas proposer de champignons issus de la cueillette aux jeunes enfants. Leur organisme peut être particulièrement vulnérable aux conséquences d'une intoxication, notamment à la déshydratation provoquée par des vomissements ou des diarrhées importantes.
+
+### Sources officielles
+
+- Santé.fr — Cueillette de champignons : comment prévenir les intoxications ?
 
 Préparer mon kit dans l'appli gratuite
 
@@ -48028,6 +48472,10 @@ Non. Ne tentez pas de récupérer un aliment suspect par un traitement domestiqu
 Pourquoi ne faut-il pas donner de miel à un bébé de moins d'un an ?
 
 Le miel peut contenir des spores bactériennes susceptibles de provoquer un botulisme infantile. Le système digestif du nourrisson présente une vulnérabilité particulière. Les recommandations françaises préconisent de ne donner aucun miel avant l'âge d'un an, quelle que soit son origine.
+
+### Sources officielles
+
+- Ministère de la Santé — Botulisme
 
 Préparer mon kit dans l'appli gratuite
 
@@ -49446,6 +49894,10 @@ Qui appeler en cas de suspicion d'intoxication au monoxyde de carbone ?
 
 Après avoir ouvert les fenêtres, coupé l'appareil si possible et évacué le logement, appelez immédiatement le 15, le 18 ou le 112 (ou le 114 par SMS/visio).
 
+### Sources officielles
+
+- Sécurité civile (ministère de l’Intérieur) — Intoxication au monoxyde de carbone
+
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
 
@@ -49851,6 +50303,10 @@ Les kits photovoltaïques raccordés au réseau par une prise cessent normalemen
 Peut-on produire suffisamment d’électricité solaire en hiver ?
 
 La production dépend de l’ensoleillement, de la puissance installée, de l’orientation et des conditions météorologiques. En hiver, elle peut être sensiblement réduite. Dimensionnez votre solution en tenant compte des périodes défavorables.
+
+### Sources officielles
+
+- Enedis — Quid des personnes qui ont installé des panneaux solaires chez elles ? Seront-elles coupées en cas de délestage ?
 
 Préparer mon kit dans l'appli gratuite
 
@@ -50535,6 +50991,10 @@ Un panneau solaire portable compatible la recharge le jour. Estimation : puissan
 
 ### Questions fréquentes
 
+Combien coûte une recharge complète ?
+
+Moins d’un euro pour la plupart des modèles. Multipliez la capacité en kWh par le prix du kWh écrit sur votre facture. Exemple : 2 kWh à 0,20 €, cela fait 0,40 €. Comptez un peu plus, car une partie de l’électricité se perd pendant la charge.
+
 Une station de 2 000 Wh peut-elle alimenter un réfrigérateur ?
 
 Oui : environ deux jours pour un modèle de 300 litres de classe F, et plus de cinq jours pour un modèle récent de classe A.
@@ -50693,6 +51153,10 @@ Demandez les instructions de votre assureur avant les réparations définitives 
 L'arrêté CatNat garantit-il une indemnisation intégrale ?
 
 Non. La reconnaissance de l'état de catastrophe naturelle ne garantit pas le remboursement intégral de tous les dommages. L'indemnisation dépend notamment des biens assurés, du lien avec le phénomène reconnu, des conditions applicables au contrat et de la franchise éventuelle.
+
+### Sources officielles
+
+- Géorisques — La garantie Cat-Nat
 
 Préparer mon kit dans l'appli gratuite
 
@@ -50882,6 +51346,10 @@ Les recommandations sanitaires déconseillent aux personnes sensibles d'effectue
 Peut-on repeindre directement un mur moisi après une inondation ?
 
 Non. Le support doit être correctement nettoyé, asséché et remis en état avant d'être recouvert. Une humidité persistante à l'intérieur du matériau peut favoriser une nouvelle prolifération. Faites évaluer les dommages lorsque la contamination est profonde ou que le séchage reste incertain.
+
+### Sources officielles
+
+- Santé.fr — Humidité et moisissures
 
 Préparer mon kit dans l'appli gratuite
 
@@ -51434,6 +51902,10 @@ Comment refaire ses papiers lorsqu'on n'a plus accès à Internet ?
 
 Contactez directement une mairie ou un espace France Services. Ces structures peuvent vous renseigner et vous accompagner dans certaines démarches administratives. Les modalités de dépôt dépendent du document concerné. Préparez les justificatifs encore disponibles et expliquez les circonstances du sinistre.
 
+### Sources officielles
+
+- Ma Sécurité (ministère de l’Intérieur) — Que faire en cas de perte ou de vol de documents officiels d'identité ?
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -51606,6 +52078,10 @@ Le certificat de décès est établi par un professionnel médical habilité. L'
 Que faire si la mairie est fermée à la suite d'une catastrophe ?
 
 Contactez les services municipaux ou les autorités locales pour connaître les modalités exceptionnelles de fonctionnement de l'état civil. Une entreprise de pompes funèbres peut également faciliter ces démarches. Respectez les instructions officielles et ne procédez pas à des opérations funéraires improvisées.
+
+### Sources officielles
+
+- Service Public — Déclaration de décès
 
 Préparer mon kit dans l'appli gratuite
 
@@ -52108,6 +52584,10 @@ Quel numéro appeler en cas de détresse psychologique grave ?
 
 Le 3114 permet d'obtenir une aide spécialisée en cas de pensées suicidaires ou d'inquiétude pour un proche. En présence d'un danger immédiat pour la vie, appelez le 15 ou le 112. Pour les autres difficultés, contactez votre médecin ou un professionnel de santé mentale.
 
+### Sources officielles
+
+- Gouvernement — Accompagnement médical et psychologique - Vous êtes victime d'un accident collectif ?
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -52191,6 +52671,10 @@ Une fuite lente est-elle toujours couverte par l’assurance ?
 
 Non. La prise en charge dépend des circonstances, des garanties et des exclusions contractuelles. Certains dommages progressifs, défauts d’entretien ou problèmes de vétusté peuvent être exclus. Demandez une réponse motivée à votre assureur.
 
+### Sources officielles
+
+- Institut national de la consommation — Dégâts des eaux : que faire ?
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -52273,6 +52757,10 @@ Rassemblez les photographies anciennes, relevés bancaires, courriels de command
 Peut-on nettoyer le logement avant le passage de l’expert ?
 
 Limitez-vous aux mesures urgentes autorisées et nécessaires à la sécurité. Les résidus d’incendie peuvent présenter des risques sanitaires. Demandez l’accord de votre assureur avant les travaux importants et faites intervenir des professionnels qualifiés si nécessaire.
+
+### Sources officielles
+
+- Gouvernement — Rôle des assureurs
 
 Préparer mon kit dans l'appli gratuite
 
@@ -53054,6 +53542,10 @@ Où suivre les bulletins cycloniques officiels en outre-mer ?
 
 Sur le site vigilance.meteofrance.fr, les canaux de votre préfecture ou haut-commissariat, ainsi que sur les radios locales.
 
+### Sources officielles
+
+- Météo-France — La Vigilance météorologique en Outre-mer
+
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
 
@@ -53308,6 +53800,10 @@ Conservez vos réserves dans des récipients correctement fermés ou protégés 
 Faut-il continuer à se protéger des moustiques lorsqu'on est malade ?
 
 Oui. Une personne infectée peut transmettre indirectement le virus à son entourage lorsqu'un moustique la pique avant de piquer une autre personne. Maintenez les protections individuelles pendant la maladie et suivez les recommandations données par votre médecin.
+
+### Sources officielles
+
+- Ministère de la Santé — Comment se protéger de la dengue ?
 
 Préparer mon kit dans l'appli gratuite
 
@@ -54336,6 +54832,10 @@ La leptospirose touche-t-elle uniquement les territoires ultramarins ?
 
 Non. Elle existe également en France métropolitaine. Les conditions tropicales peuvent favoriser sa transmission, mais les contacts avec des eaux douces contaminées, des animaux infectés ou des terrains inondés présentent aussi un risque ailleurs.
 
+### Sources officielles
+
+- Santé.fr — La leptospirose : Transmission, symptômes, traitement, prévention, diagnostic et déclaration obligatoire
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -54414,6 +54914,10 @@ Non. Un masque FFP2 est conçu pour filtrer certaines particules et non les gaz 
 Peut-on ramasser des sargasses pour fertiliser son jardin ?
 
 L’utilisation domestique de sargasses échouées est déconseillée sans évaluation appropriée. Elles peuvent notamment contenir des contaminants et dégager des gaz pendant leur décomposition. Respectez les recommandations locales concernant leur collecte, leur traitement et leur valorisation. N’utilisez pas les sargasses échouées pour l’alimentation humaine ou animale.
+
+### Sources officielles
+
+- ARS Martinique — Les algues sargasses : un phénomène sanitaire
 
 Préparer mon kit dans l'appli gratuite
 
@@ -54495,6 +54999,10 @@ La ciguatera est une intoxication alimentaire et non une infection transmissible
 Les symptômes de la ciguatera peuvent-ils revenir après la guérison ?
 
 Oui. Certains aliments et boissons peuvent réactiver des manifestations après une première intoxication. Demandez conseil à un médecin ou à un centre antipoison pour connaître les précautions adaptées à votre situation et à vos symptômes.
+
+### Sources officielles
+
+- Santé.fr — Le poisson à La Réunion est-il pollué ?
 
 Préparer mon kit dans l'appli gratuite
 
@@ -54582,6 +55090,10 @@ Ces maladies peuvent provoquer des symptômes similaires, notamment une fièvre,
 Une fièvre après avoir quitté la Guyane peut-elle être liée au paludisme ?
 
 Oui. Des manifestations peuvent apparaître après le retour, parfois avec un délai prolongé. Consultez rapidement un médecin en signalant votre séjour, les zones fréquentées et les éventuels traitements préventifs suivis pendant votre déplacement.
+
+### Sources officielles
+
+- Ministère de la Santé — Paludisme
 
 Préparer mon kit dans l'appli gratuite
 
@@ -56228,6 +56740,10 @@ Le 119 permet de signaler la situation d'un enfant en danger ou risquant de l'ê
 Peut-on obtenir un hébergement d'urgence lorsqu'on doit quitter son domicile ?
 
 Des solutions d'hébergement et d'accompagnement existent, selon les places disponibles et la situation de la personne. Contactez le 115, une association spécialisée ou un travailleur social. En présence d'un danger immédiat, sollicitez d'abord les services d'urgence.
+
+### Sources officielles
+
+- Ma Sécurité (ministère de l’Intérieur) — Les numéros utiles dans la lutte contre les violences conjugales
 
 Préparer mon kit dans l'appli gratuite
 
@@ -58473,6 +58989,10 @@ Que faire si je n’ai pas de voiture pour évacuer ?
 
 Informez les services municipaux de vos difficultés afin de connaître les moyens de transport éventuellement organisés. En présence d’un danger immédiat et si vous ne pouvez pas rejoindre un lieu sûr, contactez les secours.
 
+### Sources officielles
+
+- Gouvernement — Se préparer aux situations d’urgence : guide et conseils pratiques
+
 Préparer mon kit dans l'appli gratuite
 
 Checklist du sac d’évacuation
@@ -58677,6 +59197,10 @@ Une vigilance jaune peut-elle être dangereuse ?
 
 Oui. Une vigilance jaune peut correspondre à des phénomènes localement dangereux, notamment des orages, du verglas ou des montées d’eau. Les personnes pratiquant des activités exposées doivent rester attentives aux conditions locales.
 
+### Sources officielles
+
+- Météo-France — Conseils en cas de Vigilance orange
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -58778,6 +59302,10 @@ Une vigilance verte garantit-elle l’absence de risque d’inondation ?
 
 Non. Une vigilance verte signifie qu’aucune vigilance particulière n’est requise sur le tronçon surveillé à ce moment. Des ruissellements, débordements de petits cours d’eau ou phénomènes locaux peuvent néanmoins présenter un danger.
 
+### Sources officielles
+
+- Vigicrues — Foire aux questions
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -58854,6 +59382,10 @@ Non. Un téléphone disposant d’un service SMS fonctionnel permet de contacter
 Le 114 connaît-il automatiquement mon adresse ?
 
 Ne comptez pas uniquement sur une éventuelle localisation automatique. Indiquez votre commune, votre adresse, votre étage et les précisions utiles pour faciliter l’intervention. Si vous êtes dehors, décrivez précisément votre emplacement ou transmettez vos coordonnées.
+
+### Sources officielles
+
+- Ma Sécurité (ministère de l’Intérieur) — 114, le service d'urgence pour les personnes sourdes, sourdaveugles, malentendantes et aphasiques
 
 Préparer mon kit dans l'appli gratuite
 

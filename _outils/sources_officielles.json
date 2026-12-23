@@ -1,0 +1,933 @@
+{
+ "aliments-sans-cuisson-kit-urgence": [
+  {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Kit d'urgence",
+   "url": "https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/kit-durgence"
+  }
+ ],
+ "alzheimer-desorientation-crise-domicile": [
+  {
+   "org": "Santé.fr",
+   "titre": "Les symptômes de la maladie d'Alzheimer : comprendre les troubles pour faire face",
+   "url": "https://www.sante.fr/les-symptomes-de-la-maladie-dalzheimer-comprendre-les-troubles-pour-faire-face"
+  }
+ ],
+ "anticoagulants-blessure-saignement": [
+  {
+   "org": "Croix-Rouge française",
+   "titre": "L'hémorragie",
+   "url": "https://www.croix-rouge.fr/Je-me-forme/Particuliers/Les-6-gestes-de-base/Le-saignement"
+  }
+ ],
+ "arret-cardiaque-massage-defibrillateur": [
+  {
+   "org": "Sapeurs-pompiers de France",
+   "titre": "Arrêt cardiaque",
+   "url": "https://www.pompiers.fr/arret-cardiaque/"
+  }
+ ],
+ "assurance-incendie-habitation-indemnisation": [
+  {
+   "org": "Gouvernement",
+   "titre": "Rôle des assureurs",
+   "url": "https://www.info.gouv.fr/vous-avez-subi-un-incendie/role-des-assureurs"
+  }
+ ],
+ "attaque-terroriste-que-faire": [
+  {
+   "org": "Gouvernement",
+   "titre": "Attaque terroriste : comment réagir et se protéger",
+   "url": "https://www.info.gouv.fr/risques/reagir-en-cas-dattaque-terroriste"
+  }
+ ],
+ "avalanche-prevention-alerte-secours": [
+  {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Avalanche",
+   "url": "https://www.securite-civile.interieur.gouv.fr/reagir/risques-majeurs/avalanche"
+  }
+ ],
+ "batardeau-protection-maison-inondation": [
+  {
+   "org": "Géorisques",
+   "titre": "Réduire la vulnérabilité de ma maison aux inondations",
+   "url": "https://www.georisques.gouv.fr/reduire-la-vulnerabilite-de-ma-maison-aux-inondations"
+  }
+ ],
+ "black-out-que-faire": [
+  {
+   "org": "Enedis",
+   "titre": "Comment savoir s'il y a une coupure de courant générale ?",
+   "url": "https://www.enedis.fr/faq/coupure-de-courant/comment-savoir-sil-y-une-coupure-de-courant-generale"
+  }
+ ],
+ "blessure-oeil-corps-etranger": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Corps étranger dans l'œil",
+   "url": "https://www.ameli.fr/assure/sante/urgence/corps-etrangers/oeil"
+  }
+ ],
+ "botulisme-conserves-maison-prevention": [
+  {
+   "org": "Ministère de la Santé",
+   "titre": "Botulisme",
+   "url": "https://sante.gouv.fr/botulisme"
+  }
+ ],
+ "bronchiolite-detresse-respiratoire-bebe": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Bronchiolite : que faire ?",
+   "url": "https://www.ameli.fr/assure/sante/themes/bronchiolite/bons-reflexes"
+  }
+ ],
+ "brulure-chimique-peau-yeux": [
+  {
+   "org": "Croix-Rouge française",
+   "titre": "Que faire en cas de brûlure ?",
+   "url": "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/que-faire-en-cas-de-brulure"
+  }
+ ],
+ "brulure-thermique-que-faire": [
+  {
+   "org": "Sapeurs-pompiers de France",
+   "titre": "Brûlure",
+   "url": "https://www.pompiers.fr/brulure/"
+  }
+ ],
+ "cambriolage-que-faire-demarches": [
+  {
+   "org": "Ma Sécurité (ministère de l’Intérieur)",
+   "titre": "Cambriolage : comment réagir ?",
+   "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/habitation/cambriolage-reagir-limiter-risques"
+  }
+ ],
+ "canicule-animaux-elevage-compagnie-protection": [
+  {
+   "org": "Ministère de l'Agriculture",
+   "titre": "Professionnels, consommateurs : les précautions à prendre en cas de canicule",
+   "url": "https://agriculture.gouv.fr/professionnels-particuliers-les-precautions-prendre-en-cas-de-vague-de-chaleur"
+  }
+ ],
+ "canicule-que-faire": [
+  {
+   "org": "Gouvernement",
+   "titre": "Canicule et vagues de chaleur : conseils et mobilisation de l'État",
+   "url": "https://www.info.gouv.fr/risques/canicule-et-vagues-de-chaleur"
+  }
+ ],
+ "catastrophe-naturelle-assurance-indemnisation": [
+  {
+   "org": "Géorisques",
+   "titre": "La garantie Cat-Nat",
+   "url": "https://www.georisques.gouv.fr/minformer-sur-la-prevention-des-risques/la-garantie-cat-nat"
+  }
+ ],
+ "choc-anaphylactique-adrenaline": [
+  {
+   "org": "Haute Autorité de santé",
+   "titre": "Conduite à tenir après le traitement d'urgence d'une suspicion d'anaphylaxie",
+   "url": "https://www.has-sante.fr/jcms/c_1695744/fr/conduite-a-tenir-apres-le-traitement-d-urgence-d-une-suspicion-d-anaphylaxie"
+  }
+ ],
+ "ciguatera-intoxication-poisson-tropical": [
+  {
+   "org": "Santé.fr",
+   "titre": "Le poisson à La Réunion est-il pollué ?",
+   "url": "https://www.sante.fr/le-poisson-la-reunion-est-il-pollue"
+  }
+ ],
+ "colique-nephretique-calcul-renal-urgence": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Colique néphrétique (calcul rénal ou urinaire)",
+   "url": "https://www.ameli.fr/assure/sante/urgence/pathologies/colique-nephretique-calcul-renal-urinaire"
+  }
+ ],
+ "combien-eau-stocker-par-personne": [
+  {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Kit d'urgence",
+   "url": "https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/kit-durgence"
+  }
+ ],
+ "convulsions-febriles-enfant": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Convulsions fébriles de l'enfant",
+   "url": "https://www.ameli.fr/assure/sante/urgence/bebe-enfant/convulsions-febriles-enfant"
+  }
+ ],
+ "coup-de-chaleur-insolation": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Chaleur mal supportée : éruption cutanée, jambes enflées, crampes, malaise, insolation",
+   "url": "https://www.ameli.fr/assure/sante/themes/canicule-chaleur/maladies-liees-canicule"
+  }
+ ],
+ "couper-gaz-eau-electricite": [
+  {
+   "org": "Gouvernement",
+   "titre": "Se préparer aux situations d’urgence : guide et conseils pratiques",
+   "url": "https://www.info.gouv.fr/risques/se-preparer-a-une-situation-durgence"
+  }
+ ],
+ "coupure-eau-que-faire": [
+  {
+   "org": "Gouvernement",
+   "titre": "Se préparer aux situations d'urgence : guide et conseils pratiques",
+   "url": "https://www.info.gouv.fr/risques/se-preparer-a-une-situation-durgence"
+  }
+ ],
+ "crise-asthme-difficulte-respiratoire": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Je suis brutalement essoufflé et j'ai du mal à respirer : que faire ?",
+   "url": "https://www.ameli.fr/assure/sante/themes/essoufflement-recent/je-suis-brutalement-essouffle-et-j-ai-du-mal-respirer-que-faire"
+  }
+ ],
+ "crise-epilepsie-convulsions": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Symptômes et diagnostic de l'épilepsie de l'enfant et de l'adulte",
+   "url": "https://www.ameli.fr/assure/sante/themes/epilepsie/symptomes-diagnostic"
+  }
+ ],
+ "crise-humanitaire-eau-hygiene-cholera": [
+  {
+   "org": "Santé.fr",
+   "titre": "Choléra",
+   "url": "https://www.sante.fr/cholera-1"
+  }
+ ],
+ "cueillette-plantes-champignons-intoxication": [
+  {
+   "org": "Santé.fr",
+   "titre": "Cueillette de champignons : comment prévenir les intoxications ?",
+   "url": "https://www.sante.fr/cueillette-de-champignons-comment-prevenir-les-intoxications"
+  }
+ ],
+ "cyclone-que-faire": [
+  {
+   "org": "Météo-France",
+   "titre": "La Vigilance météorologique en Outre-mer",
+   "url": "https://meteofrance.com/vigilance-et-securite/la-vigilance-meteorologique-en-outre-mer"
+  }
+ ],
+ "deces-domicile-situation-crise-demarches": [
+  {
+   "org": "Service Public",
+   "titre": "Déclaration de décès",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F909"
+  }
+ ],
+ "defibrillateur-trouver-proximite": [
+  {
+   "org": "Ministère de la Santé",
+   "titre": "Les défibrillateurs automatisés externes (DAE)",
+   "url": "https://sante.gouv.fr/les-defibrillateurs-automatises-externes-dae"
+  }
+ ],
+ "degat-des-eaux-assurance-constat": [
+  {
+   "org": "Institut national de la consommation",
+   "titre": "Dégâts des eaux : que faire ?",
+   "url": "https://www.inc-conso.fr/content/degats-des-eaux-que-faire"
+  }
+ ],
+ "delestage-electrique-ecowatt": [
+  {
+   "org": "Gouvernement",
+   "titre": "Coupures d'électricité organisées",
+   "url": "https://www.info.gouv.fr/grand-dossier/reduire-notre-consommation-denergie/delestage-electrique"
+  }
+ ],
+ "dengue-chikungunya-outre-mer": [
+  {
+   "org": "Ministère de la Santé",
+   "titre": "Comment se protéger de la dengue ?",
+   "url": "https://sante.gouv.fr/comment-se-proteger-de-la-dengue"
+  }
+ ],
+ "deshydratation-severe-adulte-enfant": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Déshydratation",
+   "url": "https://www.ameli.fr/assure/sante/urgence/pathologies/deshydratation"
+  }
+ ],
+ "detecteur-de-fumee": [
+  {
+   "org": "Service Public",
+   "titre": "Détecteur de fumée : sécurité incendie dans le logement",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19950"
+  }
+ ],
+ "diarrhee-vomissements-rehydratation-orale": [
+  {
+   "org": "Croix-Rouge française",
+   "titre": "Déshydratation : symptômes et bons réflexes",
+   "url": "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/deshydratation-symptomes-et-bons-reflexes"
+  }
+ ],
+ "disjoncteur-saute-panne-electrique": [
+  {
+   "org": "Enedis",
+   "titre": "Comment identifier une panne électrique ?",
+   "url": "https://www.enedis.fr/faq/panne-de-courant/comment-identifier-une-panne-electrique"
+  }
+ ],
+ "documents-identite-perdus-detruits-sinistre": [
+  {
+   "org": "Ma Sécurité (ministère de l’Intérieur)",
+   "titre": "Que faire en cas de perte ou de vol de documents officiels d'identité ?",
+   "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/perte-ou-vol-documents-officiels-identite"
+  }
+ ],
+ "doigt-coince-porte-ongle-ecrase": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Traumatisme de l'ongle et de l'extrémité des doigts",
+   "url": "https://www.ameli.fr/assure/sante/urgence/accidents-domestiques/traumatisme-ongle-extremite-doigt"
+  }
+ ],
+ "douleur-abdominale-aigue-signes-graves": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Mal de ventre : que faire et quand consulter ?",
+   "url": "https://www.ameli.fr/assure/sante/themes/mal-ventre/que-faire-cas-faut-consulter"
+  }
+ ],
+ "eau-pluie-recuperation-usages-sanitaires": [
+  {
+   "org": "Santé.fr",
+   "titre": "Comment utiliser l'eau de pluie ?",
+   "url": "https://www.sante.fr/comment-utiliser-leau-de-pluie"
+  }
+ ],
+ "eau-puits-source-potabilite-risques": [
+  {
+   "org": "ARS Bretagne",
+   "titre": "Les ressources en eau privées",
+   "url": "https://www.bretagne.ars.sante.fr/les-ressources-en-eau-privees"
+  }
+ ],
+ "electrocution-accident-electrique": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Électrisation et électrocution",
+   "url": "https://www.ameli.fr/assure/sante/urgence/accidents-domestiques/electrisation-electrocution"
+  }
+ ],
+ "enfant-avale-objet-corps-etranger": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Mon enfant a avalé une pile bouton : agir vite",
+   "url": "https://www.ameli.fr/assure/sante/urgence/corps-etrangers/mon-enfant-avale-une-pile-bouton-agir-vite"
+  }
+ ],
+ "enfant-danger-maltraitance-119": [
+  {
+   "org": "Gouvernement",
+   "titre": "Enfance en danger : en cas de doute, contactez le 119",
+   "url": "https://www.info.gouv.fr/actualite/enfance-en-danger-en-cas-de-doute-contactez-le-119"
+  }
+ ],
+ "enfant-enferme-voiture-chaleur": [
+  {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Fortes chaleurs - canicule : quels sont les bons réflexes à adopter pour préserver sa santé ?",
+   "url": "https://www.securite-civile.interieur.gouv.fr/actualites/actualites/fortes-chaleurs-canicule-quels-sont-bons-reflexes-a-adopter-pour-preserver-sa-sante"
+  }
+ ],
+ "enfant-objet-coince-nez-oreille": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Corps étrangers dans le nez",
+   "url": "https://www.ameli.fr/assure/sante/urgence/corps-etrangers/nez"
+  }
+ ],
+ "entorse-luxation-traumatisme-articulaire": [
+  {
+   "org": "Santé.fr",
+   "titre": "Entorse",
+   "url": "https://www.sante.fr/entorse"
+  }
+ ],
+ "escarres-prevention-personne-alitee": [
+  {
+   "org": "Santé.fr",
+   "titre": "Escarres et ulcères chroniques de la peau",
+   "url": "https://www.sante.fr/escarres-et-ulceres-chroniques-de-la-peau"
+  }
+ ],
+ "etouffement-adulte-enfant": [
+  {
+   "org": "Sapeurs-pompiers de France",
+   "titre": "Étouffement / suffocation",
+   "url": "https://www.pompiers.fr/etouffement-suffocation/"
+  }
+ ],
+ "etouffement-bebe-nourrisson": [
+  {
+   "org": "Croix-Rouge française",
+   "titre": "Que faire si mon bébé s’étouffe ?",
+   "url": "https://www.croix-rouge.fr/mes-infos-bebe/que-faire-si-mon-bebe-setouffe"
+  }
+ ],
+ "evacuation-domicile-ordre-prefecture": [
+  {
+   "org": "Gouvernement",
+   "titre": "Se préparer aux situations d’urgence : guide et conseils pratiques",
+   "url": "https://www.info.gouv.fr/risques/se-preparer-a-une-situation-durgence"
+  }
+ ],
+ "fievre-adulte-enfant-mesures-surveillance": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Votre enfant a de la fièvre : que faire et quand consulter ?",
+   "url": "https://www.ameli.fr/assure/sante/themes/fievre-enfant/bons-reflexes-cas-faut-consulter"
+  }
+ ],
+ "fievre-nourrisson-moins-trois-mois": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Votre enfant a de la fièvre : que faire et quand consulter ?",
+   "url": "https://www.ameli.fr/assure/sante/themes/fievre-enfant/bons-reflexes-cas-faut-consulter"
+  }
+ ],
+ "formation-premiers-secours-psc": [
+  {
+   "org": "Croix-Rouge française",
+   "titre": "PSC - Formation premiers secours citoyen (ancien PSC1)",
+   "url": "https://www.croix-rouge.fr/formation/prevention-et-secours-civique-de-niveau-1-psc1"
+  }
+ ],
+ "fortes-chaleurs-travail": [
+  {
+   "org": "INRS",
+   "titre": "Travail à la chaleur : Mesures de prévention",
+   "url": "https://www.inrs.fr/risques/chaleur/mesures-prevention.html"
+  }
+ ],
+ "fracture-ouverte-fermee-immobilisation": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Symptômes, diagnostic et évolution d'une fracture de la jambe",
+   "url": "https://www.ameli.fr/assure/sante/themes/fracture-de-la-jambe/symptomes-diagnostic-evolution"
+  }
+ ],
+ "fuite-gaz-odeur-gaz-que-faire": [
+  {
+   "org": "Sapeurs-pompiers de France",
+   "titre": "Fuite de gaz",
+   "url": "https://www.pompiers.fr/fuite-de-gaz/"
+  }
+ ],
+ "gelures-extremites-premiers-secours": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Les gelures, des lésions à traiter rapidement",
+   "url": "https://www.ameli.fr/assure/sante/themes/froid-pathologies-sante/gelures"
+  }
+ ],
+ "gestes-premiers-secours-urgence": [
+  {
+   "org": "Croix-Rouge française",
+   "titre": "Les étapes pour porter secours : protéger, alerter, secourir",
+   "url": "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/4-etapes-pour-porter-secours"
+  }
+ ],
+ "glissement-terrain-effondrement-eboulement": [
+  {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Mouvement de terrain",
+   "url": "https://www.securite-civile.interieur.gouv.fr/reagir/risques-majeurs/mouvement-de-terrain"
+  }
+ ],
+ "grele-proteger-maison-voiture": [
+  {
+   "org": "Météo-France",
+   "titre": "La grêle",
+   "url": "https://meteofrance.com/comprendre-la-meteo/orages/la-grele"
+  }
+ ],
+ "grippe-aviaire-oiseaux-morts-basse-cour": [
+  {
+   "org": "Ministère de l'Agriculture",
+   "titre": "Infographie - Influenza aviaire : les informations essentielles",
+   "url": "https://agriculture.gouv.fr/infographie-influenza-aviaire-les-informations-essentielles"
+  }
+ ],
+ "groupe-electrogene-securite": [
+  {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Intoxication au monoxyde de carbone",
+   "url": "https://www.securite-civile.interieur.gouv.fr/reagir/risques-de-vie-courante/intoxication-au-monoxyde-de-carbone"
+  }
+ ],
+ "hemorragie-compression-garrot": [
+  {
+   "org": "Sapeurs-pompiers de France",
+   "titre": "Hémorragie",
+   "url": "https://www.pompiers.fr/hemorragie/"
+  }
+ ],
+ "hemorragie-grossesse-post-partum": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Saignements gynécologiques lors du 2e et du 3e trimestre de la grossesse",
+   "url": "https://www.ameli.fr/assure/sante/devenir-parent/grossesse/difficultes-et-maladies-pendant-la-grossesse/saignements-gynecologiques-grossesse/saignements-lors-du-deuxieme-et-du-troisieme-trimestre-de-la-grossesse"
+  }
+ ],
+ "hygiene-corporelle-sans-douche": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Quelques conseils pour réaliser sa toilette intime",
+   "url": "https://www.ameli.fr/assure/sante/bons-gestes/quotidien/faire-toilette-intime"
+  }
+ ],
+ "hypoglycemie-diabete-urgence": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Diabète : hypoglycémie, hyperglycémie et acidocétose",
+   "url": "https://www.ameli.fr/assure/sante/themes/diabete-adulte/diabete-symptomes-evolution/acido-cetose-hypoglycemie-hyperglycemie"
+  }
+ ],
+ "hypothermie-rechauffement-secours": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "L’hypothermie, un refroidissement parfois dangereux",
+   "url": "https://www.ameli.fr/assure/sante/themes/froid-pathologies-sante/hypothermie"
+  }
+ ],
+ "incendie-batterie-lithium-trottinette": [
+  {
+   "org": "INRS",
+   "titre": "Batterie lithium-ion : comprendre les risques pour mieux les prévenir",
+   "url": "https://www.inrs.fr/actualites/batterie-lithium-ion.html"
+  }
+ ],
+ "incendie-habitation-evacuation": [
+  {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Incendie domestique",
+   "url": "https://www.securite-civile.interieur.gouv.fr/reagir/risques-de-vie-courante/incendie-domestique"
+  }
+ ],
+ "infection-urinaire-pyelonephrite-urgence": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Infection au niveau d'un rein (pyélonéphrite aiguë) : symptômes et diagnostic",
+   "url": "https://www.ameli.fr/assure/sante/themes/pyelonephrite/symptomes-diagnostic"
+  }
+ ],
+ "ingestion-pile-bouton-aimant-enfant": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Mon enfant a avalé une pile bouton : agir vite",
+   "url": "https://www.ameli.fr/assure/sante/urgence/corps-etrangers/mon-enfant-avale-une-pile-bouton-agir-vite"
+  }
+ ],
+ "intoxication-alimentaire-rappel-produits": [
+  {
+   "org": "Gouvernement",
+   "titre": "Salmonelle, listeria, E.coli... S’informer sur les produits alimentaires à risque",
+   "url": "https://www.info.gouv.fr/actualite/salmonelle-listeria-e-coli-sinformer-sur-les-produits-alimentaires-a-risque"
+  }
+ ],
+ "intoxication-produits-menagers-centre-antipoison": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Intoxication par voie orale (par ingestion)",
+   "url": "https://www.ameli.fr/assure/sante/urgence/accidents-domestiques/intoxication-voie-orale-ingestion"
+  }
+ ],
+ "kit-de-survie-72h": [
+  {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Kit d'urgence",
+   "url": "https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/kit-durgence"
+  }
+ ],
+ "kit-urgence-animaux": [
+  {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Kit d'urgence",
+   "url": "https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/kit-durgence"
+  }
+ ],
+ "kit-urgence-bebe": [
+  {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Kit d'urgence",
+   "url": "https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/kit-durgence"
+  }
+ ],
+ "lavage-mains-hygiene-sans-eau-courante": [
+  {
+   "org": "Santé.fr",
+   "titre": "Pourquoi, quand et comment bien se laver les mains ?",
+   "url": "https://www.sante.fr/gestes-barrieres/pourquoi-quand-et-comment-bien-se-laver-les-mains"
+  }
+ ],
+ "leptospirose-inondation-outre-mer": [
+  {
+   "org": "Santé.fr",
+   "titre": "La leptospirose : Transmission, symptômes, traitement, prévention, diagnostic et déclaration obligatoire",
+   "url": "https://www.sante.fr/la-leptospirose-transmission-symptomes-traitement-prevention-diagnostic-et-declaration-obligatoire"
+  }
+ ],
+ "mal-de-tete-brutal-urgence": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Mal de tête : comment être soulagé(e) et quand consulter ?",
+   "url": "https://www.ameli.fr/assure/sante/themes/mal-tete/calmer-cas-faut-consulter"
+  }
+ ],
+ "malaise-cardiaque-avc-reconnaitre": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Reconnaître un infarctus (ou crise cardiaque) et agir au plus vite",
+   "url": "https://www.ameli.fr/assure/sante/themes/infarctus-myocarde/reconnaitre-infarctus-agir"
+  }
+ ],
+ "malaise-vagal-que-faire": [
+  {
+   "org": "Croix-Rouge française",
+   "titre": "Comment reconnaître un malaise vagal et y réagir ?",
+   "url": "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/comment-reconnaitre-un-malaise-vagal-et-y-reagir"
+  }
+ ],
+ "medicaments-automedication-sans-medecin": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Se soigner seul avec l'automédication",
+   "url": "https://www.ameli.fr/assure/sante/medicaments/utiliser-recycler-medicaments/automedication"
+  }
+ ],
+ "meningite-symptomes-urgence": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Méningite : symptômes, diagnostic et évolution",
+   "url": "https://www.ameli.fr/assure/sante/themes/meningite-aigue/symptomes-diagnostic-evolution"
+  }
+ ],
+ "moisissures-logement-humide-decontamination": [
+  {
+   "org": "Santé.fr",
+   "titre": "Humidité et moisissures",
+   "url": "https://www.sante.fr/humidite-et-moisissures"
+  }
+ ],
+ "monoxyde-de-carbone-detecteur": [
+  {
+   "org": "Ministère de la Santé",
+   "titre": "Intoxications au monoxyde de carbone",
+   "url": "https://sante.gouv.fr/sante-et-environnement/batiments/article/intoxications-au-monoxyde-de-carbone"
+  }
+ ],
+ "morsures-piqures-que-faire": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Morsures de serpents",
+   "url": "https://www.ameli.fr/assure/sante/urgence/morsures-griffures-piqures/morsure-serpent"
+  }
+ ],
+ "neige-verglas-deplacements-securite": [
+  {
+   "org": "Météo-France",
+   "titre": "Neige-verglas : quels dangers et comment s'en protéger ?",
+   "url": "https://meteofrance.com/vigilance-et-securite/neige-verglas-quels-dangers-et-comment-sen-proteger"
+  }
+ ],
+ "noyade-prevention-premiers-secours": [
+  {
+   "org": "Croix-Rouge française",
+   "titre": "Que faire en cas de noyade ?",
+   "url": "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/noyade"
+  }
+ ],
+ "orage-violent-foudre-tornade": [
+  {
+   "org": "Météo-France",
+   "titre": "Orages : quels dangers et comment s’en protéger ?",
+   "url": "https://meteofrance.com/vigilance-et-securite/orages-quels-dangers-et-comment-sen-proteger"
+  }
+ ],
+ "palpitations-cardiaques-tachycardie": [
+  {
+   "org": "Santé.fr",
+   "titre": "Palpitations",
+   "url": "https://www.sante.fr/palpitations"
+  }
+ ],
+ "paludisme-guyane-prevention-urgence": [
+  {
+   "org": "Ministère de la Santé",
+   "titre": "Paludisme",
+   "url": "https://sante.gouv.fr/soins-et-maladies/maladies/maladies-vectorielles-et-zoonoses/article/paludisme"
+  }
+ ],
+ "panneaux-solaires-coupure-reseau": [
+  {
+   "org": "Enedis",
+   "titre": "Quid des personnes qui ont installé des panneaux solaires chez elles ? Seront-elles coupées en cas de délestage ?",
+   "url": "https://www.enedis.fr/faq/delestage/quid-des-personnes-qui-ont-installe-des-panneaux-solaires"
+  }
+ ],
+ "patient-haut-risque-vital-enedis-ars": [
+  {
+   "org": "Enedis",
+   "titre": "Vous êtes un Patient à haut risque vital (PHRV), comment vous enregistrer ?",
+   "url": "https://www.enedis.fr/faq/coupure-de-courant/vous-etes-un-patient-haut-risque-vital-phrv-comment-vous-enregistrer"
+  }
+ ],
+ "personne-agee-confusion-aigue-delirium": [
+  {
+   "org": "Haute Autorité de santé",
+   "titre": "Confusion aiguë chez la personne âgée : prise en charge initiale de l'agitation",
+   "url": "https://www.has-sante.fr/upload/docs/application/pdf/2009-07/confusion_aigue_chez_la_personne_agee_-_recommandations_2009-07-08_16-58-24_661.pdf"
+  }
+ ],
+ "personne-inconsciente-position-laterale-securite": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Perte de connaissance",
+   "url": "https://www.ameli.fr/assure/sante/urgence/pathologies/perte-connaissance"
+  }
+ ],
+ "pharmacie-fermee-ordonnance-renouvellement": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Délivrance exceptionnelle sur la base d'une ordonnance expirée",
+   "url": "https://www.ameli.fr/pharmacien/exercice-professionnel/delivrance-produits-sante/regles-delivrance-prise-charge/delivrances-exceptionnelles/dispensation-exceptionnelle-ordonnance-expiree"
+  }
+ ],
+ "phlebite-embolie-pulmonaire-symptomes": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Embolie pulmonaire",
+   "url": "https://www.ameli.fr/assure/sante/urgence/pathologies/embolie-pulmonaire"
+  }
+ ],
+ "plaie-desinfection-pansement-infection": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Comment bien soigner une plaie ?",
+   "url": "https://www.ameli.fr/assure/sante/bons-gestes/soins/soigner-plaie"
+  }
+ ],
+ "pollution-air-pic-pollution-que-faire": [
+  {
+   "org": "Santé.fr",
+   "titre": "Recommandations en cas d'épisode de pollution",
+   "url": "https://www.sante.fr/recommandations-en-cas-depisode-de-pollution"
+  }
+ ],
+ "premiers-secours-chien-chat-urgence": [
+  {
+   "org": "ANSES",
+   "titre": "Prudence avant de donner à un animal un médicament pour humains",
+   "url": "https://www.anses.fr/fr/content/prudence-animal-medicament-humains"
+  }
+ ],
+ "protections-hygiene-menstruelle-crise": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Protections intimes périodiques : comment les utiliser en toute sécurité ?",
+   "url": "https://www.ameli.fr/assure/sante/themes/regles-et-protections-intimes/protections-intimes-periodiques-comment-les-utiliser-en-toute-securite"
+  }
+ ],
+ "que-mettre-dans-un-kit-d-urgence": [
+  {
+   "org": "Gouvernement",
+   "titre": "Se préparer aux situations d’urgence : guide et conseils pratiques",
+   "url": "https://www.info.gouv.fr/risques/se-preparer-a-une-situation-durgence"
+  }
+ ],
+ "radon-maison-risque": [
+  {
+   "org": "Géorisques",
+   "titre": "Radon",
+   "url": "https://www.georisques.gouv.fr/minformer-sur-un-risque/radon"
+  }
+ ],
+ "reserve-communale-securite-civile": [
+  {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Les réserves communales de sécurité civile",
+   "url": "https://www.securite-civile.interieur.gouv.fr/reagir-face-aux-risques-et-aux-menaces/comment-se-preparer-face-aux-risques/reserves-communales-de-securite-civile"
+  }
+ ],
+ "retrait-gonflement-argiles-secheresse": [
+  {
+   "org": "Géorisques",
+   "titre": "Retrait-gonflement des argiles",
+   "url": "https://www.georisques.gouv.fr/minformer-sur-un-risque/retrait-gonflement-des-argiles"
+  }
+ ],
+ "sac-de-secours": [
+  {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Kit d'urgence",
+   "url": "https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/kit-durgence"
+  }
+ ],
+ "saignement-nez-epistaxis": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Saignement de nez ou épistaxis",
+   "url": "https://www.ameli.fr/assure/sante/urgence/pathologies/epistaxis-saignement-de-nez"
+  }
+ ],
+ "sang-selles-vomissements-urgence": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Sang dans les selles : que faire ?",
+   "url": "https://www.ameli.fr/assure/sante/themes/rectorragie-sang-dans-les-selles/que-faire-quand-consulter"
+  }
+ ],
+ "sargasses-risques-sante": [
+  {
+   "org": "ARS Martinique",
+   "titre": "Les algues sargasses : un phénomène sanitaire",
+   "url": "https://www.martinique.ars.sante.fr/les-algues-sargasses-un-phenomene-sanitaire"
+  }
+ ],
+ "se-proteger-cyberattaques-avant-crise": [
+  {
+   "org": "Cybermalveillance.gouv.fr",
+   "titre": "Les 10 mesures essentielles pour votre cybersécurité",
+   "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/10-mesures-essentielles-assurer-securite-numerique"
+  }
+ ],
+ "secheresse-restrictions-eau-france": [
+  {
+   "org": "Gouvernement",
+   "titre": "Sécheresse - Préservons notre ressource en eau",
+   "url": "https://info.gouv.fr/preservons-notre-ressource-en-eau/secheresse"
+  }
+ ],
+ "secours-mer-cross-196": [
+  {
+   "org": "Ministère de la Mer",
+   "titre": "Comment alerter les secours en mer ?",
+   "url": "https://www.mer.gouv.fr/comment-alerter-les-secours-en-mer"
+  }
+ ],
+ "sepsis-infection-grave-signes-alerte": [
+  {
+   "org": "Ministère de la Santé",
+   "titre": "Prévention et prise en charge du sepsis",
+   "url": "https://sante.gouv.fr/prevention-et-prise-en-charge-du-sepsis"
+  }
+ ],
+ "sevrage-medicaments-alcool-risques": [
+  {
+   "org": "Santé.fr",
+   "titre": "Sevrage : ce qu'il faut savoir pour mieux vous préparer",
+   "url": "https://www.sante.fr/sevrage-ce-quil-faut-savoir-pour-mieux-vous-preparer"
+  }
+ ],
+ "soutien-psychologique-apres-catastrophe": [
+  {
+   "org": "Gouvernement",
+   "titre": "Accompagnement médical et psychologique - Vous êtes victime d'un accident collectif ?",
+   "url": "https://www.info.gouv.fr/accidents-collectifs/accompagnement-medical-et-psychologique"
+  }
+ ],
+ "submersion-marine-tempete-cotiere-xynthia": [
+  {
+   "org": "Météo-France",
+   "titre": "Vagues-submersion : quels dangers et comment s'en protéger ?",
+   "url": "https://meteofrance.com/comprendre-la-meteo/oceans/les-vagues-submersion"
+  }
+ ],
+ "surdose-medicaments-opioides": [
+  {
+   "org": "ANSM",
+   "titre": "Méthadone : l'ANSM rappelle le bon usage de ces médicaments",
+   "url": "https://ansm.sante.fr/actualites/methadone-lansm-rappelle-le-bon-usage-de-ces-medicaments-pour-reduire-le-risque-de-surdose-et-dinteractions-medicamenteuses"
+  }
+ ],
+ "tempete-que-faire": [
+  {
+   "org": "Météo-France",
+   "titre": "Conseils en cas de Vigilance orange",
+   "url": "https://vigilance.meteofrance.fr/fr/consequences-et-conseils-en-cas-de-vigilance-orange"
+  }
+ ],
+ "tetanos-plaie-souillee-vaccination": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Les vaccins obligatoires chez le nourrisson, puis recommandés",
+   "url": "https://www.ameli.fr/assure/sante/themes/vaccination/vaccins-obligatoires"
+  }
+ ],
+ "transport-matieres-dangereuses-accident": [
+  {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Accident transport de matières dangereuses",
+   "url": "https://www.securite-civile.interieur.gouv.fr/reagir/risques-majeurs/accident-transport-de-matieres-dangereuses"
+  }
+ ],
+ "traumatisme-colonne-vertebrale": [
+  {
+   "org": "Croix-Rouge française",
+   "titre": "Les tutos Croix-Rouge française : traumatisme",
+   "url": "https://www.croix-rouge.fr/Actualite/L-Ete-qui-sauve/Les-tutos-Croix-Rouge-francaise-traumatisme"
+  }
+ ],
+ "trousse-de-secours-kit-urgence": [
+  {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Kit d'urgence",
+   "url": "https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/kit-durgence"
+  }
+ ],
+ "urgence-114-sms-sans-parler": [
+  {
+   "org": "Ma Sécurité (ministère de l’Intérieur)",
+   "titre": "114, le service d'urgence pour les personnes sourdes, sourdaveugles, malentendantes et aphasiques",
+   "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/114-service-urgence-personnes-sourdes-sourdaveugles-malentendantes-aphasiques"
+  }
+ ],
+ "urgence-dentaire-dent-cassee-expulsee": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Traumatisme dentaire : dent contuse, fêlée, cassée ou luxée",
+   "url": "https://www.ameli.fr/assure/sante/urgence/accidents-domestiques/traumatisme-dentaire"
+  }
+ ],
+ "vague-de-froid-que-faire": [
+  {
+   "org": "Gouvernement",
+   "titre": "Vagues de froid : conseils et mobilisation de l'État",
+   "url": "https://www.info.gouv.fr/risques/vagues-de-froid"
+  }
+ ],
+ "vigicrues-carte-alerte-inondation": [
+  {
+   "org": "Vigicrues",
+   "titre": "Foire aux questions",
+   "url": "https://www.vigicrues.gouv.fr/categorie/1"
+  }
+ ],
+ "vigilance-meteo-orange-rouge": [
+  {
+   "org": "Météo-France",
+   "titre": "Conseils en cas de Vigilance orange",
+   "url": "https://vigilance.meteofrance.fr/fr/consequences-et-conseils-en-cas-de-vigilance-orange"
+  }
+ ],
+ "violences-conjugales-familiales-urgence": [
+  {
+   "org": "Ma Sécurité (ministère de l’Intérieur)",
+   "titre": "Les numéros utiles dans la lutte contre les violences conjugales",
+   "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/numeros-utiles-lutte-violences-conjugales"
+  }
+ ]
+}
