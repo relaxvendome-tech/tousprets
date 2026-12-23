@@ -21,12 +21,13 @@ Pour chaque entrée de `_outils/photos_ia.json` dont `img/photos/SLUG-guide.jpg`
 
 Toutes les cinq photos : `python3 _outils/photos_lot.py ../lot`, étape C, puis vider `../lot`.
 
-## B. Relecture des quatorze guides par une autre IA
-Dans DeepSeek, puis Qwen ou Kimi, ChatGPT en dernier :
-« Lis https://tousprets.fr/SLUG.html. Donne au plus 8 lignes : phrase exacte à corriger | pourquoi | phrase proposée | source officielle française ou européenne avec son adresse.
-Cherche les erreurs de fait, les phrases trop longues et les mots compliqués. N'invente aucune source. »
+## B. Relecture par une autre IA
+Guides, dans l'ordre : ceux de la première colonne de `_outils/RELECTURE_PROFESSIONNELLE.md` (santé, secours, droit), puis les quatorze guides de la partie A (déjà vérifiés une fois le 23 décembre 2026).
+Utiliser DeepSeek, puis Qwen ou Kimi, ChatGPT en dernier. Passer de l'une à l'autre quand un quota gratuit est atteint, et continuer tant qu'il reste des guides et des quotas.
+« Lis https://tousprets.fr/SLUG.html. Donne au plus 6 lignes : phrase exacte à corriger | pourquoi | phrase proposée | source officielle française ou européenne avec son adresse exacte et le passage utile.
+Seulement des erreurs de fait ou des consignes dangereuses. Si tout est juste, réponds « rien à corriger ». N'invente aucune source. »
 Copier la réponse dans `_outils/relectures/SLUG.md`, avec le nom de l'IA et la date. **Ne modifier aucun guide** : le chef de projet vérifie d'abord chaque correction sur la source officielle.
-Ordre : gaz-lacrymogene-yeux-que-faire, bombe-lacrymogene-loi-legitime-defense, ballon-eau-chaude-reserve-coupure-eau, puis les autres.
+Un seul commit à la fin de chaque série de dix guides.
 
 ## C. Publier
 1. `python3 _outils/controle.py` doit finir par « 0 erreur(s) ». Sinon, ne pas publier et donner le message d'erreur.
