@@ -23,8 +23,9 @@ Début de chaque demande : « Photo réaliste au format 16:9, lumière naturelle
 | faux-conseiller-bancaire-que-faire | personne de dos qui raccroche, carte bancaire retournée sur la table |
 | fuite-donnees-personnelles-que-faire | ordinateur portable au salon, carnet et téléphone, mains qui changent un mot de passe, écran flou |
 
-Installer : `python3 _outils/pose_image_guide.py SLUG CAPTURE.png "texte alternatif"`, ajouter `SLUG-guide` à `img/photos/credits.json`
-(licence « Illustration générée par IA, tous droits réservés », source « ia »), puis la procédure de `LISEZMOI.md`.
+Demandes prêtes à coller, en anglais : `_outils/photos_ia.json`.
+Installer en une fois : ranger les images sous le nom `SLUG.png` dans un dossier, corriger les textes alternatifs après avoir regardé chaque photo,
+puis `python3 _outils/photos_lot.py DOSSIER` et la fin de la procédure de `LISEZMOI.md`.
 Modèles ouverts : garder ceux sous licence Apache 2.0 (Qwen-Image, Z-Image-Turbo, FLUX.1-schnell), après avoir relu la licence sur la fiche du modèle.
 Écarter FLUX.1-dev (usage non commercial) et tout modèle dont la licence exclut l'Union européenne.
 
