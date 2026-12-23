@@ -7858,7 +7858,7 @@ L'iode stable sature la glande thyroïde et empêche l'iode radioactif éventuel
 
 ### Rayon de distribution autour des centrales nucléaires
 
-Une distribution préventive et gratuite est organisée autour des centrales nucléaires françaises dans le périmètre du plan particulier d’intervention (PPI), soit un rayon de 20 km : les riverains peuvent retirer gratuitement leurs comprimés dans les pharmacies de la zone. Dans le rayon de 10 km, la campagne de renouvellement ouverte en septembre 2024 ne demande ni bon de retrait ni justificatif de domicile. Vous pouvez vérifier leur éligibilité sur Georisques ou le site de leur préfecture.
+Une distribution préventive et gratuite est organisée autour des centrales nucléaires françaises dans le périmètre du plan particulier d’intervention (PPI), soit un rayon de 20 km : les habitants concernés peuvent retirer gratuitement leurs comprimés dans les pharmacies partenaires, selon les modalités prévues pour leur commune. Dans le rayon de 10 km, la campagne de renouvellement ouverte en septembre 2024 ne demande ni bon de retrait ni justificatif de domicile. Vous pouvez vérifier leur éligibilité sur Georisques ou le site de leur préfecture.
 
 Zone géographique | Modalités de mise à disposition
 
@@ -17657,11 +17657,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Que faire devant une personne inconsciente et quand utiliser la position latérale de sécurité ?
-URL : https://tousprets.fr/personne-inconsciente-position-laterale-securite.html · Rubrique : Gestes de premiers secours · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/personne-inconsciente-position-laterale-securite.html · Rubrique : Gestes de premiers secours · Mis à jour : 2026-12-23
 
 Vérifiez immédiatement si la personne inconsciente respire normalement. Après un événement non traumatique, placez-la sur le côté. Après un traumatisme ou lorsque la cause est inconnue, laissez-la sur le dos selon le référentiel PSC 2026. Faites alerter le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
 
-Mis à jour le 8 décembre 2026Sources : Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises ; Références techniques nationales PSC de juillet 2026
+Mis à jour le 23 décembre 2026Sources : Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises ; Références techniques nationales PSC de juillet 2026
 
 ### L'essentiel
 
@@ -17679,7 +17679,7 @@ Mis à jour le 8 décembre 2026Sources : Ministère de l'Intérieur – Directio
 
 ### Ce qu’il ne faut pas faire
 
-- Après un traumatisme ou si la cause est inconnue, ne mettez pas d'emblée en PLS : laissez sur le dos, sauf vomissement ou consigne des secours
+- Après un traumatisme ou si la cause est inconnue, ne mettez pas d'emblée en PLS : laissez sur le dos si la respiration est normale. Tournez sur le côté en cas de vomissement, de régurgitation ou sur consigne des secours, en gardant si possible la tête, le cou et le tronc alignés
 
 - Ne donnez ni nourriture ni boisson ni médicament par la bouche
 
@@ -18509,7 +18509,7 @@ Une fois la personne sortie de l'eau, vérifiez sa conscience en lui parlant et 
 
 - Elle est consciente et respire : installez-la dans la position où elle respire le mieux, souvent assise si elle est gênée pour respirer, protégez-la du froid et appelez les secours. Elle doit être examinée.
 
-- Elle est inconsciente mais respire : dégagez les voies aériennes (tête basculée en arrière, menton relevé), vérifiez la respiration, appelez les secours, puis placez-la en position latérale de sécurité et surveillez-la. Si un choc est possible (plongeon, chute) ou si la cause est inconnue, laissez-la d'abord sur le dos et suivez les consignes du 15 ; tournez-la sur le côté si elle vomit.
+- Elle est inconsciente mais respire normalement : dégagez les voies aériennes (tête doucement basculée en arrière et menton relevé ; chez le nourrisson, tête en position neutre), vérifiez la respiration, appelez les secours, puis placez-la en position latérale de sécurité et surveillez-la. Si un choc est possible (plongeon, chute) ou si la cause est inconnue, laissez-la d'abord sur le dos et suivez les consignes du 15 ; tournez-la sur le côté si elle vomit ou régurgite, en gardant si possible la tête, le cou et le tronc alignés. Si la respiration s'arrête ou devient anormale, commencez la réanimation.
 
 - Elle est inconsciente et ne respire pas normalement : faites appeler les secours et commencez la réanimation cardio-pulmonaire. Utilisez un défibrillateur automatisé externe dès qu'il est disponible, après avoir sorti la victime de l'eau et séché son thorax.
 
@@ -25461,7 +25461,7 @@ Mis à jour le 23 décembre 2026Sources : Assurance Maladie ; Agence nationale d
 
 - Installez la personne assise ou allongée confortablement
 
-- Si elle est consciente et avale sans difficulté, donnez-lui l'équivalent de 15 g de sucre rapidement assimilable ; sinon, ne donnez rien par la bouche et appelez le 15 ou le 112
+- Si elle est consciente et avale sans difficulté, donnez à un adulte l'équivalent de 15 g de sucre rapidement assimilable, à un enfant la quantité prévue par son protocole ; sinon, ne donnez rien par la bouche et appelez le 15 ou le 112
 
 - Maintenez-la au repos pendant 15 minutes et contrôlez la glycémie
 
@@ -25513,7 +25513,7 @@ Lorsqu'un adulte diabétique présente une hypoglycémie et reste suffisamment c
 
 - Mesurez sa glycémie si le matériel est accessible.
 
-- Si elle est consciente et avale sans difficulté, donnez-lui l'équivalent de 15 g de sucre rapidement assimilable ; sinon, ne donnez rien par la bouche et appelez le 15 ou le 112.
+- Si elle est consciente et avale sans difficulté, donnez à un adulte l'équivalent de 15 g de sucre rapidement assimilable, à un enfant la quantité prévue par son protocole ; sinon, ne donnez rien par la bouche et appelez le 15 ou le 112.
 
 - Maintenez-la au repos pendant 15 minutes.
 
@@ -26348,7 +26348,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire face à une personne en hypothermie ?
 URL : https://tousprets.fr/hypothermie-rechauffement-secours.html · Rubrique : Urgences médicales · Mis à jour : 2026-12-23
 
-L'hypothermie survient lorsque la température corporelle descend sous 35 °C. Mettez la victime à l'abri, isolez-la du froid et manipulez-la délicatement. Dès les premiers symptômes, appelez le 15 ou le 112 pour un avis médical ; en présence de signes graves, faites alerter les secours immédiatement (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger). Évitez tout réchauffement brutal.
+L'hypothermie survient lorsque la température corporelle descend sous 35 °C. Mettez la victime à l'abri, isolez-la du froid et manipulez-la délicatement. Dès les premiers symptômes d'hypothermie, même légers, appelez le 15 pour être guidé ; en présence de signes graves, faites alerter les secours immédiatement (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger). Évitez tout réchauffement brutal.
 
 Mis à jour le 23 décembre 2026Sources : Assurance Maladie ; Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises ; Santé publique France
 
@@ -27159,7 +27159,7 @@ Mis à jour le 23 décembre 2026Sources : Ministère de la Santé ; Agence natio
 
 - Poursuivez la réanimation si la respiration est absente ou anormale
 
-- Placez-la en position latérale de sécurité si elle respire normalement et n'a pas subi de choc ou de chute
+- Inconsciente mais respirant normalement : position latérale de sécurité. En cas de choc, de chute ou de cause inconnue, laissez-la sur le dos, sauf vomissement, régurgitation ou consigne des secours
 
 ### Ce qu’il ne faut pas faire
 
@@ -38192,7 +38192,7 @@ Vos sens ne vous préviendront pas. Le CO n’a ni odeur, ni couleur, ni goût. 
 
 - Pas obligatoire, mais fortement recommandé : en France, seul le détecteur de fumée est obligatoire dans les logements (depuis 2015). Le détecteur de CO reste volontaire, mais il est vivement conseillé dès que le logement compte un appareil à combustion : chaudière gaz ou fioul, chauffe-eau gaz, poêle, cheminée, insert, cuisinière à gaz, chauffage d’appoint, garage attenant.
 
-- Un détecteur de fumée ne détecte pas le CO. Il faut deux détecteurs distincts : un pour la fumée (norme NF EN 14604), un pour le CO (norme NF EN 50291-1). Ils ne se placent pas au même endroit : lors d'une enquête publiée en mars 2025, la DGCCRF signale le retrait du marché d'un modèle à double fonction. Voir aussi notre guide détecteur de fumée.
+- Un détecteur de fumée ne détecte pas le CO. Celui de fumée est obligatoire dans les logements, celui de CO est facultatif. Si vous vous équipez, choisissez deux appareils distincts : un pour la fumée (norme NF EN 14604), un pour le CO (norme NF EN 50291-1). Ils ne se placent pas au même endroit : lors d'une enquête publiée en mars 2025, la DGCCRF signale le retrait du marché d'un modèle à double fonction. Voir aussi notre guide détecteur de fumée.
 
 - Il donne l’alerte selon la concentration et la durée d’exposition : la norme NF EN 50291 impose une alarme à 50 ppm de CO en 60 à 90 minutes, à 100 ppm en 10 à 40 minutes et à 300 ppm en moins de 3 minutes. Des symptômes peuvent apparaître avant l’alarme : le détecteur complète, sans les remplacer, l’aération et l’entretien des appareils.
 
@@ -38318,7 +38318,7 @@ Maux de tête, fatigue, nausées et vertiges, souvent chez plusieurs personnes d
 
 Quelle est la durée de vie d’un détecteur de monoxyde de carbone ?
 
-En général 7 à 10 ans : le capteur s’use. La date de remplacement est indiquée sur l’appareil. Testez-le chaque mois avec le bouton de test.
+En général 7 à 10 ans : le capteur s’use. La date de remplacement est indiquée sur l’appareil. Testez-le à la fréquence indiquée dans sa notice.
 
 Le monoxyde de carbone est-il plus lourd ou plus léger que l’air ?
 
