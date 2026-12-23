@@ -6,10 +6,18 @@ P = 'app.thesurvivaliste.prep'; A = 'https://appassets.androidplatform.net/asset
 def adb(c): return subprocess.run(['adb', 'shell', c], capture_output=True, text=True, timeout=90).stdout.strip()
 def brancher():
     pages = json.load(urllib.request.urlopen('http://127.0.0.1:9222/json'))
-    return websocket.create_connection([p for p in pages if p['type'] == 'page'][0]['webSocketDebuggerUrl'], suppress_origin=True, timeout=40)
+    return websocket.create_connection([p for p in pages if p['type'] == 'page'][0]['webSocketDebuggerUrl'], suppress_origin=True, timeout=25)
 w = brancher()
 n = 0
 def js(e, geste=False):
+    """Évalue dans la page ; si le téléphone virtuel se fige, remet l'appli devant et réessaie deux fois."""
+    global w
+    for k in range(3):
+        try: return evalue(e, geste)
+        except (TimeoutError, OSError, websocket.WebSocketException):
+            if k == 2: raise
+            adb('am start -n %s/fr.tousprets.app.MainActivity' % P); time.sleep(5); w = brancher()
+def evalue(e, geste):
     global n; n += 1
     w.send(json.dumps({'id': n, 'method': 'Runtime.evaluate', 'params': {'expression': e, 'returnByValue': True, 'awaitPromise': True, 'userGesture': geste}}))
     while True:
