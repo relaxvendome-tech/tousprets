@@ -1,11 +1,12 @@
 # tousprets.fr — contenu public et gratuit : moteurs de recherche et assistants IA bienvenus.
 # Citation encouragée avec lien vers la page source. Index pour IA : /llms.txt
-# Un robot nommé n'applique que son propre groupe : /_outils/ (fichiers de travail) est donc exclu dans chacun.
+# Un robot nommé n'applique que son propre groupe : /_outils/ (fichiers de travail) est donc exclu dans chacun,
+# avant « Allow », car certains robots s'arrêtent à la première règle qui correspond.
 
 # Règle générale
 User-agent: *
-Allow: /
 Disallow: /_outils/
+Allow: /
 
 # Moteurs de recherche
 User-agent: Googlebot
@@ -27,8 +28,8 @@ User-agent: Yeti
 User-agent: Daum
 User-agent: SeznamBot
 User-agent: NaverBot
-Allow: /
 Disallow: /_outils/
+Allow: /
 
 # Recherche et réponses par IA : affichent une réponse avec un lien vers la page (ne servent pas, en principe, à entraîner un modèle)
 User-agent: OAI-SearchBot
@@ -48,8 +49,8 @@ User-agent: Kimi
 User-agent: Doubao
 User-agent: Mistral-AI
 User-agent: ChatGLM-Spider
-Allow: /
 Disallow: /_outils/
+Allow: /
 
 # Collecte pour l’entraînement des modèles : autorisée aussi, par choix. Pour s’y opposer sans quitter la recherche IA, remplacer ici « Allow: / » par « Disallow: / »
 User-agent: GPTBot
@@ -72,8 +73,8 @@ User-agent: Timpibot
 User-agent: Kangaroo Bot
 User-agent: YandexAdditional
 User-agent: YandexAdditionalBot
-Allow: /
 Disallow: /_outils/
+Allow: /
 
 Sitemap: https://tousprets.fr/sitemap.xml
 Sitemap: https://tousprets.fr/flux.xml
