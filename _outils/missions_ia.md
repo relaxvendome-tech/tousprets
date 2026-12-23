@@ -11,12 +11,13 @@ Quota atteint : passer à l'IA suivante ; si toutes sont à sec, publier ce qui 
 2. `git fetch --unshallow 2>/dev/null; pip install --break-system-packages -q pillow; . _outils/installer_exiftool.sh; mkdir -p ../lot`
 
 ## A. Quatorze photos
-Pour chaque entrée de `_outils/photos_ia.json` dont `img/photos/SLUG-guide.jpg` n'existe pas encore :
+Pour chaque entrée de `_outils/photos_ia.json` dont `img/photos/SLUG-guide.jpg` n'existe pas encore (si certaines existent déjà, une autre session a commencé : partir de la fin de la liste) :
 1. Ouvrir, dans cet ordre de préférence : https://huggingface.co/spaces/Tongyi-MAI/Z-Image-Turbo (modèle chinois d'Alibaba ; format 16:9, 1280×720), puis ChatGPT, puis Qwen.
 2. Coller le champ `demande` tel quel et attendre l'image.
 3. La regarder : mains, flamme et objets crédibles, aucun texte, aucune marque, aucun visage reconnaissable, geste sûr (réchaud dehors, bombe lacrymogène que personne ne tient).
    Un défaut : refaire une fois. Deuxième échec : noter le guide et passer au suivant.
-4. L'afficher en grand, capturer l'image seule (1 000 pixels de large au minimum) et copier la capture dans `../lot/SLUG.jpg`.
+4. Ouvrir l'adresse de l'image seule dans un onglet pour qu'elle remplisse la fenêtre, faire une capture d'écran de cet onglet,
+   puis `python3 _outils/recadrer_capture.py SLUG` : la dernière capture est recadrée et rangée dans `../lot/SLUG.jpg`.
 5. Si la photo montre autre chose que prévu, corriger `alt` dans `photos_ia.json`.
 
 Toutes les cinq photos : `python3 _outils/photos_lot.py ../lot`, étape C, puis vider `../lot`.
