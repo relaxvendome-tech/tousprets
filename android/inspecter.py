@@ -96,8 +96,10 @@ systeme('SMS au 114', "location.href='sms:114?body=Essai'", ['messaging', 'mms',
 systeme('Partage', "navigator.share({title:'Essai',text:'Essai',url:'https://tousprets.fr/'})", ['chooser', 'resolver'])
 systeme('Impression', "window.print()", ['print'], 8)
 systeme('Ma position : demande d’autorisation', "navigator.geolocation.getCurrentPosition(()=>{},()=>{})", ['permission'])
-va('index.html'); js("showScreen('prep')"); time.sleep(1); adb('input keyevent 4'); time.sleep(2)
-v = js("document.querySelector('#screen-home').offsetParent?'accueil':'autre écran'"); verifie('Bouton retour depuis Ma préparation', '%s, appli %s' % (v, 'ouverte' if P in devant() else 'fermée'), v == 'accueil' and P in devant())
+# Avec un vrai appui : Chrome saute, au retour, les écrans ouverts sans geste de l'utilisateur
+va('index.html'); js("[...document.querySelectorAll('nav.bottom button,nav.bottom a')].find(b=>/Ma préparation/.test(b.innerText)).click()", True); time.sleep(2)
+v0 = js("!!document.querySelector('#screen-prep')?.offsetParent"); adb('input keyevent 4'); time.sleep(2)
+v = js("document.querySelector('#screen-home')?.offsetParent?'accueil':'autre écran ('+location.pathname.split('/').pop()+location.hash+')'"); v = v if v0 is True else 'Ma préparation non ouverte'; verifie('Bouton retour depuis Ma préparation', '%s, appli %s' % (v, 'ouverte' if P in devant() else 'fermée'), v == 'accueil' and P in devant())
 js("(()=>{const m=__tpMuet,l=__tpLu;window.__tpMuet=()=>{window.__voie='voix française absente du téléphone virtuel, bouton réinitialisé';m()};window.__tpLu=i=>{window.__voie='phrase lue par la voix d’Android';l(i)};speechSynthesis.speak(new SpeechSynthesisUtterance('Appelez le 15 ou le 112.'))})()", True); time.sleep(12)
 v = js("window.__voie||'aucune réponse'"); verifie('Lecture vocale', v, v != 'aucune réponse')
 verifie('Données conservées', js("localStorage.getItem('essai')"), js("localStorage.getItem('essai')") == '1')
