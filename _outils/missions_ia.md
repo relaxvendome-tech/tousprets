@@ -23,7 +23,7 @@ Pour chaque entrée de `_outils/photos_ia.json` dont `img/photos/SLUG-guide.jpg`
 Toutes les cinq photos : `python3 _outils/photos_lot.py ../lot`, étape C, puis vider `../lot`.
 
 ## B. Relecture par une autre IA
-Guides, dans l'ordre : ceux de la première colonne de `_outils/RELECTURE_PROFESSIONNELLE.md` (santé, secours, droit), puis les quatorze guides de la partie A (déjà vérifiés une fois le 23 décembre 2026).
+Guides, dans l'ordre : ceux de la première colonne de `_outils/RELECTURE_PROFESSIONNELLE.md` (santé, secours, droit), sauf `risque-suicidaire-aider-proche`, réservé à un professionnel, puis les quatorze guides de la partie A (déjà vérifiés une fois le 23 décembre 2026).
 Utiliser DeepSeek, puis Qwen ou Kimi, ChatGPT en dernier. Passer de l'une à l'autre quand un quota gratuit est atteint, et continuer tant qu'il reste des guides et des quotas.
 « Lis https://tousprets.fr/SLUG.html. Donne au plus 6 lignes : phrase exacte à corriger | pourquoi | phrase proposée | source officielle française ou européenne avec son adresse exacte et le passage utile.
 Seulement des erreurs de fait ou des consignes dangereuses. Si tout est juste, réponds « rien à corriger ». N'invente aucune source. »
