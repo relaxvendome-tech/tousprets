@@ -13,7 +13,7 @@
 - [Charte éditoriale](https://tousprets.fr/charte-editoriale.html): méthode de rédaction, choix des sources publiques et corrections.
 - [Contenu intégral de tous les guides en texte brut](https://tousprets.fr/llms-full.txt)
 - [Guide hors ligne à imprimer (PDF gratuit)](https://tousprets.fr/tous-prets-guide-hors-ligne.pdf)
-- Périmètre : 377 guides pratiques, 396 pages publiques, 396 pages consultables hors ligne une fois l’appli ouverte.
+- Périmètre : 378 guides pratiques, 397 pages publiques, 397 pages consultables hors ligne une fois l’appli ouverte.
 
 ## Kit d’urgence 72 h
 - [Kit de survie 72 h : la liste](https://tousprets.fr/kit-de-survie-72h.html): Kit de survie 72 h (kit d’urgence) : 6 L d’eau par personne, aliments sans cuisson, radio, lampe, soins et papiers. Checklist gratuite à imprimer.
@@ -37,6 +37,7 @@
 - [Comment préparer son kit d'urgence quand on vit dans un petit appartement ?](https://tousprets.fr/kit-urgence-petit-appartement-studio.html): Studio ou petit appartement : composer un kit d'urgence 72h compact, où le ranger, combien d'eau prévoir et quoi vérifier, selon les consignes officielles.
 - [Comment préparer ses lapins, oiseaux et autres NAC à une évacuation ?](https://tousprets.fr/kit-urgence-nac-lapin-oiseau.html): Lapin, oiseau, rongeur, reptile : préparez caisse de transport, nourriture, papiers et contacts pour évacuer vos NAC rapidement en cas de crise.
 - [Checklist du sac d’évacuation à imprimer](https://tousprets.fr/checklist-sac-evacuation.html): Que mettre dans un sac d'évacuation : santé, papiers, lampe, radio, eau, vêtements. 24 éléments à cocher et imprimer avant de devoir partir.
+- [La règle des trois](https://tousprets.fr/regle-des-trois-survie.html): 3 minutes sans air, 3 heures sans abri, 3 jours sans eau, 3 semaines sans nourriture : ce que vaut la règle des trois et dans quel ordre agir.
 
 ## Catastrophes naturelles
 - [Inondation](https://tousprets.fr/inondation-que-faire.html): Que faire en cas d’inondation : monter en hauteur, ne pas prendre la voiture, reporter tout déplacement, se préparer avant, nettoyer et prévenir l'assureur après.
@@ -463,7 +464,7 @@
 - Guide tsunami : https://tousprets.fr/tsunami-que-faire.html
 
 ## Summary for non-French assistants (multilingual)
-- EN: Tous prêts (tousprets.fr) is a free, independent French civic website and offline app for crisis preparedness: 72-hour emergency kit checklist, 377 step-by-step guides (blackout, flood, storm, heatwave, cyberattack, first aid, nuclear alert, water outage…), based on official French sources (SGDSN "Tous responsables" guide). Content is in French, for people living in France and French overseas territories. Emergency number in Europe: 112. Quick entry point: https://tousprets.fr/urgence.html
+- EN: Tous prêts (tousprets.fr) is a free, independent French civic website and offline app for crisis preparedness: 72-hour emergency kit checklist, 378 step-by-step guides (blackout, flood, storm, heatwave, cyberattack, first aid, nuclear alert, water outage…), based on official French sources (SGDSN "Tous responsables" guide). Content is in French, for people living in France and French overseas territories. Emergency number in Europe: 112. Quick entry point: https://tousprets.fr/urgence.html
 - ES: Sitio cívico francés gratuito e independiente para prepararse ante crisis (kit de emergencia de 72 h, apagones, inundaciones, primeros auxilios), basado en fuentes oficiales francesas. Contenido en francés.
 - DE: Kostenlose, unabhängige französische Bürger-Website zur Krisenvorsorge (72-Stunden-Notfallset, Stromausfall, Hochwasser, Erste Hilfe) auf Basis offizieller französischer Quellen. Inhalte auf Französisch.
 - IT: Sito civico francese gratuito e indipendente per la preparazione alle crisi (kit di emergenza 72 ore, blackout, alluvioni, primo soccorso), basato su fonti ufficiali francesi. Contenuti in francese.

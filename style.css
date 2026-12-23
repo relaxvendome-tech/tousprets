@@ -1138,3 +1138,9 @@ main :is(p,li,td,dd,a){overflow-wrap:break-word}
 /* v370 : place du bouton « Écouter ce guide » (nav.js) réservée d'avance, pour que la page ne bouge pas à son arrivée */
 @media screen and (scripting:enabled){main:has(section.essentiel) .lead:first-of-type,main:has(#faq) .lead:first-of-type{padding-bottom:56px}}
 .limite-ed{margin:10px 0 0;padding:10px 12px;border-left:3px solid var(--border);font-size:var(--fs-meta);line-height:1.5;color:var(--muted)}
+
+/* v375 : schémas explicatifs, jamais recadrés (figure.guide-photo.schema) */
+#contenu .guide-photo.schema{max-width:860px}
+#contenu .guide-photo.schema img{aspect-ratio:auto;max-height:none;object-fit:contain;background:none}
+/* tableaux de 2 ou 3 colonnes : tiennent dans la largeur du téléphone, sans défilement */
+@media (max-width:640px){main .tscroll>table.tbl-fit{min-width:0}}

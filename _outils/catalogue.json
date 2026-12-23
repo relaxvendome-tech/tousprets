@@ -1,9 +1,9 @@
 {
  "_lisez": "Rubrique, type et titre court des pages. Compteurs calculés par catalogue.py. Type « guide » : compté et affiché dans tous-les-guides.html ; « service » : le reste.",
  "compteurs": {
-  "urls_publiques": 396,
-  "guides": 377,
-  "hors_ligne": 396
+  "urls_publiques": 397,
+  "guides": 378,
+  "hors_ligne": 397
  },
  "pages": {
   "accessibilite.html": {
@@ -1810,6 +1810,12 @@
    "rubrique": "vulnerables",
    "titre": "Comment s’inscrire au registre communal des personnes vulnérables ?",
    "publics": "fragiles"
+  },
+  "regle-des-trois-survie.html": {
+   "type": "guide",
+   "rubrique": "kit",
+   "titre": "La règle des trois",
+   "visuel": "graphique"
   },
   "renouveler-stock-kit-urgence-rotation.html": {
    "type": "guide",
