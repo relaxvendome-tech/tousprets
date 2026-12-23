@@ -5,11 +5,11 @@
 ---
 
 ## Kit de survie 72h : la liste complète
-URL : https://tousprets.fr/kit-de-survie-72h.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-15
+URL : https://tousprets.fr/kit-de-survie-72h.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-23
 
-Un kit de survie 72 h (le « kit d'urgence » du guide public « Tous responsables ») est la réserve qui permet à un foyer de tenir seul les trois premiers jours d'une crise : coupure de courant ou black-out, inondation, tempête. L'essentiel : 6 litres d'eau par personne, des aliments sans cuisson, une lampe, une radio à piles, vos médicaments et vos papiers.
+La liste du kit de survie 72 h (« kit d'urgence » du guide public « Tous responsables »), par personne : 6 litres d'eau, des repas sans cuisson, une lampe et des piles, une radio à piles, une trousse de secours, vos médicaments, des vêtements chauds, vos papiers et un peu d'argent liquide. De quoi tenir trois jours, même pendant un black-out.
 
-Par l’éditeur de Tous prêts · Mis à jour le 15 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
 - Lecture : 6 min
 
@@ -49,7 +49,7 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
 ### Kit de survie 72h (kit d'urgence) : la liste, besoin par besoin
 
-Les quantités pour votre foyer : l'eau selon le guide public « Tous responsables » (6 litres par personne pour 72 h, soit 2 litres par jour), les repas sur la base de 3 par jour.
+Les quantités pour votre foyer : l'eau selon le guide public « Tous responsables » (6 litres par personne pour 72 h, soit 2 litres par jour), les repas sur la base de 3 par jour. Ce que demande l'État, et si le kit est distribué : kit d'urgence 72h du gouvernement, gratuit ou fake ?
 
 Foyer | Eau pour 72 h | Repas sans cuisson
 
@@ -173,12 +173,12 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Kit d'urgence 72h du gouvernement : pourquoi le préparer, et est-il gratuit ?
-URL : https://tousprets.fr/kit-urgence-72h-gouvernement.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-08
+## Kit d'urgence 72h du gouvernement : gratuit, pourquoi, fake ou pas ?
+URL : https://tousprets.fr/kit-urgence-72h-gouvernement.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-23
 
-Le kit d’urgence 72h du gouvernement est un sac à préparer soi-même pour vivre 3 jours en autonomie, chez soi ou en cas d’évacuation, et à garder facilement accessible. Le guide officiel « Tous responsables » est gratuit, pas le matériel : commencez par ce que vous avez déjà. Pour trois jours, prévoyez notamment de l’eau, des repas sans cuisson, une lampe et une radio à piles. Consulter la liste officielle de Géorisques.
+Le kit d’urgence 72h du gouvernement n’est pas un fake : le guide officiel « Tous responsables » (SGDSN, 2025) invite chaque foyer à pouvoir tenir trois jours en autonomie. Le guide est gratuit, mais aucun kit n’est distribué : vous le composez vous-même avec de l’eau, des repas sans cuisson, une lampe et une radio à piles. Liste officielle sur Géorisques.
 
-Par l’éditeur de Tous prêts · Mis à jour le 8 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
 - Catégorie : Le kit d'urgence 72 h
 
@@ -212,11 +212,15 @@ Inondation, tempête, panne d'électricité géante, cyberattaque : pendant les 
 
 Ce n'est pas une obligation, c'est une recommandation. Elle vaut pour tous : en appartement, en maison, avec des enfants, des animaux ou une personne âgée.
 
-### Gratuit : le guide oui, le kit non
+### Le kit d'urgence du gouvernement, vrai ou fake ?
+
+Vrai. La recommandation figure dans le guide publié par le SGDSN le 20 novembre 2025, et la liste du kit sur info.gouv.fr. Ce qui est faux : les messages qui promettent un kit offert ou vendu par l'État.
+
+### Le kit est-il gratuit ? Quel est son prix ?
 
 - Le guide est gratuit : il se télécharge sur le site du SGDSN (publication « Tous responsables ») et sur la page du Gouvernement consacrée au guide. Voir où télécharger le PDF.
 
-- Le kit n'est pas distribué : l'État donne une liste à constituer soi-même. Beaucoup d'éléments sont déjà à la maison ; pour le reste, voir le kit à petit budget.
+- Le kit n'est pas distribué : l'État donne une liste à constituer soi-même. Beaucoup d'éléments sont déjà à la maison ; pour le reste, voir le kit à petit budget. Le guide ne fixe aucun prix ni budget.
 
 - Attention aux faux « kits gratuits » : un SMS ou un site qui vous promet un kit offert par l'État et demande vos coordonnées ou un paiement est une arnaque. Ne cliquez pas, signalez le SMS au 33700. Voir comment repérer et signaler l'arnaque.
 
@@ -232,7 +236,7 @@ Ce n'est pas une obligation, c'est une recommandation. Elle vaut pour tous : en 
 
 - Connaître les risques près de chez soi
 
-- Reconnaître les alertes : sirène, FR-Alert. Chaque premier mercredi du mois, la sirène retentit pour un essai d'une minute et quarante et une secondes. Le signal national d'alerte réel est composé de trois cycles d'une minute et quarante et une secondes, séparés par un silence de cinq secondes, et la fin d'alerte est un son continu de trente secondes : ne confondez pas l'essai mensuel avec un vrai déclenchement. ; l'alerte réelle, elle, comporte trois cycles entrecoupés de cinq secondes de silence, et la fin d'alerte est signalée par un son continu de 30 secondes.
+- Reconnaître les alertes : sirène, FR-Alert. Chaque premier mercredi du mois, la sirène retentit pour un essai d'une minute et quarante et une secondes. Le signal national d'alerte réel est composé de trois cycles d'une minute et quarante et une secondes, séparés par un silence de cinq secondes, et la fin d'alerte est un son continu de trente secondes : ne confondez pas l'essai mensuel avec un vrai déclenchement.
 
 ### 🤝Tous engagés
 
@@ -260,7 +264,7 @@ Ce n'est pas une obligation, c'est une recommandation. Elle vaut pour tous : en 
 
 - Médicaments et ordonnances
 
-La liste détaillée : kit de survie 72h, la liste complète.
+La liste détaillée, objet par objet : kit de survie 72h, la liste complète.
 
 ### À savoir
 
@@ -276,7 +280,7 @@ Non. Le guide « Tous responsables » est une recommandation du Gouvernement à 
 
 Le kit d'urgence 72h du gouvernement est-il gratuit ?
 
-Le guide donne une liste à constituer soi-même ; il ne prévoit pas de distribution de kit. Méfiez-vous des offres présentées comme « kit officiel » payant.
+Le guide est gratuit, le kit non : le guide donne une liste à constituer soi-même et ne prévoit aucune distribution. Méfiez-vous des offres présentées comme « kit officiel » payant.
 
 Où lire le guide officiel ?
 
@@ -319,12 +323,12 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Que mettre dans un kit d'urgence ?
-URL : https://tousprets.fr/que-mettre-dans-un-kit-d-urgence.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-08
+## Que mettre dans un kit d'urgence ? Les 6 familles d'objets
+URL : https://tousprets.fr/que-mettre-dans-un-kit-d-urgence.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-23
 
-Un kit d'urgence aide à faire face aux 72 premières heures d'une situation de crise en attendant l'organisation des secours ou les consignes des autorités. Voici ce qu'il doit contenir, sans rien acheter d'inutile.
+Dans un kit d'urgence, mettez six familles d'objets : eau et nourriture sans cuisson, lumière et chaleur, moyens de s'informer (radio à piles), santé (trousse, traitements, ordonnances), papiers et argent liquide, et ce dont chaque membre du foyer a besoin. L'objectif : tenir 72 heures en attendant les secours.
 
-Par l’éditeur de Tous prêts · Mis à jour le 8 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
 - Catégorie : Le kit d'urgence 72 h
 
@@ -364,7 +368,7 @@ Chaque petit pas compte.
 
 Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
-En bref : un kit d'urgence réunit de quoi tenir 72 heures sans aide : 6 litres d'eau par personne, des aliments sans cuisson, une lampe et des piles, une radio à piles, une trousse de soins avec vos médicaments, des papiers importants en copie et un peu d'argent liquide. Rangez-le à un endroit connu de tous.
+En bref : partez de ce que vous avez déjà chez vous, complétez ce qui manque et rangez le tout à un endroit connu de tous. Pour les quantités par foyer, voir la liste complète du kit de survie 72h.
 
 ### Les 6 familles d'objets à prévoir
 
@@ -471,16 +475,16 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Kit d'urgence 72h : la liste à imprimer (checklist)
-URL : https://tousprets.fr/checklist-kit-urgence-72h.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-14
+## Checklist du kit d'urgence 72h à imprimer (PDF gratuit)
+URL : https://tousprets.fr/checklist-kit-urgence-72h.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-23
 
 Tous prêts · Checklist du kit d'urgence 72 h · tousprets.fr/checklist-kit-urgence-72h.html
 
-Kit d'urgence 72 h, la liste : 6 litres d'eau potable par personne, de la nourriture sans cuisson, une radio à piles, une lampe de poche et ses piles, une trousse de premiers secours, vos médicaments, un chargeur de téléphone, de l'argent liquide, des photocopies de papiers, un double des clés et des vêtements chauds. Imprimez cette page (Ctrl + P, ou Partager › Imprimer sur téléphone) et cochez au fur et à mesure. Pour une liste adaptée à votre foyer, utilisez l'appli.
+Cette checklist du kit d'urgence 72h s'imprime (Ctrl + P, ou Partager › Imprimer sur téléphone) ou se télécharge en PDF gratuit. Cochez l'eau (6 litres par personne), la nourriture sans cuisson, la radio, la lampe, les soins, les papiers et l'argent liquide. Explications dans la liste complète du kit de survie 72h.
 
 📄 Télécharger le guide hors ligne (PDF gratuit, 138 pages)
 
-Par l’éditeur de Tous prêts · Mis à jour le 14 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
 - Catégorie : Le kit d'urgence 72 h
 
@@ -615,12 +619,12 @@ Trouver votre département : checklist PDF, préfecture et risques locaux
 
 ---
 
-## Kit de survie du gouvernement en PDF : le guide officiel et la liste à imprimer
-URL : https://tousprets.fr/kit-de-survie-gouvernement-pdf.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-21
+## Kit de survie du gouvernement en PDF : télécharger le guide officiel
+URL : https://tousprets.fr/kit-de-survie-gouvernement-pdf.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-23
 
-Kit de survie gouvernement : le « kit de survie » du gouvernement est le guide « Tous responsables », publié par le SGDSN le 20 novembre 2025. Le PDF officiel est gratuit sur sgdsn.gouv.fr et info.gouv.fr, en version standard, FALC, impression et anglais. Il demande un kit pour tenir 72 heures, dont 6 litres d'eau par personne. Liens officiels et checklist à imprimer ci-dessous.
+Le « kit de survie » du gouvernement en PDF est le guide « Tous responsables », publié par le SGDSN le 20 novembre 2025. Il se télécharge gratuitement sur sgdsn.gouv.fr, en version standard, FALC, impression ou anglaise, et demande de pouvoir tenir 72 heures, avec 6 litres d'eau par personne.
 
-Par l’éditeur de Tous prêts · Mis à jour le 21 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
 - Catégorie : Le kit d'urgence 72 h
 
@@ -644,11 +648,9 @@ Par l’éditeur de Tous prêts · Mis à jour le 21 décembre 2026
 
 Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
-### Kit de survie du gouvernement : fake ou pas ?
+### Reconnaître le vrai PDF officiel
 
-Non, ce n’est pas un fake. Le Secrétariat général de la défense et de la sécurité nationale (SGDSN) a publié le 20 novembre 2025 le guide « Tous responsables », qui recommande un kit d’urgence pour tenir 72 heures. Le guide est gratuit : un SMS ou un site qui fait payer un « kit officiel » est une arnaque.
-
-Vérifiez toujours sur sgdsn.gouv.fr ou info.gouv.fr, et lisez comment repérer l’arnaque au faux kit gratuit. Tous prêts est un site citoyen indépendant, sans lien avec l’État.
+Le PDF officiel est gratuit et se télécharge sur sgdsn.gouv.fr ou info.gouv.fr. Un SMS ou un site qui le fait payer, ou qui vend un « kit officiel », est une arnaque. Un doute sur l'annonce elle-même ? Voir le kit d'urgence du gouvernement, vrai ou fake. Tous prêts est un site citoyen indépendant, sans lien avec l'État.
 
 ### Télécharger le PDF officiel « Tous responsables »
 
@@ -682,7 +684,7 @@ Date de publication | 20 novembre 2025
 
 Prix | Gratuit
 
-Versions | PDF standard, version FALC « facile à lire et à comprendre », version pour impression, version anglaise All Responsible Guide
+Versions | PDF standard (environ 14 Mo), FALC, facile à lire et à comprendre (moins de 1 Mo), pour impression (environ 15 Mo), anglais, All Responsible Guide (environ 15 Mo)
 
 Où le télécharger | sgdsn.gouv.fr et info.gouv.fr
 
@@ -788,10 +790,6 @@ Existe-t-il un « kit officiel » du gouvernement à acheter ?
 
 Non. Le guide donne une liste à constituer soi-même. Méfiez-vous des offres payantes présentées comme « kit officiel ».
 
-Le kit de survie du gouvernement, fake ou pas ?
-
-Ce n'est pas une fausse information. Le gouvernement a bien publié le 20 novembre 2025 le guide « Tous responsables » (SGDSN), qui recommande un kit d'urgence pour tenir 72 heures. En revanche, un SMS ou un site qui propose un « kit gratuit du gouvernement » contre un paiement est une arnaque : comment la reconnaître et la signaler.
-
 Tous prêts est-il le site officiel ?
 
 Non. Tous prêts est une initiative citoyenne indépendante. Nous renvoyons vers le PDF officiel et proposons une checklist gratuite pour passer à l'action.
@@ -810,11 +808,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Kit de survie 72h pas cher : le faire soi-même
-URL : https://tousprets.fr/kit-de-survie-72h-pas-cher.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/kit-de-survie-72h-pas-cher.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-23
 
-Pas besoin d'acheter un kit tout fait. La liste du guide officiel se compose surtout d'objets courants, souvent déjà dans vos placards.
+Un kit de survie 72 h se constitue à petit prix, sans kit tout fait : lampe, couteau, vêtements chauds, médicaments et copies des papiers sont souvent déjà chez vous. Il reste surtout à acheter l'eau (6 litres par personne), des aliments sans cuisson, des piles, une radio et une couverture de survie.
 
-Par l’éditeur de Tous prêts · Mis à jour le 8 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
 - Catégorie : Le kit d'urgence 72 h
 
@@ -895,6 +893,10 @@ Ajoutez un ou deux éléments à chaque course. En quelques semaines, le kit est
 Informations pratiques, sources officielles (guide « Tous responsables » (SGDSN, 2025)). Elles ne remplacent pas les consignes des autorités. En cas d'urgence, appelez le 112 et suivez les consignes de la préfecture, de la radio et de FR-Alert.
 
 Pour ne pas être pris au dépourvu, préparez à l'avance votre kit de survie 72h : eau, nourriture, lampe, radio et papiers, de quoi tenir trois jours.
+
+### Existe-t-il un kit de survie gratuit ?
+
+L'État ne distribue pas de kit : il publie gratuitement la liste et des conseils, à réunir soi-même. La liste du kit 72 h à imprimer est gratuite elle aussi. Un message qui propose un « kit gratuit » contre des frais d'envoi doit alerter : vérifier et signaler cette arnaque.
 
 ### Questions fréquentes
 
@@ -1058,11 +1060,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Sac de secours : que mettre dedans pour partir vite ?
-URL : https://tousprets.fr/sac-de-secours.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-15
+URL : https://tousprets.fr/sac-de-secours.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-23
 
-Un sac d'évacuation contient de quoi tenir 72 heures : eau et aliments sans cuisson, médicaments et ordonnances, copies des papiers dans une pochette étanche, argent liquide, lampe, radio à piles, chargeur, vêtements chauds et couverture de survie. Le guide officiel prévoit 6 litres d'eau par personne pour le kit complet, gardé à la maison.
+Un sac de secours, ou sac d'urgence, est un sac prêt près de la porte, que l'on emporte si l'on doit quitter son logement. Il réunit eau pour le trajet, aliments sans cuisson, médicaments et ordonnances, copies des papiers, argent liquide, lampe, radio à piles, vêtements chauds et couverture de survie.
 
-Par l’éditeur de Tous prêts · Mis à jour le 15 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
 - Catégorie : Le kit d'urgence 72 h
 
@@ -1154,6 +1156,8 @@ Le guide officiel parle d'un seul « kit d'urgence », à garder à portée de m
 
 - Enfants : doudou, un jeu
 
+Pour vérifier point par point ce qu'il faut mettre dans un sac d'évacuation, utilisez la checklist du sac d'évacuation à cocher.
+
 ### Au moment de partir
 
 - Suivez les consignes des autorités (radio, FR-Alert, secours) et l'itinéraire indiqué.
@@ -1164,9 +1168,9 @@ Le guide officiel parle d'un seul « kit d'urgence », à garder à portée de m
 
 - Ne revenez pas chez vous avant l'autorisation des autorités.
 
-### Faut-il acheter un kit tout fait ?
+### Faut-il acheter un sac de secours rempli ?
 
-Non. La plupart des objets sont déjà à la maison. Un kit acheté n'est ni obligatoire ni « officiel » : le gouvernement ne vend ni ne certifie de kit.
+Non. La plupart des objets sont déjà à la maison. Un kit acheté n'est ni obligatoire ni « officiel » : le gouvernement ne vend ni ne certifie de kit. Un sac vendu rempli reste à compléter avec vos médicaments et les copies de vos papiers : voyez, par exemple, la composition du Catakit de la Croix-Rouge.
 
 ### Où le ranger
 
@@ -1192,7 +1196,7 @@ Quel sac utiliser ?
 
 Un sac à dos solide ou une caisse étanche que vous pouvez porter facilement.
 
-Que mettre dans un sac d'évacuation ?
+Que mettre dans un sac de secours ?
 
 Pour 72 heures : eau et aliments sans cuisson, médicaments et ordonnances, copies des papiers dans une pochette étanche, argent liquide, lampe et radio à piles avec piles de rechange, chargeur, vêtements chauds et couverture de survie.
 
@@ -1220,11 +1224,11 @@ Checklist du sac d’évacuation à cocher et imprimer
 ---
 
 ## Kit d'urgence en voiture : obligations, hiver et neige
-URL : https://tousprets.fr/kit-urgence-voiture.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-16
+URL : https://tousprets.fr/kit-urgence-voiture.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-23
 
 En voiture, le gilet de haute visibilité et le triangle de présignalisation sont obligatoires. Du 1er novembre au 31 mars dans les zones concernées, des équipements hiver s'ajoutent. Complétez votre véhicule avec quelques affaires utiles et sachez réagir si vous êtes bloqué dans la neige.
 
-Par l’éditeur de Tous prêts · Mis à jour le 16 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
 - Catégorie : Protéger son foyer
 
@@ -1266,7 +1270,7 @@ Gilet de haute visibilité | Obligatoire à bord du véhicule | À porter avant 
 
 Triangle de présignalisation | Obligatoire à bord du véhicule | Signaler un véhicule immobilisé sur la chaussée (sauf mise en danger manifeste)
 
-Équipements hiver | Du 1er novembre au 31 mars dans les zones désignées par arrêté préfectoral | Quatre pneus hiver (marquage 3PMSF) ou détention de chaînes ou chaussettes à neige permettant d'équiper au moins deux roues motrices, selon les règles de la loi Montagne II. Dans les communes concernées, l'obligation s'applique du 1er novembre au 31 mars ; le non-respect expose à une amende de 135 € et à une immobilisation possible du véhicule, selon le décret n° 2020-1264 du 16 octobre 2020.
+Équipements hiver | Du 1er novembre au 31 mars dans les zones désignées par arrêté préfectoral | Quatre pneus hiver (marquage 3PMSF) ou détention de chaînes ou chaussettes à neige permettant d'équiper au moins deux roues motrices, selon les règles de la loi Montagne II. Dans les communes concernées, l'obligation s'applique du 1er novembre au 31 mars ; elle découle du décret n° 2020-1264 du 16 octobre 2020. Selon la réponse du ministère de l'Intérieur publiée le 12 février 2026, elle était alors appliquée sans sanction, faute de décret ; vérifiez la règle en vigueur avant l'hiver.
 
 Vérifiez les communes concernées par l'obligation hivernale et la signalisation locale sur service-public.gouv.fr avant de prendre la route.
 
@@ -1328,11 +1332,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Sac d'urgence de la Croix-Rouge (Catakit) : contenu, avis et ce qu'il faut ajouter
-URL : https://tousprets.fr/sac-urgence-croix-rouge-catakit.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/sac-urgence-croix-rouge-catakit.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-23
 
-Le Catakit est le sac d'urgence prêt à l'emploi vendu par la Croix-Rouge française depuis avril 2026. Il couvre bien les secours, la signalisation et la protection, mais il ne contient ni eau à boire ni nourriture, ni vos papiers : voici son contenu complet et la liste de ce qu'il faut ajouter pour tenir 72 heures.
+Le Catakit est le sac d'urgence vendu par la Croix-Rouge française depuis avril 2026 : 79,90 € en version solo, 149,90 € en version famille. Il contient de quoi se soigner, se protéger, se signaler et traiter l'eau, mais ni eau à boire, ni nourriture, ni vos papiers : ils sont à ajouter.
 
-Par l’éditeur de Tous prêts · Mis à jour le 8 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
 - Catégorie : Le kit d'urgence 72 h
 
@@ -1374,7 +1378,7 @@ Famille | 149,90 € | le même principe, avec les accessoires doublés
 
 C'est un sac d'évacuation : il sert à partir vite de chez soi. Il ne remplace pas la réserve du kit 72 h à la maison (eau, nourriture, éclairage), qui reste la priorité du guide officiel « Tous responsables ».
 
-### Le contenu complet du sac
+### Composition du Catakit : le contenu complet
 
 ### Se protéger et s'abriter
 
@@ -1476,7 +1480,7 @@ Sac de couchage de survie plus chaud qu'une couverture | Le garrot demande une f
 
 - Un carnet, un stylo, la liste des numéros importants sur papier, un jeu de cartes pour les enfants.
 
-### Un sac d'évacuation doit rester léger. Visez 8 à 10 kg maximum et testez le sac en le portant une heure : au-delà, vous ne pourrez pas marcher longtemps, et un sac trop lourd ralentit l'évacuation et expose à des chutes ou des blessures.
+### Combien doit peser un sac d'évacuation ?
 
 Un sac d'évacuation sert à partir vite et parfois à marcher longtemps. Le sac de 26 litres du Catakit suffit pour son contenu ; avec l'eau, la nourriture et les vêtements ajoutés, un sac de 30 à 40 litres est plus confortable. Dans tous les cas, ne dépassez pas une dizaine de kilos et testez le sac en le portant une heure.
 
@@ -1683,12 +1687,12 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Kit d'urgence 72h : l'adapter à votre situation
-URL : https://tousprets.fr/kit-urgence-72h-famille-appartement-voiture.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-08
+## Kit de survie pour la famille : l'adapter à votre foyer
+URL : https://tousprets.fr/kit-urgence-72h-famille-appartement-voiture.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-23
 
-Les repères du guide « Tous responsables » constituent une base générale à adapter à la composition de votre foyer et à votre situation. Voici ce qu'il faut ajouter selon votre foyer et votre logement.
+Pour une famille de quatre, le kit d'urgence 72h compte 24 litres d'eau et 36 repas sans cuisson (6 litres et 9 repas par personne). Ajoutez les affaires du bébé, les traitements de chacun et de quoi occuper les enfants, puis adaptez le rangement à votre logement. Base commune : la liste du kit de survie 72h.
 
-Par l’éditeur de Tous prêts · Mis à jour le 8 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
 - Catégorie : Protéger son foyer
 
@@ -1910,7 +1914,7 @@ Préparer mon kit dans l'appli gratuite
 ## Argent liquide dans le kit d'urgence : combien garder et où le ranger
 URL : https://tousprets.fr/argent-liquide-kit-urgence.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-23
 
-Le guide « Tous responsables » place l'argent liquide parmi les essentiels du kit d'urgence, car les distributeurs peuvent ne plus fonctionner. Une coupure de courant ou une cyberattaque peut aussi perturber ou interrompre les paiements par carte et sans contact. La Banque centrale européenne (BCE) cite un repère de 70 à 100 € par personne, de quoi tenir environ 72 heures. Gardez cette petite somme en billets de 5, 10 et 20 € et en pièces, rangée avec vos papiers.
+Gardez chez vous environ 70 à 100 € d'argent liquide par personne, en billets de 5, 10 et 20 € et en pièces : de quoi tenir environ 72 heures. Ce repère, cité par la Banque centrale européenne (BCE), n'est pas une obligation. Il sert si les distributeurs ou les paiements par carte tombent en panne.
 
 Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
@@ -3033,11 +3037,13 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Que mettre dans son sac d'évacuation ?
-URL : https://tousprets.fr/checklist-sac-evacuation.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-14
+URL : https://tousprets.fr/checklist-sac-evacuation.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-23
 
-Le sac d’évacuation est ce que vous emportez si vous devez quitter votre logement en quelques minutes : incendie, inondation, ordre de la préfecture. Il est différent du kit 72 h, qui sert à tenir chez soi. Un sac par personne, léger, prêt près de la porte.
+Dans un sac d’évacuation, mettez vos médicaments et ordonnances, les copies de vos papiers, de l’argent liquide, une lampe, une radio, votre téléphone et son chargeur, de l’eau pour la route (au moins 1,5 L par personne), des aliments sans cuisson et des vêtements chauds. Un sac léger par personne, près de la porte.
 
-Mis à jour le 14 décembre 2026Guide citoyen · Sources françaises
+On l’emporte si l’on doit quitter son logement en quelques minutes : incendie, inondation, ordre de la préfecture. Il diffère du kit 72 h, qui sert à tenir chez soi. Pour le choisir et le ranger, voir comment préparer un sac de secours.
+
+Mis à jour le 23 décembre 2026Guide citoyen · Sources françaises
 
 ### L’essentiel
 
@@ -3149,12 +3155,12 @@ Ouvrir l'appli gratuite
 
 ---
 
-## Inondation : que faire ?
-URL : https://tousprets.fr/inondation-que-faire.html · Rubrique : Catastrophes naturelles · Mis à jour : 2026-12-15
+## Inondation : que faire avant, pendant et après ?
+URL : https://tousprets.fr/inondation-que-faire.html · Rubrique : Catastrophes naturelles · Mis à jour : 2026-12-23
 
-Les inondations sont le premier risque naturel en France. Une crue peut monter très vite : voici les réflexes officiels.
+En cas d’inondation, montez à l’étage ou sur un point haut, ne descendez pas au sous-sol, ne vous engagez ni à pied ni en voiture sur une route inondée et suivez les consignes des autorités. Coupez électricité et gaz seulement sans danger. En cas de danger, appelez le 112.
 
-Par l’éditeur de Tous prêts · Mis à jour le 15 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
 - Catégorie : Réagir en cas de crise
 
@@ -3199,6 +3205,8 @@ Le kit de survie recommandé par le gouvernement sert justement à tenir 72 heur
 - Suivre Vigicrues et la vigilance Météo-France
 
 - Préparer son kit 72h et garder les papiers et les médicaments indispensables dans une pochette étanche.
+
+Pour limiter les entrées d’eau, voyez comment protéger sa maison avec un batardeau. Pour suivre la montée des cours d’eau : lire la carte de vigilance Vigicrues.
 
 ### Préparer le départ en famille
 
@@ -3288,6 +3296,14 @@ Oui, mais l'appareil doit rester dehors, à l'air libre et à l'extérieur des l
 Où savoir si mon logement est inondable ?
 
 Sur georisques.gouv.fr, en saisissant votre adresse.
+
+Comment se protéger des inondations ?
+
+Vérifiez sur georisques.gouv.fr si votre logement est inondable, suivez Vigicrues et la vigilance Météo-France, préparez un kit 72 h et gardez papiers et médicaments dans une pochette étanche.
+
+Quelles aides pour les sinistrés des inondations ?
+
+Contactez votre assureur, la mairie ou le CCAS et votre CAF. Aucune aide financière n’est automatique : elle dépend de votre situation et des dispositifs ouverts localement.
 
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
@@ -3413,11 +3429,13 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Canicule : que faire ?
-URL : https://tousprets.fr/canicule-que-faire.html · Rubrique : Catastrophes naturelles · Mis à jour : 2026-12-16
+URL : https://tousprets.fr/canicule-que-faire.html · Rubrique : Catastrophes naturelles · Mis à jour : 2026-12-23
+
+En cas de canicule, buvez de l’eau régulièrement sans attendre d’avoir soif, gardez volets et fenêtres fermés tant qu’il fait plus chaud dehors, aérez quand l’air se rafraîchit et prenez des nouvelles des personnes fragiles. En cas de restriction hydrique prescrite, demandez l’avis de votre médecin.
 
 Météo-France distingue le pic de chaleur (jaune, 1 à 2 jours), la canicule (orange, 3 jours et 3 nuits) et la canicule extrême (rouge). La vigilance rouge peut s'accompagner de mesures préfectorales exceptionnelles, comme la fermeture d'écoles ou l'annulation de manifestations sportives : suivez les arrêtés de votre préfecture, pas seulement la couleur de la carte. Les personnes âgées, isolées, malades chroniques, handicapées, enceintes, les nourrissons, les jeunes enfants et les travailleurs en extérieur sont les plus exposés.
 
-Par l’éditeur de Tous prêts · Mis à jour le 16 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
 - Catégorie : Réagir en cas de crise
 
@@ -7559,10 +7577,10 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Cyberattaque : que faire ?
+## Que faire en cas de cyberattaque ? Préparation et gestion
 URL : https://tousprets.fr/cyberattaque-que-faire.html · Rubrique : Risques technologiques et menaces · Mis à jour : 2026-12-23
 
-Une cyberattaque peut viser votre compte, votre ordinateur, ou paralyser des services entiers (banque, santé, réseaux). Voici comment réagir et comment s'y préparer, simplement.
+En cas de cyberattaque, isolez l’appareil touché du réseau sans l’éteindre, ne payez aucune rançon, gardez les preuves et changez vos mots de passe depuis un appareil sain. Appelez votre banque si un paiement est en jeu, demandez de l’aide sur 17cyber.gouv.fr, puis portez plainte.
 
 Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
@@ -7624,7 +7642,7 @@ J’ai cliqué sur un SMS ou un mail douteux | Fermez la page. Changez le mot de
 
 « Ma banque » m’appelle et me presse | Raccrochez. Rappelez le numéro au dos de votre carte. | Faux conseiller bancaire
 
-Mes fichiers sont bloqués, on me demande une rançon | Coupez le réseau sans éteindre. Ne payez pas. | Les 10 premiers réflexes
+Mes fichiers sont bloqués, on me demande une rançon | Coupez le réseau sans éteindre. Ne payez pas. | Ransomware : que faire
 
 Un compte est piraté (messagerie, réseau social) | Utilisez la récupération officielle, messagerie d’abord. | Compte piraté
 
@@ -7635,6 +7653,22 @@ Ma banque est attaquée ou inaccessible | Essayez la carte physique. Ne refaites
 Plus de carte, d’internet ou de téléphone | Radio à piles, espèces, SMS courts. | Tenir 72 heures
 
 Tout est touché : courant, eau, paiements | Mettez le foyer en sécurité et au chaud. | Cyberattaque massive, heure par heure
+
+### Comment gérer une cyberattaque : avant, pendant, après ?
+
+La gestion d’une cyberattaque tient en trois temps : préparer ses sauvegardes et ses contacts, limiter les dégâts le jour même, puis remettre en état sans effacer les preuves.
+
+Les trois temps de la gestion d’une cyberattaque chez un particulier
+
+Moment | À faire
+
+Avant : préparation | Mises à jour, mots de passe uniques, double authentification, sauvegarde débranchée, numéros sur papier.
+
+Pendant : réaction | Isoler l’appareil, ne pas payer, garder les preuves, prévenir la banque, saisir 17Cyber.
+
+Après : remise en état | Porter plainte avant toute réinstallation, lancer une analyse antivirus, restaurer depuis une sauvegarde saine.
+
+L’ordre « plainte puis réinstallation » vient de la fiche de cybermalveillance.gouv.fr sur les rançongiciels.
 
 ### Si vous êtes victime d'un piratage
 
@@ -7653,6 +7687,8 @@ Tout est touché : courant, eau, paiements | Mettez le foyer en sécurité et au
 - Prévenir votre banque si des données bancaires sont en jeu
 
 - Porter plainte
+
+17cyber.gouv.fr est une assistance en ligne gratuite, accessible 24 h/24 et 7 j/7, aux particuliers comme aux entreprises, associations et collectivités (info.gouv.fr). Quelques questions permettent d’identifier la menace et d’être orienté.
 
 ### Si les services sont paralysés
 
@@ -7691,6 +7727,8 @@ Votre kit d'urgence sert aussi dans ce cas.
 - Méfiance envers les messages qui demandent d'agir vite
 
 - Sauvegardes régulières
+
+Le détail pas à pas : se protéger des cyberattaques.
 
 ### Préparation à une cyberattaque : la checklist
 
@@ -8019,12 +8057,12 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Confinement : que faire en cas d'alerte ?
-URL : https://tousprets.fr/confinement-que-faire.html · Rubrique : Risques technologiques et menaces · Mis à jour : 2026-12-08
+## Consignes de confinement : que faire en cas d'alerte ?
+URL : https://tousprets.fr/confinement-que-faire.html · Rubrique : Risques technologiques et menaces · Mis à jour : 2026-12-23
 
-Lors d'un accident industriel, d'un nuage toxique ou de certains événements graves, les autorités peuvent demander de se mettre à l'abri : rester enfermé dans un bâtiment le temps nécessaire. Voici comment faire.
+En cas de consigne de confinement, entrez dans le bâtiment en dur le plus proche, fermez portes et fenêtres, arrêtez la ventilation, écoutez la radio et attendez la fin officielle de l'alerte. N'allez pas chercher les enfants à l'école et ne téléphonez qu'en cas d'urgence vitale.
 
-Par l’éditeur de Tous prêts · Mis à jour le 8 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
 - Catégorie : Réagir en cas de crise
 
@@ -8034,7 +8072,7 @@ Par l’éditeur de Tous prêts · Mis à jour le 8 décembre 2026
 
 ### L'essentiel
 
-Ce qu’il faut savoir : Lors d'un accident industriel, d'un nuage toxique ou de certains événements graves, les autorités peuvent demander de se mettre à l'abri : rester enfermé dans un bâtiment le temps nécessaire. Voici comment faire.
+Ce qu’il faut savoir : En cas de consigne de confinement, entrez dans le bâtiment en dur le plus proche, fermez portes et fenêtres, arrêtez la ventilation, écoutez la radio et attendez la fin officielle de l'alerte. N'allez pas chercher les enfants à l'école et ne téléphonez qu'en cas d'urgence vitale.
 
 ### Ce qu’il faut faire
 
@@ -8127,6 +8165,8 @@ Lors d'une tempête, d'un cyclone ou d'un autre événement météorologique dan
 Lorsque les autorités demandent de quitter votre logement, prenez votre sac d'évacuation, vos traitements, vos ordonnances, vos papiers d'identité et votre téléphone. Suivez les itinéraires indiqués. Consignes générales : info.gouv.fr.
 
 ### Tenir plusieurs heures ou plusieurs jours
+
+Un confinement n'a pas de durée fixée à l'avance. Avoir un kit d'urgence prévu pour 72 heures permet de rester chez soi sans devoir sortir.
 
 Gardez à portée de main votre kit d'urgence : eau, nourriture, radio à piles, lampe, médicaments. L'appli Tous prêts calcule les quantités pour votre foyer. La fin d'alerte est signalée par un son continu de 30 secondes. Ne sortez pas avant ce signal ou avant une consigne explicite des autorités : un silence après la sirène ne signifie pas que le danger est écarté, et les consignes de fin d'alerte peuvent être diffusées par la radio ou FR-Alert.
 
@@ -8753,9 +8793,9 @@ Informations pratiques, sources officielles (guide « Tous responsables » (SGDS
 
 ### Questions fréquentes
 
-Le gouvernement demande-t-il de se préparer à une guerre ? Le guide « Tous responsables » invite chaque foyer à se préparer à toutes les crises, quelle qu'en soit la cause, notamment en ayant un kit pour tenir 72 heures. Il évoque aussi les menaces militaires, mais il s'agit de préparation générale et de résilience, pas d'une annonce de conflit imminent : aucune autorité n'a annoncé de date de crise. Le guide « Tous responsables » invite chaque foyer à se préparer à toutes les crises, quelle qu’en soit la cause, notamment en ayant un kit pour tenir 72 heures. Il évoque aussi les menaces militaires, mais il s’agit de préparation générale et de résilience, pas d’une annonce de conflit imminent : aucune autorité n’a annoncé de date de crise. Le guide « Tous responsables » invite chaque foyer à se préparer à toutes les crises, quelle qu'en soit la cause, notamment en ayant un kit pour tenir 72 heures. Il évoque aussi les menaces militaires, mais il s'agit de préparation générale et de résilience, pas d'une annonce de conflit imminent : aucune autorité n'a annoncé de date de crise.
+Le gouvernement demande-t-il de se préparer à une guerre ?
 
-Le guide « Tous responsables » invite chaque foyer à se préparer à toutes les crises, quelle qu'en soit la cause, notamment en ayant un kit pour tenir 72 heures.
+Le guide « Tous responsables » invite chaque foyer à se préparer à toutes les crises, quelle qu'en soit la cause, notamment en ayant un kit pour tenir 72 heures. Il évoque aussi les menaces militaires, mais il s'agit de préparation générale et de résilience, pas d'une annonce de conflit imminent : aucune autorité n'a annoncé de date de crise.
 
 Que faut-il stocker en cas de tensions internationales ?
 
@@ -9455,12 +9495,12 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Que faire immédiatement si vous êtes victime d'une cyberattaque ?
-URL : https://tousprets.fr/cyberattaque-particulier-premiers-reflexes.html · Rubrique : Risques technologiques et menaces · Mis à jour : 2026-12-21
+## Ransomware ou piratage : que faire immédiatement ?
+URL : https://tousprets.fr/cyberattaque-particulier-premiers-reflexes.html · Rubrique : Risques technologiques et menaces · Mis à jour : 2026-12-23
 
-Si vous êtes victime d'une cyberattaque, interrompez les échanges suspects, isolez tout appareil compromis et sécurisez vos comptes depuis un équipement sain. Contactez immédiatement votre banque si vos moyens de paiement sont menacés. Conservez les preuves, ne payez aucune rançon et utilisez le service public 17Cyber pour obtenir une assistance adaptée. Déposez plainte selon la nature de l'infraction.
+En cas de ransomware (rançongiciel), débranchez l’appareil d’Internet et du réseau, isolez vos sauvegardes et ne payez pas la rançon. Conservez les preuves, demandez de l’aide sur 17cyber.gouv.fr et déposez plainte avant toute réinstallation. Pour un compte piraté ou une fraude bancaire, sécurisez la messagerie et appelez votre banque.
 
-Mis à jour le 21 décembre 2026Sources : Cybermalveillance.gouv.fr, Rançongiciel ou ransomware, que faire ? (particuliers), 28/10/2026 ; Cybermalveillance.gouv.fr, Piratage de compte, que faire ?, 05/11/2026 ; Cybermalveillance.gouv.fr, 17Cyber, mon assistance en ligne, 28/01/2026 ; Service Public, Escroquerie (F1520), 27/11/2026 ; Fraude à la carte bancaire (F31324), 13/02/2026 ; Démarchage téléphonique abusif, spam vocal ou par SMS (F33267), 12/08/2026 ;
+Mis à jour le 23 décembre 2026Sources : Cybermalveillance.gouv.fr, Rançongiciel ou ransomware, que faire ? (particuliers), 28/10/2026 ; Cybermalveillance.gouv.fr, Piratage de compte, que faire ?, 05/11/2026 ; Cybermalveillance.gouv.fr, 17Cyber, mon assistance en ligne, 28/01/2026 ; Service Public, Escroquerie (F1520), 27/11/2026 ; Fraude à la carte bancaire (F31324), 13/02/2026 ; Démarchage téléphonique abusif, spam vocal ou par SMS (F33267), 12/08/2026 ;
 
 ### L'essentiel
 
@@ -9514,13 +9554,27 @@ Scénario complet : la cyberattaque massive
 
 - Déposez plainte et faites sécuriser vos appareils.
 
-### Attaque par rançongiciel (ransomware) : que faire ?
+### Que faire en cas d’attaque de ransomware (rançongiciel) ?
 
 Déconnectez le Wi-Fi et le câble réseau de l'appareil infecté. Déconnectez les supports de sauvegarde externes. Ne branchez aucun nouveau support.
 
 Ne payez pas la rançon : le paiement ne garantit ni la récupération des fichiers ni la fin du chantage. Signalez l'attaque sur 17cyber.gouv.fr (Cybermalveillance.gouv.fr) pour obtenir une assistance.
 
 Photographiez la demande de rançon. Ne réinitialisez pas l'appareil avant d'avoir préservé les preuves et engagé les démarches judiciaires. Faites-vous accompagner pour restaurer des sauvegardes saines.
+
+### Après l’attaque : remettre l’appareil en état
+
+- Conservez les preuves : message piégé, fichiers chiffrés, copie du disque si possible.
+
+- Déposez plainte avant toute réinstallation.
+
+- Cherchez par où l’infection est entrée, mettez l’antivirus à jour et lancez une analyse complète.
+
+- Vérifiez sur No More Ransom, projet mené avec Europol, si un outil de déchiffrement existe.
+
+- Réinstallez le système et restaurez vos données depuis une sauvegarde saine.
+
+Étapes reprises de la fiche Rançongiciel, que faire ? (particuliers) de Cybermalveillance.gouv.fr. Pour un soutien gratuit aux victimes, France Victimes répond au 116 006.
 
 ### Compte piraté : reprendre le contrôle
 
@@ -9586,10 +9640,10 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Comment protéger ses données et ses comptes avant une cyberattaque ?
+## Comment se protéger des cyberattaques ?
 URL : https://tousprets.fr/se-proteger-cyberattaques-avant-crise.html · Rubrique : Risques technologiques et menaces · Mis à jour : 2026-12-23
 
-Pour réduire les conséquences d'une cyberattaque, utilisez des mots de passe uniques, activez la double authentification et installez rapidement les mises à jour de sécurité. Constituez plusieurs sauvegardes de vos données, dont une déconnectée du réseau. Conservez également vos documents essentiels sur papier. Cette préparation permet de préserver vos informations et de poursuivre certaines démarches même lorsque les services numériques sont indisponibles.
+Pour vous protéger des cyberattaques, utilisez des mots de passe uniques, activez la double authentification et installez rapidement les mises à jour de sécurité. Constituez plusieurs sauvegardes de vos données, dont une déconnectée du réseau. Conservez également vos documents essentiels sur papier. Cette préparation permet de préserver vos informations et de poursuivre certaines démarches même lorsque les services numériques sont indisponibles.
 
 Mis à jour le 23 décembre 2026Sources : ANSSI, Sauvegarde des systèmes d'information : les fondamentaux, ANSSI-BP-100, 18/10/2023, recommandation R11 ; Cybermalveillance.gouv.fr, Les 10 mesures essentielles pour votre cybersécurité, 27/10/2026 ; Cybermalveillance.gouv.fr, Comment protéger ses comptes en ligne avec la double authentification ?, 06/09/2023 ;
 
@@ -10660,7 +10714,7 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Cyberattaques : quels dangers, quelles conséquences et que faire ?
+## Cyberattaques : quels dangers et quelles conséquences ?
 URL : https://tousprets.fr/dangers-cyberattaques-consequences.html · Rubrique : Risques technologiques et menaces · Mis à jour : 2026-12-23
 
 Une cyberattaque peut vider un compte bancaire, voler une identité, effacer des années de photos ou couper des services essentiels. Les particuliers sont surtout visés par l'hameçonnage, le piratage de compte et le faux conseiller bancaire. Réagir vite limite les dégâts : isoler l'appareil, bloquer les paiements, changer ses mots de passe, garder les preuves, puis demander de l'aide sur 17Cyber et porter plainte.
@@ -10708,6 +10762,8 @@ Mis à jour le 23 décembre 2026Sources : 17Cyber, ANSSI, SGDSN, ministère de l
 - Faites-vous accompagner par 17Cyber sur cybermalveillance.gouv.fr (diagnostic et conseils gratuits).
 
 - Portez plainte au commissariat, à la gendarmerie ou en ligne sur les plateformes officielles selon le cas.
+
+Guide complet : que faire en cas de cyberattaque et, si vos fichiers sont bloqués, que faire face à un ransomware.
 
 ### Qui contacter ?
 
@@ -10964,13 +11020,13 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Coupure d'électricité : que faire ?
-URL : https://tousprets.fr/coupure-electricite-que-faire.html · Rubrique : Pannes et coupures · Mis à jour : 2026-12-16
+URL : https://tousprets.fr/coupure-electricite-que-faire.html · Rubrique : Pannes et coupures · Mis à jour : 2026-12-23
 
-En cas de coupure d'électricité longue : vérifiez le disjoncteur et vos voisins, éclairez-vous à la lampe à piles (pas de bougie), gardez frigo et congélateur fermés, écoutez une radio à piles, débranchez les appareils sensibles et n'utilisez jamais de groupe électrogène ni de barbecue à l'intérieur, ni de chauffage d'appoint à combustion en continu. Visez 72 heures d'autonomie ; danger immédiat : 112.
+En cas de coupure d'électricité : vérifiez le disjoncteur et vos voisins, éclairez-vous à la lampe à piles (pas de bougie), gardez frigo et congélateur fermés, écoutez une radio à piles, débranchez les appareils sensibles et n'utilisez jamais de groupe électrogène ni de barbecue à l'intérieur, ni de chauffage d'appoint à combustion en continu. Visez 72 heures d'autonomie ; danger immédiat : 112.
 
 Voici les réflexes à avoir, dans l'ordre. Si la coupure touche toute une région ou le pays, c'est un black-out : voyez aussi ce qui s'arrête et comment tenir 72 heures.
 
-Par l’éditeur de Tous prêts · Mis à jour le 16 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
 - Catégorie : Réagir en cas de crise
 
@@ -11037,6 +11093,12 @@ Le kit de survie recommandé par le gouvernement sert justement à tenir 72 heur
 - Économiser la batterie du téléphone
 
 - Appareil médical électrique : prévoir un plan avec son médecin, et prévenir son entourage et, si besoin, la mairie, afin que l'entourage puisse vous apporter son aide pendant la coupure. Le dispositif « Patient à haut risque vital » de l'ARS ne garantit pas une alimentation électrique permanente : une bouteille d'oxygène de secours et une solution de repli doivent être organisées à l'avance avec le prestataire.
+
+### Qui appeler en cas de coupure de courant ?
+
+Sur le réseau géré par Enedis, le numéro de dépannage est le 09 72 67 50 suivi du numéro de votre département, joignable 24 h/24 et 7 j/7 (appel non surtaxé). Ne touchez à rien en cas de câble électrique à terre, de coffret cassé, d'odeur de brûlé ou de compteur sans capot (Enedis, les bons gestes en cas de coupure).
+
+Si seul votre logement est privé de courant, voyez que faire quand le disjoncteur saute. Pour les aliments, consultez combien de temps tiennent le congélateur et le frigo sans électricité.
 
 ### À éviter absolument
 
@@ -11277,13 +11339,15 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Black-out : que faire en cas de coupure de courant généralisée ?
-URL : https://tousprets.fr/black-out-que-faire.html · Rubrique : Pannes et coupures · Mis à jour : 2026-12-16
+URL : https://tousprets.fr/black-out-que-faire.html · Rubrique : Pannes et coupures · Mis à jour : 2026-12-23
 
-Un black-out est une coupure de courant généralisée : le réseau électrique s'effondre sur une région ou un pays entier, et le courant ne revient pas en quelques minutes. Lors d'un black-out, coupez immédiatement les appareils sensibles (ordinateur, télévision) et le chauffage électrique au disjoncteur : la remise sous tension peut provoquer des surtensions et des pics de consommation qui prolongent ou aggravent la panne. Restez chez vous, éclairez-vous à la lampe, gardez le réfrigérateur fermé, écoutez la radio à piles et vivez sur votre kit d'urgence 72 h (6 litres d'eau par personne, selon le guide officiel).
+Un black-out est une coupure de courant généralisée : le réseau électrique s'effondre sur une région ou un pays entier, et le courant ne revient pas en quelques minutes. Il diffère d'une coupure d'électricité ordinaire, limitée à un logement ou à un quartier, et d'un délestage, coupure organisée à tour de rôle.
+
+Lors d'un black-out, coupez immédiatement les appareils sensibles (ordinateur, télévision) et le chauffage électrique au disjoncteur : la remise sous tension peut provoquer des surtensions et des pics de consommation qui prolongent ou aggravent la panne. Restez chez vous, éclairez-vous à la lampe, gardez le réfrigérateur fermé, écoutez la radio à piles et vivez sur votre kit d'urgence 72 h (6 litres d'eau par personne, selon le guide officiel).
 
 📄 Télécharger le guide hors ligne (PDF gratuit, 138 pages)
 
-Par l’éditeur de Tous prêts · Mis à jour le 16 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
 - Catégorie : Réagir en cas de crise
 
@@ -11346,6 +11410,8 @@ Selon le rapport final du panel d'experts européens (20 mars 2026), présenté 
 Méfiez-vous des rumeurs. Aucune date de black-out n'est annoncée à l'avance. L'application EcoWatt de RTE signale les périodes de tension sur le réseau, sans prédire un black-out ; l'information officielle passe aussi par les médias, la préfecture et FR-Alert.
 
 ### Que faire pendant un black-out ? Les réflexes dans l'ordre
+
+Pour le détail du premier jour, tranche horaire par tranche horaire, voyez que faire pendant les premières 24 heures d'un black-out.
 
 ### Dans les premières minutes
 
@@ -17965,11 +18031,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Trousse de secours du kit d’urgence : le contenu de base
-URL : https://tousprets.fr/trousse-de-secours-kit-urgence.html · Rubrique : Gestes de premiers secours · Mis à jour : 2026-12-16
+URL : https://tousprets.fr/trousse-de-secours-kit-urgence.html · Rubrique : Gestes de premiers secours · Mis à jour : 2026-12-23
 
-Une trousse de secours ne remplace pas une formation. Elle contient de quoi nettoyer une plaie, protéger et alerter. Le guide « Tous responsables » recommande de se former aux gestes qui sauvent. Les formations courtes existent partout en France et sont accessibles sans prérequis.
+Une trousse de secours pour le kit 72 h contient des compresses stériles, des pansements, une bande extensible, du sérum physiologique, des gants, des ciseaux, un antiseptique, un thermomètre, les traitements personnels et une couverture de survie. Elle ne remplace pas une formation aux gestes qui sauvent, recommandée par le guide « Tous responsables ».
 
-Par l’éditeur de Tous prêts · Mis à jour le 16 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
 - Catégorie : S'équiper intelligemment
 
@@ -18037,7 +18103,7 @@ Une trousse utile est une trousse que l’on sait utiliser. Le contenu minimum c
 
 - Thermomètre.
 
-Vérifiez les dates de périmation tous les six mois. En pratique, fixez deux dates fixes dans l'année (par exemple au changement d'heure, en mars et en octobre) pour contrôler les dates de péremption, l'intégrité des emballages stériles et la présence de tous les éléments : une compresse stérile dont l'emballage est ouvert n'est plus stérile et doit être remplacée. Adaptez le contenu aux besoins de la famille (enfants, allergies, traitements chroniques).
+Vérifiez les dates de péremption tous les six mois. En pratique, fixez deux dates fixes dans l'année (par exemple au changement d'heure, en mars et en octobre) pour contrôler les dates de péremption, l'intégrité des emballages stériles et la présence de tous les éléments : une compresse stérile dont l'emballage est ouvert n'est plus stérile et doit être remplacée. Adaptez le contenu aux besoins de la famille (enfants, allergies, traitements chroniques).
 
 ### Se former aux gestes qui sauvent : pourquoi c’est prioritaire
 
@@ -18069,7 +18135,7 @@ Faut-il une trousse par personne ?
 
 Une trousse familiale suffit, à condition qu’elle contienne les traitements et les tailles de pansements adaptés à chacun.
 
-Les gestes qui sauvent sont-ils payants ? Certaines sessions sont gratuites, notamment celles organisées par les pompiers ou les préfectures. La formation PSC1 est payante dans la plupart des organismes, avec des tarifs variables, souvent autour de 60 à 80 €, et certaines mutuelles ou entreprises prennent en charge son coût.
+Les gestes qui sauvent sont-ils payants ?
 
 Certaines sessions sont gratuites, notamment celles organisées par les pompiers ou les préfectures. La formation PSC1 est payante dans la plupart des organismes, avec des tarifs variables.
 
@@ -18544,11 +18610,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Couverture de survie : ce qu’elle fait vraiment
-URL : https://tousprets.fr/couverture-de-survie.html · Rubrique : Gestes de premiers secours · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/couverture-de-survie.html · Rubrique : Gestes de premiers secours · Mis à jour : 2026-12-23
 
-Une couverture de survie est une fine feuille métallisée. Elle réfléchit une partie de la chaleur corporelle et limite les pertes par rayonnement et convection. Elle ne produit pas de chaleur. Son usage premier est de prévenir ou de traiter l’hypothermie en attendant les secours.
+Doré ou argenté contre le corps ? Les deux faces renvoient la chaleur : la couleur change peu de chose. L’essentiel est de bien envelopper la personne, à l’abri du vent et isolée du sol froid. La couverture de survie ne produit pas de chaleur : elle limite les pertes, pour prévenir ou traiter l’hypothermie en attendant les secours.
 
-Par l’éditeur de Tous prêts · Mis à jour le 8 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
 - Catégorie : S'équiper intelligemment
 
@@ -18577,6 +18643,10 @@ Par l’éditeur de Tous prêts · Mis à jour le 8 décembre 2026
 - Ne pas compter sur elle à la place d'un duvet ou de couvertures
 
 Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+### Dans quel sens mettre la couverture de survie ?
+
+Autour d’une personne, le côté doré ou argenté contre le corps change peu de chose. Ce qui compte : envelopper sans serrer, visage dégagé, à l’abri du vent et isolé du sol froid. Voir le mode d’emploi en situation d’urgence et que faire face à une hypothermie.
 
 ### Ce qu’elle fait réellement
 
@@ -20889,12 +20959,12 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Que faire en cas d’accident de la route ?
-URL : https://tousprets.fr/accident-route-que-faire.html · Rubrique : Accidents et blessures · Mis à jour : 2026-12-16
+## Que faire en cas d’accident de voiture ou de la route ?
+URL : https://tousprets.fr/accident-route-que-faire.html · Rubrique : Accidents et blessures · Mis à jour : 2026-12-23
 
-En cas d’accident de la route, appliquez les principes protéger, alerter et secourir. Sécurisez votre position, évitez tout risque de suraccident et appelez le 112 ou le 18 en présence de blessés. Ne déplacez pas une victime, sauf danger immédiat et incontrôlable. Suivez les instructions des services de secours.
+En cas d’accident de voiture, protégez les lieux (feux de détresse, gilet, personnes valides à l’abri), alertez le 112 ou le 18 s’il y a des blessés, puis secourez sans déplacer les victimes, sauf danger immédiat. Sans blessé, remplissez un constat à l’écart de la circulation et déclarez l’accident à votre assureur sous cinq jours ouvrés.
 
-Mis à jour le 16 décembre 2026Sources : Sécurité routière ; Ministère de l’Intérieur ; Service-Public.fr ; Assurance Maladie ; Croix-Rouge française
+Mis à jour le 23 décembre 2026Sources : Sécurité routière ; Ministère de l’Intérieur ; Service-Public.fr ; Assurance Maladie ; Croix-Rouge française
 
 ### L'essentiel
 
@@ -20938,7 +21008,7 @@ Lorsqu’un accident survient, la circulation représente souvent un danger supp
 
 - Placez le triangle de présignalisation à au moins 30 mètres en amont du véhicule immobilisé lorsque cette opération peut être réalisée sans danger ; sur autoroute, ne vous exposez pas au trafic pour installer le triangle.
 
-Sur autoroute, privilégiez la mise à l’abri derrière les dispositifs de retenue. Sortez du véhicule du côté opposé à la circulation lorsque cela est possible. Ne vous exposez pas au trafic pour installer un triangle. La protection des personnes reste prioritaire sur celle des véhicules et des biens matériels. Si une victime inconsciente respire après un traumatisme, laissez-la sur le dos, surveillez continuellement sa respiration et appliquez les consignes des secours. En cas de vomissement, tournez-la sur le côté en limitant les mouvements de la colonne vertébrale. Si une victime inconsciente respire après un traumatisme, laissez-la sur le dos, surveillez continuellement sa respiration et appliquez les consignes des secours ; en cas de vomissement, tournez-la sur le côté en limitant les mouvements de la colonne vertébrale, et si elle ne respire pas normalement, commencez la RCP et faites chercher un défibrillateur.
+Sur autoroute, privilégiez la mise à l’abri derrière les dispositifs de retenue. Sortez du véhicule du côté opposé à la circulation lorsque cela est possible. Ne vous exposez pas au trafic pour installer un triangle. La protection des personnes reste prioritaire sur celle des véhicules et des biens matériels. Si une victime inconsciente respire après un traumatisme, laissez-la sur le dos, surveillez continuellement sa respiration et appliquez les consignes des secours ; en cas de vomissement, tournez-la sur le côté en limitant les mouvements de la colonne vertébrale, et si elle ne respire pas normalement, commencez la RCP et faites chercher un défibrillateur.
 
 ### Comment transmettre une alerte efficace aux secours ?
 
@@ -20976,7 +21046,7 @@ Intervenez uniquement lorsque les conditions permettent de le faire sans vous me
 
 Pour une victime inconsciente qui respire après un accident traumatique, demandez au service d’urgence comment maintenir ses voies respiratoires dégagées en limitant les mouvements inutiles. Les instructions du professionnel de secours doivent primer sur toute fiche générale.
 
-### Que faire après un accident uniquement matériel ?
+### Accident sans blessé : comment remplir le constat ?
 
 En l’absence de blessé et de danger immédiat, la priorité consiste à sécuriser la circulation puis à recueillir les renseignements nécessaires à la déclaration du sinistre. Ne remplissez jamais un constat au milieu d’une voie ouverte à la circulation.
 
@@ -20990,9 +21060,11 @@ En l’absence de blessé et de danger immédiat, la priorité consiste à sécu
 
 - Relisez les informations, les cases cochées et le croquis avant toute signature.
 
-- Contactez votre assureur dans les cinq jours ouvrés suivant l'accident, sans attendre un éventuel accord de l'autre conducteur, et vérifiez si votre contrat prévoit un délai plus favorable ; conservez le constat et les photos. Vérifiez si votre contrat prévoit un délai plus favorable.
+- Contactez votre assureur dans les cinq jours ouvrés suivant l'accident, sans attendre un éventuel accord de l'autre conducteur, et vérifiez si votre contrat prévoit un délai plus favorable ; conservez le constat et les photos.
 
 Si l’autre conducteur refuse de remplir ou de signer le constat, notez les éléments dont vous disposez et transmettez votre propre déclaration à votre assureur. Ne tentez pas de retenir physiquement un conducteur qui souhaite quitter les lieux. Si une personne est blessée ou si la situation présente un danger, les démarches administratives passent au second plan.
+
+Le e-constat (application gratuite) a la même valeur que le constat papier, mais il ne s’utilise ni en présence de blessés, ni à l’étranger, ni avec un véhicule immatriculé hors de France, et se limite à deux véhicules. Au-delà de deux véhicules, service-public.gouv.fr indique de remplir un constat avec le conducteur qui vous précède et un autre avec celui qui vous suit.
 
 ### Comment préparer son véhicule aux situations d’urgence ?
 
@@ -21031,6 +21103,14 @@ Ne retirez pas systématiquement son casque. Surveillez son état de conscience 
 Que faire si une douleur apparaît après un accident de voiture ?
 
 Certaines blessures se manifestent après le choc initial. Consultez rapidement un professionnel de santé si une douleur apparaît ou persiste. En présence de difficultés respiratoires, de troubles neurologiques, d’un malaise important ou d’une aggravation rapide, appelez immédiatement le 15 ou le 112.
+
+Sous quel délai déclarer un accident de voiture à son assurance ?
+
+En général sous cinq jours ouvrés après l’accident, sauf délai différent prévu par votre contrat.
+
+Que faire si l’autre conducteur refuse de signer le constat ?
+
+Notez son immatriculation, relevez les coordonnées des témoins, mentionnez le refus dans la rubrique « Observations » et déclarez tout de même l’accident à votre assureur.
 
 Préparer mon kit dans l'appli gratuite
 
@@ -39904,7 +39984,7 @@ La réglementation dépend notamment du produit stocké, des quantités, des car
 
 L'arrêté du 1er juillet 2004 réglemente notamment certaines installations de stockage de gazole, de fioul domestique et d'autres produits pétroliers expressément désignés dans son article 2.
 
-Pour les stockages en récipients transportables relevant de son article 22, les dispositions prévoient notamment : des récipients fermés d'une capacité individuelle maximale de 50 litres, une capacité cumulée strictement inférieure à 120 litres par étage, une rétention étanche et incombustible, et des restrictions concernant les combles, balcons et parties communes. Ces limites concernent le gazole et le fioul domestique, pas l'essence. des récipients fermés d'une capacité individuelle maximale de 50 litres, une capacité cumulée strictement inférieure à 120 litres par étage, une rétention étanche et incombustible, et des restrictions concernant les combles, balcons et parties communes.
+Pour les stockages en récipients transportables relevant de son article 22, les dispositions prévoient notamment : des récipients fermés d'une capacité individuelle maximale de 50 litres, une capacité cumulée strictement inférieure à 120 litres par étage, une rétention étanche et incombustible, et des restrictions concernant les combles, balcons et parties communes. Ces limites concernent le gazole et le fioul domestique, pas l'essence.
 
 - Des récipients fermés d'une capacité individuelle maximale de 50 litres.
 
@@ -44632,12 +44712,12 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Combien de temps peut-on conserver des bouteilles d’eau ?
-URL : https://tousprets.fr/conservation-eau-bouteille-longue-duree.html · Rubrique : Eau potable et hygiène · Mis à jour : 2026-12-08
+## Combien de temps se conserve l’eau en bouteille ?
+URL : https://tousprets.fr/conservation-eau-bouteille-longue-duree.html · Rubrique : Eau potable et hygiène · Mis à jour : 2026-12-23
 
-Une bouteille d’eau industrielle non ouverte doit être conservée conformément à la date et aux conditions indiquées par le fabricant. Stockez vos bouteilles dans un endroit frais, propre et protégé du soleil. Renouvelez régulièrement les réserves en consommant les plus anciennes en premier. Après ouverture, protégez l’eau des contaminations et consommez-la rapidement, particulièrement lorsque la réfrigération est indisponible.
+Une bouteille d’eau fermée, plastique ou verre, se conserve jusqu’à la date indiquée par le fabricant, au frais et à l’abri du soleil. Au-delà, même depuis un ou deux ans, l’ANSES indique qu’elle ne doit pas être consommée : remplacez-la. Une fois ouverte, consommez-la rapidement.
 
-Mis à jour le 8 décembre 2026Sources : ANSES ; Géorisques ; DGCCRF ; OMS
+Mis à jour le 23 décembre 2026Sources : ANSES ; Géorisques ; DGCCRF ; OMS
 
 ### L'essentiel
 
@@ -44696,6 +44776,10 @@ Placez les bouteilles les plus anciennes à l’avant du stock et remplacez prog
 N’utilisez pas pour la boisson une bouteille dont l’étanchéité est compromise, ayant été exposée à une contamination chimique ou immergée dans des eaux souillées. Une eau transparente n’est pas nécessairement potable. En cas de doute, privilégiez une source sûre et respectez les consignes sanitaires.
 
 ### Questions fréquentes
+
+Peut-on boire une eau en bouteille périmée depuis 1 an ou 2 ans ?
+
+L’ANSES indique que les bouteilles d’eau ne doivent pas être consommées au-delà de leur date de péremption, quelle que soit l’ancienneté du dépassement. Remplacez-les dans votre réserve d’eau à boire.
 
 L’eau en bouteille peut-elle se périmer ?
 
@@ -45563,17 +45647,27 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Combien de temps tient un frigo ou un congélateur sans électricité ?
-URL : https://tousprets.fr/frigo-congelateur-coupure-electricite.html · Rubrique : Stock alimentaire · Mis à jour : 2026-12-15
+URL : https://tousprets.fr/frigo-congelateur-coupure-electricite.html · Rubrique : Stock alimentaire · Mis à jour : 2026-12-23
 
-Sans électricité, un réfrigérateur fermé garde le froid environ 4 heures. Un congélateur plein tient environ 48 heures, et 24 heures s'il est à moitié rempli, porte fermée. Au-delà, il faut trier, et un aliment décongelé ne doit pas être recongelé en l'état. Une préparation réalisée après cuisson complète d'un aliment décongelé dans des conditions sanitaires satisfaisantes peut éventuellement être congelée. La cuisson ne permet toutefois pas de récupérer un aliment devenu impropre à la consommation après une rupture de la chaîne du froid. Voici les repères, les gestes qui font gagner des heures et ce qu'il faut jeter.
+Sans électricité et porte fermée, un congélateur plein garde le froid environ 48 heures, un congélateur à moitié rempli environ 24 heures et un réfrigérateur environ 4 heures. Au-delà, il faut trier les aliments, et un produit décongelé ne doit pas être recongelé en l'état.
 
-Par l’éditeur de Tous prêts · Mis à jour le 15 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
 - Catégorie : S'équiper intelligemment
 
 - Lecture : 5 min
 
 - Vérifié le 7 décembre 2026
+
+### Combien de temps un congélateur ou un frigo reste-t-il froid sans électricité ?
+
+Appareil (porte fermée) | Garde le froid environ
+
+Congélateur plein | 48 heures
+
+Congélateur à moitié plein | 24 heures
+
+Réfrigérateur | 4 heures
 
 ### L'essentiel
 
@@ -45599,15 +45693,7 @@ Par l’éditeur de Tous prêts · Mis à jour le 15 décembre 2026
 
 Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
-### Autonomie du frigo et du congélateur sans électricité
-
-Appareil (porte fermée) | Garde le froid environ
-
-Réfrigérateur | 4 heures
-
-Congélateur à moitié plein | 24 heures
-
-Congélateur plein | 48 heures
+### Qu'est-ce qui change l'autonomie d'un congélateur ou d'un frigo ?
 
 Ces durées supposent que les portes restent fermées. Chaque ouverture fait entrer de l'air chaud et raccourcit le délai. Un congélateur plein tient plus longtemps parce que les aliments congelés se refroidissent mutuellement.
 
@@ -45637,7 +45723,7 @@ Ces délais montrent aussi pourquoi le guide « Tous responsables » demande un 
 
 - Aliments restés au-dessus de 4 °C pendant plus de 2 heures : jetez les produits sensibles (viande, poisson, plats cuisinés, produits laitiers frais, restes, œufs cuits).
 
-- Produits décongelés : ne les recongelez pas. S'ils sont encore très froids et contiennent des cristaux de glace, cuisinez-les et mangez-les rapidement. S'ils ont complètement décongelé et se sont réchauffés, jetez-les.
+- Produits décongelés : ne les recongelez pas. S'ils sont encore très froids et contiennent des cristaux de glace, cuisinez-les et mangez-les rapidement. S'ils ont complètement décongelé et se sont réchauffés, jetez-les. Une préparation réalisée après cuisson complète d'un aliment décongelé dans des conditions sanitaires satisfaisantes peut éventuellement être congelée. La cuisson ne permet toutefois pas de récupérer un aliment devenu impropre à la consommation après une rupture de la chaîne du froid.
 
 - Conserves bombées, rouillées ou qui fuient : jetez-les sans les ouvrir ni les goûter.
 
@@ -45835,12 +45921,12 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Quels aliments peut-on consommer après leur date de péremption dans une réserve d'urgence ?
-URL : https://tousprets.fr/dates-peremption-dlc-ddm-stock-alimentaire.html · Rubrique : Stock alimentaire · Mis à jour : 2026-12-08
+## DLC, DDM : que signifient les dates de péremption ?
+URL : https://tousprets.fr/dates-peremption-dlc-ddm-stock-alimentaire.html · Rubrique : Stock alimentaire · Mis à jour : 2026-12-23
 
-La date limite de consommation (DLC) doit être impérativement respectée. La date de durabilité minimale (DDM) peut généralement être dépassée lorsque le produit a été correctement conservé et que son emballage demeure intact. Pour organiser votre réserve alimentaire, distinguez ces deux indications et consommez en priorité les produits dont la date approche.
+DLC signifie date limite de consommation (« à consommer jusqu’au ») : après cette date, ne mangez pas le produit. DDM signifie date de durabilité minimale (« à consommer de préférence avant ») : après elle, le produit peut perdre du goût ou des qualités nutritives, sans être dangereux s’il a été bien conservé et reste intact (Service Public).
 
-Mis à jour le 8 décembre 2026Sources : Direction générale de la concurrence, de la consommation et de la répression des fraudes – Date limite de consommation et date de durabilité minimale, fiche du 17 décembre 2025 ; Ministère de l'Économie ; Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail ; RappelConso
+Mis à jour le 23 décembre 2026Sources : Direction générale de la concurrence, de la consommation et de la répression des fraudes – Date limite de consommation et date de durabilité minimale, fiche du 17 décembre 2025 ; Ministère de l'Économie ; Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail ; RappelConso
 
 ### L'essentiel
 
@@ -45913,6 +45999,20 @@ Ces produits portent fréquemment une DDM. Leur consommation après cette date s
 Une attention particulière doit être portée aux aliments destinés aux nourrissons et aux produits de nutrition spécialisée. Le dépassement de leur DDM peut notamment compromettre la garantie de certains apports nutritionnels.
 
 Il n'existe pas de durée supplémentaire universelle permettant de garantir la conservation de tous les aliments après leur DDM. Les conserves commerciales intactes peuvent généralement être consommées plusieurs années après leur DDM si la boîte n'est ni bombée, ni rouillée, ni percée ; en revanche, les produits déshydratés et les biscuits perdent leurs qualités nutritionnelles et gustatives au-delà de quelques mois. Les caractéristiques du produit, son conditionnement et son historique de stockage doivent être pris en compte.
+
+### Comment lire la date de durabilité minimale ?
+
+La DDM a remplacé l’ancienne mention DLUO. Selon le ministère de l’Économie, sa précision dépend de la durée de conservation du produit :
+
+- moins de 3 mois : le jour et le mois ;
+
+- de 3 à 18 mois : le mois et l’année ;
+
+- plus de 18 mois : l’année.
+
+### Quels produits n’ont pas de date de durabilité minimale ?
+
+La DDM n’est pas obligatoire notamment pour les fruits et légumes frais, les vins, les vinaigres, le sel, les sucres en morceaux et les chewing-gums (Service Public).
 
 ### Inspecter les emballages et reconnaître les aliments suspects
 
@@ -46013,11 +46113,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Aliments sans cuisson pour le kit d'urgence : la liste
-URL : https://tousprets.fr/aliments-sans-cuisson-kit-urgence.html · Rubrique : Stock alimentaire · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/aliments-sans-cuisson-kit-urgence.html · Rubrique : Stock alimentaire · Mis à jour : 2026-12-23
 
-Le guide « Tous responsables » (SGDSN) demande de la nourriture non périssable et qui ne nécessite pas de cuisson : en cas de coupure, ni plaque, ni four, ni micro-ondes, ni frigo. Prévoyez trois jours de repas par personne, en petites portions qui se finissent en un repas. Voici une liste concrète d'aliments qui se mangent tels quels et se gardent des mois.
+La nourriture non périssable sans cuisson à stocker : conserves de poisson et de légumineuses, plats en conserve mangeables froids, crackers, compotes, fruits secs, barres de céréales et lait UHT. Le guide « Tous responsables » (SGDSN) la demande dans le kit ; prévoyez trois jours de repas par personne, en petites portions.
 
-Par l’éditeur de Tous prêts · Mis à jour le 8 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
 - Catégorie : Le kit d'urgence 72 h
 
@@ -46086,6 +46186,16 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 - Chocolat, sucre : de l'énergie rapide
 
 - Nourriture pour les animaux
+
+### Quels repas d'urgence pour 3 jours sans cuisson ?
+
+Voici un exemple composé avec la liste ci-dessus, à adapter aux goûts, aux allergies et aux régimes du foyer. Il ne s'agit pas d'un menu officiel.
+
+- Jour 1 : biscuits secs et compote au petit-déjeuner ; thon, pois chiches et crackers à midi ; plat cuisiné en conserve et fruits au sirop le soir.
+
+- Jour 2 : céréales et lait UHT ; sardines, macédoine en conserve et pain suédois ; lentilles en conserve et compote.
+
+- Jour 3 : biscottes et beurre de cacahuète ; haricots, maquereaux et fruits secs ; plat en conserve et barre de céréales.
 
 ### Les règles pour bien choisir
 
@@ -47317,11 +47427,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Se chauffer sans électricité : les méthodes sûres
-URL : https://tousprets.fr/se-chauffer-sans-electricite.html · Rubrique : Énergie et chauffage · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/se-chauffer-sans-electricite.html · Rubrique : Énergie et chauffage · Mis à jour : 2026-12-23
 
-En plein hiver ou lors d'un black-out prolongé, perdre le chauffage devient vite une urgence. La priorité consiste à garder la chaleur de votre corps et à éviter les intoxications domestiques. Voici comment vous organiser calmement et en sécurité.
+Pour se chauffer sans électricité, regroupez-vous dans une petite pièce, superposez les vêtements, couvrez la tête et les extrémités et dormez sous plusieurs couvertures. Une cheminée ou un poêle ne convient que s'il est conçu pour cet usage et entretenu. N'utilisez jamais barbecue, brasero, réchaud ou groupe électrogène à l'intérieur : le monoxyde de carbone tue.
 
-Par l’éditeur de Tous prêts · Mis à jour le 8 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
 - Catégorie : Réagir en cas de crise
 
@@ -47371,7 +47481,7 @@ Chauffer tout un logement sans énergie est souvent impossible. Concentrez votre
 
 Quand le chauffage est coupé, protéger votre corps et limiter les pertes de chaleur de la pièce sont les leviers les plus fiables. Superposez les couches de vêtements : privilégiez plusieurs épaisseurs souples plutôt qu'un seul vêtement serré qui coupe la circulation. Couvrez la tête et les extrémités : portez un bonnet, des chaussettes chaudes et des gants si besoin. Utilisez couverture de survie et duvet : glissez-vous dans un sac de couchage ou sous plusieurs couvertures la nuit. Isolez les surfaces froides : tirez les rideaux épais, suspendez des couvertures devant les fenêtres et posez des tapis sur les sols nus. Regroupez-vous : dormir ou rester dans la même pièce aide à partager la chaleur ambiante. Hydratez-vous et mangez : buvez des boissons chaudes sans alcool et prenez des repas réguliers pour soutenir l'apport énergétique. Bougez légèrement : faites quelques mouvements doux en journée pour relancer la chaleur musculaire, sans provoquer de transpiration excessive.
 
-### Chaleur d'appoint : ce qui est sûr ou à éviter
+### Quel chauffage d'appoint d'urgence sans électricité ?
 
 Solution Usage recommandé Précaution principale Bouillotte Oui, pour le lit ou les mains Remplir avec de l'eau chaude mais jamais bouillante ; vérifier l'étanchéité. Poêle ou cheminée Oui, si conçus pour cet usage et entretenus Conduit ramoné, bois sec, foyer fermé et ventilation respectée. Bougie sous pot en terre cuite Non conseillé Efficacité très faible, risque d'incendie et de brûlure. Intégrez vos moyens de chaleur et d'éclairage dans votre kit de survie de 72 heures.
 
@@ -48199,9 +48309,9 @@ Combien de piles stocker dans un kit 72 h ?
 
 Prévoyez au moins un jeu de rechange pour chaque appareil critique : lampe, radio, éventuellement tensiomètre ou thermomètre. Ajoutez un jeu supplémentaire du format le plus utilisé par la famille.
 
-Les piles au lithium sont-elles dangereuses ? Elles sont sûres si elles ne sont pas percées, écrasées ou exposées à une chaleur extrême. Ne les rechargez jamais si elles ne sont pas conçues pour cela. Les piles au lithium de type AA ou AAA sont des piles primaires non rechargeables : toute tentative de recharge peut provoquer un incendie ou une explosion, et en cas d'incendie d'une pile au lithium, éloignez-vous et appelez le 18 ou le 112 ; un peu d'eau ne suffit pas à l'éteindre. Elles sont sûres si elles ne sont pas percées, écrasées ou exposées à une chaleur extrême. Ne les rechargez jamais si elles ne sont pas conçues pour cela. Les piles au lithium de type AA ou AAA sont des piles primaires non rechargeables : toute tentative de recharge peut provoquer un incendie ou une explosion, et en cas d’incendie d’une pile au lithium, éloignez-vous et appelez le 18 ou le 112 ; un peu d’eau ne suffit pas à l’éteindre. Elles sont sûres si elles ne sont pas percées, écrasées ou exposées à une chaleur extrême. Ne les rechargez jamais si elles ne sont pas conçues pour cela. Les piles au lithium de type AA ou AAA sont des piles primaires non rechargeables : toute tentative de recharge peut provoquer un incendie ou une explosion, et en cas d'incendie d'une pile au lithium, éloignez-vous et appelez le 18 ou le 112 ; un peu d'eau ne suffit pas à l'éteindre.
+Les piles au lithium sont-elles dangereuses ?
 
-Elles sont sûres si elles ne sont pas percées, écrasées ou exposées à une chaleur extrême. Ne les rechargez jamais si elles ne sont pas conçues pour cela.
+Elles sont sûres si elles ne sont pas percées, écrasées ou exposées à une chaleur extrême. Ne les rechargez jamais si elles ne sont pas conçues pour cela. Les piles au lithium de type AA ou AAA sont des piles primaires non rechargeables : toute tentative de recharge peut provoquer un incendie ou une explosion, et en cas d'incendie d'une pile au lithium, éloignez-vous et appelez le 18 ou le 112 ; un peu d'eau ne suffit pas à l'éteindre.
 
 Puis-je mettre mes piles au réfrigérateur ?
 
@@ -48312,11 +48422,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Comment survivre plusieurs jours sans électricité en plein hiver ?
-URL : https://tousprets.fr/coupure-electricite-prolongee-hiver-survivre.html · Rubrique : Énergie et chauffage · Mis à jour : 2026-12-16
+URL : https://tousprets.fr/coupure-electricite-prolongee-hiver-survivre.html · Rubrique : Énergie et chauffage · Mis à jour : 2026-12-23
 
 Lors d'une coupure électrique prolongée en hiver, protégez votre corps du froid, aménagez une pièce refuge et surveillez régulièrement les occupants les plus fragiles. N'utilisez jamais d'appareil à combustion détourné de son usage pour vous chauffer. Anticipez le gel des canalisations, l'épuisement des réserves et l'interruption des équipements médicaux. Rejoignez un hébergement chauffé avant que votre logement ne devienne dangereux.
 
-Mis à jour le 16 décembre 2026Sources : Météo-France, Les tempêtes remarquables en France, 03/09/2025 ; Enedis, Tempête Ciarán : la mobilisation exceptionnelle se poursuit, 07/11/2023 ; Santé publique France, Phénomène climatique exceptionnel et intoxications au monoxyde de carbone : de la surveillance à l'action de santé publique, France, Sud-Ouest, janvier 2009, BEH 45-46, 06/12/2011 ; Assurance maladie, L'hypothermie, un refroidissement parfois dangereux, 14/09/2026 ; Santé publique France, Intoxications au monoxyde de carbone. Adopter les bons gestes peut sauver des vies, 2025 ; ministère de la Santé, Risques sanitaires liés au froid, consulté le 08/12/2026 ;
+Mis à jour le 23 décembre 2026Sources : Météo-France, Les tempêtes remarquables en France, 03/09/2025 ; Enedis, Tempête Ciarán : la mobilisation exceptionnelle se poursuit, 07/11/2023 ; Santé publique France, Phénomène climatique exceptionnel et intoxications au monoxyde de carbone : de la surveillance à l'action de santé publique, France, Sud-Ouest, janvier 2009, BEH 45-46, 06/12/2011 ; Assurance maladie, L'hypothermie, un refroidissement parfois dangereux, 14/09/2026 ; Santé publique France, Intoxications au monoxyde de carbone. Adopter les bons gestes peut sauver des vies, 2025 ; ministère de la Santé, Risques sanitaires liés au froid, consulté le 08/12/2026 ;
 
 ### L'essentiel
 
@@ -48378,7 +48488,7 @@ Une pièce refuge ralentit le refroidissement, mais ne garantit pas une tempéra
 
 ### Éviter le monoxyde de carbone et les incendies
 
-Après la tempête Klaus (24 janvier 2009), les autorités sanitaires ont documenté une hausse marquée des intoxications au monoxyde de carbone liées à l'usage d'appareils détournés ; les chiffres doivent être cités selon le bilan Santé publique France / InVS de l'époque.
+Après la tempête Klaus (24 janvier 2009), les autorités sanitaires ont documenté une hausse marquée des intoxications au monoxyde de carbone liées à l'usage d'appareils détournés.
 
 - N'utilisez jamais de barbecue, brasero ou réchaud de camping à l'intérieur.
 
@@ -48408,7 +48518,7 @@ Ne dégelez jamais une canalisation avec une flamme. Ne vidangez pas vous-même 
 
 ### Reconnaître et traiter les premiers signes d'hypothermie
 
-L'hypothermie est définie par une température corporelle centrale inférieure à 35 °C, seuil clinique de référence ; la source médicale à citer est l'Assurance maladie ou la HAS. Frissons, maladresse, difficultés à parler, confusion et somnolence doivent alerter. La disparition des frissons malgré le froid peut signaler une aggravation.
+L'hypothermie est définie par une température corporelle centrale inférieure à 35 °C, seuil clinique de référence. Frissons, maladresse, difficultés à parler, confusion et somnolence doivent alerter. La disparition des frissons malgré le froid peut signaler une aggravation.
 
 - Appelez immédiatement le 15 (SAMU) ou le 112 ; pour une intoxication au monoxyde de carbone, appelez aussi le 18 (pompiers) ou le centre antipoison.
 
@@ -49798,12 +49908,12 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Quelles aides financières et sociales peut-on demander après une catastrophe ou un sinistre ?
-URL : https://tousprets.fr/aides-financieres-sociales-apres-catastrophe.html · Rubrique : Après une catastrophe · Mis à jour : 2026-12-16
+## Aide financière d'urgence après une inondation ou un sinistre : où la demander ?
+URL : https://tousprets.fr/aides-financieres-sociales-apres-catastrophe.html · Rubrique : Après une catastrophe · Mis à jour : 2026-12-23
 
-Après une catastrophe, contactez votre mairie, votre centre communal d'action sociale et votre assureur pour évaluer vos besoins immédiats. Des aides au logement, des secours financiers exceptionnels ou un accompagnement social peuvent être accessibles selon votre situation. Leur attribution dépend des conditions réglementaires, des dispositifs locaux et des ressources disponibles.
+Pour une aide financière d'urgence après une inondation ou un sinistre, contactez d'abord la mairie ou son centre communal d'action sociale (CCAS), votre CAF (ou la MSA) et votre assureur. Sans toit, appelez le 115. Aucune aide n'est automatique : elle dépend de votre situation et des dispositifs ouverts sur votre territoire.
 
-Mis à jour le 16 décembre 2026Sources : Service Public – Catastrophe naturelle ou technologique : indemnisation par l'assurance ; Service Public – Fonds de solidarité pour le logement ; Caisse nationale des allocations familiales ; Assurance Maladie – Aides financières individuelles ; Agence nationale pour l'information sur le logement ; Ministère de l'Intérieur
+Mis à jour le 23 décembre 2026Sources : Service Public – Catastrophe naturelle ou technologique : indemnisation par l'assurance ; Service Public – Fonds de solidarité pour le logement ; Caisse nationale des allocations familiales ; Assurance Maladie – Aides financières individuelles ; Agence nationale pour l'information sur le logement ; Ministère de l'Intérieur ; impots.gouv.fr ; DGCCRF
 
 ### L'essentiel
 
@@ -49875,7 +49985,7 @@ En cas de catastrophe naturelle reconnue par arrêté interministériel, la déc
 
 La garantie catastrophe naturelle peut notamment couvrir certains dommages matériels directs aux biens assurés. Elle comprend également, sous les conditions légales applicables, une prise en charge de frais de relogement d'urgence lorsque la résidence principale devient inhabitable.
 
-La reconnaissance de l'état de catastrophe naturelle ne constitue pas une garantie de remboursement intégral de tous les biens et dépenses. Les conditions d'assurance et les franchises applicables doivent être examinées. Pour les biens personnels, la franchise légale est généralement de 380 euros, portée à 1 520 euros pour les mouvements de terrain liés à la sécheresse ou à la réhydratation des sols. Pour les biens personnels, la franchise légale est généralement de 380 euros, portée à 1 520 euros pour les mouvements de terrain liés à la sécheresse ou à la réhydratation des sols (art. A125-1 du Code des assurances).
+La reconnaissance de l'état de catastrophe naturelle ne constitue pas une garantie de remboursement intégral de tous les biens et dépenses. Les conditions d'assurance et les franchises applicables doivent être examinées. Pour les biens personnels, la franchise légale est généralement de 380 euros, portée à 1 520 euros pour les mouvements de terrain liés à la sécheresse ou à la réhydratation des sols (art. A125-1 du Code des assurances).
 
 Pour les autres événements, notamment certains incendies ou dégâts des eaux, les délais de déclaration peuvent être différents. Ne retardez donc jamais votre prise de contact avec l'assureur.
 
@@ -49898,6 +50008,8 @@ Selon les dispositifs disponibles localement, cet accompagnement peut comprendre
 - Une orientation vers les dispositifs d'hébergement et de logement.
 
 Certaines caisses d'allocations familiales peuvent également activer des aides exceptionnelles après une catastrophe. Les critères d'attribution, les montants et les démarches dépendent notamment du règlement d'action sociale de la caisse concernée.
+
+Exemple : après les inondations de février 2026, la CAF de Charente-Maritime a ouvert une aide exceptionnelle pouvant atteindre 2 000 €, réservée à des foyers avec enfant à charge, sous conditions de commune et de quotient familial (demandes reçues jusqu'au 31 août 2026). Après un incendie, info.gouv.fr indique aussi qu'une aide de la CAF est possible.
 
 La Mutualité sociale agricole peut proposer un accompagnement aux personnes relevant de son régime, selon les dispositifs disponibles.
 
@@ -49928,6 +50040,26 @@ Lorsque la catastrophe entraîne des difficultés financières liées à votre s
 Les caisses de retraite, les complémentaires santé et d'autres organismes peuvent disposer de dispositifs d'action sociale propres à leurs bénéficiaires.
 
 Contactez votre ADIL pour les questions juridiques relatives à l'hébergement, au relogement ou aux obligations du propriétaire. Ne contractez pas précipitamment un crédit coûteux pour financer les premières dépenses avant d'avoir examiné les autres solutions disponibles.
+
+### Peut-on obtenir un report ou une remise d'impôts après un sinistre ?
+
+Si vous ne pouvez pas payer, même avec un délai, vous pouvez demander une remise gracieuse sur vos impôts directs (impôt sur le revenu, taxe foncière…), par courrier, au guichet ou par la messagerie sécurisée de votre espace Finances publiques. La demande ne suspend pas le paiement et la remise n'est pas acquise.
+
+Lors d'événements de grande ampleur, des mesures spécifiques peuvent être annoncées : après les incendies de l'été 2026, l'administration fiscale a ainsi prévu des reports d'échéances et des dégrèvements. Renseignez-vous auprès de votre service des impôts.
+
+### Comment aider les sinistrés sans se faire arnaquer ?
+
+Avant de donner, vérifiez l'identité de l'organisme sur son site officiel. La répression des fraudes (DGCCRF) alerte sur les faux appels aux dons et conseille :
+
+- de saisir vous-même l'adresse du site, sans cliquer sur un lien reçu par SMS ou e-mail ;
+
+- de vérifier l'inscription d'une plateforme de financement participatif sur le registre ORIAS ;
+
+- d'éviter les virements vers des particuliers ou des comptes inconnus ;
+
+- de ne pas donner en cas de doute.
+
+Près de chez vous, la mairie est un bon point de contact pour savoir ce qui est réellement utile. Voir aussi s'entraider entre voisins en situation de crise.
 
 ### Préparer un dossier de demande d'aide et suivre les démarches
 
@@ -49978,6 +50110,10 @@ Oui. Une difficulté sociale urgente peut être signalée sans attendre le règl
 Qui contacter lorsqu'on a perdu son logement et ses ressources après une catastrophe ?
 
 Contactez prioritairement votre mairie, le CCAS et votre assureur. Appelez le 115 si vous êtes sans hébergement. Les services sociaux départementaux, la CAF, l'Assurance Maladie et d'autres organismes peuvent ensuite être mobilisés selon vos besoins et votre situation administrative.
+
+Comment aider les sinistrés d'une inondation ?
+
+Donnez à un organisme dont vous avez vérifié l'identité sur son site officiel, sans cliquer sur un lien reçu par SMS ou e-mail, et évitez les virements vers des particuliers inconnus. Sur place, renseignez-vous auprès de la mairie pour savoir ce qui est utile.
 
 Préparer mon kit dans l'appli gratuite
 
@@ -51329,9 +51465,9 @@ Que signifie l'alerte volcanique de niveau 1 à La Réunion ?
 
 Elle correspond à une éruption considérée comme probable ou imminente dans le dispositif ORSEC du Piton de la Fournaise. Respectez les fermetures de sentiers et les interdictions d'accès annoncées par la préfecture, même si aucune lave n'est encore visible.
 
-Une éruption dans l'enclos du Piton de la Fournaise est-elle sans danger ? Non. L'absence de menace particulière identifiée pour les zones habitées ne signifie pas que le site éruptif est accessible sans risque. Des restrictions peuvent protéger le public contre les coulées, les émissions de gaz et les autres phénomènes volcaniques. La préfecture de La Réunion rappelle que l'accès au-delà des barrières est strictement interdit et expose à un risque grave d'accident, voire de mort.
+Une éruption dans l'enclos du Piton de la Fournaise est-elle sans danger ?
 
-Non. L'absence de menace particulière identifiée pour les zones habitées ne signifie pas que le site éruptif est accessible sans risque. Des restrictions peuvent protéger le public contre les coulées, les émissions de gaz et les autres phénomènes volcaniques.
+Non. L'absence de menace particulière identifiée pour les zones habitées ne signifie pas que le site éruptif est accessible sans risque. Des restrictions peuvent protéger le public contre les coulées, les émissions de gaz et les autres phénomènes volcaniques. La préfecture de La Réunion rappelle que l'accès au-delà des barrières est strictement interdit et expose à un risque grave d'accident, voire de mort.
 
 Les niveaux d'alerte sont-ils identiques pour tous les volcans français ?
 
@@ -51700,9 +51836,9 @@ Combien d'eau stocker sur une île après cyclone ?
 
 Au moins 6 litres par personne pour 72 heures, mais l'expérience montre qu'un rétablissement du réseau peut durer plus : visez davantage si vous le pouvez.
 
-Le Piton de la Fournaise est-il un grand risque pour habitants ? Les zones habitées sont surtout exposées aux retombées de cendres et aux restrictions de circulation, tandis que les coulées de lave restent généralement dans l'enclos, mais peuvent exceptionnellement en sortir et atteindre des secteurs habités ; suivez l'observatoire et la préfecture. Les éruptions du Piton de la Fournaise se produisent le plus souvent dans l'Enclos Fouqué, et les coulées atteignent rarement les zones habitées, mais les gaz volcaniques et les cendres peuvent affecter la santé et la circulation aérienne. Les zones habitées sont surtout exposées aux retombées de cendres et aux restrictions de circulation, tandis que les coulées de lave restent généralement dans l’enclos, mais peuvent exceptionnellement en sortir et atteindre des secteurs habités ; suivez l’observatoire et la préfecture. Les éruptions du Piton de la Fournaise se produisent le plus souvent dans l’Enclos Fouqué, et les coulées atteignent rarement les zones habitées, mais les gaz volcaniques et les cendres peuvent affecter la santé et la circulation aérienne. Les zones habitées sont surtout exposées aux retombées de cendres et aux restrictions de circulation, tandis que les coulées de lave restent généralement dans l'enclos, mais peuvent exceptionnellement en sortir et atteindre des secteurs habités ; suivez l'observatoire et la préfecture. Les éruptions du Piton de la Fournaise se produisent le plus souvent dans l'Enclos Fouqué, et les coulées atteignent rarement les zones habitées, mais les gaz volcaniques et les cendres peuvent affecter la santé et la circulation aérienne.
+Le Piton de la Fournaise est-il un grand risque pour habitants ?
 
-Les zones habitées sont surtout exposées aux retombées de cendres et aux restrictions de circulation, tandis que les coulées de lave restent généralement dans l'enclos, mais peuvent exceptionnellement en sortir et atteindre des secteurs habités ; suivez l'observatoire et la préfecture. Suivez l'observatoire et la préfecture.
+Les zones habitées sont surtout exposées aux retombées de cendres et aux restrictions de circulation, tandis que les coulées de lave restent généralement dans l'enclos, mais peuvent exceptionnellement en sortir et atteindre des secteurs habités ; suivez l'observatoire et la préfecture. Les éruptions du Piton de la Fournaise se produisent le plus souvent dans l'Enclos Fouqué, et les coulées atteignent rarement les zones habitées, mais les gaz volcaniques et les cendres peuvent affecter la santé et la circulation aérienne.
 
 Comment se préparer aux inondations ?
 
@@ -53886,11 +54022,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## FR-Alert : que faire quand l'alerte sonne sur votre téléphone ?
-URL : https://tousprets.fr/fr-alert-que-faire.html · Rubrique : Alerte et information · Mis à jour : 2026-12-16
+URL : https://tousprets.fr/fr-alert-que-faire.html · Rubrique : Alerte et information · Mis à jour : 2026-12-23
 
-FR-Alert est le système officiel d'alerte des populations. En cas de danger, votre téléphone affiche un message et émet un son strident, même en mode silencieux. Ce n'est ni une arnaque ni une publicité : lisez le message, suivez la consigne (se mettre à l'abri, évacuer, éviter une zone) et écoutez la radio.
+Quand FR-Alert sonne, lisez le message et suivez sa consigne : vous mettre à l'abri, évacuer ou éviter une zone. C'est l'alerte officielle de l'État : aucune application n'est à télécharger, le signal retentit même en mode silencieux, mais un téléphone éteint ou en mode avion ne la reçoit pas.
 
-Par l’éditeur de Tous prêts · Mis à jour le 16 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
 - Catégorie : Réagir en cas de crise
 
@@ -53900,7 +54036,7 @@ Par l’éditeur de Tous prêts · Mis à jour le 16 décembre 2026
 
 ### L'essentiel
 
-Ce qu’il faut savoir : FR-Alert est le système officiel d'alerte des populations. En cas de danger, votre téléphone affiche un message et émet un son strident, même en mode silencieux. Ce n'est ni une arnaque ni une publicité : lisez le message, suivez la consigne (se mettre à l'abri, évacuer, éviter une zone) et écoutez la radio.
+Ce qu’il faut savoir : Quand FR-Alert sonne, lisez le message et suivez sa consigne : vous mettre à l'abri, évacuer ou éviter une zone. C'est l'alerte officielle de l'État : aucune application n'est à télécharger, le signal retentit même en mode silencieux, mais un téléphone éteint ou en mode avion ne la reçoit pas.
 
 ### Ce qu’il faut faire
 
@@ -53934,11 +54070,19 @@ Avant la prochaine alerte, prenez dix minutes pour préparer votre kit d'urgence
 
 - Écoutez la radio (radio locale « ici », ex-France Bleu, ou France Info) pour suivre l'évolution. Une radio à piles fonctionne même sans courant ni réseau.
 
-- Ne téléphonez pas aux secours sans urgence vitale : laissez les lignes libres. En cas d'urgence réelle, utilisez le 114 si vous êtes sourd, sourdaveugle, malentendant ou aphasique. Vous pouvez également envoyer un SMS au 114 si vous êtes dans l'impossibilité de parler. N'allez pas chercher les enfants à l'école : l'école les protège.
+- Ne téléphonez pas aux secours sans urgence vitale : laissez les lignes libres. Appelez néanmoins immédiatement si une personne nécessite des secours, si un incendie se déclare ou si vous êtes directement menacé par un danger nécessitant une intervention. En cas d'urgence réelle, utilisez le 114 si vous êtes sourd, sourdaveugle, malentendant ou aphasique. Vous pouvez également envoyer un SMS au 114 si vous êtes dans l'impossibilité de parler. N'allez pas chercher les enfants à l'école : l'école les protège.
 
 - Prévenez vos proches et voisins, surtout les personnes âgées ou isolées sans smartphone. Prévoyez aussi un moyen d'alerte de remplacement (radio à piles, sirène locale) pour les foyers sans téléphone portable.
 
 - Ne relayez que des informations officielles.
+
+### Sonnerie FR-Alert : quel son fait l'alerte sur le téléphone ?
+
+Ce n'est pas votre sonnerie habituelle : une notification prioritaire s'affiche avec un signal sonore spécifique, même si le téléphone est en mode silencieux (ministère de l'Intérieur). Le son peut s'accompagner d'une vibration. Il est différent de la sirène du signal national d'alerte, entendue dans la rue.
+
+### Faut-il télécharger une application FR-Alert sur Android ou iPhone ?
+
+Non. Il n'existe aucune application à télécharger ni aucune inscription à faire pour recevoir FR-Alert (ministère de l'Intérieur). Il n'y a pas non plus de numéro de téléphone à communiquer.
 
 ### Comment fonctionne FR-Alert ?
 
@@ -53958,7 +54102,7 @@ Les alertes peuvent concerner un risque naturel (inondation, feu de forêt, temp
 
 ### Faut-il désactiver FR-Alert ?
 
-Non. Le son est volontairement fort pour réveiller et attirer l'attention en quelques secondes : c'est ce qui le rend utile la nuit. Vérifiez que les alertes d'urgence sont activées dans les réglages de votre téléphone. Sur Android, cherchez « Alertes d'urgence sans fil » dans Paramètres > Sécurité et urgence ; sur iPhone, « Notifications > Alertes d'urgence » ou « FR-Alert » en bas du menu Notifications : ces réglages peuvent être désactivés par défaut ou après une mise à jour. Le nom exact du menu varie selon les modèles et les versions : cherchez « alertes d'urgence » dans les notifications.
+En principe, aucun réglage n'est nécessaire. Pour vérifier : sur iPhone, ouvrez Réglages > Notifications et descendez en bas, à la rubrique « FR-Alert » ou « Alertes du gouvernement » ; sur Android, cherchez « Alertes d'urgence sans fil » dans les paramètres (Notifications > Paramètres avancés, ou Sécurité et urgence, selon le modèle). La préfecture d'Ille-et-Vilaine décrit ce paramétrage. Mieux vaut ne pas désactiver ces alertes : le son est volontairement fort pour réveiller et attirer l'attention. Ces réglages peuvent être désactivés par défaut ou après une mise à jour. Le nom exact du menu varie selon les modèles et les versions : cherchez « alertes d'urgence » dans les notifications.
 
 Un vrai message FR-Alert ne demande jamais de cliquer sur un lien pour payer ou donner vos coordonnées. Un SMS qui le fait est une arnaque.
 
@@ -54016,11 +54160,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Signal national d'alerte (sirène) : reconnaître et réagir
-URL : https://tousprets.fr/signal-alerte-sirene.html · Rubrique : Alerte et information · Mis à jour : 2026-12-16
+URL : https://tousprets.fr/signal-alerte-sirene.html · Rubrique : Alerte et information · Mis à jour : 2026-12-23
 
-Le signal national d'alerte (SNA) prévient la population d'un danger grave et imminent par un son modulé montant et descendant de trois séquences de 1 minute et 41 secondes. Un essai a lieu chaque premier mercredi du mois à midi. Il complète désormais les notifications envoyées par FR-Alert.
+Une sirène qui monte et descend en trois séquences de 1 minute et 41 secondes signale un danger grave : c'est le signal national d'alerte. Mettez-vous à l'abri et informez-vous. Une seule séquence le premier mercredi du mois à midi est un essai. La fin d'alerte est un son continu de 30 secondes.
 
-Par l’éditeur de Tous prêts · Mis à jour le 16 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
 - Catégorie : Réagir en cas de crise
 
@@ -54030,7 +54174,7 @@ Par l’éditeur de Tous prêts · Mis à jour le 16 décembre 2026
 
 ### L'essentiel
 
-Ce qu’il faut savoir : Le signal national d'alerte (SNA) prévient la population d'un danger grave et imminent par un son modulé montant et descendant de trois séquences de 1 minute et 41 secondes. Un essai a lieu chaque premier mercredi du mois à midi. Il complète désormais les notifications envoyées par FR-Alert.
+Ce qu’il faut savoir : Une sirène qui monte et descend en trois séquences de 1 minute et 41 secondes signale un danger grave : c'est le signal national d'alerte. Mettez-vous à l'abri et informez-vous. Une seule séquence le premier mercredi du mois à midi est un essai. La fin d'alerte est un son continu de 30 secondes.
 
 ### Ce qu’il faut faire
 
@@ -54065,6 +54209,14 @@ Début d'alerte | 3 séquences de 1 min 41 s de son modulé (montant et descenda
 Essai mensuel | 1 seule séquence de 1 min 41 s, le 1er mercredi du mois à 12 h (sauf jour férié selon préfecture) | Test technique du réseau : aucune action requise
 
 Fin d'alerte | Son continu de 30 secondes | Fin du danger : attendez tout de même les consignes de reprise normale
+
+### Que signifie une sirène qui sonne en ville ?
+
+Cela dépend du son. Trois séquences modulées de 1 minute et 41 secondes, séparées par 5 secondes de silence, annoncent une alerte (guide « Tous responsables »). Près de certains barrages, il existe un signal différent, de type « corne de brume » : un cycle de 2 minutes alternant 2 secondes de son et 3 secondes de pause (même guide). Voir l'alerte en cas de rupture de barrage. Certains sites ont aussi leur propre calendrier d'essais : dans le Haut-Rhin, par exemple, les sirènes des installations industrielles et nucléaires sont essayées le deuxième jeudi du mois à midi (préfecture du Haut-Rhin).
+
+### Sirène des pompiers : que signifient 3, 5 ou 6 coups ?
+
+Les sources officielles consultées pour cette fiche ne donnent aucune signification nationale à un nombre de coups de sirène. Les sirènes communales ont longtemps servi à alerter les sapeurs-pompiers locaux (préfecture du Haut-Rhin) ; si votre commune utilise un code, seule la mairie peut vous le préciser. Ne confondez pas ces coups avec le signal national, qui est un son modulé long répété trois fois.
 
 ### Que faire dès que la sirène retentit hors essai
 
@@ -54110,7 +54262,7 @@ Les essais du signal national d'alerte ont lieu chaque premier mercredi du mois 
 
 Comment distinguer un vrai signal d'alerte de l'essai mensuel ?
 
-L'essai ne comporte qu'une seule séquence d'une minute et quarante-et-une secondes le premier mercredi du mois à midi. Une vraie alerte répète ce son modulé trois fois de suite. L'essai mensuel du premier mercredi à midi ne comporte qu'une seule séquence de 1 minute et 41 secondes : si vous entendez une seule séquence à un autre moment, ce peut être un essai local, un dysfonctionnement ou le début d'une vraie alerte : mettez-vous à l'abri sans attendre et vérifiez les informations officielles (radio, FR-Alert).
+L'essai ne comporte qu'une seule séquence d'une minute et quarante-et-une secondes le premier mercredi du mois à midi. Une vraie alerte répète ce son modulé trois fois de suite. Si vous entendez une seule séquence à un autre moment, ce peut être un essai local, un dysfonctionnement ou le début d'une vraie alerte : mettez-vous à l'abri sans attendre et vérifiez les informations officielles (radio, FR-Alert).
 
 Quel son annonce la fin de l'alerte ?
 
@@ -54126,11 +54278,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Radio à piles : pourquoi elle est indispensable
-URL : https://tousprets.fr/radio-a-piles-kit-urgence.html · Rubrique : Alerte et information · Mis à jour : 2026-12-16
+URL : https://tousprets.fr/radio-a-piles-kit-urgence.html · Rubrique : Alerte et information · Mis à jour : 2026-12-23
 
-Quand l'électricité, internet ou le réseau mobile sont perturbés, la radio reste un moyen fiable pour suivre les consignes des autorités. C'est pour ça que le guide « Tous responsables » la place dans le kit.
+Pour le kit d'urgence, choisissez une radio à piles qui reçoit la FM, avec des piles de rechange. En cas de crise, écoutez la radio locale de service public « ici » (ex-France Bleu) pour suivre les consignes. Le gouvernement la cite dans sa page « Se préparer à une situation d’urgence ».
 
-Par l’éditeur de Tous prêts · Mis à jour le 16 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
 - Catégorie : S'équiper intelligemment
 
@@ -54202,9 +54354,9 @@ Quelle station écouter ?
 
 La radio locale du service public (« ici », ex-France Bleu) relaie les consignes des autorités.
 
-Une radio à manivelle suffit-elle ? Oui, si elle reçoit bien la FM. Gardez quand même des piles de rechange. La manivelle produit quelques minutes d'écoute pour une minute de manipulation, ce qui est suffisant pour les bulletins d'information mais épuisant pour une écoute prolongée : privilégiez un modèle avec batterie intégrée rechargeable par manivelle ou solaire, et des piles en secours. Oui, si elle reçoit bien la FM. Gardez quand même des piles de rechange. La manivelle produit quelques minutes d’écoute pour une minute de manipulation, ce qui est suffisant pour les bulletins d’information mais épuisant pour une écoute prolongée : privilégiez un modèle avec batterie intégrée rechargeable par manivelle ou solaire, et des piles en secours. Oui, si elle reçoit bien la FM. Gardez quand même des piles de rechange. La manivelle produit quelques minutes d'écoute pour une minute de manipulation, ce qui est suffisant pour les bulletins d'information mais épuisant pour une écoute prolongée : privilégiez un modèle avec batterie intégrée rechargeable par manivelle ou solaire, et des piles en secours.
+Une radio à manivelle suffit-elle ?
 
-Oui, si elle reçoit bien la FM. Gardez quand même des piles de rechange.
+Oui, si elle reçoit bien la FM. Gardez quand même des piles de rechange. La manivelle produit quelques minutes d’écoute pour une minute de manipulation, ce qui est suffisant pour les bulletins d’information mais épuisant pour une écoute prolongée : privilégiez un modèle avec batterie intégrée rechargeable par manivelle ou solaire, et des piles en secours.
 
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
@@ -54602,7 +54754,7 @@ Signaler une tentative de fraude aide à bloquer les numéros et à faire fermer
 
 ### 💳Préjudice ou banque
 
-- Faites opposition immédiatement si vos données bancaires ont été saisies. Si vous avez communiqué un mot de passe, modifiez-le depuis un appareil sûr, ainsi que sur les autres comptes utilisant le même mot de passe. Activez la double authentification lorsque cela est possible. Obtenez une assistance personnalisée auprès de 17Cyber.. Conservez le SMS ou l'e-mail frauduleux (capture d'écran, numéro expéditeur, adresse du site, date et heure) : ces éléments sont demandés par la banque pour contester les débits et par les enquêteurs en cas de plainte. Obtenez une assistance personnalisée auprès de 17Cyber.
+- Faites opposition immédiatement si vos données bancaires ont été saisies. Si vous avez communiqué un mot de passe, modifiez-le depuis un appareil sûr, ainsi que sur les autres comptes utilisant le même mot de passe. Activez la double authentification lorsque cela est possible. Conservez le SMS ou l'e-mail frauduleux (capture d'écran, numéro expéditeur, adresse du site, date et heure) : ces éléments sont demandés par la banque pour contester les débits et par les enquêteurs en cas de plainte. Obtenez une assistance personnalisée auprès de 17Cyber.
 
 - Retrouvez les démarches sur service-public.gouv.fr
 
@@ -56401,11 +56553,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Quels sont les numéros d’urgence en France ?
-URL : https://tousprets.fr/numeros-urgence-france.html · Rubrique : Alerte et information · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/numeros-urgence-france.html · Rubrique : Alerte et information · Mis à jour : 2026-12-23
 
 En France, appelez le 15 pour une urgence médicale, le 17 pour une intervention de la police ou de la gendarmerie, le 18 pour les sapeurs-pompiers et le 112 pour une urgence nécessitant des secours. Le 114 permet notamment d’alerter les secours lorsqu’il est impossible de parler ou d’entendre. Ces services sont gratuits et accessibles en permanence.
 
-Mis à jour le 8 décembre 2026Sources : Service Public ; Ministère de l’Intérieur ; Urgence 114 ; Numéro national de prévention du suicide 3114
+Mis à jour le 23 décembre 2026Sources : Service Public ; Ministère de l’Intérieur ; Urgence 114 ; Numéro national de prévention du suicide 3114
 
 ### L'essentiel
 
@@ -56453,6 +56605,38 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
 En cas de tentative de suicide ou de danger médical immédiat, appelez le 15 ou le 112.
 
+### Quelle est la liste complète des numéros d’urgence ?
+
+Le tableau de l’Arcep, le régulateur des télécommunications, en compte douze :
+
+- 15 : urgences médicales (SAMU)
+
+- 17 : police ou gendarmerie
+
+- 18 : pompiers
+
+- 112 : numéro d’urgence européen
+
+- 114 : personnes sourdes, malentendantes, sourdaveugles et aphasiques
+
+- 115 : urgences sociales
+
+- 116 000 : enfants disparus
+
+- 116 117 : permanence des soins
+
+- 119 : enfance en danger
+
+- 191 : sauvetage aéronautique
+
+- 196 : sauvetage maritime
+
+- 197 : alerte attentat et alerte enlèvement
+
+### Le 118 et le 911 sont-ils des numéros d’urgence en France ?
+
+Non. Les numéros 118 suivis de trois chiffres sont des services de renseignements téléphoniques payants (Arcep). Pour les pompiers, composez le 18. Le 911 ne figure pas dans la liste des numéros d’urgence français : composez le 112.
+
 ### Quelles informations transmettre aux secours ?
 
 - Indiquez votre identité et votre numéro de téléphone.
@@ -56490,6 +56674,10 @@ Oui, les appels d’urgence sont gratuits et ne nécessitent pas de crédit tél
 Peut-on envoyer un SMS aux secours si l’on ne peut pas parler ?
 
 Oui. Le 114 permet notamment d’alerter les secours par SMS lorsqu’une personne ne peut pas parler, par exemple en présence d’un agresseur. Indiquez précisément votre localisation, la nature du danger et votre identité.
+
+Le 118 est-il le numéro des pompiers ?
+
+Non. En France, les pompiers se joignent au 18. Les numéros 118 suivis de trois chiffres sont des services de renseignements téléphoniques payants.
 
 Préparer mon kit dans l'appli gratuite
 
@@ -57508,9 +57696,9 @@ L'application Android est-elle disponible ?
 
 Oui, elle est disponible gratuitement sur Google Play. La PWA offre le même contenu et les mêmes fonctions : installez-la depuis votre navigateur.
 
-Sera-t-elle gratuite ?
+L’application Android est-elle gratuite ?
 
-Oui, comme tout Tous prêts : gratuite, sans publicité et sans compte.
+Oui, comme tout le reste de Tous prêts : gratuite, sans publicité et sans compte.
 
 Faut-il installer la PWA et l'application Android ?
 
@@ -58129,7 +58317,7 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Droits d'auteur et réutilisation des contenus
+## Réutiliser les visuels et textes de Tous prêts
 URL : https://tousprets.fr/licence-visuels.html · Rubrique : Rubriques, outils et informations sur le site · Mis à jour : 2026-12-14
 
 Les guides, les infographies, le logo, le design et l'application Tous prêts sont des créations originales protégées par le droit d'auteur. Tous droits réservés.
@@ -58213,10 +58401,10 @@ Aucune donnée n'est collectée : voir la politique de confidentialité.
 
 ---
 
-## Pourquoi cette appli existe
+## Tous prêts : qui l’édite, et pourquoi ce site existe
 URL : https://tousprets.fr/pourquoi.html · Rubrique : Rubriques, outils et informations sur le site · Mis à jour : 2026-12-23
 
-Le guide « Tous responsables » publié par le SGDSN en novembre 2025 présente des repères pour se préparer aux situations de crise. Tous prêts aide à passer à l'action, simplement, chez soi.
+Tous prêts (tousprets.fr) est un site et une application de préparation aux crises, gratuits, édités à titre bénévole par une personne physique anonyme. Ce n’est pas un service de l’État. Les guides citent des sources officielles et ne sont pas relus par un professionnel de santé ou de sécurité civile.
 
 Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
@@ -58245,6 +58433,24 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 ### Qui est derrière Tous prêts
 
 Tous prêts est un projet citoyen indépendant, sans lien officiel avec l’État, créé et édité par une personne physique, à titre bénévole, pour rendre les repères publics de préparation aux crises utilisables chez soi. L'éditeur a choisi de rester anonyme, comme la loi le permet ; son identité est connue de l'hébergeur (mentions légales). Les guides ne sont pas relus par un professionnel de santé ou de sécurité civile. Les consignes publiées viennent de sources officielles françaises, citées sur chaque guide ; elles ne constituent pas un avis médical. Pour les gestes de premiers secours, formez-vous auprès d’une association agréée (PSC1). En cas d’urgence, appelez le 15, le 18 ou le 112, et le 114 par SMS.
+
+### Fiabilité, contenu, prix, avis : les réponses
+
+### Tous prêts est-il fiable ?
+
+Tous prêts cite des sources officielles sur ses guides, notamment le guide « Tous responsables » du SGDSN. Les guides sont rédigés avec l’aide d’outils d’intelligence artificielle ; les règles de publication et les corrections sont décidées par un humain. Ils ne sont pas relus par un professionnel de santé ou de sécurité civile : en cas d’écart, la consigne des autorités fait foi. Lire la méthode de vérification.
+
+### Que trouve-t-on sur tousprets.fr, et combien de guides ?
+
+Le site rassemble plus de 370 guides pratiques sur le kit d’urgence 72 h, les coupures d’électricité, l’eau, les inondations, les alertes ou la cybersécurité, ainsi qu’une checklist qui calcule les quantités selon la composition du foyer. L’application reprend la checklist et les guides, utilisables hors ligne après le premier téléchargement. Parcourir tous les guides.
+
+### Quel est le prix de Tous prêts ?
+
+Le site et l’application Android sont gratuits, sans abonnement, sans publicité, sans compte et sans produit à vendre. Installer l’application.
+
+### Où trouver des avis sur Tous prêts ?
+
+Le site ne publie ni note ni témoignage. Les avis sur l’application Android, lorsqu’il y en a, sont visibles sur sa fiche Google Play. Voir la fiche Google Play.
 
 ### L'idée de départ
 
@@ -58324,9 +58530,9 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Espace presse
-URL : https://tousprets.fr/presse.html · Rubrique : Rubriques, outils et informations sur le site · Mis à jour : 2026-12-17
+URL : https://tousprets.fr/presse.html · Rubrique : Rubriques, outils et informations sur le site · Mis à jour : 2026-12-23
 
-Mis à jour le 17 décembre 2026
+Mis à jour le 23 décembre 2026
 
 Journalistes, collectivités, associations : cette page réunit tout ce qu’il faut pour présenter Tous prêts, sans inscription.
 
@@ -58341,6 +58547,10 @@ Journalistes, collectivités, associations : cette page réunit tout ce qu’il 
 - Sur quelles bases : les recommandations publiques françaises, dont le guide « Tous responsables ». Voir Sources et méthode.
 
 - Modèle : gratuit, sans publicité, sans compte obligatoire, sans revente de données.
+
+- Contenu : plus de 370 guides pratiques.
+
+- Limites : guides non relus par un professionnel de santé ou de sécurité civile ; méthode de vérification.
 
 - Statut : initiative citoyenne indépendante, créée en Auvergne. Ce n’est pas un service de l’État ; elle ne remplace ni les secours ni les consignes des autorités.
 
@@ -58410,11 +58620,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Réagir en cas de crise : les bons réflexes, situation par situation
-URL : https://tousprets.fr/reagir-en-cas-de-crise.html · Rubrique : Rubriques, outils et informations sur le site · Mis à jour : 2026-12-16
+URL : https://tousprets.fr/reagir-en-cas-de-crise.html · Rubrique : Rubriques, outils et informations sur le site · Mis à jour : 2026-12-23
 
-Face à une alerte, les premiers gestes comptent. Retrouvez ici chaque situation (inondation, tempête, séisme, tsunami, feu de forêt, cyclone, canicule, froid, coupure, confinement, accident industriel, attaque, cyberattaque) avec les réflexes officiels avant, pendant et après.
+Pour réagir en cas de crise : mettez-vous à l'abri, sauf consigne d'évacuer, écoutez la radio et suivez FR-Alert, n'allez pas chercher les enfants à l'école et réservez le téléphone aux urgences. Retrouvez ci-dessous les réflexes détaillés pour chaque situation.
 
-Par l’éditeur de Tous prêts · Mis à jour le 16 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
 - Lecture : 7 min
 
@@ -58566,7 +58776,7 @@ Toilettes sans eauCoupure d'eau, inondation ou séisme : fabriquer des toilettes
 
 ### Sécurité incendie et monoxyde de carbone
 
-Détecteur de fuméeDétecteur de fumée (DAAF) obligatoire depuis 2015 : où l'installer, comment le tester.Monoxyde de carboneGaz invisible et inodore : symptômes, bons gestes et pourquoi s’équiper d’un détecteur CO. Le détecteur de CO, conforme à la norme NF EN 50291, coûte 20 à 40 € et donne l'alerte en cas de concentration dangereuse et complète, sans les remplacer, l'aération et l'entretien des appareils : il est recommandé dans tout logement équipé d'un appareil à combustion, et particulièrement pendant une coupure d'électricité où les appareils de secours sont utilisés. Le détecteur de CO, conforme à la norme NF EN 50291, coûte 20 à 40 € et donne l’alerte en cas de concentration dangereuse et complète, sans les remplacer, l’aération et l’entretien des appareils : il est recommandé dans tout logement équipé d’un appareil à combustion, et particulièrement pendant une coupure d’électricité où les appareils de secours sont utilisés. Le détecteur de CO, conforme à la norme NF EN 50291, coûte 20 à 40 € et donne l'alerte en cas de concentration dangereuse et complète, sans les remplacer, l'aération et l'entretien des appareils : il est recommandé dans tout logement équipé d'un appareil à combustion, et particulièrement pendant une coupure d'électricité où les appareils de secours sont utilisés.Feu de casseroleFeu d'huile : jamais d'eau, coupez la chaleur et couvrez.
+Détecteur de fuméeDétecteur de fumée (DAAF) obligatoire depuis 2015 : où l'installer, comment le tester.Monoxyde de carboneGaz invisible et inodore : symptômes, bons gestes et pourquoi s’équiper d’un détecteur CO. Le détecteur de CO, conforme à la norme NF EN 50291, coûte 20 à 40 € et donne l'alerte en cas de concentration dangereuse et complète, sans les remplacer, l'aération et l'entretien des appareils : il est recommandé dans tout logement équipé d'un appareil à combustion, et particulièrement pendant une coupure d'électricité où les appareils de secours sont utilisés.Feu de casseroleFeu d'huile : jamais d'eau, coupez la chaleur et couvrez.
 
 Informations pratiques, sources officielles (guide « Tous responsables » (SGDSN, 2025) et sites officiels). Elles ne remplacent pas les consignes des autorités. En cas d'urgence, appelez le 112 et suivez les consignes de la préfecture, de la radio et de FR-Alert.
 
@@ -58588,7 +58798,9 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Sources et méthode
-URL : https://tousprets.fr/sources.html · Rubrique : Rubriques, outils et informations sur le site · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/sources.html · Rubrique : Rubriques, outils et informations sur le site · Mis à jour : 2026-12-23
+
+Tous prêts, site citoyen indépendant et non officiel, appuie ses guides sur des sources publiques, en premier lieu le guide « Tous responsables » du SGDSN. Les reformulations n’engagent que Tous prêts et ne sont pas relues par un professionnel de santé ou de sécurité civile.
 
 Dernière vérification des sources : 16 novembre 2026
 
