@@ -31,9 +31,15 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: "8.14.3"
+          cache-read-only: false
       - name: Compiler
         working-directory: android
-        run: gradle --no-daemon bundleRelease assembleDebug
+        run: |
+          for i in 1 2 3 4; do
+            gradle --no-daemon bundleRelease assembleDebug && exit 0
+            echo "Tentative $i échouée, nouvel essai dans $((i * 30)) s"; sleep $((i * 30))
+          done
+          exit 1
       - run: |
           mkdir out
           cp android/app/build/outputs/bundle/release/app-release.aab out/tous-prets-unsigned.aab
