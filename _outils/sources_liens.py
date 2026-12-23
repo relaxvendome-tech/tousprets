@@ -38,6 +38,10 @@ def main():
         b = os.path.basename(f)[:-5]; t = t0 = open(f, encoding='utf-8').read()
         if '"@type": "Article"' not in t: continue
         t = re.sub(r'<section id="sources" class="src-off".*?</section>\n?', '', t, flags=re.S)
+        t = re.sub(r'<ul class="src-off-ul">.*?</ul>', '', t, flags=re.S)
+        z = re.search(r'<section id="sources".*?</section>', t, re.S)
+        if S.get(b) and z and 'href="https://' not in z.group(0):   # section existante sans lien : on ajoute les adresses à la fin
+            t = t[:z.end() - 10] + section(S[b]).split('</h2>')[1].replace('<ul>', '<ul class="src-off-ul">').split('</section>')[0] + t[z.end() - 10:]; ajout += 1
         if S.get(b) and 'id="sources"' not in t:
             i = t.find('<section id="voir-aussi"')
             if i < 0: i = t.rindex('</main>')

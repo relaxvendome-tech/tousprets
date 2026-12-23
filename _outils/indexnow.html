@@ -1,12 +1,17 @@
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>IndexNow</title>
 <!-- Outil interne : signale à Bing, Qwant, DuckDuckGo, Ecosia et Yandex (protocole IndexNow) les pages dont la date de mise à jour
-     dans sitemap.xml est égale ou postérieure à ?depuis=AAAA-MM-JJ. La clé est publique : elle est servie à la racine du site. -->
+     dans sitemap.xml est égale ou postérieure à ?depuis=AAAA-MM-JJ, ou les slugs de indexnow_liste.json avec ?liste. La clé est publique : elle est servie à la racine du site. -->
 </head><body><p id="e">Lecture du plan du site…</p>
 <script type="module">
 const K = 'aea1717efb494432bd8e77addca31ca4', e = document.getElementById('e'), d = new URLSearchParams(location.search).get('depuis');
-const x = new DOMParser().parseFromString(await (await fetch('https://tousprets.fr/sitemap.xml', { cache: 'no-store' })).text(), 'text/xml');
-const L = [...x.querySelectorAll('url')].filter(u => d && (u.querySelector('lastmod')?.textContent || '') >= d).map(u => u.querySelector('loc').textContent);
+const q = new URLSearchParams(location.search), V = 'https://raw.githubusercontent.com/relaxvendome-tech/tousprets/' + (location.pathname.split('/')[3] || 'main') + '/_outils/indexnow_liste.json';
+let L;
+if (q.has('liste')) L = (await (await fetch(V, { cache: 'no-store' })).json()).map(s => 'https://tousprets.fr/' + s + '.html');
+else {
+  const x = new DOMParser().parseFromString(await (await fetch('https://tousprets.fr/sitemap.xml', { cache: 'no-store' })).text(), 'text/xml');
+  L = [...x.querySelectorAll('url')].filter(u => d && (u.querySelector('lastmod')?.textContent || '') >= d).map(u => u.querySelector('loc').textContent);
+}
 let ok = 0, ko = 0;
 for (const u of L) {
   try { await fetch('https://api.indexnow.org/indexnow?url=' + encodeURIComponent(u) + '&key=' + K, { mode: 'no-cors' }); ok++; } catch { ko++; }

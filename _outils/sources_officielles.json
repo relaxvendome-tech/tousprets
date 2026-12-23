@@ -1,9 +1,23 @@
 {
+ "accident-baignade-electrique-eau-inondee": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Électrisation et électrocution",
+   "url": "https://www.ameli.fr/assure/sante/urgence/accidents-domestiques/electrisation-electrocution"
+  }
+ ],
  "aliments-sans-cuisson-kit-urgence": [
   {
    "org": "Sécurité civile (ministère de l’Intérieur)",
    "titre": "Kit d'urgence",
    "url": "https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/kit-durgence"
+  }
+ ],
+ "allaitement-lait-infantile-situation-urgence": [
+  {
+   "org": "ANSES",
+   "titre": "Préparer et conserver le biberon",
+   "url": "https://www.anses.fr/fr/content/biberon-comment-le-preparer-et-le-conserver"
   }
  ],
  "alzheimer-desorientation-crise-domicile": [
@@ -13,11 +27,39 @@
    "url": "https://www.sante.fr/les-symptomes-de-la-maladie-dalzheimer-comprendre-les-troubles-pour-faire-face"
   }
  ],
+ "amputation-accidentelle-premiers-secours": [
+  {
+   "org": "Sapeurs-pompiers de France",
+   "titre": "Hémorragie : que faire",
+   "url": "https://www.pompiers.fr/hemorragie/"
+  }
+ ],
  "anticoagulants-blessure-saignement": [
   {
    "org": "Croix-Rouge française",
    "titre": "L'hémorragie",
    "url": "https://www.croix-rouge.fr/Je-me-forme/Particuliers/Les-6-gestes-de-base/Le-saignement"
+  }
+ ],
+ "appareil-apnee-sommeil-ppc-coupure-courant": [
+  {
+   "org": "Ministère de la Santé",
+   "titre": "Malades à haut risque vital et coupure électrique",
+   "url": "https://sante.gouv.fr/ministere/formulaires/formulaires-sante-10497/certificats-medicaux/article/malades-a-haut-risque-vital"
+  }
+ ],
+ "apres-tempete-arbres-toiture-deblaiement": [
+  {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Tempête et cyclone : conseils",
+   "url": "https://www.securite-civile.interieur.gouv.fr/reagir/risques-majeurs/tempete-et-cyclone"
+  }
+ ],
+ "arnaque-kit-urgence-gratuit": [
+  {
+   "org": "Ministère de la Transition écologique",
+   "titre": "Préparer son kit d'urgence 72 h",
+   "url": "https://www.ecologie.gouv.fr/dossiers/comprendre-risques-naturels-sen-proteger/preparer-son-kit-durgence-72-h"
   }
  ],
  "arret-cardiaque-massage-defibrillateur": [
@@ -48,6 +90,13 @@
    "url": "https://www.securite-civile.interieur.gouv.fr/reagir/risques-majeurs/avalanche"
   }
  ],
+ "baine-courant-arrachement-que-faire": [
+  {
+   "org": "Gouvernement",
+   "titre": "Prévention et secours en cas de noyade",
+   "url": "https://www.info.gouv.fr/actualite/comment-prevenir-les-accidents-de-baignade"
+  }
+ ],
  "batardeau-protection-maison-inondation": [
   {
    "org": "Géorisques",
@@ -55,11 +104,25 @@
    "url": "https://www.georisques.gouv.fr/reduire-la-vulnerabilite-de-ma-maison-aux-inondations"
   }
  ],
+ "batterie-externe-station-electrique": [
+  {
+   "org": "INRS",
+   "titre": "Batterie lithium-ion : les risques",
+   "url": "https://www.inrs.fr/actualites/batterie-lithium-ion.html"
+  }
+ ],
  "black-out-que-faire": [
   {
    "org": "Enedis",
    "titre": "Comment savoir s'il y a une coupure de courant générale ?",
    "url": "https://www.enedis.fr/faq/coupure-de-courant/comment-savoir-sil-y-une-coupure-de-courant-generale"
+  }
+ ],
+ "black-out-total-premieres-24-heures": [
+  {
+   "org": "Enedis",
+   "titre": "Les bons gestes en cas de coupure",
+   "url": "https://www.enedis.fr/reagir-coupure-de-courant"
   }
  ],
  "blessure-oeil-corps-etranger": [
@@ -125,6 +188,20 @@
    "url": "https://www.georisques.gouv.fr/minformer-sur-la-prevention-des-risques/la-garantie-cat-nat"
   }
  ],
+ "checklist-kit-urgence-72h": [
+  {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Kit d'urgence",
+   "url": "https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/kit-durgence"
+  }
+ ],
+ "cheminee-poele-tirage-feu-conduit": [
+  {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Incendie domestique",
+   "url": "https://www.securite-civile.interieur.gouv.fr/reagir/risques-de-vie-courante/incendie-domestique"
+  }
+ ],
  "choc-anaphylactique-adrenaline": [
   {
    "org": "Haute Autorité de santé",
@@ -181,6 +258,13 @@
    "url": "https://www.info.gouv.fr/risques/se-preparer-a-une-situation-durgence"
   }
  ],
+ "coupure-electricite-prolongee-hiver-survivre": [
+  {
+   "org": "Ministère de la Santé",
+   "titre": "Grand froid : information du public",
+   "url": "https://sante.gouv.fr/grand-froid-information-du-public"
+  }
+ ],
  "crise-asthme-difficulte-respiratoire": [
   {
    "org": "Assurance Maladie",
@@ -230,6 +314,13 @@
    "url": "https://sante.gouv.fr/les-defibrillateurs-automatises-externes-dae"
   }
  ],
+ "degagement-urgence-victime-danger-immediat": [
+  {
+   "org": "Croix-Rouge française",
+   "titre": "Porter secours : protéger, alerter, secourir",
+   "url": "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/4-etapes-pour-porter-secours"
+  }
+ ],
  "degat-des-eaux-assurance-constat": [
   {
    "org": "Institut national de la consommation",
@@ -242,6 +333,13 @@
    "org": "Gouvernement",
    "titre": "Coupures d'électricité organisées",
    "url": "https://www.info.gouv.fr/grand-dossier/reduire-notre-consommation-denergie/delestage-electrique"
+  }
+ ],
+ "demarches-administratives-argent-sans-internet": [
+  {
+   "org": "Service Public",
+   "titre": "Paiement en espèces",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10999"
   }
  ],
  "dengue-chikungunya-outre-mer": [
@@ -263,6 +361,13 @@
    "org": "Service Public",
    "titre": "Détecteur de fumée : sécurité incendie dans le logement",
    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19950"
+  }
+ ],
+ "diagnostic-suis-je-pret": [
+  {
+   "org": "Gouvernement",
+   "titre": "Guide « Tous responsables »",
+   "url": "https://www.info.gouv.fr/actualite/tous-responsables-un-guide-pour-mieux-faire-face-aux-risques"
   }
  ],
  "diarrhee-vomissements-rehydratation-orale": [
@@ -300,6 +405,13 @@
    "url": "https://www.ameli.fr/assure/sante/themes/mal-ventre/que-faire-cas-faut-consulter"
   }
  ],
+ "eau-contamination-chimique-metaux": [
+  {
+   "org": "ARS Occitanie",
+   "titre": "Présence de plomb dans l'eau : questions et réponses",
+   "url": "https://www.occitanie.ars.sante.fr/system/files/2026-05/FAQ%20-%20Pr%C3%A9sence%20de%20plomb%20dans%20l%E2%80%99eau__FV-13052026_vuDD31.pdf"
+  }
+ ],
  "eau-pluie-recuperation-usages-sanitaires": [
   {
    "org": "Santé.fr",
@@ -312,6 +424,13 @@
    "org": "ARS Bretagne",
    "titre": "Les ressources en eau privées",
    "url": "https://www.bretagne.ars.sante.fr/les-ressources-en-eau-privees"
+  }
+ ],
+ "eaux-usees-refoulement-egouts": [
+  {
+   "org": "Gouvernement",
+   "titre": "Pluies intenses et inondations : bons réflexes",
+   "url": "https://www.info.gouv.fr/actualite/les-bons-reflexes-face-aux-pluies-intenses-et-inondations"
   }
  ],
  "electrocution-accident-electrique": [
@@ -356,6 +475,13 @@
    "url": "https://www.sante.fr/entorse"
   }
  ],
+ "epidemie-pandemie-que-faire": [
+  {
+   "org": "Santé.fr",
+   "titre": "Gestes barrières : bien se laver les mains",
+   "url": "https://www.sante.fr/gestes-barrieres/pourquoi-quand-et-comment-bien-se-laver-les-mains"
+  }
+ ],
  "escarres-prevention-personne-alitee": [
   {
    "org": "Santé.fr",
@@ -384,6 +510,20 @@
    "url": "https://www.info.gouv.fr/risques/se-preparer-a-une-situation-durgence"
   }
  ],
+ "feu-casserole-debut-incendie": [
+  {
+   "org": "Sapeurs-pompiers de France",
+   "titre": "Incendie domestique : bons réflexes",
+   "url": "https://www.pompiers.fr/sites/default/files/publications/file/sqv_incendiedom.pdf"
+  }
+ ],
+ "feu-de-foret-que-faire": [
+  {
+   "org": "Gouvernement",
+   "titre": "Prévenir les feux de forêt",
+   "url": "https://www.info.gouv.fr/actualite/comment-prevenir-les-feux-de-forets"
+  }
+ ],
  "fievre-adulte-enfant-mesures-surveillance": [
   {
    "org": "Assurance Maladie",
@@ -396,6 +536,13 @@
    "org": "Assurance Maladie",
    "titre": "Votre enfant a de la fièvre : que faire et quand consulter ?",
    "url": "https://www.ameli.fr/assure/sante/themes/fievre-enfant/bons-reflexes-cas-faut-consulter"
+  }
+ ],
+ "fissures-batiment-risque-effondrement": [
+  {
+   "org": "Service Public",
+   "titre": "Habitat menaçant ruine : mise en sécurité",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F301"
   }
  ],
  "formation-premiers-secours-psc": [
@@ -419,6 +566,13 @@
    "url": "https://www.ameli.fr/assure/sante/themes/fracture-de-la-jambe/symptomes-diagnostic-evolution"
   }
  ],
+ "fuite-eau-importante-logement": [
+  {
+   "org": "Institut national de la consommation",
+   "titre": "Dégâts des eaux : que faire ?",
+   "url": "https://www.inc-conso.fr/content/degats-des-eaux-que-faire"
+  }
+ ],
  "fuite-gaz-odeur-gaz-que-faire": [
   {
    "org": "Sapeurs-pompiers de France",
@@ -431,6 +585,20 @@
    "org": "Assurance Maladie",
    "titre": "Les gelures, des lésions à traiter rapidement",
    "url": "https://www.ameli.fr/assure/sante/themes/froid-pathologies-sante/gelures"
+  }
+ ],
+ "georisques-risques-adresse-maison": [
+  {
+   "org": "Service Public",
+   "titre": "Diagnostic état des risques",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12239"
+  }
+ ],
+ "gerer-stress-crise": [
+  {
+   "org": "Gouvernement",
+   "titre": "Accompagnement médical et psychologique",
+   "url": "https://www.info.gouv.fr/accidents-collectifs/accompagnement-medical-et-psychologique"
   }
  ],
  "gestes-premiers-secours-urgence": [
@@ -468,6 +636,13 @@
    "url": "https://www.securite-civile.interieur.gouv.fr/reagir/risques-de-vie-courante/intoxication-au-monoxyde-de-carbone"
   }
  ],
+ "guide-tous-responsables-resume": [
+  {
+   "org": "Gouvernement",
+   "titre": "Guide « Tous responsables »",
+   "url": "https://www.info.gouv.fr/actualite/tous-responsables-un-guide-pour-mieux-faire-face-aux-risques"
+  }
+ ],
  "hemorragie-compression-garrot": [
   {
    "org": "Sapeurs-pompiers de France",
@@ -487,6 +662,13 @@
    "org": "Assurance Maladie",
    "titre": "Quelques conseils pour réaliser sa toilette intime",
    "url": "https://www.ameli.fr/assure/sante/bons-gestes/quotidien/faire-toilette-intime"
+  }
+ ],
+ "hyperglycemie-acidocetose-diabetique": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Hypoglycémie, hyperglycémie et acidocétose",
+   "url": "https://www.ameli.fr/assure/sante/themes/diabete-adulte/diabete-symptomes-evolution/acido-cetose-hypoglycemie-hyperglycemie"
   }
  ],
  "hypoglycemie-diabete-urgence": [
@@ -531,6 +713,20 @@
    "url": "https://www.ameli.fr/assure/sante/urgence/corps-etrangers/mon-enfant-avale-une-pile-bouton-agir-vite"
   }
  ],
+ "inhalation-fumees-incendie": [
+  {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Incendie domestique",
+   "url": "https://www.securite-civile.interieur.gouv.fr/reagir/risques-de-vie-courante/incendie-domestique"
+  }
+ ],
+ "interruption-oxygene-medical-respirateur": [
+  {
+   "org": "Ministère de la Santé",
+   "titre": "Malades à haut risque vital et coupure électrique",
+   "url": "https://sante.gouv.fr/ministere/formulaires/formulaires-sante-10497/certificats-medicaux/article/malades-a-haut-risque-vital"
+  }
+ ],
  "intoxication-alimentaire-rappel-produits": [
   {
    "org": "Gouvernement",
@@ -552,6 +748,27 @@
    "url": "https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/kit-durgence"
   }
  ],
+ "kit-de-survie-72h-pas-cher": [
+  {
+   "org": "Ministère de la Transition écologique",
+   "titre": "Préparer son kit d'urgence 72 h",
+   "url": "https://www.ecologie.gouv.fr/dossiers/comprendre-risques-naturels-sen-proteger/preparer-son-kit-durgence-72-h"
+  }
+ ],
+ "kit-de-survie-tout-pret-comment-choisir": [
+  {
+   "org": "Géorisques",
+   "titre": "Mon kit d'urgence 72 h",
+   "url": "https://www.georisques.gouv.fr/me-preparer-me-proteger/mon-kit-durgence-72h"
+  }
+ ],
+ "kit-urgence-72h-famille-appartement-voiture": [
+  {
+   "org": "Gouvernement",
+   "titre": "Se préparer à une situation d'urgence",
+   "url": "https://www.info.gouv.fr/risques/se-preparer-a-une-situation-durgence"
+  }
+ ],
  "kit-urgence-animaux": [
   {
    "org": "Sécurité civile (ministère de l’Intérieur)",
@@ -564,6 +781,13 @@
    "org": "Sécurité civile (ministère de l’Intérieur)",
    "titre": "Kit d'urgence",
    "url": "https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/kit-durgence"
+  }
+ ],
+ "kit-urgence-handicap": [
+  {
+   "org": "Ma Sécurité (ministère de l’Intérieur)",
+   "titre": "Le service d'urgence 114",
+   "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/114-service-urgence-personnes-sourdes-sourdaveugles-malentendantes-aphasiques"
   }
  ],
  "lavage-mains-hygiene-sans-eau-courante": [
@@ -608,6 +832,13 @@
    "url": "https://www.ameli.fr/assure/sante/medicaments/utiliser-recycler-medicaments/automedication"
   }
  ],
+ "medicaments-traitement-crise": [
+  {
+   "org": "ANSM",
+   "titre": "Transport et conservation des médicaments",
+   "url": "https://ansm.sante.fr/dossiers-thematiques/transport-et-conservation-des-medicaments"
+  }
+ ],
  "meningite-symptomes-urgence": [
   {
    "org": "Assurance Maladie",
@@ -626,7 +857,7 @@
   {
    "org": "Ministère de la Santé",
    "titre": "Intoxications au monoxyde de carbone",
-   "url": "https://sante.gouv.fr/sante-et-environnement/batiments/article/intoxications-au-monoxyde-de-carbone"
+   "url": "https://sante.gouv.fr/intoxications-au-monoxyde-de-carbone"
   }
  ],
  "morsures-piqures-que-faire": [
@@ -671,11 +902,32 @@
    "url": "https://sante.gouv.fr/soins-et-maladies/maladies/maladies-vectorielles-et-zoonoses/article/paludisme"
   }
  ],
+ "panne-numerique-cyberattaque-72h": [
+  {
+   "org": "Cybermalveillance.gouv.fr",
+   "titre": "Rançongiciel : réflexes à avoir",
+   "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/rancongiciel-ransomware-particuliers"
+  }
+ ],
+ "panne-paiements-bancaires-droits-solutions": [
+  {
+   "org": "DGCCRF",
+   "titre": "Moyens de paiement : réglementation",
+   "url": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/moyens-de-paiement-quelle-est-la-reglementation-en-vigueur"
+  }
+ ],
  "panneaux-solaires-coupure-reseau": [
   {
    "org": "Enedis",
    "titre": "Quid des personnes qui ont installé des panneaux solaires chez elles ? Seront-elles coupées en cas de délestage ?",
    "url": "https://www.enedis.fr/faq/delestage/quid-des-personnes-qui-ont-installe-des-panneaux-solaires"
+  }
+ ],
+ "passage-niveau-voiture-bloquee-urgence": [
+  {
+   "org": "Gendarmerie nationale",
+   "titre": "Risques ferroviaires",
+   "url": "https://www.gendarmerie.interieur.gouv.fr/conseils/mobilites-et-transports/les-risques-ferroviaires"
   }
  ],
  "patient-haut-risque-vital-enedis-ars": [
@@ -690,6 +942,13 @@
    "org": "Haute Autorité de santé",
    "titre": "Confusion aiguë chez la personne âgée : prise en charge initiale de l'agitation",
    "url": "https://www.has-sante.fr/upload/docs/application/pdf/2009-07/confusion_aigue_chez_la_personne_agee_-_recommandations_2009-07-08_16-58-24_661.pdf"
+  }
+ ],
+ "personne-disparue-crise": [
+  {
+   "org": "Gouvernement",
+   "titre": "Dispositifs de crise et cellule d'information",
+   "url": "https://www.info.gouv.fr/guide-victimes/les-dispositifs-de-crise"
   }
  ],
  "personne-inconsciente-position-laterale-securite": [
@@ -720,6 +979,20 @@
    "url": "https://www.ameli.fr/assure/sante/bons-gestes/soins/soigner-plaie"
   }
  ],
+ "plan-familial-mise-en-surete": [
+  {
+   "org": "Préfecture de Saint-Pierre-et-Miquelon",
+   "titre": "Plan individuel de mise en sûreté (PFMS)",
+   "url": "https://www.saint-pierre-et-miquelon.gouv.fr/contenu/telechargement/11491/107182/file/maquette-PFMS-StPierreMiquelon-Fr-net.pdf"
+  }
+ ],
+ "plan-orsec-ppi-pcs-dicrim-comprendre": [
+  {
+   "org": "Géorisques",
+   "titre": "Le DICRIM",
+   "url": "https://www.georisques.gouv.fr/communiquer-aupres-de-mes-administres/dicrim"
+  }
+ ],
  "pollution-air-pic-pollution-que-faire": [
   {
    "org": "Santé.fr",
@@ -741,6 +1014,13 @@
    "url": "https://www.ameli.fr/assure/sante/themes/regles-et-protections-intimes/protections-intimes-periodiques-comment-les-utiliser-en-toute-securite"
   }
  ],
+ "purifier-eau-pastilles-filtre": [
+  {
+   "org": "ANSES",
+   "titre": "Carafes filtrantes : bon usage",
+   "url": "https://www.anses.fr/fr/actualite/carafes-filtrantes-lanses-rappelle-regles-bon-usage"
+  }
+ ],
  "que-mettre-dans-un-kit-d-urgence": [
   {
    "org": "Gouvernement",
@@ -755,6 +1035,13 @@
    "url": "https://www.georisques.gouv.fr/minformer-sur-un-risque/radon"
   }
  ],
+ "rechaud-camping-barbecue-risques-interieur": [
+  {
+   "org": "Santé publique France",
+   "titre": "Monoxyde de carbone : bons gestes",
+   "url": "https://www.santepubliquefrance.fr/presse/2020/les-intoxications-au-monoxyde-de-carbone-peuvent-concerner-chacun-de-nous.-adoptez-les-bons-gestes-pour-reduire-les-risques"
+  }
+ ],
  "reserve-communale-securite-civile": [
   {
    "org": "Sécurité civile (ministère de l’Intérieur)",
@@ -762,11 +1049,39 @@
    "url": "https://www.securite-civile.interieur.gouv.fr/reagir-face-aux-risques-et-aux-menaces/comment-se-preparer-face-aux-risques/reserves-communales-de-securite-civile"
   }
  ],
+ "restrictions-eau-secheresse-outre-mer": [
+  {
+   "org": "Gouvernement",
+   "titre": "Sécheresse : préservons la ressource en eau",
+   "url": "https://info.gouv.fr/preservons-notre-ressource-en-eau/secheresse"
+  }
+ ],
+ "retour-courant-apres-black-out-surtension": [
+  {
+   "org": "INRS",
+   "titre": "Remettre en service après une coupure électrique",
+   "url": "https://www.inrs.fr/actualites/remettre-service-installations-apres-coupure-electrique.html"
+  }
+ ],
  "retrait-gonflement-argiles-secheresse": [
   {
    "org": "Géorisques",
    "titre": "Retrait-gonflement des argiles",
    "url": "https://www.georisques.gouv.fr/minformer-sur-un-risque/retrait-gonflement-des-argiles"
+  }
+ ],
+ "rupture-traitement-maladie-chronique": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Délivrance exceptionnelle sur ordonnance expirée",
+   "url": "https://www.ameli.fr/pharmacien/exercice-professionnel/delivrance-produits-sante/regles-delivrance-prise-charge/delivrances-exceptionnelles/dispensation-exceptionnelle-ordonnance-expiree"
+  }
+ ],
+ "s-informer-rumeurs-sans-internet": [
+  {
+   "org": "Ministère de l’Intérieur",
+   "titre": "FR-Alert : être informé en temps réel",
+   "url": "https://www.interieur.gouv.fr/actualites/actualites-du-ministere/fr-alert-etre-informe-en-temps-reel-pour-mieux-se-proteger"
   }
  ],
  "sac-de-secours": [
@@ -790,11 +1105,25 @@
    "url": "https://www.ameli.fr/assure/sante/themes/rectorragie-sang-dans-les-selles/que-faire-quand-consulter"
   }
  ],
+ "sante-sans-internet-ordonnances-ameli": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Délivrance exceptionnelle sur ordonnance expirée",
+   "url": "https://www.ameli.fr/pharmacien/exercice-professionnel/delivrance-produits-sante/regles-delivrance-prise-charge/delivrances-exceptionnelles/dispensation-exceptionnelle-ordonnance-expiree"
+  }
+ ],
  "sargasses-risques-sante": [
   {
    "org": "ARS Martinique",
    "titre": "Les algues sargasses : un phénomène sanitaire",
    "url": "https://www.martinique.ars.sante.fr/les-algues-sargasses-un-phenomene-sanitaire"
+  }
+ ],
+ "se-chauffer-sans-electricite": [
+  {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Intoxication au monoxyde de carbone",
+   "url": "https://www.securite-civile.interieur.gouv.fr/reagir/risques-de-vie-courante/intoxication-au-monoxyde-de-carbone"
   }
  ],
  "se-proteger-cyberattaques-avant-crise": [
@@ -818,6 +1147,13 @@
    "url": "https://www.mer.gouv.fr/comment-alerter-les-secours-en-mer"
   }
  ],
+ "seisme-que-faire": [
+  {
+   "org": "Géorisques",
+   "titre": "Que faire en cas de séisme",
+   "url": "https://www.georisques.gouv.fr/me-preparer-me-proteger/que-faire-en-cas-de-seisme"
+  }
+ ],
  "sepsis-infection-grave-signes-alerte": [
   {
    "org": "Ministère de la Santé",
@@ -839,6 +1175,13 @@
    "url": "https://www.info.gouv.fr/accidents-collectifs/accompagnement-medical-et-psychologique"
   }
  ],
+ "submersion-marine-houle-cyclonique": [
+  {
+   "org": "Météo-France",
+   "titre": "Vagues-submersion : dangers et protection",
+   "url": "https://meteofrance.com/comprendre-la-meteo/oceans/les-vagues-submersion"
+  }
+ ],
  "submersion-marine-tempete-cotiere-xynthia": [
   {
    "org": "Météo-France",
@@ -853,11 +1196,25 @@
    "url": "https://ansm.sante.fr/actualites/methadone-lansm-rappelle-le-bon-usage-de-ces-medicaments-pour-reduire-le-risque-de-surdose-et-dinteractions-medicamenteuses"
   }
  ],
+ "telephone-hors-ligne-applis-cartes-documents": [
+  {
+   "org": "IGN",
+   "titre": "Application Cartes IGN : cartes hors ligne",
+   "url": "https://www.ign.fr/telechargez-application-cartographique-cartes-ign"
+  }
+ ],
  "tempete-que-faire": [
   {
    "org": "Météo-France",
    "titre": "Conseils en cas de Vigilance orange",
    "url": "https://vigilance.meteofrance.fr/fr/consequences-et-conseils-en-cas-de-vigilance-orange"
+  }
+ ],
+ "tensions-internationales-se-preparer": [
+  {
+   "org": "Gouvernement",
+   "titre": "Guide « Tous responsables »",
+   "url": "https://www.info.gouv.fr/actualite/tous-responsables-un-guide-pour-mieux-faire-face-aux-risques"
   }
  ],
  "tetanos-plaie-souillee-vaccination": [
@@ -874,11 +1231,25 @@
    "url": "https://www.securite-civile.interieur.gouv.fr/reagir/risques-majeurs/accident-transport-de-matieres-dangereuses"
   }
  ],
+ "traumatisme-abdominal-hemorragie-interne": [
+  {
+   "org": "Croix-Rouge française",
+   "titre": "Les tutos : traumatisme",
+   "url": "https://www.croix-rouge.fr/Actualite/L-Ete-qui-sauve/Les-tutos-Croix-Rouge-francaise-traumatisme"
+  }
+ ],
  "traumatisme-colonne-vertebrale": [
   {
    "org": "Croix-Rouge française",
    "titre": "Les tutos Croix-Rouge française : traumatisme",
    "url": "https://www.croix-rouge.fr/Actualite/L-Ete-qui-sauve/Les-tutos-Croix-Rouge-francaise-traumatisme"
+  }
+ ],
+ "traumatisme-cranien-chute": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Réagir en cas de chute",
+   "url": "https://www.ameli.fr/assure/sante/bons-gestes/seniors/reagir-cas-chute-age"
   }
  ],
  "trousse-de-secours-kit-urgence": [
@@ -928,6 +1299,13 @@
    "org": "Ma Sécurité (ministère de l’Intérieur)",
    "titre": "Les numéros utiles dans la lutte contre les violences conjugales",
    "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/numeros-utiles-lutte-violences-conjugales"
+  }
+ ],
+ "voiture-immobilisee-route-isolee-panne": [
+  {
+   "org": "DIR Méditerranée",
+   "titre": "En cas de panne sur la route",
+   "url": "https://www.dir.mediterranee.developpement-durable.gouv.fr/en-cas-de-panne-a1259.html"
   }
  ]
 }

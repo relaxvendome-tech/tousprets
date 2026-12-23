@@ -620,6 +620,10 @@ Deux fois par an : contrôlez les dates de péremption, remplacez l'eau à cette
 
 Sur cette page : imprimez-la avec Ctrl + P (ou Partager puis Imprimer sur téléphone), ou téléchargez le PDF. Vous pouvez aussi cocher la liste en ligne, sur votre appareil.
 
+### Sources officielles
+
+- Sécurité civile (ministère de l’Intérieur) — Kit d'urgence
+
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Ouvrir la checklist interactive
 
@@ -920,6 +924,10 @@ Comment éviter le gaspillage ?
 
 Consommez les conserves et l'eau avant leur date et remplacez-les au fur et à mesure. Vérifiez le kit deux fois par an.
 
+### Sources officielles
+
+- Ministère de la Transition écologique — Préparer son kit d'urgence 72 h
+
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
 
@@ -1061,6 +1069,10 @@ Comparez la liste détaillée plutôt que le nombre de pièces : quantité d'eau
 Tous prêts recommande-t-il une marque ?
 
 Non. Tous prêts est un site citoyen indépendant, sans publicité ni affiliation : nous ne vendons rien et ne testons pas de produits. Cette grille sert à juger n'importe quel kit par vous-même.
+
+### Sources officielles
+
+- Géorisques — Mon kit d'urgence 72 h
 
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
@@ -1817,6 +1829,10 @@ Dans une caisse ou un sac facile à attraper, à l'abri de l'eau : sous un lit o
 Faut-il un kit dans la voiture ?
 
 C'est utile, surtout l'hiver : couvertures, eau, nourriture, trousse de secours, lampe et chargeur de téléphone.
+
+### Sources officielles
+
+- Gouvernement — Se préparer à une situation d'urgence
 
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
@@ -2598,6 +2614,10 @@ Où trouver le guide complet ?
 
 Sur info.gouv.fr. Le lien direct vers le PDF est sur notre page kit de survie du gouvernement en PDF, et toutes nos sources sur notre page Sources et méthode.
 
+### Sources officielles
+
+- Gouvernement — Guide « Tous responsables »
+
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
 
@@ -2665,6 +2685,10 @@ Sur le guide officiel « Tous responsables » (kit d'urgence 72 h, alerte, plan 
 Que faire si je débute ?
 
 Commencez par l'eau, puis suivez les 3 actions proposées. Chaque étape compte, il n'est pas nécessaire de tout faire en une fois.
+
+### Sources officielles
+
+- Gouvernement — Guide « Tous responsables »
 
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
@@ -3380,6 +3404,155 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
+## Quelles applications installer avant une crise ?
+URL : https://tousprets.fr/applications-utiles-crise-urgence.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-23
+
+L’alerte officielle arrive sans rien installer. Pour le reste, quelques applications gratuites suffisent, à installer avant la panne.
+
+Mis à jour le 23 décembre 2026Sources : ministère de l’Intérieur ; Géorisques ; Météo-France ; IGN ; RTE
+
+### Quatre besoins, quatre réponses
+
+- Être alertéFR-Alert : rien à installer
+
+- Suivre la météoMétéo-France, Vigicrues
+
+- Joindre la policeMa Sécurité
+
+- Préparer son kitTous prêts, hors ligne
+
+### L'essentiel
+
+### Ce qu’il faut faire
+
+- Installez-les maintenant, pendant que le réseau marche
+
+- Activez les alertes de Météo-France pour votre département
+
+- Téléchargez la carte de votre secteur dans Cartes IGN
+
+- Ouvrez une fois votre application de kit pour l’avoir hors ligne
+
+- Notez les numéros importants sur papier
+
+### Ce qu’il ne faut pas faire
+
+- N’installez pas une « application FR-Alert » : elle n’existe pas
+
+- Ne comptez pas sur une application pour appeler les secours : faites le 112
+
+- Ne payez pas une application d’alerte
+
+- N’attendez pas la coupure pour télécharger
+
+Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+### Les applications utiles, besoin par besoin
+
+Une application par besoin
+
+Besoin | Application | Ce qu’elle fait
+
+Danger immédiat | FR-Alert (État) | Message reçu sans application, dans la zone touchée
+
+Météo dangereuse | Météo-France | Prévisions et alertes de vigilance
+
+Crues | Vigicrues (État) | Avertissements sur les cours d’eau choisis
+
+Police, gendarmerie | Ma Sécurité (État) | Tchat 24 h/24, démarches et conseils ; en danger, faites le 17
+
+Alerter sans entendre ni parler | Urgence 114 (service public) | Visio, tchat ou SMS pour les personnes sourdes, malentendantes ou aphasiques
+
+S’orienter sans réseau | Cartes IGN | Cartes à télécharger avant de partir
+
+Tension électrique | EcoWatt (RTE) | Jours où le réseau risque de manquer d’électricité
+
+Défibrillateur | Staying Alive (association) | Défibrillateurs proches et citoyens sauveteurs
+
+Séisme | LastQuake (centre sismologique européen) | Séismes ressentis et témoignages
+
+Kit et consignes | Tous prêts (notre application) | Liste du kit 72 h, dates de péremption et guides hors ligne
+
+Toutes ne sont pas utiles à tout le monde. Trois suffisent pour commencer : la météo, une carte hors ligne et votre liste de kit.
+
+### Lesquelles marchent sans Internet ?
+
+La plupart ont besoin du réseau : elles cherchent des informations du moment. Deux restent utiles pendant une coupure, si vous les avez préparées :
+
+- Cartes IGN : les zones du Plan IGN que vous avez téléchargées ;
+
+- Tous prêts : la liste du kit, votre stock et les guides.
+
+Pour les autres informations, gardez une radio à piles : elle marche sans Internet et sans téléphone.
+
+### Préparer son téléphone en dix minutes
+
+- Installez les applications choisies, en Wi-Fi.
+
+- Autorisez les notifications de vigilance, et la position si l’application en a besoin.
+
+- Téléchargez la carte de votre commune et du trajet vers vos proches.
+
+- Passez en mode avion et ouvrez chaque application : vous verrez ce qui reste disponible.
+
+- Enregistrez les numéros de vos proches et recopiez-les sur papier.
+
+- Chargez votre batterie externe.
+
+### Reconnaître une application fiable
+
+- L’éditeur est connu : un ministère, un établissement public, une association identifiée.
+
+- Le lien vient du site officiel, pas d’un SMS ou d’une publicité.
+
+- Elle ne demande ni carte bancaire, ni mot de passe d’un autre service.
+
+- Elle ne promet pas de remplacer le 112.
+
+Téléchargez-la seulement depuis la boutique officielle de votre téléphone et gardez-la à jour : c’est l’un des réflexes de cybersécurité recommandés par Cybermalveillance.gouv.fr.
+
+### Questions fréquentes
+
+Faut-il une application pour recevoir FR-Alert ?
+
+Non. Le message arrive directement sur les téléphones présents dans la zone de danger. Une application qui se présente comme « FR-Alert » n’est pas officielle.
+
+Quelle application gratuite pour préparer un kit d’urgence de 72 heures ?
+
+Tous prêts, notre application, le fait gratuitement et sans compte. Elle calcule l’eau et la nourriture pour votre foyer, suit les dates de péremption et fonctionne sans Internet. Elle est sur Google Play. Sur iPhone, le site s’ajoute à l’écran d’accueil.
+
+Peut-on appeler les secours avec une application ?
+
+Appelez le 112, le 15, le 17 ou le 18. L’application Urgence 114 est prévue pour les personnes qui entendent mal ou ne peuvent pas parler.
+
+Ces applications vident-elles la batterie ?
+
+Un peu, surtout si elles suivent votre position. Pendant une coupure, passez en économie d’énergie et coupez la position quand vous ne vous en servez pas.
+
+### Sources
+
+- Ministère de l’Intérieur – L’application Ma Sécurité
+
+- Ministère de l’Intérieur – FR-Alert
+
+- Géorisques – Vigicrues, le service pour s’informer sur les crues
+
+- Météo-France – Applications mobiles
+
+- IGN – L’application Cartes IGN
+
+- Ministère de l’Intérieur – Le 114
+
+- RTE – L’application EcoWatt
+
+- Cybermalveillance.gouv.fr – Les 10 mesures essentielles
+
+Informations pratiques, à jour à la date indiquée. Suivez en priorité les consignes des autorités et des secours.
+
+Préparer mon kit dans l'appli gratuite
+
+---
+
 ## Inondation : que faire avant, pendant et après ?
 URL : https://tousprets.fr/inondation-que-faire.html · Rubrique : Catastrophes naturelles · Mis à jour : 2026-12-23
 
@@ -3647,6 +3820,10 @@ Les Antilles (Guadeloupe et Martinique) présentent l'aléa sismique le plus él
 Que faire aux Antilles ou sur la côte après une forte secousse ?
 
 Si vous ressentez une secousse importante près du littoral, gagnez immédiatement un point haut à pied à l'intérieur des terres par précaution face au risque de tsunami. Ne prenez pas votre voiture : les routes côtières seront saturées et une voiture peut être emportée par le tsunami, alors que la marche vers les hauteurs est le moyen le plus fiable et le plus rapide.
+
+### Sources officielles
+
+- Géorisques — Que faire en cas de séisme
 
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
@@ -4035,6 +4212,10 @@ Vous pouvez vérifier l'exposition de votre adresse sur georisques.gouv.fr et co
 Que faire après le passage du feu ?
 
 Sortez uniquement lorsque les autorités l'autorisent, surveillez d'éventuelles reprises de feu, évitez de marcher dans les cendres chaudes et signalez tout danger aux secours.
+
+### Sources officielles
+
+- Gouvernement — Prévenir les feux de forêt
 
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
@@ -5485,6 +5666,10 @@ Faut-il toujours nager parallèlement à la plage dans une baïne ?
 
 Le ministère de l’Intérieur recommande de ne pas lutter contre le courant puis de nager parallèlement au rivage lorsque celui-ci faiblit. Si vous êtes épuisé ou incapable de progresser, privilégiez la flottabilité et l’alerte.
 
+### Sources officielles
+
+- Gouvernement — Prévention et secours en cas de noyade
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -5627,6 +5812,10 @@ Il est déconseillé de monter sur une toiture endommagée, même après l'arrê
 Qui contacter lorsqu'un arbre bloque une route ?
 
 Signalez l'obstacle à la mairie, au gestionnaire de la voirie ou aux forces de l'ordre. En cas de danger immédiat ou de personnes menacées, appelez le 18 ou le 112. Ne tentez pas un déblaiement dangereux.
+
+### Sources officielles
+
+- Sécurité civile (ministère de l’Intérieur) — Tempête et cyclone : conseils
 
 Préparer mon kit dans l'appli gratuite
 
@@ -9094,6 +9283,10 @@ Où trouver des informations fiables ?
 
 Auprès des sites officiels du Gouvernement, de votre préfecture et à la radio publique.
 
+### Sources officielles
+
+- Gouvernement — Guide « Tous responsables »
+
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
 
@@ -10206,6 +10399,10 @@ Non. La priorité est de faire évacuer les occupants et de transmettre l'alerte
 Peut-on traverser lorsque les barrières sont ouvertes mais que le feu rouge clignote ?
 
 Non. Le clignotement rouge impose l'arrêt. Attendez que les barrières soient complètement relevées et que le signal lumineux soit éteint. Assurez-vous également que vous disposez de suffisamment de place de l'autre côté pour dégager entièrement votre véhicule.
+
+### Sources officielles
+
+- Gendarmerie nationale — Risques ferroviaires
 
 Préparer mon kit dans l'appli gratuite
 
@@ -12034,6 +12231,10 @@ Faut-il attendre 72 heures avant de demander de l’aide ?
 
 Non. Les 72 heures correspondent à un objectif de préparation du foyer et non à un délai obligatoire avant assistance. Une urgence médicale, un danger immédiat ou l’impossibilité de satisfaire un besoin vital justifie une recherche d’aide sans attendre.
 
+### Sources officielles
+
+- Enedis — Les bons gestes en cas de coupure
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -12526,6 +12727,10 @@ Le redémarrage simultané de plusieurs appareils peut dépasser la puissance di
 Peut-on manger les aliments du congélateur après le retour du courant ?
 
 Cela dépend de leur température et de leurs conditions de conservation pendant la panne. Le retour du courant ne rétablit pas leur sécurité sanitaire. Écartez les aliments périssables mal conservés et ne recongelez pas les produits décongelés en l’état.
+
+### Sources officielles
+
+- INRS — Remettre en service après une coupure électrique
 
 Préparer mon kit dans l'appli gratuite
 
@@ -14378,6 +14583,10 @@ Une panne bancaire autorise-t-elle à ne plus payer ses factures ?
 
 Non. Une perturbation technique ne supprime pas automatiquement les obligations de paiement. Contactez les organismes concernés pour expliquer la situation et rechercher un autre moyen de règlement ou un délai exceptionnel. Conservez une trace des tentatives de paiement et des échanges.
 
+### Sources officielles
+
+- DGCCRF — Moyens de paiement : réglementation
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -14697,6 +14906,10 @@ Peut-on laisser tourner le moteur pour se réchauffer pendant une tempête de ne
 
 Cette pratique peut présenter un risque d'intoxication au monoxyde de carbone, notamment si l'échappement est obstrué par la neige. Ne faites pas fonctionner le moteur lorsque l'évacuation des gaz ne peut pas être assurée. Privilégiez les protections thermiques et sollicitez une assistance.
 
+### Sources officielles
+
+- DIR Méditerranée — En cas de panne sur la route
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -14896,6 +15109,11 @@ Par la radio à piles : les stations du service public relaient les consignes de
 Pas plus que pour toute autre crise. Le kit d'urgence 72 h suffit : eau (6 litres par personne), aliments qui se conservent et se mangent sans cuisson, médicaments. Les achats de panique créent eux-mêmes les ruptures en rayon : un foyer déjà préparé n'a pas besoin de se précipiter au magasin.
 
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
+
+### Sources officielles
+
+- Cybermalveillance.gouv.fr — Rançongiciel : réflexes à avoir
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -15740,6 +15958,10 @@ Combien de temps tient un smartphone en mode économie d'énergie ?
 
 Cela dépend du modèle et de l'usage. Le mode économie d'énergie peut prolonger l'autonomie, sans durée garantie. Ne laissez pas votre téléphone en mode avion lorsque vous devez pouvoir recevoir des alertes ou des appels importants. Prévoyez une batterie externe et une radio à piles en complément.
 
+### Sources officielles
+
+- IGN — Application Cartes IGN : cartes hors ligne
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -15859,6 +16081,10 @@ Que faire si un appareil médical électrique ne fonctionne plus ?
 
 Contactez sans attendre votre prestataire médical pour organiser la continuité du traitement. Si l'interruption menace votre santé, appelez le 15 ou le 18.
 
+### Sources officielles
+
+- Assurance Maladie — Délivrance exceptionnelle sur ordonnance expirée
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -15965,6 +16191,10 @@ Un vrai conseiller ne demande jamais de code par téléphone ni de virement urge
 Les délais administratifs sont-ils suspendus pendant une panne internet ?
 
 Les délais légaux ne sont pas automatiquement suspendus. Conservez les preuves de dépôt et contactez l'organisme dès que possible pour expliquer la situation.
+
+### Sources officielles
+
+- Service Public — Paiement en espèces
 
 Préparer mon kit dans l'appli gratuite
 
@@ -16104,6 +16334,10 @@ Croisez l'information avec les consignes officielles de la préfecture ou de la 
 Quels numéros appeler en urgence pendant une coupure ?
 
 Appelez le 15 pour le SAMU, le 17 pour la police, le 18 pour les pompiers ou le 112 pour les urgences européennes. Les personnes sourdes, sourdaveugles, malentendantes, aphasiques et les personnes en danger ne pouvant pas parler peuvent utiliser gratuitement le 114 par SMS, sous réserve que le réseau permette leur acheminement.
+
+### Sources officielles
+
+- Ministère de l’Intérieur — FR-Alert : être informé en temps réel
 
 Préparer mon kit dans l'appli gratuite
 
@@ -19764,6 +19998,10 @@ Peut-on déplacer une victime pour pratiquer un massage cardiaque ?
 
 Oui, lorsque sa position empêche la réalisation efficace de la réanimation. Installez-la sur le dos, sur une surface adaptée, en limitant autant que possible les mouvements inutiles. L'absence de respiration normale impose de commencer rapidement les gestes vitaux.
 
+### Sources officielles
+
+- Croix-Rouge française — Porter secours : protéger, alerter, secourir
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -20111,6 +20349,10 @@ Pas sans précautions. Des installations et appareils peuvent rester humides ou 
 Faut-il consulter après une électrisation sans brûlure visible ?
 
 Oui. Une électrisation peut provoquer des complications internes ou cardiaques sans brûlure apparente. Contactez un professionnel de santé pour déterminer la prise en charge nécessaire. En présence d'un malaise, de douleurs thoraciques ou de troubles respiratoires, appelez immédiatement les secours.
+
+### Sources officielles
+
+- Assurance Maladie — Électrisation et électrocution
 
 Préparer mon kit dans l'appli gratuite
 
@@ -22535,6 +22777,10 @@ Faut-il retirer le casque d'une personne blessée à la tête ?
 
 Ne retirez pas inutilement le casque d'une victime consciente qui respire normalement. Sa manipulation peut mobiliser le cou. Si le casque empêche l'évaluation de la respiration ou la réalisation de gestes vitaux, suivez les instructions des services de secours.
 
+### Sources officielles
+
+- Assurance Maladie — Réagir en cas de chute
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -24166,6 +24412,10 @@ Un oxymètre normal permet-il d'exclure une intoxication au monoxyde de carbone 
 
 Non. Un oxymètre de pouls ordinaire ne distingue pas correctement l'hémoglobine liée au monoxyde de carbone de celle transportant l'oxygène. Une mesure apparemment normale peut donc être trompeuse. Une évaluation médicale spécifique est nécessaire en cas de suspicion.
 
+### Sources officielles
+
+- Sécurité civile (ministère de l’Intérieur) — Incendie domestique
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -24528,6 +24778,10 @@ Peut-on donner de l'eau à une victime blessée au ventre ?
 
 En présence d'un traumatisme abdominal grave, ne donnez ni boisson ni nourriture sans instruction médicale. La victime pourrait nécessiter une intervention chirurgicale urgente ou présenter des troubles de la conscience. Maintenez-la au repos et attendez les consignes des secours.
 
+### Sources officielles
+
+- Croix-Rouge française — Les tutos : traumatisme
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -24873,6 +25127,10 @@ Oui, lorsque sa récupération peut être réalisée sans danger et sans retarde
 Combien de temps peut-on conserver un doigt amputé ?
 
 La durée de viabilité dépend de nombreux facteurs, notamment du niveau de l'amputation, du type de blessure et des conditions de refroidissement. Il n'existe pas de délai unique garantissant une réimplantation. Contactez immédiatement les secours et évitez tout retard.
+
+### Sources officielles
+
+- Sapeurs-pompiers de France — Hémorragie : que faire
 
 Préparer mon kit dans l'appli gratuite
 
@@ -28029,6 +28287,10 @@ Que faire si une pompe à insuline tombe en panne ?
 
 Contrôlez la glycémie et recherchez les cétones conformément au protocole prévu. Appliquez rapidement la solution de remplacement prescrite par le diabétologue. En l'absence de protocole ou de matériel disponible, contactez un professionnel. Des symptômes d'acidocétose imposent une alerte immédiate.
 
+### Sources officielles
+
+- Assurance Maladie — Hypoglycémie, hyperglycémie et acidocétose
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -28167,6 +28429,10 @@ Assurez-vous de disposer de vos traitements habituels pour plusieurs semaines et
 Où trouver une information fiable pendant une épidémie ?
 
 Consultez le ministère de la Santé, Santé publique France, l'Assurance Maladie et Service Public, ainsi que les communications des autorités locales. Vérifiez la source et la date d'une information avant de la partager, surtout sur les réseaux sociaux.
+
+### Sources officielles
+
+- Santé.fr — Gestes barrières : bien se laver les mains
 
 Préparer mon kit dans l'appli gratuite
 
@@ -32964,6 +33230,10 @@ Peut-on remplacer temporairement le lait infantile par une boisson végétale ?
 
 Non. Les boissons végétales ordinaires ne présentent pas une composition adaptée aux besoins nutritionnels du nourrisson. Leur utilisation comme substitut peut provoquer des carences et des complications graves. Demandez rapidement conseil à un professionnel si la préparation infantile habituelle devient indisponible.
 
+### Sources officielles
+
+- ANSES — Préparer et conserver le biberon
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -36360,6 +36630,10 @@ Peut-on utiliser le 114 si l'on n'est pas sourd ou malentendant ?
 
 Oui, le 114 est également utile lorsqu'une situation impose de rester silencieux ou qu'il est impossible de parler à voix haute.
 
+### Sources officielles
+
+- Ma Sécurité (ministère de l’Intérieur) — Le service d'urgence 114
+
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
 
@@ -36757,6 +37031,10 @@ Puis-je donner mes médicaments à un proche qui a les mêmes symptômes ?
 
 Non, jamais. Un médicament prescrit pour une personne ne doit pas être partagé, même en cas de symptômes similaires. Les dosages, les contre-indications et les interactions varient d’une personne à l’autre. En cas de doute, consultez un médecin ou un pharmacien.
 
+### Sources officielles
+
+- ANSM — Transport et conservation des médicaments
+
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
 
@@ -36942,6 +37220,10 @@ La quantité de médicaments à conserver doit être déterminée avec votre mé
 Que faire si aucun médecin ne peut renouveler un traitement indispensable ?
 
 Contactez votre pharmacien pour rechercher une solution réglementaire de continuité. Si l'interruption présente un risque médical important et qu'aucun professionnel habituel n'est accessible, sollicitez le 15 afin d'obtenir une orientation adaptée. N'attendez pas l'apparition de complications graves.
+
+### Sources officielles
+
+- Assurance Maladie — Délivrance exceptionnelle sur ordonnance expirée
 
 Préparer mon kit dans l'appli gratuite
 
@@ -37667,6 +37949,10 @@ Les patients à haut risque vital sont-ils protégés contre toutes les coupures
 
 Non. Le dispositif PHRV permet de bénéficier de mesures particulières d'information et d'accompagnement, mais ne garantit pas une fourniture électrique ininterrompue. Une solution de secours adaptée, un protocole médical et des moyens de communication restent nécessaires.
 
+### Sources officielles
+
+- Ministère de la Santé — Malades à haut risque vital et coupure électrique
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -37814,6 +38100,10 @@ Oui, sous réserve de compatibilité électrique confirmée par le prestataire e
 Faut-il déclarer son appareil PPC à Enedis ?
 
 Une PPC nocturne ne donne généralement pas accès au dispositif réservé aux patients à haut risque vital. Votre médecin peut vérifier votre éligibilité et vous aider à organiser une alimentation de secours adaptée.
+
+### Sources officielles
+
+- Ministère de la Santé — Malades à haut risque vital et coupure électrique
 
 Préparer mon kit dans l'appli gratuite
 
@@ -39394,6 +39684,8 @@ Four ou cuisinière à gaz | utilisé pour se chauffer | ne jamais s’en servir
 
 Voiture dans un garage | moteur qui tourne | ne jamais laisser tourner le moteur dans un garage, même porte ouverte
 
+- Ministère de la Santé — Intoxications au monoxyde de carbone
+
 ### Prévenir l’intoxication : les gestes qui protègent
 
 - Faites entretenir chaque année votre chaudière (gaz, fioul, bois, de 4 à 400 kW) par un professionnel qualifié : c’est obligatoire, et la visite comprend une mesure du CO. Gardez l’attestation.
@@ -40479,6 +40771,10 @@ Peut-on rallumer une cheminée après un feu de conduit ?
 
 Non, pas avant une vérification professionnelle. Le conduit peut présenter des fissures ou des dégradations invisibles depuis le logement. Une nouvelle utilisation pourrait provoquer un incendie ou une intoxication. Respectez les instructions des sapeurs-pompiers et du professionnel chargé du contrôle.
 
+### Sources officielles
+
+- Sécurité civile (ministère de l’Intérieur) — Incendie domestique
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -40609,6 +40905,10 @@ Il n'est pas obligatoire, contrairement au détecteur de fumée. Une couverture 
 Quel numéro appeler en cas d'incendie ?
 
 Le 18 pour les pompiers ou le 112, numéro d'urgence européen. Appelez une fois sorti et à l'abri, en donnant l'adresse exacte et l'étage.
+
+### Sources officielles
+
+- Sapeurs-pompiers de France — Incendie domestique : bons réflexes
 
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
@@ -40803,6 +41103,10 @@ Une réparation superficielle peut masquer une fissure sans traiter sa cause. Un
 Peut-on retourner dans un bâtiment fissuré après une évacuation ?
 
 Ne réintégrez pas un bâtiment évacué pour des raisons de sécurité avant d'avoir obtenu l'autorisation appropriée. Certaines structures peuvent rester dangereuses malgré l'absence de nouveaux craquements. Respectez les décisions des autorités et les conclusions des professionnels chargés de l'évaluation.
+
+### Sources officielles
+
+- Service Public — Habitat menaçant ruine : mise en sécurité
 
 Préparer mon kit dans l'appli gratuite
 
@@ -41346,6 +41650,10 @@ Non. Un détecteur constitue uniquement une protection complémentaire. Il ne re
 Que faire si plusieurs occupants ont mal à la tête pendant l'utilisation d'un réchaud ?
 
 Suspectez une intoxication au monoxyde de carbone. Aérez et arrêtez l'appareil uniquement si cela est possible sans danger, puis évacuez immédiatement les lieux. Appelez les secours depuis l'extérieur et attendez l'autorisation d'un professionnel avant de revenir.
+
+### Sources officielles
+
+- Santé publique France — Monoxyde de carbone : bons gestes
 
 Préparer mon kit dans l'appli gratuite
 
@@ -41895,6 +42203,10 @@ Fermez tous les points de consommation et observez le compteur lorsque cela est 
 L’assurance rembourse-t-elle automatiquement la facture d’eau liée à une fuite ?
 
 Non. Cette prise en charge dépend des garanties du contrat. Le plafonnement légal de certaines surconsommations après compteur constitue une démarche distincte auprès du service des eaux. Vérifiez séparément vos droits et votre couverture d’assurance.
+
+### Sources officielles
+
+- Institut national de la consommation — Dégâts des eaux : que faire ?
 
 Préparer mon kit dans l'appli gratuite
 
@@ -43710,6 +44022,10 @@ Puis-je purifier de l’eau de pluie ?
 
 L’eau de pluie peut contenir des germes et des polluants. Elle n’est pas destinée à la boisson sans traitement lourd. En situation d’urgence, préférez l’eau stockée ou les sources officielles.
 
+### Sources officielles
+
+- ANSES — Carafes filtrantes : bon usage
+
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
 
@@ -44717,6 +45033,10 @@ Un clapet antiretour empêche-t-il tous les refoulements ?
 
 Un clapet antiretour correctement choisi, installé et entretenu peut limiter certains refoulements provenant du réseau. Il ne résout pas toutes les causes de remontée d'eau et nécessite une installation adaptée. Faites évaluer votre situation par un professionnel de l'assainissement.
 
+### Sources officielles
+
+- Gouvernement — Pluies intenses et inondations : bons réflexes
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -45261,6 +45581,10 @@ Oui. De nombreuses substances chimiques ne provoquent pas de modification percep
 Quand peut-on recommencer à boire l'eau du robinet après une pollution ?
 
 Attendez la communication officielle levant la restriction de consommation. Le distributeur d'eau ou les autorités sanitaires peuvent recommander certaines opérations avant la reprise des usages, notamment un rinçage des installations. Suivez ces instructions et ne vous fiez pas uniquement à l'aspect de l'eau.
+
+### Sources officielles
+
+- ARS Occitanie — Présence de plomb dans l'eau : questions et réponses
 
 Préparer mon kit dans l'appli gratuite
 
@@ -49412,6 +49736,10 @@ Que faire si un voisin isolé manque de chauffage ?
 
 Prenez de ses nouvelles calmement si vous pouvez vous déplacer en sécurité et signalez aux secours toute situation inquiétante. L'entraide de proximité aide beaucoup les personnes fragiles lors des grands froids.
 
+### Sources officielles
+
+- Sécurité civile (ministère de l’Intérieur) — Intoxication au monoxyde de carbone
+
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
 
@@ -49601,6 +49929,10 @@ Non. Les températures très élevées ou très basses dans un véhicule accél�
 Une station électrique peut-elle alimenter un appareil médical ?
 
 Certaines stations sont conçues pour les appareils médicaux, mais toutes ne délivrent pas une onde pure. Vérifiez la compatibilité avec le fabricant de l’appareil avant de compter dessus en situation d’urgence.
+
+### Sources officielles
+
+- INRS — Batterie lithium-ion : les risques
 
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
@@ -50456,6 +50788,10 @@ Utilisez uniquement les dispositifs de secours prévus avec votre prestataire m�
 Peut-on se réchauffer dans sa voiture pendant une coupure hivernale ?
 
 Une voiture ne constitue pas un hébergement durable. Ne faites jamais tourner son moteur dans un espace clos et ne dormez pas moteur allumé. Privilégiez un bâtiment chauffé et vérifiez les conditions de circulation avant tout déplacement.
+
+### Sources officielles
+
+- Ministère de la Santé — Grand froid : information du public
 
 Préparer mon kit dans l'appli gratuite
 
@@ -53930,6 +54266,10 @@ Quand peut-on retourner sur la plage après une houle cyclonique ?
 
 Attendez la levée des restrictions et vérifiez les conditions locales avant de retourner sur le littoral. La fin d'une alerte cyclonique ne garantit pas automatiquement la disparition du danger maritime. Consultez les vigilances concernant les vagues et les informations des autorités.
 
+### Sources officielles
+
+- Météo-France — Vagues-submersion : dangers et protection
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -54526,6 +54866,10 @@ Ne considérez pas l'eau de pluie récupérée comme potable. Elle peut contenir
 Où trouver le calendrier des tours d'eau à Mayotte ou en Guadeloupe ?
 
 Consultez les communications actualisées de votre gestionnaire du réseau, de la préfecture et de votre commune. Les créneaux peuvent changer selon les secteurs et les difficultés techniques. Un ancien calendrier ne doit pas servir de référence permanente.
+
+### Sources officielles
+
+- Gouvernement — Sécheresse : préservons la ressource en eau
 
 Préparer mon kit dans l'appli gratuite
 
@@ -56898,6 +57242,10 @@ Que faire lorsque le proche recherché est finalement retrouvé ?
 
 Prévenez immédiatement les autorités et les organismes auxquels vous avez signalé sa disparition. Informez votre interlocuteur familial et retirez les éventuels avis de recherche diffusés publiquement. Respectez la confidentialité de la personne retrouvée et demandez une assistance médicale ou psychologique si son état le nécessite.
 
+### Sources officielles
+
+- Gouvernement — Dispositifs de crise et cellule d'information
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -56998,6 +57346,10 @@ Vous pouvez signaler le site frauduleux sur internet-signalement.gouv.fr (portai
 Que faire si j'ai déjà saisi mes coordonnées bancaires sur un site suspect ?
 
 Faites opposition immédiatement auprès de votre banque, signalez la fraude sur internet-signalement.gouv.fr et conservez les preuves (adresse du site, date, captures d'écran) pour porter plainte ou effectuer vos démarches.
+
+### Sources officielles
+
+- Ministère de la Transition écologique — Préparer son kit d'urgence 72 h
 
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
@@ -57406,6 +57758,10 @@ Comment suivre les consignes pendant une crise ?
 
 Écoutez en continu la radio ou la télévision, en privilégiant la radio locale de service public, et suivez strictement les consignes des autorités. Une radio à piles reste utile en cas de coupure d'électricité.
 
+### Sources officielles
+
+- Préfecture de Saint-Pierre-et-Miquelon — Plan individuel de mise en sûreté (PFMS)
+
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
 
@@ -57604,6 +57960,10 @@ Que faire si je n’arrive pas à dormir depuis plusieurs nuits ?
 
 Essayez de garder des horaires réguliers, d’éviter les écrans en fin de journée et de limiter les excitants (café, alcool). Si les troubles du sommeil persistent et retentissent sur votre quotidien, parlez-en à votre médecin traitant.
 
+### Sources officielles
+
+- Gouvernement — Accompagnement médical et psychologique
+
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
 
@@ -57747,6 +58107,10 @@ Non. L'obligation concerne les communes répondant aux conditions définies par 
 Que doit faire un habitant lorsqu'un dispositif ORSEC est activé ?
 
 Consultez les informations diffusées par les autorités et appliquez les consignes concernant votre secteur. L'activation d'ORSEC ne signifie pas automatiquement qu'une évacuation ou un confinement est nécessaire. Le comportement attendu dépend de la nature du danger et des décisions prises localement.
+
+### Sources officielles
+
+- Géorisques — Le DICRIM
 
 Préparer mon kit dans l'appli gratuite
 
@@ -59089,6 +59453,10 @@ Le rapport Géorisques rassemble des informations réglementaires et non réglem
 Une maison située hors zone inondable peut-elle être inondée ?
 
 Oui. Les cartographies ne représentent pas nécessairement tous les phénomènes possibles, notamment certains ruissellements locaux ou débordements exceptionnels. Consultez également les informations municipales, l’historique des événements et les caractéristiques du terrain entourant votre logement.
+
+### Sources officielles
+
+- Service Public — Diagnostic état des risques
 
 Préparer mon kit dans l'appli gratuite
 
