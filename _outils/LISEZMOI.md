@@ -37,3 +37,10 @@ Ordre :
 2. Attendre ~60 s, JS : superposer en plein écran (position:fixed, object-fit:cover) la plus grande <img> du dernier `model-response`.
 3. Une seule capture à l'échelle 1 (1150x639) → `bash _outils/inst_image_gemini.sh SLUG` (recadre, installe, retire de images_ia_a_faire.json, commit, push).
 Pas de longues boucles JS dans browser_batch (l'extension plante) : utiliser des `wait`.
+
+## Outils ajoutés le 23 décembre 2026
+- `sources_liens.py` + `sources_officielles.json` : section « Sources officielles » cliquable et champ `citation` du JSON-LD. À lancer avant `metadonnees.py`.
+- `photos_ia.json`, `photos_lot.py`, `recadrer_capture.py`, `pose_image_guide.py` : photos des guides (`photos_provisoires.json` : photo prêtée en attendant).
+- `atelier_photos.html` : crée les photos par une IA ouverte, sans jetons. `indexnow.html?depuis=AAAA-MM-JJ` : signale les pages modifiées à Bing et aux autres moteurs IndexNow.
+  Ces deux pages s'ouvrent par https://raw.githack.com/relaxvendome-tech/tousprets/NUMERO_DE_COMMIT/_outils/NOM.html
+- `missions_ia.md` : travail à confier aux autres IA dans Chrome (photos, relecture, sources, mesure GEO).
