@@ -4,8 +4,10 @@ import json, subprocess, sys, time, urllib.request, websocket
 ANCIENNE = '--ancienne' in sys.argv
 P = 'app.thesurvivaliste.prep'; A = 'https://appassets.androidplatform.net/assets/site/'
 def adb(c): return subprocess.run(['adb', 'shell', c], capture_output=True, text=True, timeout=90).stdout.strip()
-pages = json.load(urllib.request.urlopen('http://127.0.0.1:9222/json'))
-w = websocket.create_connection([p for p in pages if p['type'] == 'page'][0]['webSocketDebuggerUrl'], suppress_origin=True, timeout=40)
+def brancher():
+    pages = json.load(urllib.request.urlopen('http://127.0.0.1:9222/json'))
+    return websocket.create_connection([p for p in pages if p['type'] == 'page'][0]['webSocketDebuggerUrl'], suppress_origin=True, timeout=40)
+w = brancher()
 n = 0
 def js(e, geste=False):
     global n; n += 1
@@ -61,7 +63,12 @@ va(G); photo('4_guide')
 v = js("[!!window.__tpBridge,!!document.querySelector('.tp-listen'),typeof navigator.share].join()"); verifie('Pont, bouton Écouter, partage', v, v == 'true,true,function')
 v = clic(G, 'a.brand[href="./"]'); verifie('Logo depuis un guide', v, 'accueil ouvert' in str(v)); photo('5_retour_logo')
 v = clic(G, 'a[href="./#screen-prep"]'); verifie('Bouton Ma préparation', v, 'Ma préparation visible' in str(v)); photo('6_retour_preparation')
-def eveil(): return 'allumé par l’appli' if P in adb("dumpsys window | grep -i mHoldScreenWindow") else 'libre'
+def eveil():
+    """L'outil d'inspection garde lui-même l'écran allumé : on le débranche le temps de la mesure."""
+    global w
+    w.close(); time.sleep(3)
+    r = 'allumé par l’appli' if P in adb("dumpsys window | grep -i mHoldScreenWindow") else 'libre'
+    w = brancher(); return r
 a = eveil(); js("navigator.wakeLock.request('screen').then(l=>{window.__l=l;return 1})"); time.sleep(2); b = eveil()
 js("window.__l&&__l.release()"); time.sleep(2); c = eveil()
 if b == 'libre': lignes.append('.. ' + adb("dumpsys window | grep -iE 'holdscreen|keep_screen_on' | cut -c1-260 | head -4").replace('\n', ' / '))
