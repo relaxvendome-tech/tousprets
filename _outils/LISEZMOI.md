@@ -12,7 +12,7 @@ python3 _outils/test_site.py                    # navigateur : 4 largeurs, clavi
 Puis incrémenter `CACHE_VERSION` dans `sw.js`. Un second passage ne doit rien changer.
 
 - **Nouveau guide** : créer `page.html`, lancer la procédure. La rubrique vient de `catalogue.json`, d'une balise `<meta name="tp:rubrique" content="eau">`, ou à défaut de ses liens (signalé, à confirmer).
-- **Écrire vite un guide** : `gabarit_guide.py` fabrique la page complète à partir du contenu (exemples : `guides_v375.py`, `guides_v376.py`, `guides_v376b.py`) ; `schema_guide.py` fait le visuel d'en-tête et de partage (exemple : `schemas_v376.py`), à déclarer par `"visuel": "graphique"` dans `catalogue.json`. Relancer un fichier de contenu réécrit ses pages : toute retouche se fait dans ce fichier.
+- **Écrire vite un guide** : `gabarit_guide.py` fabrique la page complète à partir du contenu (exemples : `guides_v375.py`, `guides_v376.py`, `guides_v376b.py`) ; `schema_guide.py` fait le visuel d'en-tête et de partage, à déclarer par `"visuel": "graphique"` dans `catalogue.json`. Relancer un fichier de contenu réécrit ses pages : toute retouche se fait dans ce fichier.
 - **Nouvelle illustration** : l'ajouter à `img/photos/credits.json`, sinon `metadonnees.py` le signale.
 - **Ne plus modifier à la main** : `sitemap.xml`, `flux.xml`, `search-index.json`, `llms-full.txt`, les listes de `llms.txt`, le compteur de `tous-les-guides.html`.
 - `sitemap_v61.py` et `flux_rss.py` lancent désormais `catalogue.py`.

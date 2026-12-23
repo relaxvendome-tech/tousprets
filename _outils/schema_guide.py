@@ -89,3 +89,22 @@ def figure(slug, alt):
     """Balise de la figure à placer en tête de page (gabarit_guide.guide, argument figure)."""
     return ('<figure class="hero-img guide-photo schema"><picture><source srcset="img/og/%s.webp" type="image/webp"><img src="img/og/%s.jpg" alt="%s" '
             'width="1200" height="630" fetchpriority="high" decoding="async"></picture></figure>\n') % (slug, slug, html.escape(alt, quote=True))
+
+def partage(series):
+    """Image de partage 1200 x 630 : titre et quatre images (img/picto). series : (slug, titre, cartes de gabarit_guide.images)."""
+    from PIL import Image
+    from playwright.sync_api import sync_playwright
+    C = {'ok': '#256B42', 'non': '#B8352A', 'att': '#D9731A', '': '#1E4F8C'}; e = html.escape
+    with sync_playwright() as p:
+        b = p.chromium.launch(); g = b.new_page(viewport={'width': 1200, 'height': 630})
+        for slug, titre, cartes in series:
+            k = ''.join('<li style="border-bottom-color:%s"><img src="file://%s/img/picto/%s.webp"><b>%s</b><i>%s</i></li>' % (C[t], ROOT, i, e(a), e(z)) for i, a, z, t in cartes)
+            h = """<!doctype html><meta charset="utf-8"><style>@font-face{font-family:I;src:url(file://%s/fonts/inter-latin-wght-normal.woff2);font-weight:100 900}*{box-sizing:border-box;margin:0;padding:0}
+body{width:1200px;height:630px;font-family:I;background:linear-gradient(160deg,#F7FAFD,#DCE8F6);padding:44px 50px;color:#14233A}h1{font-size:50px;line-height:1.12;letter-spacing:-1.2px;height:116px;display:flex;align-items:center;font-weight:800}
+ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:20px}li{background:#fff;border-radius:26px;border-bottom:9px solid;height:330px;padding:24px 12px 0;text-align:center;box-shadow:0 10px 30px rgba(15,36,64,.10)}li img{width:158px;height:158px}
+b{display:block;font-size:30px;line-height:1.12;letter-spacing:-.6px;margin-top:12px}i{display:block;font-style:normal;font-size:22px;color:#4A5B72;margin-top:6px;line-height:1.2}p{margin-top:22px;display:flex;align-items:center;gap:14px;font-size:27px;font-weight:700;color:#1E4F8C}p img{width:50px;border-radius:12px}</style>
+<h1>%s</h1><ul>%s</ul><p><img src="file://%s/icon-512.png">tousprets.fr</p>""" % (ROOT, e(titre), k, ROOT)
+            with tempfile.TemporaryDirectory() as d:
+                f = os.path.join(d, 's.html'); open(f, 'w', encoding='utf-8').write(h); g.goto('file://' + f); g.wait_for_timeout(250); q = os.path.join(d, 's.png'); g.screenshot(path=q)
+                im = Image.open(q).convert('RGB'); s = os.path.join(ROOT, 'img/og', slug); im.save(s + '.jpg', 'JPEG', quality=88, progressive=True); im.save(s + '.webp', 'WEBP', quality=86, method=6)
+        b.close()

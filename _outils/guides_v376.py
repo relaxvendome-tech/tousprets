@@ -2,8 +2,7 @@
 # -*- coding: utf-8 -*-
 """guides_v376 (1/2) : eau, nourriture, énergie. Contenu original, vérifié sur les sources citées en bas de chaque guide.
 Gabarit : gabarit_guide.py ; schémas : schema_guide.py. Suite : guides_v376b.py."""
-from gabarit_guide import guide, tb, ul, L, P, H3
-from schema_guide import figure
+from gabarit_guide import guide, images, tb, ul, L, P, H3
 TOUS = ('tous-les-guides.html', 'Tous les guides'); KIT = ('kit-de-survie-72h.html', "Le kit d'urgence 72 h")
 EQ = ('s-equiper-kit-urgence.html', "S'équiper intelligemment"); RE = ('reagir-en-cas-de-crise.html', 'Réagir en cas de crise')
 TR = 'https://www.sgdsn.gouv.fr/publications/guide-tous-responsables'
@@ -27,17 +26,17 @@ ADEME2 = 'https://agirpourlatransition.ademe.fr/particuliers/maison/economies-de
 # 1. ------------------------------------------------------------------ filtre par gravité
 S = 'filtre-eau-gravite-efficacite-limites'
 guide(S, rub='eau', fil=[TOUS, EQ], court='Filtre à eau par gravité', emoji='💧',
-  figure=figure(S, 'Quelle eau verser dans un filtre par gravité : eau du robinet oui, source ou puits à désinfecter en plus, eau de pluie et eau polluée non'),
+  figure=images('Quelle eau verser dedans ?', [('robinet', 'Robinet', 'oui', 'ok'), ('riviere', 'Source, puits', 'à désinfecter en plus', 'att'), ('pluie', 'Pluie', 'pas pour boire', 'non'), ('eprouvette', 'Eau polluée', 'jamais', 'non')]),
   T='Filtre à eau par gravité : ce qu’il fait et ne fait pas', H='Filtre à eau par gravité : que vaut-il pendant une coupure d’eau ?',
   D='Sans électricité, le filtre par gravité améliore une eau déjà potable. Pluie, source, PFAS, biberon : ses limites et la bonne façon de s’en servir.',
   KW='filtre à eau par gravité, filtre gravitaire avis, filtre eau sans électricité, filtre PFAS, eau potable coupure d’eau',
-  LEAD='Un filtre par gravité fait descendre l’eau d’un réservoir haut vers un réservoir bas, sans électricité ni pression. Il reste donc utilisable en cas de panne. Mais il ne rend pas potable n’importe quelle eau : une eau douteuse doit aussi être désinfectée, et une eau polluée par des produits chimiques ne se boit pas.',
+  LEAD='Ce filtre marche sans électricité, l’eau descend toute seule. Mais il ne rend pas potable n’importe quelle eau.',
   ORG=['Anses', 'Santé publique France', 'ARS Île-de-France', 'SGDSN'],
   DO=['Versez dedans l’eau froide du robinet, quand elle est potable', 'Désinfectez en plus toute eau d’origine douteuse', 'Changez les cartouches au volume prévu par la notice', 'Gardez l’eau filtrée au frais et buvez-la dans les 24 heures'],
   NO=['Ne comptez pas sur lui pour boire l’eau de pluie', 'Ne l’utilisez pas pour préparer un biberon', 'Ne vous fiez pas à la seule publicité : demandez les essais', 'Ne supprimez pas votre réserve de bouteilles'],
   SEC=[
    ('fonctionnement', 'Comment ça marche ?', P('Deux réservoirs sont posés l’un sur l’autre, avec une ou plusieurs cartouches entre les deux. L’eau versée en haut descend lentement, par son propre poids. Elle se récupère au robinet du bas. Il n’y a rien à brancher : c’est le vrai avantage de cet appareil pendant une coupure de courant.',
-     'Les gourdes et les pailles filtrantes rendent un service comparable en déplacement, avec les mêmes limites.')),
+     'Son défaut : il est lent, et il prend de la place.') + H3('Et les pailles ou gourdes filtrantes ?') + ul(['Elles servent dehors : randonnée, évacuation, sac de secours.', 'Elles filtrent pour une personne, pas pour une famille.', 'Mêmes limites : ni eau de mer, ni eau polluée par des produits chimiques.', 'Ne laissez pas geler un filtre humide : il peut se fissurer sans que cela se voie.'])),
    ('potable', 'Rend-il l’eau potable ?', P('Pas à lui seul. L’' + L(ANS1, 'Anses') + ' rappelle que les carafes filtrantes ne sont pas faites pour rendre potable une eau qui ne l’est pas. Son ' + L(ANS4, 'avis') + ' ne porte pas sur les filtres vendus pour les situations d’urgence, et nous n’avons pas trouvé d’avis public français propre aux filtres par gravité. Dans le doute, appliquez la même prudence.')
      + tb('Quelle eau peut-on verser dedans ?', ['Origine de l’eau', 'Le filtre suffit ?', 'Que faire'], [
         ['Robinet, sans alerte', 'Oui', 'Eau froide uniquement'],
@@ -66,11 +65,11 @@ guide(S, rub='eau', fil=[TOUS, EQ], court='Filtre à eau par gravité', emoji='�
 # 2. ------------------------------------------------------------------ ballon d'eau chaude
 S = 'ballon-eau-chaude-reserve-coupure-eau'
 guide(S, rub='eau', fil=[TOUS, RE], court='Eau du ballon d’eau chaude', emoji='🚿',
-  figure=figure(S, 'Récupérer l’eau du ballon en quatre étapes : couper le courant, fermer l’arrivée d’eau froide, laisser refroidir, vidanger dans un seau'),
+  figure=images('En quatre gestes', [('prise', '1. Couper', 'le courant ou le gaz', ''), ('cadenas', '2. Fermer', 'l’arrivée d’eau froide', ''), ('thermometre', '3. Attendre', 'que l’eau refroidisse', 'att'), ('seau', '4. Vidanger', 'dans un seau', '')]),
   T='Ballon d’eau chaude : une réserve en cas de coupure d’eau', H='Comment utiliser l’eau du ballon d’eau chaude pendant une coupure d’eau ?',
   D='Votre chauffe-eau garde des dizaines de litres quand le robinet est à sec. Comment le vidanger sans se brûler, et à quoi sert vraiment cette eau.',
   KW='ballon d’eau chaude réserve d’eau, vidanger chauffe-eau coupure d’eau, cumulus eau potable, récupérer eau chauffe-eau',
-  LEAD='Un ballon plein garde son eau même quand le réseau est coupé. Elle sert d’abord à la chasse d’eau, au ménage et à la toilette. Pour la récupérer : coupez le courant, fermez l’arrivée d’eau froide, laissez refroidir, ouvrez un robinet d’eau chaude, puis vidangez dans un seau. Ne la buvez qu’en dernier recours.',
+  LEAD='Votre ballon garde des dizaines de litres quand le robinet est à sec. Cette eau sert pour les toilettes, le ménage et la toilette. À boire en dernier recours.',
   ORG=['Santé publique France', 'ARS Occitanie', 'ARS Grand Est', 'ARS Nouvelle-Aquitaine', 'Anses'],
   DO=['Coupez le chauffe-eau au tableau électrique, ou le gaz', 'Fermez l’arrivée d’eau froide du ballon', 'Laissez refroidir l’eau plusieurs heures', 'Ouvrez un robinet d’eau chaude pour faire entrer l’air', 'Recueillez l’eau dans un récipient propre'],
   NO=['Ne rallumez jamais un ballon vide ou à moitié plein', 'Ne vidangez pas une eau encore brûlante', 'N’utilisez pas cette eau pour un biberon', 'Ne démontez pas le groupe de sécurité'],
@@ -94,18 +93,18 @@ guide(S, rub='eau', fil=[TOUS, RE], court='Eau du ballon d’eau chaude', emoji=
   FAQ=[('Peut-on boire l’eau du chauffe-eau ?', 'Seulement en dernier recours. Elle vient du réseau, mais elle a chauffé et stagné : elle peut contenir des dépôts et des métaux. Buvez d’abord votre eau en bouteille.'),
        ('Peut-on récupérer cette eau sans électricité ?', 'Oui. L’eau descend par son poids. Il faut seulement qu’un robinet d’eau chaude ouvert laisse entrer l’air.'),
        ('Rien ne coule à la vidange : que faire ?', 'Vérifiez qu’un robinet d’eau chaude est ouvert. Si l’eau ne vient toujours pas, ne forcez pas : la vidange est peut-être entartrée. Appelez un plombier.'),
-       ('Et la baignoire remplie d’avance ?', 'Elle est utile avant une coupure annoncée, pour la chasse d’eau et le ménage. Ne buvez pas cette eau et ne laissez jamais un jeune enfant seul près d’une baignoire pleine.')],
+       ('Et la baignoire remplie d’avance ?', 'Elle est utile avant une coupure annoncée, pour la chasse d’eau et le ménage. Il existe aussi des poches souples à poser dans la baignoire, qui gardent l’eau à l’abri des saletés : vérifiez la mention « contact alimentaire ». Ne laissez jamais un jeune enfant seul près d’une baignoire pleine.')],
   SRC=[(SPF1, 'Santé publique France, Santé.fr – L’eau, à consommer à volonté'), (PLOMB, 'ARS Occitanie – Plomb dans l’eau : questions et réponses'), (GEST, 'ARS Grand Est, Santé.fr – Eau du robinet'), (LEGIO, 'ARS Nouvelle-Aquitaine – Température de l’eau chaude et légionelles'), (ANS3, 'Anses – Biberon : comment le préparer et le conserver')],
   REL=[('coupure-eau-que-faire', 'Coupure d’eau : que faire ?'), ('toilettes-seches-hygiene-sans-eau', 'Toilettes sans eau'), ('hygiene-corporelle-sans-douche', 'Se laver sans eau courante'), ('legionelles-eau-chaude-apres-absence', 'Légionelles : l’eau chaude après une absence'), ('filtre-eau-gravite-efficacite-limites', 'Filtre à eau par gravité : que vaut-il ?')])
 
 # 3. ------------------------------------------------------------------ réserve de nourriture
 S = 'reserve-nourriture-courses-habituelles'
 guide(S, rub='alimentation', fil=[TOUS, KIT], court='Réserve de nourriture', emoji='🥫',
-  figure=figure(S, 'Faire sa réserve en quatre étapes : compter les repas au placard, choisir sept repas, ajouter un produit à chaque course, manger le plus ancien d’abord'),
+  figure=images('La méthode', [('boulier', '1. Compter', 'les repas au placard', ''), ('pates', '2. Choisir', '7 repas que l’on aime', ''), ('caddie', '3. Ajouter', 'un produit par course', ''), ('tourner', '4. Tourner', 'l’ancien d’abord', '')]),
   T='Réserve de nourriture : la faire avec ses courses', H='Comment faire une réserve de nourriture avec ses courses habituelles ?',
   D='Pas besoin de rations de survie : achetez un peu plus de ce que vous mangez déjà et faites tourner. La méthode pour tenir 3 jours, puis une semaine.',
   KW='réserve de nourriture, stock alimentaire, rations de survie utiles, réserve une semaine, faire des provisions',
-  LEAD='Une bonne réserve ressemble à votre placard, en un peu plus rempli. À chaque course, prenez un produit de plus parmi ceux que vous mangez déjà : conserves, pâtes, riz, lentilles. Rangez le nouveau derrière et mangez l’ancien d’abord. Visez 3 jours, puis une semaine.',
+  LEAD='Achetez un peu plus de ce que vous mangez déjà, et mangez le plus ancien d’abord. Visez 3 jours, puis une semaine.',
   ORG=['SGDSN', 'Office fédéral suisse pour l’approvisionnement économique du pays', 'République et canton de Genève', 'ministère de l’Économie', 'Service Public'],
   DO=['Commencez par 3 jours, puis visez une semaine', 'Achetez ce que votre foyer mange déjà', 'Ajoutez un ou deux produits à chaque course', 'Placez les dates les plus proches devant', 'Gardez des repas sans cuisson et un ouvre-boîte manuel'],
   NO=['N’achetez pas tout en une fois', 'Ne misez pas tout sur les pâtes et le riz : il faut de l’eau et du feu', 'N’oubliez pas les bébés, les allergies et les animaux', 'Ne gardez pas une boîte bombée ou qui fuit'],
@@ -137,11 +136,11 @@ guide(S, rub='alimentation', fil=[TOUS, KIT], court='Réserve de nourriture', em
 S = 'cuisiner-sans-electricite-solutions'
 GAZ = '<a href="tel:0800473333">0 800 47 33 33</a>'
 guide(S, rub='energie', fil=[TOUS, RE], court='Cuisiner sans électricité', emoji='🍲',
-  figure=figure(S, 'Cuisiner sans électricité : repas froids partout, cuisinière à gaz fenêtre ouverte, plaque sur batterie une heure avec 2 000 Wh, réchaud et barbecue dehors seulement'),
+  figure=images('Quatre solutions', [('conserve', 'Repas froids', 'partout', 'ok'), ('poele', 'Cuisinière à gaz', 'fenêtre ouverte', 'ok'), ('batterie', 'Plaque sur batterie', '1 h avec 2 000 Wh', 'ok'), ('camping', 'Réchaud, barbecue', 'dehors seulement', 'non')]),
   T='Cuisiner sans électricité : les solutions sûres', H='Comment cuisiner pendant une coupure de courant ?',
   D='Repas froids, cuisinière à gaz, réchaud dehors, plaque sur batterie : comparez les solutions pour cuisiner sans électricité et sans monoxyde de carbone.',
   KW='cuisiner sans électricité, coupure de courant repas, réchaud à gaz intérieur danger, cuisiner pendant une panne',
-  LEAD='Le plus simple est de ne pas cuisiner : gardez trois jours de repas froids. Une cuisinière à gaz peut souvent servir sans courant, si sa notice le permet. Réchaud de camping et barbecue s’utilisent uniquement dehors, loin des fenêtres : à l’intérieur, le monoxyde de carbone peut tuer.',
+  LEAD='Le plus sûr : trois jours de repas froids. Un réchaud ou un barbecue ne s’utilise que dehors, car le monoxyde de carbone tue.',
   ORG=['Santé publique France', 'SGDSN'],
   DO=['Prévoyez d’abord des repas sans cuisson', 'Posez le réchaud dehors, sur un sol plat et dur', 'Choisissez un réchaud bas et large, à cartouche courante', 'Installez un détecteur de monoxyde de carbone', 'Ouvrez une fenêtre si vous cuisinez au gaz'],
   NO=['Jamais de barbecue, de brasero ni de réchaud de camping à l’intérieur', 'Ne changez pas une cartouche près d’une flamme', 'Ne chauffez pas le logement avec la cuisinière', 'Ne laissez pas un enfant près du feu, même un instant'],
@@ -186,11 +185,11 @@ JS = ("<script>(function(){var f=document.getElementById('calc-batt');if(!f)retu
       "r.innerHTML='Durée estimée : <strong>environ '+t+'</strong>, en comptant 15 % de pertes.'}"
       "a.addEventListener('change',function(){if(a.value){w.value=a.value}else{w.value='';w.focus()}m()});c.addEventListener('input',m);w.addEventListener('input',function(){a.value='';m()});f.addEventListener('submit',function(e){e.preventDefault()});f.hidden=false;m()})();</script>\n")
 guide(S, rub='energie', fil=[TOUS, EQ], court='Durée d’une batterie', emoji='🔋', script=JS,
-  figure=figure(S, 'Avec une batterie de 1 000 Wh : lampe LED 7 jours, box Internet 57 heures, réfrigérateur 1 jour, appareil d’apnée 21 heures, plaque de cuisson 34 minutes'),
+  figure=images('Avec une batterie de 1 000 Wh', [('ampoule', '7 jours', 'lampe LED de 5 W', 'ok'), ('antenne', '57 heures', 'box de 15 W', 'ok'), ('glacon', '1 jour', 'frigo de 300 litres', ''), ('poele', '34 minutes', 'plaque de 1 500 W', 'att')]),
   T='Station électrique portable : combien de temps tient-elle ?', H='Combien de temps tient une batterie ou une station électrique portable ?',
   D='Watts ou wattheures ? Le calcul simple et un tableau pour savoir combien de temps votre batterie alimente un frigo, une box, une lampe ou une plaque.',
   KW='station électrique portable autonomie, watts wattheures différence, batterie frigo combien de temps, calcul autonomie batterie Wh',
-  LEAD='Regardez les wattheures (Wh), pas seulement les watts (W). Les Wh disent combien d’énergie la batterie contient, les watts disent quels appareils elle peut faire marcher. Le calcul : capacité en Wh × 0,85, divisée par la puissance de l’appareil. Une station de 1 000 Wh alimente ainsi une box de 15 W pendant plus de deux jours.',
+  LEAD='Regardez les wattheures (Wh) : c’est la réserve. Le calcul : Wh × 0,85, divisé par les watts de l’appareil.',
   ORG=['ADEME', 'SGDSN'],
   DO=['Lisez la capacité en Wh sur l’étiquette', 'Vérifiez que la puissance de sortie dépasse celle de l’appareil', 'Comptez environ 15 % de pertes', 'Rechargez la station dès qu’une tempête est annoncée', 'Gardez l’énergie pour le médical, le téléphone et la lumière'],
   NO=['Ne confondez pas watts (W) et wattheures (Wh)', 'N’alimentez jamais la maison en branchant la station sur une prise murale', 'Ne comptez pas chauffer un logement avec une batterie', 'Ne chargez pas une batterie gonflée ou abîmée'],

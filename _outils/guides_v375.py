@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """guides_v375 : contenu du guide « La règle des trois » (gabarit : gabarit_guide.py)."""
-from gabarit_guide import guide, tb, ul, L, P, H3
+from gabarit_guide import guide, images, tb, ul, L, P, H3
 AD = 'https://www.allodocteurs.fr/se-soigner/urgences/combien-de-temps-peut-on-vivre-sans-boire-ou-manger_1663.html'
 FFC = 'https://www.fedecardio.org/wp-content/uploads/2021/09/1335_FFC_Brochure_GQS_v19-web.pdf'
 CO = 'https://www.santepubliquefrance.fr/presse/2020/les-intoxications-au-monoxyde-de-carbone-peuvent-concerner-chacun-de-nous.-adoptez-les-bons-gestes-pour-reduire-les-risques'
@@ -16,12 +16,12 @@ S = 'regle-des-trois-survie'
 FIG = ('<figure class="hero-img guide-photo schema"><picture><source srcset="img/og/%s.webp" type="image/webp"><img src="img/og/%s.jpg" '
        'alt="Schéma de la règle des trois : 3 minutes sans air, 3 heures sans abri par grand froid, 3 jours sans eau, 3 semaines sans nourriture" '
        'width="1200" height="630" fetchpriority="high" decoding="async"></picture></figure>\n') % (S, S)
-guide(S, rub='kit', fil=[('tous-les-guides.html', 'Tous les guides'), ('kit-de-survie-72h.html', "Le kit d'urgence 72 h")], court='La règle des trois', emoji='3️⃣', sante=True, figure=FIG,
+guide(S, rub='kit', fil=[('tous-les-guides.html', 'Tous les guides'), ('kit-de-survie-72h.html', "Le kit d'urgence 72 h")], court='La règle des trois', emoji='3️⃣', sante=True, figure=images('Combien de temps tient-on ?', [('poumons', '3 minutes', 'sans air', 'non'), ('froid', '3 heures', 'sans abri, par grand froid', 'att'), ('goutte', '3 jours', 'sans eau', ''), ('assiette', '3 semaines', 'sans manger', '')]),
   T='Règle des trois en survie : 3 min, 3 h, 3 jours, 3 semaines',
   H='La règle des trois en survie : par quoi commencer ?',
   D='3 minutes sans air, 3 heures sans abri, 3 jours sans eau, 3 semaines sans nourriture : ce que vaut la règle des trois et dans quel ordre agir.',
   KW='règle des trois survie, règle des 3, 3 minutes sans air, 3 jours sans eau, 3 semaines sans manger, priorités survie',
-  LEAD='La règle des trois est un aide-mémoire : environ 3 minutes sans air, 3 heures sans abri par grand froid, 3 jours sans eau et 3 semaines sans nourriture. Elle sert à traiter les dangers dans le bon ordre. Elle ne dit jamais que vous avez le temps d’attendre : face à une urgence, appelez tout de suite.',
+  LEAD='La règle des trois aide à agir dans le bon ordre : respirer, s’abriter, boire, manger. Ce n’est pas un délai pour attendre : en cas d’urgence, appelez tout de suite.',
   ORG=['Fédération française de cardiologie', 'ministère de la Santé', 'Santé publique France', 'Organisation mondiale de la santé', 'SGDSN', 'Allô Docteurs'],
   DO=['Éloignez-vous du danger et appelez le 15, le 18 ou le 112', 'Air : quittez la fumée, aidez la personne qui s’étouffe ou ne respire plus', 'Abri : protégez-vous du froid, du vent, de la pluie ou de la chaleur',
       'Eau : buvez sans attendre la soif, prévoyez 6 litres par personne pour 72 h', 'Nourriture : elle vient en dernier'],

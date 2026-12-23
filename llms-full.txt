@@ -3158,9 +3158,19 @@ Ouvrir l'appli gratuite
 ## La règle des trois en survie : par quoi commencer ?
 URL : https://tousprets.fr/regle-des-trois-survie.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-23
 
-La règle des trois est un aide-mémoire : environ 3 minutes sans air, 3 heures sans abri par grand froid, 3 jours sans eau et 3 semaines sans nourriture. Elle sert à traiter les dangers dans le bon ordre. Elle ne dit jamais que vous avez le temps d’attendre : face à une urgence, appelez tout de suite.
+La règle des trois aide à agir dans le bon ordre : respirer, s’abriter, boire, manger. Ce n’est pas un délai pour attendre : en cas d’urgence, appelez tout de suite.
 
 Mis à jour le 23 décembre 2026Sources : Fédération française de cardiologie ; ministère de la Santé ; Santé publique France ; Organisation mondiale de la santé ; SGDSN ; Allô Docteurs
+
+### Combien de temps tient-on ?
+
+- 3 minutessans air
+
+- 3 heuressans abri, par grand froid
+
+- 3 jourssans eau
+
+- 3 semainessans manger
 
 ### L'essentiel
 
@@ -12733,6 +12743,16 @@ Cliquer ne suffit pas toujours à être piraté : tout dépend de ce que vous av
 
 Mis à jour le 23 décembre 2026Sources : Cybermalveillance.gouv.fr ; Service Public (porter plainte) ; CNIL ; Banque de France
 
+### Vous avez cliqué ? Quatre gestes
+
+- 1. S’arrêterfermer la page
+
+- 2. Changerle mot de passe donné
+
+- 3. Opposercarte : 0 892 705 705
+
+- 4. Signaler33700 et 17Cyber
+
 ### L'essentiel
 
 ### Ce qu’il faut faire
@@ -12869,6 +12889,16 @@ URL : https://tousprets.fr/faux-conseiller-bancaire-que-faire.html · Rubrique :
 Si une personne qui dit appeler de votre banque vous demande un code, une validation ou un virement, raccrochez. Rappelez vous-même le numéro inscrit au dos de votre carte. Si vous avez déjà validé, appelez la banque dans la minute : opposition, blocage, retour des fonds. Vous pouvez avoir droit à un remboursement.
 
 Mis à jour le 23 décembre 2026Sources : Cybermalveillance.gouv.fr ; Banque de France (Observatoire de la sécurité des moyens de paiement, incidents sur virements) ; Cour de cassation ; ministère de l’Économie ; Service Public
+
+### « Votre banque » vous appelle ?
+
+- 1. Raccrochertout de suite
+
+- 2. Rappelerle numéro de votre carte
+
+- 3. Bloqueropposition si vous avez validé
+
+- 4. Contesterpar écrit, et porter plainte
 
 ### L'essentiel
 
@@ -13020,6 +13050,16 @@ URL : https://tousprets.fr/fuite-donnees-personnelles-que-faire.html · Rubrique
 Une fuite ne veut pas dire que vos données ont déjà servi à vous voler. Le risque vient surtout des semaines suivantes : faux messages, faux conseillers, usurpation d’identité. Lisez le message reçu, changez les mots de passe concernés, surveillez vos comptes et méfiez-vous de tout contact qui connaît vos informations.
 
 Mis à jour le 23 décembre 2026Sources : CNIL et Cybermalveillance.gouv.fr (« Que faire en 3 étapes clés », octobre 2026) ; DGFiP ; Banque de France ; Service Public
+
+### Vos données ont fuité : quatre gestes
+
+- 1. Lirequelles données ?
+
+- 2. Changerles mots de passe liés
+
+- 3. Surveillervos comptes
+
+- 4. Se méfierdes appels et messages
 
 ### L'essentiel
 
@@ -17640,9 +17680,19 @@ Préparer mon kit dans l'appli gratuite
 ## Cryptomonnaies : comment se protéger du vol, des arnaques et des agressions ?
 URL : https://tousprets.fr/cryptomonnaies-vol-arnaques-protection.html · Rubrique : Pannes et coupures · Mis à jour : 2026-12-23
 
-Trois règles évitent la plupart des ennuis : ne donner sa phrase de récupération à personne, n’utiliser qu’une plateforme inscrite sur la liste blanche de l’AMF, et rester discret sur ses avoirs. Face à une menace physique, la vie passe avant l’argent : ne résistez pas et appelez le 17 dès que possible.
+Gardez votre phrase de récupération secrète, vérifiez la plateforme et restez discret. Menacé ? La vie d’abord, puis le 17.
 
 Mis à jour le 23 décembre 2026Sources : Autorité des marchés financiers ; autorités européennes de surveillance (ABE, AEMF, AEAPP) ; ministère de l’Intérieur
+
+### Quatre réflexes
+
+- Phrase secrèteà personne, jamais
+
+- Plateformesur la liste blanche de l’AMF
+
+- Adresse d’envoirelue en entier
+
+- Discrétionen ligne et en famille
 
 ### L'essentiel
 
@@ -17785,9 +17835,19 @@ Préparer mon kit dans l'appli gratuite
 ## Usurpation d’identité : que faire si quelqu’un se sert de votre nom ?
 URL : https://tousprets.fr/usurpation-identite-que-faire.html · Rubrique : Pannes et coupures · Mis à jour : 2026-12-23
 
-Portez plainte vite, prévenez vos banques et gardez toutes les preuves. Vérifiez ensuite si des comptes ou des crédits ont été ouverts à votre nom, avec le fichier Ficoba et la Banque de France. Envoyez une copie de la plainte à chaque organisme qui vous réclame de l’argent.
+Un crédit, un compte ou une amende à votre nom ? Portez plainte vite et envoyez-en une copie à chaque organisme qui vous réclame de l’argent.
 
 Mis à jour le 23 décembre 2026Sources : ministère de l’Économie ; justice.fr ; Banque de France ; CNIL
+
+### Les quatre étapes
+
+- 1. Gardertoutes les preuves
+
+- 2. Porter plaintepolice ou gendarmerie
+
+- 3. Vérifierbanques et Ficoba
+
+- 4. Contesterpar écrit
 
 ### L'essentiel
 
@@ -24980,9 +25040,19 @@ Préparer mon kit dans l'appli gratuite
 ## Gaz lacrymogène ou bombe au poivre dans les yeux : que faire ?
 URL : https://tousprets.fr/gaz-lacrymogene-yeux-que-faire.html · Rubrique : Accidents et blessures · Mis à jour : 2026-12-23
 
-Éloignez-vous du produit et allez à l’air libre. Ne vous frottez pas les yeux. Rincez-les longuement à l’eau froide, puis rincez la peau. La gêne passe le plus souvent en une demi-heure. Appelez le 15 ou le 112 si la personne respire mal, fait un malaise ou a une crise d’asthme.
+La gêne passe le plus souvent en une demi-heure. L’eau suffit : pas de crème, pas de lait, pas de remède maison.
 
 Mis à jour le 23 décembre 2026Sources : Ordre national des pharmaciens ; Office fédéral suisse de la santé publique ; Gendarmerie nationale
+
+### Les quatre gestes
+
+- 1. Sortirà l’air libre
+
+- 2. Ne pas frotterni les yeux, ni la peau
+
+- 3. Rincer15 minutes, à l’eau froide
+
+- 4. Appeler le 15si la personne respire mal
 
 ### L'essentiel
 
@@ -42686,9 +42756,19 @@ Préparer mon kit dans l'appli gratuite
 ## Bombe lacrymogène : a-t-on le droit d’en avoir une et de s’en servir ?
 URL : https://tousprets.fr/bombe-lacrymogene-loi-legitime-defense.html · Rubrique : Sécurité de la maison · Mis à jour : 2026-12-23
 
-Oui, un adulte peut acheter et garder chez lui une bombe lacrymogène de 100 ml au maximum. Il ne peut ni la porter sur lui ni la transporter, même en voiture, sans motif légitime. S’en servir n’est admis qu’en légitime défense. Fuir et appeler le 17 reste toujours la première solution.
+Un adulte peut en acheter une et la garder chez lui. Pas la porter dans la rue ou en voiture sans motif légitime.
 
 Mis à jour le 23 décembre 2026Sources : Service Public ; justice.fr ; Assemblée nationale ; Gendarmerie nationale ; Office fédéral suisse de la santé publique
+
+### Ce que dit la loi
+
+- Chez soi100 ml maximum, dès 18 ans
+
+- Sur soi, en voitureinterdit sans motif
+
+- S’en servirlégitime défense seulement
+
+- D’abordfuir, appeler le 17
 
 ### L'essentiel
 
@@ -42764,7 +42844,17 @@ Il existe deux familles, explique la Gendarmerie nationale. Les produits de synt
 
 - La sécurité : un bouton protégé contre un appui accidentel et une notice en français.
 
-Aucun produit n’est sûr à tous les coups. Il peut aussi vous toucher.
+Quelle taille pour la maison ?
+
+Format | Pour qui ?
+
+25 ml | Petite, tient dans un tiroir ; peu de produit
+
+50 à 75 ml | Bon compromis pour un logement
+
+100 ml | Le maximum légal ; plus encombrante
+
+Notre repère pour un logement : un gel de 50 à 100 ml, rangé en hauteur dans la chambre, hors de portée des enfants. Aucun produit n’est sûr à tous les coups, et il peut aussi vous toucher.
 
 ### Les dangers à connaître
 
@@ -42837,9 +42927,19 @@ Préparer mon kit dans l'appli gratuite
 ## Comment protéger son logement d’un cambriolage, même sans électricité ?
 URL : https://tousprets.fr/cambriolage-coupure-courant-proteger-logement.html · Rubrique : Sécurité de la maison · Mis à jour : 2026-12-23
 
-Pendant une coupure, une alarme ou une caméra peut cesser de fonctionner. Ce qui protège encore : des portes et des volets bien fermés, de la lumière, des voisins attentifs et un téléphone chargé. Si quelqu’un entre, ne l’affrontez pas. Mettez-vous à l’abri et appelez le 17, ou écrivez au 114.
+Sans courant, l’alarme et les caméras peuvent s’arrêter. Restent de bonnes serrures, de la lumière, des voisins et un téléphone chargé.
 
 Mis à jour le 23 décembre 2026Sources : préfectures du Finistère, du Morbihan et du Puy-de-Dôme ; Service public fédéral Intérieur (Belgique) ; justice.fr
+
+### Quelqu’un entre chez vous
+
+- 1. S’abritersortir ou s’enfermer
+
+- 2. Alerter17, 112 ou SMS 114
+
+- 3. Ne pas affronterun bien se remplace
+
+- 4. Ne rien toucheravant la police
 
 ### L'essentiel
 
@@ -46527,9 +46627,19 @@ Préparer mon kit dans l'appli gratuite
 ## Comment utiliser l’eau du ballon d’eau chaude pendant une coupure d’eau ?
 URL : https://tousprets.fr/ballon-eau-chaude-reserve-coupure-eau.html · Rubrique : Eau potable et hygiène · Mis à jour : 2026-12-23
 
-Un ballon plein garde son eau même quand le réseau est coupé. Elle sert d’abord à la chasse d’eau, au ménage et à la toilette. Pour la récupérer : coupez le courant, fermez l’arrivée d’eau froide, laissez refroidir, ouvrez un robinet d’eau chaude, puis vidangez dans un seau. Ne la buvez qu’en dernier recours.
+Votre ballon garde des dizaines de litres quand le robinet est à sec. Cette eau sert pour les toilettes, le ménage et la toilette. À boire en dernier recours.
 
 Mis à jour le 23 décembre 2026Sources : Santé publique France ; ARS Occitanie ; ARS Grand Est ; ARS Nouvelle-Aquitaine ; Anses
+
+### En quatre gestes
+
+- 1. Couperle courant ou le gaz
+
+- 2. Fermerl’arrivée d’eau froide
+
+- 3. Attendreque l’eau refroidisse
+
+- 4. Vidangerdans un seau
 
 ### L'essentiel
 
@@ -46641,7 +46751,7 @@ Vérifiez qu’un robinet d’eau chaude est ouvert. Si l’eau ne vient toujour
 
 Et la baignoire remplie d’avance ?
 
-Elle est utile avant une coupure annoncée, pour la chasse d’eau et le ménage. Ne buvez pas cette eau et ne laissez jamais un jeune enfant seul près d’une baignoire pleine.
+Elle est utile avant une coupure annoncée, pour la chasse d’eau et le ménage. Il existe aussi des poches souples à poser dans la baignoire, qui gardent l’eau à l’abri des saletés : vérifiez la mention « contact alimentaire ». Ne laissez jamais un jeune enfant seul près d’une baignoire pleine.
 
 ### Sources
 
@@ -46664,9 +46774,19 @@ Préparer mon kit dans l'appli gratuite
 ## Filtre à eau par gravité : que vaut-il pendant une coupure d’eau ?
 URL : https://tousprets.fr/filtre-eau-gravite-efficacite-limites.html · Rubrique : Eau potable et hygiène · Mis à jour : 2026-12-23
 
-Un filtre par gravité fait descendre l’eau d’un réservoir haut vers un réservoir bas, sans électricité ni pression. Il reste donc utilisable en cas de panne. Mais il ne rend pas potable n’importe quelle eau : une eau douteuse doit aussi être désinfectée, et une eau polluée par des produits chimiques ne se boit pas.
+Ce filtre marche sans électricité, l’eau descend toute seule. Mais il ne rend pas potable n’importe quelle eau.
 
 Mis à jour le 23 décembre 2026Sources : Anses ; Santé publique France ; ARS Île-de-France ; SGDSN
+
+### Quelle eau verser dedans ?
+
+- Robinetoui
+
+- Source, puitsà désinfecter en plus
+
+- Pluiepas pour boire
+
+- Eau polluéejamais
 
 ### L'essentiel
 
@@ -46696,7 +46816,17 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
 Deux réservoirs sont posés l’un sur l’autre, avec une ou plusieurs cartouches entre les deux. L’eau versée en haut descend lentement, par son propre poids. Elle se récupère au robinet du bas. Il n’y a rien à brancher : c’est le vrai avantage de cet appareil pendant une coupure de courant.
 
-Les gourdes et les pailles filtrantes rendent un service comparable en déplacement, avec les mêmes limites.
+Son défaut : il est lent, et il prend de la place.
+
+### Et les pailles ou gourdes filtrantes ?
+
+- Elles servent dehors : randonnée, évacuation, sac de secours.
+
+- Elles filtrent pour une personne, pas pour une famille.
+
+- Mêmes limites : ni eau de mer, ni eau polluée par des produits chimiques.
+
+- Ne laissez pas geler un filtre humide : il peut se fissurer sans que cela se voie.
 
 ### Rend-il l’eau potable ?
 
@@ -48583,9 +48713,19 @@ Préparer mon kit dans l'appli gratuite
 ## Comment faire une réserve de nourriture avec ses courses habituelles ?
 URL : https://tousprets.fr/reserve-nourriture-courses-habituelles.html · Rubrique : Stock alimentaire · Mis à jour : 2026-12-23
 
-Une bonne réserve ressemble à votre placard, en un peu plus rempli. À chaque course, prenez un produit de plus parmi ceux que vous mangez déjà : conserves, pâtes, riz, lentilles. Rangez le nouveau derrière et mangez l’ancien d’abord. Visez 3 jours, puis une semaine.
+Achetez un peu plus de ce que vous mangez déjà, et mangez le plus ancien d’abord. Visez 3 jours, puis une semaine.
 
 Mis à jour le 23 décembre 2026Sources : SGDSN ; Office fédéral suisse pour l’approvisionnement économique du pays ; République et canton de Genève ; ministère de l’Économie ; Service Public
+
+### La méthode
+
+- 1. Compterles repas au placard
+
+- 2. Choisir7 repas que l’on aime
+
+- 3. Ajouterun produit par course
+
+- 4. Tournerl’ancien d’abord
 
 ### L'essentiel
 
@@ -50150,9 +50290,19 @@ Préparer mon kit dans l'appli gratuite
 ## Comment cuisiner pendant une coupure de courant ?
 URL : https://tousprets.fr/cuisiner-sans-electricite-solutions.html · Rubrique : Énergie et chauffage · Mis à jour : 2026-12-23
 
-Le plus simple est de ne pas cuisiner : gardez trois jours de repas froids. Une cuisinière à gaz peut souvent servir sans courant, si sa notice le permet. Réchaud de camping et barbecue s’utilisent uniquement dehors, loin des fenêtres : à l’intérieur, le monoxyde de carbone peut tuer.
+Le plus sûr : trois jours de repas froids. Un réchaud ou un barbecue ne s’utilise que dehors, car le monoxyde de carbone tue.
 
 Mis à jour le 23 décembre 2026Sources : Santé publique France ; SGDSN
+
+### Quatre solutions
+
+- Repas froidspartout
+
+- Cuisinière à gazfenêtre ouverte
+
+- Plaque sur batterie1 h avec 2 000 Wh
+
+- Réchaud, barbecuedehors seulement
 
 ### L'essentiel
 
@@ -50271,9 +50421,19 @@ Préparer mon kit dans l'appli gratuite
 ## Combien de temps tient une batterie ou une station électrique portable ?
 URL : https://tousprets.fr/duree-batterie-station-electrique.html · Rubrique : Énergie et chauffage · Mis à jour : 2026-12-23
 
-Regardez les wattheures (Wh), pas seulement les watts (W). Les Wh disent combien d’énergie la batterie contient, les watts disent quels appareils elle peut faire marcher. Le calcul : capacité en Wh × 0,85, divisée par la puissance de l’appareil. Une station de 1 000 Wh alimente ainsi une box de 15 W pendant plus de deux jours.
+Regardez les wattheures (Wh) : c’est la réserve. Le calcul : Wh × 0,85, divisé par les watts de l’appareil.
 
 Mis à jour le 23 décembre 2026Sources : ADEME ; SGDSN
+
+### Avec une batterie de 1 000 Wh
+
+- 7 jourslampe LED de 5 W
+
+- 57 heuresbox de 15 W
+
+- 1 jourfrigo de 300 litres
+
+- 34 minutesplaque de 1 500 W
 
 ### L'essentiel
 

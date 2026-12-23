@@ -27,6 +27,10 @@ def tb(titre, tete, lignes, serre=None):
 def ul(x, k='ul'): return '<%s>' % k + ''.join('<li>%s</li>' % i for i in x) + '</%s>' % k
 def L(u, x): return '<a href="%s"%s>%s</a>' % (u, ' rel="noopener"' if u.startswith('http') else '', x)
 def P(*a): return ''.join('<p>%s</p>' % x for x in a)
+def images(titre, cartes):
+    """Quatre images en tête de guide : (fichier de img/picto, mot fort, précision, '' | 'ok' | 'non' | 'att')."""
+    return '<section class="im4" aria-label="%s"><h2 class="im4-t">%s</h2><ol>' % (html.escape(brut(titre), quote=True), titre) + ''.join(
+        '<li%s><img src="img/picto/%s.webp" alt="" width="128" height="128" decoding="async"><strong>%s</strong><span>%s</span></li>' % (' class="%s"' % k if k else '', i, a, b) for i, a, b, k in cartes) + '</ol></section>\n'
 def H3(x): return '<h3>%s</h3>' % x
 def brut(x): return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', x))).strip()
 
@@ -71,11 +75,9 @@ def guide(slug, rub, fil, court, emoji, T, H, D, LEAD, ORG, DO, NO, SEC, FAQ, SR
     fila = ''.join('<a href="%s">%s</a> › ' % x for x in [('./', 'Tous prêts')] + fil)
     m = ('<main id="contenu"><div class="hero"><div class="wrap">\n<div class="crumbs">%s%s</div>\n<span class="emoji" aria-hidden="true">%s</span>\n<h1>%s</h1>\n<p class="lead">%s</p>\n'
          '<div class="meta"><span>Mis à jour le %s</span><span>Sources : %s</span></div>\n</div></div>\n') % (fila, court, emoji, H, LEAD, fr, ' ; '.join(ORG))
-    m += ('<div class="wrap"><section class="essentiel" aria-labelledby="ess-t"><h2 id="ess-t">L\'essentiel</h2><div class="v14-ess-g"><div class="v14-do"><h3>Ce qu’il faut faire</h3>%s</div>'
+    m += ('<div class="wrap">' + figure + '<section class="essentiel" aria-labelledby="ess-t"><h2 id="ess-t">L\'essentiel</h2><div class="v14-ess-g"><div class="v14-do"><h3>Ce qu’il faut faire</h3>%s</div>'
           '<div class="v14-no"><h3>Ce qu’il ne faut pas faire</h3>%s</div></div><p class="v14-src">Résumé de cette fiche ; en danger immédiat, appelez le <a href="tel:112">112</a>. '
           '<a href="sources.html">Notre méthode</a></p>%s</section>') % (ul(DO, 'ol'), ul(NO), LIMITE if sante else '')
-    m += '<nav class="toc" aria-label="Sommaire"><strong>Sommaire</strong><ol><li><a href="#ess-t">L\'essentiel</a></li>' + ''.join('<li><a href="#%s">%s</a></li>' % (a_, b_) for a_, b_, _ in SEC) \
-         + '<li><a href="#faq">Questions fréquentes</a></li><li><a href="#sources">Sources</a></li></ol></nav>\n' + figure
     m += ''.join('<section id="%s" aria-labelledby="%s-t"><h2 id="%s-t">%s</h2>%s</section>\n' % (a_, a_, a_, b_, c_) for a_, b_, c_ in SEC)
     m += '<section id="faq" class="faq" aria-labelledby="faq-t"><h2 id="faq-t">Questions fréquentes</h2>' + ''.join('<details><summary>%s</summary><p>%s</p></details>' % x for x in FAQ) + '</section>\n'
     m += '<section id="sources" aria-labelledby="sources-t"><h2 id="sources-t">Sources</h2>' + ul([L(u, x) for u, x in SRC]) + '</section>\n'

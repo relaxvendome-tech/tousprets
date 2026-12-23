@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """guides_v376 (2/2) : logement, lacrymogène, identité, cryptomonnaies. Contenu original, vérifié sur les sources citées en bas de chaque guide."""
-from gabarit_guide import guide, tb, ul, L, P, H3
-from schema_guide import figure
+from gabarit_guide import guide, images, tb, ul, L, P, H3
 TOUS = ('tous-les-guides.html', 'Tous les guides'); PF = ('proteger-son-foyer.html', 'Protéger son foyer'); RE = ('reagir-en-cas-de-crise.html', 'Réagir en cas de crise'); CY = ('cyberattaque-que-faire.html', 'Cyberattaque')
 FIN = 'https://www.finistere.gouv.fr/contenu/telechargement/29383/225318/file/Bons%20r%C3%A9flexes%20contre%20cambriolage.pdf'
 MOR = 'https://www.morbihan.gouv.fr/index.php/contenu/telechargement/61890/436419/file/Flyer_contre_les_cambriolages-1.pdf'
@@ -30,11 +29,11 @@ INFO = '<a href="tel:0805805817">0 805 805 817</a>'; DROIT = 'Informations gén�
 # 6. ------------------------------------------------------------------ cambriolage et coupure de courant
 S = 'cambriolage-coupure-courant-proteger-logement'
 guide(S, rub='maison', fil=[TOUS, PF], court='Cambriolage et coupure de courant', emoji='🔐',
-  figure=figure(S, 'Quelqu’un entre chez vous : s’abriter, alerter le 17, le 112 ou le 114 par SMS, ne pas affronter, ne rien toucher avant la police'),
+  figure=images('Quelqu’un entre chez vous', [('porte', '1. S’abriter', 'sortir ou s’enfermer', ''), ('telephone', '2. Alerter', '17, 112 ou SMS 114', 'non'), ('chut', '3. Ne pas affronter', 'un bien se remplace', 'att'), ('police', '4. Ne rien toucher', 'avant la police', '')]),
   T='Cambriolage et coupure de courant : protéger son logement', H='Comment protéger son logement d’un cambriolage, même sans électricité ?',
   D='Sans courant, alarme et caméras peuvent s’arrêter. Les bons gestes pour protéger votre logement, et que faire si quelqu’un entre quand vous êtes là.',
   KW='cambriolage coupure de courant, protéger sa maison sans alarme, intrusion domicile que faire, sécuriser logement panne électricité',
-  LEAD='Pendant une coupure, une alarme ou une caméra peut cesser de fonctionner. Ce qui protège encore : des portes et des volets bien fermés, de la lumière, des voisins attentifs et un téléphone chargé. Si quelqu’un entre, ne l’affrontez pas. Mettez-vous à l’abri et appelez le 17, ou écrivez au 114.',
+  LEAD='Sans courant, l’alarme et les caméras peuvent s’arrêter. Restent de bonnes serrures, de la lumière, des voisins et un téléphone chargé.',
   ORG=['préfectures du Finistère, du Morbihan et du Puy-de-Dôme', 'Service public fédéral Intérieur (Belgique)', 'justice.fr'],
   DO=['Fermez à clé portes, fenêtres et volets, même pour une courte absence', 'Vérifiez la batterie de secours de l’alarme', 'Gardez une lampe et un téléphone chargé près du lit', 'Convenez d’un signal avec deux voisins', 'En cas d’intrusion : isolez-vous, puis 17, 112 ou SMS au 114'],
   NO=['Ne vous interposez pas et ne poursuivez personne', 'N’annoncez pas vos absences sur les réseaux sociaux', 'Ne laissez dehors ni clé cachée, ni échelle, ni outils', 'N’installez aucun piège : il peut blesser un proche ou un secouriste'],
@@ -59,11 +58,11 @@ guide(S, rub='maison', fil=[TOUS, PF], court='Cambriolage et coupure de courant'
 # 7. ------------------------------------------------------------------ bombe lacrymogène : la loi
 S = 'bombe-lacrymogene-loi-legitime-defense'
 guide(S, rub='maison', fil=[TOUS, PF], court='Bombe lacrymogène : la loi', emoji='⚖️', note=DROIT + ' En cas de doute, demandez conseil à un avocat ou à un point-justice.',
-  figure=figure(S, 'Bombe lacrymogène : chez soi 100 ml maximum dès 18 ans, sur soi ou en voiture interdit sans motif légitime, usage en légitime défense seulement, d’abord fuir et appeler le 17'),
+  figure=images('Ce que dit la loi', [('maison', 'Chez soi', '100 ml maximum, dès 18 ans', 'ok'), ('voiture', 'Sur soi, en voiture', 'interdit sans motif', 'non'), ('balance', 'S’en servir', 'légitime défense seulement', 'att'), ('telephone', 'D’abord', 'fuir, appeler le 17', '')]),
   T='Bombe lacrymogène : ce que dit la loi en France', H='Bombe lacrymogène : a-t-on le droit d’en avoir une et de s’en servir ?',
   D='Achat dès 18 ans, 100 ml maximum, port interdit sans motif légitime : la loi sur la bombe lacrymogène, la légitime défense et les précautions.',
   KW='bombe lacrymogène loi, bombe lacrymogène légal, bombe au poivre France, légitime défense domicile, lacrymogène voiture',
-  LEAD='Oui, un adulte peut acheter et garder chez lui une bombe lacrymogène de 100 ml au maximum. Il ne peut ni la porter sur lui ni la transporter, même en voiture, sans motif légitime. S’en servir n’est admis qu’en légitime défense. Fuir et appeler le 17 reste toujours la première solution.',
+  LEAD='Un adulte peut en acheter une et la garder chez lui. Pas la porter dans la rue ou en voiture sans motif légitime.',
   ORG=['Service Public', 'justice.fr', 'Assemblée nationale', 'Gendarmerie nationale', 'Office fédéral suisse de la santé publique'],
   DO=['Vérifiez la contenance : 100 ml au maximum', 'Gardez-la chez vous, hors de portée des enfants', 'Lisez la notice et la date limite à l’avance', 'Cherchez d’abord à fuir et à appeler le 17 ou le 112', 'Après usage, sortez, aérez et prévenez la police'],
   NO=['Ne la transportez pas sans motif légitime', 'Ne l’achetez pas pour un mineur', 'Ne vous en servez pas pour menacer, vous venger ou régler une dispute', 'Évitez de l’utiliser dans une petite pièce fermée'],
@@ -78,7 +77,8 @@ guide(S, rub='maison', fil=[TOUS, PF], court='Bombe lacrymogène : la loi', emoj
           'Dès que l’agresseur s’enfuit, la défense n’est plus immédiate. Ne le poursuivez pas.')),
    ('choisir', 'Gel, gaz, CS ou poivre : que regarder ?', P('Il existe deux familles, explique la ' + L(GEN, 'Gendarmerie nationale') + '. Les produits de synthèse, comme le CS, font pleurer et piquent les yeux. Les produits tirés du piment, dits « au poivre », font aussi gonfler les muqueuses.')
       + ul(['<strong>La contenance :</strong> 100 ml au maximum.', '<strong>La forme :</strong> d’après les fabricants, le gel part en jet et se disperse moins dans l’air qu’un gaz. C’est un point utile à l’intérieur.', '<strong>La date limite :</strong> après, la pression peut manquer.', '<strong>La sécurité :</strong> un bouton protégé contre un appui accidentel et une notice en français.'])
-      + P('Aucun produit n’est sûr à tous les coups. Il peut aussi vous toucher.')),
+      + tb('Quelle taille pour la maison ?', ['Format', 'Pour qui ?'], [['25 ml', 'Petite, tient dans un tiroir ; peu de produit'], ['50 à 75 ml', 'Bon compromis pour un logement'], ['100 ml', 'Le maximum légal ; plus encombrante']])
+      + P('Notre repère pour un logement : un gel de 50 à 100 ml, rangé en hauteur dans la chambre, hors de portée des enfants. Aucun produit n’est sûr à tous les coups, et il peut aussi vous toucher.')),
    ('dangers', 'Les dangers à connaître', ul(['<strong>Pour vous.</strong> Dans une chambre ou un couloir, le produit revient vers vous. L’' + L(OFSP, 'Office fédéral suisse de la santé publique') + ' rappelle qu’il doit s’utiliser en plein air ou dans un endroit bien ventilé.', '<strong>Asthme et bronchite.</strong> Les symptômes peuvent s’aggraver.', '<strong>Yeux.</strong> Douleur et larmes ; à forte dose, lésions possibles de la cornée.',
         '<strong>Enfants.</strong> Rangez-la en hauteur, dans un endroit fermé.', '<strong>Chaleur.</strong> C’est un aérosol sous pression : jamais près d’une flamme ni en plein soleil.'])),
    ('apres', 'Après l’avoir utilisée', ul(['Quittez la pièce et fermez la porte derrière vous.', 'Appelez le 17 ou le 112 et dites ce qui s’est passé.', 'Rincez les yeux et la peau de toute personne touchée : voir <a href="gaz-lacrymogene-yeux-que-faire.html">gaz lacrymogène dans les yeux</a>.', 'Appelez le 15 si quelqu’un respire mal.', 'Aérez longtemps avant de revenir, puis déposez plainte.'], 'ol'))],
@@ -93,11 +93,11 @@ guide(S, rub='maison', fil=[TOUS, PF], court='Bombe lacrymogène : la loi', emoj
 # 8. ------------------------------------------------------------------ lacrymogène dans les yeux
 S = 'gaz-lacrymogene-yeux-que-faire'
 guide(S, rub='blessures', fil=[TOUS, RE], court='Lacrymogène dans les yeux', emoji='👁️', sante=True,
-  figure=figure(S, 'Lacrymogène dans les yeux : sortir à l’air libre, ne pas frotter, rincer 15 minutes à l’eau froide, appeler le 15 si la personne respire mal'),
+  figure=images('Les quatre gestes', [('vent', '1. Sortir', 'à l’air libre', ''), ('oeil', '2. Ne pas frotter', 'ni les yeux, ni la peau', 'non'), ('douche', '3. Rincer', '15 minutes, à l’eau froide', ''), ('ambulance', '4. Appeler le 15', 'si la personne respire mal', 'att')]),
   T='Gaz lacrymogène dans les yeux : que faire ?', H='Gaz lacrymogène ou bombe au poivre dans les yeux : que faire ?',
   D='Sortez à l’air libre, ne frottez pas, rincez longuement à l’eau froide. Les gestes après une projection de lacrymogène et les signes qui doivent alerter.',
   KW='gaz lacrymogène yeux que faire, bombe au poivre rincer, soulager lacrymogène, lacrymogène asthme',
-  LEAD='Éloignez-vous du produit et allez à l’air libre. Ne vous frottez pas les yeux. Rincez-les longuement à l’eau froide, puis rincez la peau. La gêne passe le plus souvent en une demi-heure. Appelez le 15 ou le 112 si la personne respire mal, fait un malaise ou a une crise d’asthme.',
+  LEAD='La gêne passe le plus souvent en une demi-heure. L’eau suffit : pas de crème, pas de lait, pas de remède maison.',
   ORG=['Ordre national des pharmaciens', 'Office fédéral suisse de la santé publique', 'Gendarmerie nationale'],
   DO=['Allez à l’air libre, loin du nuage', 'Rincez les yeux 15 minutes à l’eau froide', 'Rincez la peau à grande eau, sans frotter', 'Retirez les lentilles et les vêtements touchés', 'Appelez le 15 en cas de gêne pour respirer'],
   NO=['Ne frottez ni les yeux ni la peau', 'N’appliquez ni crème, ni huile, ni remède maison', 'Ne restez pas dans la pièce', 'Ne touchez pas votre visage avec des mains contaminées'],
@@ -122,11 +122,11 @@ guide(S, rub='blessures', fil=[TOUS, RE], court='Lacrymogène dans les yeux', em
 # 9. ------------------------------------------------------------------ usurpation d'identité
 S = 'usurpation-identite-que-faire'
 guide(S, rub='pannes', fil=[CY], court='Usurpation d’identité', emoji='🪪', note=DROIT + ' Pour être accompagné gratuitement : France Victimes, 116 006.',
-  figure=figure(S, 'Usurpation d’identité : réunir les preuves, porter plainte, vérifier banques, Ficoba et Banque de France, contester par écrit'),
+  figure=images('Les quatre étapes', [('photo', '1. Garder', 'toutes les preuves', ''), ('plainte', '2. Porter plainte', 'police ou gendarmerie', 'att'), ('banque', '3. Vérifier', 'banques et Ficoba', ''), ('lettre', '4. Contester', 'par écrit', '')]),
   T='Usurpation d’identité : que faire, étape par étape', H='Usurpation d’identité : que faire si quelqu’un se sert de votre nom ?',
   D='Crédit, compte ou amende à votre nom ? Plainte, banques, Ficoba, Banque de France, papiers : les démarches dans l’ordre après une usurpation d’identité.',
   KW='usurpation d’identité que faire, crédit à mon nom, FICOBA demande, plainte usurpation identité, Banque de France usurpation',
-  LEAD='Portez plainte vite, prévenez vos banques et gardez toutes les preuves. Vérifiez ensuite si des comptes ou des crédits ont été ouverts à votre nom, avec le fichier Ficoba et la Banque de France. Envoyez une copie de la plainte à chaque organisme qui vous réclame de l’argent.',
+  LEAD='Un crédit, un compte ou une amende à votre nom ? Portez plainte vite et envoyez-en une copie à chaque organisme qui vous réclame de l’argent.',
   ORG=['ministère de l’Économie', 'justice.fr', 'Banque de France', 'CNIL'],
   DO=['Portez plainte et gardez le récépissé', 'Prévenez vos banques et surveillez vos comptes', 'Demandez la liste des comptes ouverts à votre nom (Ficoba)', 'Vérifiez votre situation à la Banque de France', 'Contestez par écrit, avec une copie de la plainte'],
   NO=['Ne payez pas une dette qui n’est pas la vôtre', 'N’ignorez pas une relance ou un avis de contravention', 'Ne supprimez rien avant d’avoir fait des captures d’écran', 'N’envoyez pas vos papiers à un contact non vérifié'],
@@ -152,11 +152,11 @@ guide(S, rub='pannes', fil=[CY], court='Usurpation d’identité', emoji='🪪',
 # 10. ----------------------------------------------------------------- cryptomonnaies
 S = 'cryptomonnaies-vol-arnaques-protection'
 guide(S, rub='pannes', fil=[CY], court='Cryptomonnaies', emoji='🪙', note='Ce guide ne conseille ni d’acheter ni de vendre des cryptomonnaies. ' + DROIT,
-  figure=figure(S, 'Protéger ses cryptomonnaies : phrase secrète à personne, plateforme sur la liste blanche de l’AMF, adresse d’envoi relue en entier, discrétion'),
+  figure=images('Quatre réflexes', [('cle', 'Phrase secrète', 'à personne, jamais', 'non'), ('loupe', 'Plateforme', 'sur la liste blanche de l’AMF', 'ok'), ('lettre', 'Adresse d’envoi', 'relue en entier', 'ok'), ('chut', 'Discrétion', 'en ligne et en famille', 'att')]),
   T='Cryptomonnaies : éviter le vol, l’arnaque et l’agression', H='Cryptomonnaies : comment se protéger du vol, des arnaques et des agressions ?',
   D='Phrase de récupération secrète, plateforme autorisée, discrétion : protéger ses cryptomonnaies et ses proches, et que faire après un vol.',
   KW='cryptomonnaie arnaque que faire, phrase de récupération sécurité, plateforme crypto autorisée AMF, vol de cryptomonnaies, enlèvement crypto',
-  LEAD='Trois règles évitent la plupart des ennuis : ne donner sa phrase de récupération à personne, n’utiliser qu’une plateforme inscrite sur la liste blanche de l’AMF, et rester discret sur ses avoirs. Face à une menace physique, la vie passe avant l’argent : ne résistez pas et appelez le 17 dès que possible.',
+  LEAD='Gardez votre phrase de récupération secrète, vérifiez la plateforme et restez discret. Menacé ? La vie d’abord, puis le 17.',
   ORG=['Autorité des marchés financiers', 'autorités européennes de surveillance (ABE, AEMF, AEAPP)', 'ministère de l’Intérieur'],
   DO=['Gardez la phrase de récupération hors ligne, en lieu sûr', 'Vérifiez la plateforme sur la liste blanche de l’AMF', 'Utilisez un mot de passe unique et la double authentification', 'Relisez l’adresse entière avant chaque envoi', 'Restez discret, en ligne comme en famille'],
   NO=['Ne donnez jamais vos clés privées ni votre phrase de récupération', 'Ne la photographiez pas et ne la stockez pas en ligne', 'Ne croyez pas à un gain rapide et garanti', 'Ne payez pas un « service de récupération » après un vol'],
