@@ -32,3 +32,4 @@ x2=re.sub(rf'<url><loc>https://tousprets\.fr/{re.escape(s)}\.html</loc>.*?</url>
 assert x2!=x,'sitemap';open('sitemap.xml','w').write(x2)
 c=json.load(open('img/photos/credits.json'));c=[k for k in c if k['slug']!=s+'-guide']+[{"slug":s+'-guide',"titre":alt,"auteur":"Tous prêts","licence":"Illustration générée par IA, tous droits réservés","source":"ia","page":"https://tousprets.fr/licence-visuels.html"}]
 json.dump(c,open('img/photos/credits.json','w'),ensure_ascii=False,indent=1);print('ok',s,os.path.getsize(n+'.webp'))
+import subprocess;subprocess.run([sys.executable,'_outils/balises_images.py'])  # balises IPTC/XMP de la nouvelle image (exiftool requis)

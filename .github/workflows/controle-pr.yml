@@ -1,0 +1,18 @@
+# Contrôle de chaque proposition de modification : rien n'est publié ni envoyé
+name: Contrôle du site
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  controle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: python3 _outils/controle.py
+      - run: python3 _outils/catalogue.py --verifie
+      - run: pip install pillow && python3 _outils/metadonnees.py --verifie

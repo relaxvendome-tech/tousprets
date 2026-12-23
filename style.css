@@ -1079,7 +1079,7 @@ main :is(p,li,td,dd,a){overflow-wrap:break-word}
  #contenu .hero .byline{margin:0 0 var(--s1);line-height:1.5}
  #contenu .hero .hero-cta{margin:var(--s3) 0 0;gap:var(--s2) var(--s4)}
  #contenu .hero .hero-cta .btn{min-height:44px;padding-block:.5rem}
- #contenu .hero .tp-listen{margin:4px 0 8px!important;min-height:44px}
+ #contenu .hero .tp-listen{margin:-52px 0 8px!important;min-height:44px}
  #contenu>.hero+.wrap{padding-top:var(--s5)}
  #contenu>.hero+.wrap>section:not(.essentiel)>h2{margin:0 0 var(--s4);padding-top:var(--s5);border-top:1px solid var(--border);line-height:1.25}
  #contenu section>:is(ul,ol):not([class])>li+li{margin-top:.6rem}
@@ -1134,3 +1134,7 @@ main :is(p,li,td,dd,a){overflow-wrap:break-word}
  .pile td::before{content:attr(data-l) " : ";font-weight:600;color:var(--muted)}
 }
 @media print{.aig,.tl{display:none}}
+
+/* v370 : place du bouton « Écouter ce guide » (nav.js) réservée d'avance, pour que la page ne bouge pas à son arrivée */
+@media screen and (scripting:enabled){main:has(section.essentiel) .lead:first-of-type,main:has(#faq) .lead:first-of-type{padding-bottom:56px}}
+.limite-ed{margin:10px 0 0;padding:10px 12px;border-left:3px solid var(--border);font-size:var(--fs-meta);line-height:1.5;color:var(--muted)}
