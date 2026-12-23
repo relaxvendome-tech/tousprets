@@ -40,6 +40,17 @@ with S() as p:
     c,g=ouvre(sw='allow'); g.wait_for_function("navigator.serviceWorker.controller||navigator.serviceWorker.ready.then(()=>1)"); g.evaluate("navigator.serviceWorker.ready"); g.wait_for_timeout(5000); c.set_offline(True); g.reload(); g.wait_for_timeout(1500)
     g.locator('#openEmergency').click(); g.wait_for_timeout(400); g.locator('[data-tps="cpr"]').first.click(); g.wait_for_timeout(400); ok('5 massage cardiaque en 2 touches hors ligne',g.locator('#tpsPanel').is_visible()); ok('5 stock hors ligne',g.locator('#v31-stock').count()==1); c.close()
     c,g=ouvre(app=False); ok('6 site web : pas de carte appli',not g.locator('#tpNext').is_visible() and g.locator('#v31-stock').is_visible()); c.close()
+    # 8. défauts propres à l'appli Android (site servi sur appassets.androidplatform.net, sans mode « standalone »)
+    import mimetypes,os
+    c=b.new_context(viewport={'width':390,'height':844},service_workers='block',user_agent='Mozilla/5.0 (Linux; Android 14; wv) AppleWebKit/537.36 Version/4.0 Chrome/126.0.0.0 Mobile Safari/537.36'); A='https://appassets.androidplatform.net/assets/site/'
+    def sert(r):
+        f=r.request.url.split('?')[0].split('#')[0].replace(A,'')
+        r.fulfill(body=open(f,'rb').read(),content_type=mimetypes.guess_type(f)[0] or 'application/octet-stream') if r.request.url.startswith(A) and os.path.isfile(f) else r.abort()
+    c.route('**/*',sert); g=c.new_page(); g.E=[]; g.on('pageerror',lambda e:g.E.append(str(e))); g.goto(A+'index.html'); g.wait_for_timeout(1500)
+    vus=[s for s in('home','prep','scenarios','guides','stock','profils','contacts','voisinage') if (g.evaluate("s=>showScreen(s)",s),g.locator('#installBanner').is_visible())[1]]
+    ok('8 Android : aucun bandeau « Installez l’app »',not vus,vus)
+    g.evaluate("localStorage.setItem('food_stock_v1',JSON.stringify({'feculents::Riz / pâtes / semoule':2.5}))"); g.goto(A+'index.html?r=1'); g.wait_for_timeout(1500); g.evaluate("showScreen('stock')"); v=g.locator('#screen-stock .val[data-key="feculents::Riz / pâtes / semoule"]'); ok('8 virgule décimale',v.text_content()=='2,5',v.text_content())
+    v.click(); ok('8 libellé de saisie',(g.locator('#screen-stock input.val-in').get_attribute('aria-label') or '').startswith('Nouvelle quantité'),g.locator('#screen-stock input.val-in').get_attribute('aria-label')); g.keyboard.press('Escape'); ok('8 aucune erreur',not g.E,g.E); c.close()
     for w,s in((360,'dark'),(1280,'light')):
         c,g=ouvre({'profiles_v1':'[{},{}]'},w=w,scheme=s); ok(f'7 largeur {w} {s}',g.evaluate('document.documentElement.scrollWidth')<=w and not g.E); g.screenshot(path=f'/tmp/t{w}.png'); c.close()
 print('ÉCHECS',bad); sys.exit(bad>0)

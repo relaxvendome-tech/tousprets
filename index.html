@@ -167,7 +167,7 @@
  function diet(){var d=O('tp_diet_v1').d;return d==='halal'||d==='sans-porc'||d==='vege'?d:'';}
  function dname(it){var d=diet();if(d==='halal'&&it.halal)return it.halal;if((d==='sans-porc'||d==='halal')&&it.noPork)return it.noPork;return it.name;}
  function tgt(pp,u,h){var r=pp*h*days()/14;return (u==='kg'||u==='litres')?Math.ceil(r*10-1e-9)/10:Math.max(1,Math.ceil(r-1e-9));}
- function f(v){return String(Math.round(v*10)/10);}
+ function f(v){return String(Math.round(v*10)/10).replace('.',',');}
  var g={d:0,t:0};
  function row(name,unit,key,t,val,target){var ok=val>=target,n=esc(name),pas=/^(kg|litres)\b/.test(unit)?0.5:1;g.t++;if(ok)g.d++;
  return '<div class="inv-item v31-row'+(ok?' v31-ok':'')+'"><div><div class="name">'+n+'</div><div class="unit">'+unit+'</div></div><div class="stepper">'+
@@ -212,7 +212,7 @@
  });
  /* toucher la quantité pour la saisir au clavier (accueil et écran Stock) */
  function saisie(v){if(v.querySelector('input'))return;var t=v.getAttribute('data-q'),k=v.getAttribute('data-key'),old=v.textContent,fini=false,i=document.createElement('input'),lb=v.getAttribute('aria-label')||'';
- i.type='text';i.inputMode=t==='f'?'decimal':'numeric';i.className='val-in';i.maxLength=6;i.value=old==='0'?'':old.replace('.',',');i.setAttribute('aria-label',lb.replace(/^Quantité [^,]*, modifier/,'Nouvelle quantité'));
+ i.type='text';i.inputMode=t==='f'?'decimal':'numeric';i.className='val-in';i.maxLength=6;i.value=old==='0'?'':old.replace('.',',');i.setAttribute('aria-label',lb.replace(/^Quantité .*?, modifier/,'Nouvelle quantité'));
  v.textContent='';v.removeAttribute('role');v.removeAttribute('tabindex');v.appendChild(i);i.focus();i.select();
  function fin(ok){if(fini)return;fini=true;var s=i.value.trim().replace(',','.'),n=s===''?(old==='0'?0:NaN):+s;
  if(ok&&isFinite(n)&&n>=0){n=Math.min(n,99999);n=t==='f'?Math.round(n*10)/10:Math.round(n);
@@ -494,7 +494,7 @@ window.tpAz={init:init};
 <script type="text/x-tp-app" data-v19s="16"></script>
 <script id="v19-boot">/* v19 : l'application se charge à la demande depuis app-v19.json (_outils/app_v19.py) */
 (function(){
-  var SRC='app-v19.json?v=7ef2ab9b98', data=null, loading=null, done=false, pending=null;
+  var SRC='app-v19.json?v=61e1752f43', data=null, loading=null, done=false, pending=null;
   function fresh(o,skipType){var n=document.createElement('script');for(var i=0;i<o.attributes.length;i++){var a=o.attributes[i];if(!(skipType&&(a.name==='type'||a.name==='data-v19s')))n.setAttribute(a.name,a.value);}n.text=o.text;return n;}
   function load(){if(data)return Promise.resolve(data);if(!loading)loading=fetch(SRC).then(function(r){if(!r.ok)throw new Error('app '+r.status);return r.json();}).then(function(j){data=j;return j;});return loading;}
   function boot(){
