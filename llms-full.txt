@@ -934,11 +934,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Kit de survie tout prêt : comment savoir s'il vaut le coup ?
-URL : https://tousprets.fr/kit-de-survie-tout-pret-comment-choisir.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/kit-de-survie-tout-pret-comment-choisir.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-23
 
 Un kit tout prêt fait gagner du temps, mais aucun ne remplace la liste officielle complète. Vérifiez d'abord l'usage (partir avec le sac ou tenir chez soi), puis l'eau : le guide « Tous responsables » demande 6 litres par personne pour 72 heures, que presque aucun sac ne contient. Complétez ensuite avec ce que vous avez déjà.
 
-Par l’éditeur de Tous prêts · Mis à jour le 8 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
 - Catégorie : Le kit d'urgence 72 h
 
@@ -5675,11 +5675,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Que faire après une tempête pour sécuriser sa maison sans se blesser ?
-URL : https://tousprets.fr/apres-tempete-arbres-toiture-deblaiement.html · Rubrique : Catastrophes naturelles · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/apres-tempete-arbres-toiture-deblaiement.html · Rubrique : Catastrophes naturelles · Mis à jour : 2026-12-23
 
 Après une tempête, les dangers persistent malgré le retour du calme. Des arbres fragilisés, des câbles électriques endommagés et des éléments de toiture instables peuvent provoquer des accidents graves. Inspectez votre propriété uniquement depuis un endroit sûr, éloignez les occupants des zones dangereuses et contactez les professionnels compétents. Ne montez pas sur votre toit et ne découpez pas vous-même les arbres instables.
 
-Mis à jour le 8 décembre 2026Sources : Météo-France, Les tempêtes remarquables en France, 03/09/2025, https://meteofrance.com/meteo-a-z/les-tempetes-remarquables-en-france ; Ministère de l'Agriculture, Recommandations de sécurité lors de l'exploitation des chablis, 09/03/2009, https://agriculture.gouv.fr/risques-rencontres-lors-des-travaux-en-foret ; Enedis, Dépannage et urgences, consulté le 08/12/2026, https://www.enedis.fr/aide-contact/depannage-et-urgences ; INRS, Risques liés aux chutes de hauteur, consulté le 08/12/2026, https://www.inrs.fr/risques/chutes-hauteur/ce-qu-il-faut-retenir.html ;
+Mis à jour le 23 décembre 2026Sources : Météo-France, Les tempêtes remarquables en France, 03/09/2025, https://meteofrance.com/meteo-a-z/les-tempetes-remarquables-en-france ; Ministère de l'Agriculture, Recommandations de sécurité lors de l'exploitation des chablis, 09/03/2009, https://agriculture.gouv.fr/risques-rencontres-lors-des-travaux-en-foret ; Enedis, Dépannage et urgences, consulté le 08/12/2026, https://www.enedis.fr/aide-contact/depannage-et-urgences ; INRS, Risques liés aux chutes de hauteur, consulté le 08/12/2026, https://www.inrs.fr/risques/chutes-hauteur/ce-qu-il-faut-retenir.html ;
 
 ### L'essentiel
 
@@ -15840,11 +15840,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Comment préparer son téléphone et ses applis pour une coupure internet prolongée ?
-URL : https://tousprets.fr/telephone-hors-ligne-applis-cartes-documents.html · Rubrique : Pannes et coupures · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/telephone-hors-ligne-applis-cartes-documents.html · Rubrique : Pannes et coupures · Mis à jour : 2026-12-23
 
 Pour tenir sans internet, téléchargez à l'avance des cartes hors ligne, stockez vos documents essentiels en local, exportez vos contacts, installez les applis de secours et gardez une batterie externe chargée. Testez le mode avion et la navigation GPS sans données. Un smartphone préparé reste un outil de secours, pas une garantie : doublez avec papier et radio.
 
-Mis à jour le 8 décembre 2026Sources : ANSSI, Guide d'hygiène informatique, 23 janvier 2017 ; CERT-FR, 10 bonnes pratiques pour l'utilisation des téléphones mobiles, 3 avril 2025 ; cybermalveillance.gouv.fr, Pourquoi et comment bien gérer ses sauvegardes ? ; ministère de l'Intérieur, Kit d'urgence 72 h ; Météo-France, Vigilance ; Géorisques ; ministère de l'Intérieur, FR-Alert, 2022 ; arcep, Qualité des services mobiles en France hexagonale, 17 novembre 2026.
+Mis à jour le 23 décembre 2026Sources : ANSSI, Guide d'hygiène informatique, 23 janvier 2017 ; CERT-FR, 10 bonnes pratiques pour l'utilisation des téléphones mobiles, 3 avril 2025 ; cybermalveillance.gouv.fr, Pourquoi et comment bien gérer ses sauvegardes ? ; ministère de l'Intérieur, Kit d'urgence 72 h ; Météo-France, Vigilance ; Géorisques ; ministère de l'Intérieur, FR-Alert, 2022 ; arcep, Qualité des services mobiles en France hexagonale, 17 novembre 2026.
 
 ### L'essentiel
 
@@ -36532,11 +36532,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Kit d'urgence 72 h et handicap : 114, matériel et aidants
-URL : https://tousprets.fr/kit-urgence-handicap.html · Rubrique : Personnes vulnérables · Mis à jour : 2026-12-16
+URL : https://tousprets.fr/kit-urgence-handicap.html · Rubrique : Personnes vulnérables · Mis à jour : 2026-12-23
 
 En situation de handicap, préparer 72 heures d'autonomie exige d'adapter le kit et la communication d'urgence. Connaissez le 114 (accessible par SMS, visio et application), anticipez le matériel médical dépendant de l'électricité et organisez un relais clair avec vos aidants.
 
-Par l’éditeur de Tous prêts · Mis à jour le 16 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
 - Catégorie : Protéger son foyer
 
@@ -37777,11 +37777,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Que faire si une coupure électrique interrompt l'oxygène médical ou l'assistance respiratoire ?
-URL : https://tousprets.fr/interruption-oxygene-medical-respirateur.html · Rubrique : Personnes vulnérables · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/interruption-oxygene-medical-respirateur.html · Rubrique : Personnes vulnérables · Mis à jour : 2026-12-23
 
 En cas de panne d'un appareil d'assistance respiratoire, utilisez immédiatement la solution de secours prévue par votre équipe médicale et contactez votre prestataire. Si la continuité d'un traitement vital ne peut être assurée, faites appeler le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger), sans attendre l'apparition de symptômes.
 
-Mis à jour le 8 décembre 2026Sources : Haute Autorité de santé ; Ministère de la Santé ; Agences régionales de santé ; Enedis ; Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises
+Mis à jour le 23 décembre 2026Sources : Haute Autorité de santé ; Ministère de la Santé ; Agences régionales de santé ; Enedis ; Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises
 
 ### L'essentiel
 
@@ -38037,11 +38037,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Que faire avec un appareil PPC en cas de coupure de courant ?
-URL : https://tousprets.fr/appareil-apnee-sommeil-ppc-coupure-courant.html · Rubrique : Personnes vulnérables · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/appareil-apnee-sommeil-ppc-coupure-courant.html · Rubrique : Personnes vulnérables · Mis à jour : 2026-12-23
 
 Un appareil de pression positive continue, appelé PPC ou CPAP, nécessite une alimentation électrique pour traiter les apnées obstructives du sommeil. En cas de coupure, retirez le masque si l’appareil s’arrête et contactez votre prestataire pour organiser la continuité du traitement. Une batterie compatible peut constituer une solution de secours, dont l’autonomie doit être vérifiée préalablement.
 
-Mis à jour le 8 décembre 2026Sources : Assurance maladie ; Haute Autorité de santé ; Enedis ; Géorisques
+Mis à jour le 23 décembre 2026Sources : Assurance maladie ; Haute Autorité de santé ; Enedis ; Géorisques
 
 ### L'essentiel
 
@@ -40916,11 +40916,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Comment reconnaître un risque d'effondrement lorsqu'un bâtiment présente des fissures ?
-URL : https://tousprets.fr/fissures-batiment-risque-effondrement.html · Rubrique : Sécurité de la maison · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/fissures-batiment-risque-effondrement.html · Rubrique : Sécurité de la maison · Mis à jour : 2026-12-23
 
 Des fissures évoluant rapidement, des craquements inhabituels ou une déformation des murs peuvent signaler une instabilité dangereuse. Si un effondrement paraît imminent, évacuez immédiatement par un itinéraire sûr et éloignez-vous du bâtiment. Appelez le 18 ou le 112. Seul un diagnostic professionnel permet d'évaluer précisément la stabilité d'une construction endommagée.
 
-Mis à jour le 8 décembre 2026Sources : Géorisques – Que faire en cas de fissures sur mon habitation ; Bureau de recherches géologiques et minières ; Service Public – Habitat menaçant ruine ; Ministère de la Transition écologique ; Sécurité civile – Références techniques nationales PSC de juillet 2026
+Mis à jour le 23 décembre 2026Sources : Géorisques – Que faire en cas de fissures sur mon habitation ; Bureau de recherches géologiques et minières ; Service Public – Habitat menaçant ruine ; Ministère de la Transition écologique ; Sécurité civile – Références techniques nationales PSC de juillet 2026
 
 ### L'essentiel
 
@@ -42118,11 +42118,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Que faire en cas de grosse fuite d’eau dans la maison ?
-URL : https://tousprets.fr/fuite-eau-importante-logement.html · Rubrique : Sécurité de la maison · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/fuite-eau-importante-logement.html · Rubrique : Sécurité de la maison · Mis à jour : 2026-12-23
 
 Lorsqu’une fuite d’eau importante survient dans votre logement, fermez rapidement l’arrivée d’eau si elle reste accessible sans danger. Éloignez-vous des équipements électriques exposés à l’humidité et prévenez les occupants concernés. Contactez un plombier ou le service compétent, photographiez les dommages et avertissez votre assureur. Une fuite après compteur peut également ouvrir droit, sous conditions, à un plafonnement de la consommation facturée.
 
-Mis à jour le 8 décembre 2026Sources : Service Public ; Légifrance ; France Assureurs ; Enedis
+Mis à jour le 23 décembre 2026Sources : Service Public ; Légifrance ; France Assureurs ; Enedis
 
 ### L'essentiel
 
@@ -57094,11 +57094,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Comment retrouver un proche disparu après une catastrophe ou un attentat ?
-URL : https://tousprets.fr/personne-disparue-crise.html · Rubrique : Alerte et information · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/personne-disparue-crise.html · Rubrique : Alerte et information · Mis à jour : 2026-12-23
 
 Si vous êtes sans nouvelles d’un proche après une catastrophe ou un attentat, consultez les communications officielles et contactez la cellule d’information éventuellement activée par les autorités. En cas de disparition inquiétante, prévenez rapidement la police ou la gendarmerie. Préparez les renseignements permettant d’identifier la personne et évitez les recherches dangereuses.
 
-Mis à jour le 8 décembre 2026Sources : Ministère de l’Intérieur ; Ministère de la Justice ; Police nationale ; Gendarmerie nationale ; Croix-Rouge française ; Ministère de l’Europe et des Affaires étrangères
+Mis à jour le 23 décembre 2026Sources : Ministère de l’Intérieur ; Ministère de la Justice ; Police nationale ; Gendarmerie nationale ; Croix-Rouge française ; Ministère de l’Europe et des Affaires étrangères
 
 ### L'essentiel
 
@@ -57251,11 +57251,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Faux « kit d'urgence gratuit » : vérifier et signaler l'arnaque
-URL : https://tousprets.fr/arnaque-kit-urgence-gratuit.html · Rubrique : Alerte et information · Mis à jour : 2026-12-16
+URL : https://tousprets.fr/arnaque-kit-urgence-gratuit.html · Rubrique : Alerte et information · Mis à jour : 2026-12-23
 
 Les pouvoirs publics diffusent des guides et conseils gratuits sur les sites officiels en .gouv.fr, pas des « kits gratuits » via des liens douteux. Ne cliquez pas sur les liens suspects, ne payez pas de prétendus frais d'envoi et signalez les SMS frauduleux au 33700, les courriels à Signal Spam et les sites d'hameçonnage à Phishing Initiative.
 
-Par l’éditeur de Tous prêts · Mis à jour le 16 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
 - Catégorie : Anticiper et s'entraider
 
@@ -59364,11 +59364,11 @@ Checklist du sac d’évacuation
 ---
 
 ## Comment connaître les risques naturels et technologiques à mon adresse ?
-URL : https://tousprets.fr/georisques-risques-adresse-maison.html · Rubrique : Alerte et information · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/georisques-risques-adresse-maison.html · Rubrique : Alerte et information · Mis à jour : 2026-12-23
 
 Le site public Géorisques permet de consulter gratuitement les risques naturels et technologiques recensés à proximité d’une adresse, d’une commune ou d’une parcelle cadastrale. Il fournit notamment des informations sur les inondations, les séismes, les mouvements de terrain et les installations industrielles. Complétez cette recherche par les documents municipaux et adaptez votre préparation aux risques identifiés.
 
-Mis à jour le 8 décembre 2026Sources : Géorisques ; Ministère chargé de la Transition écologique ; Service Public ; Bureau de recherches géologiques et minières
+Mis à jour le 23 décembre 2026Sources : Géorisques ; Ministère chargé de la Transition écologique ; Service Public ; Bureau de recherches géologiques et minières
 
 ### L'essentiel
 
