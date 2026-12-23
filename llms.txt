@@ -29,7 +29,7 @@
 - [Tenir 7 jours](https://tousprets.fr/kit-7-jours-strategie-europeenne-72h.html): La stratégie UE de mars 2025 recommande 72 h d'autonomie. Comment viser 7 jours sans stockage excessif : rotation, partage, entraide.
 - [Famille, appartement, voiture](https://tousprets.fr/kit-urgence-72h-famille-appartement-voiture.html): Kit de survie 72h pour une famille : eau et repas pour quatre, ajouts pour enfants et bébé, rangement en appartement, voiture et animaux.
 - [Un chien, un chat](https://tousprets.fr/kit-urgence-animaux.html): Nourriture, eau, médicaments, carnet de santé, identification, caisse de transport : le kit d'urgence de votre chien ou chat et le plan d'évacuation.
-- [Argent liquide](https://tousprets.fr/argent-liquide-kit-urgence.html): Combien d'argent liquide garder chez soi ? Les conseils de la BCE, le repère de 70 à 100 € par personne pour 72 h, les coupures à choisir et où les ranger.
+- [Argent liquide](https://tousprets.fr/argent-liquide-kit-urgence.html): Combien d'argent liquide garder chez soi ? Le repère de 70 à 100 € par personne pour 72 h, les coupures à choisir et où les ranger.
 - [Questions pratiques](https://tousprets.fr/questions-reponses-kit-urgence.html): Coupure réseau, toilettes sèches, réserve d'eau du chauffe-eau, talkies, rangement : des réponses concrètes pour organiser votre kit 72h sans rien oublier.
 - [Le guide résumé](https://tousprets.fr/guide-tous-responsables-resume.html): Résumé du guide officiel « Tous responsables » : se préparer, connaître les risques, réagir à l'alerte et s'entraider. L'essentiel en 5 minutes.
 - [Test : suis-je prêt ?](https://tousprets.fr/diagnostic-suis-je-pret.html): 10 questions pour savoir si votre foyer est prêt à tenir 72 heures : eau, nourriture, santé, papiers, alerte. Votre niveau et 3 actions prioritaires, gratuit.
@@ -39,7 +39,7 @@
 - [Checklist du sac d’évacuation à imprimer](https://tousprets.fr/checklist-sac-evacuation.html): Que mettre dans un sac d'évacuation : santé, papiers, lampe, radio, eau, vêtements. 24 éléments à cocher et imprimer avant de devoir partir.
 
 ## Catastrophes naturelles
-- [Inondation](https://tousprets.fr/inondation-que-faire.html): Que faire en cas d’inondation : monter en hauteur, éviter la voiture, se préparer avant, nettoyer après et contacter son assureur. Kit 72 h.
+- [Inondation](https://tousprets.fr/inondation-que-faire.html): Que faire en cas d’inondation : monter en hauteur, ne pas prendre la voiture, reporter tout déplacement, se préparer avant, nettoyer et prévenir l'assureur après.
 - [Séisme](https://tousprets.fr/seisme-que-faire.html): Les bons réflexes pendant et après un séisme, les zones sismiques en France et la préparation spécifique aux Antilles selon Géorisques et le guide officiel.
 - [Canicule](https://tousprets.fr/canicule-que-faire.html): Que faire en cas de canicule pour protéger votre santé ? Hydratation, logement frais, personnes vulnérables et préparation aux épisodes de forte chaleur.
 - [Tsunami](https://tousprets.fr/tsunami-que-faire.html): Les bons réflexes face à un tsunami en France : signes naturels d'alerte, alerte officielle (CENALT, FR-Alert), évacuation en hauteur et préparation.
@@ -397,7 +397,7 @@
 
 ## Alerte et information
 - [Alerte FR-Alert](https://tousprets.fr/fr-alert-que-faire.html): FR-Alert sonne : que faire ? Son, application à télécharger ou non, téléphone éteint, activation sur iPhone et Android : les réponses sourcées.
-- [Le signal d'alerte (sirène)](https://tousprets.fr/signal-alerte-sirene.html): Que signifie la sirène d'alerte en ville ? Trois séquences modulées : danger. Essai le 1er mercredi à midi, fin d'alerte, pompiers et barrages.
+- [Le signal d'alerte (sirène)](https://tousprets.fr/signal-alerte-sirene.html): Que signifie la sirène d'alerte en ville ? Trois séquences modulées : danger. Essai le 1er mercredi vers midi, fin d'alerte, pompiers et barrages.
 - [Radio à piles](https://tousprets.fr/radio-a-piles-kit-urgence.html): Quelle radio à piles mettre dans le kit d’urgence : réception FM, piles de rechange, manivelle ou solaire, et quelle station écouter en cas de crise.
 - [Violences et protection](https://tousprets.fr/violences-conjugales-familiales-urgence.html): Violences conjugales ou familiales pendant une crise : trouvez les numéros d'urgence, les dispositifs de protection et les solutions d'accompagnement.
 - [Rechercher un proche](https://tousprets.fr/personne-disparue-crise.html): Retrouvez les démarches à suivre pour rechercher un proche après une catastrophe ou un attentat, signaler sa disparition et contacter les services compétents.
@@ -432,7 +432,7 @@
 - [Comprendre et s'informer : le guide officiel, les mots, nos sources](https://tousprets.fr/comprendre-s-informer.html): Accédez au résumé du guide Tous responsables, au glossaire des termes de crise, aux sources référencées, à la méthode et à la charte éditoriale.
 - [Politique de confidentialité](https://tousprets.fr/confidentialite.html): Tous prêts ne collecte aucune donnée personnelle. Ce que vous saisissez reste sur votre appareil. Pas de compte, pas de cookie, pas de publicité.
 - [Kit d'urgence 72 h : votre département](https://tousprets.fr/kit-urgence-par-departement.html): Les 101 départements : téléchargez la checklist du kit d'urgence 72 h, trouvez le site de votre préfecture et les risques de votre commune.
-- [Droits d'auteur et réutilisation des contenus](https://tousprets.fr/licence-visuels.html): Reprendre une infographie, un texte ou le logo de Tous prêts : partage du lien et courte citation permis, autorisation écrite pour le reste.
+- [Droits d'auteur et réutilisation des contenus](https://tousprets.fr/licence-visuels.html): Reprendre une infographie, un texte ou le logo de Tous prêts : lien et courtes citations permis, autorisation pour le reste, sauf exception légale.
 - [Mentions légales](https://tousprets.fr/mentions-legales.html): Mentions légales de Tous prêts, appli citoyenne gratuite : éditeur, hébergeur GitHub Pages, sources publiques réutilisées, licences et responsabilité.
 - [Pourquoi cette appli existe](https://tousprets.fr/pourquoi.html): Qui édite Tous prêts, comment les guides sont vérifiés, leurs limites, le prix (gratuit) et le contenu : un site citoyen indépendant, non officiel.
 - [Se préparer en outre-mer : les risques et le kit, territoire par territoire](https://tousprets.fr/preparation-outre-mer.html): Guides adaptés à la Guadeloupe, la Martinique, la Guyane, La Réunion, Mayotte, Saint-Martin et Saint-Barthélemy : risques locaux, kit et alertes.

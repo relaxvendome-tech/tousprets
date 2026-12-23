@@ -7,7 +7,7 @@
 ## Kit de survie 72h : la liste complète
 URL : https://tousprets.fr/kit-de-survie-72h.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-23
 
-La liste du kit de survie 72 h (« kit d'urgence » du guide public « Tous responsables »), par personne : 6 litres d'eau, des repas sans cuisson, une lampe et des piles, une radio à piles, une trousse de secours, vos médicaments, des vêtements chauds, vos papiers et un peu d'argent liquide. De quoi tenir trois jours, même pendant un black-out.
+La liste du kit de survie 72 h (« kit d'urgence » du guide public « Tous responsables »). Par personne : 6 litres d'eau, des repas sans cuisson, des vêtements chauds, ses médicaments et ses papiers. Pour le foyer : une lampe et des piles, une radio à piles, une trousse de secours et un peu d'argent liquide. De quoi tenir trois jours, même pendant un black-out.
 
 Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
@@ -1334,7 +1334,7 @@ Préparer mon kit dans l'appli gratuite
 ## Sac d'urgence de la Croix-Rouge (Catakit) : contenu, avis et ce qu'il faut ajouter
 URL : https://tousprets.fr/sac-urgence-croix-rouge-catakit.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-23
 
-Le Catakit est le sac d'urgence vendu par la Croix-Rouge française depuis avril 2026 : 79,90 € en version solo, 149,90 € en version famille. Il contient de quoi se soigner, se protéger, se signaler et traiter l'eau, mais ni eau à boire, ni nourriture, ni vos papiers : ils sont à ajouter.
+Le Catakit est un sac d'urgence lancé le 16 avril 2026 par la Croix-Rouge française et commercialisé par son partenaire GFAP France (Genuine First Aid) : 79,90 € en version solo, 149,90 € en version famille. Il contient de quoi se soigner, se protéger, se signaler et traiter l'eau, mais ni eau à boire, ni nourriture, ni vos papiers : ils sont à ajouter.
 
 Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
@@ -1914,7 +1914,7 @@ Préparer mon kit dans l'appli gratuite
 ## Argent liquide dans le kit d'urgence : combien garder et où le ranger
 URL : https://tousprets.fr/argent-liquide-kit-urgence.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-23
 
-Gardez chez vous environ 70 à 100 € d'argent liquide par personne, en billets de 5, 10 et 20 € et en pièces : de quoi tenir environ 72 heures. Ce repère, cité par la Banque centrale européenne (BCE), n'est pas une obligation. Il sert si les distributeurs ou les paiements par carte tombent en panne.
+Prévoyez environ 70 à 100 € d'argent liquide par personne, ou de quoi couvrir vos dépenses essentielles pendant environ 72 heures, en petits billets et en pièces. Ce repère vient de recommandations d'autres pays européens citées par la Banque centrale européenne (BCE) ; la France ne fixe aucun montant. Il sert si les distributeurs ou les paiements par carte tombent en panne.
 
 Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
@@ -3041,7 +3041,7 @@ URL : https://tousprets.fr/checklist-sac-evacuation.html · Rubrique : Kit d’u
 
 Dans un sac d’évacuation, mettez vos médicaments et ordonnances, les copies de vos papiers, de l’argent liquide, une lampe, une radio, votre téléphone et son chargeur, de l’eau pour la route (au moins 1,5 L par personne), des aliments sans cuisson et des vêtements chauds. Un sac léger par personne, près de la porte.
 
-On l’emporte si l’on doit quitter son logement en quelques minutes : incendie, inondation, ordre de la préfecture. Il diffère du kit 72 h, qui sert à tenir chez soi. Pour le choisir et le ranger, voir comment préparer un sac de secours.
+C'est la partie transportable du kit 72 h, utile lors d'une évacuation. En cas d'incendie, ne retardez jamais votre mise en sécurité pour récupérer un sac. Pour le choisir et le ranger, voir comment préparer un sac de secours.
 
 Mis à jour le 23 décembre 2026Guide citoyen · Sources françaises
 
@@ -3121,7 +3121,7 @@ Les cases cochées sont gardées sur cet appareil uniquement : rien n'est envoy�
 
 Quelle différence avec le kit d'urgence 72 h ?
 
-Le kit 72 h sert à tenir chez soi sans eau ni électricité : réserves d'eau, conserves, réchaud, toilettes sèches. Le sac d'évacuation est léger et se prend en partant, en quelques minutes.
+Le kit 72 h sert surtout à tenir chez soi sans eau ni électricité : réserves d'eau, conserves, réchaud, toilettes sèches. Une partie peut être emportée : c'est le sac d'évacuation, léger, que l'on prend en partant si cela ne retarde pas la mise en sécurité.
 
 Où ranger le sac d'évacuation ?
 
@@ -7896,7 +7896,7 @@ L'iode stable sature la glande thyroïde et empêche l'iode radioactif éventuel
 
 ### Rayon de distribution autour des centrales nucléaires
 
-Une distribution préventive et gratuite est organisée autour des centrales nucléaires françaises dans le périmètre du plan particulier d’intervention (PPI), soit un rayon de 20 km : les habitants concernés peuvent retirer gratuitement leurs comprimés dans les pharmacies partenaires, selon les modalités prévues pour leur commune. Dans le rayon de 10 km, la campagne de renouvellement ouverte en septembre 2024 ne demande ni bon de retrait ni justificatif de domicile. Vous pouvez vérifier leur éligibilité sur Georisques ou le site de leur préfecture.
+Une distribution préventive et gratuite est organisée autour des centrales nucléaires françaises dans le périmètre du plan particulier d’intervention (PPI), soit un rayon de 20 km : les habitants concernés peuvent retirer gratuitement leurs comprimés dans les pharmacies partenaires, selon les modalités prévues pour leur commune. Dans le rayon de 10 km, la campagne de renouvellement ouverte en septembre 2024 ne demande ni bon de retrait ni justificatif de domicile. Vérifiez votre éligibilité sur Géorisques ou sur le site de votre préfecture.
 
 Zone géographique | Modalités de mise à disposition
 
@@ -11117,7 +11117,7 @@ Si seul votre logement est privé de courant, voyez que faire quand le disjoncte
 112
 Danger immédiat ? Appelez le 112 (ou le 15, 17, 18). Personnes sourdes ou malentendantes : 114 par SMS.
 
-Pensez au détecteur de monoxyde de carbone : 20 à 40 €, il donne l’alerte en cas de concentration dangereuse. Il complète, sans les remplacer, l’aération du logement et l’entretien des appareils. Symptômes, bons gestes et où placer un détecteur CO.
+Pensez au détecteur de monoxyde de carbone : il donne l’alerte en cas de concentration dangereuse. Il complète, sans les remplacer, l’aération du logement et l’entretien des appareils. Symptômes, bons gestes et où placer un détecteur CO.
 
 Le conseil en plus : Quand le courant revient, si vous utilisez un chauffage d'appoint électrique, branchez-le directement sur une prise murale, sans rallonge ni multiprise, et gardez-le à distance des rideaux, du linge et des meubles.
 
@@ -11341,7 +11341,7 @@ Préparer mon kit dans l'appli gratuite
 ## Black-out : que faire en cas de coupure de courant généralisée ?
 URL : https://tousprets.fr/black-out-que-faire.html · Rubrique : Pannes et coupures · Mis à jour : 2026-12-23
 
-Un black-out est une coupure de courant généralisée : le réseau électrique s'effondre sur une région ou un pays entier, et le courant ne revient pas en quelques minutes. Il diffère d'une coupure d'électricité ordinaire, limitée à un logement ou à un quartier, et d'un délestage, coupure organisée à tour de rôle.
+Un black-out est une coupure de courant généralisée : le réseau électrique s'effondre sur une région, un pays entier ou au-delà. La durée du rétablissement dépend de l'ampleur de l'incident. Il diffère d'une coupure d'électricité ordinaire, limitée à un logement ou à un quartier, et d'un délestage, coupure organisée à tour de rôle.
 
 Lors d'un black-out, coupez immédiatement les appareils sensibles (ordinateur, télévision) et le chauffage électrique au disjoncteur : la remise sous tension peut provoquer des surtensions et des pics de consommation qui prolongent ou aggravent la panne. Restez chez vous, éclairez-vous à la lampe, gardez le réfrigérateur fermé, écoutez la radio à piles et vivez sur votre kit d'urgence 72 h (6 litres d'eau par personne, selon le guide officiel).
 
@@ -11473,7 +11473,7 @@ Calculez votre liste avec les quantités exactes pour votre foyer : elle se coch
 
 ### Vous êtes personnel médical ?
 
-- Chaque établissement de santé a un « plan blanc », déclenché par son directeur en situation de crise. Il prévoit notamment le rappel des personnels.
+- Chaque établissement de santé a un « plan blanc », deuxième niveau de son plan de gestion des tensions hospitalières, activé si la situation le justifie. Il prévoit notamment le rappel des personnels.
 
 - Connaissez à l'avance la procédure de rappel de votre service et préparez un petit sac de service (badge, tenue, chargeur, eau, vos médicaments).
 
@@ -18575,7 +18575,7 @@ Une fois la personne sortie de l'eau, vérifiez sa conscience en lui parlant et 
 
 - Elle est consciente et respire : installez-la dans la position où elle respire le mieux, souvent assise si elle est gênée pour respirer, protégez-la du froid et appelez les secours. Elle doit être examinée.
 
-- Elle est inconsciente mais respire normalement : dégagez les voies aériennes (tête doucement basculée en arrière et menton relevé ; chez le nourrisson, tête en position neutre), vérifiez la respiration, appelez les secours, puis placez-la en position latérale de sécurité et surveillez-la. Si un choc est possible (plongeon, chute) ou si la cause est inconnue, laissez-la d'abord sur le dos et suivez les consignes du 15 ; tournez-la sur le côté si elle vomit ou régurgite, en gardant si possible la tête, le cou et le tronc alignés. Si la respiration s'arrête ou devient anormale, commencez la réanimation.
+- Elle est inconsciente mais respire normalement : dégagez les voies aériennes (tête doucement basculée en arrière et menton relevé ; chez le nourrisson, tête en position neutre), vérifiez la respiration. Si la cause est connue et sans choc, placez-la en position latérale de sécurité, puis appelez ou faites appeler immédiatement les secours et surveillez sa respiration en continu. Si un choc est possible (plongeon, chute) ou si la cause est inconnue, laissez-la d'abord sur le dos, maintenez les voies aériennes dégagées, appelez immédiatement le 15 ou le 112 et suivez leurs consignes en surveillant sa respiration en continu ; tournez-la sur le côté si elle vomit ou régurgite, en gardant si possible la tête, le cou et le tronc alignés. Si la respiration s'arrête ou devient anormale, commencez la réanimation.
 
 - Elle est inconsciente et ne respire pas normalement : faites appeler les secours et commencez la réanimation cardio-pulmonaire. Utilisez un défibrillateur automatisé externe dès qu'il est disponible, après avoir sorti la victime de l'eau et séché son thorax.
 
@@ -20835,7 +20835,7 @@ Avant de porter assistance, vérifiez que la source de danger est maîtrisée.
 
 - Arrêtez l'appareil responsable lorsque cela est possible en toute sécurité.
 
-- Si des vêtements brûlent, empêchez la personne de courir, faites-la s'allonger au sol et éteignez les flammes avec de l'eau ou en les étouffant sous une couverture, sans vous exposer.
+- Si des vêtements brûlent, empêchez la personne de courir, faites-la s'allonger au sol et éteignez les flammes avec de l'eau, une couverture anti-feu ou un tissu en fibres naturelles, jamais synthétiques, sans vous exposer.
 
 - Étouffez les flammes avec une couverture anti-feu ou un textile adapté en fibres naturelles.
 
@@ -21064,7 +21064,7 @@ En l’absence de blessé et de danger immédiat, la priorité consiste à sécu
 
 Si l’autre conducteur refuse de remplir ou de signer le constat, notez les éléments dont vous disposez et transmettez votre propre déclaration à votre assureur. Ne tentez pas de retenir physiquement un conducteur qui souhaite quitter les lieux. Si une personne est blessée ou si la situation présente un danger, les démarches administratives passent au second plan.
 
-Le e-constat (application gratuite) a la même valeur que le constat papier, mais il ne s’utilise ni en présence de blessés, ni à l’étranger, ni avec un véhicule immatriculé hors de France, et se limite à deux véhicules. Au-delà de deux véhicules, service-public.gouv.fr indique de remplir un constat avec le conducteur qui vous précède et un autre avec celui qui vous suit.
+Le e-constat (application gratuite) a la même valeur que le constat papier, mais il s'utilise seulement en métropole ou dans un DOM, sans blessé, pour deux véhicules au plus, immatriculés et assurés en France, avec l'accord des conducteurs et une connexion mobile suffisante. Dans les autres cas, prenez le constat papier. Au-delà de deux véhicules, service-public.gouv.fr indique de remplir un constat avec le conducteur qui vous précède et un autre avec celui qui vous suit.
 
 ### Comment préparer son véhicule aux situations d’urgence ?
 
@@ -21106,7 +21106,7 @@ Certaines blessures se manifestent après le choc initial. Consultez rapidement 
 
 Sous quel délai déclarer un accident de voiture à son assurance ?
 
-En général sous cinq jours ouvrés après l’accident, sauf délai différent prévu par votre contrat.
+Dans les cinq jours ouvrés après l'accident, sauf délai plus favorable prévu par votre contrat.
 
 Que faire si l’autre conducteur refuse de signer le constat ?
 
@@ -22987,7 +22987,7 @@ Si les deux yeux sont atteints, organisez le rinçage des deux yeux. Faites-vous
 
 En l'absence de robinet immédiatement accessible, utilisez de l'eau propre provenant d'un contenant adapté. Ne perdez pas de temps à rechercher une solution spécialisée si de l'eau est disponible.
 
-Après le rinçage, n'appliquez ni collyre, ni pommade, ni pansement sans indication médicale. Une prise en charge ophtalmologique urgente reste nécessaire, même si la douleur diminue. Communiquez le nom exact du produit et, si possible, les informations figurant sur son emballage. Une prise en charge ophtalmologique immédiate est nécessaire, même si la douleur diminue. Après un rinçage oculaire chimique, n'appliquez ni collyre ni pommade sans prescription, et ne couvrez pas l'œil avec un pansement compressif : seul un examen ophtalmologique urgent permet d'évaluer l'étendue de l'atteinte.
+Après le rinçage, n'appliquez ni collyre, ni pommade, ni pansement sans indication médicale. Communiquez le nom exact du produit et, si possible, les informations figurant sur son emballage. Une prise en charge ophtalmologique immédiate est nécessaire, même si la douleur diminue. Ne couvrez pas l'œil avec un pansement compressif : seul un examen ophtalmologique urgent permet d'évaluer l'étendue de l'atteinte.
 
 ### Les gestes dangereux à éviter en cas de brûlure chimique
 
@@ -26428,7 +26428,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire face à une personne en hypothermie ?
 URL : https://tousprets.fr/hypothermie-rechauffement-secours.html · Rubrique : Urgences médicales · Mis à jour : 2026-12-23
 
-L'hypothermie survient lorsque la température corporelle descend sous 35 °C. Mettez la victime à l'abri, isolez-la du froid et manipulez-la délicatement. Dès les premiers symptômes d'hypothermie, même légers, appelez le 15 pour être guidé ; en présence de signes graves, faites alerter les secours immédiatement (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger). Évitez tout réchauffement brutal.
+L'hypothermie survient lorsque la température corporelle descend sous 35 °C. Mettez la victime à l'abri, isolez-la du froid et manipulez-la délicatement. Dès les premiers symptômes d'hypothermie, même légers, appelez le 15 pour être guidé ; en présence de signes graves, faites alerter les secours immédiatement (utilisez le 114 par l'application ou le site Urgence 114 si vous êtes sourd, sourdaveugle, malentendant, aphasique ou non oralisant, et par SMS en dernier recours ou si parler vous expose à un danger immédiat). Évitez tout réchauffement brutal.
 
 Mis à jour le 23 décembre 2026Sources : Assurance Maladie ; Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises ; Santé publique France
 
@@ -38220,7 +38220,7 @@ Préparer mon kit dans l'appli gratuite
 ## Monoxyde de carbone : reconnaître le danger et s’équiper d’un détecteur
 URL : https://tousprets.fr/monoxyde-de-carbone-detecteur.html · Rubrique : Sécurité de la maison · Mis à jour : 2026-12-23
 
-Le monoxyde de carbone (CO) ne se voit pas, ne se sent pas et n’irrite pas : on peut s’intoxiquer en dormant sans jamais s’en rendre compte. Chaque hiver, et à chaque grande coupure d’électricité, les intoxications augmentent. Un détecteur de monoxyde de carbone coûte 20 à 40 € : c'est une protection utile, qui complète sans les remplacer l'entretien des appareils et l'aération. En cas de symptômes, sortez sans attendre l'alarme.
+Le monoxyde de carbone (CO) ne se voit pas, ne se sent pas et n’irrite pas : on peut s’intoxiquer en dormant sans jamais s’en rendre compte. Le risque augmente en hiver et lors des coupures d'électricité, quand des appareils à combustion sont mal utilisés. Un détecteur de monoxyde de carbone est une protection utile, qui complète sans les remplacer l'entretien des appareils et l'aération. En cas de symptômes, sortez sans attendre l'alarme.
 
 Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
@@ -38282,15 +38282,13 @@ Vos sens ne vous préviendront pas. Le CO n’a ni odeur, ni couleur, ni goût. 
 
 ### Choisir et installer son détecteur CO
 
-- Norme NF EN 50291-1 : choisissez un appareil dont la conformité est indiquée sur l'emballage et dans la notice, avec sa date de remplacement ; la marque NF est un gage de qualité supplémentaire, facultatif. Préférez un modèle avec pile scellée longue durée (7 à 10 ans), qu’on ne peut pas retirer par erreur.
+- Norme NF EN 50291-1 : choisissez un appareil dont la conformité est indiquée sur l'emballage et dans la notice, avec sa date de remplacement ; la marque NF est un gage de qualité supplémentaire, facultatif. Une pile scellée longue durée ne peut pas être retirée par erreur.
 
 - Où le placer : dans chaque pièce où se trouve un appareil à combustion, et un autre près des chambres. La distance et la hauteur de pose dépendent du modèle : suivez la notice du fabricant.
 
 - Où ne pas le placer : juste au-dessus d’une plaque de cuisson ou d’un évier, près d’une fenêtre, d’une bouche de VMC ou d’une hotte (courants d’air), dans une salle de bains (humidité), derrière un meuble ou un rideau.
 
-- L’entretenir : appuyez sur le bouton de test à la fréquence indiquée dans la notice, dépoussiérez-le, remplacez la pile si besoin. Changez l’appareil à la date indiquée dessus, en général tous les 7 à 10 ans : le capteur s’use.
-
-- Prix indicatif : 20 à 40 € pour un détecteur autonome, un peu plus avec affichage du taux.
+- L’entretenir : appuyez sur le bouton de test à la fréquence indiquée dans la notice, dépoussiérez-le, remplacez la pile si besoin. Changez l’appareil à la date indiquée dessus, car le capteur s'use.
 
 Un détecteur ne remplace ni l’entretien des appareils, ni l’aération du logement : c’est le dernier filet de sécurité.
 
@@ -38398,7 +38396,7 @@ Maux de tête, fatigue, nausées et vertiges, souvent chez plusieurs personnes d
 
 Quelle est la durée de vie d’un détecteur de monoxyde de carbone ?
 
-En général 7 à 10 ans : le capteur s’use. La date de remplacement est indiquée sur l’appareil. Testez-le à la fréquence indiquée dans sa notice.
+Elle dépend du modèle, car le capteur s'use : remplacez l'appareil à la date de fin de vie indiquée par le fabricant. Testez-le à la fréquence indiquée dans sa notice.
 
 Le monoxyde de carbone est-il plus lourd ou plus léger que l’air ?
 
@@ -39920,11 +39918,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Comment stocker de l'essence ou du gazole sans mettre en danger son habitation ?
-URL : https://tousprets.fr/stockage-carburant-essence-gazole-securite.html · Rubrique : Sécurité de la maison · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/stockage-carburant-essence-gazole-securite.html · Rubrique : Sécurité de la maison · Mis à jour : 2026-12-23
 
 Limitez vos réserves de carburant aux besoins indispensables et utilisez uniquement des récipients spécialement adaptés. Conservez-les dans un emplacement autorisé, ventilé et éloigné des sources d'inflammation. En cas de fuite importante, d'incendie ou d'intoxication, éloignez-vous du danger et appelez le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
 
-Mis à jour le 8 décembre 2026Sources : Légifrance – Arrêté du 1er juillet 2004, articles 2 et 22 ; Institut national de recherche et de sécurité – Stockage des produits chimiques ; Centres antipoison français ; Ministère de l'Intérieur – Références techniques nationales PSC de juillet 2026
+Mis à jour le 23 décembre 2026Sources : Légifrance – Arrêté du 1er juillet 2004, articles 2 et 22 ; Institut national de recherche et de sécurité – Stockage des produits chimiques ; Centres antipoison français ; Ministère de l'Intérieur – Références techniques nationales PSC de juillet 2026
 
 ### L'essentiel
 
@@ -39984,7 +39982,7 @@ La réglementation dépend notamment du produit stocké, des quantités, des car
 
 L'arrêté du 1er juillet 2004 réglemente notamment certaines installations de stockage de gazole, de fioul domestique et d'autres produits pétroliers expressément désignés dans son article 2.
 
-Pour les stockages en récipients transportables relevant de son article 22, les dispositions prévoient notamment : des récipients fermés d'une capacité individuelle maximale de 50 litres, une capacité cumulée strictement inférieure à 120 litres par étage, une rétention étanche et incombustible, et des restrictions concernant les combles, balcons et parties communes. Ces limites concernent le gazole et le fioul domestique, pas l'essence.
+Pour les stockages en récipients transportables relevant de son article 22, les dispositions prévoient notamment : des récipients fermés d'une capacité individuelle maximale de 50 litres, une capacité cumulée strictement inférieure à 120 litres par étage, une rétention étanche et incombustible, et l'interdiction de stocker dans les combles, sur les balcons et terrasses et dans les parties communes non réservées à cet usage. Ces limites concernent le gazole et le fioul domestique, pas l'essence.
 
 - Des récipients fermés d'une capacité individuelle maximale de 50 litres.
 
@@ -39992,7 +39990,7 @@ Pour les stockages en récipients transportables relevant de son article 22, les
 
 - Une rétention étanche et incombustible pouvant contenir au moins le volume du plus grand récipient.
 
-- Des restrictions concernant les combles, les balcons, les terrasses et les parties communes non destinées au stockage.
+- Stockage interdit dans les combles, sur les balcons et terrasses et dans les parties communes non réservées à cet usage.
 
 Ces limites ne doivent pas être présentées comme une autorisation générale de stocker les mêmes quantités d'essence. L'essence automobile ne figure pas parmi les produits énumérés dans l'article 2 de cet arrêté.
 
@@ -40107,11 +40105,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Peut-on utiliser un réchaud de camping ou un barbecue à l'intérieur pendant une coupure électrique ?
-URL : https://tousprets.fr/rechaud-camping-barbecue-risques-interieur.html · Rubrique : Sécurité de la maison · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/rechaud-camping-barbecue-risques-interieur.html · Rubrique : Sécurité de la maison · Mis à jour : 2026-12-23
 
 N'utilisez jamais à l'intérieur un barbecue, un brasero ou un réchaud conçu exclusivement pour l'extérieur. Ces appareils peuvent provoquer une intoxication mortelle au monoxyde de carbone. En cas de symptômes ou de suspicion d'intoxication, évacuez les lieux et appelez le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
 
-Mis à jour le 8 décembre 2026Sources : Ministère de la Santé ; Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail ; Santé publique France ; Direction générale de la concurrence, de la consommation et de la répression des fraudes
+Mis à jour le 23 décembre 2026Sources : Ministère de la Santé ; Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail ; Santé publique France ; Direction générale de la concurrence, de la consommation et de la répression des fraudes
 
 ### L'essentiel
 
@@ -40205,7 +40203,7 @@ Une amélioration des symptômes à l'extérieur peut également constituer un s
 
 Les enfants, les femmes enceintes et les personnes atteintes de certaines maladies peuvent présenter une vulnérabilité particulière. Les animaux domestiques peuvent aussi être intoxiqués.
 
-Un détecteur de fumée ordinaire ne remplace pas un détecteur de monoxyde de carbone. Un détecteur de CO conforme à la norme NF EN 50291 coûte 20 à 40 € et donne l'alerte en cas de concentration dangereuse et complète, sans les remplacer, l'aération et l'entretien des appareils : il est recommandé dans tout logement équipé d'un appareil à combustion, et particulièrement pendant une coupure d'électricité où les appareils de secours sont utilisés. Un détecteur de CO adapté constitue une protection complémentaire, mais ne dispense jamais du respect des conditions d'utilisation des appareils à combustion.
+Un détecteur de fumée ordinaire ne remplace pas un détecteur de monoxyde de carbone. Un détecteur de CO conforme à la norme NF EN 50291-1 donne l'alerte en cas de concentration dangereuse. Il complète l'aération et l'entretien des appareils, sans les remplacer : il est recommandé dans tout logement équipé d'un appareil à combustion, et particulièrement pendant une coupure d'électricité où les appareils de secours sont utilisés. Un détecteur de CO adapté constitue une protection complémentaire, mais ne dispense jamais du respect des conditions d'utilisation des appareils à combustion.
 
 ### Que faire en cas de suspicion d'intoxication ou de fuite de gaz ?
 
@@ -45723,7 +45721,7 @@ Ces délais montrent aussi pourquoi le guide « Tous responsables » demande un 
 
 - Aliments restés au-dessus de 4 °C pendant plus de 2 heures : jetez les produits sensibles (viande, poisson, plats cuisinés, produits laitiers frais, restes, œufs cuits).
 
-- Produits décongelés : ne les recongelez pas. S'ils sont encore très froids et contiennent des cristaux de glace, cuisinez-les et mangez-les rapidement. S'ils ont complètement décongelé et se sont réchauffés, jetez-les. Une préparation réalisée après cuisson complète d'un aliment décongelé dans des conditions sanitaires satisfaisantes peut éventuellement être congelée. La cuisson ne permet toutefois pas de récupérer un aliment devenu impropre à la consommation après une rupture de la chaîne du froid.
+- Produits décongelés : ne les recongelez pas. S'ils sont encore très froids et contiennent des cristaux de glace, cuisinez-les et mangez-les rapidement. Pour ces produits sortis du congélateur, jetez les aliments fragiles ayant dépassé 4 °C, même partiellement décongelés. Une préparation réalisée après cuisson complète d'un aliment décongelé dans des conditions sanitaires satisfaisantes peut éventuellement être congelée. La cuisson ne permet toutefois pas de récupérer un aliment devenu impropre à la consommation après une rupture de la chaîne du froid.
 
 - Conserves bombées, rouillées ou qui fuient : jetez-les sans les ouvrir ni les goûter.
 
@@ -47429,7 +47427,7 @@ Préparer mon kit dans l'appli gratuite
 ## Se chauffer sans électricité : les méthodes sûres
 URL : https://tousprets.fr/se-chauffer-sans-electricite.html · Rubrique : Énergie et chauffage · Mis à jour : 2026-12-23
 
-Pour se chauffer sans électricité, regroupez-vous dans une petite pièce, superposez les vêtements, couvrez la tête et les extrémités et dormez sous plusieurs couvertures. Une cheminée ou un poêle ne convient que s'il est conçu pour cet usage et entretenu. N'utilisez jamais barbecue, brasero, réchaud ou groupe électrogène à l'intérieur : le monoxyde de carbone tue.
+Pour se chauffer sans électricité, regroupez-vous dans une petite pièce, superposez les vêtements et, pour les adultes et les grands enfants, couvrez la tête et dormez sous plusieurs couvertures. Un nourrisson dort sur le dos dans son propre lit, dans une gigoteuse adaptée, sans couette, couverture ni oreiller. Une cheminée ou un poêle ne convient que s'il est conçu pour cet usage et entretenu. N'utilisez jamais barbecue, brasero, réchaud ou groupe électrogène à l'intérieur : le monoxyde de carbone tue.
 
 Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
@@ -47451,7 +47449,9 @@ Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
 - Couvrez la tête et les extrémités
 
-- Glissez-vous dans un sac de couchage ou sous plusieurs couvertures
+- Glissez-vous dans un sac de couchage ou sous plusieurs couvertures (adultes et grands enfants)
+
+- Un nourrisson dort sur le dos dans son propre lit, dans une gigoteuse adaptée, sans couette, couverture ni oreiller.
 
 ### Ce qu’il ne faut pas faire
 
@@ -47525,7 +47525,7 @@ Limitez les entrées d'air froid aux fenêtres et sous les portes, mais n'obstru
 
 Comment garder de la chaleur la nuit sans chauffage ?
 
-Dormez dans la pièce la plus abritée avec des vêtements chauds, un bonnet et un duvet ou plusieurs couvertures. Glissez une couverture ou un tapis sous le matelas ou le couchage pour limiter le froid venant du sol.
+Dormez dans la pièce la plus abritée avec des vêtements chauds, un bonnet et un duvet ou plusieurs couvertures (adultes et grands enfants). Un nourrisson dort sur le dos dans son propre lit, dans une gigoteuse adaptée, sans couette, couverture ni oreiller. Glissez une couverture ou un tapis sous le matelas ou le couchage pour limiter le froid venant du sol.
 
 Que faire si un voisin isolé manque de chauffage ?
 
@@ -49985,7 +49985,7 @@ En cas de catastrophe naturelle reconnue par arrêté interministériel, la déc
 
 La garantie catastrophe naturelle peut notamment couvrir certains dommages matériels directs aux biens assurés. Elle comprend également, sous les conditions légales applicables, une prise en charge de frais de relogement d'urgence lorsque la résidence principale devient inhabitable.
 
-La reconnaissance de l'état de catastrophe naturelle ne constitue pas une garantie de remboursement intégral de tous les biens et dépenses. Les conditions d'assurance et les franchises applicables doivent être examinées. Pour les biens personnels, la franchise légale est généralement de 380 euros, portée à 1 520 euros pour les mouvements de terrain liés à la sécheresse ou à la réhydratation des sols (art. A125-1 du Code des assurances).
+La reconnaissance de l'état de catastrophe naturelle ne constitue pas une garantie de remboursement intégral de tous les biens et dépenses. Les conditions d'assurance et les franchises applicables doivent être examinées. Pour les biens personnels, la franchise légale est généralement de 380 euros, portée à 1 520 euros pour les mouvements de terrain liés à la sécheresse ou à la réhydratation des sols (art. A125-6 et suivants du Code des assurances).
 
 Pour les autres événements, notamment certains incendies ou dégâts des eaux, les délais de déclaration peuvent être différents. Ne retardez donc jamais votre prise de contact avec l'assureur.
 
@@ -51836,7 +51836,7 @@ Combien d'eau stocker sur une île après cyclone ?
 
 Au moins 6 litres par personne pour 72 heures, mais l'expérience montre qu'un rétablissement du réseau peut durer plus : visez davantage si vous le pouvez.
 
-Le Piton de la Fournaise est-il un grand risque pour habitants ?
+Le Piton de la Fournaise représente-t-il un risque important pour les habitants ?
 
 Les zones habitées sont surtout exposées aux retombées de cendres et aux restrictions de circulation, tandis que les coulées de lave restent généralement dans l'enclos, mais peuvent exceptionnellement en sortir et atteindre des secteurs habités ; suivez l'observatoire et la préfecture. Les éruptions du Piton de la Fournaise se produisent le plus souvent dans l'Enclos Fouqué, et les coulées atteignent rarement les zones habitées, mais les gaz volcaniques et les cendres peuvent affecter la santé et la circulation aérienne.
 
@@ -54024,7 +54024,7 @@ Préparer mon kit dans l'appli gratuite
 ## FR-Alert : que faire quand l'alerte sonne sur votre téléphone ?
 URL : https://tousprets.fr/fr-alert-que-faire.html · Rubrique : Alerte et information · Mis à jour : 2026-12-23
 
-Quand FR-Alert sonne, lisez le message et suivez sa consigne : vous mettre à l'abri, évacuer ou éviter une zone. C'est l'alerte officielle de l'État : aucune application n'est à télécharger, le signal retentit même en mode silencieux, mais un téléphone éteint ou en mode avion ne la reçoit pas.
+Quand FR-Alert sonne, lisez le message et suivez sa consigne : vous mettre à l'abri, évacuer ou éviter une zone. C'est l'alerte officielle de l'État : aucune application n'est à télécharger, l'alerte par diffusion cellulaire peut sonner même en mode silencieux, mais un téléphone éteint ou en mode avion ne la reçoit pas.
 
 Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
@@ -54036,7 +54036,7 @@ Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
 ### L'essentiel
 
-Ce qu’il faut savoir : Quand FR-Alert sonne, lisez le message et suivez sa consigne : vous mettre à l'abri, évacuer ou éviter une zone. C'est l'alerte officielle de l'État : aucune application n'est à télécharger, le signal retentit même en mode silencieux, mais un téléphone éteint ou en mode avion ne la reçoit pas.
+Ce qu’il faut savoir : Quand FR-Alert sonne, lisez le message et suivez sa consigne : vous mettre à l'abri, évacuer ou éviter une zone. C'est l'alerte officielle de l'État : aucune application n'est à télécharger, l'alerte par diffusion cellulaire peut sonner même en mode silencieux, mais un téléphone éteint ou en mode avion ne la reçoit pas.
 
 ### Ce qu’il faut faire
 
@@ -54070,7 +54070,7 @@ Avant la prochaine alerte, prenez dix minutes pour préparer votre kit d'urgence
 
 - Écoutez la radio (radio locale « ici », ex-France Bleu, ou France Info) pour suivre l'évolution. Une radio à piles fonctionne même sans courant ni réseau.
 
-- Ne téléphonez pas aux secours sans urgence vitale : laissez les lignes libres. Appelez néanmoins immédiatement si une personne nécessite des secours, si un incendie se déclare ou si vous êtes directement menacé par un danger nécessitant une intervention. En cas d'urgence réelle, utilisez le 114 si vous êtes sourd, sourdaveugle, malentendant ou aphasique. Vous pouvez également envoyer un SMS au 114 si vous êtes dans l'impossibilité de parler. N'allez pas chercher les enfants à l'école : l'école les protège.
+- Ne téléphonez pas aux secours sans urgence vitale : laissez les lignes libres. Appelez néanmoins immédiatement si une personne nécessite des secours, si un incendie se déclare ou si vous êtes directement menacé par un danger nécessitant une intervention. En cas d'urgence réelle, les personnes sourdes, sourdaveugles, malentendantes, aphasiques ou non oralisantes utilisent le 114, de préférence par l'application ou le site Urgence 114 ; le SMS au 114 sert en dernier recours ou si parler vous expose à un danger immédiat. N'allez pas chercher les enfants à l'école : l'école les protège.
 
 - Prévenez vos proches et voisins, surtout les personnes âgées ou isolées sans smartphone. Prévoyez aussi un moyen d'alerte de remplacement (radio à piles, sirène locale) pour les foyers sans téléphone portable.
 
@@ -54078,7 +54078,7 @@ Avant la prochaine alerte, prenez dix minutes pour préparer votre kit d'urgence
 
 ### Sonnerie FR-Alert : quel son fait l'alerte sur le téléphone ?
 
-Ce n'est pas votre sonnerie habituelle : une notification prioritaire s'affiche avec un signal sonore spécifique, même si le téléphone est en mode silencieux (ministère de l'Intérieur). Le son peut s'accompagner d'une vibration. Il est différent de la sirène du signal national d'alerte, entendue dans la rue.
+Ce n'est pas votre sonnerie habituelle : en diffusion cellulaire, une notification prioritaire s'affiche et peut être accompagnée d'un signal sonore spécifique, même en mode silencieux ; le SMS géolocalisé n'émet pas ce signal (ministère de l'Intérieur). Le son peut s'accompagner d'une vibration. Il est différent de la sirène du signal national d'alerte, entendue dans la rue.
 
 ### Faut-il télécharger une application FR-Alert sur Android ou iPhone ?
 
@@ -54132,7 +54132,7 @@ Informations pratiques, sources officielles (ministère de l'Intérieur, service
 
 Qu'est-ce que FR-Alert ?
 
-Le dispositif national d'alerte des populations : un message envoyé sur les téléphones présents dans une zone en danger, avec un son spécifique, même en mode silencieux.
+Le dispositif national d'alerte des populations : un message envoyé sur les téléphones présents dans une zone en danger, avec un son spécifique, même en mode silencieux, lorsqu'il s'agit d'une diffusion cellulaire. Les SMS géolocalisés n'ont pas ce son.
 
 Faut-il installer une application pour recevoir FR-Alert ?
 
@@ -54162,7 +54162,7 @@ Préparer mon kit dans l'appli gratuite
 ## Signal national d'alerte (sirène) : reconnaître et réagir
 URL : https://tousprets.fr/signal-alerte-sirene.html · Rubrique : Alerte et information · Mis à jour : 2026-12-23
 
-Une sirène qui monte et descend en trois séquences de 1 minute et 41 secondes signale un danger grave : c'est le signal national d'alerte. Mettez-vous à l'abri et informez-vous. Une seule séquence le premier mercredi du mois à midi est un essai. La fin d'alerte est un son continu de 30 secondes.
+Une sirène qui monte et descend en trois séquences de 1 minute et 41 secondes signale un danger grave : c'est le signal national d'alerte. Mettez-vous à l'abri et informez-vous. L'essai mensuel comporte une seule séquence, le premier mercredi du mois vers midi, selon l'horaire annoncé localement ; au moindre doute, mettez-vous en sécurité. La fin d'alerte est un son continu de 30 secondes.
 
 Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
@@ -54174,7 +54174,7 @@ Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
 ### L'essentiel
 
-Ce qu’il faut savoir : Une sirène qui monte et descend en trois séquences de 1 minute et 41 secondes signale un danger grave : c'est le signal national d'alerte. Mettez-vous à l'abri et informez-vous. Une seule séquence le premier mercredi du mois à midi est un essai. La fin d'alerte est un son continu de 30 secondes.
+Ce qu’il faut savoir : Une sirène qui monte et descend en trois séquences de 1 minute et 41 secondes signale un danger grave : c'est le signal national d'alerte. Mettez-vous à l'abri et informez-vous. L'essai mensuel comporte une seule séquence, le premier mercredi du mois vers midi, selon l'horaire annoncé localement ; au moindre doute, mettez-vous en sécurité. La fin d'alerte est un son continu de 30 secondes.
 
 ### Ce qu’il faut faire
 
@@ -54262,7 +54262,7 @@ Les essais du signal national d'alerte ont lieu chaque premier mercredi du mois 
 
 Comment distinguer un vrai signal d'alerte de l'essai mensuel ?
 
-L'essai ne comporte qu'une seule séquence d'une minute et quarante-et-une secondes le premier mercredi du mois à midi. Une vraie alerte répète ce son modulé trois fois de suite. Si vous entendez une seule séquence à un autre moment, ce peut être un essai local, un dysfonctionnement ou le début d'une vraie alerte : mettez-vous à l'abri sans attendre et vérifiez les informations officielles (radio, FR-Alert).
+L'essai ne comporte qu'une seule séquence d'une minute et quarante-et-une secondes le premier mercredi du mois vers midi, selon l'horaire annoncé localement. Une vraie alerte répète ce son modulé trois fois de suite. Si vous entendez une seule séquence à un autre moment, ce peut être un essai local, un dysfonctionnement ou le début d'une vraie alerte : mettez-vous à l'abri sans attendre et vérifiez les informations officielles (radio, FR-Alert).
 
 Quel son annonce la fin de l'alerte ?
 
@@ -54356,7 +54356,7 @@ La radio locale du service public (« ici », ex-France Bleu) relaie les consign
 
 Une radio à manivelle suffit-elle ?
 
-Oui, si elle reçoit bien la FM. Gardez quand même des piles de rechange. La manivelle produit quelques minutes d’écoute pour une minute de manipulation, ce qui est suffisant pour les bulletins d’information mais épuisant pour une écoute prolongée : privilégiez un modèle avec batterie intégrée rechargeable par manivelle ou solaire, et des piles en secours.
+Oui, si elle reçoit bien la FM. Gardez quand même des piles de rechange. L'autonomie obtenue à la manivelle dépend du modèle et de l'effort fourni : testez votre radio à l'avance et privilégiez un modèle avec batterie intégrée rechargeable par manivelle ou solaire, et des piles en secours.
 
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
@@ -57658,11 +57658,11 @@ Non. Tout fonctionne dans le navigateur. L'installation est simplement plus prat
 
 La checklist fonctionne-t-elle vraiment hors ligne ?
 
-Oui, après une première visite avec Internet. L'application et les pages que vous avez déjà ouvertes sont alors enregistrées sur votre appareil et s'affichent sans réseau. Dès cette première visite, tous les guides sont aussi téléchargés en arrière-plan, même ceux que vous n'avez jamais ouverts : laissez l'application ouverte quelques minutes avec Internet pour que le téléchargement se termine.
+Oui, après une première visite avec Internet. L'application et les pages que vous avez déjà ouvertes sont alors enregistrées sur votre appareil et s'affichent sans réseau. Lors de cette première visite, l'application tente aussi de télécharger tous les guides en arrière-plan : laissez-la ouverte quelques minutes avec Internet. Avant d'en avoir besoin, passez en mode avion et vérifiez que la checklist et chaque guide indispensable s'ouvrent. Sinon, reconnectez-vous, ouvrez-les, puis recommencez le test.
 
 Pourquoi ouvrir le site une première fois avec Internet ?
 
-Parce que votre navigateur doit d'abord télécharger et enregistrer les pages. C'est ce qui lui permet ensuite de les afficher sans connexion. Le plus simple : ouvrez le site chez vous avec Internet et laissez-le ouvert une minute : la checklist et tous les guides seront enregistrés.
+Parce que votre navigateur doit d'abord télécharger et enregistrer les pages. C'est ce qui lui permet ensuite de les afficher sans connexion. Le plus simple : ouvrez le site chez vous avec Internet, laissez-le ouvert quelques minutes, puis vérifiez en mode avion que les pages utiles s'affichent.
 
 Comment vérifier que le mode hors ligne fonctionne ?
 
@@ -58432,7 +58432,7 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
 ### Qui est derrière Tous prêts
 
-Tous prêts est un projet citoyen indépendant, sans lien officiel avec l’État, créé et édité par une personne physique, à titre bénévole, pour rendre les repères publics de préparation aux crises utilisables chez soi. L'éditeur a choisi de rester anonyme, comme la loi le permet ; son identité est connue de l'hébergeur (mentions légales). Les guides ne sont pas relus par un professionnel de santé ou de sécurité civile. Les consignes publiées viennent de sources officielles françaises, citées sur chaque guide ; elles ne constituent pas un avis médical. Pour les gestes de premiers secours, formez-vous auprès d’une association agréée (PSC1). En cas d’urgence, appelez le 15, le 18 ou le 112, et le 114 par SMS.
+Tous prêts est un projet citoyen indépendant, sans lien officiel avec l’État, créé et édité par une personne physique, à titre bénévole, pour rendre les repères publics de préparation aux crises utilisables chez soi. L'éditeur a choisi de rester anonyme, comme la loi le permet ; son identité est connue de l'hébergeur (mentions légales). Les guides ne sont pas relus par un professionnel de santé ou de sécurité civile. Les consignes publiées viennent de sources officielles françaises, citées sur chaque guide ; elles ne constituent pas un avis médical. Pour les gestes de premiers secours, formez-vous auprès d'un organisme habilité ou d'une association agréée (formation PSC, ancien PSC1). En cas d’urgence, appelez le 15, le 18 ou le 112 ; utilisez le 114 par l'application ou le site Urgence 114 si vous êtes sourd, sourdaveugle, malentendant, aphasique ou non oralisant, et par SMS en dernier recours ou si parler vous expose à un danger immédiat.
 
 ### Fiabilité, contenu, prix, avis : les réponses
 
@@ -58622,7 +58622,7 @@ Préparer mon kit dans l'appli gratuite
 ## Réagir en cas de crise : les bons réflexes, situation par situation
 URL : https://tousprets.fr/reagir-en-cas-de-crise.html · Rubrique : Rubriques, outils et informations sur le site · Mis à jour : 2026-12-23
 
-Pour réagir en cas de crise : mettez-vous à l'abri, sauf consigne d'évacuer, écoutez la radio et suivez FR-Alert, n'allez pas chercher les enfants à l'école et réservez le téléphone aux urgences. Retrouvez ci-dessous les réflexes détaillés pour chaque situation.
+En cas de crise, mettez-vous immédiatement en sécurité selon le danger : abritez-vous lorsque c'est indiqué, évacuez si rester vous expose à un danger immédiat et que le trajet est sûr. Face aux signes d'un tsunami, gagnez les hauteurs à pied sans attendre l'alerte. Écoutez la radio et suivez FR-Alert, n'allez pas chercher les enfants à l'école et réservez le téléphone aux urgences. Retrouvez ci-dessous les réflexes détaillés pour chaque situation.
 
 Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
@@ -58634,7 +58634,7 @@ Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
 Les réflexes communs à toutes les alertes
 
-- Mettez-vous à l'abri dans le bâtiment le plus proche, sauf consigne d'évacuer.
+- Mettez-vous à l'abri dans le bâtiment le plus proche, sauf consigne d'évacuer ou danger immédiat à y rester (feu, montée des eaux, signes de tsunami).
 
 - Écoutez la radio et suivez les consignes des autorités (FR-Alert, préfecture).
 
@@ -58776,7 +58776,7 @@ Toilettes sans eauCoupure d'eau, inondation ou séisme : fabriquer des toilettes
 
 ### Sécurité incendie et monoxyde de carbone
 
-Détecteur de fuméeDétecteur de fumée (DAAF) obligatoire depuis 2015 : où l'installer, comment le tester.Monoxyde de carboneGaz invisible et inodore : symptômes, bons gestes et pourquoi s’équiper d’un détecteur CO. Le détecteur de CO, conforme à la norme NF EN 50291, coûte 20 à 40 € et donne l'alerte en cas de concentration dangereuse et complète, sans les remplacer, l'aération et l'entretien des appareils : il est recommandé dans tout logement équipé d'un appareil à combustion, et particulièrement pendant une coupure d'électricité où les appareils de secours sont utilisés.Feu de casseroleFeu d'huile : jamais d'eau, coupez la chaleur et couvrez.
+Détecteur de fuméeDétecteur de fumée (DAAF) obligatoire depuis 2015 : où l'installer, comment le tester.Monoxyde de carboneGaz invisible et inodore : symptômes, bons gestes et pourquoi s’équiper d’un détecteur CO. Un détecteur conforme à la norme NF EN 50291-1 donne l'alerte en cas de concentration dangereuse. Il complète l'aération et l'entretien des appareils, sans les remplacer : il est recommandé dans tout logement équipé d'un appareil à combustion, et particulièrement pendant une coupure d'électricité où les appareils de secours sont utilisés.Feu de casseroleFeu d'huile : jamais d'eau, coupez la chaleur et couvrez.
 
 Informations pratiques, sources officielles (guide « Tous responsables » (SGDSN, 2025) et sites officiels). Elles ne remplacent pas les consignes des autorités. En cas d'urgence, appelez le 112 et suivez les consignes de la préfecture, de la radio et de FR-Alert.
 
@@ -58877,7 +58877,7 @@ Une information vous semble fausse ou dépassée ? Écrivez à relaxvendome@gmai
 ---
 
 ## Que se passe-t-il ?
-URL : https://tousprets.fr/urgence.html · Rubrique : Rubriques, outils et informations sur le site · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/urgence.html · Rubrique : Rubriques, outils et informations sur le site · Mis à jour : 2026-12-23
 
 Danger immédiat : appelez les secours, puis choisissez votre situation. Les consignes des autorités et des secours priment toujours.
 
@@ -58993,6 +58993,6 @@ Danger immédiat : appelez les secours, puis choisissez votre situation. Les con
 
 Durées indicatives : c’est un premier pas, pas une garantie.
 
-Situation absente ? Tous les guides · rechercher. Cette page fonctionne hors ligne une fois le site visité.
+Situation absente ? Tous les guides · rechercher. Avant une urgence, ouvrez cette page avec Internet, puis vérifiez en mode avion qu'elle s'ouvre, ainsi que les fiches dont vous pourriez avoir besoin.
 
 Tous prêts est un outil d’information citoyenne : il ne remplace ni les secours ni la régulation médicale.
