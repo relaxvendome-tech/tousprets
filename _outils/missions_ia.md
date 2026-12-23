@@ -1,36 +1,37 @@
-# Missions pour les autres IA (ChatGPT, DeepSeek, Qwen, Gemini, Hugging Face)
+# Ordre de mission pour le panneau Claude de Chrome
 
-But : une photo par guide et une relecture par une autre IA, sans dépenser les jetons de Claude. Claude pilote, vérifie et publie.
-Ouvrir le site de l'IA dans le Chrome de l'utilisateur. Ne rien payer, ne créer aucun compte, n'envoyer aucune donnée personnelle.
+Session neuve, modèle léger (Haiku ou Sonnet). Tu diriges les IA ouvertes dans le Chrome de l'utilisateur : tu ne dessines rien et tu ne rédiges rien toi-même.
 
-## A. Photos (une par guide)
-Début de chaque demande : « Photo réaliste au format 16:9, lumière naturelle, logement français d'aujourd'hui, aucun texte, aucun logo, aucun visage reconnaissable. Sujet : … »
+**Économie** : une IA à la fois, aucune narration entre les étapes, pas de sous-agent, captures limitées à l'image utile.
+**Interdits** : payer, créer un compte, taper un mot de passe, changer un réglage, envoyer une donnée personnelle, contourner un captcha ou un quota.
+Quota atteint : passer à l'IA suivante ; si toutes sont à sec, publier ce qui est prêt et le dire.
 
-| Guide | Sujet |
-|---|---|
-| regle-des-trois-survie | table d'entrée avec bouteilles d'eau, couverture pliée, conserves et lampe, porte ouverte sur la neige |
-| filtre-eau-gravite-efficacite-limites | filtre à eau en inox à deux étages sur un plan de travail, une main remplit un verre au robinet du bas |
-| ballon-eau-chaude-reserve-coupure-eau | chauffe-eau blanc vertical dans un cellier, seau bleu sous la vidange, une main sur la vanne |
-| reserve-nourriture-courses-habituelles | placard bien rangé : conserves sans étiquette lisible, pâtes, riz, bocaux, une main pose une boîte au fond |
-| cuisiner-sans-electricite-solutions | réchaud à gaz bas et large sur une table de jardin, casserole fumante, maison derrière |
-| duree-batterie-station-electrique | station électrique portable au salon, le soir, lampe allumée et box Internet branchées |
-| cambriolage-coupure-courant-proteger-logement | main qui ferme le verrou d'une porte d'entrée la nuit, lampe torche posée sur le meuble |
-| bombe-lacrymogene-loi-legitime-defense | petite bombe aérosol noire sans marque rangée en hauteur dans un placard ; personne ne la tient, elle ne vise personne |
-| gaz-lacrymogene-yeux-que-faire | personne de dos, penchée au-dessus d'un lavabo, qui se rince les yeux |
-| usurpation-identite-que-faire | bureau avec courriers, ordinateur portable et carte d'identité floutée, une personne prend des notes |
-| cryptomonnaies-vol-arnaques-protection | petit coffre ouvert, feuille pliée et clé USB, téléphone posé écran éteint |
-| hameconnage-sms-mail-que-faire | main qui hésite au-dessus d'un téléphone affichant un message flou |
-| faux-conseiller-bancaire-que-faire | personne de dos qui raccroche, carte bancaire retournée sur la table |
-| fuite-donnees-personnelles-que-faire | ordinateur portable au salon, carnet et téléphone, mains qui changent un mot de passe, écran flou |
+## 0. Préparer (une fois)
+1. Rattacher le dépôt `relaxvendome-tech/tousprets` avec l'outil add_repo (accès « push »), le cloner, se placer à la racine.
+2. `git fetch --unshallow 2>/dev/null; pip install --break-system-packages -q pillow; . _outils/installer_exiftool.sh; mkdir -p ../lot`
 
-Demandes prêtes à coller, en anglais : `_outils/photos_ia.json`.
-Installer en une fois : ranger les images sous le nom `SLUG.png` dans un dossier, corriger les textes alternatifs après avoir regardé chaque photo,
-puis `python3 _outils/photos_lot.py DOSSIER` et la fin de la procédure de `LISEZMOI.md`.
-Modèles ouverts : garder ceux sous licence Apache 2.0 (Qwen-Image, Z-Image-Turbo, FLUX.1-schnell), après avoir relu la licence sur la fiche du modèle.
-Écarter FLUX.1-dev (usage non commercial) et tout modèle dont la licence exclut l'Union européenne.
+## A. Quatorze photos
+Pour chaque entrée de `_outils/photos_ia.json` dont `img/photos/SLUG-guide.jpg` n'existe pas encore :
+1. Ouvrir, dans cet ordre de préférence : https://huggingface.co/spaces/Tongyi-MAI/Z-Image-Turbo (modèle chinois d'Alibaba ; format 16:9, 1280×720), puis ChatGPT, puis Qwen.
+2. Coller le champ `demande` tel quel et attendre l'image.
+3. La regarder : mains, flamme et objets crédibles, aucun texte, aucune marque, aucun visage reconnaissable, geste sûr (réchaud dehors, bombe lacrymogène que personne ne tient).
+   Un défaut : refaire une fois. Deuxième échec : noter le guide et passer au suivant.
+4. L'afficher en grand, capturer l'image seule (1 000 pixels de large au minimum) et copier la capture dans `../lot/SLUG.jpg`.
+5. Si la photo montre autre chose que prévu, corriger `alt` dans `photos_ia.json`.
 
-## B. Relecture (DeepSeek ou Qwen, puis ChatGPT)
+Toutes les cinq photos : `python3 _outils/photos_lot.py ../lot`, étape C, puis vider `../lot`.
+
+## B. Relecture des quatorze guides par une autre IA
+Dans DeepSeek, puis Qwen ou Kimi, ChatGPT en dernier :
 « Lis https://tousprets.fr/SLUG.html. Donne au plus 8 lignes : phrase exacte à corriger | pourquoi | phrase proposée | source officielle française ou européenne avec son adresse.
 Cherche les erreurs de fait, les phrases trop longues et les mots compliqués. N'invente aucune source. »
-Claude n'applique une correction de fait que si la source officielle la confirme.
+Copier la réponse dans `_outils/relectures/SLUG.md`, avec le nom de l'IA et la date. **Ne modifier aucun guide** : le chef de projet vérifie d'abord chaque correction sur la source officielle.
 Ordre : gaz-lacrymogene-yeux-que-faire, bombe-lacrymogene-loi-legitime-defense, ballon-eau-chaude-reserve-coupure-eau, puis les autres.
+
+## C. Publier
+1. `python3 _outils/controle.py` doit finir par « 0 erreur(s) ». Sinon, ne pas publier et donner le message d'erreur.
+2. `git add -A && git commit -m "Photos des guides : SLUG, SLUG…" && git pull --no-rebase --no-edit origin main && git push origin HEAD:main`
+3. Attendre une minute, ouvrir une page modifiée sur tousprets.fr et vérifier que la photo s'affiche.
+
+## Compte rendu final, cinq lignes au plus
+Photos posées, guides sautés, relectures enregistrées, IA utilisées, quotas atteints.
