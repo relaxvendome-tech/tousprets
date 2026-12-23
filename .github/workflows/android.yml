@@ -2,60 +2,62 @@ name: Android (AAB non signé)
 
 on:
   push:
-    branches: [android-app]
+    branches: [android-app, 'android-*']
   workflow_dispatch:
 
+env:
+  # Branche du site embarquée. À remettre sur « main » pour la version envoyée à Google, une fois la PR 5 fusionnée.
+  SITE_REF: seo-geo-consolidation-2312
+
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     steps:
-      - name: Projet Android
-        uses: actions/checkout@v4
-
-      - name: Site (branche main)
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ env.SITE_REF }}
           path: site-src
-
-      - name: Copier le site dans les assets
-        run: |
-          dest=android/app/src/main/assets/site
-          mkdir -p "$dest"
-          rsync -a --exclude '.git' --exclude '.github' --exclude '.well-known' \
-            --exclude 'CNAME' --exclude '.nojekyll' --exclude 'README.md' \
-            --exclude '*.txt' --exclude 'robots.txt' --exclude 'sitemap.xml' \
-            site-src/ "$dest/"
-          ls "$dest" | head -50
-          test -f "$dest/index.html"
-
+      - name: Copier le site dans l'appli
+        run: python3 android/preparer_site.py site-src android/app/src/main/assets/site
       - uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: 17
-
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: "8.14.3"
-
-      - name: Build AAB + APK
+      - name: Compiler
         working-directory: android
         run: gradle --no-daemon bundleRelease assembleDebug
-
-      - name: Rassembler les sorties
-        run: |
+      - run: |
           mkdir out
           cp android/app/build/outputs/bundle/release/app-release.aab out/tous-prets-unsigned.aab
           cp android/app/build/outputs/apk/debug/app-debug.apk out/tous-prets-debug.apk
           ls -la out
-
-      - name: Publier en release GitHub
-        uses: softprops/action-gh-release@v2
+      - uses: actions/upload-artifact@v4
         with:
-          tag_name: android-build-${{ github.run_number }}
-          name: Build Android ${{ github.run_number }}
-          prerelease: true
-          files: out/*
+          name: tous-prets-android
+          path: out/*
+      - name: Activer KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - name: Essai sur un téléphone virtuel, en mode avion
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          disable-animations: true
+          script: bash android/essai.sh
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: essai
+          path: essai/*

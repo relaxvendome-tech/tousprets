@@ -12,8 +12,8 @@ android {
         applicationId = "app.thesurvivaliste.prep"
         minSdk = 24
         targetSdk = 36
-        versionCode = 5
-        versionName = "2.0.2"
+        versionCode = 6
+        versionName = "2.1.0"
     }
 
     buildTypes {

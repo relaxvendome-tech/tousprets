@@ -10,6 +10,7 @@ import android.os.Bundle
 import android.print.PrintAttributes
 import android.print.PrintManager
 import android.view.ViewGroup
+import android.webkit.GeolocationPermissions
 import android.webkit.JavascriptInterface
 import android.webkit.PermissionRequest
 import android.webkit.WebChromeClient
@@ -87,6 +88,15 @@ class MainActivity : ComponentActivity() {
             }
         }
 
+    private var pendingGeo: GeolocationPermissions.Callback? = null
+    private var pendingGeoOrigin: String? = null
+
+    private val locationPermission =
+        registerForActivityResult(ActivityResultContracts.RequestMultiplePermissions()) { r ->
+            pendingGeo?.invoke(pendingGeoOrigin, r.values.any { it }, false)
+            pendingGeo = null; pendingGeoOrigin = null
+        }
+
     private val createDocument = registerForActivityResult(
         ActivityResultContracts.CreateDocument("application/json")
     ) { uri: Uri? ->
@@ -150,6 +160,16 @@ class MainActivity : ComponentActivity() {
         }
 
         webView.webChromeClient = object : WebChromeClient() {
+            override fun onGeolocationPermissionsShowPrompt(origin: String, callback: GeolocationPermissions.Callback) {
+                if (Uri.parse(origin).host != LOCAL_HOST) { callback.invoke(origin, false, false); return }
+                val ok = listOf(Manifest.permission.ACCESS_FINE_LOCATION, Manifest.permission.ACCESS_COARSE_LOCATION)
+                    .any { ContextCompat.checkSelfPermission(this@MainActivity, it) == PackageManager.PERMISSION_GRANTED }
+                if (ok) { callback.invoke(origin, true, false); return }
+                pendingGeo?.invoke(pendingGeoOrigin, false, false)
+                pendingGeo = callback; pendingGeoOrigin = origin
+                locationPermission.launch(arrayOf(Manifest.permission.ACCESS_FINE_LOCATION, Manifest.permission.ACCESS_COARSE_LOCATION))
+            }
+
             override fun onPermissionRequest(request: PermissionRequest) {
                 runOnUiThread {
                     val wantsCamera = request.resources.contains(PermissionRequest.RESOURCE_VIDEO_CAPTURE)
