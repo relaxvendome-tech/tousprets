@@ -83,6 +83,21 @@ js("location.href='flux.xml'"); time.sleep(4); verifie('Fichier absent de l’ap
 verifie('Page conservée après flux.xml', js("location.pathname.split('/').pop()"), js("location.pathname.split('/').pop()") == 'tous-les-guides.html')
 js("(()=>{const a=document.createElement('a');a.download='essai.png';a.href='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==';document.body.appendChild(a);a.click();a.remove()})()", True); time.sleep(4)
 v = devant(); verifie('Image de la fiche santé : choix du dossier', v[-90:], 'documentsui' in v.lower()); revenir()
+def systeme(nom, code, attendu, attente=4):
+    """Lance une fonction confiée au téléphone et vérifie que le bon écran Android s'ouvre."""
+    js(code, True); time.sleep(attente); v = devant(); verifie(nom, v.split(' u0 ')[-1][:80], any(x in v.lower() for x in attendu))
+    for _ in range(3):
+        if P in devant(): break
+        adb('input keyevent 4'); time.sleep(2)
+    revenir()
+systeme('Sauvegarde : choix du dossier', "(()=>{const a=document.createElement('a');a.download='essai.json';a.href=URL.createObjectURL(new Blob(['{}'],{type:'application/json'}));document.body.appendChild(a);a.click();a.remove()})()", ['documentsui'])
+systeme('Appel du 112 (composé, pas lancé)', "location.href='tel:112'", ['dialer', 'phone', 'contacts'])
+systeme('SMS au 114', "location.href='sms:114?body=Essai'", ['messaging', 'mms', 'sms'])
+systeme('Partage', "navigator.share({title:'Essai',text:'Essai',url:'https://tousprets.fr/'})", ['chooser', 'resolver'])
+systeme('Impression', "window.print()", ['print'], 8)
+systeme('Ma position : demande d’autorisation', "navigator.geolocation.getCurrentPosition(()=>{},()=>{})", ['permission'])
+va('index.html'); js("showScreen('prep')"); time.sleep(1); adb('input keyevent 4'); time.sleep(2)
+v = js("document.querySelector('#screen-home').offsetParent?'accueil':'autre écran'"); verifie('Bouton retour depuis Ma préparation', '%s, appli %s' % (v, 'ouverte' if P in devant() else 'fermée'), v == 'accueil' and P in devant())
 js("(()=>{const m=__tpMuet,l=__tpLu;window.__tpMuet=()=>{window.__voie='voix française absente du téléphone virtuel, bouton réinitialisé';m()};window.__tpLu=i=>{window.__voie='phrase lue par la voix d’Android';l(i)};speechSynthesis.speak(new SpeechSynthesisUtterance('Appelez le 15 ou le 112.'))})()", True); time.sleep(12)
 v = js("window.__voie||'aucune réponse'"); verifie('Lecture vocale', v, v != 'aucune réponse')
 verifie('Données conservées', js("localStorage.getItem('essai')"), js("localStorage.getItem('essai')") == '1')
