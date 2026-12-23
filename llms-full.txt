@@ -12857,7 +12857,7 @@ Si vous avez perdu de l’argent ou si un compte a été piraté, déposez plain
 
 ### Pourquoi vous en recevez autant
 
-L’hameçonnage est la première menace signalée en France, pour tous les publics. En 2025, plus de 504 000 personnes ont suivi un parcours d’assistance sur la plateforme publique, soit 20 % de plus qu’en 2024. Chez les particuliers, les demandes liées à l’hameçonnage ont augmenté de 71 % et celles liées aux fuites de données de 107 %. Source : Cybermalveillance.gouv.fr, bilan 2025.
+L’hameçonnage est la première menace signalée en France, pour tous les publics. En 2025, plus de 504 000 personnes ont suivi un parcours d’assistance sur la plateforme publique, soit 20 % de plus qu’en 2024. Tous publics confondus, les demandes liées à l’hameçonnage ont augmenté de 70 % et celles liées aux fuites de données de 107 %. Source : Cybermalveillance.gouv.fr, bilan 2025.
 
 ### Questions fréquentes
 
@@ -13159,9 +13159,13 @@ Une fois l’usurpation reconnue par l’établissement concerné, la Banque de 
 
 - Méfiez-vous des offres payantes d’accompagnement ou d’indemnisation qui suivent les grandes fuites.
 
-### Un exemple récent : le fichier des comptes bancaires
+### Deux exemples récents aux impôts
 
 Au début de 2026, un accès frauduleux au fichier FICOBA a exposé les coordonnées d’environ 1,2 million de comptes. Les soldes et les mots de passe n’y figurent pas. La DGFiP conseille de surveiller son compte chaque semaine et de contester sans tarder toute opération inconnue. Elle indique qu’il n’est pas nécessaire de changer de coordonnées bancaires. Questions-réponses officielles.
+
+À l’été 2026, deux autres violations ont touché l’administration des impôts (DGFiP). Les données fiscales et cadastrales de plus d’un million de particuliers et de professionnels ont été dérobées. Le 10 décembre 2026, la CNIL a mis la DGFiP en demeure de mieux protéger ses accès, sous six mois. Décision de la CNIL.
+
+Un message vous parle de l’une de ces fuites ? Ne cliquez pas : ouvrez vous-même impots.gouv.fr.
 
 ### Réduire les dégâts de la prochaine fuite
 
@@ -25040,9 +25044,9 @@ Préparer mon kit dans l'appli gratuite
 ## Gaz lacrymogène ou bombe au poivre dans les yeux : que faire ?
 URL : https://tousprets.fr/gaz-lacrymogene-yeux-que-faire.html · Rubrique : Accidents et blessures · Mis à jour : 2026-12-23
 
-La gêne passe le plus souvent en une demi-heure. L’eau suffit : pas de crème, pas de lait, pas de remède maison.
+La gêne passe le plus souvent en une demi-heure. Commencez par l’eau : ni lait, ni huile, ni remède maison dans les yeux.
 
-Mis à jour le 23 décembre 2026Sources : Ordre national des pharmaciens ; Office fédéral suisse de la santé publique ; Gendarmerie nationale
+Mis à jour le 23 décembre 2026Sources : Ordre national des pharmaciens ; Centre antipoisons belge ; Office fédéral suisse de la santé publique ; Gendarmerie nationale
 
 ### Les quatre gestes
 
@@ -25050,7 +25054,7 @@ Mis à jour le 23 décembre 2026Sources : Ordre national des pharmaciens ; Offic
 
 - 2. Ne pas frotterni les yeux, ni la peau
 
-- 3. Rincer15 minutes, à l’eau froide
+- 3. Rincer15 minutes au moins
 
 - 4. Appeler le 15si la personne respire mal
 
@@ -25060,7 +25064,7 @@ Mis à jour le 23 décembre 2026Sources : Ordre national des pharmaciens ; Offic
 
 - Allez à l’air libre, loin du nuage
 
-- Rincez les yeux 15 minutes à l’eau froide
+- Rincez les yeux au moins 15 minutes à l’eau froide
 
 - Rincez la peau à grande eau, sans frotter
 
@@ -25072,7 +25076,7 @@ Mis à jour le 23 décembre 2026Sources : Ordre national des pharmaciens ; Offic
 
 - Ne frottez ni les yeux ni la peau
 
-- N’appliquez ni crème, ni huile, ni remède maison
+- Ne mettez ni lait, ni crème, ni huile dans les yeux
 
 - Ne restez pas dans la pièce
 
@@ -25088,13 +25092,13 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
 - Lavez-vous les mains, puis retirez les lentilles de contact si elles viennent facilement.
 
-- Rincez les yeux à l’eau froide, paupières ouvertes, pendant 15 minutes. Laissez l’eau couler vers l’extérieur du visage.
+- Rincez les yeux à l’eau froide, paupières ouvertes, pendant au moins 15 minutes. Laissez l’eau couler vers l’extérieur du visage.
 
 - Rincez la peau à l’eau froide, sans frotter, puis laissez-la à l’air libre.
 
-- Enlevez les vêtements touchés sans les passer sur le visage. Lavez-les à part.
+- Enlevez les vêtements touchés sans les passer sur le visage et mettez-les dans un sac plastique. Lavez aussi vos cheveux au shampooing.
 
-L’Ordre national des pharmaciens le précise : un produit inadapté peut aggraver la situation. L’eau suffit.
+L’Ordre national des pharmaciens recommande l’eau froide pour les yeux et la peau. Il met en garde : un produit inadapté peut aggraver la situation. La durée de 15 minutes pour les yeux vient du Centre antipoisons belge.
 
 ### Quels effets, et pendant combien de temps ?
 
@@ -25128,15 +25132,15 @@ Voyez un médecin le jour même si la vue reste trouble, si l’œil reste rouge
 
 ### Nettoyer la pièce
 
-Nous n’avons pas trouvé de protocole public français pour un logement. Ces gestes relèvent du bon sens :
+Le Centre antipoisons belge donne la marche à suivre :
 
-- ouvrez en grand et laissez la pièce vide le temps qu’elle s’aère ;
+- aérez en grand avant de commencer ;
 
-- mettez des gants, puis essuyez les surfaces avec de l’eau et un détergent ordinaire ;
+- lavez tout à l’eau et au savon, y compris les rideaux, les stores et les tapis ;
 
-- lavez séparément les textiles touchés ;
+- lavez les vêtements touchés, et jetez ceux qui sont très imprégnés.
 
-- jetez les aliments restés à l’air.
+Un nettoyage incomplet peut faire revenir l’effet dès que l’on rentre dans la pièce. Par prudence, portez des gants et jetez les aliments restés à l’air.
 
 ### Questions fréquentes
 
@@ -25146,11 +25150,15 @@ Une demi-heure en général. Il dure plus longtemps après une forte dose ou dan
 
 Le lait soulage-t-il ?
 
-Préférez l’eau. Les sources que nous citons ne recommandent pas le lait, et l’Ordre des pharmaciens met en garde contre les produits inadaptés.
+Préférez l’eau. Aucune des sources que nous citons ne recommande de verser du lait dans les yeux.
+
+Peut-on mettre une crème ou une huile sur la peau ?
+
+Les conseils officiels diffèrent. L’Ordre français des pharmaciens recommande l’eau froide et met en garde contre les produits inadaptés. Le Centre antipoisons belge conseille, sur la peau seulement, un lait démaquillant ou une huile, par petites touches. Dans le doute, restez à l’eau et appelez un centre antipoison.
 
 Est-ce dangereux pour une personne asthmatique ?
 
-Oui, les symptômes peuvent s’aggraver. Éloignez-la tout de suite, aidez-la à prendre son traitement habituel et appelez le 15 si elle ne va pas mieux rapidement.
+Oui, les symptômes peuvent s’aggraver. Une crise peut aussi survenir plus tard, même sans gêne au début. Éloignez-la tout de suite, aidez-la à prendre son traitement habituel et appelez le 15 si elle ne va pas mieux rapidement.
 
 Peut-on conduire après une projection ?
 
@@ -25159,6 +25167,8 @@ Non, pas tant que la vue n’est pas redevenue nette et que les yeux pleurent.
 ### Sources
 
 - Ordre national des pharmaciens – Conseils en cas d’attaque au gaz lacrymogène
+
+- Centre antipoisons, Belgique – Sprays d’autodéfense
 
 - Office fédéral de la santé publique, Suisse – Sprays d’autodéfense (2025)
 
@@ -48767,11 +48777,11 @@ Objectif | Qui le recommande | Pour une personne
 
 3 jours | La France | 9 repas et 6 litres d’eau
 
-1 semaine | La Suisse | 21 repas et au moins 9 litres d’eau
+1 semaine | La Suisse | 21 repas ; 9 litres d’eau, assez pour 3 jours
 
 2 à 3 semaines | Un choix personnel | 42 à 63 repas, à faire vraiment tourner
 
-Trois jours bien préparés valent mieux que trois semaines oubliées à la cave.
+Nous comptons trois repas par jour. Trois jours bien préparés valent mieux que trois semaines oubliées à la cave.
 
 ### La méthode en quatre étapes
 
@@ -50493,7 +50503,7 @@ Recharges de téléphone | 12 | 42 | 85
 
 Plaque ou bouilloire, 1 500 W | Non | 34 min | 1 h 08
 
-Les deux réfrigérateurs sont calculés avec les consommations annuelles données par l’ADEME : 300 kWh pour un modèle de 300 litres de classe F, 110 kWh pour un modèle de classe A. Une recharge de téléphone est comptée à 20 Wh. Pour les autres appareils, lisez la puissance sur l’étiquette.
+Les deux réfrigérateurs sont calculés avec les consommations annuelles données par l’ADEME : 300 kWh pour un modèle de 300 litres de classe F, 110 kWh pour un modèle de 350 litres de classe A. Une recharge de téléphone est comptée à 20 Wh. Pour les autres appareils, lisez la puissance sur l’étiquette.
 
 ### Que brancher en premier ?
 

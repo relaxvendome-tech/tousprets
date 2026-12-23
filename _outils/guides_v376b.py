@@ -91,32 +91,35 @@ guide(S, rub='maison', fil=[TOUS, PF], court='Bombe lacrymogène : la loi', emoj
   REL=[('gaz-lacrymogene-yeux-que-faire', 'Gaz lacrymogène dans les yeux : que faire ?'), ('cambriolage-coupure-courant-proteger-logement', 'Protéger son logement, même sans courant'), ('numeros-urgence-france', 'Les numéros d’urgence'), ('cambriolage-que-faire-demarches', 'Que faire après un cambriolage ?')])
 
 # 8. ------------------------------------------------------------------ lacrymogène dans les yeux
+ANTIBE = 'https://www.centreantipoisons.be/tox-infos/sprays-dauto-defense/'
 S = 'gaz-lacrymogene-yeux-que-faire'
 guide(S, rub='blessures', fil=[TOUS, RE], court='Lacrymogène dans les yeux', emoji='👁️', sante=True,
-  figure=images('Les quatre gestes', [('vent', '1. Sortir', 'à l’air libre', ''), ('oeil', '2. Ne pas frotter', 'ni les yeux, ni la peau', 'non'), ('douche', '3. Rincer', '15 minutes, à l’eau froide', ''), ('ambulance', '4. Appeler le 15', 'si la personne respire mal', 'att')]),
+  figure=images('Les quatre gestes', [('vent', '1. Sortir', 'à l’air libre', ''), ('oeil', '2. Ne pas frotter', 'ni les yeux, ni la peau', 'non'), ('douche', '3. Rincer', '15 minutes au moins', ''), ('ambulance', '4. Appeler le 15', 'si la personne respire mal', 'att')]),
   T='Gaz lacrymogène dans les yeux : que faire ?', H='Gaz lacrymogène ou bombe au poivre dans les yeux : que faire ?',
   D='Sortez à l’air libre, ne frottez pas, rincez longuement à l’eau froide. Les gestes après une projection de lacrymogène et les signes qui doivent alerter.',
   KW='gaz lacrymogène yeux que faire, bombe au poivre rincer, soulager lacrymogène, lacrymogène asthme',
-  LEAD='La gêne passe le plus souvent en une demi-heure. L’eau suffit : pas de crème, pas de lait, pas de remède maison.',
-  ORG=['Ordre national des pharmaciens', 'Office fédéral suisse de la santé publique', 'Gendarmerie nationale'],
-  DO=['Allez à l’air libre, loin du nuage', 'Rincez les yeux 15 minutes à l’eau froide', 'Rincez la peau à grande eau, sans frotter', 'Retirez les lentilles et les vêtements touchés', 'Appelez le 15 en cas de gêne pour respirer'],
-  NO=['Ne frottez ni les yeux ni la peau', 'N’appliquez ni crème, ni huile, ni remède maison', 'Ne restez pas dans la pièce', 'Ne touchez pas votre visage avec des mains contaminées'],
+  LEAD='La gêne passe le plus souvent en une demi-heure. Commencez par l’eau : ni lait, ni huile, ni remède maison dans les yeux.',
+  ORG=['Ordre national des pharmaciens', 'Centre antipoisons belge', 'Office fédéral suisse de la santé publique', 'Gendarmerie nationale'],
+  DO=['Allez à l’air libre, loin du nuage', 'Rincez les yeux au moins 15 minutes à l’eau froide', 'Rincez la peau à grande eau, sans frotter', 'Retirez les lentilles et les vêtements touchés', 'Appelez le 15 en cas de gêne pour respirer'],
+  NO=['Ne frottez ni les yeux ni la peau', 'Ne mettez ni lait, ni crème, ni huile dans les yeux', 'Ne restez pas dans la pièce', 'Ne touchez pas votre visage avec des mains contaminées'],
   SEC=[
    ('gestes', 'Les bons gestes, dans l’ordre', ul(['<strong>Sortez</strong> de la pièce ou du nuage, et fermez la porte derrière vous.', '<strong>Respirez calmement.</strong> Toux et larmes sont des réactions habituelles.', '<strong>Lavez-vous les mains</strong>, puis retirez les lentilles de contact si elles viennent facilement.',
-        '<strong>Rincez les yeux</strong> à l’eau froide, paupières ouvertes, pendant 15 minutes. Laissez l’eau couler vers l’extérieur du visage.', '<strong>Rincez la peau</strong> à l’eau froide, sans frotter, puis laissez-la à l’air libre.', '<strong>Enlevez les vêtements touchés</strong> sans les passer sur le visage. Lavez-les à part.'], 'ol')
-      + P('L’' + L(ORDRE, 'Ordre national des pharmaciens') + ' le précise : un produit inadapté peut aggraver la situation. L’eau suffit.')),
+        '<strong>Rincez les yeux</strong> à l’eau froide, paupières ouvertes, pendant au moins 15 minutes. Laissez l’eau couler vers l’extérieur du visage.', '<strong>Rincez la peau</strong> à l’eau froide, sans frotter, puis laissez-la à l’air libre.', '<strong>Enlevez les vêtements touchés</strong> sans les passer sur le visage et mettez-les dans un sac plastique. Lavez aussi vos cheveux au shampooing.'], 'ol')
+      + P('L’' + L(ORDRE, 'Ordre national des pharmaciens') + ' recommande l’eau froide pour les yeux et la peau. Il met en garde : un produit inadapté peut aggraver la situation. La durée de 15 minutes pour les yeux vient du ' + L(ANTIBE, 'Centre antipoisons belge') + '.')),
    ('effets', 'Quels effets, et pendant combien de temps ?', tb('Les effets habituels', ['Partie du corps', 'Ce que l’on ressent'], [['Yeux', 'Brûlure, larmes, paupières qui se ferment'], ['Peau', 'Picotements, rougeur, sensation de brûlure'], ['Nez, gorge, poumons', 'Toux, écoulement, gêne pour respirer'], ['Autres', 'Nausées, angoisse']])
       + P('D’après l’' + L(OFSP, 'Office fédéral suisse de la santé publique') + ', ces effets commencent en quelques secondes et disparaissent en général en une demi-heure. Ils durent plus longtemps si la dose est forte ou si l’on reste dans une pièce fermée.')),
    ('urgence', 'Quand appeler les secours ?', P('<strong>Appelez le 15 ou le 112 sans attendre</strong> en cas de :')
       + ul(['gêne pour respirer qui dure ou s’aggrave ;', '<a href="crise-asthme-difficulte-respiratoire.html">crise d’asthme</a> ;', 'malaise, confusion ou perte de connaissance ;', 'douleur ou oppression dans la poitrine.'])
       + P('<strong>Voyez un médecin le jour même</strong> si la vue reste trouble, si l’œil reste rouge ou douloureux après le rinçage, si des cloques apparaissent, ou si la personne touchée est un bébé, une femme enceinte ou une personne qui a une maladie des poumons. Un <a href="intoxication-produits-menagers-centre-antipoison.html">centre antipoison</a> peut aussi vous conseiller par téléphone.')),
-   ('logement', 'Nettoyer la pièce', P('Nous n’avons pas trouvé de protocole public français pour un logement. Ces gestes relèvent du bon sens :')
-      + ul(['ouvrez en grand et laissez la pièce vide le temps qu’elle s’aère ;', 'mettez des gants, puis essuyez les surfaces avec de l’eau et un détergent ordinaire ;', 'lavez séparément les textiles touchés ;', 'jetez les aliments restés à l’air.']))],
+   ('logement', 'Nettoyer la pièce', P('Le ' + L(ANTIBE, 'Centre antipoisons belge') + ' donne la marche à suivre :')
+      + ul(['aérez en grand avant de commencer ;', 'lavez tout à l’eau et au savon, y compris les rideaux, les stores et les tapis ;', 'lavez les vêtements touchés, et jetez ceux qui sont très imprégnés.'])
+      + P('Un nettoyage incomplet peut faire revenir l’effet dès que l’on rentre dans la pièce. Par prudence, portez des gants et jetez les aliments restés à l’air.'))],
   FAQ=[('Combien de temps dure l’effet ?', 'Une demi-heure en général. Il dure plus longtemps après une forte dose ou dans une pièce fermée.'),
-       ('Le lait soulage-t-il ?', 'Préférez l’eau. Les sources que nous citons ne recommandent pas le lait, et l’Ordre des pharmaciens met en garde contre les produits inadaptés.'),
-       ('Est-ce dangereux pour une personne asthmatique ?', 'Oui, les symptômes peuvent s’aggraver. Éloignez-la tout de suite, aidez-la à prendre son traitement habituel et appelez le 15 si elle ne va pas mieux rapidement.'),
+       ('Le lait soulage-t-il ?', 'Préférez l’eau. Aucune des sources que nous citons ne recommande de verser du lait dans les yeux.'),
+       ('Peut-on mettre une crème ou une huile sur la peau ?', 'Les conseils officiels diffèrent. L’Ordre français des pharmaciens recommande l’eau froide et met en garde contre les produits inadaptés. Le Centre antipoisons belge conseille, sur la peau seulement, un lait démaquillant ou une huile, par petites touches. Dans le doute, restez à l’eau et appelez un centre antipoison.'),
+       ('Est-ce dangereux pour une personne asthmatique ?', 'Oui, les symptômes peuvent s’aggraver. Une crise peut aussi survenir plus tard, même sans gêne au début. Éloignez-la tout de suite, aidez-la à prendre son traitement habituel et appelez le 15 si elle ne va pas mieux rapidement.'),
        ('Peut-on conduire après une projection ?', 'Non, pas tant que la vue n’est pas redevenue nette et que les yeux pleurent.')],
-  SRC=[(ORDRE, 'Ordre national des pharmaciens – Conseils en cas d’attaque au gaz lacrymogène'), (OFSP, 'Office fédéral de la santé publique, Suisse – Sprays d’autodéfense (2025)'), (GEN, 'Gendarmerie nationale – L’analyse de traces de gaz lacrymogène')],
+  SRC=[(ORDRE, 'Ordre national des pharmaciens – Conseils en cas d’attaque au gaz lacrymogène'), (ANTIBE, 'Centre antipoisons, Belgique – Sprays d’autodéfense'), (OFSP, 'Office fédéral de la santé publique, Suisse – Sprays d’autodéfense (2025)'), (GEN, 'Gendarmerie nationale – L’analyse de traces de gaz lacrymogène')],
   REL=[('brulure-chimique-peau-yeux', 'Brûlure chimique de la peau ou des yeux'), ('blessure-oeil-corps-etranger', 'Blessure de l’œil et corps étranger'), ('crise-asthme-difficulte-respiratoire', 'Crise d’asthme : que faire ?'), ('bombe-lacrymogene-loi-legitime-defense', 'Bombe lacrymogène : ce que dit la loi')])
 
 # 9. ------------------------------------------------------------------ usurpation d'identité
