@@ -5,7 +5,7 @@
   - Anciens caches supprimés à l'activation.
   IMPORTANT : incrémente CACHE_VERSION à chaque mise à jour.
 */
-const CACHE_VERSION = 'tous-prets-v366';
+const CACHE_VERSION = 'tous-prets-v367';
 
 // Indispensables au démarrage hors ligne : leur échec fait échouer l'installation (l'ancien SW reste actif).
 const CRITICAL_URLS = [
@@ -51,6 +51,8 @@ const PRECACHE_URLS = CRITICAL_URLS.concat(OPTIONAL_URLS);
 // qui survit aux changements de version (re-téléchargés seulement s'ils ont plus de 7 jours).
 const GUIDES_CACHE = 'tous-prets-guides';
 const GUIDES_MAX_AGE = 7 * 24 * 3600 * 1000;
+// Copies vides possibles le 23 déc. 2026 (v365) : re-téléchargées sans attendre 7 jours.
+const A_VERIFIER = /cyberattaque-(massive-scenario|distributeurs-supermarches|dangers-vie)/;
 let guidesFilling = null;
 let nextAttempt = 0;
 async function fillGuides() {
@@ -64,13 +66,13 @@ async function fillGuides() {
     for (const u of urls) {
       const c = await cache.match(u);
       const d = c && Date.parse(c.headers.get('date') || '');
-      if (!c || !d || Date.now() - d > GUIDES_MAX_AGE) todo.push(u);
+      if (!c || !d || Date.now() - d > GUIDES_MAX_AGE || (A_VERIFIER.test(u) && (await c.clone().blob()).size < 1000)) todo.push(u);
     }
     let i = 0;
     const worker = async () => {
       while (i < todo.length) {
         const u = todo[i++];
-        try { const r = await fetch(new Request(u, { cache: 'no-cache' })); if (r.ok) await cache.put(u, await cleanResponse(r)); }
+        try { const r = await fetch(new Request(u, { cache: 'no-cache' })); if (r.ok) { const p = await cleanResponse(r); if ((await p.clone().blob()).size > 1000) await cache.put(u, p); } }
         catch (e) { return; } // hors ligne : on réessaiera plus tard
       }
     };
@@ -127,7 +129,7 @@ function putInCache(event, request, response) {
   if (response && response.ok && response.status === 200 && response.type === 'basic') {
     const copy = response.clone();
     const isHtml = request !== './index.html' && /\.html$/.test(new URL(request.url || request, self.location.href).pathname);
-    event.waitUntil(caches.open(isHtml ? GUIDES_CACHE : CACHE_VERSION).then(async (cache) => cache.put(request, await cleanResponse(copy))).catch(() => {}));
+    event.waitUntil(caches.open(isHtml ? GUIDES_CACHE : CACHE_VERSION).then(async (cache) => { const p = await cleanResponse(copy); if (isHtml && (await p.clone().blob()).size < 1000) return; await cache.put(request, p); }).catch(() => {}));
   }
   return response;
 }
