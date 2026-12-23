@@ -5,7 +5,7 @@
   - Anciens caches supprimés à l'activation.
   IMPORTANT : incrémente CACHE_VERSION à chaque mise à jour.
 */
-const CACHE_VERSION = 'tous-prets-v369';
+const CACHE_VERSION = 'tous-prets-v370';
 
 // Indispensables au démarrage hors ligne : leur échec fait échouer l'installation (l'ancien SW reste actif).
 const CRITICAL_URLS = [
@@ -53,9 +53,11 @@ const GUIDES_CACHE = 'tous-prets-guides';
 const GUIDES_MAX_AGE = 7 * 24 * 3600 * 1000;
 // Copies vides possibles le 23 déc. 2026 (v365) : re-téléchargées sans attendre 7 jours.
 const A_VERIFIER = /cyberattaque-(massive-scenario|distributeurs-supermarches|dangers-vie)/;
+// Consignes de santé corrigées dans cette version : re-téléchargées dès la mise à jour, sans attendre 7 jours.
+const A_RAFRAICHIR = /(hypoglycemie-diabete|electrocution-accident|brulure-chimique|brulure-thermique|arret-cardiaque|personne-inconsciente|noyade-prevention|intoxication-produits|hypothermie-rechauffement|monoxyde-de-carbone|accident-nucleaire|surdose-medicaments|risque-suicidaire)/;
 let guidesFilling = null;
 let nextAttempt = 0;
-async function fillGuides() {
+async function fillGuides(maj) {
   try {
     const cache = await caches.open(GUIDES_CACHE);
     let list = [];
@@ -66,7 +68,7 @@ async function fillGuides() {
     for (const u of urls) {
       const c = await cache.match(u);
       const d = c && Date.parse(c.headers.get('date') || '');
-      if (!c || !d || Date.now() - d > GUIDES_MAX_AGE || (A_VERIFIER.test(u) && (await c.clone().blob()).size < 1000)) todo.push(u);
+      if (!c || !d || Date.now() - d > GUIDES_MAX_AGE || (maj && A_RAFRAICHIR.test(u)) || (A_VERIFIER.test(u) && (await c.clone().blob()).size < 1000)) todo.push(u);
     }
     let i = 0;
     const worker = async () => {
@@ -107,7 +109,7 @@ self.addEventListener('activate', (event) => {
     caches.keys()
       .then((keys) => Promise.all(keys.filter((k) => k !== CACHE_VERSION && k !== GUIDES_CACHE).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
-      .then(() => { guidesFilling = fillGuides().finally(() => { guidesFilling = null; nextAttempt = Date.now() + 15 * 60 * 1000; }); return guidesFilling; })
+      .then(() => { guidesFilling = fillGuides(true).finally(() => { guidesFilling = null; nextAttempt = Date.now() + 15 * 60 * 1000; }); return guidesFilling; })
   );
 });
 

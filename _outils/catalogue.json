@@ -1,0 +1,2184 @@
+{
+ "_lisez": "Rubrique, type et titre court des pages. Compteurs calculés par catalogue.py. Type « guide » : compté et affiché dans tous-les-guides.html ; « service » : le reste.",
+ "compteurs": {
+  "urls_publiques": 396,
+  "guides": 377,
+  "hors_ligne": 396
+ },
+ "pages": {
+  "accessibilite.html": {
+   "type": "service"
+  },
+  "accident-baignade-electrique-eau-inondee.html": {
+   "type": "guide",
+   "rubrique": "secours",
+   "titre": "Eau et danger électrique",
+   "publics": "reagir"
+  },
+  "accident-ecrasement-ensevelissement.html": {
+   "type": "guide",
+   "rubrique": "secours",
+   "titre": "Écrasement et ensevelissement",
+   "publics": "reagir"
+  },
+  "accident-industriel-nuage-toxique.html": {
+   "type": "guide",
+   "rubrique": "technologiques",
+   "titre": "Accident industriel et nuage toxique"
+  },
+  "accident-nucleaire-iode.html": {
+   "type": "guide",
+   "rubrique": "technologiques",
+   "titre": "Accident nucléaire et iode"
+  },
+  "accident-plongee-decompression-que-faire.html": {
+   "type": "guide",
+   "rubrique": "secours",
+   "titre": "Accident de plongée",
+   "publics": "reagir"
+  },
+  "accident-randonnee-montagne-secours.html": {
+   "type": "guide",
+   "rubrique": "secours",
+   "titre": "Accident en randonnée",
+   "publics": "reagir"
+  },
+  "accident-route-que-faire.html": {
+   "type": "guide",
+   "rubrique": "blessures",
+   "titre": "Accident de la route",
+   "publics": "reagir"
+  },
+  "affaissement-terrain-cavite-que-faire.html": {
+   "type": "guide",
+   "rubrique": "naturels",
+   "titre": "Que faire si un trou ou un affaissement apparaît soudainement dans mon terrain ?",
+   "publics": "reagir"
+  },
+  "affichage-hall-residence-securite.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Quelles informations afficher dans le hall d’une résidence ?"
+  },
+  "aidant-hospitalise-urgence-relais.html": {
+   "type": "guide",
+   "rubrique": "vulnerables",
+   "titre": "Aidant hospitalisé en urgence, qui prend le relais ?",
+   "publics": "fragiles"
+  },
+  "aide-application.html": {
+   "type": "service",
+   "titre": "Aide : l'application Tous prêts, hors ligne et installation"
+  },
+  "aide-domicile-interruption-crise.html": {
+   "type": "guide",
+   "rubrique": "vulnerables",
+   "titre": "Aide à domicile absente pendant une crise",
+   "publics": "reagir"
+  },
+  "aider-personne-sans-abri-grand-froid.html": {
+   "type": "guide",
+   "rubrique": "vulnerables",
+   "titre": "Comment aider une personne sans abri pendant une vague de froid ?"
+  },
+  "aides-financieres-sociales-apres-catastrophe.html": {
+   "type": "guide",
+   "rubrique": "apres",
+   "titre": "Aides après catastrophe",
+   "publics": "reagir"
+  },
+  "algues-vertes-danger-plage.html": {
+   "type": "guide",
+   "rubrique": "naturels",
+   "titre": "Quels sont les dangers des algues vertes échouées sur les plages ?",
+   "publics": "animaux"
+  },
+  "alimentation-equilibree-reserves-longue-duree.html": {
+   "type": "guide",
+   "rubrique": "alimentation",
+   "titre": "Alimentation et réserves",
+   "publics": "reagir"
+  },
+  "aliments-sans-cuisson-kit-urgence.html": {
+   "type": "guide",
+   "rubrique": "alimentation",
+   "titre": "Aliments sans cuisson"
+  },
+  "allaitement-lait-infantile-situation-urgence.html": {
+   "type": "guide",
+   "rubrique": "enfants",
+   "titre": "Alimentation du nourrisson",
+   "publics": "reagir"
+  },
+  "alzheimer-desorientation-crise-domicile.html": {
+   "type": "guide",
+   "rubrique": "vulnerables",
+   "titre": "Comment protéger une personne atteinte d’Alzheimer pendant une cris…"
+  },
+  "amiante-debris-toiture-sinistre-que-faire.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Que faire si une toiture ou des matériaux contenant de l'amiante so…"
+  },
+  "amputation-accidentelle-premiers-secours.html": {
+   "type": "guide",
+   "rubrique": "blessures",
+   "titre": "Amputation accidentelle",
+   "publics": "reagir"
+  },
+  "anticiper-s-entraider.html": {
+   "type": "service",
+   "titre": "Anticiper et s'entraider : se préparer ensemble, à son rythme"
+  },
+  "anticoagulants-blessure-saignement.html": {
+   "type": "guide",
+   "rubrique": "vulnerables",
+   "titre": "Anticoagulants et blessures",
+   "publics": "reagir"
+  },
+  "appareil-apnee-sommeil-ppc-coupure-courant.html": {
+   "type": "guide",
+   "rubrique": "vulnerables",
+   "titre": "Que faire avec un appareil PPC en cas de coupure de courant ?"
+  },
+  "appendicite-aigue-symptomes-urgence.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Appendicite",
+   "publics": "reagir"
+  },
+  "apres-tempete-arbres-toiture-deblaiement.html": {
+   "type": "guide",
+   "rubrique": "naturels",
+   "titre": "Que faire après une tempête pour sécuriser sa maison sans se blesse…"
+  },
+  "archives-urgence-cartes-documents-hors-ligne.html": {
+   "type": "guide",
+   "rubrique": "alerte",
+   "titre": "Archives d'urgence",
+   "publics": "reagir"
+  },
+  "argent-liquide-kit-urgence.html": {
+   "type": "guide",
+   "rubrique": "kit",
+   "titre": "Argent liquide"
+  },
+  "arnaque-kit-urgence-gratuit.html": {
+   "type": "guide",
+   "rubrique": "alerte",
+   "titre": "Arnaques au « kit gratuit »"
+  },
+  "arnaques-depannage-apres-sinistre.html": {
+   "type": "guide",
+   "rubrique": "apres",
+   "titre": "Arnaques au dépannage",
+   "publics": "reagir"
+  },
+  "arret-cardiaque-massage-defibrillateur.html": {
+   "type": "guide",
+   "rubrique": "secours",
+   "titre": "Arrêt cardiaque",
+   "publics": "reagir"
+  },
+  "assurance-incendie-habitation-indemnisation.html": {
+   "type": "guide",
+   "rubrique": "apres",
+   "titre": "Comment être indemnisé après un incendie de maison ?"
+  },
+  "assurance-tempete-grele-neige-indemnisation.html": {
+   "type": "guide",
+   "rubrique": "apres",
+   "titre": "Assurance tempête, grêle, neige",
+   "publics": "reagir"
+  },
+  "attaque-terroriste-que-faire.html": {
+   "type": "guide",
+   "rubrique": "technologiques",
+   "titre": "Attaque terroriste"
+  },
+  "autisme-troubles-cognitifs-evacuation-crise.html": {
+   "type": "guide",
+   "rubrique": "vulnerables",
+   "titre": "Autisme et évacuation",
+   "publics": "reagir"
+  },
+  "avalanche-prevention-alerte-secours.html": {
+   "type": "guide",
+   "rubrique": "naturels",
+   "titre": "Risque d'avalanche",
+   "publics": "reagir"
+  },
+  "baine-courant-arrachement-que-faire.html": {
+   "type": "guide",
+   "rubrique": "naturels",
+   "titre": "Comment réagir lorsqu’on est emporté par un courant marin ?"
+  },
+  "batardeau-protection-maison-inondation.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Comment empêcher l’eau d’entrer dans sa maison lors d’une inondatio…"
+  },
+  "batterie-externe-station-electrique.html": {
+   "type": "guide",
+   "rubrique": "energie",
+   "titre": "Batterie et station électrique"
+  },
+  "black-out-besoins-heure-par-heure-jour-par-jour.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "De quoi a-t-on besoin heure par heure et jour par jour pendant un b…"
+  },
+  "black-out-circulation-feux-carburant-deplacements.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Déplacements en black-out"
+  },
+  "black-out-espagne-portugal-28-avril-2025.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Quelles leçons tirer du black-out du 28 avril 2025 en Espagne et au…"
+  },
+  "black-out-immeuble-appartement-que-faire.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Black-out en immeuble"
+  },
+  "black-out-que-faire.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Black-out"
+  },
+  "black-out-tempetes-retour-experience-etats-unis.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Que nous apprennent les grandes coupures électriques provoquées par…"
+  },
+  "black-out-total-premieres-24-heures.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Premières 24 heures"
+  },
+  "blessure-oeil-corps-etranger.html": {
+   "type": "guide",
+   "rubrique": "blessures",
+   "titre": "Blessures de l'œil",
+   "publics": "reagir"
+  },
+  "bloque-ascenseur-que-faire.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Bloqué dans un ascenseur"
+  },
+  "botulisme-conserves-maison-prevention.html": {
+   "type": "guide",
+   "rubrique": "alimentation",
+   "titre": "Botulisme et conserves",
+   "publics": "reagir"
+  },
+  "bouteille-gaz-butane-propane-stockage.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Stockage du gaz",
+   "publics": "reagir"
+  },
+  "bronchiolite-detresse-respiratoire-bebe.html": {
+   "type": "guide",
+   "rubrique": "enfants",
+   "titre": "Bronchiolite du nourrisson",
+   "publics": "reagir"
+  },
+  "brulure-chimique-peau-yeux.html": {
+   "type": "guide",
+   "rubrique": "blessures",
+   "titre": "Brûlures chimiques",
+   "publics": "reagir"
+  },
+  "brulure-thermique-que-faire.html": {
+   "type": "guide",
+   "rubrique": "blessures",
+   "titre": "Brûlures thermiques",
+   "publics": "reagir"
+  },
+  "cable-electrique-tombe-sol-danger.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Câble électrique tombé au sol",
+   "publics": "reagir"
+  },
+  "cambriolage-que-faire-demarches.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Que faire après un cambriolage ?"
+  },
+  "camping-inondation-tempete-evacuation.html": {
+   "type": "guide",
+   "rubrique": "naturels",
+   "titre": "Inondation au camping",
+   "publics": "reagir"
+  },
+  "canicule-animaux-elevage-compagnie-protection.html": {
+   "type": "guide",
+   "rubrique": "naturels",
+   "titre": "Comment protéger les animaux domestiques et d'élevage pendant une c…"
+  },
+  "canicule-que-faire.html": {
+   "type": "guide",
+   "rubrique": "naturels",
+   "titre": "Canicule"
+  },
+  "catastrophe-etranger-francais-ariane.html": {
+   "type": "guide",
+   "rubrique": "technologiques",
+   "titre": "Catastrophe à l’étranger",
+   "publics": "reagir"
+  },
+  "catastrophe-naturelle-assurance-indemnisation.html": {
+   "type": "guide",
+   "rubrique": "apres",
+   "titre": "Assurance catastrophe naturelle",
+   "publics": "reagir"
+  },
+  "cellule-information-public-prefecture-cip.html": {
+   "type": "guide",
+   "rubrique": "alerte",
+   "titre": "À quoi sert une cellule d’information du public en préfecture ?"
+  },
+  "centre-accueil-regroupement-evacues-care.html": {
+   "type": "guide",
+   "rubrique": "apres",
+   "titre": "Comment fonctionne un centre d’accueil des personnes évacuées ?"
+  },
+  "charte-editoriale.html": {
+   "type": "service",
+   "titre": "Notre charte éditoriale : comment nous vérifions chaque conseil"
+  },
+  "chauffage-collectif-panne-immeuble.html": {
+   "type": "guide",
+   "rubrique": "energie",
+   "titre": "Que faire si le chauffage collectif de mon immeuble tombe en panne ?"
+  },
+  "checklist-kit-urgence-72h.html": {
+   "type": "guide",
+   "rubrique": "kit",
+   "titre": "Checklist à imprimer"
+  },
+  "checklist-sac-evacuation.html": {
+   "type": "guide",
+   "rubrique": "kit",
+   "titre": "Checklist du sac d’évacuation à imprimer"
+  },
+  "cheminee-poele-tirage-feu-conduit.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Feux de cheminée",
+   "publics": "reagir"
+  },
+  "chenilles-processionnaires-contact-que-faire.html": {
+   "type": "guide",
+   "rubrique": "blessures",
+   "titre": "Chenilles processionnaires : après un contact",
+   "publics": "reagir"
+  },
+  "chlordecone-antilles-prevention.html": {
+   "type": "guide",
+   "rubrique": "outremer",
+   "titre": "Comment limiter son exposition à la chlordécone aux Antilles ?"
+  },
+  "choc-anaphylactique-adrenaline.html": {
+   "type": "guide",
+   "rubrique": "secours",
+   "titre": "Allergie grave",
+   "publics": "reagir"
+  },
+  "chute-personne-agee-que-faire.html": {
+   "type": "guide",
+   "rubrique": "vulnerables",
+   "titre": "Chute d’une personne âgée",
+   "publics": "reagir"
+  },
+  "ciguatera-intoxication-poisson-tropical.html": {
+   "type": "guide",
+   "rubrique": "outremer",
+   "titre": "Comment reconnaître une intoxication à la ciguatera ?"
+  },
+  "colique-nephretique-calcul-renal-urgence.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Que faire en cas de colique néphrétique ?"
+  },
+  "combien-eau-stocker-par-personne.html": {
+   "type": "guide",
+   "rubrique": "eau",
+   "titre": "Combien d'eau stocker"
+  },
+  "commerce-tpe-coupure-prolongee-preparer.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Commerce et TPE face à une coupure prolongée",
+   "visuel": "graphique"
+  },
+  "communiquer-sans-reseau.html": {
+   "type": "guide",
+   "rubrique": "alerte",
+   "titre": "Communiquer sans réseau",
+   "publics": "famille"
+  },
+  "comprendre-s-informer.html": {
+   "type": "service",
+   "titre": "Comprendre et s'informer : le guide officiel, les mots, nos sources"
+  },
+  "confidentialite.html": {
+   "type": "service"
+  },
+  "confinement-que-faire.html": {
+   "type": "guide",
+   "rubrique": "technologiques",
+   "titre": "Confinement"
+  },
+  "conservation-eau-bouteille-longue-duree.html": {
+   "type": "guide",
+   "rubrique": "eau",
+   "titre": "Combien de temps peut-on conserver des bouteilles d’eau ?"
+  },
+  "convulsions-febriles-enfant.html": {
+   "type": "guide",
+   "rubrique": "enfants",
+   "titre": "Que faire si mon enfant convulse avec de la fièvre ?"
+  },
+  "coordonnees-gps-localiser-victime-hors-ligne.html": {
+   "type": "guide",
+   "rubrique": "alerte",
+   "titre": "Localisation hors ligne",
+   "publics": "reagir"
+  },
+  "coulee-de-boue-maison-que-faire.html": {
+   "type": "guide",
+   "rubrique": "naturels",
+   "titre": "Que faire si une coulée de boue menace ma maison ?"
+  },
+  "coup-de-chaleur-insolation.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Coup de chaleur",
+   "publics": "reagir"
+  },
+  "couper-gaz-eau-electricite.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Couper gaz, eau, électricité"
+  },
+  "coupure-approvisionnement-gaz.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Que faire en cas de coupure générale de gaz ?"
+  },
+  "coupure-eau-que-faire.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Coupure d'eau"
+  },
+  "coupure-electricite-prolongee-hiver-survivre.html": {
+   "type": "guide",
+   "rubrique": "energie",
+   "titre": "Comment survivre plusieurs jours sans électricité en plein hiver ?"
+  },
+  "coupure-electricite-que-faire.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Coupure d'électricité"
+  },
+  "couverture-de-survie.html": {
+   "type": "guide",
+   "rubrique": "secours",
+   "titre": "Couverture de survie"
+  },
+  "crise-asthme-difficulte-respiratoire.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Crise d'asthme",
+   "publics": "reagir"
+  },
+  "crise-epilepsie-convulsions.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Épilepsie et convulsions",
+   "publics": "reagir"
+  },
+  "crise-humanitaire-alimentation-abri-protection.html": {
+   "type": "guide",
+   "rubrique": "apres",
+   "titre": "Survie et protection"
+  },
+  "crise-humanitaire-eau-hygiene-cholera.html": {
+   "type": "guide",
+   "rubrique": "eau",
+   "titre": "Eau et choléra"
+  },
+  "crue-soudaine-randonnee-gorges.html": {
+   "type": "guide",
+   "rubrique": "naturels",
+   "titre": "Comment éviter d’être piégé par une montée des eaux en randonnée dans une gorge ?",
+   "publics": "reagir"
+  },
+  "cueillette-plantes-champignons-intoxication.html": {
+   "type": "guide",
+   "rubrique": "alimentation",
+   "titre": "Cueillette et intoxications",
+   "publics": "reagir"
+  },
+  "cuisson-economie-eau-combustible.html": {
+   "type": "guide",
+   "rubrique": "alimentation",
+   "titre": "Cuisson économique",
+   "publics": "reagir"
+  },
+  "cyanobacteries-baignade-chien-danger.html": {
+   "type": "guide",
+   "rubrique": "eau",
+   "titre": "Cyanobactéries et baignade",
+   "publics": "reagir"
+  },
+  "cyberattaque-banque-que-faire-se-preparer.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Cyberattaque de votre banque",
+   "publics": "reagir"
+  },
+  "cyberattaque-dangers-vie-sante.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Cyberattaque : quels dangers pour la vie et la santé ?",
+   "publics": "reagir"
+  },
+  "cyberattaque-distributeurs-supermarches-essence.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Cyberattaque : distributeurs, supermarchés et essence",
+   "publics": "reagir"
+  },
+  "cyberattaque-massive-scenario-heure-par-heure.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Cyberattaque en France : le scénario heure par heure",
+   "publics": "reagir"
+  },
+  "cyberattaque-particulier-premiers-reflexes.html": {
+   "type": "guide",
+   "rubrique": "technologiques",
+   "titre": "Que faire immédiatement si vous êtes victime d'une cyberattaque ?"
+  },
+  "cyberattaque-que-faire.html": {
+   "type": "guide",
+   "rubrique": "technologiques",
+   "titre": "Cyberattaque"
+  },
+  "cyclone-que-faire.html": {
+   "type": "guide",
+   "rubrique": "outremer",
+   "titre": "Cyclone",
+   "publics": "outremer"
+  },
+  "dangers-cyberattaques-consequences.html": {
+   "type": "guide",
+   "rubrique": "technologiques",
+   "titre": "Cyberattaque massive : dangers, conséquences et que faire",
+   "publics": "reagir"
+  },
+  "dates-peremption-dlc-ddm-stock-alimentaire.html": {
+   "type": "guide",
+   "rubrique": "alimentation",
+   "titre": "Dates de conservation",
+   "publics": "reagir"
+  },
+  "deces-domicile-situation-crise-demarches.html": {
+   "type": "guide",
+   "rubrique": "apres",
+   "titre": "Décès à domicile",
+   "publics": "reagir"
+  },
+  "dechets-menagers-interruption-collecte.html": {
+   "type": "guide",
+   "rubrique": "eau",
+   "titre": "Gestion des déchets",
+   "publics": "reagir"
+  },
+  "defibrillateur-trouver-proximite.html": {
+   "type": "guide",
+   "rubrique": "secours",
+   "titre": "Comment trouver un défibrillateur près de chez soi ?"
+  },
+  "degagement-urgence-victime-danger-immediat.html": {
+   "type": "guide",
+   "rubrique": "secours",
+   "titre": "Dégagement d'urgence",
+   "publics": "reagir"
+  },
+  "degat-des-eaux-assurance-constat.html": {
+   "type": "guide",
+   "rubrique": "apres",
+   "titre": "Comment déclarer un dégât des eaux à son assurance ?"
+  },
+  "delestage-electrique-ecowatt.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Comment savoir si une coupure électrique est programmée ?"
+  },
+  "demarches-administratives-argent-sans-internet.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Comment faire ses démarches administratives et gérer son argent pen…"
+  },
+  "dengue-chikungunya-outre-mer.html": {
+   "type": "guide",
+   "rubrique": "outremer",
+   "titre": "Dengue et chikungunya",
+   "publics": "outremer"
+  },
+  "deshydratation-severe-adulte-enfant.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Déshydratation sévère",
+   "publics": "reagir"
+  },
+  "detecteur-de-fumee.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Détecteur de fumée"
+  },
+  "diagnostic-suis-je-pret.html": {
+   "type": "guide",
+   "rubrique": "kit",
+   "titre": "Test : suis-je prêt ?"
+  },
+  "dialyse-interruption-soins-urgence.html": {
+   "type": "guide",
+   "rubrique": "vulnerables",
+   "titre": "Interruption de dialyse",
+   "publics": "reagir"
+  },
+  "diarrhee-vomissements-rehydratation-orale.html": {
+   "type": "guide",
+   "rubrique": "enfants",
+   "titre": "Diarrhée et vomissements",
+   "publics": "reagir"
+  },
+  "disjoncteur-saute-panne-electrique.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Que faire quand le disjoncteur saute sans arrêt ?"
+  },
+  "documents-identite-perdus-detruits-sinistre.html": {
+   "type": "guide",
+   "rubrique": "apres",
+   "titre": "Papiers d'identité perdus",
+   "publics": "reagir"
+  },
+  "documents-papier-a-imprimer-avant-coupure.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Documents à imprimer",
+   "publics": "reagir"
+  },
+  "doigt-coince-porte-ongle-ecrase.html": {
+   "type": "guide",
+   "rubrique": "blessures",
+   "titre": "Que faire après s’être coincé un doigt dans une porte ?"
+  },
+  "douleur-abdominale-aigue-signes-graves.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Douleur abdominale aiguë",
+   "publics": "reagir"
+  },
+  "drepanocytose-crise-douleur-urgence.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Crise de drépanocytose",
+   "publics": "reagir"
+  },
+  "droit-de-retrait-catastrophe-intemperies.html": {
+   "type": "guide",
+   "rubrique": "naturels",
+   "titre": "Puis-je exercer mon droit de retrait en cas de catastrophe ou d’intempéries ?",
+   "publics": "reagir"
+  },
+  "eau-contamination-chimique-metaux.html": {
+   "type": "guide",
+   "rubrique": "eau",
+   "titre": "Pollution chimique de l'eau",
+   "publics": "reagir"
+  },
+  "eau-pluie-recuperation-usages-sanitaires.html": {
+   "type": "guide",
+   "rubrique": "eau",
+   "titre": "Récupération d'eau de pluie",
+   "publics": "reagir"
+  },
+  "eau-puits-source-potabilite-risques.html": {
+   "type": "guide",
+   "rubrique": "eau",
+   "titre": "Eau de puits et sources",
+   "publics": "reagir"
+  },
+  "eau-robinet-non-potable-alerte-ars.html": {
+   "type": "guide",
+   "rubrique": "eau",
+   "titre": "Eau du robinet non potable",
+   "publics": "reagir"
+  },
+  "eaux-usees-refoulement-egouts.html": {
+   "type": "guide",
+   "rubrique": "eau",
+   "titre": "Refoulement des égouts",
+   "publics": "reagir"
+  },
+  "electrocution-accident-electrique.html": {
+   "type": "guide",
+   "rubrique": "blessures",
+   "titre": "Accident électrique",
+   "publics": "reagir"
+  },
+  "emeutes-violences-urbaines-couvre-feu.html": {
+   "type": "guide",
+   "rubrique": "technologiques",
+   "titre": "Violences urbaines",
+   "publics": "reagir"
+  },
+  "enfant-avale-objet-corps-etranger.html": {
+   "type": "guide",
+   "rubrique": "enfants",
+   "titre": "Que faire si mon enfant a avalé un objet ?"
+  },
+  "enfant-chute-fenetre-balcon-prevention.html": {
+   "type": "guide",
+   "rubrique": "enfants",
+   "titre": "Chute d’un enfant par la fenêtre",
+   "publics": "reagir"
+  },
+  "enfant-danger-maltraitance-119.html": {
+   "type": "guide",
+   "rubrique": "enfants",
+   "titre": "Comment signaler un enfant en danger ou victime de maltraitance ?"
+  },
+  "enfant-enferme-voiture-chaleur.html": {
+   "type": "guide",
+   "rubrique": "enfants",
+   "titre": "Enfant enfermé en voiture",
+   "publics": "reagir"
+  },
+  "enfant-objet-coince-nez-oreille.html": {
+   "type": "guide",
+   "rubrique": "enfants",
+   "titre": "Que faire si un enfant a un objet coincé dans le nez ou l’oreille ?"
+  },
+  "enfant-pendu-strangulation-accidentelle.html": {
+   "type": "guide",
+   "rubrique": "enfants",
+   "titre": "Strangulation accidentelle",
+   "publics": "reagir"
+  },
+  "enfants-ecole-coupure-internet.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Enfants et école sans Internet",
+   "publics": "reagir"
+  },
+  "entorse-luxation-traumatisme-articulaire.html": {
+   "type": "guide",
+   "rubrique": "blessures",
+   "titre": "Entorses et luxations",
+   "publics": "reagir"
+  },
+  "entraide-voisins-crise.html": {
+   "type": "guide",
+   "rubrique": "alerte",
+   "titre": "Entraide entre voisins",
+   "publics": "fragiles"
+  },
+  "epidemie-pandemie-que-faire.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Épidémie et pandémie",
+   "publics": "reagir"
+  },
+  "eruption-volcanique-que-faire.html": {
+   "type": "guide",
+   "rubrique": "outremer",
+   "titre": "Éruption volcanique",
+   "publics": "outremer"
+  },
+  "escarres-prevention-personne-alitee.html": {
+   "type": "guide",
+   "rubrique": "vulnerables",
+   "titre": "Prévention des escarres",
+   "publics": "reagir"
+  },
+  "etat-des-risques-achat-location-logement.html": {
+   "type": "guide",
+   "rubrique": "alerte",
+   "titre": "Comment lire l’état des risques avant d’acheter ou de louer un logement ?"
+  },
+  "etouffement-adulte-enfant.html": {
+   "type": "guide",
+   "rubrique": "secours",
+   "titre": "Étouffement adulte enfant",
+   "publics": "reagir"
+  },
+  "etouffement-bebe-nourrisson.html": {
+   "type": "guide",
+   "rubrique": "enfants",
+   "titre": "Étouffement du bébé",
+   "publics": "reagir"
+  },
+  "evacuation-domicile-ordre-prefecture.html": {
+   "type": "guide",
+   "rubrique": "alerte",
+   "titre": "Que faire en cas d’ordre d’évacuation de son domicile ?"
+  },
+  "evacuation-personne-mobilite-reduite.html": {
+   "type": "guide",
+   "rubrique": "vulnerables",
+   "titre": "Évacuation et handicap",
+   "publics": "reagir"
+  },
+  "extincteur-maison-choisir-utiliser.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Choisir un extincteur",
+   "publics": "reagir"
+  },
+  "fauteuil-roulant-electrique-panne.html": {
+   "type": "guide",
+   "rubrique": "vulnerables",
+   "titre": "Que faire si mon fauteuil roulant électrique tombe en panne ?"
+  },
+  "faux-conseiller-bancaire-que-faire.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Faux conseiller bancaire",
+   "publics": "reagir"
+  },
+  "fermeture-cols-puy-de-dome-inforoute.html": {
+   "type": "guide",
+   "rubrique": "naturels",
+   "titre": "Comment vérifier les fermetures de cols dans le Puy-de-Dôme ?",
+   "publics": "voiture"
+  },
+  "feu-casserole-debut-incendie.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Feu de casserole"
+  },
+  "feu-de-foret-que-faire.html": {
+   "type": "guide",
+   "rubrique": "naturels",
+   "titre": "Feu de forêt"
+  },
+  "fievre-adulte-enfant-mesures-surveillance.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Fièvre et surveillance",
+   "publics": "reagir"
+  },
+  "fievre-nourrisson-moins-trois-mois.html": {
+   "type": "guide",
+   "rubrique": "enfants",
+   "titre": "Fièvre du nourrisson",
+   "publics": "reagir"
+  },
+  "fissures-batiment-risque-effondrement.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Fissures et effondrement",
+   "publics": "reagir"
+  },
+  "formation-premiers-secours-psc.html": {
+   "type": "guide",
+   "rubrique": "secours",
+   "titre": "Où passer une formation aux premiers secours ?"
+  },
+  "fortes-chaleurs-travail.html": {
+   "type": "guide",
+   "rubrique": "naturels",
+   "titre": "Chaleur au travail",
+   "publics": "reagir"
+  },
+  "foule-mouvement-panique-ecrasement.html": {
+   "type": "guide",
+   "rubrique": "technologiques",
+   "titre": "Mouvements de foule",
+   "publics": "reagir"
+  },
+  "fr-alert-que-faire.html": {
+   "type": "guide",
+   "rubrique": "alerte",
+   "titre": "Alerte FR-Alert"
+  },
+  "fracture-ouverte-fermee-immobilisation.html": {
+   "type": "guide",
+   "rubrique": "blessures",
+   "titre": "Fractures et immobilisation",
+   "publics": "reagir"
+  },
+  "frigo-congelateur-coupure-electricite.html": {
+   "type": "guide",
+   "rubrique": "alimentation",
+   "titre": "Frigo et congélateur"
+  },
+  "fuite-donnees-personnelles-que-faire.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Fuite de données personnelles",
+   "publics": "reagir"
+  },
+  "fuite-eau-importante-logement.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Que faire en cas de grosse fuite d’eau dans la maison ?"
+  },
+  "fuite-gaz-odeur-gaz-que-faire.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Fuite de gaz",
+   "publics": "reagir"
+  },
+  "garde-enfants-parents-separes-crise.html": {
+   "type": "guide",
+   "rubrique": "enfants",
+   "titre": "Comment gérer la garde d'un enfant entre parents séparés pendant un…"
+  },
+  "gel-canalisations-degel-fuite-eau.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Gel des canalisations",
+   "publics": "reagir"
+  },
+  "gelures-extremites-premiers-secours.html": {
+   "type": "guide",
+   "rubrique": "blessures",
+   "titre": "Gelures des extrémités",
+   "publics": "reagir"
+  },
+  "generateur-electrique-panneau-solaire.html": {
+   "type": "guide",
+   "rubrique": "energie",
+   "titre": "Générateur électrique et panneau solaire"
+  },
+  "georisques-risques-adresse-maison.html": {
+   "type": "guide",
+   "rubrique": "alerte",
+   "titre": "Comment connaître les risques naturels et technologiques à mon adre…"
+  },
+  "gerer-stress-crise.html": {
+   "type": "guide",
+   "rubrique": "alerte",
+   "titre": "Gérer le stress en crise",
+   "publics": "famille"
+  },
+  "gestes-premiers-secours-urgence.html": {
+   "type": "guide",
+   "rubrique": "secours",
+   "titre": "Gestes de premiers secours",
+   "publics": "reagir"
+  },
+  "glissement-terrain-effondrement-eboulement.html": {
+   "type": "guide",
+   "rubrique": "naturels",
+   "titre": "Mouvements de terrain",
+   "publics": "reagir"
+  },
+  "glossaire-preparation-crise.html": {
+   "type": "guide",
+   "rubrique": "alerte",
+   "titre": "Glossaire"
+  },
+  "grele-proteger-maison-voiture.html": {
+   "type": "guide",
+   "rubrique": "naturels",
+   "titre": "Comment protéger sa maison et sa voiture de la grêle ?"
+  },
+  "grippe-aviaire-oiseaux-morts-basse-cour.html": {
+   "type": "guide",
+   "rubrique": "naturels",
+   "titre": "Que faire si vous trouvez un oiseau mort ou suspectez la grippe avi…"
+  },
+  "grossesse-extra-uterine-symptomes-urgence.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Grossesse extra-utérine",
+   "publics": "reagir"
+  },
+  "grossesse-preparation-kit-urgence.html": {
+   "type": "guide",
+   "rubrique": "vulnerables",
+   "titre": "Comment se préparer à une catastrophe pendant la grossesse ?"
+  },
+  "groupe-electrogene-securite.html": {
+   "type": "guide",
+   "rubrique": "energie",
+   "titre": "Groupe électrogène"
+  },
+  "guide-tous-responsables-resume.html": {
+   "type": "guide",
+   "rubrique": "kit",
+   "titre": "Le guide résumé"
+  },
+  "hameconnage-sms-mail-que-faire.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Hameçonnage : j’ai cliqué",
+   "publics": "reagir"
+  },
+  "hebergement-urgence-sans-logement-apres-sinistre.html": {
+   "type": "guide",
+   "rubrique": "apres",
+   "titre": "Hébergement d'urgence",
+   "publics": "reagir"
+  },
+  "hemorragie-compression-garrot.html": {
+   "type": "guide",
+   "rubrique": "secours",
+   "titre": "Hémorragie et garrot",
+   "publics": "reagir"
+  },
+  "hemorragie-grossesse-post-partum.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Hémorragies obstétricales",
+   "publics": "reagir"
+  },
+  "hygiene-corporelle-sans-douche.html": {
+   "type": "guide",
+   "rubrique": "eau",
+   "titre": "Comment se laver sans eau courante ?"
+  },
+  "hyperglycemie-acidocetose-diabetique.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Hyperglycémie et acidocétose",
+   "publics": "reagir"
+  },
+  "hypoglycemie-diabete-urgence.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Hypoglycémie et diabète",
+   "publics": "reagir"
+  },
+  "hypothermie-rechauffement-secours.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Hypothermie et secours",
+   "publics": "reagir"
+  },
+  "incendie-batterie-lithium-trottinette.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Incendie de batterie",
+   "publics": "reagir"
+  },
+  "incendie-habitation-evacuation.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Incendie d'habitation",
+   "publics": "reagir"
+  },
+  "incendie-hotel-que-faire.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Que faire si un incendie se déclare dans un hôtel ?"
+  },
+  "incendie-panne-tunnel-routier.html": {
+   "type": "guide",
+   "rubrique": "technologiques",
+   "titre": "Incendie dans un tunnel",
+   "publics": "reagir"
+  },
+  "incendie-voiture-que-faire.html": {
+   "type": "guide",
+   "rubrique": "secours",
+   "titre": "Que faire si ma voiture prend feu en roulant, y compris une voiture électrique ?"
+  },
+  "indemnisation-coupure-electricite.html": {
+   "type": "guide",
+   "rubrique": "apres",
+   "titre": "Indemnisation d’une coupure",
+   "publics": "reagir"
+  },
+  "index.html": {
+   "type": "service",
+   "modifie": "2026-12-22"
+  },
+  "infection-urinaire-pyelonephrite-urgence.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Infections urinaires",
+   "publics": "reagir"
+  },
+  "ingestion-pile-bouton-aimant-enfant.html": {
+   "type": "guide",
+   "rubrique": "enfants",
+   "titre": "Piles et aimants",
+   "publics": "reagir"
+  },
+  "inhalation-fumees-incendie.html": {
+   "type": "guide",
+   "rubrique": "blessures",
+   "titre": "Inhalation de fumées",
+   "publics": "reagir"
+  },
+  "inondation-que-faire.html": {
+   "type": "guide",
+   "rubrique": "naturels",
+   "titre": "Inondation"
+  },
+  "insuffisance-surrenale-aigue-urgence.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Insuffisance surrénale aiguë",
+   "publics": "reagir"
+  },
+  "insuline-conservation-sans-refrigerateur.html": {
+   "type": "guide",
+   "rubrique": "vulnerables",
+   "titre": "Conservation de l'insuline",
+   "publics": "reagir"
+  },
+  "interruption-oxygene-medical-respirateur.html": {
+   "type": "guide",
+   "rubrique": "vulnerables",
+   "titre": "Assistance respiratoire",
+   "publics": "reagir"
+  },
+  "intoxication-alimentaire-rappel-produits.html": {
+   "type": "guide",
+   "rubrique": "alimentation",
+   "titre": "Intoxication alimentaire",
+   "publics": "reagir"
+  },
+  "intoxication-produits-menagers-centre-antipoison.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Intoxication domestique",
+   "publics": "reagir"
+  },
+  "ischemie-aigue-jambe-pied-froid-urgence.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Jambe froide et douloureuse",
+   "publics": "reagir"
+  },
+  "isole-plusieurs-jours-apres-tempete.html": {
+   "type": "guide",
+   "rubrique": "naturels",
+   "titre": "Comment survivre plusieurs jours lorsqu'on est isolé après une temp…"
+  },
+  "jerricans-nettoyage-desinfection-eau.html": {
+   "type": "guide",
+   "rubrique": "eau",
+   "titre": "Jerricans d'eau potable",
+   "publics": "reagir"
+  },
+  "kit-7-jours-strategie-europeenne-72h.html": {
+   "type": "guide",
+   "rubrique": "kit",
+   "titre": "Tenir 7 jours"
+  },
+  "kit-de-survie-72h-pas-cher.html": {
+   "type": "guide",
+   "rubrique": "kit",
+   "titre": "Un kit pas cher"
+  },
+  "kit-de-survie-72h.html": {
+   "type": "guide",
+   "rubrique": "kit",
+   "titre": "Kit de survie 72 h : la liste"
+  },
+  "kit-de-survie-gouvernement-pdf.html": {
+   "type": "guide",
+   "rubrique": "kit",
+   "titre": "Le guide officiel en PDF"
+  },
+  "kit-de-survie-tout-pret-comment-choisir.html": {
+   "type": "guide",
+   "rubrique": "kit",
+   "titre": "Kit de survie tout prêt : comment savoir s'il vaut le coup ?"
+  },
+  "kit-urgence-72h-famille-appartement-voiture.html": {
+   "type": "guide",
+   "rubrique": "kit",
+   "titre": "Famille, appartement, voiture",
+   "publics": "famille voiture"
+  },
+  "kit-urgence-72h-gouvernement.html": {
+   "type": "guide",
+   "rubrique": "kit",
+   "titre": "Ce que dit le guide de l'État"
+  },
+  "kit-urgence-animaux.html": {
+   "type": "guide",
+   "rubrique": "kit",
+   "titre": "Un chien, un chat",
+   "publics": "animaux"
+  },
+  "kit-urgence-bebe.html": {
+   "type": "guide",
+   "rubrique": "enfants",
+   "titre": "Avec un bébé",
+   "publics": "famille"
+  },
+  "kit-urgence-enfants-ecole.html": {
+   "type": "guide",
+   "rubrique": "enfants",
+   "titre": "Les enfants et l'école",
+   "publics": "famille"
+  },
+  "kit-urgence-guadeloupe.html": {
+   "type": "guide",
+   "rubrique": "outremer",
+   "titre": "Guadeloupe",
+   "publics": "outremer"
+  },
+  "kit-urgence-guyane.html": {
+   "type": "guide",
+   "rubrique": "outremer",
+   "titre": "Guyane",
+   "publics": "outremer"
+  },
+  "kit-urgence-handicap.html": {
+   "type": "guide",
+   "rubrique": "vulnerables",
+   "titre": "Handicap",
+   "publics": "fragiles"
+  },
+  "kit-urgence-la-reunion.html": {
+   "type": "guide",
+   "rubrique": "outremer",
+   "titre": "La Réunion",
+   "publics": "outremer"
+  },
+  "kit-urgence-martinique.html": {
+   "type": "guide",
+   "rubrique": "outremer",
+   "titre": "Martinique",
+   "publics": "outremer"
+  },
+  "kit-urgence-mayotte.html": {
+   "type": "guide",
+   "rubrique": "outremer",
+   "titre": "Mayotte",
+   "publics": "outremer"
+  },
+  "kit-urgence-nac-lapin-oiseau.html": {
+   "type": "guide",
+   "rubrique": "kit",
+   "titre": "Comment préparer ses lapins, oiseaux et autres NAC à une évacuation ?",
+   "publics": "animaux"
+  },
+  "kit-urgence-nouvelle-caledonie.html": {
+   "type": "guide",
+   "rubrique": "outremer",
+   "titre": "Kit d’urgence Nouvelle-Calédonie",
+   "publics": "reagir"
+  },
+  "kit-urgence-par-departement.html": {
+   "type": "service"
+  },
+  "kit-urgence-personne-agee.html": {
+   "type": "guide",
+   "rubrique": "vulnerables",
+   "titre": "Une personne âgée",
+   "publics": "fragiles"
+  },
+  "kit-urgence-petit-appartement-studio.html": {
+   "type": "guide",
+   "rubrique": "kit",
+   "titre": "Comment préparer son kit d'urgence quand on vit dans un petit appartement ?"
+  },
+  "kit-urgence-polynesie-francaise.html": {
+   "type": "guide",
+   "rubrique": "outremer",
+   "titre": "Kit d’urgence Polynésie française",
+   "publics": "reagir"
+  },
+  "kit-urgence-saint-martin-saint-barthelemy.html": {
+   "type": "guide",
+   "rubrique": "outremer",
+   "titre": "Saint-Martin et Saint-Barthélemy",
+   "publics": "outremer"
+  },
+  "kit-urgence-saint-pierre-et-miquelon.html": {
+   "type": "guide",
+   "rubrique": "outremer",
+   "titre": "Kit d’urgence Saint-Pierre-et-Miquelon",
+   "publics": "reagir"
+  },
+  "kit-urgence-travail-bureau.html": {
+   "type": "guide",
+   "rubrique": "kit",
+   "titre": "Que prévoir dans un kit d’urgence au travail ?"
+  },
+  "kit-urgence-voiture.html": {
+   "type": "guide",
+   "rubrique": "kit",
+   "titre": "La voiture",
+   "publics": "voiture"
+  },
+  "kit-urgence-wallis-et-futuna.html": {
+   "type": "guide",
+   "rubrique": "outremer",
+   "titre": "Kit d’urgence Wallis-et-Futuna",
+   "publics": "reagir"
+  },
+  "lampe-frontale-lanterne-kit-urgence.html": {
+   "type": "guide",
+   "rubrique": "energie",
+   "titre": "Lampe frontale et lanterne"
+  },
+  "laryngite-enfant-detresse-respiratoire-urgence.html": {
+   "type": "guide",
+   "rubrique": "enfants",
+   "titre": "Laryngite de l’enfant",
+   "publics": "reagir"
+  },
+  "lavage-mains-hygiene-sans-eau-courante.html": {
+   "type": "guide",
+   "rubrique": "eau",
+   "titre": "Hygiène sans eau courante",
+   "publics": "reagir"
+  },
+  "laver-linge-sans-electricite.html": {
+   "type": "guide",
+   "rubrique": "eau",
+   "titre": "Comment laver son linge sans machine à laver ?"
+  },
+  "legionelles-eau-chaude-apres-absence.html": {
+   "type": "guide",
+   "rubrique": "eau",
+   "titre": "Légionelles après une absence",
+   "publics": "reagir"
+  },
+  "leptospirose-inondation-outre-mer.html": {
+   "type": "guide",
+   "rubrique": "outremer",
+   "titre": "Comment reconnaître et éviter la leptospirose après une inondation ?"
+  },
+  "licence-visuels.html": {
+   "type": "service",
+   "titre": "Droits d'auteur et réutilisation des contenus"
+  },
+  "lire-dicrim-commune.html": {
+   "type": "guide",
+   "rubrique": "alerte",
+   "titre": "Comment lire le DICRIM de sa commune ?"
+  },
+  "lire-ppri-zone-inondable.html": {
+   "type": "guide",
+   "rubrique": "naturels",
+   "titre": "Comment lire un plan de prévention du risque inondation (PPRI) ?"
+  },
+  "logement-alarme-domotique-coupure-internet.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Alarme et domotique sans Internet",
+   "publics": "reagir"
+  },
+  "mal-de-tete-brutal-urgence.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Quand un mal de tête devient-il dangereux ?"
+  },
+  "malaise-cardiaque-avc-reconnaitre.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Infarctus et AVC",
+   "publics": "reagir"
+  },
+  "malaise-vagal-que-faire.html": {
+   "type": "guide",
+   "rubrique": "secours",
+   "titre": "Que faire en cas de malaise vagal ?"
+  },
+  "medecin-de-garde-soins-non-programmes.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Médecin de garde",
+   "publics": "reagir"
+  },
+  "medicaments-automedication-sans-medecin.html": {
+   "type": "guide",
+   "rubrique": "vulnerables",
+   "titre": "Automédication et précautions",
+   "publics": "reagir"
+  },
+  "medicaments-chaleur-canicule-conservation.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Comment conserver ses médicaments pendant une canicule ?"
+  },
+  "medicaments-traitement-crise.html": {
+   "type": "guide",
+   "rubrique": "vulnerables",
+   "titre": "Médicaments et traitements en crise",
+   "publics": "fragiles"
+  },
+  "mega-incendie-evacuation-massive.html": {
+   "type": "guide",
+   "rubrique": "naturels",
+   "titre": "Que faire face à un méga-incendie et à une évacuation massive ?",
+   "publics": "reagir"
+  },
+  "meningite-symptomes-urgence.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Méningite et urgence",
+   "publics": "reagir"
+  },
+  "mentions-legales.html": {
+   "type": "service"
+  },
+  "meteo-des-forets-risque-incendie.html": {
+   "type": "guide",
+   "rubrique": "naturels",
+   "titre": "Comment utiliser la Météo des forêts avant une sortie ?"
+  },
+  "mites-alimentaires-charancons-proteger-stock.html": {
+   "type": "guide",
+   "rubrique": "alimentation",
+   "titre": "Comment protéger ses réserves alimentaires des insectes ?"
+  },
+  "moisissures-logement-humide-decontamination.html": {
+   "type": "guide",
+   "rubrique": "apres",
+   "titre": "Humidité et moisissures",
+   "publics": "reagir"
+  },
+  "monoxyde-de-carbone-detecteur.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Détecteur de monoxyde de carbone"
+  },
+  "morsure-tique-que-faire.html": {
+   "type": "guide",
+   "rubrique": "blessures",
+   "titre": "Que faire après une morsure de tique ?",
+   "publics": "famille animaux"
+  },
+  "morsures-piqures-que-faire.html": {
+   "type": "guide",
+   "rubrique": "blessures",
+   "titre": "Morsures et piqûres",
+   "publics": "reagir"
+  },
+  "multiprise-rallonge-danger-incendie.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Quels sont les dangers des multiprises et des rallonges électriques ?"
+  },
+  "neige-verglas-deplacements-securite.html": {
+   "type": "guide",
+   "rubrique": "naturels",
+   "titre": "Neige et verglas",
+   "publics": "reagir"
+  },
+  "noyade-prevention-premiers-secours.html": {
+   "type": "guide",
+   "rubrique": "secours",
+   "titre": "Noyade",
+   "publics": "reagir"
+  },
+  "numeros-urgence-france.html": {
+   "type": "guide",
+   "rubrique": "alerte",
+   "titre": "Quels sont les numéros d’urgence en France ?"
+  },
+  "objet-suspect-munition-decouverte.html": {
+   "type": "guide",
+   "rubrique": "technologiques",
+   "titre": "Que faire si l’on découvre un objet suspect ou une ancienne munitio…"
+  },
+  "occlusion-intestinale-aigue-symptomes-urgence.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Occlusion intestinale",
+   "publics": "reagir"
+  },
+  "orage-violent-foudre-tornade.html": {
+   "type": "guide",
+   "rubrique": "naturels",
+   "titre": "Orage et tornade",
+   "publics": "reagir"
+  },
+  "orientation-carte-boussole-sans-gps.html": {
+   "type": "guide",
+   "rubrique": "alerte",
+   "titre": "Orientation sans GPS",
+   "publics": "reagir"
+  },
+  "pai-changement-ecole-continuite.html": {
+   "type": "guide",
+   "rubrique": "enfants",
+   "titre": "Comment assurer la continuité du PAI lors d’un changement d’école ?",
+   "publics": "famille"
+  },
+  "palpitations-cardiaques-tachycardie.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Que faire quand le cœur bat trop vite ?"
+  },
+  "paludisme-guyane-prevention-urgence.html": {
+   "type": "guide",
+   "rubrique": "outremer",
+   "titre": "Que faire en cas de suspicion de paludisme en Guyane ?"
+  },
+  "panne-autoroute-que-faire.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Panne sur autoroute",
+   "publics": "reagir"
+  },
+  "panne-numerique-cyberattaque-72h.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Panne numérique : tenir 72 h"
+  },
+  "panne-paiements-bancaires-droits-solutions.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Panne des paiements",
+   "publics": "reagir"
+  },
+  "panne-telecommunications-internet.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Panne de télécommunications",
+   "publics": "reagir"
+  },
+  "panneaux-solaires-coupure-reseau.html": {
+   "type": "guide",
+   "rubrique": "energie",
+   "titre": "Les panneaux solaires fonctionnent-ils pendant une coupure de coura…"
+  },
+  "parking-souterrain-inondation.html": {
+   "type": "guide",
+   "rubrique": "naturels",
+   "titre": "Pourquoi ne faut-il pas descendre dans un parking souterrain pendant une inondation ?"
+  },
+  "participer-exercice-communal-crise.html": {
+   "type": "guide",
+   "rubrique": "alerte",
+   "titre": "Comment participer à un exercice communal de crise ?"
+  },
+  "passage-niveau-voiture-bloquee-urgence.html": {
+   "type": "guide",
+   "rubrique": "technologiques",
+   "titre": "Que faire si votre voiture est bloquée sur un passage à niveau ?"
+  },
+  "patient-haut-risque-vital-enedis-ars.html": {
+   "type": "guide",
+   "rubrique": "vulnerables",
+   "titre": "Comment se déclarer patient à haut risque vital auprès d’Enedis ?"
+  },
+  "penurie-alimentaire-approvisionnement.html": {
+   "type": "guide",
+   "rubrique": "alimentation",
+   "titre": "Approvisionnement alimentaire",
+   "publics": "reagir"
+  },
+  "penurie-carburant-essence-gazole-que-faire.html": {
+   "type": "guide",
+   "rubrique": "energie",
+   "titre": "Que faire en cas de pénurie d'essence ou de gazole en France ?"
+  },
+  "personne-agee-confusion-aigue-delirium.html": {
+   "type": "guide",
+   "rubrique": "vulnerables",
+   "titre": "Confusion aiguë",
+   "publics": "reagir"
+  },
+  "personne-dependante-teleassistance-coupure-internet.html": {
+   "type": "guide",
+   "rubrique": "vulnerables",
+   "titre": "Téléassistance sans Internet",
+   "publics": "reagir"
+  },
+  "personne-disparue-crise.html": {
+   "type": "guide",
+   "rubrique": "alerte",
+   "titre": "Rechercher un proche",
+   "publics": "reagir"
+  },
+  "personne-inconsciente-position-laterale-securite.html": {
+   "type": "guide",
+   "rubrique": "secours",
+   "titre": "Perte de connaissance",
+   "publics": "reagir"
+  },
+  "perte-brutale-vision-urgence-ophtalmologique.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Perte brutale de la vue",
+   "publics": "reagir"
+  },
+  "pharmacie-fermee-ordonnance-renouvellement.html": {
+   "type": "guide",
+   "rubrique": "vulnerables",
+   "titre": "Pharmacie et ordonnance",
+   "publics": "reagir"
+  },
+  "phlebite-embolie-pulmonaire-symptomes.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Comment reconnaître une phlébite ou une embolie pulmonaire ?"
+  },
+  "piles-kit-urgence.html": {
+   "type": "guide",
+   "rubrique": "energie",
+   "titre": "Les piles"
+  },
+  "piscine-securite-enfant-prevention-noyade.html": {
+   "type": "guide",
+   "rubrique": "enfants",
+   "titre": "Sécurité de la piscine",
+   "publics": "reagir"
+  },
+  "plaie-desinfection-pansement-infection.html": {
+   "type": "guide",
+   "rubrique": "blessures",
+   "titre": "Soins des plaies",
+   "publics": "reagir"
+  },
+  "plaie-thoracique-traumatisme-poitrine.html": {
+   "type": "guide",
+   "rubrique": "blessures",
+   "titre": "Traumatisme du thorax",
+   "publics": "reagir"
+  },
+  "plan-blanc-hopital.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Qu’est-ce que le plan blanc à l’hôpital ?"
+  },
+  "plan-bleu-ehpad-familles.html": {
+   "type": "guide",
+   "rubrique": "vulnerables",
+   "titre": "Qu’est-ce que le plan bleu dans les EHPAD ?",
+   "publics": "fragiles"
+  },
+  "plan-familial-mise-en-surete.html": {
+   "type": "guide",
+   "rubrique": "alerte",
+   "titre": "Plan familial de mise en sûreté",
+   "publics": "famille"
+  },
+  "plan-orsec-ppi-pcs-dicrim-comprendre.html": {
+   "type": "guide",
+   "rubrique": "alerte",
+   "titre": "Organisation des secours",
+   "publics": "comprendre"
+  },
+  "plomb-saturnisme-enfant-logement-ancien.html": {
+   "type": "guide",
+   "rubrique": "enfants",
+   "titre": "Comment protéger les enfants du plomb dans un logement ancien ou dégradé ?",
+   "publics": "famille"
+  },
+  "pneumothorax-spontane-symptomes-urgence.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Pneumothorax",
+   "publics": "reagir"
+  },
+  "poids-neige-toiture-danger.html": {
+   "type": "guide",
+   "rubrique": "naturels",
+   "titre": "Poids de la neige sur la toiture",
+   "publics": "reagir"
+  },
+  "pollution-air-pic-pollution-que-faire.html": {
+   "type": "guide",
+   "rubrique": "technologiques",
+   "titre": "Pollution de l'air",
+   "publics": "reagir"
+  },
+  "pourquoi.html": {
+   "type": "service",
+   "titre": "Pourquoi cette appli existe"
+  },
+  "premiers-secours-chien-chat-urgence.html": {
+   "type": "guide",
+   "rubrique": "secours",
+   "titre": "Premiers secours animaux",
+   "publics": "reagir"
+  },
+  "preparation-catastrophe-naturelle.html": {
+   "type": "guide",
+   "rubrique": "naturels",
+   "titre": "Catastrophe naturelle"
+  },
+  "preparation-outre-mer.html": {
+   "type": "service",
+   "titre": "Se préparer en outre-mer : les risques et le kit, territoire par territoire"
+  },
+  "presse.html": {
+   "type": "service"
+  },
+  "produits-menagers-ne-jamais-melanger.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Quels produits ménagers ne faut-il jamais mélanger ?"
+  },
+  "protections-hygiene-menstruelle-crise.html": {
+   "type": "guide",
+   "rubrique": "eau",
+   "titre": "Hygiène menstruelle",
+   "publics": "reagir"
+  },
+  "proteger-son-foyer.html": {
+   "type": "service",
+   "titre": "Protéger son foyer : adapter la préparation à chaque membre de la famille"
+  },
+  "purifier-eau-pastilles-filtre.html": {
+   "type": "guide",
+   "rubrique": "eau",
+   "titre": "Purifier l'eau"
+  },
+  "qualite-eau-baignade-danger-sanitaire.html": {
+   "type": "guide",
+   "rubrique": "eau",
+   "titre": "Qualité de l’eau de baignade",
+   "publics": "reagir"
+  },
+  "que-mettre-dans-un-kit-d-urgence.html": {
+   "type": "guide",
+   "rubrique": "kit",
+   "titre": "Que mettre dans un kit d'urgence"
+  },
+  "questions-reponses-kit-urgence.html": {
+   "type": "guide",
+   "rubrique": "kit",
+   "titre": "Questions pratiques"
+  },
+  "quitter-domicile-coupure-prolongee-ou-aller.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Quitter son domicile : où aller ?",
+   "publics": "reagir"
+  },
+  "radio-a-piles-kit-urgence.html": {
+   "type": "guide",
+   "rubrique": "alerte",
+   "titre": "Radio à piles"
+  },
+  "radioamateurs-adrasec-black-out.html": {
+   "type": "guide",
+   "rubrique": "alerte",
+   "titre": "Radioamateurs et ADRASEC"
+  },
+  "radon-maison-risque.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Radon dans l’habitat",
+   "publics": "reagir"
+  },
+  "rappel-produit-dangereux-rappelconso.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Comment savoir si un appareil ou un équipement fait l’objet d’un rappel pour danger ?"
+  },
+  "reagir-en-cas-de-crise.html": {
+   "type": "service",
+   "titre": "Réagir en cas de crise : les bons réflexes, situation par situation"
+  },
+  "recharger-telephone-coupure-courant.html": {
+   "type": "guide",
+   "rubrique": "energie",
+   "titre": "Recharger son téléphone"
+  },
+  "rechaud-camping-barbecue-risques-interieur.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Réchauds et barbecues",
+   "publics": "reagir"
+  },
+  "reconnaissance-catastrophe-naturelle-mairie.html": {
+   "type": "guide",
+   "rubrique": "apres",
+   "titre": "Comment demander la reconnaissance de l'état de catastrophe naturelle à sa mairie ?"
+  },
+  "registre-communal-personnes-vulnerables.html": {
+   "type": "guide",
+   "rubrique": "vulnerables",
+   "titre": "Comment s’inscrire au registre communal des personnes vulnérables ?",
+   "publics": "fragiles"
+  },
+  "renouveler-stock-kit-urgence-rotation.html": {
+   "type": "guide",
+   "rubrique": "alimentation",
+   "titre": "Faire tourner son stock sans gaspiller",
+   "visuel": "graphique"
+  },
+  "reserve-communale-securite-civile.html": {
+   "type": "guide",
+   "rubrique": "secours",
+   "titre": "Comment devenir bénévole dans la sécurité civile ?"
+  },
+  "reserves-alimentaires-allergies-regimes-specifiques.html": {
+   "type": "guide",
+   "rubrique": "alimentation",
+   "titre": "Quels aliments stocker en cas d’allergie ou de régime médical ?"
+  },
+  "restrictions-eau-secheresse-outre-mer.html": {
+   "type": "guide",
+   "rubrique": "outremer",
+   "titre": "Restrictions d'eau",
+   "publics": "outremer"
+  },
+  "retour-courant-apres-black-out-surtension.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Retour du courant"
+  },
+  "retour-logement-apres-catastrophe.html": {
+   "type": "guide",
+   "rubrique": "apres",
+   "titre": "Retour au logement",
+   "publics": "reagir"
+  },
+  "retrait-gonflement-argiles-secheresse.html": {
+   "type": "guide",
+   "rubrique": "naturels",
+   "titre": "Que faire si sa maison se fissure à cause de la sécheresse ?"
+  },
+  "risque-suicidaire-aider-proche.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Prévention du suicide",
+   "publics": "reagir"
+  },
+  "rupture-barrage-alerte-evacuation.html": {
+   "type": "guide",
+   "rubrique": "technologiques",
+   "titre": "Rupture de barrage",
+   "publics": "reagir"
+  },
+  "rupture-traitement-maladie-chronique.html": {
+   "type": "guide",
+   "rubrique": "vulnerables",
+   "titre": "Rupture de traitement",
+   "publics": "reagir"
+  },
+  "s-equiper-kit-urgence.html": {
+   "type": "service",
+   "titre": "S'équiper intelligemment : le matériel vraiment utile en cas de crise"
+  },
+  "s-informer-rumeurs-sans-internet.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Comment s'informer et vérifier les rumeurs pendant une coupure inte…"
+  },
+  "sac-de-secours.html": {
+   "type": "guide",
+   "rubrique": "kit",
+   "titre": "Le sac de secours"
+  },
+  "sac-urgence-croix-rouge-catakit.html": {
+   "type": "guide",
+   "rubrique": "kit",
+   "titre": "Sac d’urgence de la Croix-Rouge"
+  },
+  "saignement-nez-epistaxis.html": {
+   "type": "guide",
+   "rubrique": "blessures",
+   "titre": "Saignement de nez",
+   "publics": "reagir"
+  },
+  "sang-selles-vomissements-urgence.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Que faire en cas de sang dans les selles ou les vomissements ?"
+  },
+  "sante-sans-internet-ordonnances-ameli.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Comment accéder aux soins et à ses ordonnances pendant une coupure …"
+  },
+  "sapin-noel-guirlandes-risque-incendie.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Comment éviter les incendies de sapins et de guirlandes à Noël ?"
+  },
+  "sargasses-risques-sante.html": {
+   "type": "guide",
+   "rubrique": "outremer",
+   "titre": "Quels sont les dangers des sargasses pour la santé ?"
+  },
+  "se-chauffer-sans-electricite.html": {
+   "type": "guide",
+   "rubrique": "energie",
+   "titre": "Se chauffer sans électricité"
+  },
+  "se-deplacer-sans-gps-coupure-internet.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Se déplacer sans GPS",
+   "publics": "reagir"
+  },
+  "se-proteger-cyberattaques-avant-crise.html": {
+   "type": "guide",
+   "rubrique": "technologiques",
+   "titre": "Comment protéger ses données et ses comptes avant une cyberattaque ?"
+  },
+  "secheresse-restrictions-eau-france.html": {
+   "type": "guide",
+   "rubrique": "eau",
+   "titre": "Quelles sont les restrictions d’eau en cas de sécheresse ?"
+  },
+  "secours-mer-cross-196.html": {
+   "type": "guide",
+   "rubrique": "secours",
+   "titre": "Quel numéro appeler en cas d’urgence en mer ?"
+  },
+  "securiser-portes-fenetres-vitres-brisees.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Sécuriser les ouvertures",
+   "publics": "reagir"
+  },
+  "securite-plaisance-materiel-urgence-mer.html": {
+   "type": "guide",
+   "rubrique": "secours",
+   "titre": "Sécurité en bateau",
+   "publics": "reagir"
+  },
+  "seisme-que-faire.html": {
+   "type": "guide",
+   "rubrique": "naturels",
+   "titre": "Séisme"
+  },
+  "sepsis-infection-grave-signes-alerte.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Sepsis et infection",
+   "publics": "reagir"
+  },
+  "sevrage-medicaments-alcool-risques.html": {
+   "type": "guide",
+   "rubrique": "vulnerables",
+   "titre": "Risques du sevrage",
+   "publics": "reagir"
+  },
+  "signal-alerte-sirene.html": {
+   "type": "guide",
+   "rubrique": "alerte",
+   "titre": "Le signal d'alerte (sirène)"
+  },
+  "signaux-detresse-sifflet-lampe-visuels.html": {
+   "type": "guide",
+   "rubrique": "alerte",
+   "titre": "Signaux de détresse",
+   "publics": "reagir"
+  },
+  "sources.html": {
+   "type": "service",
+   "titre": "Sources et méthode"
+  },
+  "soutien-psychologique-apres-catastrophe.html": {
+   "type": "guide",
+   "rubrique": "apres",
+   "titre": "Soutien psychologique",
+   "publics": "reagir"
+  },
+  "stockage-carburant-essence-gazole-securite.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Stockage des carburants",
+   "publics": "reagir"
+  },
+  "stomie-materiel-soins-situation-crise.html": {
+   "type": "guide",
+   "rubrique": "vulnerables",
+   "titre": "Comment gérer une stomie en situation de crise ?"
+  },
+  "submersion-marine-houle-cyclonique.html": {
+   "type": "guide",
+   "rubrique": "outremer",
+   "titre": "Submersion marine",
+   "publics": "outremer"
+  },
+  "submersion-marine-tempete-cotiere-xynthia.html": {
+   "type": "guide",
+   "rubrique": "naturels",
+   "titre": "Que faire en cas de submersion marine ou de tempête sur le littoral ?"
+  },
+  "surdose-medicaments-opioides.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Surdose et naloxone",
+   "publics": "reagir"
+  },
+  "syndrome-bebe-secoue-symptomes-prevention.html": {
+   "type": "guide",
+   "rubrique": "enfants",
+   "titre": "Bébé secoué",
+   "publics": "reagir"
+  },
+  "telephone-hors-ligne-applis-cartes-documents.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Comment préparer son téléphone et ses applis pour une coupure inter…"
+  },
+  "temperature-logement-froid-personne-agee.html": {
+   "type": "guide",
+   "rubrique": "vulnerables",
+   "titre": "Comment protéger une personne âgée du froid dans son logement en hiver ?",
+   "publics": "fragiles"
+  },
+  "tempete-que-faire.html": {
+   "type": "guide",
+   "rubrique": "naturels",
+   "titre": "Tempête"
+  },
+  "tempete-solaire-que-faire.html": {
+   "type": "guide",
+   "rubrique": "technologiques",
+   "titre": "Tempête solaire"
+  },
+  "tensions-internationales-se-preparer.html": {
+   "type": "guide",
+   "rubrique": "technologiques",
+   "titre": "Tensions internationales"
+  },
+  "tetanos-plaie-souillee-vaccination.html": {
+   "type": "guide",
+   "rubrique": "blessures",
+   "titre": "Tétanos et vaccination",
+   "publics": "reagir"
+  },
+  "toilettes-seches-hygiene-sans-eau.html": {
+   "type": "guide",
+   "rubrique": "eau",
+   "titre": "Toilettes sans eau"
+  },
+  "torsion-testiculaire-douleur-urgence.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Torsion testiculaire",
+   "publics": "reagir"
+  },
+  "tous-les-guides.html": {
+   "type": "service"
+  },
+  "train-immobilise-plusieurs-heures-que-faire.html": {
+   "type": "guide",
+   "rubrique": "technologiques",
+   "titre": "Que faire si mon train reste immobilisé plusieurs heures ?"
+  },
+  "transport-matieres-dangereuses-accident.html": {
+   "type": "guide",
+   "rubrique": "technologiques",
+   "titre": "Transport matières dangereuses",
+   "publics": "reagir"
+  },
+  "traumatisme-abdominal-hemorragie-interne.html": {
+   "type": "guide",
+   "rubrique": "blessures",
+   "titre": "Traumatisme abdominal",
+   "publics": "reagir"
+  },
+  "traumatisme-colonne-vertebrale.html": {
+   "type": "guide",
+   "rubrique": "blessures",
+   "titre": "Traumatisme du rachis",
+   "publics": "reagir"
+  },
+  "traumatisme-cranien-chute.html": {
+   "type": "guide",
+   "rubrique": "blessures",
+   "titre": "Traumatisme crânien",
+   "publics": "reagir"
+  },
+  "travail-revenus-coupure-internet.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Travail et revenus sans Internet",
+   "publics": "reagir"
+  },
+  "tri-dechets-crise-stockage-exterieur.html": {
+   "type": "guide",
+   "rubrique": "eau",
+   "titre": "Tri des déchets en crise",
+   "publics": "reagir"
+  },
+  "trousse-de-secours-kit-urgence.html": {
+   "type": "guide",
+   "rubrique": "secours",
+   "titre": "Trousse de secours"
+  },
+  "tsunami-que-faire.html": {
+   "type": "guide",
+   "rubrique": "naturels",
+   "titre": "Tsunami",
+   "publics": "outremer"
+  },
+  "urgence-114-sms-sans-parler.html": {
+   "type": "guide",
+   "rubrique": "alerte",
+   "titre": "Comment appeler les secours par SMS sans pouvoir parler ?"
+  },
+  "urgence-dentaire-dent-cassee-expulsee.html": {
+   "type": "guide",
+   "rubrique": "blessures",
+   "titre": "Urgences dentaires",
+   "publics": "reagir"
+  },
+  "urgence-obstetricale-accouchement-imprevu.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Accouchement en urgence",
+   "publics": "reagir"
+  },
+  "urgence.html": {
+   "type": "service",
+   "modifie": "2026-12-08"
+  },
+  "vague-de-froid-que-faire.html": {
+   "type": "guide",
+   "rubrique": "naturels",
+   "titre": "Vague de froid"
+  },
+  "verifier-qualite-eau-robinet-commune.html": {
+   "type": "guide",
+   "rubrique": "eau",
+   "titre": "Qualité de l’eau du robinet",
+   "publics": "reagir"
+  },
+  "vigicrues-carte-alerte-inondation.html": {
+   "type": "guide",
+   "rubrique": "alerte",
+   "titre": "Comment consulter les alertes et la carte Vigicrues ?"
+  },
+  "vigilance-meteo-orange-rouge.html": {
+   "type": "guide",
+   "rubrique": "alerte",
+   "titre": "Que faire en cas de vigilance orange ou rouge Météo-France ?"
+  },
+  "vigipirate-niveaux-consignes-citoyens.html": {
+   "type": "guide",
+   "rubrique": "technologiques",
+   "titre": "Niveaux Vigipirate : ce qui change pour vous",
+   "publics": "reagir"
+  },
+  "violences-conjugales-familiales-urgence.html": {
+   "type": "guide",
+   "rubrique": "alerte",
+   "titre": "Violences et protection",
+   "publics": "reagir"
+  },
+  "voiture-immobilisee-route-isolee-panne.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Panne en zone isolée",
+   "publics": "reagir"
+  }
+ }
+}

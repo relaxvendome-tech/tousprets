@@ -292,7 +292,7 @@
   if (!h1 || !document.querySelector('section.essentiel, #faq')) return;
   var btn = document.createElement('button');
   btn.type = 'button'; btn.className = 'tp-listen noprint'; btn.setAttribute('aria-pressed', 'false'); btn.textContent = '🔊 Écouter ce guide';
-  btn.style.cssText = 'display:inline-flex;align-items:center;min-height:44px;margin:10px 0;padding:0 16px;border-radius:22px;border:1px solid var(--teal,#1E4F8C);background:var(--bg-raised,#fff);color:var(--teal,#1E4F8C);font:600 1rem/1.4 var(--sans,Inter,system-ui,sans-serif);cursor:pointer';
+  btn.style.cssText = 'display:flex;align-items:center;min-height:44px;margin:-54px 0 10px;padding:0 16px;border-radius:22px;border:1px solid var(--teal,#1E4F8C);background:var(--bg-raised,#fff);color:var(--teal,#1E4F8C);font:600 1rem/1.4 var(--sans,Inter,system-ui,sans-serif);cursor:pointer';
   var lead = main.querySelector('.lead'); (lead || h1).insertAdjacentElement('afterend', btn);
   function text() {
     var parts = [h1.textContent];

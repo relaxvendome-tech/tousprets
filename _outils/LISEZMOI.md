@@ -1,5 +1,25 @@
 # Outils de génération du site (tousprets.fr)
 
+## Après toute modification ou nouveau guide (procédure unique, déc. 2026)
+```
+python3 _outils/metadonnees.py                  # auteur, illustration et crédit, limite éditoriale (Pillow requis)
+python3 _outils/dates_editoriales.py --ecrire   # dates = dernière modification réelle du texte (historique git complet requis)
+python3 _outils/catalogue.py                    # cartes, compteurs, recherche, sitemap, llms.txt, llms-full.txt, flux.xml
+python3 _outils/controle.py                     # doit finir par « 0 erreur(s) »
+python3 _outils/test_site.py                    # navigateur : 4 largeurs, clavier, hors ligne (Playwright requis)
+```
+Puis incrémenter `CACHE_VERSION` dans `sw.js`. Un second passage ne doit rien changer.
+
+- **Nouveau guide** : créer `page.html`, lancer la procédure. La rubrique vient de `catalogue.json`, d'une balise `<meta name="tp:rubrique" content="eau">`, ou à défaut de ses liens (signalé, à confirmer).
+- **Nouvelle illustration** : l'ajouter à `img/photos/credits.json`, sinon `metadonnees.py` le signale.
+- **Ne plus modifier à la main** : `sitemap.xml`, `flux.xml`, `search-index.json`, `llms-full.txt`, les listes de `llms.txt`, le compteur de `tous-les-guides.html`.
+- `sitemap_v61.py` et `flux_rss.py` lancent désormais `catalogue.py`.
+- « Vérifié le » n'est jamais changé par un script : cette date atteste une vérification humaine des sources.
+- PDF hors ligne : `python3 _outils/pdf_bible_v63.py` (WeasyPrint) quand un guide qu'il contient change.
+- `RELECTURE_PROFESSIONNELLE.md` : guides à faire relire par un professionnel. `familles.json` : maillage des six familles prioritaires.
+
+## Procédure historique
+
 Scripts Python utilisés pour produire les pages éditoriales. Ils supposent :
 - le dépôt cloné dans `/home/claude/tousprets` ;
 - ces scripts copiés dans `/home/claude/seo` (`cp _outils/* /home/claude/seo/`) ;
@@ -15,4 +35,3 @@ Ordre :
 2. Attendre ~60 s, JS : superposer en plein écran (position:fixed, object-fit:cover) la plus grande <img> du dernier `model-response`.
 3. Une seule capture à l'échelle 1 (1150x639) → `bash _outils/inst_image_gemini.sh SLUG` (recadre, installe, retire de images_ia_a_faire.json, commit, push).
 Pas de longues boucles JS dans browser_batch (l'extension plante) : utiliser des `wait`.
-# note: lancer _outils/flux_rss.py après redesign.py

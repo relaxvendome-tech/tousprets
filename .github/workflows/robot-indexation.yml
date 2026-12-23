@@ -1,4 +1,4 @@
-# Robot quotidien Tous prets : controles + signalement IndexNow des pages modifiees (1 fois par jour)
+# Robot quotidien Tous prêts : contrôles, journal, détection des régressions, signalement IndexNow des seules pages modifiées
 name: Robot indexation quotidien
 on:
   schedule:
@@ -6,11 +6,24 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read   # retrouver le dernier passage réussi
+concurrency:
+  group: robot-indexation
+  cancel-in-progress: false
 jobs:
   indexation:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 50
+          fetch-depth: 0
       - run: python3 _outils/robot_quotidien.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rapport-robot
+          path: rapport-robot.json
+          retention-days: 90
