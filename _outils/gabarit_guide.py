@@ -18,9 +18,10 @@ LIMITE = ('<p class="limite-ed">Fiche d’information générale, rédigée à p
           'Elle ne remplace ni un avis médical, ni une formation aux premiers secours. <a href="charte-editoriale.html#limites">Nos limites</a></p>')
 NB = '\u00a0'
 
-def tb(titre, tete, lignes):
-    """Tableau lisible au téléphone ; la première cellule de chaque ligne est un en-tête de ligne."""
-    return ('<div class="tscroll" role="region" tabindex="0" aria-label="Tableau (défilable)"><table class="tbl%s"><caption>' % (' tbl-fit' if len(tete) < 4 else '') + titre + '</caption><thead><tr>'
+def tb(titre, tete, lignes, serre=None):
+    """Tableau lisible au téléphone ; la première cellule de chaque ligne est un en-tête de ligne.
+    serre=True : tient dans la largeur du téléphone (automatique jusqu'à 3 colonnes ; à demander pour 4 colonnes de chiffres courts)."""
+    return ('<div class="tscroll" role="region" tabindex="0" aria-label="Tableau (défilable)"><table class="tbl%s"><caption>' % (' tbl-fit' if (len(tete) < 4 if serre is None else serre) else '') + titre + '</caption><thead><tr>'
             + ''.join('<th scope="col">%s</th>' % h for h in tete) + '</tr></thead><tbody>'
             + ''.join('<tr><th scope="row">%s</th>' % r[0] + ''.join('<td>%s</td>' % c for c in r[1:]) + '</tr>' for r in lignes) + '</tbody></table></div>')
 def ul(x, k='ul'): return '<%s>' % k + ''.join('<li>%s</li>' % i for i in x) + '</%s>' % k
@@ -33,10 +34,11 @@ def typo(h):
     """Espaces insécables dans le texte visible, jamais dans les balises."""
     def f(s):
         s = re.sub(r' ([:;?!»])', NB + r'\1', s); s = s.replace('« ', '«' + NB)
-        return re.sub(r'(\d) (%|€|°C|litres?\b|cm\b|mm\b|ml\b|kg\b|km\b|m\b|h\b|W\b|Wh\b|kWh\b|minutes?\b|heures?\b|jours?\b|semaines?\b|mois\b|ans\b|000\b)', r'\1' + NB + r'\2', s)
+        s = re.sub(r'(\d) (\d{3})(?!\d)', r'\1' + NB + r'\2', s)
+        return re.sub(r'(\d) (%|€|°C|litres?\b|cm\b|mm\b|ml\b|kg\b|km\b|m\b|h\b|W\b|Wh\b|kWh\b|minutes?\b|heures?\b|jours?\b|j\b|semaines?\b|mois\b|ans\b|000\b)', r'\1' + NB + r'\2', s)
     return ''.join(x if x.startswith('<') else f(x) for x in re.split(r'(<[^>]+>)', h))
 
-def guide(slug, rub, fil, court, emoji, T, H, D, LEAD, ORG, DO, NO, SEC, FAQ, SRC, REL, KW, sante=False, figure='', note='', jour=None):
+def guide(slug, rub, fil, court, emoji, T, H, D, LEAD, ORG, DO, NO, SEC, FAQ, SRC, REL, KW, sante=False, figure='', note='', script='', jour=None):
     j = jour or datetime.date.today().isoformat(); a, m_, d = j.split('-'); fr = '%s %s %s' % ('1er' if d == '01' else int(d), MOIS[int(m_) - 1], a)
     e = lambda x: html.escape(html.unescape(x), quote=True)
     mod = open(os.path.join(ROOT, MODELE), encoding='utf-8').read()
@@ -80,5 +82,5 @@ def guide(slug, rub, fil, court, emoji, T, H, D, LEAD, ORG, DO, NO, SEC, FAQ, SR
     m += '<p class="v14-src">%s</p>\n' % (note or 'Informations pratiques, à jour à la date indiquée. Suivez en priorité les consignes des autorités et des secours.') + boite
     m += '<section id="voir-aussi" aria-labelledby="voir-aussi-t"><h2 id="voir-aussi-t">À lire aussi</h2><ul>' + ''.join('<li><a href="%s.html">%s</a></li>' % x for x in REL) + '</ul></section>\n' + cta + '\n</div>'
     manque = [x for x in re.findall(r'href="([a-z0-9-]+\.html)', m) if not os.path.exists(os.path.join(ROOT, x)) and x != slug + '.html']
-    open(os.path.join(ROOT, slug + '.html'), 'w', encoding='utf-8').write(head + avant + typo(m) + apres)
+    open(os.path.join(ROOT, slug + '.html'), 'w', encoding='utf-8').write(head + avant + typo(m) + script + apres)
     print('%s : titre %d, description %d, %d mots%s' % (slug, len(T), len(D), len(brut(m).split()), ' ; LIENS ABSENTS ' + str(sorted(set(manque))) if manque else ''))

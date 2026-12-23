@@ -17,6 +17,10 @@ officielles a été faite par des outils d'intelligence artificielle : elle ne v
 | brulure-thermique-que-faire, intoxication-produits-menagers-centre-antipoison | Température et durée de refroidissement ; ordre rinçage et déshabillage | Formateur PSC, centre antipoison |
 | accident-nucleaire-iode | Posologie et modalités de retrait hors du rayon de 10 km | ASNR, pharmacien |
 | risque-suicidaire-aider-proche | Mise en sécurité de l'environnement | Équipe du 3114, psychiatre |
+| gaz-lacrymogene-yeux-que-faire | Durée et température du rinçage, retrait des lentilles, critères d'appel au 15 | Centre antipoison, urgentiste |
+| regle-des-trois-survie | Durées présentées comme repères théoriques, ordre des priorités | Urgentiste, formateur PSC |
+| ballon-eau-chaude-reserve-coupure-eau, filtre-eau-gravite-efficacite-limites | Usage de l'eau du ballon en dernier recours ; limites des filtres | ARS, plombier |
+| bombe-lacrymogene-loi-legitime-defense | Droit : port, transport, légitime défense, montants des amendes | Avocat |
 
 ## Priorité 2 : gestes vitaux, aucune erreur relevée mais non validés
 etouffement-adulte-enfant, etouffement-bebe-nourrisson, hemorragie-compression-garrot, malaise-cardiaque-avc-reconnaitre,

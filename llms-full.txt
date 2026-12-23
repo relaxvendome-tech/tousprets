@@ -2064,11 +2064,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Kit d'urgence : les questions pratiques, des réponses claires
-URL : https://tousprets.fr/questions-reponses-kit-urgence.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/questions-reponses-kit-urgence.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-23
 
 Les questions qu'on se pose vraiment quand on prépare son kit, et que les listes officielles ne détaillent pas : comment communiquer sans réseau, que faire des toilettes sans eau, où ranger tout ça dans un petit appartement. Des réponses courtes, vérifiées, sans dramatiser.
 
-Par l’éditeur de Tous prêts · Mis à jour le 8 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
 - Catégorie : Comprendre et s'informer
 
@@ -2170,11 +2170,11 @@ Oui. Un chauffe-eau (ballon, cumulus) contient une réserve d'eau du réseau (sa
 
 - Vidangez dans un récipient par le groupe de sécurité (position vidange) ou par le robinet en bas du ballon, selon le modèle, en vérifiant d'abord qu'un récipient tient dessous. Refermez ensuite.
 
-Peut-on la boire ? C'est l'eau du réseau, mais elle peut contenir du calcaire et des dépôts. Utilisez-la d'abord pour l'hygiène et la cuisine ; ne la buvez qu'en dernier recours, après l'avoir laissée reposer et fait bouillir. L'ébullition tue les microbes mais n'enlève pas une pollution chimique. Jamais pour les biberons : utilisez une eau en bouteille adaptée aux nourrissons.
+Peut-on la boire ? C'est l'eau du réseau, mais elle peut contenir du calcaire et des dépôts. Utilisez-la d'abord pour l'hygiène et les toilettes ; ne la buvez qu'en dernier recours, après l'avoir laissée reposer et fait bouillir. L'ébullition tue les microbes mais n'enlève pas une pollution chimique. Jamais pour les biberons : utilisez une eau en bouteille adaptée aux nourrissons.
 
 Si les autorités annoncent que l'eau du robinet est polluée, fermez tout de suite la vanne d'arrivée générale du logement : l'eau propre du ballon ne sera pas remplacée par de l'eau polluée.
 
-Gardez la notice de votre chauffe-eau, et faites-vous montrer les vannes par un plombier lors d'un entretien si vous avez un doute.
+Gardez la notice de votre chauffe-eau, et faites-vous montrer les vannes par un plombier lors d'un entretien si vous avez un doute. Le détail : utiliser l’eau du ballon d’eau chaude.
 
 Comment se laver sans eau courante ?
 
@@ -7846,6 +7846,10 @@ Mes fichiers sont bloqués, on me demande une rançon | Coupez le réseau sans �
 Un compte est piraté (messagerie, réseau social) | Utilisez la récupération officielle, messagerie d’abord. | Compte piraté
 
 On m’annonce une fuite de mes données | Gardez le message. Changez les mots de passe liés. | Fuite de données
+
+On se sert de mon nom : crédit, amende, faux profil | Portez plainte, prévenez vos banques, interrogez Ficoba. | Usurpation d’identité
+
+Mes cryptomonnaies sont visées ou volées | Arrêtez tout envoi. Déplacez ce qui reste. | Cryptomonnaies
 
 Ma banque est attaquée ou inaccessible | Essayez la carte physique. Ne refaites pas un virement. | Cyberattaque d’une banque
 
@@ -17633,6 +17637,284 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
+## Cryptomonnaies : comment se protéger du vol, des arnaques et des agressions ?
+URL : https://tousprets.fr/cryptomonnaies-vol-arnaques-protection.html · Rubrique : Pannes et coupures · Mis à jour : 2026-12-23
+
+Trois règles évitent la plupart des ennuis : ne donner sa phrase de récupération à personne, n’utiliser qu’une plateforme inscrite sur la liste blanche de l’AMF, et rester discret sur ses avoirs. Face à une menace physique, la vie passe avant l’argent : ne résistez pas et appelez le 17 dès que possible.
+
+Mis à jour le 23 décembre 2026Sources : Autorité des marchés financiers ; autorités européennes de surveillance (ABE, AEMF, AEAPP) ; ministère de l’Intérieur
+
+### L'essentiel
+
+### Ce qu’il faut faire
+
+- Gardez la phrase de récupération hors ligne, en lieu sûr
+
+- Vérifiez la plateforme sur la liste blanche de l’AMF
+
+- Utilisez un mot de passe unique et la double authentification
+
+- Relisez l’adresse entière avant chaque envoi
+
+- Restez discret, en ligne comme en famille
+
+### Ce qu’il ne faut pas faire
+
+- Ne donnez jamais vos clés privées ni votre phrase de récupération
+
+- Ne la photographiez pas et ne la stockez pas en ligne
+
+- Ne croyez pas à un gain rapide et garanti
+
+- Ne payez pas un « service de récupération » après un vol
+
+Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+### La phrase de récupération : la clé du coffre
+
+C’est une suite de mots qui permet de rouvrir votre portefeuille sur un autre appareil. Celui qui la connaît prend tout, sans mot de passe. Aucune entreprise sérieuse ne vous la demandera, rappellent les autorités européennes.
+
+- Écrivez-la sur papier, sans photo ni copie en ligne.
+
+- Rangez-la dans un endroit fermé, à l’abri du feu et de l’eau.
+
+- Ne la gardez pas au même endroit que l’appareil qui signe vos transactions.
+
+- Prévoyez qui pourra la retrouver s’il vous arrive quelque chose.
+
+### Vérifier sa plateforme en deux minutes
+
+Depuis le 1er juillet 2026, seuls les prestataires autorisés, appelés PSCA, peuvent proposer des services sur cryptomonnaies en France, indique l’Autorité des marchés financiers.
+
+- Cherchez le nom exact sur la liste blanche des PSCA, sur le site de l’AMF.
+
+- Vérifiez qu’il n’est pas sur ses listes noires.
+
+- Tapez vous-même l’adresse du site : ne passez ni par une publicité, ni par un lien reçu.
+
+### Les arnaques les plus courantes
+
+Reconnaître le piège
+
+Arnaque | Comment elle marche | Le bon réflexe
+
+Faux service client | On vous contacte et on demande votre phrase ou un code | Raccrochez, passez par le site officiel
+
+Argent doublé | Une vedette promet de rendre deux fois votre envoi | N’envoyez rien
+
+Rencontre en ligne | Une relation s’installe, puis vient un « bon placement » | Parlez-en à un proche avant tout envoi
+
+Adresse jumelle | Une adresse presque identique apparaît dans votre historique | Comparez tous les caractères
+
+Jeton miracle | Le cours grimpe, puis le créateur disparaît | Méfiez-vous de l’urgence
+
+Fausse aide | Après un vol, on vous promet de tout retrouver contre des frais | Refusez : c’est une seconde arnaque
+
+### Protéger sa famille : la discrétion
+
+Le ministère de l’Intérieur signale des violences et des enlèvements qui visent surtout des professionnels du secteur et leurs proches. La discrétion réduit le risque.
+
+- Ne publiez ni montant, ni capture d’écran, ni photo de matériel.
+
+- Ne parlez pas de vos avoirs à un inconnu, même sympathique.
+
+- Après une fuite de données d’une plateforme, considérez que votre adresse est connue.
+
+- Dites à vos proches de ne pas ouvrir à une livraison non attendue.
+
+- Si vous vous sentez visé, demandez conseil à votre commissariat ou à votre brigade.
+
+### En cas de menace ou d’agression
+
+- Ne résistez pas. Votre vie et celle de vos proches passent avant tout.
+
+- Appelez le 17 ou le 112 dès que c’est possible, ou le 114 par SMS.
+
+- Notez ou retenez ce que vous pouvez : voix, véhicule, adresse d’envoi exigée.
+
+- Prévenez la plateforme ensuite : elle peut parfois bloquer un compte.
+
+### Vos cryptomonnaies ont disparu : que faire ?
+
+- Arrêtez tout envoi et tout échange avec l’escroc.
+
+- Déplacez ce qui reste vers un nouveau portefeuille.
+
+- Changez tous vos mots de passe, à commencer par celui de la messagerie.
+
+- Retirez les autorisations données à des applications suspectes.
+
+- Prévenez la plateforme par ses canaux officiels.
+
+- Portez plainte avec les adresses, les identifiants de transaction et les captures. 17Cyber vous oriente 24 h/24.
+
+- Signalez l’arnaque à l’AMF.
+
+### Questions fréquentes
+
+Peut-on annuler une transaction ?
+
+En général, non. Prévenez vite la plateforme : elle peut parfois bloquer le compte ou l’adresse de l’escroc.
+
+Les cryptomonnaies sont-elles anonymes ?
+
+Non. Les transactions sont inscrites dans un registre consultable, et les enquêteurs peuvent remonter jusqu’à une personne.
+
+Comment savoir si une plateforme est autorisée ?
+
+Cherchez son nom exact sur la liste blanche des prestataires autorisés (PSCA) publiée par l’AMF. Une publicité ou un sigle affiché sur le site ne prouve rien.
+
+Où garder sa phrase de récupération ?
+
+Sur papier, dans un endroit fermé, loin du téléphone et de l’ordinateur. Jamais dans une photo, un mail ou un service en ligne.
+
+### Sources
+
+- Autorité des marchés financiers – Règlement MiCA : quelles conséquences pour les détenteurs de cryptos ?
+
+- ABE, AEMF et AEAPP – Fraudes et escroqueries liées aux crypto-actifs (fiche)
+
+- Ministère de l’Intérieur – Cryptomonnaies : halte aux idées reçues
+
+Ce guide ne conseille ni d’acheter ni de vendre des cryptomonnaies. Informations générales, à jour au 23 décembre 2026, sans valeur de conseil juridique.
+
+Préparer mon kit dans l'appli gratuite
+
+---
+
+## Usurpation d’identité : que faire si quelqu’un se sert de votre nom ?
+URL : https://tousprets.fr/usurpation-identite-que-faire.html · Rubrique : Pannes et coupures · Mis à jour : 2026-12-23
+
+Portez plainte vite, prévenez vos banques et gardez toutes les preuves. Vérifiez ensuite si des comptes ou des crédits ont été ouverts à votre nom, avec le fichier Ficoba et la Banque de France. Envoyez une copie de la plainte à chaque organisme qui vous réclame de l’argent.
+
+Mis à jour le 23 décembre 2026Sources : ministère de l’Économie ; justice.fr ; Banque de France ; CNIL
+
+### L'essentiel
+
+### Ce qu’il faut faire
+
+- Portez plainte et gardez le récépissé
+
+- Prévenez vos banques et surveillez vos comptes
+
+- Demandez la liste des comptes ouverts à votre nom (Ficoba)
+
+- Vérifiez votre situation à la Banque de France
+
+- Contestez par écrit, avec une copie de la plainte
+
+### Ce qu’il ne faut pas faire
+
+- Ne payez pas une dette qui n’est pas la vôtre
+
+- N’ignorez pas une relance ou un avis de contravention
+
+- Ne supprimez rien avant d’avoir fait des captures d’écran
+
+- N’envoyez pas vos papiers à un contact non vérifié
+
+Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+### Les signes qui doivent alerter
+
+- une opération bancaire que vous ne reconnaissez pas ;
+
+- une relance pour un crédit ou un abonnement inconnu ;
+
+- une contravention pour un véhicule ou un lieu qui ne vous concerne pas ;
+
+- une alerte de connexion inhabituelle ;
+
+- un profil à votre nom sur un réseau social.
+
+### Les démarches, dans l’ordre
+
+- Réunissez les preuves. Courriers, captures d’écran, adresses des pages, dates et numéros.
+
+- Portez plainte au commissariat ou à la gendarmerie. En cas de piratage d’une messagerie ou d’un réseau social, la plateforme THESEE permet de le faire en ligne. L’usurpation d’identité est un délit, puni d’un an de prison et de 15 000 € d’amende au maximum.
+
+- Prévenez vos banques. Faites opposition si vos données bancaires ont servi.
+
+- Interrogez Ficoba, le fichier des comptes bancaires. La demande se fait par la messagerie sécurisée de votre espace sur impots.gouv.fr, ou par courrier à votre service des impôts.
+
+- Vérifiez les fichiers de la Banque de France. Si vous y êtes inscrit à tort, vous pouvez y déposer un dossier d’usurpation d’identité.
+
+- Écrivez à chaque organisme qui vous met en cause : une attestation sur l’honneur et une copie de la plainte.
+
+- Changez vos mots de passe, en commençant par la messagerie, et activez la double authentification.
+
+- Faites renouveler les papiers d’identité utilisés par les escrocs.
+
+### Que faire selon la situation ?
+
+Le bon contact, le bon document
+
+Situation | Qui contacter | Quoi envoyer
+
+Crédit ou compte ouvert à votre nom | L’organisme, puis la Banque de France | Plainte, attestation sur l’honneur, copie de votre pièce d’identité
+
+Amende | Le service indiqué sur l’avis, dans le délai écrit | Courrier et plainte
+
+Faux profil | Le réseau social | Adresse du profil et captures
+
+Messagerie piratée | 17Cyber et THESEE | Messages reçus, alertes de connexion
+
+Papiers volés | Police ou gendarmerie, puis mairie | Démarches pour refaire ses papiers
+
+### Éviter que cela recommence
+
+- N’envoyez une copie de vos papiers qu’à un organisme vérifié. Écrivez dessus le nom du destinataire et la date.
+
+- Utilisez un mot de passe différent pour chaque compte.
+
+- Regardez vos relevés bancaires chaque mois.
+
+- Déchirez les courriers sensibles avant de les jeter.
+
+- Limitez ce que l’on peut lire sur vous en ligne : date de naissance, adresse, téléphone.
+
+### Se faire aider gratuitement
+
+- Info Escroqueries, ministère de l’Intérieur : 0 805 805 817.
+
+- 17Cyber : un diagnostic en ligne, 24 h/24.
+
+- France Victimes : 116 006.
+
+### Questions fréquentes
+
+Main courante ou plainte ?
+
+La plainte. Une main courante signale des faits sans demander de poursuites. Pour contester un crédit ou une amende, il vous faut une copie de plainte.
+
+Dois-je rembourser un crédit pris à mon nom ?
+
+Contestez-le tout de suite par écrit, avec la plainte. Ne reconnaissez pas la dette et ne payez rien avant d’avoir pris conseil, par exemple auprès de France Victimes.
+
+Ficoba montre-t-il combien il y a sur les comptes ?
+
+Non. Il indique quels comptes sont ouverts à votre nom, pas ce qu’ils contiennent.
+
+Peut-on se faire inscrire à titre préventif à la Banque de France ?
+
+Non, elle précise qu’elle ne peut pas le faire. Surveillez vos comptes et refaites la demande Ficoba quelques mois plus tard.
+
+### Sources
+
+- Ministère de l’Économie – Usurpation d’identité : comment s’en protéger ?
+
+- justice.fr – Usurpation d’identité
+
+- Banque de France – Agir face à l’usurpation d’identité
+
+- CNIL – Comment réagir face à une usurpation d’identité ?
+
+Informations générales, à jour au 23 décembre 2026, sans valeur de conseil juridique. Pour être accompagné gratuitement : France Victimes, 116 006.
+
+Préparer mon kit dans l'appli gratuite
+
+---
+
 ## Que faire face à un arrêt cardiaque chez un adulte, un enfant ou un nourrisson ?
 URL : https://tousprets.fr/arret-cardiaque-massage-defibrillateur.html · Rubrique : Gestes de premiers secours · Mis à jour : 2026-12-23
 
@@ -18278,6 +18560,8 @@ Une trousse utile est une trousse que l’on sait utiliser. Le contenu minimum c
 
 - Bande extensible.
 
+- Un pansement compressif, pour une plaie qui saigne beaucoup.
+
 - Sérum physiologique en dosettes.
 
 ### 🧤Protection
@@ -18301,6 +18585,8 @@ Une trousse utile est une trousse que l’on sait utiliser. Le contenu minimum c
 - Traitement personnel en cours.
 
 - Thermomètre.
+
+Un garrot ne sert que si vous avez appris à le poser. Le premier geste reste d’appuyer fort sur la plaie : voir arrêter une hémorragie.
 
 Vérifiez les dates de péremption tous les six mois. En pratique, fixez deux dates fixes dans l'année (par exemple au changement d'heure, en mars et en octobre) pour contrôler les dates de péremption, l'intégrité des emballages stériles et la présence de tous les éléments : une compresse stérile dont l'emballage est ouvert n'est plus stérile et doit être remplacée. Adaptez le contenu aux besoins de la famille (enfants, allergies, traitements chroniques).
 
@@ -24686,6 +24972,129 @@ Appelez le 15 ou le 112 en cas de difficulté à respirer, de gonflement du visa
 - ARS Auvergne-Rhône-Alpes : risques et protection — consulté le 17 décembre 2026
 
 - Centres antipoison et de toxicovigilance — consulté le 17 décembre 2026
+
+Préparer mon kit dans l'appli gratuite
+
+---
+
+## Gaz lacrymogène ou bombe au poivre dans les yeux : que faire ?
+URL : https://tousprets.fr/gaz-lacrymogene-yeux-que-faire.html · Rubrique : Accidents et blessures · Mis à jour : 2026-12-23
+
+Éloignez-vous du produit et allez à l’air libre. Ne vous frottez pas les yeux. Rincez-les longuement à l’eau froide, puis rincez la peau. La gêne passe le plus souvent en une demi-heure. Appelez le 15 ou le 112 si la personne respire mal, fait un malaise ou a une crise d’asthme.
+
+Mis à jour le 23 décembre 2026Sources : Ordre national des pharmaciens ; Office fédéral suisse de la santé publique ; Gendarmerie nationale
+
+### L'essentiel
+
+### Ce qu’il faut faire
+
+- Allez à l’air libre, loin du nuage
+
+- Rincez les yeux 15 minutes à l’eau froide
+
+- Rincez la peau à grande eau, sans frotter
+
+- Retirez les lentilles et les vêtements touchés
+
+- Appelez le 15 en cas de gêne pour respirer
+
+### Ce qu’il ne faut pas faire
+
+- Ne frottez ni les yeux ni la peau
+
+- N’appliquez ni crème, ni huile, ni remède maison
+
+- Ne restez pas dans la pièce
+
+- Ne touchez pas votre visage avec des mains contaminées
+
+Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+### Les bons gestes, dans l’ordre
+
+- Sortez de la pièce ou du nuage, et fermez la porte derrière vous.
+
+- Respirez calmement. Toux et larmes sont des réactions habituelles.
+
+- Lavez-vous les mains, puis retirez les lentilles de contact si elles viennent facilement.
+
+- Rincez les yeux à l’eau froide, paupières ouvertes, pendant 15 minutes. Laissez l’eau couler vers l’extérieur du visage.
+
+- Rincez la peau à l’eau froide, sans frotter, puis laissez-la à l’air libre.
+
+- Enlevez les vêtements touchés sans les passer sur le visage. Lavez-les à part.
+
+L’Ordre national des pharmaciens le précise : un produit inadapté peut aggraver la situation. L’eau suffit.
+
+### Quels effets, et pendant combien de temps ?
+
+Les effets habituels
+
+Partie du corps | Ce que l’on ressent
+
+Yeux | Brûlure, larmes, paupières qui se ferment
+
+Peau | Picotements, rougeur, sensation de brûlure
+
+Nez, gorge, poumons | Toux, écoulement, gêne pour respirer
+
+Autres | Nausées, angoisse
+
+D’après l’Office fédéral suisse de la santé publique, ces effets commencent en quelques secondes et disparaissent en général en une demi-heure. Ils durent plus longtemps si la dose est forte ou si l’on reste dans une pièce fermée.
+
+### Quand appeler les secours ?
+
+Appelez le 15 ou le 112 sans attendre en cas de :
+
+- gêne pour respirer qui dure ou s’aggrave ;
+
+- crise d’asthme ;
+
+- malaise, confusion ou perte de connaissance ;
+
+- douleur ou oppression dans la poitrine.
+
+Voyez un médecin le jour même si la vue reste trouble, si l’œil reste rouge ou douloureux après le rinçage, si des cloques apparaissent, ou si la personne touchée est un bébé, une femme enceinte ou une personne qui a une maladie des poumons. Un centre antipoison peut aussi vous conseiller par téléphone.
+
+### Nettoyer la pièce
+
+Nous n’avons pas trouvé de protocole public français pour un logement. Ces gestes relèvent du bon sens :
+
+- ouvrez en grand et laissez la pièce vide le temps qu’elle s’aère ;
+
+- mettez des gants, puis essuyez les surfaces avec de l’eau et un détergent ordinaire ;
+
+- lavez séparément les textiles touchés ;
+
+- jetez les aliments restés à l’air.
+
+### Questions fréquentes
+
+Combien de temps dure l’effet ?
+
+Une demi-heure en général. Il dure plus longtemps après une forte dose ou dans une pièce fermée.
+
+Le lait soulage-t-il ?
+
+Préférez l’eau. Les sources que nous citons ne recommandent pas le lait, et l’Ordre des pharmaciens met en garde contre les produits inadaptés.
+
+Est-ce dangereux pour une personne asthmatique ?
+
+Oui, les symptômes peuvent s’aggraver. Éloignez-la tout de suite, aidez-la à prendre son traitement habituel et appelez le 15 si elle ne va pas mieux rapidement.
+
+Peut-on conduire après une projection ?
+
+Non, pas tant que la vue n’est pas redevenue nette et que les yeux pleurent.
+
+### Sources
+
+- Ordre national des pharmaciens – Conseils en cas d’attaque au gaz lacrymogène
+
+- Office fédéral de la santé publique, Suisse – Sprays d’autodéfense (2025)
+
+- Gendarmerie nationale – L’analyse de traces de gaz lacrymogène
+
+Informations pratiques, à jour à la date indiquée. Suivez en priorité les consignes des autorités et des secours.
 
 Préparer mon kit dans l'appli gratuite
 
@@ -42274,6 +42683,278 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
+## Bombe lacrymogène : a-t-on le droit d’en avoir une et de s’en servir ?
+URL : https://tousprets.fr/bombe-lacrymogene-loi-legitime-defense.html · Rubrique : Sécurité de la maison · Mis à jour : 2026-12-23
+
+Oui, un adulte peut acheter et garder chez lui une bombe lacrymogène de 100 ml au maximum. Il ne peut ni la porter sur lui ni la transporter, même en voiture, sans motif légitime. S’en servir n’est admis qu’en légitime défense. Fuir et appeler le 17 reste toujours la première solution.
+
+Mis à jour le 23 décembre 2026Sources : Service Public ; justice.fr ; Assemblée nationale ; Gendarmerie nationale ; Office fédéral suisse de la santé publique
+
+### L'essentiel
+
+### Ce qu’il faut faire
+
+- Vérifiez la contenance : 100 ml au maximum
+
+- Gardez-la chez vous, hors de portée des enfants
+
+- Lisez la notice et la date limite à l’avance
+
+- Cherchez d’abord à fuir et à appeler le 17 ou le 112
+
+- Après usage, sortez, aérez et prévenez la police
+
+### Ce qu’il ne faut pas faire
+
+- Ne la transportez pas sans motif légitime
+
+- Ne l’achetez pas pour un mineur
+
+- Ne vous en servez pas pour menacer, vous venger ou régler une dispute
+
+- Évitez de l’utiliser dans une petite pièce fermée
+
+Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+### Acheter, garder, porter : les règles
+
+Ce qui est permis et ce qui ne l’est pas
+
+Situation | Permis ? | Précision
+
+L’acheter, majeur | Oui | Catégorie D, 100 ml au maximum, sans autorisation
+
+L’acheter, mineur | Non | Il faut avoir 18 ans
+
+Plus de 100 ml | Non, sauf autorisation | Catégorie B
+
+La garder chez soi | Oui | Hors de portée des enfants
+
+La porter ou l’avoir en voiture | Non, sans motif légitime | Craindre une agression ne suffit pas
+
+Le port ou le transport sans motif légitime est puni d’un an de prison et de 15 000 € d’amende au maximum, indique Service Public. Si vous remettez la bombe aux forces de l’ordre lors du contrôle, une amende forfaitaire de 500 € peut s’appliquer. La loi ne donne pas de liste de motifs : les policiers, les gendarmes, puis le juge décident selon le lieu et les circonstances.
+
+### Quand peut-on s’en servir ?
+
+Uniquement en légitime défense. Selon justice.fr, cinq conditions doivent être réunies en même temps :
+
+- l’attaque est injustifiée ;
+
+- vous vous défendez, ou vous défendez quelqu’un d’autre ;
+
+- votre réaction est immédiate ;
+
+- elle est nécessaire : il n’y a pas d’autre solution ;
+
+- elle est proportionnée à la gravité de l’attaque.
+
+La loi présume la légitime défense dans deux cas : repousser, la nuit, une personne entrée dans un lieu habité par effraction, violence ou ruse, et se défendre contre un vol ou un pillage commis avec violence. Cette présomption peut être écartée par la justice.
+
+Dès que l’agresseur s’enfuit, la défense n’est plus immédiate. Ne le poursuivez pas.
+
+### Gel, gaz, CS ou poivre : que regarder ?
+
+Il existe deux familles, explique la Gendarmerie nationale. Les produits de synthèse, comme le CS, font pleurer et piquent les yeux. Les produits tirés du piment, dits « au poivre », font aussi gonfler les muqueuses.
+
+- La contenance : 100 ml au maximum.
+
+- La forme : d’après les fabricants, le gel part en jet et se disperse moins dans l’air qu’un gaz. C’est un point utile à l’intérieur.
+
+- La date limite : après, la pression peut manquer.
+
+- La sécurité : un bouton protégé contre un appui accidentel et une notice en français.
+
+Aucun produit n’est sûr à tous les coups. Il peut aussi vous toucher.
+
+### Les dangers à connaître
+
+- Pour vous. Dans une chambre ou un couloir, le produit revient vers vous. L’Office fédéral suisse de la santé publique rappelle qu’il doit s’utiliser en plein air ou dans un endroit bien ventilé.
+
+- Asthme et bronchite. Les symptômes peuvent s’aggraver.
+
+- Yeux. Douleur et larmes ; à forte dose, lésions possibles de la cornée.
+
+- Enfants. Rangez-la en hauteur, dans un endroit fermé.
+
+- Chaleur. C’est un aérosol sous pression : jamais près d’une flamme ni en plein soleil.
+
+### Après l’avoir utilisée
+
+- Quittez la pièce et fermez la porte derrière vous.
+
+- Appelez le 17 ou le 112 et dites ce qui s’est passé.
+
+- Rincez les yeux et la peau de toute personne touchée : voir gaz lacrymogène dans les yeux.
+
+- Appelez le 15 si quelqu’un respire mal.
+
+- Aérez longtemps avant de revenir, puis déposez plainte.
+
+### Questions fréquentes
+
+Peut-on garder une bombe lacrymogène dans sa voiture ?
+
+Non, sauf motif légitime. La voiture n’est pas votre domicile : c’est un transport.
+
+Quel motif est considéré comme légitime ?
+
+La loi ne donne pas de liste. Tout dépend du lieu, des circonstances et du contexte. Dire que l’on craint une agression ne suffit pas en soi.
+
+Faut-il déclarer une bombe lacrymogène ?
+
+Non, pas pour une contenance de 100 ml au maximum : l’achat et la détention sont libres pour un majeur.
+
+Une bombe au poivre suit-elle les mêmes règles ?
+
+Oui. La loi vise les aérosols lacrymogènes ou incapacitants, quel que soit le produit actif.
+
+Que faire d’une bombe périmée ?
+
+Ne la percez pas et ne la jetez pas au feu. Demandez à votre déchèterie si elle accepte les aérosols non vides.
+
+### Sources
+
+- Service Public – Peut-on porter une arme pour se défendre ?
+
+- Service Public – Armes de catégorie D
+
+- justice.fr – La légitime défense
+
+- Assemblée nationale – Classement des aérosols lacrymogènes (question 32241)
+
+- Assemblée nationale – Présomption de légitime défense (question 79021)
+
+- Gendarmerie nationale – L’analyse de traces de gaz lacrymogène
+
+- Office fédéral de la santé publique, Suisse – Sprays d’autodéfense (2025)
+
+Informations générales, à jour au 23 décembre 2026, sans valeur de conseil juridique. En cas de doute, demandez conseil à un avocat ou à un point-justice.
+
+Préparer mon kit dans l'appli gratuite
+
+---
+
+## Comment protéger son logement d’un cambriolage, même sans électricité ?
+URL : https://tousprets.fr/cambriolage-coupure-courant-proteger-logement.html · Rubrique : Sécurité de la maison · Mis à jour : 2026-12-23
+
+Pendant une coupure, une alarme ou une caméra peut cesser de fonctionner. Ce qui protège encore : des portes et des volets bien fermés, de la lumière, des voisins attentifs et un téléphone chargé. Si quelqu’un entre, ne l’affrontez pas. Mettez-vous à l’abri et appelez le 17, ou écrivez au 114.
+
+Mis à jour le 23 décembre 2026Sources : préfectures du Finistère, du Morbihan et du Puy-de-Dôme ; Service public fédéral Intérieur (Belgique) ; justice.fr
+
+### L'essentiel
+
+### Ce qu’il faut faire
+
+- Fermez à clé portes, fenêtres et volets, même pour une courte absence
+
+- Vérifiez la batterie de secours de l’alarme
+
+- Gardez une lampe et un téléphone chargé près du lit
+
+- Convenez d’un signal avec deux voisins
+
+- En cas d’intrusion : isolez-vous, puis 17, 112 ou SMS au 114
+
+### Ce qu’il ne faut pas faire
+
+- Ne vous interposez pas et ne poursuivez personne
+
+- N’annoncez pas vos absences sur les réseaux sociaux
+
+- Ne laissez dehors ni clé cachée, ni échelle, ni outils
+
+- N’installez aucun piège : il peut blesser un proche ou un secouriste
+
+Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+### Ce qui s’arrête sans électricité, ce qui marche encore
+
+Vos protections pendant une coupure
+
+Équipement | Sans courant | À prévoir
+
+Serrure, verrou, volet manuel | Fonctionne | C’est votre première protection
+
+Alarme | S’arrête, sauf batterie | Testez la batterie et notez sa durée
+
+Caméra connectée | S’arrête avec la box | Ne comptez pas dessus
+
+Volet roulant électrique | Bloqué | Fermez-le avant une coupure annoncée ; repérez la manivelle
+
+Éclairage extérieur | S’éteint | Lampe solaire ou à piles, avec détecteur
+
+Gâche ou portail électrique | Ouvert ou bloqué, selon le modèle | Fermez la porte à clé
+
+Le détail des équipements connectés est dans alarme et domotique sans Internet.
+
+### Les gestes qui comptent le plus
+
+- Les accès. Fermez aussi les fenêtres du sous-sol, du garage et du toit. Changez les serrures en arrivant dans un logement, ou si vos clés perdues permettent de trouver votre adresse.
+
+- La vue. Rangez bijoux, argent et ordinateurs. Gardez des photos de vos objets de valeur et les factures.
+
+- Les voisins. Échangez vos numéros et prévenez-vous de tout fait inhabituel. Certaines communes ont un dispositif de participation citoyenne : demandez à la mairie.
+
+- Les absences. Faites relever le courrier. L’opération tranquillité vacances, gratuite, permet de signaler votre départ à la police ou à la gendarmerie.
+
+- La lumière. Une lampe à piles ou solaire suffit à montrer que quelqu’un est là. Pas de bougie sans surveillance.
+
+### Quelqu’un entre alors que vous êtes là
+
+- Mettez-vous à l’abri. Sortez si la voie est libre. Sinon, rejoignez avec vos proches une pièce qui ferme.
+
+- Alertez. Appelez le 17 ou le 112. Si parler vous met en danger, envoyez un SMS au 114 avec votre adresse et ce qui se passe.
+
+- Ne vous opposez pas. Les consignes officielles sont claires : ne prenez pas de risque. Laissez le passage vers la sortie.
+
+- Observez de loin. Taille, vêtements, véhicule, plaque, direction prise.
+
+- Ne touchez à rien avant l’arrivée de la police ou de la gendarmerie.
+
+### Se défendre : que dit la loi ?
+
+La riposte n’est admise qu’en légitime défense : immédiate, nécessaire et proportionnée à l’attaque. Les conditions sont expliquées dans bombe lacrymogène : ce que dit la loi.
+
+### Après un cambriolage
+
+Appelez la police ou la gendarmerie, ne rangez rien, puis faites opposition sur vos moyens de paiement et prévenez votre assurance. Les délais et les documents sont dans que faire après un cambriolage.
+
+### Questions fréquentes
+
+Une alarme fonctionne-t-elle pendant une coupure de courant ?
+
+Seulement si elle a une batterie de secours. Sa durée dépend du modèle : demandez-la à l’installateur. L’envoi d’alerte peut aussi être coupé si la box ou le réseau mobile s’arrête.
+
+Comment prévenir la police sans parler ?
+
+Envoyez un SMS au 114, gratuitement, 24 h/24. Donnez l’adresse, l’étage et le nombre de personnes entrées.
+
+Peut-on poser un piège chez soi ?
+
+Non. Un piège peut blesser un enfant, un voisin ou un pompier, et vous en seriez responsable.
+
+L’opération tranquillité vacances est-elle gratuite ?
+
+Oui. Vous signalez vos dates d’absence à la police ou à la gendarmerie, qui passent alors près de votre logement pendant leurs patrouilles.
+
+### Sources
+
+- Préfecture du Finistère – Contre les cambriolages, les bons réflexes
+
+- Préfecture du Morbihan – Contre les cambriolages
+
+- Préfecture du Puy-de-Dôme – Dépliant cambriolages
+
+- Service public fédéral Intérieur, Belgique – Prévention du vol
+
+- justice.fr – La légitime défense
+
+Informations pratiques, à jour à la date indiquée. Suivez en priorité les consignes des autorités et des secours.
+
+Préparer mon kit dans l'appli gratuite
+
+---
+
 ## Purifier l’eau : ébullition, pastilles, filtres — ce qui marche
 URL : https://tousprets.fr/purifier-eau-pastilles-filtre.html · Rubrique : Eau potable et hygiène · Mis à jour : 2026-12-08
 
@@ -45843,6 +46524,282 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
+## Comment utiliser l’eau du ballon d’eau chaude pendant une coupure d’eau ?
+URL : https://tousprets.fr/ballon-eau-chaude-reserve-coupure-eau.html · Rubrique : Eau potable et hygiène · Mis à jour : 2026-12-23
+
+Un ballon plein garde son eau même quand le réseau est coupé. Elle sert d’abord à la chasse d’eau, au ménage et à la toilette. Pour la récupérer : coupez le courant, fermez l’arrivée d’eau froide, laissez refroidir, ouvrez un robinet d’eau chaude, puis vidangez dans un seau. Ne la buvez qu’en dernier recours.
+
+Mis à jour le 23 décembre 2026Sources : Santé publique France ; ARS Occitanie ; ARS Grand Est ; ARS Nouvelle-Aquitaine ; Anses
+
+### L'essentiel
+
+### Ce qu’il faut faire
+
+- Coupez le chauffe-eau au tableau électrique, ou le gaz
+
+- Fermez l’arrivée d’eau froide du ballon
+
+- Laissez refroidir l’eau plusieurs heures
+
+- Ouvrez un robinet d’eau chaude pour faire entrer l’air
+
+- Recueillez l’eau dans un récipient propre
+
+### Ce qu’il ne faut pas faire
+
+- Ne rallumez jamais un ballon vide ou à moitié plein
+
+- Ne vidangez pas une eau encore brûlante
+
+- N’utilisez pas cette eau pour un biberon
+
+- Ne démontez pas le groupe de sécurité
+
+Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+### Combien d’eau y a-t-il dedans ?
+
+La capacité est écrite sur l’étiquette de l’appareil : souvent entre 50 et 300 litres. Un ballon de 200 litres représente une vingtaine de chasses d’eau de 9 litres.
+
+Vous n’avez pas cette réserve si l’eau chaude est produite à la demande, par une chaudière ou un chauffe-eau instantané, ou si elle est commune à tout l’immeuble.
+
+### Récupérer l’eau, étape par étape
+
+- Coupez l’alimentation. Abaissez le disjoncteur du chauffe-eau, ou fermez le gaz. Un appareil qui chauffe sans eau s’abîme.
+
+- Fermez l’arrivée d’eau froide. Le robinet se trouve sur le tuyau froid, près du ballon. L’eau propre du ballon ne se mélange plus à celle du réseau, souvent trouble à son retour.
+
+- Attendez. L’eau est chauffée à 55 ou 60 °C : elle peut brûler gravement. Laissez refroidir plusieurs heures.
+
+- Ouvrez un robinet d’eau chaude, si possible à l’étage. L’air entre par là et l’eau peut descendre.
+
+- Ouvrez doucement la vidange au-dessus d’un seau. Sur beaucoup d’appareils, elle se trouve sur le groupe de sécurité, sous le ballon.
+
+- Refermez dès que le seau est plein.
+
+### À quoi sert cette eau ?
+
+Les bons usages de l’eau du ballon
+
+Usage | Possible ? | À savoir
+
+Chasse d’eau, sols | Oui | Son meilleur usage : gardez les bouteilles pour boire
+
+Toilette | Oui | Au gant, avec du savon
+
+Vaisselle | Oui | Laissez bien sécher
+
+Boire, cuisiner | Dernier recours | Bouteilles d’abord
+
+Biberon | Non | Eau en bouteille adaptée aux nourrissons
+
+Les autorités sanitaires demandent de ne prendre que l’eau froide du robinet pour boire et cuisiner. Santé publique France l’explique : l’eau chaude se charge davantage en métaux des canalisations, et les bactéries s’y développent plus facilement. L’ARS Occitanie donne la même consigne.
+
+Vous n’avez vraiment aucune autre eau ? Prenez-la claire, faites-la bouillir à gros bouillons pendant 1 minute et laissez-la refroidir à couvert. L’ébullition détruit les microbes, pas les métaux ni les produits chimiques.
+
+### Si l’eau du réseau est déclarée non potable
+
+Fermez tout de suite l’arrivée d’eau du ballon. L’eau stockée avant la pollution ne sera pas remplacée par de l’eau sale. Suivez ensuite la consigne de la mairie ou de l’agence régionale de santé : voir eau du robinet non potable.
+
+### Remettre le ballon en marche
+
+- Fermez la vidange.
+
+- Rouvrez l’arrivée d’eau froide, en gardant un robinet d’eau chaude ouvert.
+
+- Attendez que l’eau coule sans air ni à-coups : le ballon est plein.
+
+- Fermez le robinet et vérifiez qu’il n’y a pas de fuite.
+
+- Rallumez au tableau, puis laissez chauffer complètement avant la première douche.
+
+### À repérer dès aujourd’hui
+
+- le disjoncteur du chauffe-eau : mettez une étiquette ;
+
+- le robinet d’arrivée d’eau froide ;
+
+- la vidange, et un seau qui passe dessous ;
+
+- la notice, rangée à côté.
+
+Demandez au professionnel de vous montrer ces gestes lors du prochain entretien.
+
+### Questions fréquentes
+
+Peut-on boire l’eau du chauffe-eau ?
+
+Seulement en dernier recours. Elle vient du réseau, mais elle a chauffé et stagné : elle peut contenir des dépôts et des métaux. Buvez d’abord votre eau en bouteille.
+
+Peut-on récupérer cette eau sans électricité ?
+
+Oui. L’eau descend par son poids. Il faut seulement qu’un robinet d’eau chaude ouvert laisse entrer l’air.
+
+Rien ne coule à la vidange : que faire ?
+
+Vérifiez qu’un robinet d’eau chaude est ouvert. Si l’eau ne vient toujours pas, ne forcez pas : la vidange est peut-être entartrée. Appelez un plombier.
+
+Et la baignoire remplie d’avance ?
+
+Elle est utile avant une coupure annoncée, pour la chasse d’eau et le ménage. Ne buvez pas cette eau et ne laissez jamais un jeune enfant seul près d’une baignoire pleine.
+
+### Sources
+
+- Santé publique France, Santé.fr – L’eau, à consommer à volonté
+
+- ARS Occitanie – Plomb dans l’eau : questions et réponses
+
+- ARS Grand Est, Santé.fr – Eau du robinet
+
+- ARS Nouvelle-Aquitaine – Température de l’eau chaude et légionelles
+
+- Anses – Biberon : comment le préparer et le conserver
+
+Informations pratiques, à jour à la date indiquée. Suivez en priorité les consignes des autorités et des secours.
+
+Préparer mon kit dans l'appli gratuite
+
+---
+
+## Filtre à eau par gravité : que vaut-il pendant une coupure d’eau ?
+URL : https://tousprets.fr/filtre-eau-gravite-efficacite-limites.html · Rubrique : Eau potable et hygiène · Mis à jour : 2026-12-23
+
+Un filtre par gravité fait descendre l’eau d’un réservoir haut vers un réservoir bas, sans électricité ni pression. Il reste donc utilisable en cas de panne. Mais il ne rend pas potable n’importe quelle eau : une eau douteuse doit aussi être désinfectée, et une eau polluée par des produits chimiques ne se boit pas.
+
+Mis à jour le 23 décembre 2026Sources : Anses ; Santé publique France ; ARS Île-de-France ; SGDSN
+
+### L'essentiel
+
+### Ce qu’il faut faire
+
+- Versez dedans l’eau froide du robinet, quand elle est potable
+
+- Désinfectez en plus toute eau d’origine douteuse
+
+- Changez les cartouches au volume prévu par la notice
+
+- Gardez l’eau filtrée au frais et buvez-la dans les 24 heures
+
+### Ce qu’il ne faut pas faire
+
+- Ne comptez pas sur lui pour boire l’eau de pluie
+
+- Ne l’utilisez pas pour préparer un biberon
+
+- Ne vous fiez pas à la seule publicité : demandez les essais
+
+- Ne supprimez pas votre réserve de bouteilles
+
+Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+### Comment ça marche ?
+
+Deux réservoirs sont posés l’un sur l’autre, avec une ou plusieurs cartouches entre les deux. L’eau versée en haut descend lentement, par son propre poids. Elle se récupère au robinet du bas. Il n’y a rien à brancher : c’est le vrai avantage de cet appareil pendant une coupure de courant.
+
+Les gourdes et les pailles filtrantes rendent un service comparable en déplacement, avec les mêmes limites.
+
+### Rend-il l’eau potable ?
+
+Pas à lui seul. L’Anses rappelle que les carafes filtrantes ne sont pas faites pour rendre potable une eau qui ne l’est pas. Son avis ne porte pas sur les filtres vendus pour les situations d’urgence, et nous n’avons pas trouvé d’avis public français propre aux filtres par gravité. Dans le doute, appliquez la même prudence.
+
+Quelle eau peut-on verser dedans ?
+
+Origine de l’eau | Le filtre suffit ? | Que faire
+
+Robinet, sans alerte | Oui | Eau froide uniquement
+
+Robinet déclaré non potable | Non | Suivre la consigne officielle
+
+Ballon d’eau chaude | Non | Toilette et ménage d’abord
+
+Pluie | Non | Chasse d’eau, sols, arrosage
+
+Source, puits, rivière | Non | Tissu, filtre, puis désinfection
+
+Inondation, odeur d’essence ou de produit | Non | Ne pas boire, même bouillie
+
+### PFAS, pesticides, microbes : que croire ?
+
+Les vendeurs annoncent souvent la suppression des PFAS, des pesticides, des métaux ou des microplastiques. Avant d’acheter, demandez :
+
+- le rapport d’un laboratoire indépendant, polluant par polluant ;
+
+- le volume d’eau pour lequel ce résultat reste vrai ;
+
+- les résultats sur les bactéries, les virus et les parasites, si vous comptez l’utiliser pendant une crise ;
+
+- le prix et la disponibilité des cartouches de rechange.
+
+Une certification ne vaut que pour les polluants écrits sur le certificat. Regardez aussi les analyses officielles de votre commune : les PFAS y sont contrôlés depuis le 1er janvier 2026, comme l’explique l’ARS Île-de-France. Le filtre est peut-être inutile chez vous.
+
+### S’en servir pendant une coupure d’eau
+
+- Laissez reposer l’eau, puis versez-la à travers un tissu propre. Une eau claire use moins les cartouches.
+
+- Versez cette eau dans le réservoir du haut.
+
+- Si son origine est douteuse, désinfectez l’eau recueillie : un gros bouillon pendant 1 minute, ou une pastille selon sa notice.
+
+- Gardez deux récipients distincts, un pour l’eau brute, un pour l’eau propre.
+
+- Buvez l’eau dans les 24 heures.
+
+Le filtre complète la réserve, il ne la remplace pas : gardez 6 litres d’eau en bouteille par personne pour 72 heures.
+
+### Bien l’entretenir
+
+- Nettoyez les deux réservoirs et le robinet selon la notice, avec des mains propres.
+
+- Changez la cartouche au volume prévu, même si l’eau a encore bon goût.
+
+- Après une absence, jetez l’eau restée dans l’appareil et suivez la notice de remise en service.
+
+- Gardez une cartouche neuve d’avance.
+
+L’Anses conseille aussi de garder l’eau filtrée au réfrigérateur : des microbes peuvent se développer dans une eau qui stagne.
+
+### Questions fréquentes
+
+Un filtre par gravité enlève-t-il les virus ?
+
+Pas forcément. La plupart des filtres retiennent les particules et des bactéries, rarement les virus. Sans essai précis du fabricant, ajoutez une désinfection par ébullition ou par pastille.
+
+Peut-on boire l’eau de pluie après filtration ?
+
+Non. L’eau de pluie récupérée ne doit servir ni à boire, ni à cuisiner, ni à laver la vaisselle. Un filtre domestique ne change pas cette règle.
+
+Peut-on préparer un biberon avec de l’eau filtrée ?
+
+Non. L’Anses déconseille l’eau filtrée à domicile pour les biberons, car la filtration peut favoriser la multiplication des microbes. Utilisez l’eau froide du robinet si elle est potable, ou une eau en bouteille adaptée aux nourrissons.
+
+Faut-il un filtre quand l’eau du robinet est bonne ?
+
+Non. Si seul le goût de chlore vous gêne, laissez l’eau reposer 30 minutes dans une carafe ouverte.
+
+Combien de litres filtre une cartouche ?
+
+Cela dépend du modèle. Fiez-vous au volume garanti sur la notice. Une eau trouble bouche la cartouche bien avant.
+
+### Sources
+
+- Anses – Carafes filtrantes : les règles de bon usage
+
+- Anses – Avis sur les carafes filtrantes (saisine 2015-SA-0083)
+
+- Anses – Eau en bouteille ou eau du robinet : bonnes pratiques
+
+- Anses – Biberon : comment le préparer et le conserver
+
+- ARS Île-de-France – PFAS dans l’eau potable : questions et réponses
+
+- SGDSN – Guide « Tous responsables »
+
+Informations pratiques, à jour à la date indiquée. Suivez en priorité les consignes des autorités et des secours.
+
+Préparer mon kit dans l'appli gratuite
+
+---
+
 ## Combien de temps tient un frigo ou un congélateur sans électricité ?
 URL : https://tousprets.fr/frigo-congelateur-coupure-electricite.html · Rubrique : Stock alimentaire · Mis à jour : 2026-12-23
 
@@ -46408,7 +47365,7 @@ Voici un exemple composé avec la liste ci-dessus, à adapter aux goûts, aux al
 
 ### Faire tourner le stock
 
-Le plus simple est de piocher dans le kit au quotidien et de racheter aussitôt : les produits restent frais et rien n'est gaspillé. Le guide demande de vérifier les dates de péremption au moins deux fois par an. L'appli Tous prêts garde la liste et la date de votre dernière vérification.
+Le plus simple est de piocher dans le kit au quotidien et de racheter aussitôt : les produits restent frais et rien n'est gaspillé. Le guide demande de vérifier les dates de péremption au moins deux fois par an. L'appli Tous prêts garde la liste et la date de votre dernière vérification. La méthode complète est dans faire sa réserve avec ses courses.
 
 Informations pratiques, sources officielles (guide « Tous responsables » (SGDSN, 2025)). Elles ne remplacent pas les consignes des autorités. En cas d'urgence, appelez le 112 et suivez les consignes de la préfecture, de la radio et de FR-Alert.
 
@@ -47623,6 +48580,133 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
+## Comment faire une réserve de nourriture avec ses courses habituelles ?
+URL : https://tousprets.fr/reserve-nourriture-courses-habituelles.html · Rubrique : Stock alimentaire · Mis à jour : 2026-12-23
+
+Une bonne réserve ressemble à votre placard, en un peu plus rempli. À chaque course, prenez un produit de plus parmi ceux que vous mangez déjà : conserves, pâtes, riz, lentilles. Rangez le nouveau derrière et mangez l’ancien d’abord. Visez 3 jours, puis une semaine.
+
+Mis à jour le 23 décembre 2026Sources : SGDSN ; Office fédéral suisse pour l’approvisionnement économique du pays ; République et canton de Genève ; ministère de l’Économie ; Service Public
+
+### L'essentiel
+
+### Ce qu’il faut faire
+
+- Commencez par 3 jours, puis visez une semaine
+
+- Achetez ce que votre foyer mange déjà
+
+- Ajoutez un ou deux produits à chaque course
+
+- Placez les dates les plus proches devant
+
+- Gardez des repas sans cuisson et un ouvre-boîte manuel
+
+### Ce qu’il ne faut pas faire
+
+- N’achetez pas tout en une fois
+
+- Ne misez pas tout sur les pâtes et le riz : il faut de l’eau et du feu
+
+- N’oubliez pas les bébés, les allergies et les animaux
+
+- Ne gardez pas une boîte bombée ou qui fuit
+
+Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+### Faut-il acheter des rations de survie ?
+
+Non, ce n’est pas nécessaire. Le guide officiel « Tous responsables » demande des aliments qui se conservent et se mangent sans cuisson, pas un produit spécial.
+
+Les rations de type militaire et les plats lyophilisés sont pratiques en randonnée. Mais ils coûtent plus cher par repas que des conserves ordinaires, et les plats lyophilisés demandent de l’eau. Surtout, on n’en mange pas au quotidien : ils vieillissent au fond d’un placard.
+
+### Combien de jours viser ?
+
+Trois objectifs, du plus simple au plus ambitieux
+
+Objectif | Qui le recommande | Pour une personne
+
+3 jours | La France | 9 repas et 6 litres d’eau
+
+1 semaine | La Suisse | 21 repas et au moins 9 litres d’eau
+
+2 à 3 semaines | Un choix personnel | 42 à 63 repas, à faire vraiment tourner
+
+Trois jours bien préparés valent mieux que trois semaines oubliées à la cave.
+
+### La méthode en quatre étapes
+
+- Comptez. Combien de repas complets pouvez-vous faire ce soir avec vos placards ? Divisez par 3, puis par le nombre de personnes. Exemple : 36 repas pour 4 personnes, cela fait 3 jours.
+
+- Choisissez sept repas que votre foyer aime et que l’on peut faire avec des produits de placard.
+
+- Ajoutez. À chaque course, prenez une boîte ou un paquet de plus. Le reste de vos habitudes ne change pas.
+
+- Faites tourner. Le plus ancien devant, le nouveau derrière. Ce que vous mangez, vous le remplacez.
+
+### Que mettre dans la réserve ?
+
+Les cinq familles utiles
+
+Famille | Exemples | Cuisson
+
+Prêt à manger | Sardines, thon, pois chiches, haricots, plats cuisinés en conserve | Non
+
+Fruits et légumes | Compotes, fruits au sirop, légumes en conserve, fruits secs | Non
+
+Féculents | Biscottes et muesli, ou pâtes, riz, semoule et lentilles | Non pour les premiers, oui pour les seconds
+
+Énergie et goût | Huile, chocolat, beurre de cacahuète, miel, sel, café | Non
+
+Besoins particuliers | Lait infantile, petits pots, produits sans gluten, nourriture des animaux | Selon le produit
+
+Un paquet de pâtes ne nourrit personne sans eau ni feu. Gardez toujours trois jours de repas sans cuisson.
+
+### Ce qui se garde, ce qui se jette
+
+La mention « à consommer de préférence avant » (DDM) n’est pas une limite de sécurité : un produit intact reste mangeable après. La date limite de consommation (DLC) doit, elle, être respectée. Le ministère de l’Économie détaille la différence.
+
+Jetez sans goûter une boîte bombée, qui fuit ou qui gicle à l’ouverture. Voir DLC et DDM.
+
+### Où la ranger ?
+
+Au sec, au frais, à l’abri de la lumière et des insectes. Évitez une cave inondable. Dans un petit logement, répartissez : bas d’armoire, dessous de lit, haut de placard. Notez le mois et l’année au feutre sur chaque emballage.
+
+### Questions fréquentes
+
+Combien coûte une semaine de réserve ?
+
+À la longue, presque rien de plus : vous achetez d’avance des produits que vous mangerez de toute façon. En ajoutant un ou deux articles par course, l’effort s’étale sur quelques semaines.
+
+Combien de temps se gardent les pâtes, le riz et les conserves ?
+
+Souvent plusieurs années tant que l’emballage est intact. La date est écrite dessus. Après la DDM, vérifiez l’aspect, l’odeur et l’absence d’insectes.
+
+Faire des réserves crée-t-il une pénurie ?
+
+Pas si vous achetez peu à la fois, en temps normal. Ce sont les achats massifs en pleine crise qui vident les rayons.
+
+Combien d’eau prévoir avec cette réserve ?
+
+6 litres par personne pour 3 jours selon le guide officiel français. Prévoyez davantage si vous comptez cuire du riz ou des pâtes.
+
+### Sources
+
+- SGDSN – Guide « Tous responsables »
+
+- Office fédéral pour l’approvisionnement économique du pays (Suisse) – Provisions de secours
+
+- République et canton de Genève – Provisions de secours
+
+- Ministère de l’Économie – DLC et DDM
+
+- Service Public – Dates de péremption
+
+Informations pratiques, à jour à la date indiquée. Suivez en priorité les consignes des autorités et des secours.
+
+Préparer mon kit dans l'appli gratuite
+
+---
+
 ## Se chauffer sans électricité : les méthodes sûres
 URL : https://tousprets.fr/se-chauffer-sans-electricite.html · Rubrique : Énergie et chauffage · Mis à jour : 2026-12-23
 
@@ -48017,6 +49101,8 @@ Congélateur | 100 à 200 W en marche | 500 à 1 000 Wh
 Radiateur électrique | 1 000 à 2 000 W | trop gourmand : à oublier en secours
 
 La consommation réelle figure sur l'étiquette de l'appareil ou sa notice. Un réfrigérateur ou un congélateur demande au démarrage du moteur 3 à 5 fois sa puissance normale pendant quelques secondes : la station ou le groupe doit supporter ce pic.
+
+Pour savoir combien d’heures une station alimente un frigo, une box ou une plaque : durée d’une batterie, le calcul.
 
 ### Choisir un groupe électrogène
 
@@ -49056,6 +50142,254 @@ Oui, en respectant la notice du fabricant et sans le faire fonctionner en contin
 - ANIL – Votre immeuble ou votre logement est en mauvais état
 
 - sante.fr – Monoxyde de carbone : les bons gestes
+
+Préparer mon kit dans l'appli gratuite
+
+---
+
+## Comment cuisiner pendant une coupure de courant ?
+URL : https://tousprets.fr/cuisiner-sans-electricite-solutions.html · Rubrique : Énergie et chauffage · Mis à jour : 2026-12-23
+
+Le plus simple est de ne pas cuisiner : gardez trois jours de repas froids. Une cuisinière à gaz peut souvent servir sans courant, si sa notice le permet. Réchaud de camping et barbecue s’utilisent uniquement dehors, loin des fenêtres : à l’intérieur, le monoxyde de carbone peut tuer.
+
+Mis à jour le 23 décembre 2026Sources : Santé publique France ; SGDSN
+
+### L'essentiel
+
+### Ce qu’il faut faire
+
+- Prévoyez d’abord des repas sans cuisson
+
+- Posez le réchaud dehors, sur un sol plat et dur
+
+- Choisissez un réchaud bas et large, à cartouche courante
+
+- Installez un détecteur de monoxyde de carbone
+
+- Ouvrez une fenêtre si vous cuisinez au gaz
+
+### Ce qu’il ne faut pas faire
+
+- Jamais de barbecue, de brasero ni de réchaud de camping à l’intérieur
+
+- Ne changez pas une cartouche près d’une flamme
+
+- Ne chauffez pas le logement avec la cuisinière
+
+- Ne laissez pas un enfant près du feu, même un instant
+
+Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+### Quelle solution choisir ?
+
+Cinq façons de manger sans courant
+
+Solution | Où ? | À savoir
+
+Repas froids | Partout | Aucun risque, aucun matériel
+
+Cuisinière à gaz | Cuisine, fenêtre ouverte | La hotte et la ventilation sont arrêtées
+
+Plaque sur batterie | À l’intérieur | Pas de flamme, mais une réserve vite vidée
+
+Réchaud à gaz | Dehors seulement | Peu encombrant ; attention au vent
+
+Barbecue | Dehors seulement | Les braises dégagent du monoxyde de carbone longtemps après
+
+### Avec une cuisinière à gaz
+
+- Lisez la notice : certaines tables bloquent le gaz quand il n’y a plus de courant.
+
+- Si l’allumage à la main est permis, approchez la flamme de l’allumette, puis ouvrez le bouton.
+
+- Ouvrez une fenêtre : sans électricité, la hotte et la VMC ne tournent plus.
+
+- Odeur de gaz ? N’allumez rien, ouvrez les fenêtres, sortez et appelez Urgence Sécurité Gaz au 0 800 47 33 33 (gratuit, 24 h/24).
+
+### Choisir et utiliser un réchaud
+
+- Stable : prenez un modèle bas et large. Les petits brûleurs de randonnée, posés sur la cartouche, se renversent facilement.
+
+- Cartouches courantes : choisissez un format vendu partout et compatible avec l’appareil.
+
+- Dehors pour de vrai : un garage ouvert, une véranda, une tente ou un balcon fermé ne comptent pas.
+
+- Petit stock : quelques cartouches au frais, loin de toute flamme. Voir stocker le gaz.
+
+Le détail des dangers est dans le guide réchaud et barbecue à l’intérieur.
+
+### Avec une station électrique portable
+
+C’est la seule cuisson sans flamme ni gaz. Vérifiez deux chiffres : la puissance de la station doit dépasser celle de la plaque, et sa capacité fixe la durée. Une station de 2 000 Wh fait fonctionner une plaque de 1 500 W un peu plus d’une heure. Le calcul est expliqué dans combien de temps tient une batterie.
+
+### Cuire avec moins d’énergie
+
+- Couvrez la casserole et n’y mettez que l’eau nécessaire.
+
+- Coupez le feu avant la fin et laissez gonfler à couvert la semoule ou le riz.
+
+- Faites tremper les lentilles et les haricots secs.
+
+- Chauffez l’eau une seule fois et gardez-la dans un thermos.
+
+D’autres idées dans cuisiner avec peu d’eau et de combustible.
+
+### Reconnaître une intoxication au monoxyde de carbone
+
+Maux de tête, nausées, vertiges ou somnolence, surtout si plusieurs personnes ont les mêmes signes : ouvrez tout, arrêtez les appareils, sortez et appelez le 15, le 18 ou le 112. Ce gaz ne se voit pas et ne se sent pas, rappelle Santé publique France. Un détecteur donne l’alerte.
+
+### Questions fréquentes
+
+Peut-on utiliser un réchaud à l’intérieur en ouvrant la fenêtre ?
+
+Non, sauf si la notice prévoit clairement un usage intérieur. Une fenêtre entrouverte n’évacue pas le monoxyde de carbone assez vite.
+
+Une plaque à induction marche-t-elle pendant une coupure ?
+
+Non. Seule une plaque posable branchée sur une station assez puissante peut fonctionner. Une table encastrée demande en général trop de puissance.
+
+Peut-on cuisiner sur une bougie ?
+
+Non. La chaleur est insuffisante pour cuire sans risque et le danger d’incendie est réel.
+
+Quels repas prévoir pour ne pas cuisiner ?
+
+Conserves de poisson et de légumes, plats cuisinés mangés froids, biscottes, compotes, fruits secs. Une liste et trois jours de menus sont dans le guide des aliments sans cuisson.
+
+### Sources
+
+- Santé publique France – Monoxyde de carbone : les bons gestes
+
+- SGDSN – Guide « Tous responsables »
+
+Informations pratiques, à jour à la date indiquée. Suivez en priorité les consignes des autorités et des secours.
+
+Préparer mon kit dans l'appli gratuite
+
+---
+
+## Combien de temps tient une batterie ou une station électrique portable ?
+URL : https://tousprets.fr/duree-batterie-station-electrique.html · Rubrique : Énergie et chauffage · Mis à jour : 2026-12-23
+
+Regardez les wattheures (Wh), pas seulement les watts (W). Les Wh disent combien d’énergie la batterie contient, les watts disent quels appareils elle peut faire marcher. Le calcul : capacité en Wh × 0,85, divisée par la puissance de l’appareil. Une station de 1 000 Wh alimente ainsi une box de 15 W pendant plus de deux jours.
+
+Mis à jour le 23 décembre 2026Sources : ADEME ; SGDSN
+
+### L'essentiel
+
+### Ce qu’il faut faire
+
+- Lisez la capacité en Wh sur l’étiquette
+
+- Vérifiez que la puissance de sortie dépasse celle de l’appareil
+
+- Comptez environ 15 % de pertes
+
+- Rechargez la station dès qu’une tempête est annoncée
+
+- Gardez l’énergie pour le médical, le téléphone et la lumière
+
+### Ce qu’il ne faut pas faire
+
+- Ne confondez pas watts (W) et wattheures (Wh)
+
+- N’alimentez jamais la maison en branchant la station sur une prise murale
+
+- Ne comptez pas chauffer un logement avec une batterie
+
+- Ne chargez pas une batterie gonflée ou abîmée
+
+Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+### Watts et wattheures : quelle différence ?
+
+Imaginez un réservoir d’eau. Les wattheures sont la quantité d’eau dans le réservoir. Les watts sont le débit du robinet.
+
+Une publicité qui annonce « 2 400 W » parle donc du débit. Elle ne dit pas combien de temps la batterie tient : cherchez le chiffre en Wh.
+
+### Le calcul en une ligne
+
+Durée en heures = capacité (Wh) × 0,85 ÷ puissance de l’appareil (W)
+
+Le 0,85 correspond à 15 % de pertes dans la station. C’est une hypothèse moyenne : la notice peut donner un autre chiffre.
+
+### Combien de temps pour chaque appareil ?
+
+Durées estimées selon la capacité (j = jours)
+
+Appareil | 300 Wh | 1 000 Wh | 2 000 Wh
+
+Lampe LED, 5 W | 2,1 j | 7 j | 14 j
+
+Box Internet, 15 W | 17 h | 2,4 j | 4,7 j
+
+Appareil d’apnée, 40 W | 6 h | 21 h | 42 h
+
+Frigo récent, classe A | 20 h | 2,8 j | 5,6 j
+
+Frigo de 300 litres, classe F | 7 h | 25 h | 2,1 j
+
+Recharges de téléphone | 12 | 42 | 85
+
+Plaque ou bouilloire, 1 500 W | Non | 34 min | 1 h 08
+
+Les deux réfrigérateurs sont calculés avec les consommations annuelles données par l’ADEME : 300 kWh pour un modèle de 300 litres de classe F, 110 kWh pour un modèle de classe A. Une recharge de téléphone est comptée à 20 Wh. Pour les autres appareils, lisez la puissance sur l’étiquette.
+
+### Que brancher en premier ?
+
+- Le matériel médical, après avis du prestataire. Voir appareil d’apnée et coupure de courant.
+
+- Le téléphone et la radio.
+
+- Une lampe LED.
+
+- Le réfrigérateur, si la capacité suffit. Fermé, il garde le froid plusieurs heures sans rien.
+
+- La cuisson, en dernier.
+
+### La recharger sans réseau
+
+Un panneau solaire portable compatible la recharge le jour. Estimation : puissance du panneau × heures de plein soleil × 0,7. Un panneau de 200 W donne ainsi 700 à 840 Wh par belle journée d’été, et 140 à 280 Wh en hiver. Les précautions de branchement sont dans batterie externe et station électrique.
+
+### Les règles de sécurité
+
+- Chargez-la sous surveillance, sur une surface dure, loin des rideaux et du lit.
+
+- Gardez-la au sec, à l’abri du soleil et du gel.
+
+- Boîtier gonflé, odeur ou chaleur anormale : arrêtez tout et éloignez-la.
+
+- Rechargez-la tous les trois mois environ, même sans l’utiliser.
+
+- Ne la reliez jamais au tableau électrique sans un électricien.
+
+### Questions fréquentes
+
+Une station de 2 000 Wh peut-elle alimenter un réfrigérateur ?
+
+Oui : environ deux jours pour un modèle de 300 litres de classe F, et plus de cinq jours pour un modèle récent de classe A.
+
+Combien de recharges de téléphone avec 300 Wh ?
+
+Une douzaine de recharges complètes, en comptant 20 Wh par recharge et 15 % de pertes.
+
+Peut-on brancher un radiateur ?
+
+En pratique, non. Un radiateur de 1 500 W vide une station de 1 000 Wh en un peu plus d’une demi-heure.
+
+Mes panneaux solaires de toit marchent-ils pendant une coupure ?
+
+La plupart des installations s’arrêtent par sécurité quand le réseau est coupé, sauf si elles ont été prévues pour le secours, avec une batterie.
+
+### Sources
+
+- ADEME – Consommation des appareils ménagers
+
+- ADEME – Quels appareils consomment le plus dans votre maison ?
+
+- SGDSN – Guide « Tous responsables »
+
+Informations pratiques, à jour à la date indiquée. Suivez en priorité les consignes des autorités et des secours.
 
 Préparer mon kit dans l'appli gratuite
 

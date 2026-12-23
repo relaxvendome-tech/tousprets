@@ -1,9 +1,9 @@
 {
  "_lisez": "Rubrique, type et titre court des pages. Compteurs calculés par catalogue.py. Type « guide » : compté et affiché dans tous-les-guides.html ; « service » : le reste.",
  "compteurs": {
-  "urls_publiques": 397,
-  "guides": 378,
-  "hors_ligne": 397
+  "urls_publiques": 407,
+  "guides": 388,
+  "hors_ligne": 407
  },
  "pages": {
   "accessibilite.html": {
@@ -213,6 +213,12 @@
    "rubrique": "naturels",
    "titre": "Comment réagir lorsqu’on est emporté par un courant marin ?"
   },
+  "ballon-eau-chaude-reserve-coupure-eau.html": {
+   "type": "guide",
+   "rubrique": "eau",
+   "titre": "Eau du ballon d’eau chaude",
+   "visuel": "graphique"
+  },
   "batardeau-protection-maison-inondation.html": {
    "type": "guide",
    "rubrique": "maison",
@@ -269,6 +275,12 @@
    "rubrique": "pannes",
    "titre": "Bloqué dans un ascenseur"
   },
+  "bombe-lacrymogene-loi-legitime-defense.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Bombe lacrymogène : la loi",
+   "visuel": "graphique"
+  },
   "botulisme-conserves-maison-prevention.html": {
    "type": "guide",
    "rubrique": "alimentation",
@@ -304,6 +316,12 @@
    "rubrique": "pannes",
    "titre": "Câble électrique tombé au sol",
    "publics": "reagir"
+  },
+  "cambriolage-coupure-courant-proteger-logement.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Cambriolage et coupure de courant",
+   "visuel": "graphique"
   },
   "cambriolage-que-faire-demarches.html": {
    "type": "guide",
@@ -520,11 +538,23 @@
    "titre": "Comment éviter d’être piégé par une montée des eaux en randonnée dans une gorge ?",
    "publics": "reagir"
   },
+  "cryptomonnaies-vol-arnaques-protection.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Cryptomonnaies : vol et arnaques",
+   "visuel": "graphique"
+  },
   "cueillette-plantes-champignons-intoxication.html": {
    "type": "guide",
    "rubrique": "alimentation",
    "titre": "Cueillette et intoxications",
    "publics": "reagir"
+  },
+  "cuisiner-sans-electricite-solutions.html": {
+   "type": "guide",
+   "rubrique": "energie",
+   "titre": "Cuisiner sans électricité",
+   "visuel": "graphique"
   },
   "cuisson-economie-eau-combustible.html": {
    "type": "guide",
@@ -701,6 +731,12 @@
    "rubrique": "naturels",
    "titre": "Puis-je exercer mon droit de retrait en cas de catastrophe ou d’intempéries ?",
    "publics": "reagir"
+  },
+  "duree-batterie-station-electrique.html": {
+   "type": "guide",
+   "rubrique": "energie",
+   "titre": "Combien de temps tient une batterie",
+   "visuel": "graphique"
   },
   "eau-contamination-chimique-metaux.html": {
    "type": "guide",
@@ -886,6 +922,12 @@
    "titre": "Fièvre du nourrisson",
    "publics": "reagir"
   },
+  "filtre-eau-gravite-efficacite-limites.html": {
+   "type": "guide",
+   "rubrique": "eau",
+   "titre": "Filtre à eau par gravité",
+   "visuel": "graphique"
+  },
   "fissures-batiment-risque-effondrement.html": {
    "type": "guide",
    "rubrique": "maison",
@@ -946,6 +988,13 @@
    "type": "guide",
    "rubrique": "enfants",
    "titre": "Comment gérer la garde d'un enfant entre parents séparés pendant un…"
+  },
+  "gaz-lacrymogene-yeux-que-faire.html": {
+   "type": "guide",
+   "rubrique": "blessures",
+   "titre": "Lacrymogène dans les yeux",
+   "visuel": "graphique",
+   "publics": "reagir"
   },
   "gel-canalisations-degel-fuite-eau.html": {
    "type": "guide",
@@ -1828,6 +1877,12 @@
    "rubrique": "secours",
    "titre": "Comment devenir bénévole dans la sécurité civile ?"
   },
+  "reserve-nourriture-courses-habituelles.html": {
+   "type": "guide",
+   "rubrique": "alimentation",
+   "titre": "Faire sa réserve de nourriture",
+   "visuel": "graphique"
+  },
   "reserves-alimentaires-allergies-regimes-specifiques.html": {
    "type": "guide",
    "rubrique": "alimentation",
@@ -2146,6 +2201,13 @@
   "urgence.html": {
    "type": "service",
    "modifie": "2026-12-23"
+  },
+  "usurpation-identite-que-faire.html": {
+   "type": "guide",
+   "rubrique": "pannes",
+   "titre": "Usurpation d’identité",
+   "visuel": "graphique",
+   "publics": "reagir"
   },
   "vague-de-froid-que-faire.html": {
    "type": "guide",

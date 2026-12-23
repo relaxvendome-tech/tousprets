@@ -13,7 +13,7 @@
 - [Charte éditoriale](https://tousprets.fr/charte-editoriale.html): méthode de rédaction, choix des sources publiques et corrections.
 - [Contenu intégral de tous les guides en texte brut](https://tousprets.fr/llms-full.txt)
 - [Guide hors ligne à imprimer (PDF gratuit)](https://tousprets.fr/tous-prets-guide-hors-ligne.pdf)
-- Périmètre : 378 guides pratiques, 397 pages publiques, 397 pages consultables hors ligne une fois l’appli ouverte.
+- Périmètre : 388 guides pratiques, 407 pages publiques, 407 pages consultables hors ligne une fois l’appli ouverte.
 
 ## Kit d’urgence 72 h
 - [Kit de survie 72 h : la liste](https://tousprets.fr/kit-de-survie-72h.html): Kit de survie 72 h (kit d’urgence) : 6 L d’eau par personne, aliments sans cuisson, radio, lampe, soins et papiers. Checklist gratuite à imprimer.
@@ -135,6 +135,8 @@
 - [Quitter son domicile : où aller ?](https://tousprets.fr/quitter-domicile-coupure-prolongee-ou-aller.html): Savoir quand quitter son logement pendant une coupure prolongée d’Internet, d’eau ou d’électricité, choisir un refuge et préparer son départ.
 - [Travail et revenus sans Internet](https://tousprets.fr/travail-revenus-coupure-internet.html): Connaître ses droits pendant une panne prolongée d’Internet : télétravail, salaire, activité partielle, cotisations et revenus des indépendants.
 - [Commerce et TPE face à une coupure prolongée](https://tousprets.fr/commerce-tpe-coupure-prolongee-preparer.html): Coupure de courant ou de réseau : activités vitales, sauvegardes hors ligne, caisse papier, espèces, froid et salariés. La méthode pour tenir.
+- [Cryptomonnaies : vol et arnaques](https://tousprets.fr/cryptomonnaies-vol-arnaques-protection.html): Phrase de récupération secrète, plateforme autorisée, discrétion : protéger ses cryptomonnaies et ses proches, et que faire après un vol.
+- [Usurpation d’identité](https://tousprets.fr/usurpation-identite-que-faire.html): Crédit, compte ou amende à votre nom ? Plainte, banques, Ficoba, Banque de France, papiers : les démarches dans l’ordre après une usurpation d’identité.
 
 ## Gestes de premiers secours
 - [Arrêt cardiaque](https://tousprets.fr/arret-cardiaque-massage-defibrillateur.html): Reconnaître un arrêt cardiaque, alerter les secours, pratiquer un massage cardiaque et utiliser un défibrillateur chez l'adulte, l'enfant ou le bébé.
@@ -183,6 +185,7 @@
 - [Que faire après s’être coincé un doigt dans une porte ?](https://tousprets.fr/doigt-coince-porte-ongle-ecrase.html): Doigt écrasé, ongle noir ou arraché après un choc : découvrez les premiers soins, les signes de fracture et les situations nécessitant une consultation.
 - [Que faire après une morsure de tique ?](https://tousprets.fr/morsure-tique-que-faire.html): Morsure de tique : retirer la tique avec un tire-tique, désinfecter, surveiller la peau plusieurs semaines et savoir quand consulter un médecin.
 - [Chenilles processionnaires : après un contact](https://tousprets.fr/chenilles-processionnaires-contact-que-faire.html): Contact avec des chenilles processionnaires : douche, vêtements, yeux, animaux. Gestes ANSES et quand appeler le 15 ou un centre antipoison.
+- [Lacrymogène dans les yeux](https://tousprets.fr/gaz-lacrymogene-yeux-que-faire.html): Sortez à l’air libre, ne frottez pas, rincez longuement à l’eau froide. Les gestes après une projection de lacrymogène et les signes qui doivent alerter.
 
 ## Urgences médicales
 - [Infarctus et AVC](https://tousprets.fr/malaise-cardiaque-avc-reconnaitre.html): Apprenez à reconnaître les symptômes d’un infarctus ou d’un AVC, à alerter immédiatement le SAMU et à effectuer les gestes adaptés avant les secours.
@@ -304,6 +307,8 @@
 - [Quels produits ménagers ne faut-il jamais mélanger ?](https://tousprets.fr/produits-menagers-ne-jamais-melanger.html): Javel et produits acides ou ammoniaqués : les mélanges ménagers à proscrire, les bons gestes de rangement et qui appeler en cas d'exposition.
 - [Comment éviter les incendies de sapins et de guirlandes à Noël ?](https://tousprets.fr/sapin-noel-guirlandes-risque-incendie.html): Sapin sec, guirlande abîmée, prise surchargée : les gestes officiels pour éviter un incendie à Noël et réagir si le feu prend.
 - [Quels sont les dangers des multiprises et des rallonges électriques ?](https://tousprets.fr/multiprise-rallonge-danger-incendie.html): Multiprises en cascade, rallonge enroulée, appareils puissants : comprendre le risque d’incendie électrique et les bons gestes pour l’éviter.
+- [Bombe lacrymogène : la loi](https://tousprets.fr/bombe-lacrymogene-loi-legitime-defense.html): Achat dès 18 ans, 100 ml maximum, port interdit sans motif légitime : la loi sur la bombe lacrymogène, la légitime défense et les précautions.
+- [Cambriolage et coupure de courant](https://tousprets.fr/cambriolage-coupure-courant-proteger-logement.html): Sans courant, alarme et caméras peuvent s’arrêter. Les bons gestes pour protéger votre logement, et que faire si quelqu’un entre quand vous êtes là.
 
 ## Eau potable et hygiène
 - [Purifier l'eau](https://tousprets.fr/purifier-eau-pastilles-filtre.html): Ébullition, pastilles de chlore ou filtre : ce qui marche contre les bactéries, les virus et les parasites. Durées et limites.
@@ -328,6 +333,8 @@
 - [Légionelles après une absence](https://tousprets.fr/legionelles-eau-chaude-apres-absence.html): Prévenez les légionelles dans l’eau chaude de votre maison après une absence : purge des robinets, température, entretien et symptômes à surveiller.
 - [Qualité de l’eau de baignade](https://tousprets.fr/qualite-eau-baignade-danger-sanitaire.html): Plage, lac, rivière : vérifiez la qualité de l'eau de baignade sur baignades.sante.gouv.fr, lisez l'affichage ARS, repérez les signes de danger sanitaire.
 - [Eau du robinet non potable](https://tousprets.fr/eau-robinet-non-potable-alerte-ars.html): Eau du robinet déclarée non potable par l’ARS ou la mairie : usages autorisés et interdits, ébullition, bébés et personnes fragiles, qui contacter.
+- [Eau du ballon d’eau chaude](https://tousprets.fr/ballon-eau-chaude-reserve-coupure-eau.html): Votre chauffe-eau garde des dizaines de litres quand le robinet est à sec. Comment le vidanger sans se brûler, et à quoi sert vraiment cette eau.
+- [Filtre à eau par gravité](https://tousprets.fr/filtre-eau-gravite-efficacite-limites.html): Sans électricité, le filtre par gravité améliore une eau déjà potable. Pluie, source, PFAS, biberon : ses limites et la bonne façon de s’en servir.
 
 ## Stock alimentaire
 - [Frigo et congélateur](https://tousprets.fr/frigo-congelateur-coupure-electricite.html): Sans électricité, porte fermée : congélateur plein environ 48 h, à moitié rempli 24 h, frigo 4 h. Quels aliments garder ou jeter après la coupure ?
@@ -342,6 +349,7 @@
 - [Comment protéger ses réserves alimentaires des insectes ?](https://tousprets.fr/mites-alimentaires-charancons-proteger-stock.html): Protégez votre réserve alimentaire contre les mites et les charançons, identifiez les produits infestés et éliminez les insectes sans contaminer les aliments.
 - [Quels aliments stocker en cas d’allergie ou de régime médical ?](https://tousprets.fr/reserves-alimentaires-allergies-regimes-specifiques.html): Adaptez votre stock alimentaire d’urgence aux allergies, au diabète, à la maladie cœliaque et aux régimes médicaux sans compromettre votre santé.
 - [Faire tourner son stock sans gaspiller](https://tousprets.fr/renouveler-stock-kit-urgence-rotation.html): Rotation du stock d’urgence : ranger par date, consommer le plus ancien, racheter au fil des courses, vérifier deux fois par an. Sans gaspillage.
+- [Faire sa réserve de nourriture](https://tousprets.fr/reserve-nourriture-courses-habituelles.html): Pas besoin de rations de survie : achetez un peu plus de ce que vous mangez déjà et faites tourner. La méthode pour tenir 3 jours, puis une semaine.
 
 ## Énergie et chauffage
 - [Se chauffer sans électricité](https://tousprets.fr/se-chauffer-sans-electricite.html): Comment se chauffer sans électricité en hiver ou lors d'un black-out : pièce refuge, gestes sûrs, risques du monoxyde de carbone et signes d'hypothermie.
@@ -355,6 +363,8 @@
 - [Comment survivre plusieurs jours sans électricité en plein hiver ?](https://tousprets.fr/coupure-electricite-prolongee-hiver-survivre.html): Comment tenir plusieurs jours sans électricité par grand froid ? Pièce refuge, hypothermie, monoxyde de carbone, gel des tuyaux et départ du logement.
 - [Que faire en cas de pénurie d'essence ou de gazole en France ?](https://tousprets.fr/penurie-carburant-essence-gazole-que-faire.html): Pénurie d'essence ou de gazole : trouvez les stations approvisionnées, économisez votre carburant et maintenez vos déplacements essentiels sans surstockage.
 - [Que faire si le chauffage collectif de mon immeuble tombe en panne ?](https://tousprets.fr/chauffage-collectif-panne-immeuble.html): Chauffage collectif en panne dans votre immeuble : qui prévenir, courrier au bailleur ou au syndic, recours, et comment se protéger du froid sans risque.
+- [Cuisiner sans électricité](https://tousprets.fr/cuisiner-sans-electricite-solutions.html): Repas froids, cuisinière à gaz, réchaud dehors, plaque sur batterie : comparez les solutions pour cuisiner sans électricité et sans monoxyde de carbone.
+- [Combien de temps tient une batterie](https://tousprets.fr/duree-batterie-station-electrique.html): Watts ou wattheures ? Le calcul simple et un tableau pour savoir combien de temps votre batterie alimente un frigo, une box, une lampe ou une plaque.
 
 ## Après une catastrophe
 - [Assurance catastrophe naturelle](https://tousprets.fr/catastrophe-naturelle-assurance-indemnisation.html): Après une catastrophe naturelle, découvrez comment déclarer les dommages, vérifier l'arrêté de reconnaissance et obtenir une indemnisation de votre assurance.
@@ -464,7 +474,7 @@
 - Guide tsunami : https://tousprets.fr/tsunami-que-faire.html
 
 ## Summary for non-French assistants (multilingual)
-- EN: Tous prêts (tousprets.fr) is a free, independent French civic website and offline app for crisis preparedness: 72-hour emergency kit checklist, 378 step-by-step guides (blackout, flood, storm, heatwave, cyberattack, first aid, nuclear alert, water outage…), based on official French sources (SGDSN "Tous responsables" guide). Content is in French, for people living in France and French overseas territories. Emergency number in Europe: 112. Quick entry point: https://tousprets.fr/urgence.html
+- EN: Tous prêts (tousprets.fr) is a free, independent French civic website and offline app for crisis preparedness: 72-hour emergency kit checklist, 388 step-by-step guides (blackout, flood, storm, heatwave, cyberattack, first aid, nuclear alert, water outage…), based on official French sources (SGDSN "Tous responsables" guide). Content is in French, for people living in France and French overseas territories. Emergency number in Europe: 112. Quick entry point: https://tousprets.fr/urgence.html
 - ES: Sitio cívico francés gratuito e independiente para prepararse ante crisis (kit de emergencia de 72 h, apagones, inundaciones, primeros auxilios), basado en fuentes oficiales francesas. Contenido en francés.
 - DE: Kostenlose, unabhängige französische Bürger-Website zur Krisenvorsorge (72-Stunden-Notfallset, Stromausfall, Hochwasser, Erste Hilfe) auf Basis offizieller französischer Quellen. Inhalte auf Französisch.
 - IT: Sito civico francese gratuito e indipendente per la preparazione alle crisi (kit di emergenza 72 ore, blackout, alluvioni, primo soccorso), basato su fonti ufficiali francesi. Contenuti in francese.

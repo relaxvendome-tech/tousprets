@@ -1143,4 +1143,13 @@ main :is(p,li,td,dd,a){overflow-wrap:break-word}
 #contenu .guide-photo.schema{max-width:860px}
 #contenu .guide-photo.schema img{aspect-ratio:auto;max-height:none;object-fit:contain;background:none}
 /* tableaux de 2 ou 3 colonnes : tiennent dans la largeur du téléphone, sans défilement */
-@media (max-width:640px){main .tscroll>table.tbl-fit{min-width:0}}
+@media (max-width:640px){main .tscroll>table.tbl-fit{min-width:0}main .tscroll>table.tbl-fit th,main .tscroll>table.tbl-fit td{padding-inline:8px}}
+/* v376 : petit calculateur dans un guide (affiché seulement si JavaScript est actif) */
+.calc{margin:var(--s4) 0;padding:var(--s4);border:1px solid var(--border);border-radius:var(--r);background:var(--alt)}
+.calc[hidden]{display:none}
+.calc .calc-t{font-weight:700;margin:0 0 var(--s3)}
+.calc-g{display:grid;gap:var(--s3);grid-template-columns:repeat(auto-fit,minmax(min(13rem,100%),1fr));align-items:end}
+.calc label{display:block;font-size:var(--fs-small);font-weight:600;line-height:1.4}
+.calc input,.calc select{display:block;width:100%;box-sizing:border-box;margin-top:4px;min-height:48px;padding:8px 12px;border:1px solid var(--muted);border-radius:var(--r-sm);background:var(--surface);color:var(--text);font:inherit;font-size:1rem}
+.calc input:focus-visible,.calc select:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.calc .calc-r{margin:var(--s3) 0 0;font-size:var(--fs-h4)}
