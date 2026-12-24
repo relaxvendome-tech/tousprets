@@ -1,39 +1,34 @@
 {
- "id": "2026-12-24-a",
- "guides": [
-  "argent-liquide-kit-urgence",
-  "kit-de-survie-72h",
-  "combien-eau-stocker-par-personne",
-  "aliments-sans-cuisson-kit-urgence",
-  "frigo-congelateur-coupure-electricite",
-  "black-out-que-faire",
-  "coupure-eau-que-faire",
-  "fr-alert-que-faire",
-  "canicule-que-faire",
-  "monoxyde-de-carbone-detecteur",
-  "groupe-electrogene-securite",
-  "inondation-que-faire",
-  "tempete-que-faire",
-  "vague-de-froid-que-faire",
-  "accident-nucleaire-iode",
-  "kit-urgence-bebe",
-  "arret-cardiaque-massage-defibrillateur",
-  "personne-inconsciente-position-laterale-securite",
-  "etouffement-adulte-enfant",
-  "hemorragie-compression-garrot",
-  "brulure-thermique-que-faire",
-  "hypoglycemie-diabete-urgence",
-  "hypothermie-rechauffement-secours",
-  "noyade-prevention-premiers-secours",
-  "choc-anaphylactique-adrenaline",
-  "malaise-cardiaque-avc-reconnaitre",
-  "convulsions-febriles-enfant",
-  "intoxication-produits-menagers-centre-antipoison",
-  "coup-de-chaleur-insolation",
-  "electrocution-accident-electrique",
-  "bronchiolite-detresse-respiratoire-bebe",
-  "ingestion-pile-bouton-aimant-enfant",
-  "fuite-gaz-odeur-gaz-que-faire"
- ],
- "max": 60
+ "id": "2026-12-24-b",
+ "guides": "tous",
+ "max": 400,
+ "minutes": 125,
+ "sources": {
+  "kit-de-survie-72h": [
+   "https://www.georisques.gouv.fr/me-preparer-me-proteger/mon-kit-durgence-72h",
+   "https://www.ecologie.gouv.fr/dossiers/comprendre-risques-naturels-sen-proteger/preparer-son-kit-durgence-72-h"
+  ],
+  "combien-eau-stocker-par-personne": [
+   "https://www.georisques.gouv.fr/me-preparer-me-proteger/mon-kit-durgence-72h",
+   "https://www.ecologie.gouv.fr/dossiers/comprendre-risques-naturels-sen-proteger/preparer-son-kit-durgence-72-h"
+  ],
+  "kit-urgence-72h-gouvernement": [
+   "https://www.georisques.gouv.fr/me-preparer-me-proteger/mon-kit-durgence-72h",
+   "https://www.ecologie.gouv.fr/dossiers/comprendre-risques-naturels-sen-proteger/preparer-son-kit-durgence-72-h"
+  ],
+  "sac-de-secours": [
+   "https://www.georisques.gouv.fr/me-preparer-me-proteger/mon-kit-durgence-72h",
+   "https://www.ecologie.gouv.fr/dossiers/comprendre-risques-naturels-sen-proteger/preparer-son-kit-durgence-72-h"
+  ],
+  "checklist-sac-evacuation": [
+   "https://www.georisques.gouv.fr/me-preparer-me-proteger/mon-kit-durgence-72h",
+   "https://www.ecologie.gouv.fr/dossiers/comprendre-risques-naturels-sen-proteger/preparer-son-kit-durgence-72-h"
+  ],
+  "fr-alert-que-faire": [
+   "https://www.service-public.gouv.fr/particuliers/actualites/A15732"
+  ],
+  "numeros-urgence-france": [
+   "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954"
+  ]
+ }
 }
