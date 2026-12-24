@@ -457,12 +457,37 @@ def rediger(slug, x):
     return dict(modele=NOM[0], brouillon=b, non_sourcees=[F[k - 1] for k in sorted(non) if 0 < k <= len(F)], pages={u: t[:9000] for u, t in lues}, illisibles=[u for u, t in X if t.startswith('! ')], fautes=[], contradictions=[], manques=[], questions=[]), None
 
 
+REVOIR = """Une autre IA a réécrit en français simple des phrases d'un site grand public français. Pour chaque numéro, tu reçois la phrase d'origine et sa version simple. Donne la version à publier.
+Règles : même sens exact (personnes, conditions, nuances comme « peut » ou « parfois », négations, chiffres, degré d'urgence). Français correct et naturel, mots courants, aucun mot familier, vouvoiement, 20 mots au plus par phrase.
+Si la version simple respecte tout cela, recopie-la telle quelle et mets bonne = true. Sinon, écris une meilleure version simple et mets bonne = false.
+Réponds seulement par un tableau JSON, sans autre texte : [{"n": 1, "texte": "…", "bonne": true}]
+
+%s"""
+
+
+def revoir(C, out):
+    """Mission « revoir » : une seconde IA relit et corrige les phrases réécrites par la première (fichier de la branche atelier)."""
+    with urllib.request.urlopen('https://raw.githubusercontent.com/%s/atelier/resultats/%s.json' % (os.environ.get('GITHUB_REPOSITORY', 'relaxvendome-tech/tousprets'), C['revoir']), timeout=60) as f: L = json.load(f)['phrases']
+    R = {'id': C['id'], 'phrases': [], 'sans_reponse': []}; fin = time.time() + 60 * C.get('minutes', 60); N = C.get('lot', 10)
+    for i in range(0, len(L), N):
+        lot = L[i:i + N]
+        try: r = {int(x['n']): x for x in step(REVOIR % '\n\n'.join('%d. Guide « %s »\nOrigine : %s\nVersion simple : %s' % (k + 1, x.get('titre', ''), x['phrase'], x['coupee']) for k, x in enumerate(lot))) if isinstance(x, dict) and str(x.get('n', '')).isdigit()}
+        except Exception as e: r = {}; print('  lot', i, type(e).__name__, str(e)[:90], flush=True)
+        for k, x in enumerate(lot):
+            y = r.get(k + 1)
+            if y and isinstance(y.get('texte'), str) and y['texte'].strip(): R['phrases'].append(dict(x, step=x['coupee'], coupee=y['texte'].strip(), bonne=y.get('bonne') is True))
+            else: R['sans_reponse'].append(x)
+        json.dump(R, open(os.path.join(out, C['id'] + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1); print(i + len(lot), 'phrases', flush=True)
+        if time.time() > fin: break
+
+
 MORCEAUX, FREQ, NOM = [], collections.Counter(), ['step-3.7-flash']
 def main():
     global step, gemini
     C = json.load(open(os.path.join(ROOT, os.environ.get('COMMANDE') or '_outils/commande_atelier.json'), encoding='utf-8'))
     if C.get('moteur') == 'qwen': step, gemini, NOM[0] = qwen, qwen_schema, 'qwen3.5-omni'
     if C.get('mission') == 'liens': import liens_externes; os.makedirs(os.path.join(ROOT, 'resultats'), exist_ok=True); return liens_externes.main(C['id'], os.path.join(ROOT, 'resultats'))
+    if C.get('mission') == 'revoir': os.makedirs(os.path.join(ROOT, 'resultats'), exist_ok=True); return revoir(C, os.path.join(ROOT, 'resultats'))
     if C.get('mission') in ('phrases', 'clair'): os.makedirs(os.path.join(ROOT, 'resultats'), exist_ok=True); return couper(C, os.path.join(ROOT, 'resultats'))
     LIMITE_PDF[0] = 600 if C.get('reference') else C.get('pdf', 40)
     if C.get('domaine') == 'crise':

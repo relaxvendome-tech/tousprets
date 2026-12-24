@@ -1,1 +1,65 @@
-{"id": "2026-12-24-u3", "ia": "step", "reference": ["https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf", "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf"], "extraits": 7, "guides": ["hemorragie-compression-garrot", "etouffement-adulte-enfant", "etouffement-bebe-nourrisson", "arret-cardiaque-massage-defibrillateur", "personne-inconsciente-position-laterale-securite", "gestes-premiers-secours-urgence", "defibrillateur-trouver-proximite", "malaise-cardiaque-avc-reconnaitre", "malaise-vagal-que-faire", "brulure-thermique-que-faire", "electrocution-accident-electrique", "amputation-accidentelle-premiers-secours", "blessure-oeil-corps-etranger", "gaz-lacrymogene-yeux-que-faire", "traumatisme-cranien-chute", "traumatisme-abdominal-hemorragie-interne", "entorse-luxation-traumatisme-articulaire", "plaie-desinfection-pansement-infection", "fracture-ouverte-fermee-immobilisation", "tetanos-plaie-souillee-vaccination", "saignement-nez-epistaxis", "anticoagulants-blessure-saignement", "crise-epilepsie-convulsions", "convulsions-febriles-enfant", "hypoglycemie-diabete-urgence", "coup-de-chaleur-insolation", "inhalation-fumees-incendie", "monoxyde-de-carbone-detecteur", "morsures-piqures-que-faire", "accident-ski-piste-que-faire", "accident-route-que-faire", "accident-baignade-electrique-eau-inondee", "orage-violent-foudre-tornade", "accidents-fetes-fin-annee-que-faire", "piscine-securite-enfant-prevention-noyade", "cable-electrique-tombe-sol-danger", "trousse-de-secours-kit-urgence", "sac-de-secours"], "minutes": 130}
+{
+ "id": "2026-12-24-r1",
+ "mission": "rediger",
+ "minutes": 60,
+ "sujets": {
+  "porter-plainte-comment-faire": {
+   "sujet": "Porter plainte : où et comment faire (commissariat, gendarmerie, en ligne, par courrier), quelles preuves apporter, différence avec la main courante, suites de la plainte",
+   "pages": [
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/comment-porter-plainte",
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/main-courante",
+    "https://www.service-public.gouv.fr/particuliers/vosdroits/F1435"
+   ]
+  },
+  "arnaque-voix-clonee-ia-que-faire": {
+   "sujet": "Arnaques à l'intelligence artificielle : voix clonée d'un proche, faux appel, vidéo truquée. Comment les reconnaître et que faire",
+   "pages": [
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/numerique/arnaques-utilisant-intelligence-artificielle-ia",
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/numerique/arnaques-escroquerie-en-ligne-identifier-et-agir"
+   ]
+  },
+  "delit-de-fuite-que-faire": {
+   "sujet": "Victime ou témoin d'un délit de fuite : que faire, que noter, plainte, assurance, indemnisation",
+   "pages": [
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/securite-routiere-et-transport/delit-de-fuite",
+    "https://www.service-public.gouv.fr/particuliers/vosdroits/F19465"
+   ]
+  },
+  "demarchage-domicile-arnaques-que-faire": {
+   "sujet": "Démarchage à domicile, faux agent, faux policier : reconnaître une arnaque à la porte et réagir, se rétracter",
+   "pages": [
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/habitation/demarchage-a-domicile-comment-reperer-arnaques",
+    "https://www.service-public.gouv.fr/particuliers/vosdroits/F10485"
+   ]
+  },
+  "operation-tranquillite-vacances-absence": {
+   "sujet": "Partir en vacances l'esprit tranquille : opération tranquillité vacances (OTV), comment la demander, protéger son logement pendant une absence",
+   "pages": [
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/habitation/partir-en-vacances-en-toute-securite-otv",
+    "https://www.service-public.gouv.fr/particuliers/vosdroits/F34634"
+   ]
+  },
+  "logement-squatte-que-faire": {
+   "sujet": "Mon logement est squatté : que faire, plainte, demande au préfet, délais, erreurs à éviter",
+   "pages": [
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/habitation/comment-faire-logement-est-squatte",
+    "https://www.service-public.gouv.fr/particuliers/vosdroits/F35254"
+   ]
+  },
+  "fraude-carte-bancaire-que-faire": {
+   "sujet": "Fraude à la carte bancaire : opposition, signalement Perceval, remboursement par la banque, délais",
+   "pages": [
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/vol-coordonnees-bancaires",
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/aide-support-perceval",
+    "https://www.service-public.gouv.fr/particuliers/vosdroits/F31324"
+   ]
+  },
+  "violences-conjugales-preparer-depart": {
+   "sujet": "Violences conjugales : préparer son départ en toute sécurité, papiers et affaires à prévoir, téléphone, enfants, hébergement, numéros d'aide",
+   "pages": [
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/violences-conjugales-guide-preparer-son-depart-en-toute-securite",
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/numeros-utiles-lutte-violences-conjugales"
+   ]
+  }
+ }
+}
