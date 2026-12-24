@@ -5929,6 +5929,10 @@ Qui contacter lorsqu'un arbre bloque une route ?
 
 Signalez l'obstacle à la mairie, au gestionnaire de la voirie ou aux forces de l'ordre. En cas de danger immédiat ou de personnes menacées, appelez le 18 ou le 112. Ne tentez pas un déblaiement dangereux.
 
+Peut-on boire l'eau du robinet après une tempête ?
+
+Attendez que le réseau soit désinfecté, conseillent les sapeurs-pompiers. Demandez à votre mairie si l'eau est potable et buvez votre réserve en attendant. Source : Sapeurs-pompiers de France
+
 ### Sources officielles
 
 - Sécurité civile (ministère de l’Intérieur) — Tempête et cyclone : conseils
@@ -40400,6 +40404,10 @@ Un détecteur de fumée est-il obligatoire dans un logement ?
 
 Oui. Chaque logement doit comporter au moins un détecteur avertisseur autonome de fumée. Cet équipement permet d'alerter les occupants, notamment pendant leur sommeil. Son fonctionnement doit être vérifié régulièrement conformément aux instructions du fabricant. Il ne remplace pas les mesures de prévention.
 
+Que faire en cas de feu électrique ?
+
+Coupez le courant au disjoncteur si vous pouvez l'atteindre sans danger. N'utilisez jamais d'eau : seul un extincteur à CO2 ou à poudre convient. Si le feu grandit, sortez, fermez la porte et appelez le 18 ou le 112. Source : Croix-Rouge française
+
 ### Sources officielles
 
 - Sécurité civile (ministère de l’Intérieur) — Incendie domestique
@@ -46189,6 +46197,12 @@ Non. Brûler dégage des fumées toxiques et c'est interdit. Enterrer peut pollu
 Que faire des piles et des médicaments ?
 
 Gardez-les à part, au sec, dans une boîte fermée. Rapportez les médicaments en pharmacie et les piles en magasin dès que possible.
+
+### Sources officielles
+
+- Ministère de la Transition écologique — Le tri des déchets
+
+- Institut national de la consommation — Bien trier ses déchets
 
 Préparer mon kit dans l'appli gratuite
 
@@ -54719,7 +54733,7 @@ Le volcan La Soufrière, à Basse-Terre, est sous surveillance permanente de l'O
 
 ### Ce que ça change dans votre kit 72 h
 
-Le socle reste le même : au moins 6 litres d'eau par personne pour 3 jours, aliments sans cuisson, radio à piles, lampe, batterie externe, trousse de premiers secours. En Guadeloupe, les coupures d'eau et d'électricité après un cyclone peuvent durer plusieurs jours : prévoyez des réserves d'eau supplémentaires et de quoi réchauffer les repas.🪟Anticyclone et volets
+Eau : au moins 10 litres par personne, demande la préfecture de Guadeloupe. C'est plus que les 6 litres pour 3 jours du guide national. Le reste du socle ne change pas : aliments sans cuisson, radio à piles, lampe, batterie externe, trousse de premiers secours. En Guadeloupe, les coupures d'eau et d'électricité après un cyclone peuvent durer plusieurs jours : prévoyez des réserves d'eau supplémentaires et de quoi réchauffer les repas.🪟Anticyclone et volets
 
 - Prévoyez du ruban adhésif et des moyens de protection des ouvertures si vous n'avez pas de volets conforme cyclone.
 
@@ -54788,6 +54802,10 @@ Repérez les zones basses et littorales de votre commune, et dès que vous resse
 Où stocker le kit s'il y a risque d'inondation ?
 
 En hauteur dans le logement, dans un sac ou un container étanche, pas au sous-sol ni au rez-de-chaussée en zone inondable.
+
+Combien d'eau prévoir en Guadeloupe pour la saison cyclonique ?
+
+Au moins 10 litres par personne, selon la préfecture. Les réseaux d'eau, d'électricité et de téléphone peuvent être coupés plusieurs jours après un cyclone. Source : préfecture de Guadeloupe
 
 ### Sources officielles
 
@@ -54906,6 +54924,12 @@ Oui, quelques masques FFP2 servent aussi en cas de retombées de cendres, de tra
 Comment se préparer à un séisme à la maison ?
 
 Repérez les zones à risque dans le logement, fixez les meubles lourds et gardez chaussures fermées et lampe près du lit. En cas de séisme, ne sortez pas pendant les secousses : abritez-vous sous une table solide, loin des fenêtres, puis évacuez dès la fin des secousses par l'escalier, en coupant le gaz et l'électricité si possible sans danger. Voir notre page préparation aux catastrophes naturelles.
+
+### Sources officielles
+
+- Géorisques — Que faire en cas de cyclone ?
+
+- Géorisques — Que faire en cas de séisme ?
 
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite

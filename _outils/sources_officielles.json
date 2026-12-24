@@ -947,6 +947,18 @@
    "url": "https://www.reunion.gouv.fr/Actions-de-l-Etat/Crise/La-saison-cyclonique-a-La-Reunion"
   }
  ],
+ "kit-urgence-martinique": [
+  {
+   "org": "Géorisques",
+   "titre": "Que faire en cas de cyclone ?",
+   "url": "https://www.georisques.gouv.fr/me-preparer-me-proteger/que-faire-en-cas-de-cyclone"
+  },
+  {
+   "org": "Géorisques",
+   "titre": "Que faire en cas de séisme ?",
+   "url": "https://www.georisques.gouv.fr/me-preparer-me-proteger/que-faire-en-cas-de-seisme"
+  }
+ ],
  "kit-urgence-mayotte": [
   {
    "org": "Services de l’État à Mayotte",
@@ -1512,6 +1524,18 @@
    "org": "Assurance Maladie",
    "titre": "Réagir en cas de chute",
    "url": "https://www.ameli.fr/assure/sante/bons-gestes/seniors/reagir-cas-chute-age"
+  }
+ ],
+ "tri-dechets-crise-stockage-exterieur": [
+  {
+   "org": "Ministère de la Transition écologique",
+   "titre": "Le tri des déchets",
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/tri-dechets"
+  },
+  {
+   "org": "Institut national de la consommation",
+   "titre": "Bien trier ses déchets",
+   "url": "https://www.inc-conso.fr/content/bien-trier-ses-dechets"
   }
  ],
  "trousse-de-secours-kit-urgence": [

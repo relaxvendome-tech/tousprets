@@ -108,5 +108,29 @@
    "org": "Service Public",
    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F13851"
   }
+ ],
+ "kit-urgence-guadeloupe": [
+  {
+   "q": "Combien d'eau prévoir en Guadeloupe pour la saison cyclonique ?",
+   "r": "Au moins 10 litres par personne, selon la préfecture. Les réseaux d'eau, d'électricité et de téléphone peuvent être coupés plusieurs jours après un cyclone.",
+   "org": "préfecture de Guadeloupe",
+   "url": "https://www.guadeloupe.gouv.fr/Actions-de-l-Etat/Securite/Risques-naturels-et-technologiques/Saison-cyclonique/Consignes-de-securite-et-vigilances-meteo/La-constitution-d-un-kit-d-urgence/Constituer-un-kit-d-urgence"
+  }
+ ],
+ "apres-tempete-arbres-toiture-deblaiement": [
+  {
+   "q": "Peut-on boire l'eau du robinet après une tempête ?",
+   "r": "Attendez que le réseau soit désinfecté, conseillent les sapeurs-pompiers. Demandez à votre mairie si l'eau est potable et buvez votre réserve en attendant.",
+   "org": "Sapeurs-pompiers de France",
+   "url": "https://www.pompiers.fr/tempete/"
+  }
+ ],
+ "incendie-habitation-evacuation": [
+  {
+   "q": "Que faire en cas de feu électrique ?",
+   "r": "Coupez le courant au disjoncteur si vous pouvez l'atteindre sans danger. N'utilisez jamais d'eau : seul un extincteur à CO2 ou à poudre convient. Si le feu grandit, sortez, fermez la porte et appelez le 18 ou le 112.",
+   "org": "Croix-Rouge française",
+   "url": "https://www.croix-rouge.fr/dossiers/incendies"
+  }
  ]
 }
