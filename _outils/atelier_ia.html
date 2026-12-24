@@ -5,7 +5,7 @@
 <meta name="robots" content="noindex,nofollow">
 <title>Atelier IA</title>
 <!-- Outil interne : fait relire les guides publics par des IA ouvertes, via leurs démonstrations publiques Hugging Face. Aucune donnée personnelle, aucun compte.
-     ?test : vérifie quelles IA répondent.   ?t=relecture&g=slug1,slug2 : une IA relit, une autre arbitre. ?t=questions : questions sans réponse dans le guide.
+     ?test : vérifie quelles IA répondent.   ?t=relecture&g=slug1,slug2 : une IA relit, une autre arbitre. ?t=questions : questions sans réponse dans le guide. &seul : sans arbitrage.
      Leurs réponses sont des pistes : chaque fait est contrôlé sur une source officielle avant d'entrer dans un guide. -->
 <style>body{font:15px/1.5 system-ui,sans-serif;max-width:980px;margin:20px auto;padding:0 16px}h2{font-size:16px;margin:18px 0 4px}pre{white-space:pre-wrap;margin:0;background:#f3f6fb;padding:10px;border-radius:8px}</style>
 </head>
@@ -43,15 +43,17 @@ async function demande(noms, p, effort) { // première IA disponible
 async function guide(slug) {
   const d = new DOMParser().parseFromString(await (await fetch('https://tousprets.fr/' + slug + '.html', { cache: 'no-store' })).text(), 'text/html');
   const m = d.querySelector('main'); m.querySelectorAll('script,style,nav,aside,.share,.cta-box,#voir-aussi,.photo-credit,.im4').forEach(x => x.remove());
-  m.querySelectorAll('p,li,h1,h2,h3,tr,summary').forEach(x => x.append('\n')); return m.textContent.replace(/[ \t\u00a0\u202f]+/g, ' ').replace(/\s*\n\s*/g, '\n').slice(0, 11000);
+  m.querySelectorAll('p,li,h1,h2,h3,tr,summary').forEach(x => x.append('\n')); return m.textContent.replace(/[ \t\u00a0\u202f]+/g, ' ').replace(/\s*\n\s*/g, '\n').slice(0, 9000);
 }
 const CADRE = 'Contexte : site français gratuit de préparation aux crises, pour le grand public. Règles : consignes françaises (112, 15, 17, 18, 114, Assurance Maladie, Sécurité civile), pas de source américaine, rien d’inventé.\n\n';
 const T = {
   relecture: {
+    ia: ['step', 'minicpm'],
     a: t => CADRE + 'Tu es relecteur expert (secourisme, santé, droit français, énergie). Voici un guide. Cherche les ERREURS DE FAIT, les CONSIGNES DANGEREUSES et les CONTRADICTIONS internes. Ignore le style. Au plus 5 lignes, format strict :\nPHRASE EXACTE DU GUIDE => PROBLÈME => PHRASE CORRIGÉE\nSi tout est juste, réponds seulement : RIEN\n\nGUIDE\n' + t,
     b: (t, r) => CADRE + 'Un relecteur a fait ces remarques sur le guide ci-dessous. Tu es l’arbitre. Garde seulement celles qui sont vraies, importantes et vérifiables. Écarte les nuances de style, ce que le guide dit déjà ailleurs, et ce dont tu doutes. Au plus 3 lignes, même format. S’il ne reste rien, réponds seulement : RIEN\n\nREMARQUES\n' + r + '\n\nGUIDE\n' + t
   },
   questions: {
+    ia: ['minicpm', 'step'],
     a: t => CADRE + 'Voici un guide. Donne les 6 questions que des Français posent réellement à Google ou à une IA sur ce sujet et auxquelles ce guide NE répond PAS. Une question par ligne, sans numéro, en français simple.\n\nGUIDE\n' + t,
     b: (t, r) => CADRE + 'Voici un guide et des questions qu’il ne traiterait pas. Garde les 2 questions les plus utiles et les plus recherchées, vraiment absentes du guide, et réponds à chacune en 45 mots au plus, avec des faits sûrs. Indique l’organisme officiel français qui permettrait de vérifier. Format strict, deux lignes :\nQUESTION => RÉPONSE => ORGANISME\nSi aucune n’est utile, réponds : RIEN\n\nQUESTIONS\n' + r + '\n\nGUIDE\n' + t
   }
@@ -67,14 +69,14 @@ if (q.has('test')) {
     for (let s; (s = file.shift());) {
       const p = bloc(s, '…');
       try {
-        const g = await guide(s), [n1, r1] = await demande(['step', 'minicpm'], t.a(g));
-        if (/^RIEN\W*$/i.test(r1)) p.textContent = 'RIEN (' + n1 + ')';
-        else { const [n2, r2] = await demande(['step'], t.b(g, r1), 'medium'); p.textContent = r2 + '\n(' + n1 + ' puis ' + n2 + ')'; }
+        const g = await guide(s), [n1, r1] = await demande(t.ia, t.a(g));
+        if (/^RIEN\W*$/i.test(r1) || q.has('seul')) p.textContent = r1 + '\n(' + n1 + ')';
+        else { const [n2, r2] = await demande(['step', 'minicpm'], t.b(g, r1)); p.textContent = r2 + '\n(' + n1 + ' puis ' + n2 + ')'; }
       } catch (x) { p.textContent = 'ERREUR ' + x.message; }
       e.textContent = ++fait + ' / ' + L.length;
     }
   };
-  await Promise.all([ouvrier(), ouvrier(), ouvrier()]); e.textContent = 'TERMINÉ : ' + L.length; document.title = 'TERMINE';
+  await Promise.all([ouvrier(), ouvrier()]); e.textContent = 'TERMINÉ : ' + L.length; document.title = 'TERMINE';
 }
 </script>
 </body>
