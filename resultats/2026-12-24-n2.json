@@ -1,0 +1,35 @@
+{
+ "id": "2026-12-24-n2",
+ "tests": [],
+ "plans": [],
+ "lectures": [
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/actualites",
+   "passages": [
+    "Ce qui change en janvier 2027 → https://www.service-public.gouv.fr/particuliers/actualites/A18706",
+    "Une plateforme pour constater les conséquences du changement climatique au sein de votre territoire → https://www.service-public.gouv.fr/particuliers/actualites/A19194",
+    "Dossier médical partagé : quelles nouveautés depuis le 11 décembre 2026 ? → https://www.service-public.gouv.fr/particuliers/actualites/A19183",
+    "Critère d’ancienneté et CSE : mise en conformité au 31 décembre 2026 → https://www.service-public.gouv.fr/particuliers/actualites/A18665",
+    "Les prix du tabac vont augmenter le 1er janvier 2027 → https://www.service-public.gouv.fr/particuliers/actualites/A16993",
+    "Ce qui change en décembre 2026 → https://www.service-public.gouv.fr/particuliers/actualites/A17882",
+    "Le prix repère de vente de gaz va augmenter de 3,9 % TTC au 1er janvier 2027 → https://www.service-public.gouv.fr/particuliers/actualites/A19181"
+   ]
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/actualites",
+   "passages": [
+    "Mieux prévenir et sensibiliser aux risques → https://www.ecologie.gouv.fr/nos-actions/mieux-prevenir-sensibiliser-aux-risques",
+    "Mieux lutter contre le changement climatique et s'adapter → https://www.ecologie.gouv.fr/nos-actions/mieux-lutter-contre-changement-climatique-sadapter",
+    "Le plan national d'adaptation au changement climatique → https://www.ecologie.gouv.fr/dossiers/france-sadapte",
+    "Journée mondiale du climat : mieux informer pour mieux comprendre les enjeux climatiques → https://www.ecologie.gouv.fr/actualites/journee-mondiale-du-climat-mieux-informer-mieux-comprendre-enjeux-climatiques",
+    "Le vrai du faux sur la circulation en cas de neige ou de verglas → https://www.ecologie.gouv.fr/actualites/vrai-du-faux-circulation-cas-neige-verglas"
+   ]
+  },
+  {
+   "url": "https://sante.gouv.fr/actualites/",
+   "passages": [
+    "Bons réflexes santé pour des fêtes de fin d’année en toute sécurité → https://sante.gouv.fr/bons-reflexes-sante-pour-des-fetes-de-fin-dannee-en-toute-securite"
+   ]
+  }
+ ]
+}
