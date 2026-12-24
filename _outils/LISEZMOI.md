@@ -51,3 +51,12 @@ Pas de longues boucles JS dans browser_batch (l'extension plante) : utiliser des
 - `missions_ia.md` : travail à confier aux autres IA dans Chrome (photos, relecture, sources, mesure GEO).
 - `affiche_relais.py` : affiche A4 (PDF et image). `encart-kit-72h.html` : encart que d'autres sites intègrent ; ne pas changer son adresse. Page de relais : `guides_v385.py`.
 - Ajout de sources sans déranger l'utilisateur : n'ouvrir avec WebFetch que des adresses rendues par une recherche ; les autres affichent une demande d'autorisation.
+
+## Outils ajoutés le 24 décembre 2026
+- Recherche du site : `search.js` sert au site et à l'appli (`TPSearch.cherche`). `recherche_phares.json` = mots courants dont un guide est LA réponse (il passe en premier) ; `alias_recherche*.json` = façons de parler ; `recherche_attendus.json` = recherches qui doivent réussir. `node _outils/test_recherche.mjs --detail` mesure tout, et `controle.py` l'appelle à chaque publication.
+- Nouveau guide : `guides_vNNN.py` (gabarit `gabarit_guide.py`), photo prêtée dans `photos_provisoires.json`, liens entrants avec `lier.py CIBLE "Texte" PAGE…`, mots dans `alias_recherche2.json` et `recherche_phares.json`.
+- `espaces.py` : mots collés (appelé par `metadonnees.py`). `textes_abimes.py` : phrases cassées, passages répétés, listes en double, questions absentes de la page (appelé par `controle.py`).
+- `phrases_longues.py --poser RESULTATS.json` : pose les phrases coupées par une autre IA ; `valider()` refuse toute version qui perd un chiffre, une négation, une condition ou une nuance.
+- `atelier_gemini.py` (GitHub Actions, commande dans `commande_atelier.json`, résultats dans la branche `atelier`) : missions « comparer » (par défaut), « langue », « phrases », « liens ». Une seule à la fois, une seule en attente.
+- `liens_externes.py` : mission « liens », vérifie que les pages officielles citées répondent encore.
+- Une autre session peut publier en même temps : toujours `git fetch` puis `git rebase origin/main` ; en cas de conflit sur `search-index.json`, garder n'importe quelle version puis relancer `catalogue.py`.
