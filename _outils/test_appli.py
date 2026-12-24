@@ -82,7 +82,17 @@ def bouton_urgence(nav):
     ok('bouton Urgence sans réseau : ouvre « Que faire ? »', g.url.endswith('urgence.html'), g.url)
     c.close()
 
-TESTS = [recherche, lien_preparation, ecouter_tableau, recherche_reseau, hors_ligne, texte_200, bouton_urgence]
+def avis_dans_l_appli(nav):
+    A = 'https://appassets.androidplatform.net/assets/site/'
+    c = nav.new_context(viewport={'width': 360, 'height': 740}, service_workers='block'); g = c.new_page()
+    g.route(A + '**', lambda r: r.fulfill(response=r.fetch(url=r.request.url.replace(A, B))))
+    g.add_init_script("localStorage.setItem('tp_days','2026-01-01,2026-01-02,2026-01-03')")
+    g.clock.install(); g.goto(A + 'urgence.html'); g.wait_for_load_state(); g.clock.run_for(25000)
+    h = g.get_attribute('.tp-play .tp-go', 'href') or ''
+    ok('dans l’appli, « Donner mon avis » utilise un lien market://', h.startswith('market://'), h[:40])
+    c.close()
+
+TESTS = [recherche, lien_preparation, ecouter_tableau, recherche_reseau, hors_ligne, texte_200, bouton_urgence, avis_dans_l_appli]
 if __name__ == '__main__':
     with sync_playwright() as p:
         nav = p.chromium.launch()

@@ -214,7 +214,9 @@
     if (days.length < 3 || (+g(ls, 'tp_avis_apres') || 0) > now) return;
     if (g(ss, 'tp_avis_vu') === '1') return;
     p(ss, 'tp_avis_vu', '1');
-    var market = 'intent://details?id=' + PKG + '#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=' + encodeURIComponent(STORE) + ';end';
+    /* L'appli embarquée ne sait pas lire les liens intent:// : elle reçoit un lien market:// */
+    var market = /appassets\.androidplatform\.net/.test(location.host) ? 'market://details?id=' + PKG :
+      'intent://details?id=' + PKG + '#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=' + encodeURIComponent(STORE) + ';end';
     var d = box('<img src="icon-192.png" alt="" width="44" height="44"><p><strong>Votre avis sur Google Play</strong>Il aide d’autres familles à trouver l’appli. Il ne prend qu’une minute.' +
       '<span class="tp-acts"><a class="tp-go" href="' + market + '">Donner mon avis</a><button type="button" class="tp-later">Plus tard</button><button type="button" class="tp-later tp-no">Ne plus demander</button></span></p>' +
       '<button type="button" class="tp-x" aria-label="Fermer">×</button>', 'Avis sur l’application');
