@@ -200,6 +200,15 @@ def situer(passage, X):
     return None, ''
 
 
+def utile(x, g, limite):
+    """D'un long document, seulement les passages les plus proches du guide, dans l'ordre."""
+    if len(x) <= limite: return x
+    P = [x[i:i + 1500] for i in range(0, len(x), 1500)]; sacs = lambda t: collections.Counter(racine(w) for w in nu(t) if w not in VIDES and len(w) > 2)
+    S = [sacs(p) for p in P]; D = collections.Counter(w for s in S for w in s); mots = sacs(g)
+    note = lambda s: sum(min(k, 4) * min(s[w], 4) * math.log((len(P) + 1) / D[w]) ** 2 for w, k in mots.items() if w in s) / (sum(s.values()) + 60)
+    return '\n[…]\n'.join(P[k] for k in sorted(sorted(range(len(P)), key=lambda k: note(S[k]), reverse=True)[:limite // 1500]))
+
+
 def traiter(s, plus, rapide=False, force=False):
     titre, g, L = guide(s); mg = nu(g); L = list(dict.fromkeys(plus + L))
     X = [(u, x) for u in L[:7] for x in [page(u)] if not x.startswith('! ')][:3]; trouvees = []
@@ -209,13 +218,14 @@ def traiter(s, plus, rapide=False, force=False):
         trouvees = [cand[n - 1] for n in (c or {}).get('numeros', [])[:3] if 0 < n <= len(cand)] if cand else []
         X = [(u, x) for u in trouvees for x in [page(u)] if not x.startswith('! ')][:2] + X[:1]
     if not X: return None, {u: page(u) for u in L[:7] + trouvees}
-    r, m = gemini(DEMANDE % (titre, g, '\n\n'.join('PAGE OFFICIELLE %s\n%s' % (u, x[:14000 if len(X) > 2 else 18000]) for u, x in X)), SCHEMA, BONS if rapide else MODELES[::-1], 18 if rapide else 6)
+    r, m = gemini(DEMANDE % (titre, g, '\n\n'.join('PAGE OFFICIELLE %s\n%s' % (u, utile(x, g, 14000 if len(X) > 2 else 18000)) for u, x in X)), SCHEMA, BONS if rapide else MODELES[::-1], 18 if rapide else 6)
     if r is None: return None, 'Gemini sans réponse'
     n0 = sum(len(r[k]) for k in ('contradictions', 'manques', 'questions')); C = []
     for x in r['contradictions']:
         x['url'], x['contexte'] = situer(x['passage_officiel'], X)
         if x['url'] and present(x['phrase_guide'], mg): C.append(x)
     r['contradictions'] = C
+    if NOM[0].startswith('qwen'): confirmer(C)
     J = []
     for k, champ in (('manques', 'ajout'), ('questions', 'reponse')):
         for x in r[k][:2]:
@@ -283,6 +293,28 @@ def qwen(q, objet=False, effort='low'):
     c = h if isinstance(h, str) else ''.join(x.get('text', '') for x in h); d, f = ('{', '}') if objet else ('[', ']')
     if d not in c: raise ValueError('réponse sans JSON : ' + repr(c[:120]))
     return json.loads(c[c.index(d):c.rindex(f) + 1])
+
+
+def forme(s):
+    t = s['type']
+    return {k: forme(v) for k, v in s['properties'].items()} if t == 'OBJECT' else [forme(s['items'])] if t == 'ARRAY' else 1 if t == 'INTEGER' else True if t == 'BOOLEAN' else '…'
+
+
+def conforme(x, s):
+    """Garde seulement ce qui a la forme demandée ; une liste absente devient une liste vide."""
+    t = s['type']
+    if t == 'ARRAY': return [y for y in (conforme(y, s['items']) for y in (x if isinstance(x, list) else [])) if y is not None]
+    if t == 'INTEGER': return int(x) if str(x).strip().isdigit() else None
+    if t != 'OBJECT': return x if isinstance(x, bool if t == 'BOOLEAN' else str) else None
+    r = {k: conforme((x if isinstance(x, dict) else {}).get(k), v) for k, v in s['properties'].items()}
+    return None if any(r[k] is None for k in s.get('required', [])) else r
+
+
+def qwen_schema(q, schema=SCHEMA, *_):
+    with UN: r = qwen(q + '\n\nRéponds seulement par un objet JSON de cette forme, sans autre texte : ' + json.dumps(forme(schema), ensure_ascii=False), True)
+    r = conforme(dict(r, meme_sujet=r.get('meme_sujet', True)) if schema is SCHEMA else r, schema)
+    if r is None: raise ValueError('réponse incomplète')
+    return r, 'qwen3.5-omni'
 
 
 def juger(q):
@@ -364,6 +396,14 @@ def morceaux(u, taille=1500, pas=1250):
     return [(u, i, x[i:i + taille]) for i in range(0, max(1, len(x) - 200), pas)]
 
 
+def confirmer(L):
+    """Seconde demande, séparée : la contradiction est-elle réelle ?"""
+    if not L: return
+    with UN: a = step(VRAIE % '\n\n'.join('%d. Guide : « %s »\nPassage officiel : « %s »\nContexte : « … %s … »' % (k + 1, x['phrase_guide'], x['passage_officiel'], x['contexte']) for k, x in enumerate(L)), True, 'medium')
+    ok = {int(x['numero']) for x in a.get('avis', []) if x.get('fidele') is True}
+    for k, x in enumerate(L): x['confirmee'] = k + 1 in ok
+
+
 def comparer(s, refs, n=9):
     """Mission « reference » : le guide face aux extraits les plus proches de longs documents officiels (PDF de plusieurs centaines de pages)."""
     if not MORCEAUX:
@@ -379,21 +419,18 @@ def comparer(s, refs, n=9):
     for k in r:
         for x in r[k]: x['url'], x['contexte'] = situer(x['passage_officiel'], X)
         r[k] = [x for x in r[k] if x['url'] and (k == 'manques' or present(x['phrase_guide'], mg))]
-    if r['contradictions']:
-        with UN: a = step(VRAIE % '\n\n'.join('%d. Guide : « %s »\nPassage officiel : « %s »\nContexte : « … %s … »' % (k + 1, x['phrase_guide'], x['passage_officiel'], x['contexte']) for k, x in enumerate(r['contradictions'])), True, 'medium')
-        ok = {int(x['numero']) for x in a.get('avis', []) if x.get('fidele') is True}
-        for k, x in enumerate(r['contradictions']): x['confirmee'] = k + 1 in ok
+    confirmer(r['contradictions'])
     return dict(modele=NOM[0], extraits=[m[1] for m in C], ecartees=n0 - len(r['contradictions']) - len(r['manques']), questions=[], **r), None
 
 
 MORCEAUX, FREQ, NOM = [], collections.Counter(), ['step-3.7-flash']
 def main():
-    global step
+    global step, gemini
     C = json.load(open(os.path.join(ROOT, os.environ.get('COMMANDE') or '_outils/commande_atelier.json'), encoding='utf-8'))
-    if C.get('moteur') == 'qwen': step, NOM[0] = qwen, 'qwen3.5-omni'
+    if C.get('moteur') == 'qwen': step, gemini, NOM[0] = qwen, qwen_schema, 'qwen3.5-omni'
     if C.get('mission') == 'liens': import liens_externes; os.makedirs(os.path.join(ROOT, 'resultats'), exist_ok=True); return liens_externes.main(C['id'], os.path.join(ROOT, 'resultats'))
     if C.get('mission') in ('phrases', 'clair'): os.makedirs(os.path.join(ROOT, 'resultats'), exist_ok=True); return couper(C, os.path.join(ROOT, 'resultats'))
-    if C.get('reference'): LIMITE_PDF[0] = 600
+    LIMITE_PDF[0] = 600 if C.get('reference') else C.get('pdf', 40)
     if C.get('rapide'): lister()
     if C.get('chercher'): indexer()
     langue = C.get('mission') == 'langue'; cles = ('fautes', 'contradictions') if langue else ('contradictions', 'manques', 'questions')

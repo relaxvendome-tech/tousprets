@@ -47,4 +47,8 @@ site web https://tousprets.fr ; sujets kit-urgence, preparation-aux-crises, secu
 Photos posées, guides sautés, relectures enregistrées, IA utilisées, quotas atteints.
 
 ## Guides sans source officielle (D1), au 24 décembre 2026
-dialyse-interruption-soins-urgence, emeutes-violences-urbaines-couvre-feu, foule-mouvement-panique-ecrasement, laver-linge-sans-electricite
+foule-mouvement-panique-ecrasement
+
+## Second atelier : Qwen 3.5 Omni (24 décembre 2026)
+Commande `_outils/commande_atelier2.json` (`"moteur":"qwen"`), en parallèle du premier atelier, mêmes missions, mêmes résultats dans la branche « atelier ». Environ 7 secondes par demande : 34 guides de secours comparés en 8 minutes. Les trouvailles retenues ce jour-là : gestes contre le malaise vagal, reprise du massage après le choc, distances de protection d'un accident, foudre en groupe.
+Hy3 (Tencent) essayé le même jour : quota gratuit de sa démonstration épuisé.
