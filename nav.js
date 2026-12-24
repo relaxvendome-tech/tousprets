@@ -267,8 +267,9 @@
       var words = q.split(/\s+/);
       /* v73 : les guides d'abord, puis les autres pages du site (rubriques, aide, sources) */
       var hit = function (x) { var h = norm(x.t + ' ' + x.d + ' ' + x.k); return words.every(function (w) { return h.indexOf(w) >= 0; }); };
-      var g = list.filter(function (x) { return x.s && hit(x); });
-      var autres = list.filter(function (x) { return !x.s && hit(x); });
+      var T = window.TPSearch && TPSearch.cherche ? TPSearch.cherche(list, input.value) : list.filter(hit);
+      var g = T.filter(function (x) { return x.s; });
+      var autres = T.filter(function (x) { return !x.s; });
       var r = g.concat(autres).slice(0, 12);
       var titre = autres.length && !g.length ? 'Pages du site (' : (autres.length ? 'Sur le site (' : 'Guides du site (');
       hits.innerHTML = r.length ? '<h3>' + titre + r.length + ')</h3>' + r.map(function (x) { return '<a href="' + esc(x.u) + '">' + esc(x.t) + '<small>' + esc(x.d) + '</small></a>'; }).join('') : '';

@@ -27,6 +27,11 @@ sm = {m.group(1): (m.group(2), m.group(3)) for m in re.finditer(r'<url><loc>([^<
 titres, descs, entrants = collections.defaultdict(list), collections.defaultdict(list), collections.Counter()
 
 for x in textes_abimes.verifier(): E['phrase abîmée ou répétée'].append(x)
+# recherche du site : chaque mot courant doit mener au bon guide (test_recherche.mjs)
+import shutil, subprocess
+if shutil.which('node'):
+    r = subprocess.run(['node', '_outils/test_recherche.mjs', '--detail'], capture_output=True, text=True)
+    if r.returncode: E['recherche'] += [l.strip() for l in (r.stdout + r.stderr).splitlines() if l.strip().startswith('!')] or [(r.stdout + r.stderr).strip()[-300:]]
 
 for f, t in T.items():
     tete = t[:t.find('</head>')]; url = B + ('' if f == 'index.html' else f)

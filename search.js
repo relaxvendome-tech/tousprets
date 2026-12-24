@@ -4,11 +4,12 @@
   var input = form && form.querySelector('input');
   var list = form && form.querySelector('.search-res');
   var data = null, results = [];
-  function norm(s) { return ' ' + (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ') + ' '; }
+  function norm(s) { return ' ' + (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').replace(/\bblack out/g, 'blackout') + ' '; }
+  function texte(p) { return norm(p.t + ' ' + p.d + ' ' + p.k + ' ' + (p.u || '').replace('.html', '')); }
   function load(cb) {
     if (data) return cb();
     fetch('search-index.json').then(function (r) { return r.json(); }).then(function (j) {
-      data = j.map(function (p) { p._t = norm(p.t); p._a = norm(p.t + ' ' + p.d + ' ' + p.k); return p; });
+      data = j;
       cb();
     }).catch(function () { data = []; cb(); });
   }
@@ -17,15 +18,15 @@
     chien:'animaux', chat:'animaux', bebe:'bebe', enfant:'enfants ecole', vieux:'agee', senior:'agee', handicape:'handicap', fauteuil:'handicap',
     sirene:'alerte signal', alarme:'alerte', torche:'lampe', lampe:'lampe frontale', batterie:'batterie', telephone:'recharger', boire:'eau', potable:'eau',
     manger:'aliments', nourriture:'aliments', conserve:'aliments', sac:'sac', valise:'sac', liste:'checklist', imprimer:'checklist', prix:'pas cher', gratuit:'gratuit',
-    medicament:'trousse medicaments', pharmacie:'trousse', guerre:'tensions', attentat:'attaque', piratage:'cyberattaque', virus:'cyberattaque', gaz:'groupe monoxyde', co:'monoxyde'};
+    medicament:'trousse medicaments', pharmacie:'trousse', guerre:'tensions', attentat:'attaque', piratage:'cyberattaque', gaz:'groupe monoxyde', co:'monoxyde'};
   function lev1(a, b) { if (Math.abs(a.length - b.length) > 1) return false; var i = 0, j = 0, e = 0;
     while (i < a.length && j < b.length) { if (a[i] === b[j]) { i++; j++; continue; } if (++e > 1) return false;
       if (a.length > b.length) i++; else if (b.length > a.length) j++; else { i++; j++; } } return e + (a.length - i) + (b.length - j) <= 1; }
   function fuzzy(w, p) { if (p._a.indexOf(' ' + w + ' ') >= 0) return 2.4; if (w.length > 2 && p._a.indexOf(' ' + w) >= 0) return 2; if (SYN[w]) { var sy = SYN[w].split(' '); if (sy.some(function (x) { return p._t.indexOf(' ' + x) >= 0; })) return 3; if (sy.some(function (x) { return p._a.indexOf(' ' + x) >= 0; })) return 1; }
     if (w.length >= 5) { if (!p._w) p._w = p._a.trim().split(' '); for (var k = 0; k < p._w.length; k++) if (lev1(w, p._w[k])) return 1; } return 0; }
   function words(q) {
-    var STOP = ' de la le les du des en un une et au aux mon ma mes que quoi faire comment pour avec sur dans est il on se cas en je ne pas plus tu nous vous ils elle elles son sa ses ce cette ces qui qu si suis ai ont sont ete mais ou quel quelle quels quelles y a depuis hier aujourd hui maintenant demain chez ';
-    var nq = norm(q).replace(/ tremblements? de terre /g, ' seisme ').replace(/ feux? de foret /g, ' feu foret ').replace(/ panne de courant | panne d electricite /g, ' coupure electricite ');
+    var STOP = ' de la le les du des en un une et au aux mon ma mes que quoi faire comment pour avec sur dans est il on se cas en je ne pas plus tu nous vous ils elle elles son sa ses ce cette ces qui qu si suis ai ont sont ete mais ou quel quelle quels quelles y a depuis hier aujourd hui maintenant demain chez pres moi toi quelqu tres trop ';
+    var nq = norm(q).replace(/ tremblements? de terre /g, ' seisme ').replace(/ feux? de foret /g, ' feu foret ').replace(/ (?:panne|plus|pas|coupure) de courant | (?:panne|plus|pas) d electricite /g, ' coupure electricite ').replace(/ (?:plus|pas) d eau /g, ' coupure eau ').replace(/ (?:plus|pas) de gaz /g, ' coupure gaz ');
     return nq.trim().split(/\s+/).filter(function (w) { return w.length > 1 && STOP.indexOf(' ' + w + ' ') < 0; });
   }
   /* Score d'un enregistrement { _t: titre normalisé, _a: tout le texte normalisé, u: url } ; null = ne correspond pas */
@@ -38,17 +39,21 @@
     if (!sc || miss > Math.floor(ws.length / 2)) return null;
     return sc - miss;
   }
-  /* API partagée avec pages.js (filtres du hub, des questions, du glossaire) */
-  window.TPSearch = { norm: norm, words: words, score: score };
-  if (!form || !input || !list) return;
-  function find(q) {
-    var ws = words(q);
+  /* Fiches classées, la meilleure d'abord. p.m = recherches courantes dont ce guide est la réponse principale (« feu », « eau »…) */
+  function cherche(liste, q) {
+    var ws = words(q), cle = ';' + ws.join(' ') + ';';
     if (!ws.length) return [];
-    return data.map(function (p) {
+    return liste.map(function (p) {
+      if (!p._t) { p._t = norm(p.t); p._a = texte(p); }
       var s = score(ws, p);
+      if (p.m && (';' + p.m + ';').indexOf(cle) >= 0) s = (s || 0) + 20;
       return s === null ? null : { p: p, s: s };
-    }).filter(Boolean).sort(function (a, b) { return b.s - a.s; }).slice(0, 7).map(function (x) { return x.p; });
+    }).filter(Boolean).sort(function (a, b) { return b.s - a.s; }).map(function (x) { return x.p; });
   }
+  /* API partagée avec pages.js (filtres du hub, des questions, du glossaire) et nav.js (écran « Guides » de l'appli) */
+  window.TPSearch = { norm: norm, words: words, score: score, cherche: cherche };
+  if (!form || !input || !list) return;
+  function find(q) { return cherche(data, q).slice(0, 7); }
   function esc(s) { return s.replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function render() {
     results = find(input.value);

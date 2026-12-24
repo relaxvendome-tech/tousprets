@@ -120,6 +120,8 @@ def generer():
     ALIAS = {}
     for f in ('alias_recherche.json', 'alias_recherche2.json'):
         for s, x in json.loads(rd('_outils/' + f)).items(): ALIAS[s] = ALIAS.get(s, '') + ' ' + x
+    # recherches d'un ou deux mots dont un guide est LA réponse (recherche_phares.json) : il passe en premier
+    PHARES = {s: ';'.join(w.strip().replace('-', ' ') for w in x.split(',')) for s, x in json.loads(rd('_outils/recherche_phares.json')).items()}
     ordre = [u for u in old if u in P] + [f for f in P if f not in old]
     ix = []
     for f in ordre:
@@ -129,6 +131,7 @@ def generer():
         connus = set(plat(x['t'] + ' ' + x['d'] + ' ' + x['k'])); plus = [w for w in dict.fromkeys(plat(ALIAS.get(f[:-5], ''))) if w not in connus and w not in VIDES and len(w) > 1]
         x['k'] = (x['k'] or ('' if plus else o.get('k', ''))) + (' ' + ' '.join(plus) if plus else '')
         if e['type'] == 'guide': x['s'] = e['rubrique']
+        if f[:-5] in PHARES: x['m'] = PHARES[f[:-5]]
         ix.append(x)
     S['search-index.json'] = json.dumps(ix, ensure_ascii=False, separators=(',', ':'))
     # 3. sitemap -----------------------------------------------------------------------
