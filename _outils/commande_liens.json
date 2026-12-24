@@ -1,51 +1,35 @@
 {
- "id": "2026-12-24-g4",
- "lire": [
+ "id": "2026-12-24-g5",
+ "chercher": [
   {
-   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31322",
-   "mots": "délai|1 an|6 ans|20 ans|prescription",
-   "limite": 4,
-   "large": 500
+   "site": "https://www.cnil.fr",
+   "mots": "hypertrucage|deepfake|clonage|voix",
+   "limite": 15
   },
   {
-   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34790",
-   "mots": "dans quel délai|6 ans|1 an|20 ans",
-   "limite": 4,
-   "large": 500
+   "site": "https://www.cybermalveillance.gouv.fr",
+   "mots": "deepfake|hypertrucage|voix|intelligence-artificielle|-ia",
+   "limite": 15
   },
   {
-   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1435",
-   "mots": "6 ans|20 ans|classement|avocat gratuitement|langue",
-   "limite": 6,
-   "large": 500
-  },
-  {
-   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31324",
-   "mots": "13 mois|70 jours|négligence|premier jour ouvrable|refus",
-   "limite": 6,
-   "large": 600
-  },
-  {
-   "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/route/delit-de-fuite",
-   "mots": "points",
-   "limite": 1
-  },
-  {
-   "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/habitation/cambriolage-comment-reagir-et-limiter-risques",
-   "mots": "absence|voisin|clé|boîte aux lettres",
-   "limite": 5,
-   "large": 400
-  },
-  {
-   "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites",
-   "liens": "voix|deepfake|intelligence",
+   "site": "https://www.amf-france.org",
+   "mots": "deepfake|hypertrucage|voix|intelligence-artificielle",
    "limite": 10
   },
   {
-   "url": "https://www.cnil.fr/fr/hypertrucage-deepfake-comment-se-proteger-signaler-contenus-illicites",
-   "mots": "voix|proche|mot de passe|plainte|Pharos",
-   "limite": 6,
-   "large": 500
+   "site": "https://www.lesclesdelabanque.com",
+   "mots": "deepfake|voix|proche|intelligence-artificielle",
+   "limite": 15
+  },
+  {
+   "site": "https://www.inc-conso.fr",
+   "mots": "deepfake|hypertrucage|clonage|voix|allo-maman|intelligence-artificielle",
+   "limite": 15
+  },
+  {
+   "site": "https://www.masecurite.interieur.gouv.fr",
+   "mots": "proche|voix|deepfake|delit-de-fuite|cambriolage|tranquillite",
+   "limite": 15
   }
  ]
 }
