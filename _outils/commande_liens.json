@@ -1,75 +1,17 @@
 {
- "id": "2026-12-24-a2",
+ "id": "2026-12-24-b2",
  "lire": [
   {
-   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
-   "mots": "30 compressions|15 compressions|quinze compressions|trente compressions|alternance",
-   "limite": 3,
-   "large": 300,
-   "pages": 400
+   "url": "https://handicap.gouv.fr/sites/handicap/files/2022-05/Fiche_pr%C3%A9vention_disparition%20et%20NOTICE.pdf",
+   "mots": "notice|remplir|forces de l.ordre|17|autis",
+   "limite": 5,
+   "large": 220
   },
   {
-   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
-   "mots": "profondeur d.environ 5 cm|sans dépasser 6",
-   "limite": 2,
-   "large": 200,
-   "pages": 400
-  },
-  {
-   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
-   "mots": "articulation",
-   "limite": 2,
-   "large": 300,
-   "pages": 400
-  },
-  {
-   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
-   "mots": "8 ans|1 an\\b|électrodes",
-   "limite": 3,
-   "large": 260,
-   "pages": 400
-  },
-  {
-   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
-   "mots": "jambes? surélev|surélever",
-   "limite": 2,
-   "large": 200,
-   "pages": 400
-  },
-  {
-   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
-   "mots": "Position latérale de sécurité - PLS Indication",
-   "limite": 1,
-   "large": 700,
-   "pages": 400
-  },
-  {
-   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
-   "mots": "crochet|bras en",
-   "limite": 2,
-   "large": 200,
-   "pages": 400
-  },
-  {
-   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
-   "mots": "Traumatismes Définition",
-   "limite": 1,
-   "large": 1500,
-   "pages": 400
-  },
-  {
-   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
-   "mots": "Dégagement d.urgence|dégager la victime",
-   "limite": 2,
-   "large": 400,
-   "pages": 400
-  },
-  {
-   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
-   "mots": "signes? (?:suivants|qui doivent alerter)",
-   "limite": 2,
-   "large": 600,
-   "pages": 400
+   "url": "https://www.has-sante.fr/upload/docs/application/pdf/2018-03/web_anesm_synthese-outils_rbpp-2.pdf",
+   "mots": "consigne|comportements?-probl|calme",
+   "limite": 5,
+   "large": 200
   }
  ]
 }
