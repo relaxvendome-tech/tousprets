@@ -1,0 +1,125 @@
+{
+ "titre": "Délit de fuite : que faire pour être indemnisé ?",
+ "h1": "Délit de fuite : que faire quand l’autre conducteur s’en va ?",
+ "description": "Accrochage, voiture abîmée en stationnement ou blessé : quoi noter, où porter plainte et qui paie quand le conducteur en fuite reste inconnu.",
+ "reponse": "Mettez-vous à l’abri et appelez le 15, le 18 ou le 112 s’il y a un blessé. Ne poursuivez pas la voiture. Notez la plaque, le modèle, l’heure et le lieu, puis cherchez des témoins. Portez plainte, sur place ou en ligne, et prévenez vite votre assurance.",
+ "faire": [
+  "Protégez-vous et appelez les secours s’il y a un blessé",
+  "Notez la plaque, le modèle, la couleur, l’heure et la direction prise",
+  "Prenez des photos et cherchez des témoins",
+  "Portez plainte, sur place ou en ligne",
+  "Déclarez l’accident à votre assurance"
+ ],
+ "eviter": [
+  "Ne poursuivez pas le conducteur : vous risquez un second accident",
+  "Ne faites pas réparer la voiture avant les photos et les constatations",
+  "N’attendez pas : les images des caméras s’effacent vite",
+  "Ne partez pas si c’est vous qui avez accroché quelqu’un"
+ ],
+ "sections": [
+  {
+   "titre": "Que faire dans les premières minutes ?",
+   "liste": [
+    "Allumez les feux de détresse, mettez le gilet et éloignez-vous de la route.",
+    "Quelqu’un est blessé ? Appelez le 15, le 18 ou le 112 et suivez les gestes du guide accident de la route.",
+    "Écrivez tout de suite ce que vous avez vu : plaque, même incomplète, modèle, couleur, direction.",
+    "Demandez aux témoins leur nom et leur téléphone.",
+    "Photographiez les dégâts, les débris et la rue. Repérez les caméras autour de vous."
+   ],
+   "ordonnee": true
+  },
+  {
+   "titre": "Où porter plainte ?",
+   "paragraphes": [
+    "Allez porter plainte au commissariat ou à la gendarmerie de votre choix. Venez avec la voiture si elle roule : des constatations peuvent être faites dessus. Les témoins peuvent être entendus et les images des caméras de rue peuvent être utilisées.",
+    "Vous ne connaissez pas le conducteur et il n’y a que des dégâts matériels ? Vous pouvez aussi porter plainte en ligne sur le site Ma Sécurité.",
+    "Faites vite : les images d’une caméra de rue sont gardées un mois au maximum, souvent quelques jours."
+   ]
+  },
+  {
+   "titre": "Qui paie si le conducteur reste inconnu ?",
+   "paragraphes": [
+    "Par « blessé grave », le Fonds entend plus de 7 jours d’hôpital suivis d’au moins un mois d’incapacité totale, ou un handicap permanent d’au moins 10 %.",
+    "Si le conducteur n’est pas identifié, vous avez trois ans au maximum après l’accident pour envoyer votre dossier au Fonds de garantie. La plupart du temps, c’est l’assureur qui s’en charge : demandez-le-lui."
+   ],
+   "tableau": {
+    "titre": "Selon votre situation",
+    "entetes": [
+     "Votre situation",
+     "Qui peut payer"
+    ],
+    "lignes": [
+     [
+      "Le conducteur est retrouvé et assuré",
+      "Son assurance."
+     ],
+     [
+      "Dégâts matériels, conducteur inconnu",
+      "Votre assurance, si votre contrat couvre ces dommages, par exemple avec une garantie tous risques. En général, le Fonds de garantie ne paie pas."
+     ],
+     [
+      "Blessures, conducteur inconnu",
+      "Le Fonds de garantie des victimes."
+     ],
+     [
+      "Accident avec un mort ou un blessé grave, conducteur inconnu",
+      "Le Fonds de garantie, y compris pour les dégâts matériels."
+     ]
+    ]
+   }
+  },
+  {
+   "titre": "Voiture abîmée en stationnement : que faire ?",
+   "paragraphes": [
+    "Regardez d’abord s’il y a un mot sur le pare-brise. Photographiez la voiture, les débris et la rue avant de bouger. Demandez aux voisins et aux commerces s’ils ont vu quelque chose. Puis portez plainte et prévenez votre assurance, même sans la plaque."
+   ]
+  },
+  {
+   "titre": "Il s’est arrêté, mais refuse de signer le constat",
+   "paragraphes": [
+    "Ce n’est pas un délit de fuite. Remplissez le constat seul et envoyez-le quand même à votre assurance. Ajoutez la plaque de l’autre véhicule, les photos et les coordonnées des témoins."
+   ]
+  },
+  {
+   "titre": "C’est vous qui avez causé l’accident ?",
+   "paragraphes": [
+    "Arrêtez-vous dès que possible, au plus près, sans créer de danger. Donnez votre identité et celle de votre véhicule. Appelez les secours s’il le faut. Si la voiture touchée est vide, laissez un mot lisible avec votre nom et votre téléphone.",
+    "Partir pour échapper à sa responsabilité est un délit : jusqu’à 3 ans de prison, 75 000 € d’amende et 6 points de moins sur le permis."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "question": "Peut-on porter plainte sans la plaque ?",
+   "reponse": "Oui. La plainte est alors déposée contre X. Donnez tout ce que vous savez : lieu, heure, couleur, modèle, témoins, caméras."
+  },
+  {
+   "question": "Un accrochage sur un parking privé est-il un délit de fuite ?",
+   "reponse": "Oui, si le conducteur s’en va en sachant qu’il a causé un accident. La règle vaut dans tous les lieux ouverts à la circulation et au stationnement, publics ou privés."
+  },
+  {
+   "question": "Quelle est la peine pour un délit de fuite ?",
+   "reponse": "Jusqu’à 3 ans de prison, 75 000 € d’amende et 6 points retirés du permis. La peine peut être plus lourde avec une circonstance aggravante."
+  },
+  {
+   "question": "Le Fonds de garantie rembourse-t-il une simple rayure ?",
+   "reponse": "Non, pas si le conducteur est inconnu. Il ne paie les dégâts matériels que si l’accident a aussi fait un mort ou un blessé grave. Voyez votre contrat d’assurance."
+  }
+ ],
+ "mots_cles": [
+  "délit de fuite que faire",
+  "voiture abîmée en stationnement",
+  "porter plainte délit de fuite",
+  "délit de fuite assurance",
+  "fonds de garantie accident",
+  "refus de constat"
+ ],
+ "mots_recherche": [
+  "delit de fuite",
+  "voiture rayee parking",
+  "on a touche ma voiture",
+  "chauffard",
+  "refus de constat",
+  "retroviseur casse"
+ ]
+}
