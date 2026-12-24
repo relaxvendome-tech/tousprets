@@ -75,7 +75,14 @@ def texte_200(nav):
         ok('texte à 200 %% : nom du site non recouvert : /%s' % u, not croise)
         c.close()
 
-TESTS = [recherche, lien_preparation, ecouter_tableau, recherche_reseau, hors_ligne, texte_200]
+def bouton_urgence(nav):
+    c = nav.new_context(viewport={'width': 360, 'height': 740}, service_workers='block'); g = c.new_page()
+    g.route('**/app-v19.json*', lambda r: r.abort())
+    g.goto(B); g.click('#openEmergency'); g.wait_for_timeout(1500)
+    ok('bouton Urgence sans réseau : ouvre « Que faire ? »', g.url.endswith('urgence.html'), g.url)
+    c.close()
+
+TESTS = [recherche, lien_preparation, ecouter_tableau, recherche_reseau, hors_ligne, texte_200, bouton_urgence]
 if __name__ == '__main__':
     with sync_playwright() as p:
         nav = p.chromium.launch()
