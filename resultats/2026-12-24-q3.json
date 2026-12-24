@@ -1,0 +1,3086 @@
+{
+ "id": "2026-12-24-q3",
+ "guides": {
+  "accident-industriel-nuage-toxique": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    2500,
+    7500,
+    8750,
+    10000,
+    13750,
+    15000,
+    16250,
+    21250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "accident-nucleaire-iode": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    8750,
+    8750,
+    10000,
+    10000,
+    13750,
+    13750,
+    16250,
+    16250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "aide-domicile-interruption-crise": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    5000,
+    5000,
+    5000,
+    6250,
+    6250,
+    6250,
+    7500,
+    7500
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "aider-personne-sans-abri-grand-froid": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    11250,
+    11250,
+    15000,
+    15000,
+    15000,
+    16250,
+    16250,
+    16250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "abri-antiatomique-france-ou-s-abriter": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    8750,
+    8750,
+    15000,
+    15000,
+    15000,
+    20000,
+    20000,
+    20000
+   ],
+   "ecartees": 1,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "En voiture Garez-vous et entrez dans un bâtiment.",
+     "passage_officiel": "si vous êtes dans un véhicule, rejoignez un bâtiment ; ne touchez pas aux objets situés à l'extérieur",
+     "phrase_corrigee": "Rejoignez un bâtiment sans toucher votre véhicule ni les objets extérieurs.",
+     "gravite": 2,
+     "url": "https://www.sgdsn.gouv.fr/files/files/Publications/Guide_Tous%20responsables.pdf",
+     "contexte": " votre habitation ; dès le déclenchement d’une alerte : rejoignez un point haut ou éloignez-vous des côtes ; ne quittez pas les sites refuge avant l’autorisation des autorités. Risques technologiques et industriels • Accident nucléaire : mettez-vous à l’abri dans un bâtiment ; fermez et calfeutrez les portes et fenêtres et coupez la ventilation ; si vous êtes dans un véhicule, rejoignez un bâtiment ; ne touchez pas aux objets situés à l’extérieur (les véhicules par exemple) ; sur instruction du préfet uniquement, prenez un comprimé d’iode ; • Accident industriel : mettez-vous à l’abri dans un bâtiment, ferme",
+     "confirmee": false
+    }
+   ],
+   "manques": []
+  },
+  "aides-financieres-sociales-apres-catastrophe": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    0,
+    0,
+    0,
+    16250,
+    16250,
+    20000,
+    20000,
+    20000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "aliments-sans-cuisson-kit-urgence": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    2500,
+    2500,
+    2500,
+    3750,
+    3750,
+    3750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "alzheimer-desorientation-crise-domicile": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    5000,
+    5000,
+    5000,
+    6250,
+    6250,
+    16250,
+    16250,
+    16250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "alimentation-equilibree-reserves-longue-duree": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    2500,
+    2500,
+    5000,
+    5000,
+    5000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "Les produits secs nécessitant une cuisson prolongée restent utiles lorsque vous disposez d'une réserve suffisante d'eau potable et d'un appareil utilisable en sécurité.",
+     "passage_officiel": "Préférez la nourriture non périssable et qui ne nécessite pas de cuisson : Conserves, Petits pots, Lait infantile 1er âge (liquide prêt à l'emploi).",
+     "phrase_corrigee": "Constituez prioritairement un stock d'aliments ne nécessitant aucune cuisson pour garantir votre autonomie immédiate.",
+     "gravite": 2,
+     "url": "https://www.sgdsn.gouv.fr/files/files/Publications/Guide_Tous%20responsables.pdf",
+     "contexte": "0 20 Préférez la nourriture non périssable et qui ne nécessite pas de cuisson : Conserves Petits pots Lait infantile 1er âge (liquide prêt à l’emploi) Café, thé Nourriture pour animaux Eau nombre de personnes dans votre foyer : ....... ........... litres de stock (6 litres par personne en bouteille) 6 x ( ) = EN DERNIER RECOURS, PRÉVOYEZ DES PASTILLES DE DÉCONTAMINATION DE L’EAU MES MÉDICAMENTS ET UNE TROUSSE DE PREMIER SECOURS DU MATÉRIEL DE BASE MES DOCUMENTS ESSENTIELS ET LES CLÉS DE QUOI RESTER AU CHAUD ET S’ÉCLAIRER DE QUOI PASSER LE TEMPS Au",
+     "confirmee": true
+    }
+   ],
+   "manques": [
+    {
+     "passage_officiel": "Eau potable en quantité (6 litres par personne en bouteilles)",
+     "ajout": "Prévoyez impérativement six litres d'eau potable par personne et par jour dans vos réserves d'urgence.",
+     "url": "https://www.sgdsn.gouv.fr/files/files/Publications/Guide_Tous%20responsables.pdf",
+     "contexte": "ltifonctions, ouvre-boîte...) Chargeur de téléphone portable Nourriture non périssable et ne nécessitant pas de cuisson (conserves, petits pots bébé, nourriture pour animaux…) Vêtements chauds et couverture de survie Lampe de poche (avec piles de rechange), bougies, briquet ou allumettes Argent liquide (les distributeurs pouvant ne pas fonctionner) Eau potable en quantité (6 litres par personne en bouteilles) Lunettes de vue (paire de secours) Double des clés de la maison et de la voiture Livres et jeux pour occuper le temps Photocopies des documents essentiels dans une pochette étanche (carte d'identité, ordonnances...) Illustration : ©Antoine Dagan – CITIZENPRESS 8 9 CHECK LIST LE KIT POUR 72H DE L"
+    }
+   ]
+  },
+  "appareil-apnee-sommeil-ppc-coupure-courant": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    3750,
+    3750,
+    3750,
+    13750,
+    13750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "applications-utiles-crise-urgence": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    13750,
+    13750,
+    15000,
+    15000,
+    15000,
+    16250,
+    16250,
+    16250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "apres-tempete-arbres-toiture-deblaiement": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    7500,
+    7500,
+    7500,
+    8750,
+    8750,
+    8750,
+    16250,
+    16250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "argent-liquide-kit-urgence": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    2500,
+    2500,
+    2500,
+    3750,
+    3750,
+    3750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "arnaque-kit-urgence-gratuit": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    11250,
+    11250,
+    11250,
+    13750,
+    13750,
+    13750,
+    21250,
+    21250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "assurance-incendie-habitation-indemnisation": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    7500,
+    7500,
+    16250,
+    16250,
+    16250,
+    20000,
+    20000,
+    20000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "assurance-tempete-grele-neige-indemnisation": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    0,
+    0,
+    0,
+    8750,
+    8750,
+    8750,
+    10000,
+    10000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "autisme-troubles-cognitifs-evacuation-crise": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    0,
+    0,
+    5000,
+    5000,
+    5000,
+    8750,
+    8750,
+    8750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "black-out-besoins-heure-par-heure-jour-par-jour": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    2500,
+    2500,
+    5000,
+    5000,
+    5000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "black-out-circulation-feux-carburant-deplacements": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    5000,
+    5000,
+    16250,
+    16250,
+    16250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "black-out-espagne-portugal-28-avril-2025": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    3750,
+    3750,
+    16250,
+    16250,
+    16250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "black-out-immeuble-appartement-que-faire": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    5000,
+    5000,
+    5000,
+    6250,
+    6250,
+    6250,
+    7500,
+    7500
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "black-out-que-faire": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    2500,
+    2500,
+    3750,
+    3750,
+    3750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "black-out-tempetes-retour-experience-etats-unis": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    3750,
+    3750,
+    8750,
+    8750,
+    8750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "black-out-total-premieres-24-heures": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    2500,
+    2500,
+    5000,
+    5000,
+    5000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "bombe-lacrymogene-loi-legitime-defense": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    17500,
+    17500,
+    17500,
+    18750,
+    18750,
+    18750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "bouteille-gaz-butane-propane-stockage": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    0,
+    0,
+    7500,
+    7500,
+    7500,
+    8750,
+    8750,
+    8750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "cambriolage-coupure-courant-proteger-logement": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    8750,
+    8750,
+    8750,
+    15000,
+    15000,
+    16250,
+    16250,
+    16250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "camping-inondation-tempete-evacuation": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    7500,
+    7500,
+    7500,
+    8750,
+    8750,
+    8750,
+    21250,
+    21250
+   ],
+   "ecartees": 1,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "canicule-animaux-elevage-compagnie-protection": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    6250,
+    6250,
+    18750,
+    18750,
+    18750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "canicule-que-faire": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    6250,
+    6250,
+    6250,
+    8750,
+    8750,
+    8750,
+    21250,
+    21250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "catastrophe-etranger-francais-ariane": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    5000,
+    5000,
+    11250,
+    11250,
+    11250,
+    16250,
+    16250,
+    16250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "catastrophe-naturelle-assurance-indemnisation": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    0,
+    0,
+    0,
+    1250,
+    1250,
+    1250,
+    13750,
+    13750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "centre-accueil-regroupement-evacues-care": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    5000,
+    5000,
+    16250,
+    16250,
+    16250,
+    20000,
+    20000,
+    20000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "couper-gaz-eau-electricite": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    7500,
+    7500,
+    8750,
+    8750,
+    8750,
+    10000,
+    10000,
+    10000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "coupure-approvisionnement-gaz": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    8750,
+    8750,
+    15000,
+    15000,
+    15000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "coupure-eau-que-faire": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    2500,
+    2500,
+    10000,
+    10000,
+    10000,
+    13750,
+    13750,
+    13750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "coupure-electricite-prolongee-hiver-survivre": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    10000,
+    10000,
+    10000,
+    18750,
+    18750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "couverture-de-survie": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    2500,
+    2500,
+    2500,
+    3750,
+    3750,
+    3750,
+    12500,
+    12500
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "crise-humanitaire-alimentation-abri-protection": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    5000,
+    5000,
+    16250,
+    16250,
+    16250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "crue-soudaine-randonnee-gorges": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    7500,
+    7500,
+    7500,
+    16250,
+    16250,
+    16250,
+    21250,
+    21250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "cuisiner-sans-electricite-solutions": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    3750,
+    3750,
+    15000,
+    15000,
+    15000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "crise-humanitaire-eau-hygiene-cholera": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    3750,
+    3750,
+    5000,
+    5000,
+    5000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "15 litres par personne et par jour : objectif minimal habituel pour couvrir les besoins essentiels en eau.",
+     "passage_officiel": "6 litres par personne en bouteille",
+     "phrase_corrigee": "Prévoyez au moins 6 litres d'eau par personne et par jour pour boire et cuisiner.",
+     "gravite": 2,
+     "url": "https://www.sgdsn.gouv.fr/files/files/Publications/Guide_Tous%20responsables.pdf",
+     "contexte": "0 20 Préférez la nourriture non périssable et qui ne nécessite pas de cuisson : Conserves Petits pots Lait infantile 1er âge (liquide prêt à l’emploi) Café, thé Nourriture pour animaux Eau nombre de personnes dans votre foyer : ....... ........... litres de stock (6 litres par personne en bouteille) 6 x ( ) = EN DERNIER RECOURS, PRÉVOYEZ DES PASTILLES DE DÉCONTAMINATION DE L’EAU MES MÉDICAMENTS ET UNE TROUSSE DE PREMIER SECOURS DU MATÉRIEL DE BASE MES DOCUMENTS ESSENTIELS ET LES CLÉS DE QUOI RESTER AU CHAUD ET S’ÉCLAIRER DE QUOI PASSER LE TEMPS Autres : ................................................. 10 11 BIEN PRÉPARÉS COMMUNIQUEZ AVEC VOS PROCHES ET CONSTRUISEZ UNE COMMUNAUTÉ D’ENTRAIDE ET DE SOLIDARITÉ Identifiez vos proches qui pourraient avoir besoin d’aide et définissez un moyen de",
+     "confirmee": true
+    }
+   ],
+   "manques": []
+  },
+  "cuisson-economie-eau-combustible": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    0,
+    0,
+    0,
+    2500,
+    2500,
+    2500,
+    3750,
+    3750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "cyberattaque-banque-que-faire-se-preparer": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    11250,
+    11250,
+    15000,
+    15000,
+    15000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "cyberattaque-dangers-vie-sante": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    2500,
+    2500,
+    2500,
+    3750,
+    3750,
+    7500,
+    7500,
+    7500
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "cyberattaque-distributeurs-supermarches-essence": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    3750,
+    3750,
+    3750,
+    5000,
+    5000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": [
+    {
+     "passage_officiel": "nombre de personnes dans votre foyer : ....... ........... litres de stock (6 litres par personne en bouteille)",
+     "ajout": "Prévoyez également six litres d'eau par personne pour couvrir vos besoins essentiels pendant trois jours.",
+     "url": "https://www.sgdsn.gouv.fr/files/files/Publications/Guide_Tous%20responsables.pdf",
+     "contexte": "0 20 Préférez la nourriture non périssable et qui ne nécessite pas de cuisson : Conserves Petits pots Lait infantile 1er âge (liquide prêt à l’emploi) Café, thé Nourriture pour animaux Eau nombre de personnes dans votre foyer : ....... ........... litres de stock (6 litres par personne en bouteille) 6 x ( ) = EN DERNIER RECOURS, PRÉVOYEZ DES PASTILLES DE DÉCONTAMINATION DE L’EAU MES MÉDICAMENTS ET UNE TROUSSE DE PREMIER SECOURS DU MATÉRIEL DE BASE MES DOCUMENTS ESSENTIELS ET LES CLÉS DE QUOI RESTER AU CHAUD ET S’ÉCLAIRER DE QUOI PASSER LE TEMPS Autres : ................................................. 10 11 BIEN PRÉPARÉS COMMUNIQUEZ AVEC VOS PROCHES ET CONSTRUISEZ UNE COMMUNAUTÉ D’ENTRAIDE ET DE SOLIDARITÉ Ident"
+    }
+   ]
+  },
+  "cyberattaque-massive-scenario-heure-par-heure": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    2500,
+    2500,
+    5000,
+    5000,
+    5000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "cyberattaque-particulier-premiers-reflexes": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    6250,
+    6250,
+    6250,
+    11250,
+    11250,
+    11250,
+    16250,
+    16250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "delestage-electrique-ecowatt": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    13750,
+    13750,
+    15000,
+    15000,
+    15000,
+    16250,
+    16250,
+    16250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "demarches-administratives-argent-sans-internet": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    11250,
+    11250,
+    12500,
+    12500,
+    12500
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "documents-papier-a-imprimer-avant-coupure": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    3750,
+    3750,
+    3750,
+    16250,
+    16250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "drepanocytose-crise-douleur-urgence": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    16250,
+    16250,
+    16250,
+    20000,
+    20000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "droit-de-retrait-catastrophe-intemperies": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    0,
+    0,
+    0,
+    15000,
+    15000,
+    21250,
+    21250,
+    21250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "eau-contamination-chimique-metaux": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    5000,
+    5000,
+    5000,
+    13750,
+    13750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "eau-pluie-recuperation-usages-sanitaires": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    0,
+    0,
+    5000,
+    5000,
+    5000,
+    10000,
+    10000,
+    10000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "eau-puits-source-potabilite-risques": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    0,
+    0,
+    0,
+    1250,
+    1250,
+    1250,
+    13750,
+    13750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "eau-robinet-non-potable-alerte-ars": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    2500,
+    2500,
+    2500,
+    5000,
+    5000,
+    13750,
+    13750,
+    13750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "enfant-enferme-voiture-chaleur": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    6250,
+    6250,
+    6250,
+    16250,
+    16250,
+    16250,
+    21250,
+    21250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "enfants-ecole-coupure-internet": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    5000,
+    5000,
+    16250,
+    16250,
+    16250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "entraide-voisins-crise": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    6250,
+    6250,
+    6250,
+    13750,
+    13750,
+    20000,
+    20000,
+    20000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "eruption-volcanique-que-faire": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    8750,
+    8750,
+    8750,
+    10000,
+    10000,
+    10000,
+    15000,
+    15000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "etat-des-risques-achat-location-logement": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    13750,
+    13750,
+    13750,
+    18750,
+    18750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "evacuation-domicile-ordre-prefecture": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    7500,
+    7500,
+    7500,
+    8750,
+    8750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "evacuation-personne-mobilite-reduite": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    5000,
+    5000,
+    5000,
+    8750,
+    8750,
+    16250,
+    16250,
+    16250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "frigo-congelateur-coupure-electricite": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    5000,
+    5000,
+    5000,
+    13750,
+    13750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "fuite-eau-importante-logement": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    7500,
+    7500,
+    7500,
+    8750,
+    8750,
+    21250,
+    21250,
+    21250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "generateur-electrique-panneau-solaire": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    3750,
+    3750,
+    15000,
+    15000,
+    15000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "georisques-risques-adresse-maison": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    7500,
+    7500,
+    7500,
+    21250,
+    21250,
+    21250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "garde-enfants-parents-separes-crise": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    16250,
+    16250,
+    16250,
+    18750,
+    18750,
+    18750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "Prévenez l'autre parent sans délai par tout moyen (SMS, appel, message vocal).",
+     "passage_officiel": "Évitez de téléphoner afin de laisser les réseaux disponibles pour les services de secours.",
+     "phrase_corrigee": "Évitez d'utiliser le téléphone sauf en cas d'urgence vitale pour préserver les réseaux.",
+     "gravite": 2,
+     "url": "https://www.sgdsn.gouv.fr/files/files/Publications/Guide_Tous%20responsables.pdf",
+     "contexte": "e. 2 Fenêtres Ne restez pas près des fenêtres, ne les ouvrez pas. 3 Feu N’allumez pas de flamme. 4 Abri Ne sortez pas dehors et ne quittez pas votre abri sans consigne des autorités. Si vous êtes à l’extérieur rejoignez un bâtiment. 5 Téléphone Évitez de téléphoner afin de laisser les réseaux disponibles pour les services de secours. 6 Consignes Tenez-vous informés et res- pectez les consignes des autorités diffusées sur les canaux officiels. Consultez les chaînes de radio et de télévision. 7 Établissements scolaires N’allez pas chercher vos enfants à l’école, ils sont pris en charge par les équipes pédagogiques ou les secours. Les établissements scolaires disposent de plans particuliers de mise en sûreté. CONNAÎTRE LES NUMÉROS D’URGENCE 15 SAMU pour les urgences médicales 18 POMPIER",
+     "confirmee": true
+    }
+   ],
+   "manques": []
+  },
+  "gerer-stress-crise": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    6250,
+    6250,
+    13750,
+    13750,
+    13750,
+    16250,
+    16250,
+    16250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "grossesse-preparation-kit-urgence": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    0,
+    0,
+    0,
+    1250,
+    1250,
+    1250,
+    16250,
+    16250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "incendie-batterie-lithium-trottinette": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    7500,
+    7500,
+    7500,
+    8750,
+    8750,
+    8750,
+    16250,
+    16250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "incendie-habitation-evacuation": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    6250,
+    6250,
+    7500,
+    7500,
+    7500,
+    8750,
+    8750,
+    8750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "incendie-panne-tunnel-routier": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    15000,
+    15000,
+    16250,
+    16250,
+    16250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "incendie-voiture-que-faire": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    7500,
+    7500,
+    7500,
+    8750,
+    8750,
+    16250,
+    16250,
+    16250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "incendie-hotel-que-faire": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    7500,
+    7500,
+    7500,
+    16250,
+    16250,
+    16250,
+    20000,
+    20000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "Signalez-vous à la fenêtre",
+     "passage_officiel": "Ne restez pas près des fenêtres, ne les ouvrez pas.",
+     "phrase_corrigee": "Restez éloigné des fenêtres et ne les ouvrez pas.",
+     "gravite": 3,
+     "url": "https://www.sgdsn.gouv.fr/files/files/Publications/Guide_Tous%20responsables.pdf",
+     "contexte": "e. 2 Fenêtres Ne restez pas près des fenêtres, ne les ouvrez pas. 3 Feu N’allumez pas de flamme. 4 Abri Ne sortez pas dehors et ne quittez pas votre abri sans consigne des autorités. Si vous êtes à l’extérieur rejoignez un bâtiment. 5 Téléphone Évitez de téléphoner afin de laisser les réseaux disponibles pour les services de secours. 6 Consignes Tenez-vous informés et res- pectez les consignes des autorités diffusées sur les canaux officiels. Consultez les chaînes de radio et de télévision. 7 Établissements scolaires N’allez pas chercher vos enfants à l’écol",
+     "confirmee": true
+    }
+   ],
+   "manques": []
+  },
+  "indemnisation-coupure-electricite": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    13750,
+    13750,
+    13750,
+    17500,
+    17500
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "inondation-que-faire": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    7500,
+    7500,
+    7500,
+    8750,
+    8750,
+    21250,
+    21250,
+    21250
+   ],
+   "ecartees": 1,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "ischemie-aigue-jambe-pied-froid-urgence": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    6250,
+    6250,
+    16250,
+    16250,
+    16250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "isole-plusieurs-jours-apres-tempete": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    5000,
+    5000,
+    5000,
+    8750,
+    8750,
+    8750,
+    16250,
+    16250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "kit-urgence-72h-famille-appartement-voiture": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    2500,
+    2500,
+    2500,
+    3750,
+    3750,
+    3750,
+    5000,
+    5000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "kit-urgence-animaux": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    10000,
+    10000,
+    10000,
+    13750,
+    13750,
+    21250,
+    21250,
+    21250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "kit-urgence-72h-gouvernement": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    2500,
+    2500,
+    2500,
+    15000,
+    15000,
+    15000,
+    21250,
+    21250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "Au moins une fois par an, comme le recommande info.gouv.fr, et idéalement deux fois, par exemple à chaque changement d'heure.",
+     "passage_officiel": "Deux fois par an, vérifiez le contenu de votre kit (date de péremption des médicaments et denrées) et remplacez les piles.",
+     "phrase_corrigee": "Vérifiez le contenu de votre kit deux fois par an.",
+     "gravite": 1,
+     "url": "https://www.sgdsn.gouv.fr/files/files/Publications/Guide_Tous%20responsables.pdf",
+     "contexte": " PRÊT À FAIRE FACE Lorsqu’une crise survient, les premières 72h sont souvent les plus éprouvantes. En vous préparant en amont, vous permettez aux secours de se concentrer sur les personnes en grande difficulté. LES TROIS PRINCIPES-CLÉS EN CAS DE CRISE N°1 Boire et manger N°2 Avoir chaud N°3 Se soigner Placez votre kit dans un endroit facile d’accès ! Deux fois par an, vérifiez le contenu de votre kit (date de péremption des médicaments et denrées) et remplacez les piles. JE CONSTITUE MON KIT D’URGENCE Radio à piles (avec piles de rechange) afin de suivre les consignes des autorités Médicaments Trousse de premiers secours (alcool, pansements, masques, compresses…) Outils de base (couteau multifonctions, ouvre-boîte...) Chargeur de téléphone portable Nourriture non périssable et ne nécessitant pas de cuisson (conserves, petits pots bébé, nourriture pour animaux…) Vêtements chauds et couver",
+     "confirmee": false
+    }
+   ],
+   "manques": []
+  },
+  "kit-urgence-enfants-ecole": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    3750,
+    3750,
+    15000,
+    15000,
+    15000,
+    16250,
+    16250,
+    16250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "kit-urgence-bebe": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    2500,
+    2500,
+    2500,
+    3750,
+    3750,
+    3750,
+    5000,
+    5000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "Vérifiez le kit bébé chaque mois plutôt que deux fois par an comme le reste du kit.",
+     "passage_officiel": "Deux fois par an, vérifiez le contenu de votre kit (date de péremption des médicaments et denrées) et remplacez les piles.",
+     "phrase_corrigee": "Vérifiez le contenu de votre kit, y compris celui du bébé, deux fois par an.",
+     "gravite": 1,
+     "url": "https://www.sgdsn.gouv.fr/files/files/Publications/Guide_Tous%20responsables.pdf",
+     "contexte": " PRÊT À FAIRE FACE Lorsqu’une crise survient, les premières 72h sont souvent les plus éprouvantes. En vous préparant en amont, vous permettez aux secours de se concentrer sur les personnes en grande difficulté. LES TROIS PRINCIPES-CLÉS EN CAS DE CRISE N°1 Boire et manger N°2 Avoir chaud N°3 Se soigner Placez votre kit dans un endroit facile d’accès ! Deux fois par an, vérifiez le contenu de votre kit (date de péremption des médicaments et denrées) et remplacez les piles. JE CONSTITUE MON KIT D’URGENCE Radio à piles (avec piles de rechange) afin de suivre les consignes des autorités Médicaments Trousse de premiers secours (alcool, pansements, masques, compresses…) Outils de base (couteau multifonctions, ouvre-boîte...) Chargeur de téléphone portable Nourriture non périssable et ne nécessitant pas de cuisson (conserves, petits pots bébé, nourriture pour animaux…) Vêtements chauds et couver",
+     "confirmee": true
+    }
+   ],
+   "manques": []
+  },
+  "kit-urgence-guadeloupe": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    7500,
+    7500,
+    7500,
+    8750,
+    8750,
+    8750,
+    21250,
+    21250
+   ],
+   "ecartees": 1,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "kit-urgence-guyane": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    8750,
+    8750,
+    8750,
+    21250,
+    21250,
+    21250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "kit-urgence-handicap": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    5000,
+    5000,
+    5000,
+    13750,
+    13750,
+    16250,
+    16250,
+    16250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "kit-urgence-mayotte": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    7500,
+    7500,
+    8750,
+    8750,
+    8750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "kit-urgence-la-reunion": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    2500,
+    2500,
+    2500,
+    8750,
+    8750,
+    8750,
+    15000,
+    15000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "Ajoutez masques FFP2 et lunettes contre les retombées de cendres",
+     "passage_officiel": "en cas de de nuage de cendres ou émissions de gaz : confinez-vous et couvrez-vous le nez et la bouche d'un linge humide",
+     "phrase_corrigee": "Prévoyez un linge humide pour vous protéger le nez et la bouche en cas de cendres.",
+     "gravite": 2,
+     "url": "https://www.sgdsn.gouv.fr/files/files/Publications/Guide_Tous%20responsables.pdf",
+     "contexte": "us de ce qui pourrait s’effondrer, éloignez-vous des côtes (un séisme peut provoquer un tsunami) ; • Tempêtes et orages : abritez-vous dans un bâtiment solide ; ne stationnez pas sous un arbre isolé ; fermez les portes, fenêtres et volets, éloignez- vous des baies vitrées. 1414 15 BIEN PROTÉGÉS • Eruptions volcaniques en outre-mer : en cas de de nuage de cendres ou émissions de gaz : confinez-vous et couvrez-vous le nez et la bouche d’un linge humide et suivez les informations émises par les autorités ; préparez- vous à une évacuation sur ordre des autorités ; • Tsunamis : suivez les informations et consignes émises par vos autorités ; ne prenez pas votre voiture et coupez si possible les réseaux de votre habitation ; dès le déclenchement d’une alerte : rejoignez un point haut ou éloignez-vous des côtes ; ne quittez pas les sites refuge avant l’autorisation des autorités. ",
+     "confirmee": true
+    }
+   ],
+   "manques": []
+  },
+  "kit-urgence-martinique": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    7500,
+    7500,
+    7500,
+    8750,
+    8750,
+    8750,
+    21250,
+    21250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "Gardez des masques FFP2 en cas de retombées de cendres",
+     "passage_officiel": "en cas de de nuage de cendres ou émissions de gaz : confinez-vous et couvrez-vous le nez et la bouche d'un linge humide",
+     "phrase_corrigee": "Couvrez-vous le nez et la bouche avec un linge humide en cas de retombées de cendres.",
+     "gravite": 1,
+     "url": "https://www.sgdsn.gouv.fr/files/files/Publications/Guide_Tous%20responsables.pdf",
+     "contexte": "us de ce qui pourrait s’effondrer, éloignez-vous des côtes (un séisme peut provoquer un tsunami) ; • Tempêtes et orages : abritez-vous dans un bâtiment solide ; ne stationnez pas sous un arbre isolé ; fermez les portes, fenêtres et volets, éloignez- vous des baies vitrées. 1414 15 BIEN PROTÉGÉS • Eruptions volcaniques en outre-mer : en cas de de nuage de cendres ou émissions de gaz : confinez-vous et couvrez-vous le nez et la bouche d’un linge humide et suivez les informations émises par les autorités ; préparez- vous à une évacuation sur ordre des autorités ; • Tsunamis : suivez les informations et consignes émises par vos autorités ; ne prenez pas votre voiture et coupez si possible les réseaux de votre habitation ; dès le déclenchement d’une alerte : rejoignez un point haut ou éloignez-vous des côtes ; ne quittez pas les sites refuge avant l’autorisation des autorités. ",
+     "confirmee": true
+    }
+   ],
+   "manques": []
+  },
+  "kit-urgence-nac-lapin-oiseau": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    0,
+    0,
+    0,
+    1250,
+    1250,
+    1250,
+    3750,
+    3750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "kit-urgence-nouvelle-caledonie": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    7500,
+    7500,
+    7500,
+    8750,
+    8750,
+    8750,
+    15000,
+    15000
+   ],
+   "ecartees": 1,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "En cas d'urgence, contactez le 15 pour le SAMU, le 18 pour les pompiers, le 17 pour la police ou la gendarmerie et le 16 pour les secours en mer.",
+     "passage_officiel": "ne pas téléphoner inutilement pour laisser les lignes libres au profit des secours",
+     "phrase_corrigee": "N'utilisez les numéros d'urgence que pour un danger immédiat afin de ne pas saturer les lignes.",
+     "gravite": 2,
+     "url": "https://www.sgdsn.gouv.fr/files/files/Publications/Guide_Tous%20responsables.pdf",
+     "contexte": "survient, les autorités communiqueront de plusieurs façons (radio, télé, Fr-Alert, etc). Il sera essentiel pour votre sécurité et celle de vos proches, d’être à l’écoute, de respecter les consignes, de ne pas téléphoner inutilement pour laisser les lignes libres au profit des secours. RECONNAÎTRE LES SIGNAUX D’ALERTE En France, nous avons plus de 5 000 sirènes. Elles sont testées tous les 1er mercredis du mois. En cas d’alerte elles déclenchent un signal sonore cor- responsant à trois séquences d’1 minute et 41 secondes, séparées par un silence de 5 secondes. La fin de l’alerte est annoncée par un signal continu de 30 secondes. Il existe un signal spécifique aux ouvrages hydrauliques de type « corne de brume ». Le signal comporte un cycle d’u",
+     "confirmee": false
+    }
+   ],
+   "manques": []
+  },
+  "kit-urgence-personne-agee": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    2500,
+    2500,
+    2500,
+    3750,
+    3750,
+    3750,
+    16250,
+    16250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "Eau potable en bouteilles",
+     "passage_officiel": "Eau potable en quantité (6 litres par personne en bouteilles)",
+     "phrase_corrigee": "Prévoyez 6 litres d'eau potable en bouteilles par personne.",
+     "gravite": 2,
+     "url": "https://www.sgdsn.gouv.fr/files/files/Publications/Guide_Tous%20responsables.pdf",
+     "contexte": "ltifonctions, ouvre-boîte...) Chargeur de téléphone portable Nourriture non périssable et ne nécessitant pas de cuisson (conserves, petits pots bébé, nourriture pour animaux…) Vêtements chauds et couverture de survie Lampe de poche (avec piles de rechange), bougies, briquet ou allumettes Argent liquide (les distributeurs pouvant ne pas fonctionner) Eau potable en quantité (6 litres par personne en bouteilles) Lunettes de vue (paire de secours) Double des clés de la maison et de la voiture Livres et jeux pour occuper le temps Photocopies des documents essentiels dans une pochette étanche (carte d'identité, ordonnances...) Illustration : ©Antoine Dagan – CITIZENPRESS 8 9 CHECK LIST LE KIT POUR 72H DE L",
+     "confirmee": false
+    }
+   ],
+   "manques": []
+  },
+  "kit-urgence-petit-appartement-studio": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    2500,
+    2500,
+    2500,
+    3750,
+    3750,
+    3750,
+    5000,
+    5000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "Vérifiez le contenu au moins une fois par an",
+     "passage_officiel": "Deux fois par an, vérifiez le contenu de votre kit (date de péremption des médicaments et denrées) et remplacez les piles.",
+     "phrase_corrigee": "Vérifiez le contenu de votre kit deux fois par an.",
+     "gravite": 2,
+     "url": "https://www.sgdsn.gouv.fr/files/files/Publications/Guide_Tous%20responsables.pdf",
+     "contexte": " PRÊT À FAIRE FACE Lorsqu’une crise survient, les premières 72h sont souvent les plus éprouvantes. En vous préparant en amont, vous permettez aux secours de se concentrer sur les personnes en grande difficulté. LES TROIS PRINCIPES-CLÉS EN CAS DE CRISE N°1 Boire et manger N°2 Avoir chaud N°3 Se soigner Placez votre kit dans un endroit facile d’accès ! Deux fois par an, vérifiez le contenu de votre kit (date de péremption des médicaments et denrées) et remplacez les piles. JE CONSTITUE MON KIT D’URGENCE Radio à piles (avec piles de rechange) afin de suivre les consignes des autorités Médicaments Trousse de premiers secours (alcool, pansements, masques, compresses…) Outils de base (couteau multifonctions, ouvre-boîte...) Chargeur de téléphone portable Nourriture non périssable et ne nécessitant pas de cuisson (conserves, petits pots bébé, nourriture pour animaux…) Vêtements chauds et couver",
+     "confirmee": false
+    }
+   ],
+   "manques": []
+  },
+  "kit-urgence-saint-martin-saint-barthelemy": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    8750,
+    8750,
+    8750,
+    13750,
+    13750,
+    21250,
+    21250,
+    21250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "kit-urgence-travail-bureau": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    3750,
+    3750,
+    5000,
+    5000,
+    5000,
+    6250,
+    6250,
+    6250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "kit-urgence-wallis-et-futuna": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    5000,
+    5000,
+    7500,
+    7500,
+    7500,
+    8750,
+    8750,
+    8750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "kit-urgence-voiture": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    7500,
+    7500,
+    13750,
+    13750,
+    13750,
+    15000,
+    15000,
+    15000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "restez dans l'habitacle sauf consigne contraire des autorités",
+     "passage_officiel": "Véhicule : Ne restez pas dans un véhicule.",
+     "phrase_corrigee": "Quittez votre véhicule et rejoignez un abri sûr dès que possible.",
+     "gravite": 3,
+     "url": "https://www.sgdsn.gouv.fr/files/files/Publications/Guide_Tous%20responsables.pdf",
+     "contexte": "-ALERT : ALERTE PAR SMS Si vous êtes dans une zone concernée par un danger imminent, vous pouvez recevoir une notification automatique sur votre téléphone accompagnée d’un signal sonore. Cette notification vous informera sur l’évènement en cours et les consignes à respecter. 18 19 BIEN PROTÉGÉS EN CAS D’ALERTE, DE MANIÈRE GÉNÉRALE : 1 Véhicule Ne restez pas dans un véhicule. 2 Fenêtres Ne restez pas près des fenêtres, ne les ouvrez pas. 3 Feu N’allumez pas de flamme. 4 Abri Ne sortez pas dehors et ne quittez pas votre abri sans consigne des autorités. Si vous êtes à l’extérieur rejoignez un bâtiment. 5 Téléphone Évite",
+     "confirmee": true
+    }
+   ],
+   "manques": []
+  },
+  "lavage-mains-hygiene-sans-eau-courante": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    10000,
+    10000,
+    10000,
+    11250,
+    11250,
+    11250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "lampe-frontale-lanterne-kit-urgence": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    2500,
+    2500,
+    2500,
+    3750,
+    3750,
+    3750,
+    13750,
+    13750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "Certaines listes officielles citent des bougies, mais une flamme expose à un risque d'incendie, de fuite de gaz non détectée et d'intoxication.",
+     "passage_officiel": "Lampe de poche (avec piles de rechange), bougies, briquet ou allumettes",
+     "phrase_corrigee": "Les listes officielles incluent les bougies, mais elles présentent des risques d'incendie et d'intoxication en cas de fuite de gaz.",
+     "gravite": 2,
+     "url": "https://www.sgdsn.gouv.fr/files/files/Publications/Guide_Tous%20responsables.pdf",
+     "contexte": "s consignes des autorités Médicaments Trousse de premiers secours (alcool, pansements, masques, compresses…) Outils de base (couteau multifonctions, ouvre-boîte...) Chargeur de téléphone portable Nourriture non périssable et ne nécessitant pas de cuisson (conserves, petits pots bébé, nourriture pour animaux…) Vêtements chauds et couverture de survie Lampe de poche (avec piles de rechange), bougies, briquet ou allumettes Argent liquide (les distributeurs pouvant ne pas fonctionner) Eau potable en quantité (6 litres par personne en bouteilles) Lunettes de vue (paire de secours) Double des clés de la maison et de la voiture Livres et jeux pour occuper le temps Photocopies des documents essentiels dans une pochette étanche (carte d'identité, ordonnances...) Illustration : ©Antoine Dagan – CITIZENPRESS 8 9 CHECK LIST LE KIT POUR 72H DE L",
+     "confirmee": false
+    }
+   ],
+   "manques": []
+  },
+  "laver-linge-sans-electricite": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    7500,
+    7500,
+    7500,
+    10000,
+    10000,
+    10000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "legionelles-eau-chaude-apres-absence": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    0,
+    0,
+    0,
+    1250,
+    1250,
+    1250,
+    5000,
+    5000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "leptospirose-inondation-outre-mer": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    6250,
+    6250,
+    7500,
+    7500,
+    7500,
+    15000,
+    15000,
+    15000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "lire-dicrim-commune": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    13750,
+    13750,
+    13750,
+    15000,
+    15000,
+    21250,
+    21250,
+    21250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "lire-ppri-zone-inondable": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    6250,
+    6250,
+    6250,
+    7500,
+    7500,
+    7500
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "logement-alarme-domotique-coupure-internet": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    5000,
+    5000,
+    5000,
+    15000,
+    15000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "medicaments-chaleur-canicule-conservation": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    2500,
+    2500,
+    3750,
+    3750,
+    3750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "medicaments-traitement-crise": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    2500,
+    2500,
+    3750,
+    3750,
+    3750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "mega-incendie-evacuation-massive": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    7500,
+    7500,
+    7500,
+    8750,
+    8750,
+    8750,
+    10000,
+    10000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "meteo-des-forets-risque-incendie": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    7500,
+    7500,
+    7500,
+    16250,
+    16250,
+    16250,
+    20000,
+    20000
+   ],
+   "ecartees": 2,
+   "questions": [],
+   "contradictions": [],
+   "manques": [
+    {
+     "passage_officiel": "Évitez de téléphoner afin de laisser les réseaux disponibles pour les services de secours.",
+     "ajout": "En cas d'incendie, évitez d'utiliser votre téléphone sauf pour alerter les secours afin de libérer les lignes.",
+     "url": "https://www.sgdsn.gouv.fr/files/files/Publications/Guide_Tous%20responsables.pdf",
+     "contexte": "e. 2 Fenêtres Ne restez pas près des fenêtres, ne les ouvrez pas. 3 Feu N’allumez pas de flamme. 4 Abri Ne sortez pas dehors et ne quittez pas votre abri sans consigne des autorités. Si vous êtes à l’extérieur rejoignez un bâtiment. 5 Téléphone Évitez de téléphoner afin de laisser les réseaux disponibles pour les services de secours. 6 Consignes Tenez-vous informés et res- pectez les consignes des autorités diffusées sur les canaux officiels. Consultez les chaînes de radio et de télévision. 7 Établissements scolaires N’allez pas chercher vos enfants à l’école, ils sont pris en charge par les équipes pédagogiques ou les secours. Les établissements scolaires disposent de plans particuliers de mise en sûreté. CONNAÎTRE LES NUMÉROS D’URGENCE 15 SAMU pour les urgences médicales 18 POMPIER"
+    }
+   ]
+  },
+  "mites-alimentaires-charancons-proteger-stock": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    2500,
+    2500,
+    5000,
+    5000,
+    5000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "mobilisation-generale-france-qui-concerne": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    15000,
+    15000,
+    15000,
+    17500,
+    17500,
+    18750,
+    18750,
+    18750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "parking-souterrain-inondation": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    6250,
+    6250,
+    7500,
+    7500,
+    7500,
+    21250,
+    21250,
+    21250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "passage-niveau-voiture-bloquee-urgence": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    7500,
+    7500,
+    7500,
+    8750,
+    8750,
+    15000,
+    15000,
+    15000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "penurie-alimentaire-approvisionnement": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    2500,
+    2500,
+    2500,
+    5000,
+    5000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "penurie-carburant-essence-gazole-que-faire": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    5000,
+    5000,
+    16250,
+    16250,
+    16250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "personne-dependante-teleassistance-coupure-internet": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    5000,
+    5000,
+    5000,
+    16250,
+    16250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "personne-disparue-crise": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    5000,
+    5000,
+    5000,
+    13750,
+    13750,
+    16250,
+    16250,
+    16250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "plan-blanc-hopital": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    5000,
+    5000,
+    5000,
+    16250,
+    16250,
+    16250,
+    17500,
+    17500
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "plan-bleu-ehpad-familles": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    13750,
+    13750,
+    16250,
+    16250,
+    16250,
+    21250,
+    21250,
+    21250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "piles-kit-urgence": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    2500,
+    2500,
+    2500,
+    3750,
+    3750,
+    3750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "Testez les appareils du kit tous les six mois",
+     "passage_officiel": "Deux fois par an, vérifiez le contenu de votre kit (date de péremption des médicaments et denrées) et remplacez les piles.",
+     "phrase_corrigee": "Vérifiez le contenu de votre kit et remplacez les piles deux fois par an.",
+     "gravite": 1,
+     "url": "https://www.sgdsn.gouv.fr/files/files/Publications/Guide_Tous%20responsables.pdf",
+     "contexte": " PRÊT À FAIRE FACE Lorsqu’une crise survient, les premières 72h sont souvent les plus éprouvantes. En vous préparant en amont, vous permettez aux secours de se concentrer sur les personnes en grande difficulté. LES TROIS PRINCIPES-CLÉS EN CAS DE CRISE N°1 Boire et manger N°2 Avoir chaud N°3 Se soigner Placez votre kit dans un endroit facile d’accès ! Deux fois par an, vérifiez le contenu de votre kit (date de péremption des médicaments et denrées) et remplacez les piles. JE CONSTITUE MON KIT D’URGENCE Radio à piles (avec piles de rechange) afin de suivre les consignes des autorités Médicaments Trousse de premiers secours (alcool, pansements, masques, compresses…) Outils de base (couteau multifonctions, ouvre-boîte...) Chargeur de téléphone portable Nourriture non périssable et ne nécessitant pas de cuisson (conserves, petits pots bébé, nourriture pour animaux…) Vêtements chauds et couver",
+     "confirmee": false
+    }
+   ],
+   "manques": []
+  },
+  "plan-orsec-ppi-pcs-dicrim-comprendre": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    6250,
+    6250,
+    15000,
+    15000,
+    15000,
+    16250,
+    16250,
+    16250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "plan-familial-mise-en-surete": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    2500,
+    2500,
+    2500,
+    16250,
+    16250,
+    16250,
+    21250,
+    21250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "vérifiez le kit chaque année",
+     "passage_officiel": "Deux fois par an, vérifiez le contenu de votre kit (date de péremption des médicaments et denrées) et remplacez les piles.",
+     "phrase_corrigee": "Vérifiez le contenu de votre kit deux fois par an.",
+     "gravite": 2,
+     "url": "https://www.sgdsn.gouv.fr/files/files/Publications/Guide_Tous%20responsables.pdf",
+     "contexte": " PRÊT À FAIRE FACE Lorsqu’une crise survient, les premières 72h sont souvent les plus éprouvantes. En vous préparant en amont, vous permettez aux secours de se concentrer sur les personnes en grande difficulté. LES TROIS PRINCIPES-CLÉS EN CAS DE CRISE N°1 Boire et manger N°2 Avoir chaud N°3 Se soigner Placez votre kit dans un endroit facile d’accès ! Deux fois par an, vérifiez le contenu de votre kit (date de péremption des médicaments et denrées) et remplacez les piles. JE CONSTITUE MON KIT D’URGENCE Radio à piles (avec piles de rechange) afin de suivre les consignes des autorités Médicaments Trousse de premiers secours (alcool, pansements, masques, compresses…) Outils de base (couteau multifonctions, ouvre-boîte...) Chargeur de téléphone portable Nourriture non périssable et ne nécessitant pas de cuisson (conserves, petits pots bébé, nourriture pour animaux…) Vêtements chauds et couver",
+     "confirmee": true
+    }
+   ],
+   "manques": []
+  },
+  "protections-hygiene-menstruelle-crise": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    6250,
+    6250,
+    6250,
+    10000,
+    10000,
+    10000,
+    11250,
+    11250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "preparation-catastrophe-naturelle": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    0,
+    0,
+    0,
+    2500,
+    2500,
+    2500,
+    7500,
+    7500
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "Renouvelez votre kit chaque année",
+     "passage_officiel": "Deux fois par an, vérifiez le contenu de votre kit (date de péremption des médicaments et denrées) et remplacez les piles.",
+     "phrase_corrigee": "Vérifiez et renouvelez votre kit deux fois par an.",
+     "gravite": 2,
+     "url": "https://www.sgdsn.gouv.fr/files/files/Publications/Guide_Tous%20responsables.pdf",
+     "contexte": " PRÊT À FAIRE FACE Lorsqu’une crise survient, les premières 72h sont souvent les plus éprouvantes. En vous préparant en amont, vous permettez aux secours de se concentrer sur les personnes en grande difficulté. LES TROIS PRINCIPES-CLÉS EN CAS DE CRISE N°1 Boire et manger N°2 Avoir chaud N°3 Se soigner Placez votre kit dans un endroit facile d’accès ! Deux fois par an, vérifiez le contenu de votre kit (date de péremption des médicaments et denrées) et remplacez les piles. JE CONSTITUE MON KIT D’URGENCE Radio à piles (avec piles de rechange) afin de suivre les consignes des autorités Médicaments Trousse de premiers secours (alcool, pansements, masques, compresses…) Outils de base (couteau multifonctions, ouvre-boîte...) Chargeur de téléphone portable Nourriture non périssable et ne nécessitant pas de cuisson (conserves, petits pots bébé, nourriture pour animaux…) Vêtements chauds et couver",
+     "confirmee": true
+    }
+   ],
+   "manques": []
+  },
+  "purifier-eau-pastilles-filtre": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    2500,
+    2500,
+    5000,
+    5000,
+    5000,
+    10000,
+    10000,
+    10000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "qualite-eau-baignade-danger-sanitaire": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    0,
+    0,
+    0,
+    7500,
+    7500,
+    7500,
+    18750,
+    18750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "que-mettre-dans-un-kit-d-urgence": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    2500,
+    2500,
+    2500,
+    3750,
+    3750,
+    3750,
+    5000,
+    5000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": [
+    {
+     "passage_officiel": "EN DERNIER RECOURS, PRÉVOYEZ DES PASTILLES DE DÉCONTAMINATION DE L’EAU",
+     "ajout": "Prévoyez des pastilles de décontamination de l'eau pour purifier vos réserves en dernier recours.",
+     "url": "https://www.sgdsn.gouv.fr/files/files/Publications/Guide_Tous%20responsables.pdf",
+     "contexte": "0 20 Préférez la nourriture non périssable et qui ne nécessite pas de cuisson : Conserves Petits pots Lait infantile 1er âge (liquide prêt à l’emploi) Café, thé Nourriture pour animaux Eau nombre de personnes dans votre foyer : ....... ........... litres de stock (6 litres par personne en bouteille) 6 x ( ) = EN DERNIER RECOURS, PRÉVOYEZ DES PASTILLES DE DÉCONTAMINATION DE L’EAU MES MÉDICAMENTS ET UNE TROUSSE DE PREMIER SECOURS DU MATÉRIEL DE BASE MES DOCUMENTS ESSENTIELS ET LES CLÉS DE QUOI RESTER AU CHAUD ET S’ÉCLAIRER DE QUOI PASSER LE TEMPS Autres : ................................................. 10 11 BIEN PRÉPARÉS COMMUNIQUEZ AVEC VOS PROCHES ET CONSTRUISEZ UNE COMMUNAUTÉ D’ENTRAIDE ET DE SOLIDARITÉ Identifiez vos proches qui pourraient avoir besoin d’aide et définissez un moyen de rester en contact, en privilégiant les message"
+    }
+   ]
+  },
+  "recharger-telephone-coupure-courant": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    3750,
+    3750,
+    13750,
+    13750,
+    13750,
+    15000,
+    15000,
+    15000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "rechaud-camping-barbecue-risques-interieur": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    10000,
+    10000,
+    16250,
+    16250,
+    16250,
+    18750,
+    18750,
+    18750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "reconnaissance-catastrophe-naturelle-mairie": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    0,
+    0,
+    0,
+    1250,
+    1250,
+    13750,
+    13750,
+    13750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "regle-des-trois-survie": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    2500,
+    2500,
+    2500,
+    7500,
+    7500,
+    15000,
+    15000,
+    15000
+   ],
+   "ecartees": 2,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "relayer-kit-urgence-mairie-ecole-association": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    6250,
+    6250,
+    6250,
+    16250,
+    16250,
+    16250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "renouveler-stock-kit-urgence-rotation": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    2500,
+    2500,
+    2500,
+    5000,
+    5000,
+    5000,
+    6250,
+    6250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "reserve-communale-securite-civile": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    6250,
+    6250,
+    18750,
+    18750,
+    18750,
+    20000,
+    20000,
+    20000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "reserve-nourriture-courses-habituelles": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    2500,
+    2500,
+    2500,
+    3750,
+    3750,
+    5000,
+    5000,
+    5000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "reserves-alimentaires-allergies-regimes-specifiques": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    3750,
+    3750,
+    5000,
+    5000,
+    5000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "retour-courant-apres-black-out-surtension": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    0,
+    0,
+    1250,
+    1250,
+    1250,
+    10000,
+    10000,
+    10000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "retour-logement-apres-catastrophe": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    0,
+    0,
+    0,
+    1250,
+    1250,
+    7500,
+    7500,
+    7500
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "restrictions-eau-secheresse-outre-mer": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    5000,
+    5000,
+    5000,
+    13750,
+    13750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "En outre-mer, les tours d'eau et les coupures peuvent durer bien plus longtemps : visez une semaine d'autonomie en eau, soit 14 litres par personne pour la boisson",
+     "passage_officiel": "nombre de personnes dans votre foyer : ....... ........... litres de stock (6 litres par personne en bouteille)",
+     "phrase_corrigee": "Constituez un stock de base de 6 litres d'eau par personne, à adapter selon les consignes locales.",
+     "gravite": 2,
+     "url": "https://www.sgdsn.gouv.fr/files/files/Publications/Guide_Tous%20responsables.pdf",
+     "contexte": "0 20 Préférez la nourriture non périssable et qui ne nécessite pas de cuisson : Conserves Petits pots Lait infantile 1er âge (liquide prêt à l’emploi) Café, thé Nourriture pour animaux Eau nombre de personnes dans votre foyer : ....... ........... litres de stock (6 litres par personne en bouteille) 6 x ( ) = EN DERNIER RECOURS, PRÉVOYEZ DES PASTILLES DE DÉCONTAMINATION DE L’EAU MES MÉDICAMENTS ET UNE TROUSSE DE PREMIER SECOURS DU MATÉRIEL DE BASE MES DOCUMENTS ESSENTIELS ET LES CLÉS DE QUOI RESTER AU CHAUD ET S’ÉCLAIRER DE QUOI PASSER LE TEMPS Autres : ................................................. 10 11 BIEN PRÉPARÉS COMMUNIQUEZ AVEC VOS PROCHES ET CONSTRUISEZ UNE COMMUNAUTÉ D’ENTRAIDE ET DE SOLIDARITÉ Ident",
+     "confirmee": true
+    }
+   ],
+   "manques": []
+  },
+  "s-informer-rumeurs-sans-internet": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    13750,
+    13750,
+    13750,
+    15000,
+    15000,
+    15000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "rupture-barrage-alerte-evacuation": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    8750,
+    8750,
+    8750,
+    15000,
+    15000,
+    15000,
+    16250,
+    16250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "N'utilisez pas votre voiture si elle risque de ralentir votre évacuation ou d'encombrer les voies de secours.",
+     "passage_officiel": "Ne restez pas dans un véhicule.",
+     "phrase_corrigee": "Ne restez pas dans votre véhicule et abandonnez-le immédiatement.",
+     "gravite": 3,
+     "url": "https://www.sgdsn.gouv.fr/files/files/Publications/Guide_Tous%20responsables.pdf",
+     "contexte": "ALERTE PAR SMS Si vous êtes dans une zone concernée par un danger imminent, vous pouvez recevoir une notification automatique sur votre téléphone accompagnée d’un signal sonore. Cette notification vous informera sur l’évènement en cours et les consignes à respecter. 18 19 BIEN PROTÉGÉS EN CAS D’ALERTE, DE MANIÈRE GÉNÉRALE : 1 Véhicule Ne restez pas dans un véhicule. 2 Fenêtres Ne restez pas près des fenêtres, ne les ouvrez pas. 3 Feu N’allumez pas de flamme. 4 Abri Ne sortez pas dehors et ne quittez pas votre abri sans consigne des autorités. Si vous êtes à l’extérieur rejoignez un bâtiment. 5 Téléphone Évite",
+     "confirmee": true
+    }
+   ],
+   "manques": []
+  },
+  "sante-sans-internet-ordonnances-ameli": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    3750,
+    3750,
+    3750,
+    11250,
+    11250,
+    16250,
+    16250,
+    16250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "sac-urgence-croix-rouge-catakit": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    2500,
+    2500,
+    2500,
+    3750,
+    3750,
+    3750,
+    6250,
+    6250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "Les 6 litres d'eau par personne du guide officiel sont pour la réserve à la maison ; dans le sac, on emporte 1,5 à 2 litres et de quoi rendre l'eau potable.",
+     "passage_officiel": "Eau potable en quantité (6 litres par personne en bouteilles)",
+     "phrase_corrigee": "Prévoyez 6 litres d'eau par personne dans votre kit d'urgence.",
+     "gravite": 3,
+     "url": "https://www.sgdsn.gouv.fr/files/files/Publications/Guide_Tous%20responsables.pdf",
+     "contexte": "ltifonctions, ouvre-boîte...) Chargeur de téléphone portable Nourriture non périssable et ne nécessitant pas de cuisson (conserves, petits pots bébé, nourriture pour animaux…) Vêtements chauds et couverture de survie Lampe de poche (avec piles de rechange), bougies, briquet ou allumettes Argent liquide (les distributeurs pouvant ne pas fonctionner) Eau potable en quantité (6 litres par personne en bouteilles) Lunettes de vue (paire de secours) Double des clés de la maison et de la voiture Livres et jeux pour occuper le temps Photocopies des documents essentiels dans une pochette étanche (carte d'identité, ordonnances...) Illustration : ©Antoine Dagan – CITIZENPRESS 8 9 CHECK LIST LE KIT POUR 72H DE L",
+     "confirmee": false
+    }
+   ],
+   "manques": []
+  },
+  "sapin-noel-guirlandes-risque-incendie": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    7500,
+    7500,
+    7500,
+    16250,
+    16250,
+    16250,
+    20000,
+    20000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "se-proteger-cyberattaques-avant-crise": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    10000,
+    10000,
+    11250,
+    11250,
+    11250,
+    13750,
+    13750,
+    13750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "secheresse-restrictions-eau-france": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    1250,
+    5000,
+    5000,
+    5000,
+    7500,
+    7500
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "seisme-que-faire": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    7500,
+    7500,
+    7500,
+    8750,
+    8750,
+    8750,
+    21250,
+    21250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "sepsis-infection-grave-signes-alerte": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    15000,
+    15000,
+    15000,
+    16250,
+    16250,
+    16250,
+    21250,
+    21250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "sevrage-medicaments-alcool-risques": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    3750,
+    3750,
+    3750,
+    16250,
+    16250,
+    16250,
+    21250,
+    21250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "signal-alerte-sirene": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    8750,
+    8750,
+    13750,
+    13750,
+    13750,
+    15000,
+    15000,
+    15000
+   ],
+   "ecartees": 2,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "soumission-chimique-que-faire": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    13750,
+    13750,
+    13750,
+    15000,
+    15000,
+    18750,
+    18750,
+    18750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "soutien-psychologique-apres-catastrophe": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    0,
+    0,
+    0,
+    16250,
+    16250,
+    21250,
+    21250,
+    21250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "stockage-carburant-essence-gazole-securite": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    0,
+    0,
+    0,
+    1250,
+    1250,
+    1250,
+    10000,
+    10000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "stomie-materiel-soins-situation-crise": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    2500,
+    2500,
+    5000,
+    5000,
+    5000,
+    21250,
+    21250,
+    21250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "submersion-marine-tempete-cotiere-xynthia": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    7500,
+    7500,
+    7500,
+    8750,
+    8750,
+    8750,
+    21250,
+    21250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "temperature-logement-froid-personne-agee": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    6250,
+    6250,
+    6250,
+    16250,
+    16250,
+    16250,
+    18750,
+    18750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "tempete-que-faire": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    7500,
+    7500,
+    8750,
+    8750,
+    8750,
+    21250,
+    21250,
+    21250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "tensions-internationales-se-preparer": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    0,
+    0,
+    0,
+    2500,
+    2500,
+    13750,
+    13750,
+    13750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "travail-revenus-coupure-internet": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    0,
+    0,
+    0,
+    1250,
+    1250,
+    1250,
+    15000,
+    15000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "tempete-solaire-que-faire": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    1250,
+    1250,
+    3750,
+    3750,
+    3750,
+    8750,
+    8750,
+    8750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "Ne pas allumer de bougie : préférer une lampe.",
+     "passage_officiel": "Lampe de poche, Bougies, Allumettes, Briquet",
+     "phrase_corrigee": "Évitez les bougies si possible, mais gardez-les en secours avec précaution.",
+     "gravite": 2,
+     "url": "https://www.sgdsn.gouv.fr/files/files/Publications/Guide_Tous%20responsables.pdf",
+     "contexte": ") Alcool, gel hydroalcoolique Masques Pansements Compresses Autres : ..................................................................... Couteau multifonctions Ouvre-boîte Réchaud Radio à piles Batterie externe Piles de rechange Chargeur de téléphone Savon Autres : ..................................... Jeux Livres Autres : ....................... Lampe de poche Bougies Allumettes Briquet Vêtements chauds Couverture de survie Autres : ........................................ Double des clés de maison et de voiture Photocopies des papiers d’identité Ordonnances Argent liquide (en cas de panne des distributeurs de billets) Autres : ............................................................ EAU EAU KIT URGENCE Petits poiscarottes Confiture FRAISE Salade de fruit Sauce TOMATE Pureedeshydratee THE sachets CAFEMOULU CAFEMOULU 20202020202020202 20 20 Préférez la nourriture non périssable et",
+     "confirmee": true
+    }
+   ],
+   "manques": []
+  },
+  "tri-dechets-crise-stockage-exterieur": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    2500,
+    2500,
+    3750,
+    3750,
+    3750,
+    10000,
+    10000,
+    10000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "vigipirate-niveaux-consignes-citoyens": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    11250,
+    11250,
+    11250,
+    16250,
+    16250,
+    21250,
+    21250,
+    21250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "En cas d’attaque : s’échapper, se cacher, alerter",
+     "passage_officiel": "lorsque cela est possible, résister en tentant de neutraliser le terroriste à plusieurs ou de distraire l’adversaire",
+     "phrase_corrigee": "En cas d'attaque : s'échapper, se cacher, alerter, et si possible résister.",
+     "gravite": 2,
+     "url": "https://www.sgdsn.gouv.fr/files/files/Publications/Guide_Tous%20responsables.pdf",
+     "contexte": "combinaison d’indices laisse présager d’une radicalisation prévenez au 0 800 005 696 (n° vert, gratuit, anonyme). • Réagir en cas d’attaque. En fonction des circonstances : 1 s’échapper et aider les autres personnes à s’échapper ; 2 se cacher (enfermez-vous et barricadez-vous, mettez les portables sur silencieux) ; 3 alerter les secours ; 4 lorsque cela est possible, résister en tentant de neutraliser le terroriste à plusieurs ou de distraire l’adversaire (criez),",
+     "confirmee": false
+    }
+   ],
+   "manques": []
+  }
+ },
+ "echecs": {
+  "ballon-eau-chaude-reserve-coupure-eau": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "attaque-terroriste-que-faire": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "batardeau-protection-maison-inondation": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "checklist-kit-urgence-72h": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "combien-eau-stocker-par-personne": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "commerce-tpe-coupure-prolongee-preparer": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "confinement-que-faire": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "conservation-eau-bouteille-longue-duree": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "coupure-electricite-que-faire": "TypeError list indices must be integers or slices, not str",
+  "cyberattaque-que-faire": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "cyclone-que-faire": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "dangers-cyberattaques-consequences": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "dates-peremption-dlc-ddm-stock-alimentaire": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "deces-domicile-situation-crise-demarches": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "epidemie-pandemie-que-faire": "TypeError list indices must be integers or slices, not str",
+  "feu-casserole-debut-incendie": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "feu-de-foret-que-faire": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "filtre-eau-gravite-efficacite-limites": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "fortes-chaleurs-travail": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "fr-alert-que-faire": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "kit-7-jours-strategie-europeenne-72h": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "kit-de-survie-72h": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "kit-de-survie-72h-pas-cher": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "kit-de-survie-gouvernement-pdf": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "kit-de-survie-tout-pret-comment-choisir": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "kit-urgence-saint-pierre-et-miquelon": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "kit-urgence-polynesie-francaise": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "multiprise-rallonge-danger-incendie": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "objet-suspect-munition-decouverte": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "panne-numerique-cyberattaque-72h": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "panneaux-solaires-coupure-reseau": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "participer-exercice-communal-crise": "TypeError list indices must be integers or slices, not str",
+  "questions-reponses-kit-urgence": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "quitter-domicile-coupure-prolongee-ou-aller": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "radio-a-piles-kit-urgence": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "radioamateurs-adrasec-black-out": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "sargasses-risques-sante": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "se-chauffer-sans-electricite": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "se-deplacer-sans-gps-coupure-internet": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "tsunami-que-faire": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "vague-de-froid-que-faire": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "verifier-qualite-eau-robinet-commune": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "vigicrues-carte-alerte-inondation": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T"
+ }
+}
