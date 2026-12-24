@@ -1,0 +1,58 @@
+{
+ "id": "2026-12-24-f1",
+ "tests": [],
+ "plans": [
+  {
+   "site": "https://www.pompiers.fr",
+   "lues": 167,
+   "trouvees": []
+  },
+  {
+   "site": "https://www.croix-rouge.fr",
+   "lues": 6646,
+   "trouvees": []
+  },
+  {
+   "site": "https://www.prefecturedepolice.interieur.gouv.fr",
+   "lues": 0,
+   "trouvees": []
+  },
+  {
+   "site": "https://www.protection-civile.org",
+   "lues": 1178,
+   "trouvees": []
+  },
+  {
+   "site": "https://www.sante.fr",
+   "lues": 285175,
+   "trouvees": []
+  },
+  {
+   "site": "https://www.masecurite.interieur.gouv.fr",
+   "lues": 708,
+   "trouvees": []
+  },
+  {
+   "site": "https://www.inrs.fr",
+   "lues": 6065,
+   "trouvees": []
+  },
+  {
+   "site": "https://www.cnpp.com",
+   "lues": 1117,
+   "trouvees": []
+  }
+ ],
+ "lectures": [
+  {
+   "url": "https://www.sgdsn.gouv.fr/files/files/Publications/Guide_Tous%20responsables.pdf",
+   "signes": 22320,
+   "debut": "BIEN PRÉPARÉS 1 TOUS RESPONSABLES FACE AUX RISQUES, AGISSONS : BIEN PRÉPARÉS, BIEN PROTÉGÉS, TOUS ENGAGÉS 2 3 TOUS RESPONSABLES Chaque jour, vous êtes témoins d",
+   "passages": []
+  },
+  {
+   "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques",
+   "passages": []
+  }
+ ]
+}
