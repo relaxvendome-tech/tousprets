@@ -1,40 +1,103 @@
 {
- "id": "2026-12-24-w",
+ "id": "2026-12-24-x",
  "lire": [
   {
-   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
-   "mots": "\\] (?:PSC |PSE[^ ]? ?)?[^_\\[\\]]{4,90}?_{3}",
-   "limite": 500,
-   "large": 0,
-   "pages": 600
+   "url": "https://www.auvergne-rhone-alpes.ars.sante.fr/patient-haut-risque-vital-demarches-suivre-pour-etre-informe-en-cas-de-coupure-delectricite",
+   "mots": "dialys|respirateur|nutrition|autonomie|formulaire",
+   "limite": 6,
+   "large": 230,
+   "pages": 200
   },
   {
-   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
-   "mots": "\\] (?:PSC |PSE[^ ]? ?)?[^_\\[\\]]{4,90}?_{3}",
-   "limite": 500,
-   "large": 0,
-   "pages": 600
+   "url": "https://www.ecologie.gouv.fr/dossiers/comprendre-risques-naturels-sen-proteger/preparer-son-kit-durgence-72-h",
+   "mots": "eau|papiers|photocop|batterie|chargeur|argent|radio",
+   "limite": 7,
+   "large": 230,
+   "pages": 200
   },
   {
-   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
-   "mots": "saigne du nez|saignement de nez|tête penchée en avant",
-   "limite": 2,
-   "large": 500,
-   "pages": 600
+   "url": "https://www.enedis.fr/reagir-coupure-de-courant",
+   "mots": "téléphone|batterie|lampe|débranch|groupe|réfrig",
+   "limite": 6,
+   "large": 230,
+   "pages": 200
   },
   {
-   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
-   "mots": "saigne du nez|saignement de nez|épistaxis",
-   "limite": 2,
-   "large": 500,
-   "pages": 600
+   "url": "https://www.inrs.fr/actualites/batterie-lithium-ion.html",
+   "mots": "charge|surchauff|choc|incendie|court-circuit",
+   "limite": 5,
+   "large": 230,
+   "pages": 200
   },
   {
-   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
-   "mots": "mouvement de foule|compression de foule|bousculade",
+   "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/sauvegardes",
+   "mots": "chiffr|support|hors ligne|déconnect|test",
+   "limite": 5,
+   "large": 230,
+   "pages": 200
+  },
+  {
+   "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/114-service-urgence-personnes-sourdes-malentendantes",
+   "mots": "SMS|visio|aphas|application",
+   "limite": 4,
+   "large": 230,
+   "pages": 200
+  },
+  {
+   "url": "https://www.sante.fr/soin-dhygiene-des-stomies-urinaires-et-digestives",
+   "mots": "eau du robinet|savon|déchets|poche|découp|sécher",
+   "limite": 7,
+   "large": 230,
+   "pages": 200
+  },
+  {
+   "url": "https://www.sante.fr/la-stomie-digestive-0",
+   "mots": "trousse|matériel|vider|changer|déshydrat|ordures",
+   "limite": 6,
+   "large": 230,
+   "pages": 200
+  },
+  {
+   "url": "https://www.pompiers.fr/fuite-de-gaz/",
+   "mots": "odeur|interrupteur|fenêtre|sort|appel|coup",
+   "limite": 6,
+   "large": 230,
+   "pages": 200
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1294",
+   "mots": "115|hébergement|urgence",
+   "limite": 4,
+   "large": 230,
+   "pages": 200
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16104",
+   "mots": "reloge|hébergement|maire|évacu",
+   "limite": 6,
+   "large": 230,
+   "pages": 200
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954",
+   "mots": "112|115|114|196",
+   "limite": 5,
+   "large": 230,
+   "pages": 200
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F18786",
+   "mots": "enfant|visite|représent|motif",
+   "limite": 4,
+   "large": 230,
+   "pages": 200
+  },
+  {
+   "url": "https://www.info.gouv.fr/risques/se-preparer-a-une-situation-durgence",
+   "mots": "eau|papiers|radio",
    "limite": 3,
-   "large": 300,
-   "pages": 600
+   "large": 230,
+   "pages": 200
   }
  ]
 }
