@@ -518,13 +518,13 @@ window.tpAz={init:init};
   }
   function start(){return load().then(function(){boot();if(pending){var p=pending;pending=null;p.click();}}).catch(function(e){loading=null;console.warn('[v19]',e);});}
   window.tpBoot=start;
-  var go=document.documentElement.classList.contains('in-app')||/^#(screen-|app-start)/.test(location.hash);
+  var go=document.documentElement.classList.contains('in-app')||/^#(screen-|app-start|ma-preparation$|prep$|stock$|profils$|contacts$|voisinage$|scenarios$|guides$)/.test(location.hash);
   try{if(!go&&localStorage.length>0)go=true;}catch(e){}
   if(go){start();window.addEventListener('load',function(){if(!done)sw();});window.addEventListener('online',function(){if(!done)start();});return;}
   /* premier geste : on injecte tout de suite si l'appli est déjà préchargée, sinon on la charge et on rejoue le clic */
   ['pointerdown','touchstart','keydown'].forEach(function(t){document.addEventListener(t,function(){if(!boot())start();},{capture:true,passive:true});});
   document.addEventListener('click',function(e){if(done)return;var el=e.target.closest&&e.target.closest('[data-v14go],[data-screen],a[href^="#screen-"],a[href="#app-start"],#openSettings,#openEmergency');if(!el)return;e.preventDefault();e.stopPropagation();pending=el;start();},true);
-  window.addEventListener('hashchange',function(){if(/^#(screen-|app-start)/.test(location.hash))start();});
+  window.addEventListener('hashchange',function(){if(/^#(screen-|app-start|ma-preparation$|prep$|stock$|profils$|contacts$|voisinage$|scenarios$|guides$)/.test(location.hash))start();});
   function inter(){try{var f=new FontFace('Inter',"url(fonts/inter-latin-wght-normal.woff2) format('woff2')",{weight:'100 900',display:'swap'});f.load().then(function(x){document.fonts.add(x)},function(){})}catch(e){}}
   function sw(){try{if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});}catch(e){}}
   function pre(){inter();sw();setTimeout(function(){load().catch(function(){loading=null})},1200);}

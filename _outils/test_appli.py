@@ -23,7 +23,14 @@ def recherche(nav):
        g.evaluate("document.querySelector('.search-res').hidden && document.activeElement.id==='q'"))
     c.close()
 
-TESTS = [recherche]
+def lien_preparation(nav):
+    c = nav.new_context(viewport={'width': 360, 'height': 740}, service_workers='block'); g = c.new_page()
+    g.goto(B + '#ma-preparation'); g.wait_for_timeout(2500)
+    ok('lien #ma-preparation en première visite : écran Ma préparation',
+       g.evaluate("!!document.querySelector('#screen-prep.active')"))
+    c.close()
+
+TESTS = [recherche, lien_preparation]
 if __name__ == '__main__':
     with sync_playwright() as p:
         nav = p.chromium.launch()
