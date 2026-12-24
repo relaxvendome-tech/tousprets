@@ -1,0 +1,1433 @@
+{
+ "id": "2026-12-24-c",
+ "guides": {
+  "autisme-troubles-cognitifs-evacuation-crise": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.santepubliquefrance.fr/sante-mentale/autisme",
+    "https://www.croix-rouge.fr/actualite/assistant-soins-gerontologie-troubles-cognitifs"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "archives-urgence-cartes-documents-hors-ligne": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.santepubliquefrance.fr/bronchiolite/archives",
+    "https://www.enedis.fr/documents"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "coupure-approvisionnement-gaz": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.ecologie.gouv.fr/politiques-publiques/securite-dapprovisionnement-gaz-naturel",
+    "https://www.enedis.fr/faq/coupure-de-courant/qui-appeler-en-cas-de-coupure-de-courant-generale"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "crise-humanitaire-alimentation-abri-protection": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.croix-rouge.fr/actualite/l-urgence-humanitaire-et-apres-713"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "dechets-menagers-interruption-collecte": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.inc-conso.fr/content/dechets-menagers-comment-les-valoriser",
+    "https://www.ecologie.gouv.fr/strategie-nationale-bas-carbone/dechets"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "dialyse-interruption-soins-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.sante.fr/etablissement-de-soins-pluridisciplinaire/vantoux/groupe-uneos-hopital-robert-schuman/dialyse",
+    "https://www.sante.fr/etablissement-de-soins-pluridisciplinaire/valenciennes/polyclinique-vauban/dialyse"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "emeutes-violences-urbaines-couvre-feu": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.georisques.gouv.fr/glossaire/feu"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "garde-enfants-parents-separes-crise": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.croix-rouge.fr/personnes-en-situation-de-handicap/je-suis-parent-dun-enfant-ou-je-suis-un-jeune-adulte-en-situation-de",
+    "https://www.croix-rouge.fr/personnes-en-situation-de-handicap/je-suis-parent-dun-enfant-ou-je-suis-un-jeune-adulte-en-situation-de"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "hebergement-urgence-sans-logement-apres-sinistre": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.ecologie.gouv.fr/rendez-vous/conseil-national-refondation/logement",
+    "https://www.croix-rouge.fr/aide-en-situation-d-urgence/hebergement-temporaire-et-logement-adapte-2"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "evacuation-personne-mobilite-reduite": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.ecologie.gouv.fr/politiques-publiques/aviation-droits-personnes-handicapees-personnes-mobilite-reduite",
+    "https://www.inc-conso.fr/content/lacces-aux-personnes-mobilite-reduite-des-progres-restent-faire"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "kit-urgence-martinique": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.georisques.gouv.fr/me-preparer-me-proteger/que-faire-en-cas-de-seisme",
+    "https://www.georisques.gouv.fr/me-preparer-me-proteger/que-faire-en-cas-de-cyclone"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "kit-urgence-saint-martin-saint-barthelemy": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.santepubliquefrance.fr/regions-et-territoires/antilles/bulletin-regional/covid-19-point-epidemiologique-en-guadeloupe-saint-martin-saint-barthelemy-du-9-decembre-2021",
+    "https://www.santepubliquefrance.fr/regions-et-territoires/antilles/bulletin-regional/covid-19-point-epidemiologique-en-guadeloupe-saint-martin-saint-barthelemy-du-8-decembre-2022"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "laver-linge-sans-electricite": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.enedis.fr/faq/prevention-du-risque-electrique/quelle-protection-electrique-pour-une-machine-laver"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "recharger-telephone-coupure-courant": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.enedis.fr/faq/coupure-de-courant",
+    "https://www.enedis.fr/faq/coupure-de-courant/comment-faire-face-une-coupure-de-courant"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "plaie-thoracique-traumatisme-poitrine": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.santepubliquefrance.fr/traumatismes"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "rupture-barrage-alerte-evacuation": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.georisques.gouv.fr/glossaire/barrage"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "securiser-portes-fenetres-vitres-brisees": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.ecologie.gouv.fr/sites/default/files/documents/dgaln_protocole_portes_et_fenetres_0614.pdf"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "black-out-circulation-feux-carburant-deplacements": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.ecologie.gouv.fr/sites/default/files/documents/Couts_carburants_T3_2021.xlsx",
+    "https://www.ecologie.gouv.fr/sites/default/files/documents/Couts_carburants_T1_2021.xlsx"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "urgence-obstetricale-accouchement-imprevu": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.sante.fr/centre-hospitalier-regional-chr/nancy/chru-nancy-maternite/accouchement",
+    "https://www.sante.fr/etablissement-de-soins-pluridisciplinaire/versailles/hopital-prive-de-versailles-clinique-des-franciscaines/urgences-obstetricales"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "accident-baignade-electrique-eau-inondee": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.enedis.fr/faq/compteur-electrique/ou-se-trouve-le-compteur-electrique",
+    "http://sante.gouv.fr/dans-les-coulisses-des-eaux-de-baignade"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "tri-dechets-crise-stockage-exterieur": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.ecologie.gouv.fr/politiques-publiques/tri-dechets",
+    "https://www.inc-conso.fr/content/bien-trier-ses-dechets"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "accident-nucleaire-iode": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.georisques.gouv.fr/me-preparer-me-proteger/que-faire-en-cas-d-accident-nucleaire",
+    "https://www.santepubliquefrance.fr/docs/article/enquete-devaluation-de-la-mise-a-disposition-des-comprimes-diode-aux-personnes-0"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "toilettes-seches-hygiene-sans-eau": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "http://sante.gouv.fr/le-repertoire-des-metiers-de-la-sante-et-de-lautonomie-fonction-publique-hospitaliere/qualite-hygiene-securite-et-environnement/hygiene",
+    "https://www.santepubliquefrance.fr/pollution-et-sante/eau"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "apres-tempete-arbres-toiture-deblaiement": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.pompiers.fr/tempete/",
+    "https://www.georisques.gouv.fr/glossaire/tempete"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": [
+    {
+     "question": "Que faire en cas de tempête ?",
+     "reponse": "Restez à l'abri et évacuez les lieux selon les consignes des secours ou si la montée des eaux l'oblige.",
+     "passage_officiel": "Rester à l’abri et évacuer les lieux selon les consignes des secours ou si la montée des eaux l’oblige ;",
+     "interet": 3,
+     "url": "https://www.pompiers.fr/tempete/",
+     "contexte": ", etc. ; Mettre à l’abri les papiers importants : permis de conduire, carte d’identité, carte vitale, carte de groupe sanguin, carnet de santé, livret de famille, passeport, contrats d’assurance, factures importantes, etc. ; Fermer les volets ; Fixer les panneaux de contreplaqué sur les ouvertures sans protection. Comment bien réagir en cas de tempête ? Rester à l’abri et évacuer les lieux selon les consignes des secours ou si la montée des eaux l’oblige ; Fermer les portes, les fenêtres et les volets ; Ne jamais prendre la voiture même pour récupérer les enfants à l’école. Ils seront pris en charge par les professeurs ; Ecouter les consignes des secours et des autorités ; Débrancher les appareils électriques ; Eviter de téléphoner pour laisser les lignes disponibles pour les secours ; Respecter les consignes d’utilisation des chauffages d’appoint pour éviter l’intoxication au monoxyde d"
+    },
+    {
+     "question": "Faut-il utiliser l'eau du robinet après une tempête ?",
+     "reponse": "Ne pas utiliser l'eau du robinet avant que le réseau soit désinfecté.",
+     "passage_officiel": "Ne pas utiliser l’eau du robinet avant que le réseau soit désinfecté.",
+     "interet": 3,
+     "url": "https://www.pompiers.fr/tempete/",
+     "contexte": " attention à la possible montée des eaux ; S’éloigner des points dangereux ; Ne jamais toucher les câbles ou fils électriques rompus ou à terre ; Evaluer les dégâts : cheminées et toitures endommagées, arbres menaçants, etc. ; Faire appel à des professionnels qualifiés pour réparer les dégâts ; Couper les branches d’arbres qui risquent de tomber ; Ne pas utiliser l’eau du robinet avant que le réseau soit désinfecté. jouez à www.sauvequiveut.fr"
+    }
+   ]
+  },
+  "allaitement-lait-infantile-situation-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.santepubliquefrance.fr/docs/article/la-situation-de-lallaitement-maternel-en-france",
+    "https://www.enedis.fr/faq/compteur-electrique/que-faire-en-cas-de-panne-de-mon-compteur-electrique"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "assurance-tempete-grele-neige-indemnisation": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.inc-conso.fr/content/assurance-habitation-que-faire-en-cas-de-refus-dindemnisation-de-votre-assureur-avec-lufc",
+    "https://www.inc-conso.fr/content/lassurance-multirisques-habitation-0"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "attaque-terroriste-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.georisques.gouv.fr/communiquer-aupres-de-mes-administres/les-affiches-bons-reflexes",
+    "https://www.ecologie.gouv.fr/dossiers/bons-reflexes-circuler-hiver/hiver-bons-reflexes-route"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "assurance-incendie-habitation-indemnisation": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.inc-conso.fr/content/lassurance-multirisques-habitation-0",
+    "https://www.inc-conso.fr/content/assurance/assurance-habitation-une-information-renforcer"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "baine-courant-arrachement-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.enedis.fr/reagir-coupure-de-courant"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "canicule-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.santepubliquefrance.fr/linfo-accessible-a-tous/canicule",
+    "https://www.croix-rouge.fr/dossiers/canicule"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "checklist-kit-urgence-72h": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.ecologie.gouv.fr/sites/default/files/documents/Checklist_EASA.pdf",
+    "https://www.ecologie.gouv.fr/sites/default/files/documents/Checklist_conducteur_generale.pdf"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "chute-personne-agee-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.croix-rouge.fr/croix-rouge-competence/personnes-agees",
+    "https://www.santepubliquefrance.fr/traumatismes/chute/article/la-surveillance-epidemiologique-des-chutes-chez-les-personnes-agees"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "ciguatera-intoxication-poisson-tropical": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.pompiers.fr/intoxication/"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "avalanche-prevention-alerte-secours": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.georisques.gouv.fr/glossaire/avalanche",
+    "https://www.pompiers.fr/prevention-des-risques/"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": [
+    {
+     "question": "Où se former aux premiers secours en France ?",
+     "reponse": "Formez-vous au secourisme à proximité de chez vous grâce aux unions départementales des sapeurs-pompiers.",
+     "passage_officiel": "Où se former aux gestes qui sauvent? Formez-vous au secourisme à proximité de chez vous grâce aux unions départementales des sapeurs-pompiers.",
+     "interet": 3,
+     "url": "https://www.pompiers.fr/prevention-des-risques/",
+     "contexte": "ger. Faire des concitoyens le premier maillon de la chaîne des secours en leur enseignant les bons réflexes à adopter. Le monoxyde de carbone est un gaz incolore et inodore mais peut être mortel. Comment éviter de se retrouver dans une situation inconfortable suite à un appareil de cuisson en mauvais état, une cheminée mal entretenue ? En savoir + Où se former aux gestes qui sauvent? Formez-vous au secourisme à proximité de chez vous grâce aux unions départementales des sapeurs-pompiers. Union départementale des sapeurs-pompiers de l’Ain Service Départemental d'Incendie et de Secours 200 Avenue du Capitaine Dhonne BP 33 1000 BOURG-EN-BRESSE E-mail Téléphone Union départementale des sapeurs-pompiers de l’Aube 21 Rue Etienne Pédron CS 30607 10088 TROYES Cedex E-mail Téléphone Union départementale des sapeurs-pompiers de l’Aude Rue Aristide Bergès BP 109 11850 CARCASSONNE Cedex E-mail Télép"
+    }
+   ]
+  },
+  "bronchiolite-detresse-respiratoire-bebe": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.sante.fr/etablissement-de-sante-prive-autorise-en-soins-de-suite-et-de-readaptation-ssr/chalon-sur-saone/smr-marguerite-boucicaut/respiratoire",
+    "https://www.santepubliquefrance.fr/infections-respiratoires-aigues/bronchiolite"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "convulsions-febriles-enfant": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.santepubliquefrance.fr/fievre-q"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "coup-de-chaleur-insolation": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/coup-de-chaleur"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "couper-gaz-eau-electricite": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.santepubliquefrance.fr/pollution-et-sante/eau",
+    "https://www.ecologie.gouv.fr/politiques-publiques/eau"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "coupure-eau-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.santepubliquefrance.fr/pollution-et-sante/eau",
+    "https://www.ecologie.gouv.fr/politiques-publiques/eau"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "cuisson-economie-eau-combustible": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.santepubliquefrance.fr/pollution-et-sante/eau",
+    "https://www.ecologie.gouv.fr/politiques-publiques/eau"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "crise-asthme-difficulte-respiratoire": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.santepubliquefrance.fr/maladies-liees-au-travail/asthme",
+    "https://www.sante.fr/etablissement-de-sante-prive-autorise-en-soins-de-suite-et-de-readaptation-ssr/chalon-sur-saone/smr-marguerite-boucicaut/respiratoire"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "delestage-electrique-ecowatt": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.enedis.fr/faq/delestage",
+    "https://www.enedis.fr/faq/fraude-electrique-compteur-linky-pirate/comment-savoir-si-mon-alimentation-electrique-est"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "deshydratation-severe-adulte-enfant": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.sante.fr/centre-hospitalier-ch/chateauroux/ch-chateauroux/urgences-adultes-et-enfants",
+    "https://www.sante.fr/centre-hospitalier-ch/saint-germain-en-laye/centre-hospitalier-intercommunal-poissy-st-germain-site-de-st-germain/consultation-de-dermatologie-adultes-et-enfants"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "electrocution-accident-electrique": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.pompiers.fr/electrocution-et-electrisation/",
+    "https://www.santepubliquefrance.fr/docs/rapportsynthese/enquete-permanente-sur-les-accidents-de-la-vie-courante-electrocution-1999-2001"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [
+    {
+     "phrase_guide": "Si la victime est consciente, maintenez-la au repos et rassurez-la.",
+     "passage_officiel": "Si la victime respire, la mettre en position latérale de sécurité",
+     "phrase_corrigee": "Mettez la victime en position latérale de sécurité si elle respire.",
+     "gravite": 2,
+     "url": "https://www.pompiers.fr/electrocution-et-electrisation/",
+     "contexte": "ibilité) ; Utiliser les appareils de coupe loin des fils électriques. Enfants Sensibiliser les jeunes enfants aux risques d’électrocution et d’électrisation ; Equiper les prises électriques d’un dispositif de sécurité. Comment réagir en tant que témoin d’électrisation ? Couper le courant au niveau du disjoncteur et/ou débrancher la prise de courant ; Si la victime respire, la mettre en position latérale de sécurité ; Si la victime ne respire plus, faire un massage cardiaque ; Appeler les secours en composant le 18 ou le 112. ✆ Appel d’urgence : un numéro unique, le 112 Numéro d’urgence gratuit et accessible partout en Europe, le 112 permet de joindre les services de secours du département qui enverront les moyens adaptés. Le 112 fonctionne même depuis un téléphone verrouillé ou ne disposant pas d’une carte SIM. [ En savoir plus sur les appels d’urgence ] jouez à wwW.sauvequiveut.fr"
+    }
+   ],
+   "manques": [],
+   "questions": []
+  },
+  "enfant-danger-maltraitance-119": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.georisques.gouv.fr/glossaire/danger",
+    "https://www.masecurite.interieur.gouv.fr/fr/demarches-en-ligne/signaler-maltraitance-animale"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "conservation-eau-bouteille-longue-duree": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.sante.fr/centre-hospitalier-regional-chr/paris/hopital-vaugirard-gabriel-pallez-ap-hp/unite-de-soins-de-longue-duree",
+    "https://www.sante.fr/centre-hospitalier-regional-chr/dijon/hopital-le-bocage-chru-dijon/enregistrements-de-longue-duree"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "feu-de-foret-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.pompiers.fr/feux-foret/",
+    "https://www.georisques.gouv.fr/me-preparer-me-proteger/que-faire-en-cas-de-feu-de-foret"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "feu-casserole-debut-incendie": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.georisques.gouv.fr/glossaire/feu",
+    "https://www.croix-rouge.fr/dossiers/incendies"
+   ],
+   "ecartees": 1,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": [
+    {
+     "question": "Que faire en cas de feu d'origine électrique ?",
+     "reponse": "Coupez le courant au disjoncteur s’il est accessible sans danger. Utilisez uniquement un extincteur CO2 ou à poudre chimique sèche. N’utilisez jamais d’eau, car cela augmente fortement le risque d'électrocution.",
+     "passage_officiel": "Coupez le courant au disjoncteur s’il est accessible sans danger. Utilisez uniquement un extincteur CO2 ou à poudre chimique sèche qui agissent par étouffement en réduisant l’oxygène disponible autour du feu, sans conduire l'électricité. N’utilisez jamais d’eau sur un feu d’origine électrique.",
+     "interet": 3,
+     "url": "https://www.croix-rouge.fr/dossiers/incendies",
+     "contexte": "iate ! Étouffez le foyer à l’aide d’un couvercle métallique, d’une couverture anti-feu ou, à défaut, d’un linge humide. Feu d'origine électrique Autre incendie domestique très courant, le feu d'origine électrique peut se déclencher lorsque trop d'appareils sont branchés sur la même prise ou multiprise, ou que plusieurs multiprises sont branchées en cascade. Coupez le courant au disjoncteur s’il est accessible sans danger. Utilisez uniquement un extincteur CO2 ou à poudre chimique sèche qui agissent par étouffement en réduisant l’oxygène disponible autour du feu, sans conduire l'électricité. Approchez-vous avec prudence en restant à bonne distance des flammes et dirigez le jet de gauche à droite vers la base de ces dernières. N’utilisez jamais d’eau sur un feu d’origine électrique. L’eau augmente fortement le risque d'électrocution, même si l’appareil a été mis hors tension. Appelez les p"
+    }
+   ]
+  },
+  "fievre-adulte-enfant-mesures-surveillance": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.sante.fr/centre-hospitalier-ch/chateauroux/ch-chateauroux/urgences-adultes-et-enfants",
+    "https://www.santepubliquefrance.fr/fievre-q"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "douleur-abdominale-aigue-signes-graves": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.sante.fr/centre-hospitalier-regional-chr/brest/chu-brest-hopital-cavale-blanche/hj-douleur",
+    "https://www.sante.fr/centre-hospitalier-ch/vannes/chba-site-de-vannes/hj-douleur"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "fievre-nourrisson-moins-trois-mois": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.santepubliquefrance.fr/fievre-q",
+    "https://www.santepubliquefrance.fr/revues/articles-du-mois"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "gelures-extremites-premiers-secours": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.croix-rouge.fr/croix-rouge-competence/premiers-secours",
+    "https://www.croix-rouge.fr/actualite/guide-des-premiers-secours-a-la-maison-719"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "guide-tous-responsables-resume": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.ecologie.gouv.fr/actualites/guide-tous-responsables-comment-se-preparer-aux-risques-majeurs"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "gerer-stress-crise": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.pompiers.fr/arret-tabac-gerer-stress/",
+    "https://www.santepubliquefrance.fr/docs/article/des-lyceens-apprennent-a-gerer-leur-stress"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "grippe-aviaire-oiseaux-morts-basse-cour": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.santepubliquefrance.fr/grippe-aviaire",
+    "https://www.santepubliquefrance.fr/les-actualites/grippe-aviaire-quelle-est-la-situation-en-france-et-dans-le-monde"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "hygiene-corporelle-sans-douche": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "http://sante.gouv.fr/le-repertoire-des-metiers-de-la-sante-et-de-lautonomie-fonction-publique-hospitaliere/qualite-hygiene-securite-et-environnement/hygiene",
+    "https://www.santepubliquefrance.fr/pollution-et-sante/eau"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "hemorragie-grossesse-post-partum": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.sante.fr/centre-hospitalier-regional-chr/dijon/hopital-le-bocage-chru-dijon/post-accouchements-consultation",
+    "https://www.sante.fr/etablissement-de-soins-pluridisciplinaire/amiens/clinique-victor-pauchet/pre-post-partum"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "hypothermie-rechauffement-secours": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.croix-rouge.fr/actualite/un-dispositif-previsionnel-de-secours-a-personnes-c-est-quoi-2136"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "incendie-habitation-evacuation": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.croix-rouge.fr/dossiers/incendies",
+    "https://www.ecologie.gouv.fr/rendez-vous/conseil-national-refondation/logement"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": [
+    {
+     "question": "Que faire en cas de feu de friture ?",
+     "reponse": "Coupez la source de chaleur si possible. Ne déplacez jamais la poêle ou la friteuse et ne versez jamais d'eau. Étouffez le foyer avec un couvercle métallique, une couverture anti-feu ou un linge humide.",
+     "passage_officiel": "Coupez la plaque de cuisson ou autre source de chaleur si possible, en prenant soin d'éviter toutes brûlures . Ne déplacez jamais la poêle ou la friteuse, vous risqueriez de renverser l'huile enflammée Ne versez jamais d'eau au risque de créer une flambée immédiate ! Étouffez le foyer à l’aide d’un couvercle métallique, d’une couverture anti-feu ou, à défaut, d’un linge humide.",
+     "interet": 3,
+     "url": "https://www.croix-rouge.fr/dossiers/incendies",
+     "contexte": "s d'hébergement d’urgence, des centres d’accueil des impliqués, et nous renforçons nos moyens par anticipation. Je découvre l'article Feu de friture ou d'huile Incendie domestique courant, le feu de friture ou d'huile peut subvenir en cas de friture laissée sans surveillance, de thermostat défaillant de la friteuse ou encore d'huile réutilisée trop de fois. Coupez la plaque de cuisson ou autre source de chaleur si possible, en prenant soin d'éviter toutes brûlures . Ne déplacez jamais la poêle ou la friteuse, vous risqueriez de renverser l'huile enflammée Ne versez jamais d'eau au risque de créer une flambée immédiate ! Étouffez le foyer à l’aide d’un couvercle métallique, d’une couverture anti-feu ou, à défaut, d’un linge humide. Feu d'origine électrique Autre incendie domestique très courant, le feu d'origine électrique peut se déclencher lorsque trop d'appareils sont branchés sur la m"
+    },
+    {
+     "question": "Comment réagir face à un feu d'origine électrique ?",
+     "reponse": "Coupez le courant au disjoncteur si c'est sans danger. Utilisez uniquement un extincteur CO2 ou à poudre chimique sèche et n'utilisez jamais d'eau. Appelez ensuite les pompiers au 18.",
+     "passage_officiel": "Coupez le courant au disjoncteur s’il est accessible sans danger. Utilisez uniquement un extincteur CO2 ou à poudre chimique sèche qui agissent par étouffement en réduisant l’oxygène disponible autour du feu, sans conduire l'électricité. N’utilisez jamais d’eau sur un feu d’origine électrique.",
+     "interet": 3,
+     "url": "https://www.croix-rouge.fr/dossiers/incendies",
+     "contexte": "iate ! Étouffez le foyer à l’aide d’un couvercle métallique, d’une couverture anti-feu ou, à défaut, d’un linge humide. Feu d'origine électrique Autre incendie domestique très courant, le feu d'origine électrique peut se déclencher lorsque trop d'appareils sont branchés sur la même prise ou multiprise, ou que plusieurs multiprises sont branchées en cascade. Coupez le courant au disjoncteur s’il est accessible sans danger. Utilisez uniquement un extincteur CO2 ou à poudre chimique sèche qui agissent par étouffement en réduisant l’oxygène disponible autour du feu, sans conduire l'électricité. Approchez-vous avec prudence en restant à bonne distance des flammes et dirigez le jet de gauche à droite vers la base de ces dernières. N’utilisez jamais d’eau sur un feu d’origine électrique. L’eau augmente fortement le risque d'électrocution, même si l’appareil a été mis hors tension. Appelez les p"
+    }
+   ]
+  },
+  "infection-urinaire-pyelonephrite-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.sante.fr/centre-hospitalier-ex-hopital-local/le-francois/chewa-francois/prise-en-charge-des-infections-des-voies-urinaires-0",
+    "https://www.sante.fr/centre-hospitalier-ex-hopital-local/le-francois/chewa-francois/prise-en-charge-des-infections-des-voies-urinaires"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "ingestion-pile-bouton-aimant-enfant": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "http://sante.gouv.fr/piles-bouton-prevention-des-risques-dingestion-par-les-jeunes-enfants",
+    "https://www.inc-conso.fr/content/piles-boutons-au-lithium-prevenir-les-risques-dingestion-infantile"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "inhalation-fumees-incendie": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.croix-rouge.fr/dossiers/incendies"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "intoxication-alimentaire-rappel-produits": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.inc-conso.fr/content/consultation-sur-les-produits-alimentaires",
+    "https://www.inc-conso.fr/content/rappels-de-produits-comment-ca-marche"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "groupe-electrogene-securite": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.inc-conso.fr/content/comment-eviter-une-intoxication-au-monoxyde-de-carbone",
+    "http://sante.gouv.fr/intoxications-au-monoxyde-de-carbone"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": [
+    {
+     "question": "Quels sont les symptômes d'une intoxication au monoxyde de carbone ?",
+     "reponse": "Les maux de tête sont les symptômes les plus fréquents, ainsi que les vertiges ou une sensation de faiblesse musculaire. Des troubles digestifs peuvent aussi survenir.",
+     "passage_officiel": "Les maux de tête sont les symptômes les plus fréquents, ainsi que les vertiges ou une sensation de faiblesse musculaire. Les troubles digestifs (nausées, vomissements sans diarrhée, douleurs abdominales) peuvent être particulièrement trompeurs.",
+     "interet": 3,
+     "url": "http://sante.gouv.fr/intoxications-au-monoxyde-de-carbone",
+     "contexte": "sence ou à fioul et tout moteur thermique fixe ou mobile les appareils « de fortune » type brasero ( En cas de suspicion d’intoxication, aérez immédiatement les locaux, arrêtez si possible les appareils à combustion, évacuez les locaux et appelez les secours en composant le 15, le 18 ou le 112 (et le 114 pour les personnes malentendantes). ) Les maux de tête sont les symptômes les plus fréquents, ainsi que les vertiges ou une sensation de faiblesse musculaire. Les troubles digestifs (nausées, vomissements sans diarrhée, douleurs abdominales) peuvent être particulièrement trompeurs. D’autres symptômes peuvent être rencontrés à des fréquences variables, notamment en cas d’intoxication plus importante : dyspnée, malaise, troubles de la vision, difficultés de concentration, troubles du comportement, douleurs dans la poitrine, confusion, convulsions. Une intoxication grave peut conduire au co"
+    },
+    {
+     "question": "Quel numéro appeler en cas d'urgence ?",
+     "reponse": "Appelez les secours en composant le 15, le 18 ou le 112, et le 114 pour les personnes malentendantes.",
+     "passage_officiel": "appelez les secours en composant le 15, le 18 ou le 112 (et le 114 pour les personnes malentendantes).",
+     "interet": 3,
+     "url": "http://sante.gouv.fr/intoxications-au-monoxyde-de-carbone",
+     "contexte": "inières à bois, à charbon, ou à gaz les moteurs automobiles dans les garages les groupes électrogènes à essence ou à fioul et tout moteur thermique fixe ou mobile les appareils « de fortune » type brasero ( En cas de suspicion d’intoxication, aérez immédiatement les locaux, arrêtez si possible les appareils à combustion, évacuez les locaux et appelez les secours en composant le 15, le 18 ou le 112 (et le 114 pour les personnes malentendantes). ) Les maux de tête sont les symptômes les plus fréquents, ainsi que les vertiges ou une sensation de faiblesse musculaire. Les troubles digestifs (nausées, vomissements sans diarrhée, douleurs abdominales) peuvent être particulièrement trompeurs. D’autres symptômes peuvent être rencontrés à des fréquences variables, notamment en cas d’intoxication plus importante : dyspnée, malaise, troubles de la vision, difficultés de concentration, troubles du c"
+    }
+   ]
+  },
+  "isole-plusieurs-jours-apres-tempete": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.pompiers.fr/tempete/",
+    "https://www.georisques.gouv.fr/glossaire/tempete"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "hypoglycemie-diabete-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.santepubliquefrance.fr/diabete",
+    "http://sante.gouv.fr/diabete"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "intoxication-produits-menagers-centre-antipoison": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.santepubliquefrance.fr/docs/article/les-intoxications-signalees-aux-centres-antipoison-francais-en-2006",
+    "http://sante.gouv.fr/bricolage-et-produits-menagers"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "kit-urgence-enfants-ecole": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.santepubliquefrance.fr/docs/article/lecole-le-sport-lenfant"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "kit-urgence-guadeloupe": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.guadeloupe.gouv.fr/Actions-de-l-Etat/Securite/Risques-naturels-et-technologiques/Saison-cyclonique/Consignes-de-securite-et-vigilances-meteo/La-constitution-d-un-kit-d-urgence/Constituer-un-kit-d-urgence"
+   ],
+   "ecartees": 1,
+   "meme_sujet": true,
+   "contradictions": [
+    {
+     "phrase_guide": "au moins 6 litres d'eau par personne pour 3 jours",
+     "passage_officiel": "Eau : au moins dix litres par personnes",
+     "phrase_corrigee": "Prévoyez au moins dix litres d'eau par personne.",
+     "gravite": 2,
+     "url": "https://www.guadeloupe.gouv.fr/Actions-de-l-Etat/Securite/Risques-naturels-et-technologiques/Saison-cyclonique/Consignes-de-securite-et-vigilances-meteo/La-constitution-d-un-kit-d-urgence/Constituer-un-kit-d-urgence",
+     "contexte": "es réseaux d’eau courante, d'électricité et de téléphone peuvent être coupés. Il faut donc se préparer à vivre de manière autonome quelques jours. N’attendez pas une catastrophe naturelle pour constituer votre kit d’urgence et commencer à regrouper, dans un endroit de la maison facile d’accès, les objets et articles de première nécessité suivants : > Eau : au moins dix litres par personnes, > Outils de base : couteau de poche multifonction, ouvre-boîte…, > Nourriture de secours consommant peu d'eau : barres énergétiques, fruits secs, conserves, petits pots pour bébé, etc., > Lampe de poche avec deux jeux de piles de rechange ou bien une lampe sans pile à manivelle (dynamo), > Radio avec piles ou batteries, ou bien une radio sans pile à manivelle, > Trousse médicale de premiers soins, produits d’hygiène... > Un double des clés (maison et voiture), les photocopies des papiers administratif"
+    }
+   ],
+   "manques": [],
+   "questions": []
+  },
+  "kit-urgence-personne-agee": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.croix-rouge.fr/croix-rouge-competence/personnes-agees",
+    "https://www.sante.fr/etablissement-de-sante-prive-autorise-en-soins-de-suite-et-de-readaptation-ssr/gradignan-cedex/ssr-soins-de-suite-et-de-readaptation-les-fontaines-de-monjous-gradignan/smr-personnes-agees"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "kit-urgence-guyane": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.santepubliquefrance.fr/regions-et-territoires/guyane",
+    "https://www.croix-rouge.fr/croix-rouge-competence/guyane"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "kit-urgence-nouvelle-caledonie": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.ecologie.gouv.fr/dossiers/comprendre-risques-naturels-sen-proteger/preparer-son-kit-durgence-72-h",
+    "https://www.masecurite.interieur.gouv.fr/fr/informations-locales/police-nouvelle-caledonie"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "laryngite-enfant-detresse-respiratoire-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.sante.fr/etablissement-de-sante-prive-autorise-en-soins-de-suite-et-de-readaptation-ssr/chalon-sur-saone/smr-marguerite-boucicaut/respiratoire",
+    "http://sante.gouv.fr/lavc-chez-lenfant"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "mal-de-tete-brutal-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.santepubliquefrance.fr/docs/article/quand-la-sante-devient-publique-dossier"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "meningite-symptomes-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/intoxication-symptomes-premiers-secours-et-prevention"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "malaise-cardiaque-avc-reconnaitre": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/malaise-cardiaque",
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/comment-reconnaitre-un-malaise-vagal-et-y-reagir"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "morsures-piqures-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "http://sante.gouv.fr/pendant-lete-gare-aux-piqures-et-aux-morsures",
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/les-piqures-dinsectes-danimaux-marins-ou-morsures"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "personne-disparue-crise": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.croix-rouge.fr/actualite/journee-internationale-des-personnes-disparues-1903",
+    "https://www.croix-rouge.fr/actualite/journee-internationale-des-personnes-disparues-1191"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "personne-inconsciente-position-laterale-securite": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/position-laterale-de-securite-comment-mettre-en-pls",
+    "http://sante.gouv.fr/le-repertoire-des-metiers-de-la-sante-et-de-lautonomie-fonction-publique-hospitaliere/qualite-hygiene-securite-et-environnement/securite-des-personnes-et-des-biens"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "perte-brutale-vision-urgence-ophtalmologique": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.sante.fr/centre-hospitalier-regional-chr/tours/chru-bretonneau-tours/urgences-ophtalmologiques"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "phlebite-embolie-pulmonaire-symptomes": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.santepubliquefrance.fr/docs/article/epidemiologie-de-lembolie-pulmonaire-en-france"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "panne-paiements-bancaires-droits-solutions": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.inc-conso.fr/content/banque/comment-contester-une-operation-de-paiement-par-carte-bancaire",
+    "https://www.inc-conso.fr/content/la-carte-bancaire-et-les-jeunes"
+   ],
+   "ecartees": 1,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": [
+    {
+     "question": "Que doit faire la banque après une demande de remboursement d'un achat autorisé ?",
+     "reponse": "La banque dispose de 10 jours ouvrables suivant la date de réception de votre demande pour effectuer le remboursement ou justifier son refus.",
+     "passage_officiel": "La banque dispose alors de 10 jours ouvrables suivant la date de réception de votre demande pour effectuer le remboursement ou pour justifier son refus d’y procéder.",
+     "interet": 2,
+     "url": "https://www.inc-conso.fr/content/banque/comment-contester-une-operation-de-paiement-par-carte-bancaire",
+     "contexte": "nces propres à l’opération (location d’une voiture avec forfait kilométrique par exemple). Vous devez présenter votre demande de remboursement auprès du prestataire de service de paiement avant l’expiration d’une période de 8 semaines à compter de la date du débit de l’opération de paiement ( article L. 133-25 III du code monétaire et financier ). La banque dispose alors de 10 jours ouvrables suivant la date de réception de votre demande pour effectuer le remboursement ou pour justifier son refus d’y procéder. Si elle accepte, l’opération contestée vous sera remboursée immédiatement et intégralement. Exemple : Lorsque vous souscrivez un contrat de location (véhicule, hôtel, outillage…), vous donnez votre accord de paiement sur le montant estimé de la location (paiement avec pré-autorisation). Dans le cas où des frais supplémentaires seraient dus, une nouvelle facturation devrait être éta"
+    }
+   ]
+  },
+  "protections-hygiene-menstruelle-crise": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "http://sante.gouv.fr/le-repertoire-des-metiers-de-la-sante-et-de-lautonomie-fonction-publique-hospitaliere/qualite-hygiene-securite-et-environnement/hygiene",
+    "https://www.ecologie.gouv.fr/politiques-publiques/protection-ressource-eau"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "premiers-secours-chien-chat-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.croix-rouge.fr/croix-rouge-competence/premiers-secours",
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/4-etapes-pour-porter-secours"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "questions-reponses-kit-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.georisques.gouv.fr/questions-reponses",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/label-expertcyber/questions-reponses-faq"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "radio-a-piles-kit-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.sante.fr/etablissement-de-soins-pluridisciplinaire/marseille/clinique-chantecler/radio",
+    "https://www.sante.fr/centre-hospitalier-ex-hopital-local/castellane/ch-de-castellane-castellane/radio"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "medicaments-automedication-sans-medecin": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.croix-rouge.fr/acces-aux-soins",
+    "https://www.sante.fr/centre-hospitalier-ch/briancon/ch-des-escartons-de-briancon/ne-pas-utiliser-5"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "reserve-communale-securite-civile": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.croix-rouge.fr/unite-locale-d-issy-les-moulineaux/devenir-benevole"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "rappel-produit-dangereux-rappelconso": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.inc-conso.fr/content/rappels-de-produits-comment-ca-marche"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "rupture-traitement-maladie-chronique": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "http://sante.gouv.fr/lutter-contre-les-maladies/reperes-et-informations-sur-les-maladies/maladies-chroniques",
+    "https://www.sante.fr/etablissement-de-soins-pluridisciplinaire/paris/clinique-bizet/consultation-et-traitement-des-douleurs-chroniques"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "reserves-alimentaires-allergies-regimes-specifiques": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.santepubliquefrance.fr/nutrition-et-activite-physique/article/surpoids-obesite-et-regimes-alimentaires"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "sante-sans-internet-ordonnances-ameli": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.croix-rouge.fr/faq-ukraine/acceder-a-la-telephonie-et-a-internet"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "secheresse-restrictions-eau-france": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.ecologie.gouv.fr/sites/default/files/documents/Guide_circulaire_restriction_usages_eau_secheresse.pdf",
+    "https://www.santepubliquefrance.fr/pollution-et-sante/eau"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "soutien-psychologique-apres-catastrophe": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.croix-rouge.fr/nos-actions-a-l-international/soutien-psychologique-aux-populations",
+    "https://www.croix-rouge.fr/actualite/responsable-departemental-du-soutien-psychologique-1692"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "restrictions-eau-secheresse-outre-mer": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.ecologie.gouv.fr/sites/default/files/documents/Guide_circulaire_restriction_usages_eau_secheresse.pdf",
+    "https://www.santepubliquefrance.fr/nutrition-et-activite-physique/surveillance-nutritionnelle-en-outre-mer"
+   ],
+   "ecartees": 1,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": [
+    {
+     "question": "Qu'est-ce que l'étude Nutrimay ?",
+     "reponse": "L'étude Nutrimay est une enquête réalisée en 2006 à Mayotte pour décrire les consommations alimentaires, l'activité physique, la sédentarité et l'état nutritionnel de la population.",
+     "passage_officiel": "Pour orienter les actions de santé publique dans ce domaine, une étude en population générale a été réalisée en 2006, à la demande du Ministère de la santé. Les objectifs de l’étude Nutrimay étaient de décrire les paramètres suivants au sein de la population résidant à Mayotte : les consommations alimentaires, l’activité physique, la sédentarité, l’état nutritionnel.",
+     "interet": 1,
+     "url": "https://www.santepubliquefrance.fr/nutrition-et-activite-physique/surveillance-nutritionnelle-en-outre-mer",
+     "contexte": "caractérisée, entre autres, par une forte croissance démographique (la moitié de la population à moins de 20 ans) et une situation sanitaire précaire. Sur le plan nutritionnel, des situations de dénutrition, révélées en 2004 de façon brutale par une épidémie de béribéri infantile, coexistent avec une prévalence élevée de l’obésité chez les femmes. Pour orienter les actions de santé publique dans ce domaine, une étude en population générale a été réalisée en 2006, à la demande du Ministère de la santé. Les objectifs de l’étude Nutrimay étaient de décrire les paramètres suivants au sein de la population résidant à Mayotte : les consommations alimentaires, l’activité physique, la sédentarité, l’état nutritionnel. Une attention particulière a été portée aux groupes les plus vulnérables que sont les jeunes enfants (0-4 ans) et les femmes en âge de procréer (15-49 ans). L’objectif secondaire d"
+    }
+   ]
+  },
+  "signal-alerte-sirene": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/comment-reconnaitre-un-malaise-vagal-et-y-reagir"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "saignement-nez-epistaxis": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/que-faire-lors-dun-saignement-de-nez-epistaxis"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "traumatisme-cranien-chute": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.santepubliquefrance.fr/traumatismes",
+    "https://www.santepubliquefrance.fr/traumatismes/chute"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "transport-matieres-dangereuses-accident": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.ecologie.gouv.fr/strategie-nationale-bas-carbone/transports",
+    "https://www.ecologie.gouv.fr/politiques-publiques/transport-marchandises-dangereuses-voie-aerienne"
+   ],
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "tetanos-plaie-souillee-vaccination": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.santepubliquefrance.fr/tetanos/article/le-tetanos-en-france-en-2002-2004",
+    "https://www.santepubliquefrance.fr/tetanos/article/le-tetanos-en-france-en-2000-et-2001"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "trousse-de-secours-kit-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.croix-rouge.fr/sac-durgence-et-trousse-de-secours-croix-rouge-francaise/que-mettre-dans-une-trousse-de-secours-de-voyage",
+    "https://www.croix-rouge.fr/actualite/une-trousse-de-secours-utile-et-solidaire-914"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "vague-de-froid-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.georisques.gouv.fr/glossaire/vague",
+    "https://www.croix-rouge.fr/actualite/vague-de-froid-la-croix-rouge-mobilisee-817"
+   ],
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  }
+ },
+ "echecs": {
+  "accident-ecrasement-ensevelissement": {},
+  "black-out-besoins-heure-par-heure-jour-par-jour": {},
+  "coordonnees-gps-localiser-victime-hors-ligne": {},
+  "enfant-pendu-strangulation-accidentelle": {},
+  "foule-mouvement-panique-ecrasement": {},
+  "kit-urgence-travail-bureau": {},
+  "mites-alimentaires-charancons-proteger-stock": {},
+  "signaux-detresse-sifflet-lampe-visuels": {},
+  "stomie-materiel-soins-situation-crise": {},
+  "blessure-oeil-corps-etranger": {
+   "https://www.ameli.fr/assure/sante/urgence/corps-etrangers/oeil": "! robots.txt"
+  },
+  "cheminee-poele-tirage-feu-conduit": {
+   "https://www.securite-civile.interieur.gouv.fr/reagir/risques-de-vie-courante/incendie-domestique": "! HTTP Error 403: Forbidden"
+  },
+  "colique-nephretique-calcul-renal-urgence": {
+   "https://www.ameli.fr/assure/sante/urgence/pathologies/colique-nephretique-calcul-renal-urinaire": "! robots.txt"
+  },
+  "communiquer-sans-reseau": {
+   "https://www.sgdsn.gouv.fr/files/files/Publications/Tous%20responsables_print.pdf": "! Invalid object in /Pages"
+  },
+  "couverture-de-survie": {
+   "https://www.ameli.fr/assure/sante/themes/froid-pathologies-sante/hypothermie": "! robots.txt"
+  },
+  "crise-epilepsie-convulsions": {
+   "https://www.ameli.fr/assure/sante/themes/epilepsie/symptomes-diagnostic": "! robots.txt"
+  },
+  "doigt-coince-porte-ongle-ecrase": {
+   "https://www.ameli.fr/assure/sante/urgence/accidents-domestiques/traumatisme-ongle-extremite-doigt": "! robots.txt"
+  },
+  "eaux-usees-refoulement-egouts": {
+   "https://www.info.gouv.fr/actualite/les-bons-reflexes-face-aux-pluies-intenses-et-inondations": "! HTTP Error 403: Forbidden"
+  },
+  "enfant-avale-objet-corps-etranger": {
+   "https://www.ameli.fr/assure/sante/urgence/corps-etrangers/mon-enfant-avale-une-pile-bouton-agir-vite": "! robots.txt"
+  },
+  "enfant-enferme-voiture-chaleur": {
+   "https://www.securite-civile.interieur.gouv.fr/actualites/actualites/fortes-chaleurs-canicule-quels-sont-bons-reflexes-a-adopter-pour-preserver-sa-sante": "! HTTP Error 403: Forbidden"
+  },
+  "enfant-objet-coince-nez-oreille": {
+   "https://www.ameli.fr/assure/sante/urgence/corps-etrangers/nez": "! robots.txt"
+  },
+  "entraide-voisins-crise": {
+   "https://www.info.gouv.fr/actualite/tous-responsables-un-guide-pour-mieux-faire-face-aux-risques": "! HTTP Error 403: Forbidden"
+  },
+  "evacuation-domicile-ordre-prefecture": {
+   "https://www.info.gouv.fr/risques/se-preparer-a-une-situation-durgence": "! HTTP Error 403: Forbidden"
+  },
+  "fracture-ouverte-fermee-immobilisation": {
+   "https://www.ameli.fr/assure/sante/themes/fracture-de-la-jambe/symptomes-diagnostic-evolution": "! robots.txt"
+  },
+  "glissement-terrain-effondrement-eboulement": {
+   "https://www.securite-civile.interieur.gouv.fr/reagir/risques-majeurs/mouvement-de-terrain": "! HTTP Error 403: Forbidden"
+  },
+  "hyperglycemie-acidocetose-diabetique": {
+   "https://www.ameli.fr/assure/sante/themes/diabete-adulte/diabete-symptomes-evolution/acido-cetose-hypoglycemie-hyperglycemie": "! robots.txt"
+  },
+  "kit-urgence-72h-famille-appartement-voiture": {
+   "https://www.info.gouv.fr/risques/se-preparer-a-une-situation-durgence": "! HTTP Error 403: Forbidden"
+  },
+  "kit-urgence-animaux": {
+   "https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/kit-durgence": "! HTTP Error 403: Forbidden"
+  },
+  "kit-urgence-bebe": {
+   "https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/kit-durgence": "! HTTP Error 403: Forbidden",
+   "https://www.ameli.fr/assure/sante/themes/alimentation/alimentation-0-3-ans/preparer-biberon": "! robots.txt"
+  },
+  "kit-urgence-petit-appartement-studio": {
+   "https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/kit-durgence": "! HTTP Error 403: Forbidden",
+   "https://www.sgdsn.gouv.fr/files/files/Publications/Guide_Tous%20responsables.pdf": "! Stream has ended unexpectedly"
+  },
+  "lampe-frontale-lanterne-kit-urgence": {
+   "https://www.info.gouv.fr/risques/se-preparer-a-une-situation-durgence": "! HTTP Error 403: Forbidden"
+  },
+  "objet-suspect-munition-decouverte": {
+   "https://www.prefecturedepolice.interieur.gouv.fr/actualites-et-presse/actualites/cespplussur/zoom-sur-la-decouverte-dun-colis-suspect": "! page vide (0 caractères)"
+  },
+  "panne-telecommunications-internet": {
+   "https://www.info.gouv.fr/risques/se-preparer-a-une-situation-durgence": "! HTTP Error 403: Forbidden"
+  },
+  "passage-niveau-voiture-bloquee-urgence": {
+   "https://www.gendarmerie.interieur.gouv.fr/conseils/mobilites-et-transports/les-risques-ferroviaires": "! HTTP Error 403: Forbidden"
+  },
+  "penurie-alimentaire-approvisionnement": {
+   "https://www.sgdsn.gouv.fr/files/files/Publications/Tous%20responsables_print.pdf": "! Invalid object in /Pages"
+  },
+  "penurie-carburant-essence-gazole-que-faire": {
+   "https://www.info.gouv.fr/actualite/carburant-des-mesures-pour-permettre-aux-francais-de-partir-en-vacances-sereinement": "! HTTP Error 403: Forbidden"
+  },
+  "pharmacie-fermee-ordonnance-renouvellement": {
+   "https://www.ameli.fr/pharmacien/exercice-professionnel/delivrance-produits-sante/regles-delivrance-prise-charge/delivrances-exceptionnelles/dispensation-exceptionnelle-ordonnance-expiree": "! robots.txt"
+  },
+  "plaie-desinfection-pansement-infection": {
+   "https://www.ameli.fr/assure/sante/bons-gestes/soins/soigner-plaie": "! robots.txt"
+  },
+  "que-mettre-dans-un-kit-d-urgence": {
+   "https://www.info.gouv.fr/risques/se-preparer-a-une-situation-durgence": "! HTTP Error 403: Forbidden"
+  },
+  "purifier-eau-pastilles-filtre": {
+   "https://www.anses.fr/fr/actualite/carafes-filtrantes-lanses-rappelle-regles-bon-usage": "! page vide (482 caractères)"
+  },
+  "radioamateurs-adrasec-black-out": {
+   "https://www.aude.gouv.fr/Actions-de-l-Etat/Securite-et-protection-de-la-population/Securite-Civile/Les-acteurs-de-la-securite-civile-et-leurs-actions/L-A.D.R.A.S.E.C-11/A.D.R.A.S.E.C-11": "! robots.txt"
+  },
+  "s-informer-rumeurs-sans-internet": {
+   "https://www.interieur.gouv.fr/actualites/actualites-du-ministere/fr-alert-etre-informe-en-temps-reel-pour-mieux-se-proteger": "! HTTP Error 403: Forbidden"
+  },
+  "sang-selles-vomissements-urgence": {
+   "https://www.ameli.fr/assure/sante/themes/rectorragie-sang-dans-les-selles/que-faire-quand-consulter": "! robots.txt"
+  },
+  "se-chauffer-sans-electricite": {
+   "https://www.securite-civile.interieur.gouv.fr/reagir/risques-de-vie-courante/intoxication-au-monoxyde-de-carbone": "! HTTP Error 403: Forbidden"
+  },
+  "tensions-internationales-se-preparer": {
+   "https://www.info.gouv.fr/actualite/tous-responsables-un-guide-pour-mieux-faire-face-aux-risques": "! HTTP Error 403: Forbidden"
+  },
+  "urgence-dentaire-dent-cassee-expulsee": {
+   "https://www.ameli.fr/assure/sante/urgence/accidents-domestiques/traumatisme-dentaire": "! robots.txt"
+  },
+  "tsunami-que-faire": {
+   "https://www.interieur.gouv.fr/actualites/actualites-du-ministere/tout-savoir-sur-dispositif-national-fr-alert": "! HTTP Error 403: Forbidden"
+  }
+ }
+}
