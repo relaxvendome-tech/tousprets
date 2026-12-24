@@ -1178,6 +1178,6 @@ textarea.copie{width:100%;font:15px/1.5 ui-monospace,Menlo,Consolas,monospace;pa
  header .site-head .nav-toggle{justify-self:start}
 }
 .urgence{flex-wrap:wrap}
-.urgence p{min-width:0}
+.urgence p{flex:1 1 9em;min-width:0}
 @media screen and (max-width:16em){#contenu .hero .hero-cta{flex-wrap:wrap}}
 .rub-h{flex-wrap:wrap;overflow-wrap:anywhere}
