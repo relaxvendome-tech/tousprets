@@ -1,0 +1,104 @@
+{
+ "id": "2026-12-24-g12",
+ "tests": [],
+ "plans": [
+  {
+   "site": "https://www.cybermalveillance.gouv.fr",
+   "lues": 475,
+   "trouvees": [
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/cyberattaque-que-faire-guide-dirigeants",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/comment-securiser-ses-achats-sur-internet",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/campagnes-darnaques-au-chantage-a-la-webcam-pretendue-piratee",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/microsoft-cybermalveillancegouvfr-parquet-paris-arnaque-faux-support-technique",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/comment-se-premunir-dune-arnaque-au-faux-support-technique",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/campagne-darnaques-au-chantage-au-site-internet-pretendu-pirate",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/donnees-perso-piratage-compte-ra25",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/zoom-sur-les-achats-en-ligne",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/que-faire-en-cas-de-piratage-de-compte-sur-les-reseaux-sociaux",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/escroqueries-livraison-colis",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/que-faire-en-cas-de-piratage-de-boite-mail",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/comment-reagir-en-cas-darnaque-au-faux-support-technique",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/faux-support-technique-2023",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/quels-sont-les-differents-types-de-piratage-informatique",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/sextorsion",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/piratage-systeme-informatique-particuliers",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/fraude-carte-bancaire",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/que-faire-en-cas-de-cyberharcelement-ou-harcelement-en-ligne",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/chantage-a-lordinateur-ou-a-la-webcam-pretendus-pirates",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/fraude-faux-conseiller-bancaire",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/usurpation-site-internet-professionnel",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/spam-telephonique",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/spam-electronique",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/escroquerie-placement-financier",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/usurpation-identite-que-faire",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/escroquerie-faux-ordres-virement-fovi",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/que-faire-en-cas-de-fraude-au-virement-ou-au-faux-rib",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/virus-informatiques",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/hameconnage-phishing",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/piratage-systeme-informatique-pro",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/defiguration-de-site-internet",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/comment-reagir-en-cas-descroquerie-sentimentale",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/propositions-d-emploi-non-sollicitees",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/fausses-offres-demploi-creees-par-des-fraudeurs",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/arnaques-location-immobiliere",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/rancongiciel-ransomware-particuliers",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/arnaques-au-faux-support-technique",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/piratage-de-compte",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/attaque-en-deni-de-service-ddos",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/piratage-de-lespace-personnel-dun-recruteur-sur-les-sites-demplois",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/rancongiciels-ransomwares",
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/que-faire-en-cas-de-fuite-de-donnees-personnelles"
+   ]
+  }
+ ],
+ "lectures": [
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=animal+perdu+chien+chat",
+   "passages": []
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=voiture+vol%C3%A9e",
+   "passages": []
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=carte+identit%C3%A9+perdue+vol%C3%A9e",
+   "passages": []
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=harc%C3%A8lement+scolaire",
+   "passages": []
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=cyberharc%C3%A8lement",
+   "passages": []
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=accident+du+travail",
+   "passages": []
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=agression+sexuelle+viol",
+   "passages": []
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=coupure+%C3%A9lectricit%C3%A9+impay%C3%A9",
+   "passages": []
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=punaises+de+lit",
+   "passages": []
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=chantage+webcam",
+   "passages": []
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=achat+en+ligne+litige+arnaque",
+   "passages": []
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=agression+coups",
+   "passages": []
+  }
+ ]
+}
