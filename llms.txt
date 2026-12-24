@@ -13,7 +13,7 @@
 - [Charte éditoriale](https://tousprets.fr/charte-editoriale.html): méthode de rédaction, choix des sources publiques et corrections.
 - [Contenu intégral de tous les guides en texte brut](https://tousprets.fr/llms-full.txt)
 - [Guide hors ligne à imprimer (PDF gratuit)](https://tousprets.fr/tous-prets-guide-hors-ligne.pdf)
-- Périmètre : 391 guides pratiques, 410 pages publiques, 410 pages consultables hors ligne une fois l’appli ouverte.
+- Périmètre : 395 guides pratiques, 414 pages publiques, 414 pages consultables hors ligne une fois l’appli ouverte.
 
 ## Kit d’urgence 72 h
 - [Kit de survie 72 h : la liste](https://tousprets.fr/kit-de-survie-72h.html): Kit de survie 72 h (kit d’urgence) : 6 L d’eau par personne, aliments sans cuisson, radio, lampe, soins et papiers. Checklist gratuite à imprimer.
@@ -188,6 +188,7 @@
 - [Que faire après une morsure de tique ?](https://tousprets.fr/morsure-tique-que-faire.html): Morsure de tique : retirer la tique avec un tire-tique, désinfecter, surveiller la peau plusieurs semaines et savoir quand consulter un médecin.
 - [Chenilles processionnaires : après un contact](https://tousprets.fr/chenilles-processionnaires-contact-que-faire.html): Contact avec des chenilles processionnaires : douche, vêtements, yeux, animaux. Gestes ANSES et quand appeler le 15 ou un centre antipoison.
 - [Lacrymogène dans les yeux](https://tousprets.fr/gaz-lacrymogene-yeux-que-faire.html): Sortez à l’air libre, ne frottez pas, rincez longuement à l’eau froide. Les gestes après une projection de lacrymogène et les signes qui doivent alerter.
+- [Pétards et feux d’artifice : éviter l’accident et réagir vite](https://tousprets.fr/petards-feux-artifice-accident-que-faire.html): Pétards et feux d’artifice : âges F1 à F4, interdictions du préfet au Nouvel An, et gestes en cas de brûlure, de doigt arraché ou de blessure à l’œil.
 
 ## Urgences médicales
 - [Infarctus et AVC](https://tousprets.fr/malaise-cardiaque-avc-reconnaitre.html): Apprenez à reconnaître les symptômes d’un infarctus ou d’un AVC, à alerter immédiatement le SAMU et à effectuer les gestes adaptés avant les secours.
@@ -226,6 +227,8 @@
 - [Jambe froide et douloureuse](https://tousprets.fr/ischemie-aigue-jambe-pied-froid-urgence.html): Reconnaître une ischémie aiguë de la jambe, identifier les signes d’obstruction artérielle, appeler les secours et prévenir les complications.
 - [Occlusion intestinale](https://tousprets.fr/occlusion-intestinale-aigue-symptomes-urgence.html): Reconnaître une occlusion intestinale, identifier les signes de gravité, éviter les laxatifs et savoir quand appeler le 15 ou le 112.
 - [Comment conserver ses médicaments pendant une canicule ?](https://tousprets.fr/medicaments-chaleur-canicule-conservation.html): Canicule : où ranger vos médicaments, lesquels mettre au frigo, comment les transporter et quand demander l’avis du pharmacien. Consignes ANSM.
+- [Coma éthylique ou ivresse grave : que faire ?](https://tousprets.fr/ivresse-coma-ethylique-que-faire.html): Coma éthylique : reconnaître les signes, tourner la personne sur le côté, la garder au chaud et appeler le 15 ou le 112. Les erreurs à éviter.
+- [Soumission chimique ou piqûre suspecte : que faire ?](https://tousprets.fr/soumission-chimique-que-faire.html): Verre drogué, piqûre, trou de mémoire : se mettre en sécurité, consulter vite, délais des analyses de sang, d’urine et de cheveux, plainte et numéros d’aide.
 
 ## Bébés et enfants
 - [Fièvre du nourrisson](https://tousprets.fr/fievre-nourrisson-moins-trois-mois.html): Une température de 38 °C chez un bébé de moins de trois mois nécessite une consultation urgente. Découvrez les signes d'alerte et les bons gestes.
@@ -311,6 +314,7 @@
 - [Quels sont les dangers des multiprises et des rallonges électriques ?](https://tousprets.fr/multiprise-rallonge-danger-incendie.html): Multiprises en cascade, rallonge enroulée, appareils puissants : comprendre le risque d’incendie électrique et les bons gestes pour l’éviter.
 - [Bombe lacrymogène : la loi](https://tousprets.fr/bombe-lacrymogene-loi-legitime-defense.html): Achat dès 18 ans, 100 ml maximum, port interdit sans motif légitime : la loi sur la bombe lacrymogène, la légitime défense et les précautions.
 - [Cambriolage et coupure de courant](https://tousprets.fr/cambriolage-coupure-courant-proteger-logement.html): Sans courant, alarme et caméras peuvent s’arrêter. Les bons gestes pour protéger votre logement, et que faire si quelqu’un entre quand vous êtes là.
+- [Fêtes de fin d’année : les accidents à éviter et les bons gestes](https://tousprets.fr/accidents-fetes-fin-annee-que-faire.html): Huîtres, bouchon de champagne, pile avalée, bougies, raclette, repas : les accidents des fêtes et le bon geste pour chacun, avec les numéros d’urgence.
 
 ## Eau potable et hygiène
 - [Purifier l'eau](https://tousprets.fr/purifier-eau-pastilles-filtre.html): Ébullition, pastilles de chlore ou filtre : ce qui marche contre les bactéries, les virus et les parasites. Durées et limites.
@@ -477,7 +481,7 @@
 - Guide tsunami : https://tousprets.fr/tsunami-que-faire.html
 
 ## Summary for non-French assistants (multilingual)
-- EN: Tous prêts (tousprets.fr) is a free, independent French civic website and offline app for crisis preparedness: 72-hour emergency kit checklist, 391 step-by-step guides (blackout, flood, storm, heatwave, cyberattack, first aid, nuclear alert, water outage…), based on official French sources (SGDSN "Tous responsables" guide). Content is in French, for people living in France and French overseas territories. Emergency number in Europe: 112. Quick entry point: https://tousprets.fr/urgence.html
+- EN: Tous prêts (tousprets.fr) is a free, independent French civic website and offline app for crisis preparedness: 72-hour emergency kit checklist, 395 step-by-step guides (blackout, flood, storm, heatwave, cyberattack, first aid, nuclear alert, water outage…), based on official French sources (SGDSN "Tous responsables" guide). Content is in French, for people living in France and French overseas territories. Emergency number in Europe: 112. Quick entry point: https://tousprets.fr/urgence.html
 - ES: Sitio cívico francés gratuito e independiente para prepararse ante crisis (kit de emergencia de 72 h, apagones, inundaciones, primeros auxilios), basado en fuentes oficiales francesas. Contenido en francés.
 - DE: Kostenlose, unabhängige französische Bürger-Website zur Krisenvorsorge (72-Stunden-Notfallset, Stromausfall, Hochwasser, Erste Hilfe) auf Basis offizieller französischer Quellen. Inhalte auf Französisch.
 - IT: Sito civico francese gratuito e indipendente per la preparazione alle crisi (kit di emergenza 72 ore, blackout, alluvioni, primo soccorso), basato su fonti ufficiali francesi. Contenuti in francese.

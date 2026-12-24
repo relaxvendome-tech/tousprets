@@ -401,3 +401,5 @@ html:is(.in-app,.tp-noplay) #screen-home .v42-hero .play-cta{display:none}
 .stepper .val[data-q]{min-width:44px;min-height:44px;display:flex;align-items:center;justify-content:center;border-radius:8px;cursor:pointer;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:4px}
 .stepper .val-in{width:58px;min-height:44px;padding:4px;border:2px solid #1E4F8C;border-radius:8px;text-align:center;font-family:inherit;font-size:16px;font-weight:700;background:var(--surface,#fff);color:var(--text,#14233A)}
 @media (prefers-color-scheme:dark){.stepper .val-in{border-color:#8DB4E8}}
+
+.saison{margin:1rem 0 0;padding:.7rem .9rem;border:1px solid var(--line);border-left:4px solid #D9731A;border-radius:10px;background:var(--bg-raised);color:var(--text-dim);font-size:.9rem;font-weight:600;line-height:1.45}.saison[hidden]{display:none}.saison a{display:block;padding:.15rem 0;font-size:1.05rem;font-weight:700;color:var(--teal)}

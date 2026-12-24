@@ -1,9 +1,9 @@
 {
  "_lisez": "Rubrique, type et titre court des pages. Compteurs calculés par catalogue.py. Type « guide » : compté et affiché dans tous-les-guides.html ; « service » : le reste.",
  "compteurs": {
-  "urls_publiques": 410,
-  "guides": 391,
-  "hors_ligne": 410
+  "urls_publiques": 414,
+  "guides": 395,
+  "hors_ligne": 414
  },
  "pages": {
   "accessibilite.html": {
@@ -48,6 +48,11 @@
    "rubrique": "blessures",
    "titre": "Accident de la route",
    "publics": "reagir"
+  },
+  "accidents-fetes-fin-annee-que-faire.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Fêtes de fin d’année : les accidents à éviter et les bons gestes"
   },
   "affaissement-terrain-cavite-que-faire.html": {
    "type": "guide",
@@ -1231,6 +1236,11 @@
    "rubrique": "naturels",
    "titre": "Isolé après une tempête : comment tenir plusieurs jours ?"
   },
+  "ivresse-coma-ethylique-que-faire.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Coma éthylique ou ivresse grave : que faire ?"
+  },
   "jerricans-nettoyage-desinfection-eau.html": {
    "type": "guide",
    "rubrique": "eau",
@@ -1678,6 +1688,11 @@
    "titre": "Perte brutale de la vue",
    "publics": "reagir"
   },
+  "petards-feux-artifice-accident-que-faire.html": {
+   "type": "guide",
+   "rubrique": "blessures",
+   "titre": "Pétards et feux d’artifice : éviter l’accident et réagir vite"
+  },
   "pharmacie-fermee-ordonnance-renouvellement.html": {
    "type": "guide",
    "rubrique": "vulnerables",
@@ -2053,6 +2068,11 @@
    "rubrique": "alerte",
    "titre": "Signaux de détresse",
    "publics": "reagir"
+  },
+  "soumission-chimique-que-faire.html": {
+   "type": "guide",
+   "rubrique": "medical",
+   "titre": "Soumission chimique ou piqûre suspecte : que faire ?"
   },
   "sources.html": {
    "type": "service",
