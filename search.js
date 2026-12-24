@@ -87,7 +87,7 @@
   document.addEventListener('click', function (e) { if (!form.contains(e.target)) list.hidden = true; });
   form.addEventListener('submit', function (e) {
     e.preventDefault();
-    load(function () { results = data ? find(input.value) : []; if (results[0]) location.href = results[0].u; else render(); });
+    load(function () { results = data ? find(input.value) : []; if (results[0]) location.href = /^[a-z0-9-]+\.html(#[\w-]*)?$/i.test(results[0].u || '') ? results[0].u : 'tous-les-guides.html'; else render(); });
   });
   var q = new URLSearchParams(location.search).get('q');
   if (q) { input.value = q; load(render); }

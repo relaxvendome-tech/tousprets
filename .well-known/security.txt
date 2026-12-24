@@ -1,0 +1,4 @@
+Contact: mailto:relaxvendome@gmail.com
+Expires: 2027-12-01T00:00:00Z
+Preferred-Languages: fr
+Canonical: https://tousprets.fr/.well-known/security.txt

@@ -8625,7 +8625,7 @@ Votre kit d'urgence sert aussi dans ce cas.
 
 ### La menace en France, en quelques chiffres
 
-- 504 000 personnes aidées par la plateforme publique en 2025, soit 20 % de plus en un an. L'hameçonnage est la première menace. Cybermalveillance.gouv.fr.
+- Plus de 500 000 victimes assistées par la plateforme publique en 2025, soit 20 % de plus en un an. L'hameçonnage est la première menace. Cybermalveillance.gouv.fr.
 
 - 516 millions d'euros perdus en 2025 dans des fraudes où la victime a été manipulée, par exemple par un faux conseiller. Banque de France.
 
@@ -8661,7 +8661,7 @@ La bonne gestion d'une cyberattaque se prépare avant l'incident. Ces gestes sim
 
 - Savoir qui appeler : 17Cyber, votre banque, la police ou la gendarmerie
 
-Les 10 premiers réflexes face à une cyberattaque détaillent la gestion de l'incident minute par minute.
+Les 10 premiers réflexes d’un particulier victime d’une cyberattaque détaillent la gestion de l'incident minute par minute.
 
 ### Mettre sa protection en pilote automatique
 
@@ -8691,7 +8691,7 @@ Les escrocs utilisent désormais des outils automatiques et l'intelligence artif
 
 - 17Cyber (cybermalveillance.gouv.fr) : diagnostic et aide en cas de piratage ou d'arnaque.
 
-- Perceval (service-public.gouv.fr) : signaler un paiement frauduleux par carte bancaire.
+- Perceval (service-public.gouv.fr) : signaler un paiement frauduleux fait sur internet, si vous avez toujours la carte.
 
 - 33700 : transférer gratuitement un SMS frauduleux, ou signaler un appel indésirable en envoyant « spam vocal » suivi du numéro appelant.
 
@@ -8737,7 +8737,7 @@ Gardez les messages suspects, l'adresse de l'expéditeur, les captures d'écran 
 
 Que faire si mes coordonnées bancaires ont été volées ?
 
-Faites opposition auprès de votre banque sans attendre. Si votre carte est toujours en votre possession, signalez la fraude sur la plateforme Perceval de service-public.gouv.fr.
+Faites opposition auprès de votre banque sans attendre. Si votre carte est toujours en votre possession et que la fraude a eu lieu sur internet, signalez-la sur la plateforme Perceval de service-public.gouv.fr.
 
 Qui aide gratuitement les victimes d’une cyberattaque ?
 
@@ -10449,9 +10449,9 @@ Préparer mon kit dans l'appli gratuite
 ## Ransomware ou piratage : que faire immédiatement ?
 URL : https://tousprets.fr/cyberattaque-particulier-premiers-reflexes.html · Rubrique : Risques technologiques et menaces · Mis à jour : 2026-12-24
 
-En cas de ransomware (rançongiciel), débranchez l’appareil d’Internet et du réseau, isolez vos sauvegardes et ne payez pas la rançon. Conservez les preuves, demandez de l’aide sur 17cyber.gouv.fr et déposez plainte avant toute réinstallation. Pour un compte piraté ou une fraude bancaire, sécurisez la messagerie et appelez votre banque.
+Particulier victime d’une cyberattaque ou d’un ransomware : débranchez l’appareil touché d’Internet, ne payez rien et gardez les preuves. L’assistance en ligne 17Cyber, gratuite et ouverte 24 h/24, propose un diagnostic et, selon la menace, un tchat avec un policier ou un gendarme. Paiement en jeu ? Appelez votre banque. Portez plainte avant de réinstaller.
 
-Mis à jour le 24 décembre 2026 Sources : Europol ; Cybermalveillance.gouv.fr
+Mis à jour le 24 décembre 2026 Sources : Europol ; Cybermalveillance.gouv.fr ; Gendarmerie nationale ; Service Public
 
 ### L'essentiel
 
@@ -10593,6 +10593,18 @@ Peut-on porter plainte par écrit après une cyberattaque ?
 
 Oui. Écrivez au procureur de la République du tribunal judiciaire dont vous dépendez, avec toutes vos preuves. Vous pouvez aussi aller au commissariat ou à la gendarmerie. France Victimes vous aide gratuitement au 116 006. Source : Cybermalveillance.gouv.fr
 
+Quelle assistance en ligne pour un particulier victime d’une cyberattaque ?
+
+17Cyber, service gratuit ouvert 24 h/24 et 7 j/7. Vous répondez à quelques questions pour identifier la menace, puis recevez des conseils adaptés. Pour certaines menaces, vous pouvez échanger par tchat avec un policier ou un gendarme. Paiement en jeu ? Appelez votre banque. Portez plainte avant de réinstaller. Source : Gendarmerie nationale
+
+Un virus a infecté mon ordinateur : que faire en urgence ?
+
+Arrêtez toute opération sensible, comme la banque en ligne. Déconnectez l’appareil d’Internet et du réseau, conservez les preuves, puis lancez une analyse complète avec un antivirus à jour. Changez ensuite vos mots de passe. Source : Cybermalveillance.gouv.fr
+
+Je ne peux plus me connecter à mon compte piraté : que faire en urgence ?
+
+Signalez le piratage à la plateforme pour récupérer le compte. Changez le mot de passe partout où vous utilisiez le même, prévenez vos contacts et gardez des captures d’écran. Si vos données bancaires sont exposées, alertez votre banque. Source : Service-Public.fr
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -10600,9 +10612,9 @@ Préparer mon kit dans l'appli gratuite
 ## Comment se protéger des cyberattaques ?
 URL : https://tousprets.fr/se-proteger-cyberattaques-avant-crise.html · Rubrique : Risques technologiques et menaces · Mis à jour : 2026-12-24
 
-Pour vous protéger des cyberattaques, utilisez des mots de passe uniques, activez la double authentification et installez rapidement les mises à jour de sécurité. Constituez plusieurs sauvegardes de vos données, dont une déconnectée du réseau. Conservez également vos documents essentiels sur papier. Cette préparation permet de préserver vos informations et de poursuivre certaines démarches même lorsque les services numériques sont indisponibles.
+Pour vous protéger des cyberattaques, utilisez un mot de passe différent pour chaque compte, activez la double authentification, installez les mises à jour sans attendre et gardez une sauvegarde débranchée. Ajoutez un antivirus à jour, téléchargez vos applications depuis les magasins officiels et vérifiez tout message inattendu avant de cliquer.
 
-Mis à jour le 24 décembre 2026 Sources : Cybermalveillance.gouv.fr
+Mis à jour le 24 décembre 2026 Sources : Cybermalveillance.gouv.fr ; CNIL
 
 ### L'essentiel
 
@@ -10741,6 +10753,18 @@ Un gestionnaire fiable facilite l'utilisation de mots de passe uniques et robust
 Le Wi-Fi public est-il sûr ?
 
 Non. Il est souvent mal sécurisé, et un pirate peut l’imiter ou le contrôler. Utilisez plutôt la connexion de votre abonnement mobile. Évitez surtout d’y saisir un mot de passe ou un numéro de carte bancaire. Source : Cybermalveillance.gouv.fr
+
+Comment créer un mot de passe solide contre le piratage ?
+
+La CNIL conseille au moins 12 caractères mêlant minuscules, majuscules, chiffres et caractères spéciaux. Chaque compte sensible, comme la banque ou la messagerie, doit avoir son propre mot de passe. Un gestionnaire de mots de passe évite d’avoir à tous les retenir. Source : CNIL
+
+Faut-il naviguer sur Internet avec un compte administrateur ?
+
+Non. Pour naviguer ou lire vos messages, évitez le compte administrateur de votre ordinateur. Cette précaution fait partie des réflexes contre les virus, avec l’antivirus à jour, les mises à jour régulières et les sauvegardes. Source : Cybermalveillance.gouv.fr
+
+Où télécharger ses applications sans risquer d’installer un virus ?
+
+Uniquement sur les sites ou magasins officiels des éditeurs. Évitez les sites de téléchargement ou de streaming illégaux, qui peuvent installer des programmes malveillants sur vos appareils. Source : Cybermalveillance.gouv.fr
 
 ### Sources officielles
 
@@ -11688,9 +11712,9 @@ Préparer mon kit dans l'appli gratuite
 ## Cyberattaques : quels dangers et quelles conséquences ?
 URL : https://tousprets.fr/dangers-cyberattaques-consequences.html · Rubrique : Risques technologiques et menaces · Mis à jour : 2026-12-24
 
-Une cyberattaque peut vider un compte bancaire, voler une identité, effacer des années de photos ou couper des services essentiels. Les particuliers sont surtout visés par l'hameçonnage, le piratage de compte et le faux conseiller bancaire. Réagir vite limite les dégâts : isoler l'appareil, bloquer les paiements, changer ses mots de passe, garder les preuves, puis demander de l'aide sur 17Cyber et porter plainte.
+Une cyberattaque peut vider un compte bancaire, voler une identité, effacer des années de photos ou couper des services essentiels. L’hameçonnage arrive en tête des menaces signalées à Cybermalveillance.gouv.fr. Réagir vite limite les dégâts : isoler l’appareil, bloquer les paiements, changer ses mots de passe, garder les preuves, puis demander de l’aide sur 17Cyber et porter plainte.
 
-Mis à jour le 24 décembre 2026 Sources : SGDSN ; ministère de la Santé
+Mis à jour le 24 décembre 2026 Sources : Cybermalveillance.gouv.fr ; SGDSN ; ministère de la Santé
 
 ### L'essentiel
 
@@ -11742,13 +11766,13 @@ Une panne vous prive de chauffage ou d’un appareil médical ? Voyez les danger
 
 - 17Cyber (cybermalveillance.gouv.fr) : assistance aux victimes, diagnostic et mise en relation.
 
-- Perceval (service-public.gouv.fr) : signaler un paiement frauduleux par carte bancaire alors que vous avez toujours la carte.
+- Perceval (service-public.gouv.fr) : signaler un paiement frauduleux fait sur internet, alors que vous avez toujours la carte.
 
 - THESEE : plainte en ligne pour certaines escroqueries sur Internet.
 
 - PHAROS (internet-signalement.gouv.fr) : signaler un contenu illicite en ligne.
 
-- 33700 : transférer gratuitement un SMS ou un appel indésirable.
+- 33700 : transférer gratuitement un SMS frauduleux, ou signaler un appel en envoyant « spam vocal » suivi du numéro.
 
 - Info Escroqueries : 0 805 805 817, appel gratuit, pour être informé et orienté.
 
@@ -11928,9 +11952,9 @@ La meilleure façon de savoir si votre foyer est prêt est d'essayer, un soir de
 
 Inutile de couper le courant : ne le faites jamais si une personne dépend d'un appareil électrique ou s'il fait froid, et n'utilisez aucun chauffage d'appoint à combustion pendant l'exercice.
 
-### Comment se protéger au quotidien ?
+### Les réflexes de base au quotidien
 
-Un mot de passe différent par compte, la double authentification et des mises à jour automatiques bloquent la plupart des attaques simples. Gardez une sauvegarde débranchée et ne donnez jamais un code par téléphone : les réflexes complets.
+Un mot de passe différent par compte, la double authentification et des mises à jour automatiques bloquent la plupart des attaques simples. Gardez une sauvegarde débranchée et ne donnez jamais un code par téléphone : tous les gestes pour se protéger des cyberattaques.
 
 Ajoutez aussi à votre kit une radio à piles, une batterie externe, du liquide et vos documents sur papier : le kit spécial cyberattaque.
 
@@ -11966,7 +11990,7 @@ Non. Le paiement ne garantit pas la récupération des fichiers et finance les c
 
 Que faire en premier si ma carte bancaire est utilisée à mon insu ?
 
-Faites immédiatement opposition auprès de votre banque, puis signalez la fraude sur Perceval si vous avez toujours votre carte. Votre banque vous indiquera les démarches de remboursement.
+Faites immédiatement opposition auprès de votre banque, puis, si la fraude a eu lieu sur internet et que vous avez toujours votre carte, signalez-la sur Perceval. Votre banque vous indiquera les démarches de remboursement.
 
 Comment savoir si mon compte a été piraté ?
 
@@ -11983,6 +12007,18 @@ Une attaque contre un opérateur ou une infrastructure peut perturber des servic
 Peut-on faire confiance à une vidéo d'un responsable officiel pendant une crise ?
 
 Pas sans vérification. Une vidéo peut être truquée par intelligence artificielle pour imiter un visage et une voix. Cherchez la publication d'origine sur un canal officiel, comparez avec la radio et le site de la préfecture, et ne partagez pas un extrait dont l'origine est inconnue.
+
+Quelle est la cybermenace la plus fréquente en France ?
+
+L’hameçonnage. En 2025, il arrive au premier rang des menaces suivies par Cybermalveillance.gouv.fr, tous publics confondus, avec une hausse de 70 %. Il passe par des SMS, des courriels et des appels, de plus en plus personnalisés. Source : Cybermalveillance.gouv.fr
+
+Quelles sont les conséquences d’une fuite de données personnelles ?
+
+Vos informations peuvent servir à un hameçonnage ciblé, à une escroquerie, à une usurpation d’identité ou au piratage de vos comptes. Changez vite le mot de passe concerné, partout où vous l’utilisiez, et activez la double authentification. Source : Cybermalveillance.gouv.fr
+
+Que risque-t-on en cas d’usurpation d’identité ?
+
+Un fraudeur peut ouvrir un compte bancaire, souscrire un crédit ou une ligne téléphonique à votre nom, ou escroquer vos proches. Vous pouvez être mis en cause et devoir prouver que vous n’êtes pas l’auteur. Déposez plainte avec vos preuves. Source : Cybermalveillance.gouv.fr
 
 Autres sources : ANSSI et CERT-FR, Panorama de la cybermenace 2025 ; SGDSN (activités d’importance vitale, VIGINUM) ; DGSI ; Banque de France ; ministère de l’Agriculture ; ARS (patients à haut risque vital) ; Service Public.
 
@@ -12484,7 +12520,7 @@ Si votre carte a servi, suivez aussi les étapes de la fraude à la carte bancai
 
 Signalez le contenu à la plateforme. Gardez les liens et des captures d’écran. Vous pouvez porter plainte et saisir aussi la Cnil. Les contenus graves se signalent sur Pharos, le site de la police.
 
-Un montage fait avec l’image d’une personne sans son accord peut être puni d’un an de prison et de 15 000 € d’amende.
+Diffuser sans son accord un montage ou un contenu créé par IA avec les paroles ou l’image d’une personne peut être puni d’un an de prison et de 15 000 € d’amende, et de deux ans et 45 000 € si la diffusion se fait en ligne.
 
 ### Questions fréquentes
 
@@ -15001,9 +15037,9 @@ Si vous avez perdu de l’argent ou si un compte a été piraté, déposez plain
 
 - 17Cyber : diagnostic et aide gratuits, 24 h/24.
 
-- THESEE : plainte en ligne pour certaines arnaques sur internet, dont l’hameçonnage, le rançongiciel, le chantage, les faux sites de vente et le piratage de messagerie.
+- THESEE : plainte en ligne pour certaines arnaques sur internet, dont le rançongiciel, le chantage en ligne, les faux sites de vente et le piratage de messagerie ou de réseau social.
 
-- Perceval, sur service-public.gouv.fr : signalement d’une fraude à la carte bancaire quand vous avez toujours la carte, après opposition.
+- Perceval, sur service-public.gouv.fr : signalement d’une fraude à la carte bancaire sur internet quand vous avez toujours la carte, après opposition.
 
 - Commissariat ou gendarmerie : ils doivent recevoir votre plainte, même si une plainte en ligne existe. Vous pouvez aussi écrire au procureur de la République.
 
@@ -15023,7 +15059,7 @@ Si vous avez perdu de l’argent ou si un compte a été piraté, déposez plain
 
 ### Pourquoi vous en recevez autant
 
-L’hameçonnage est la première menace signalée en France, pour tous les publics. En 2025, plus de 504 000 personnes ont suivi un parcours d’assistance sur la plateforme publique, soit 20 % de plus qu’en 2024. Tous publics confondus, les demandes liées à l’hameçonnage ont augmenté de 70 % et celles liées aux fuites de données de 107 %. Source : Cybermalveillance.gouv.fr, bilan 2025.
+L’hameçonnage est la première menace signalée en France, pour tous les publics. En 2025, plus de 500 000 victimes ont été assistées par la plateforme publique, soit 20 % de plus qu’en 2024. Tous publics confondus, les demandes liées à l’hameçonnage ont augmenté de 70 % et celles liées aux fuites de données de 107 %. Source : Cybermalveillance.gouv.fr, bilan 2025.
 
 ### Questions fréquentes
 
@@ -15041,7 +15077,7 @@ Transférez-le gratuitement au 33700. Pour un courriel, utilisez Signal Spam. En
 
 Puis-je porter plainte en ligne pour un hameçonnage ?
 
-Oui, l’hameçonnage fait partie des cas prévus par le service THESEE du ministère de l’Intérieur. Vous pouvez aussi vous rendre dans un commissariat ou une gendarmerie.
+THESEE, le service du ministère de l’Intérieur, permet de porter plainte en ligne pour certaines arnaques qui suivent souvent un hameçonnage, comme le piratage de messagerie ou un faux site de vente. Sinon, déposez plainte au commissariat ou à la gendarmerie.
 
 Que préparer avant de porter plainte sur Thésée ?
 
@@ -15170,9 +15206,9 @@ Signalez les opérations sans tarder, au plus tard 13 mois après le débit. Ce 
 
 - 17Cyber : diagnostic et aide gratuits, 24 h/24.
 
-- THESEE : plainte en ligne pour certaines arnaques sur internet, dont l’hameçonnage, le rançongiciel, le chantage, les faux sites de vente et le piratage de messagerie.
+- THESEE : plainte en ligne pour certaines arnaques sur internet, dont le rançongiciel, le chantage en ligne, les faux sites de vente et le piratage de messagerie ou de réseau social.
 
-- Perceval, sur service-public.gouv.fr : signalement d’une fraude à la carte bancaire quand vous avez toujours la carte, après opposition.
+- Perceval, sur service-public.gouv.fr : signalement d’une fraude à la carte bancaire sur internet quand vous avez toujours la carte, après opposition.
 
 - Commissariat ou gendarmerie : ils doivent recevoir votre plainte, même si une plainte en ligne existe. Vous pouvez aussi écrire au procureur de la République.
 
@@ -15709,7 +15745,7 @@ C'est l'un des dangers majeurs des pannes d'électricité. Pour s'éclairer ou s
 
 - Ne laissez jamais tourner le moteur d'une voiture dans un garage, même porte ouverte, pour vous réchauffer ou recharger un téléphone.
 
-- N'obstruez jamais les grilles d'aération. Un chauffage d'appoint à combustion prévu pour l'intérieur ne doit pas fonctionner en continu, ni plus de deux heures d'affilée.
+- N'obstruez jamais les grilles d'aération. Un chauffage d'appoint à combustion prévu pour l'intérieur ne doit jamais fonctionner en continu : il est conçu pour un usage bref et par intermittence.
 
 - Maux de tête, nausées, vertiges chez plusieurs personnes à la fois : aérez, sortez et appelez le 15, le 18 ou le 112.
 
@@ -20158,11 +20194,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Usurpation d’identité : que faire si quelqu’un se sert de votre nom ?
-URL : https://tousprets.fr/usurpation-identite-que-faire.html · Rubrique : Pannes et coupures · Mis à jour : 2026-12-23
+URL : https://tousprets.fr/usurpation-identite-que-faire.html · Rubrique : Pannes et coupures · Mis à jour : 2026-12-24
 
 Un crédit, un compte ou une amende à votre nom ? Portez plainte vite et envoyez-en une copie à chaque organisme qui vous réclame de l’argent.
 
-Mis à jour le 23 décembre 2026 Sources : Ministère de l’Économie ; Justice.fr ; Banque de France ; CNIL et 1 autre
+Mis à jour le 24 décembre 2026 Sources : Ministère de l’Économie ; Justice.fr ; Banque de France ; CNIL et 1 autre
 
 ### Les quatre étapes
 
@@ -20216,11 +20252,11 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
 - Réunissez les preuves. Courriers, captures d’écran, adresses des pages, dates et numéros.
 
-- Portez plainte au commissariat ou à la gendarmerie. En cas de piratage d’une messagerie ou d’un réseau social, la plateforme THESEE permet de le faire en ligne. L’usurpation d’identité est un délit, puni d’un an de prison et de 15 000 € d’amende au maximum.
+- Portez plainte au commissariat ou à la gendarmerie. En cas de piratage d’une messagerie ou d’un réseau social, la plateforme THESEE permet de le faire en ligne. L’usurpation d’identité est un délit, puni d’un an de prison et de 15 000 € d’amende, et de deux ans et 30 000 € quand l’auteur est le conjoint, le concubin ou le partenaire de Pacs de la victime.
 
 - Prévenez vos banques. Faites opposition si vos données bancaires ont servi.
 
-- Interrogez Ficoba, le fichier des comptes bancaires. La demande se fait par la messagerie sécurisée de votre espace sur impots.gouv.fr, ou par courrier à votre service des impôts.
+- Interrogez Ficoba, le fichier des comptes bancaires. La demande se fait en ligne dans votre espace particulier sur impots.gouv.fr (rubrique « Autres services », puis « Accéder au fichier FICOBA »), ou par courrier à votre service des impôts.
 
 - Vérifiez les fichiers de la Banque de France. Si vous y êtes inscrit à tort, vous pouvez y déposer un dossier d’usurpation d’identité.
 
@@ -62121,11 +62157,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Faux « kit d'urgence gratuit » : vérifier et signaler l'arnaque
-URL : https://tousprets.fr/arnaque-kit-urgence-gratuit.html · Rubrique : Alerte et information · Mis à jour : 2026-12-23
+URL : https://tousprets.fr/arnaque-kit-urgence-gratuit.html · Rubrique : Alerte et information · Mis à jour : 2026-12-24
 
 Les pouvoirs publics diffusent des guides et conseils gratuits sur les sites officiels en .gouv.fr, pas des « kits gratuits » via des liens douteux. Ne cliquez pas sur les liens suspects, ne payez pas de prétendus frais d'envoi et signalez les SMS frauduleux au 33700, les courriels à Signal Spam et les sites d'hameçonnage à Phishing Initiative.
 
-Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 24 décembre 2026
 
 - Catégorie : Anticiper et s'entraider
 
@@ -62215,7 +62251,7 @@ Vous pouvez signaler le site frauduleux sur internet-signalement.gouv.fr (portai
 
 Que faire si j'ai déjà saisi mes coordonnées bancaires sur un site suspect ?
 
-Faites opposition immédiatement auprès de votre banque, signalez la fraude sur internet-signalement.gouv.fr et conservez les preuves (adresse du site, date, captures d'écran) pour porter plainte ou effectuer vos démarches.
+Faites opposition immédiatement auprès de votre banque, signalez les paiements frauduleux faits sur internet sur la plateforme Perceval de service-public.gouv.fr si vous avez toujours la carte, et conservez les preuves (adresse du site, date, captures d'écran) pour porter plainte ou effectuer vos démarches.
 
 ### Sources officielles
 
