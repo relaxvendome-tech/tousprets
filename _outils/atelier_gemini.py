@@ -431,6 +431,9 @@ def main():
     if C.get('mission') == 'liens': import liens_externes; os.makedirs(os.path.join(ROOT, 'resultats'), exist_ok=True); return liens_externes.main(C['id'], os.path.join(ROOT, 'resultats'))
     if C.get('mission') in ('phrases', 'clair'): os.makedirs(os.path.join(ROOT, 'resultats'), exist_ok=True); return couper(C, os.path.join(ROOT, 'resultats'))
     LIMITE_PDF[0] = 600 if C.get('reference') else C.get('pdf', 40)
+    if C.get('domaine') == 'crise':
+        global REFERENCE
+        REFERENCE = REFERENCE.replace('relecteur en premiers secours', 'relecteur en préparation aux crises et en sécurité civile').replace('(geste, ordre des gestes, position de la victime, chiffre, durée, interdiction, condition)', '(consigne, ordre des gestes, quantité, chiffre, durée, numéro, interdiction, condition)').replace("peut coûter une vie à une victime aidée par une personne sans formation ni matériel", 'peut coûter une vie, une blessure ou beaucoup d’argent')
     if C.get('rapide'): lister()
     if C.get('chercher'): indexer()
     langue = C.get('mission') == 'langue'; cles = ('fautes', 'contradictions') if langue else ('contradictions', 'manques', 'questions')
