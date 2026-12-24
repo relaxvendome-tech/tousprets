@@ -22,7 +22,7 @@ SUIVEZ VOS RÉSERVES
 Notez ce que vous avez déjà, les quantités de votre stock alimentaire et les dates de péremption. Préparez-vous progressivement, sans achat inutile.
 
 LES BONS RÉFLEXES EN CAS DE CRISE
-Plus de 370 guides pratiques : black-out, tempête, inondation, canicule, grand froid, coupure d'eau, interruption d'Internet, cyberattaque, panne de carte bancaire, arnaques en ligne, confinement et évacuation. Des fiches traitent aussi des enfants, des seniors et des personnes vulnérables.
+Plus de 420 guides pratiques : black-out, tempête, inondation, canicule, grand froid, coupure d'eau, interruption d'Internet, cyberattaque, panne de carte bancaire, arnaques en ligne, confinement et évacuation. Des fiches traitent aussi des enfants, des seniors et des personnes vulnérables.
 
 MODE URGENCE
 Accédez rapidement aux numéros 112, 15, 17, 18 et 114, aux gestes de premiers secours, au métronome de massage cardiaque, à votre position à dicter aux secours, à la lampe, au signal SOS et à votre fiche santé. Les appels et SMS nécessitent un réseau disponible.
@@ -46,10 +46,11 @@ En savoir plus : https://tousprets.fr
 
 NOTES DE LA VERSION 2.1.0 (500 au plus)
 Grande mise à jour :
-- plus de 370 guides, tous lisibles sans connexion ;
+- plus de 420 guides, tous lisibles sans connexion ;
 - mode urgence complété : métronome de massage cardiaque, signal SOS, lampe, fiche santé, position à dicter aux secours ;
-- consignes de premiers secours mises à jour ;
-- corrigé : le retour à l'accueil depuis un guide menait à une page d'erreur ;
+- la recherche accepte les fautes de frappe ;
+- premiers secours mis à jour ;
+- corrigé : la page d'erreur au retour à l'accueil ;
 - vos cases cochées et votre stock sont conservés.
 La position n'est demandée que si vous l'affichez et reste sur votre téléphone.
 
