@@ -1,33 +1,40 @@
 {
- "id": "2026-12-24-g8",
+ "id": "2026-12-24-g9",
  "lire": [
   {
-   "url": "https://www.skppsc.ch/fr/download/la-menace-des-deepfakes/",
-   "mots": "mot de|code|voix|proche|rappel",
-   "limite": 10,
-   "large": 500
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1435",
+   "liens": "/R[0-9]|thesee|masecurite|visio|N31138",
+   "limite": 25
   },
   {
-   "url": "https://www.skppsc.ch/fr/download/la-menace-des-deepfakes/",
-   "liens": "deepfake|pdf",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31324",
+   "liens": "/R[0-9]|perceval|opposition",
+   "limite": 15
+  },
+  {
+   "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/comment-porter-plainte",
+   "liens": "demarches|plainte|thesee|rendez|orient",
+   "limite": 25
+  },
+  {
+   "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/violences-conjugales-guide-preparer-son-depart-en-toute-securite",
+   "liens": "tchat|violences|memo|psy|nouveau|arretons|protection",
+   "limite": 25
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34634",
+   "liens": "/R[0-9]|tranquillit",
    "limite": 10
   },
   {
-   "url": "https://www.skppsc.ch/fr/download/la-menace-des-deepfakes/menace_des_deepfakes-3/",
-   "mots": "mot|code|voix",
-   "limite": 5,
-   "large": 500
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10485",
+   "liens": "/R[0-9]|formulaire|modèle",
+   "limite": 12
   },
   {
-   "url": "https://www.skppsc.ch/fr/arnaque-par-telephone-quand-le-faux-policier-prend-soin-de-votre-argent/",
-   "mots": "rappel|raccroch|police|mot de",
-   "limite": 6,
-   "large": 400
-  },
-  {
-   "url": "https://www.skppsc.ch/fr/sujets/fraude/",
-   "liens": "deepfake|telephone|choc|voix",
-   "limite": 15
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35254",
+   "liens": "/R[0-9]|modèle|préfecture|commissaire",
+   "limite": 12
   }
  ]
 }
