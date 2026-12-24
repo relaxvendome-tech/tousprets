@@ -257,3 +257,22 @@
   function wait() { if ($('emergencyOverlay')) { mount(); if (wantUrg) { wantUrg = false; var o = $('openEmergency'); if (o) o.click(); } } else if (tries++ < 900) setTimeout(wait, 1000); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', wait); else wait();
 })();
+
+/* Bouton retour : il ferme la fenêtre ouverte (Urgence, Réglages, Exercice, Atelier) au lieu de changer l'écran derrière. */
+(function () {
+  var F = { emergencyOverlay: ['active', 'closeEmergency'], settingsOverlay: ['active', 'closeSettings'], exWrap: ['ex-open', 'exClose'], vxAtelier: ['vx-on', 'vxAtelierClose'] }, ouverte = null, muet = false;
+  if (!window.MutationObserver || !history.pushState) return;
+  function etat() {
+    var id = null, e;
+    for (var k in F) { e = document.getElementById(k); if (e && e.classList.contains(F[k][0])) id = k; }
+    if (id && !ouverte) { ouverte = id; if (!(history.state && history.state.tpFenetre)) history.pushState({ tpFenetre: id }, ''); }
+    else if (id) ouverte = id;
+    else if (ouverte) { ouverte = null; if (history.state && history.state.tpFenetre) { muet = true; history.back(); } }
+  }
+  new MutationObserver(etat).observe(document.documentElement, { subtree: true, attributes: true, attributeFilter: ['class'] });
+  addEventListener('popstate', function (e) { /* avant l'appli : l'écran derrière ne bouge pas */
+    if (muet) { muet = false; e.stopImmediatePropagation(); return; }
+    if (!ouverte) return;
+    var b = document.getElementById(F[ouverte][1]); ouverte = null; e.stopImmediatePropagation(); if (b) b.click();
+  }, true);
+})();

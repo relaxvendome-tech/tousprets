@@ -92,7 +92,15 @@ def avis_dans_l_appli(nav):
     ok('dans l’appli, « Donner mon avis » utilise un lien market://', h.startswith('market://'), h[:40])
     c.close()
 
-TESTS = [recherche, lien_preparation, ecouter_tableau, recherche_reseau, hors_ligne, texte_200, bouton_urgence, avis_dans_l_appli]
+def bouton_retour(nav):
+    c = nav.new_context(viewport={'width': 390, 'height': 844}, service_workers='block'); g = c.new_page()
+    g.goto(B + '#ma-preparation'); g.wait_for_timeout(2500); g.click('#openEmergency'); g.wait_for_timeout(600)
+    ouvert = g.evaluate("!!document.querySelector('#emergencyOverlay.active')"); g.go_back(); g.wait_for_timeout(500)
+    ok('retour : la fenêtre Urgence se ferme, l’écran derrière ne change pas',
+       ouvert and g.evaluate("!document.querySelector('#emergencyOverlay.active') && !!document.querySelector('#screen-prep.active')"))
+    c.close()
+
+TESTS = [recherche, bouton_retour, lien_preparation, ecouter_tableau, recherche_reseau, hors_ligne, texte_200, bouton_urgence, avis_dans_l_appli]
 if __name__ == '__main__':
     with sync_playwright() as p:
         nav = p.chromium.launch()
