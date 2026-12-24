@@ -10,7 +10,7 @@ env:
   SITE_REF: main
 
 permissions:
-  contents: read
+  contents: write # brouillon de version, visible seulement par l'éditeur
 
 jobs:
   build:
@@ -49,6 +49,13 @@ jobs:
         with:
           name: tous-prets-android
           path: out/*
+      # Brouillon : visible seulement par l'éditeur, jamais publié automatiquement
+      - name: Brouillon de version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "android-2.1.0-b${{ github.run_number }}" out/tous-prets-unsigned.aab -R "$GITHUB_REPOSITORY" --draft \
+            --title "Android 2.1.0, essai ${{ github.run_number }}" --notes "AAB non signé. Site : $(git -C site-src rev-parse --short HEAD)."
       - name: Version déjà publiée (2.0.2), pour comparaison
         env:
           GH_TOKEN: ${{ github.token }}
