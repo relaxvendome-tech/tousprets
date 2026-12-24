@@ -1,32 +1,50 @@
 {
- "id": "2026-12-24-g3",
+ "id": "2026-12-24-g4",
  "lire": [
   {
-   "url": "https://www.fondsdegarantie.fr/victime-dun-accident-de-la-circulation-en-france-cause-par-un-vehicule-motorise",
-   "mots": "fuite|inconnu|non identifi|délai|FGAO|plainte",
-   "limite": 8,
-   "large": 600
-  },
-  {
-   "url": "https://www.inc-conso.fr/content/quelle-reglementation-pour-le-demarchage-domicile-ou-vente-hors-etablissement-avec-la",
-   "mots": "rétractation|7 jours|sept jours|paiement|14 jours|exemplaire|abus de faiblesse",
-   "limite": 10,
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31322",
+   "mots": "délai|1 an|6 ans|20 ans|prescription",
+   "limite": 4,
    "large": 500
   },
   {
-   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33703",
-   "mots": "domicile",
-   "limite": 2
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34790",
+   "mots": "dans quel délai|6 ans|1 an|20 ans",
+   "limite": 4,
+   "large": 500
   },
   {
-   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10485",
-   "liens": "domicile|démarchage",
-   "limite": 12
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1435",
+   "mots": "6 ans|20 ans|classement|avocat gratuitement|langue",
+   "limite": 6,
+   "large": 500
   },
   {
-   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33462",
-   "mots": "fuite|3 ans|suspension|points",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31324",
+   "mots": "13 mois|70 jours|négligence|premier jour ouvrable|refus",
+   "limite": 6,
+   "large": 600
+  },
+  {
+   "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/route/delit-de-fuite",
+   "mots": "points",
+   "limite": 1
+  },
+  {
+   "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/habitation/cambriolage-comment-reagir-et-limiter-risques",
+   "mots": "absence|voisin|clé|boîte aux lettres",
    "limite": 5,
+   "large": 400
+  },
+  {
+   "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites",
+   "liens": "voix|deepfake|intelligence",
+   "limite": 10
+  },
+  {
+   "url": "https://www.cnil.fr/fr/hypertrucage-deepfake-comment-se-proteger-signaler-contenus-illicites",
+   "mots": "voix|proche|mot de passe|plainte|Pharos",
+   "limite": 6,
    "large": 500
   }
  ]
