@@ -1,10 +1,12 @@
 {
- "id": "2026-12-24-s2",
+ "id": "2026-12-24-s3",
  "lire": [
-  {"url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf", "mots": "balis|triangle|carte de démarrage|suraccident", "limite": 5, "large": 900, "pages": 300},
-  {"url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf", "mots": "manœuvres physiques|manoeuvres physiques|accroupi|vagal", "limite": 5, "large": 900, "pages": 300},
-  {"url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf", "mots": "manœuvres physiques|s.accroupir", "limite": 4, "large": 900, "pages": 600},
-  {"url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf", "mots": "foudre", "limite": 6, "large": 500, "pages": 600},
-  {"url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf", "mots": "mouvement de foule|mouvements de foule", "limite": 4, "large": 500, "pages": 600}
+  {"url": "https://www.anses.fr/fr/content/utilisation-de-leau-de-pluie-pour-le-lavage-du-linge-chez-les-particuliers-les", "mots": "recommande|populations", "limite": 5, "large": 900},
+  {"url": "https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/entretenir/entretien-linge-conseils-sante-environnement", "mots": "air libre|aér|à la main|rinc|doser|surdos", "limite": 6, "large": 350},
+  {"url": "https://www.iledefrance.ars.sante.fr/media/104058/download", "mots": "dialyse", "limite": 5, "large": 1200},
+  {"url": "https://www.iledefrance.ars.sante.fr/media/104057/download", "mots": "ANNEXE 2|auto-dialyse|dialyse à domicile", "limite": 4, "large": 1200},
+  {"url": "https://ville-salazie.fr/images/Communique%cc%81_ORSECv17.02.24_01.pdf", "mots": "dialys", "limite": 4, "large": 900},
+  {"url": "https://www.service-public.gouv.fr/particuliers/actualites/A16689", "mots": "véhicule|assur", "limite": 5, "large": 500},
+  {"url": "https://www.police.be/5337/node/19493", "mots": "foule|debout|bras|chute", "limite": 12, "large": 400}
  ]
 }
