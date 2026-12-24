@@ -1,29 +1,45 @@
 {
- "id": "2026-12-24-g6",
+ "id": "2026-12-24-g7",
+ "chercher": [
+  {
+   "site": "https://www.safeonweb.be",
+   "mots": "voix|voice|deepfake|clon",
+   "limite": 10
+  },
+  {
+   "site": "https://safeonweb.be",
+   "mots": "voix|voice|deepfake|clon",
+   "limite": 10
+  },
+  {
+   "site": "https://www.skppsc.ch",
+   "mots": "choc|voix|deepfake|telephon",
+   "limite": 15
+  }
+ ],
  "lire": [
   {
-   "url": "https://www.cnil.fr/fr/hypertrucage-deepfake",
-   "mots": "voix|proche|argent|plainte|Pharos|signal|détecter|repérer",
+   "url": "https://www.fondsdegarantie.fr/victime-dun-accident-de-la-circulation-en-france-cause-par-un-vehicule-motorise",
+   "mots": "matériel|dégâts|biens",
    "limite": 8,
-   "large": 600
+   "large": 700
   },
   {
-   "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/utiliser-ia-conseils-pour-les-particuliers-et-les-professionnels",
-   "mots": "voix|hypertrucage|deepfake|proche|usurp",
-   "limite": 6,
-   "large": 600
+   "url": "https://www.cnil.fr/fr/la-videosurveillance-videoprotection-sur-la-voie-publique",
+   "mots": "mois|conserv",
+   "limite": 4,
+   "large": 400
   },
   {
-   "url": "https://www.masecurite.interieur.gouv.fr/fr/demarches-en-ligne/operation-tranquillite-vacances",
-   "mots": "jours|inscri|demande",
-   "limite": 5,
-   "large": 600
+   "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/comment-porter-plainte",
+   "liens": "theses|thesee|plainte|rendez",
+   "limite": 15
   },
   {
-   "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/habitation/cambriolage-reagir-limiter-risques",
-   "mots": "absence|voisin|clé|vacances|courrier",
-   "limite": 6,
-   "large": 500
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/R46526",
+   "mots": "plainte",
+   "limite": 1,
+   "large": 300
   }
  ]
 }
