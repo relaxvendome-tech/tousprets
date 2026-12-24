@@ -1,4 +1,6 @@
 {
- "id": "2026-12-24-j",
- "mission": "liens"
+ "id": "2026-12-24-k",
+ "mission": "phrases",
+ "max": 500,
+ "minutes": 135
 }
