@@ -18000,6 +18000,10 @@ Une perte d’activité liée à Internet est-elle automatiquement couverte par 
 
 Non. L’indemnisation dépend des garanties souscrites, des événements couverts, des exclusions et des conditions du contrat. Conservez les preuves de l’interruption et de ses conséquences financières, puis contactez votre assureur dès que les communications le permettent.
 
+L'employeur peut-il refuser le télétravail ?
+
+Oui, dans certains cas. Sans accord ni charte dans l'entreprise, il n'est pas obligé d'expliquer son refus, sauf si le salarié est travailleur handicapé ou aidant. Source : Service Public
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -32306,6 +32310,10 @@ Faut-il arrêter un traitement pendant une canicule ?
 
 Non, jamais sans avis médical. Certains médicaments peuvent influer sur l’adaptation à la chaleur : parlez-en à votre médecin ou à votre pharmacien.
 
+Où ranger ses médicaments pendant un voyage en avion ?
+
+En cabine, avec vous, si vous suivez un traitement au long cours. Gardez aussi l'ordonnance sur vous. Source : ANSM
+
 ### Sources officielles
 
 - ANSM — Transport et conservation des médicaments (consulté le 17 décembre 2026)
@@ -36211,6 +36219,10 @@ Une confusion soudaine peut-elle être un signe d'AVC ?
 
 Oui. Une confusion soudaine peut accompagner un accident vasculaire cérébral, notamment lorsqu'elle est associée à des troubles de la parole, une faiblesse d'un membre ou une déformation du visage. Appelez immédiatement le 15 ou le 112 en présence de tels symptômes.
 
+Qu'est-ce qui favorise une confusion soudaine chez une personne âgée ?
+
+Une maladie de la mémoire, l'immobilité, une mauvaise vue ou une mauvaise audition, la dénutrition, plusieurs maladies et la prise de nombreux médicaments. Une confusion déjà vécue augmente aussi le risque. Source : Haute Autorité de santé
+
 ### Sources officielles
 
 - Haute Autorité de santé — Confusion aiguë chez la personne âgée : prise en charge initiale de l'agitation
@@ -39618,7 +39630,7 @@ Préparer mon kit dans l'appli gratuite
 ## Détecteur de fumée : l’obligation et les bons gestes
 URL : https://tousprets.fr/detecteur-de-fumee.html · Rubrique : Sécurité de la maison · Mis à jour : 2026-12-23
 
-Depuis le 8 mars 2015, chaque logement doit être équipé d’au moins un détecteur avertisseur autonome de fumée (DAAF). L’obligation découle de la loi n° 2010-238 du 9 mars 2010, qui impose au propriétaire de fournir un logement équipé et à l’occupant d’assurer l’installation et l’entretien : en cas de manquement, la responsabilité peut être engagée en cas d’incendie. Il se fixe de préférence dans le couloir qui dessert les chambres, loin de la cuisine et de la salle de bain. Testez-le régulièrement.
+Depuis le 8 mars 2015, chaque logement doit être équipé d’au moins un détecteur avertisseur autonome de fumée (DAAF). L’obligation découle de la loi n° 2010-238 du 9 mars 2010. Le propriétaire installe le détecteur ; l’occupant l’entretient et le remplace si besoin. En cas de manquement, la responsabilité peut être engagée en cas d’incendie. Il se fixe de préférence dans le couloir qui dessert les chambres, loin de la cuisine et de la salle de bain. Testez-le régulièrement.
 
 Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
@@ -39656,7 +39668,7 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
 La loi du 9 mars 2010 rend obligatoire l’installation d’un détecteur de fumée normalisé dans tous les logements, qu’ils soient individuels ou collectifs. L’échéance était fixée au 8 mars 2015. Le DAAF doit émettre un signal sonore d’au moins 85 décibels à 3 mètres et porter la norme EN 14604.
 
-Dans un logement collectif, l’occupant installe et entretient le détecteur. Le propriétaire doit s’assurer que le logement en est équipé.
+En location, le propriétaire installe le détecteur et vérifie qu’il marche à la remise des clés. L’occupant l’entretient ensuite et le remplace si besoin.
 
 ### Où l’installer
 
@@ -39706,7 +39718,7 @@ Les autorités conseillent à chaque foyer de préparer un kit d'urgence 72h, co
 
 Le détecteur est-il obligatoire dans une location ?
 
-Oui. L’occupant doit installer et entretenir le détecteur. Le propriétaire doit fournir un logement équipé d’un DAAF et veiller à son bon fonctionnement lors de la remise des clés. L’occupant assure ensuite l’entretien courant du détecteur.
+Oui. Le propriétaire installe le détecteur et vérifie qu’il marche à la remise des clés. Ensuite, l’occupant l’entretient et le remplace si besoin.
 
 Que faire en cas de fausse alarme répétée ?
 
@@ -39731,6 +39743,10 @@ En droguerie, en grande surface de bricolage ou en ligne. Vérifiez la norme EN 
 Que faire si le détecteur sonne et qu’il y a le feu ?
 
 Évacuez immédiatement sans utiliser l’ascenseur, appelez le 18 ou le 112 depuis un lieu sûr et ne retournez pas dans le logement. Fermez les portes derrière vous si cela peut être fait sans danger.
+
+Faut-il prévenir son assurance quand on a un détecteur de fumée ?
+
+Oui. L'occupant prévient l'assureur de son logement qu'un détecteur est installé, avec une attestation et une preuve d'achat. Source : Service Public
 
 ### Sources officielles
 
@@ -39872,6 +39888,8 @@ Voiture dans un garage | moteur qui tourne | ne jamais laisser tourner le moteur
 
 - Ne faites jamais fonctionner un chauffage d’appoint à combustion en continu, ni dans une chambre la nuit.
 
+- Ne laissez pas couver le feu de votre poêle quand un redoux est annoncé, demande le ministère de la Santé.
+
 - En location, l’entretien de la chaudière individuelle revient en principe au locataire, sauf clause contraire du bail ; les chaudières collectives relèvent du propriétaire ou de la copropriété.
 
 ### Pendant une coupure de courant ou une vague de froid
@@ -39931,6 +39949,10 @@ Sa densité est très proche de celle de l’air : il se mélange à l’air de 
 Peut-on utiliser un chauffage d’appoint au pétrole toute la nuit ?
 
 Non. Un chauffage d’appoint à combustion ne doit fonctionner que par intermittence (pas plus de 2 heures de suite selon les brochures de prévention, moins si sa notice l’impose), dans une pièce aérée, jamais en continu ni dans une chambre pendant le sommeil.
+
+Quels signes chez un bébé intoxiqué au monoxyde de carbone ?
+
+Ils sont souvent trompeurs : refus de téter, pleurs inexpliqués, torpeur, convulsions. Un bébé peut être le premier, voire le seul, à être touché dans le logement. Au moindre doute, aérez, sortez tout le monde et appelez le 15, le 18 ou le 112. Source : ministère de la Santé
 
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
@@ -42254,6 +42276,8 @@ Un déclenchement répété ne doit pas être considéré comme normal.
 En l’absence d’humidité, de fumée, d’échauffement ou de matériel endommagé, arrêtez et débranchez les appareils récemment utilisés. Vous pouvez effectuer une tentative de réarmement depuis les commandes accessibles du tableau.
 
 Si la protection se déclenche de nouveau, interrompez les essais et faites intervenir un électricien.
+
+Si le disjoncteur général ne tient pas alors que tous les autres sont coupés, appelez le dépannage Enedis au 09 72 67 50 suivi des 2 chiffres du département.
 
 ### Que signifie le message PUISS DEPASSEE sur Linky ?
 
@@ -48675,6 +48699,10 @@ Peut-on donner des champignons sauvages à de jeunes enfants ?
 
 L'Anses recommande de ne pas proposer de champignons issus de la cueillette aux jeunes enfants. Leur organisme peut être particulièrement vulnérable aux conséquences d'une intoxication, notamment à la déshydratation provoquée par des vomissements ou des diarrhées importantes.
 
+Quels sont les signes d'une intoxication par des champignons ?
+
+Surtout des maux de ventre, des nausées, des vomissements et de la diarrhée. Ils peuvent apparaître quelques heures après le repas, ou plus de 12 heures après. N'attendez pas qu'ils passent : appelez un centre antipoison, ou le 15 si c'est grave. Source : Santé.fr
+
 ### Sources officielles
 
 - Santé.fr — Cueillette de champignons : comment prévenir les intoxications ?
@@ -52559,7 +52587,7 @@ Ne déplacez pas le corps et ne modifiez pas les lieux lorsque les circonstances
 
 ### Déclarer le décès auprès de la mairie
 
-Lorsqu'un décès survient à domicile, sa déclaration est effectuée auprès du service d'état civil de la commune où il s'est produit. La déclaration doit être faite dans les 24 heures qui suivent le décès, selon l'article 78 du Code civil ; en cas de catastrophe bloquant la mairie, contactez la préfecture ou la mairie du lieu d'accueil pour connaître les modalités dérogatoires. Il est recommandé d'accomplir cette démarche rapidement.
+Lorsqu'un décès survient à domicile, sa déclaration est effectuée auprès du service d'état civil de la commune où il s'est produit. Aucun délai n'est fixé, mais faites-la dès que possible : les autres démarches en dépendent. En cas de catastrophe bloquant la mairie, contactez la préfecture ou la mairie du lieu d'accueil pour connaître les modalités dérogatoires. Il est recommandé d'accomplir cette démarche rapidement.
 
 Une personne disposant des informations nécessaires peut effectuer la déclaration. Une entreprise de pompes funèbres peut également se charger de certaines formalités pour la famille.
 
@@ -52648,6 +52676,10 @@ Le certificat de décès est établi par un professionnel médical habilité. L'
 Que faire si la mairie est fermée à la suite d'une catastrophe ?
 
 Contactez les services municipaux ou les autorités locales pour connaître les modalités exceptionnelles de fonctionnement de l'état civil. Une entreprise de pompes funèbres peut également faciliter ces démarches. Respectez les instructions officielles et ne procédez pas à des opérations funéraires improvisées.
+
+Quels documents faut-il pour déclarer un décès ?
+
+Votre pièce d'identité et un document sur l'identité du défunt : livret de famille, pièce d'identité ou acte de naissance. La mairie établit ensuite l'acte de décès. Source : Service Public
 
 ### Sources officielles
 
@@ -53183,7 +53215,7 @@ Mis à jour le 23 décembre 2026Sources : Service Public ; Code des assurances ;
 
 - Photographier les dommages.
 
-- Prévenir l'assureur dans le délai du contrat, au minimum 5 jours ouvrés.
+- Prévenir l'assureur tout de suite : vous avez en général 5 jours ouvrés.
 
 - Remplir un constat amiable si plusieurs logements sont concernés.
 
@@ -53244,6 +53276,10 @@ Le locataire doit prévenir son assureur et informer son propriétaire. Selon l�
 Une fuite lente est-elle toujours couverte par l’assurance ?
 
 Non. La prise en charge dépend des circonstances, des garanties et des exclusions contractuelles. Certains dommages progressifs, défauts d’entretien ou problèmes de vétusté peuvent être exclus. Demandez une réponse motivée à votre assureur.
+
+Comment contester l'indemnisation proposée par l'assurance ?
+
+Demandez d'abord le rapport de l'expert : il n'est pas envoyé d'office. Contestez ensuite l'offre auprès de votre assureur par lettre recommandée. Source : Institut national de la consommation
 
 ### Sources officielles
 
@@ -53517,6 +53553,10 @@ Demandez le détail du calcul au fournisseur qui a émis la facture. Il peut sol
 Comment demander une nouvelle étude de mon dossier ?
 
 Enedis propose un réexamen depuis son formulaire de réclamation. Rappelez la référence de la réponse reçue, précisez le point contesté et joignez les éléments nouveaux, comme un diagnostic ou un devis détaillé.
+
+Est-on indemnisé pour une coupure de moins de 5 heures ?
+
+Non, aucun dédommagement forfaitaire n'est prévu quand la coupure dure moins de 5 heures d'affilée. Cherchez l'origine de la panne sur le site d'Enedis et appelez le dépannage si besoin. Source : Enedis
 
 Préparer mon kit dans l'appli gratuite
 

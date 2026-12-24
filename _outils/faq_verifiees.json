@@ -1,15 +1,112 @@
 {
  "aliments-sans-cuisson-kit-urgence": [
-  {"q": "Que faire d'une conserve gonflée ou déformée ?", "r": "Ne la mangez pas et jetez-la. Le ministère de la Santé déconseille toute conserve dont la boîte est déformée ou gonflée, à cause du botulisme, une intoxication rare mais grave.", "org": "ministère de la Santé", "url": "https://sante.gouv.fr/botulisme"},
-  {"q": "Peut-on manger un aliment après sa date en cas de crise ?", "r": "Cela dépend de la mention. « À consommer jusqu'au » : non, jetez-le. « À consommer de préférence avant » : oui, sans risque pour la santé si l'emballage est intact, même si le goût a baissé.", "org": "Manger Bouger, Santé publique France", "url": "https://www.mangerbouger.fr/manger-mieux/s-informer-sur-les-produits-qu-on-achete/comprendre-les-informations-nutritionnelles-et-les-etiquettes/les-produits-dont-la-date-est-passee-sont-ils-tous-a-jeter"}
+  {
+   "q": "Que faire d'une conserve gonflée ou déformée ?",
+   "r": "Ne la mangez pas et jetez-la. Le ministère de la Santé déconseille toute conserve dont la boîte est déformée ou gonflée, à cause du botulisme, une intoxication rare mais grave.",
+   "org": "ministère de la Santé",
+   "url": "https://sante.gouv.fr/botulisme"
+  },
+  {
+   "q": "Peut-on manger un aliment après sa date en cas de crise ?",
+   "r": "Cela dépend de la mention. « À consommer jusqu'au » : non, jetez-le. « À consommer de préférence avant » : oui, sans risque pour la santé si l'emballage est intact, même si le goût a baissé.",
+   "org": "Manger Bouger, Santé publique France",
+   "url": "https://www.mangerbouger.fr/manger-mieux/s-informer-sur-les-produits-qu-on-achete/comprendre-les-informations-nutritionnelles-et-les-etiquettes/les-produits-dont-la-date-est-passee-sont-ils-tous-a-jeter"
+  }
  ],
  "kit-urgence-bebe": [
-  {"q": "Peut-on donner du lait en poudre périmé à un bébé en cas de crise ?", "r": "Non. Pour les enfants de moins de 5 ans, l'Anses demande de respecter strictement les dates imprimées. Une fois ouverte, la boîte se garde environ un mois, bien refermée, au frais et au sec. Gardez donc une boîte neuve d'avance.", "org": "Assurance Maladie", "url": "https://www.ameli.fr/assure/sante/themes/alimentation/alimentation-0-3-ans/preparer-biberon"}
+  {
+   "q": "Peut-on donner du lait en poudre périmé à un bébé en cas de crise ?",
+   "r": "Non. Pour les enfants de moins de 5 ans, l'Anses demande de respecter strictement les dates imprimées. Une fois ouverte, la boîte se garde environ un mois, bien refermée, au frais et au sec. Gardez donc une boîte neuve d'avance.",
+   "org": "Assurance Maladie",
+   "url": "https://www.ameli.fr/assure/sante/themes/alimentation/alimentation-0-3-ans/preparer-biberon"
+  }
  ],
  "canicule-que-faire": [
-  {"q": "Mon employeur doit-il me protéger pendant une canicule ?", "r": "Oui. Depuis le 1er juillet 2025, il doit évaluer le risque lié à la chaleur, prendre des mesures de prévention et fournir de l'eau potable fraîche : au moins 3 litres par jour et par personne s'il n'y a pas d'eau courante.", "org": "ministère du Travail", "url": "https://travail-emploi.gouv.fr/publication-du-decret-relatif-la-protection-des-travailleurs-contre-les-risques-lies-la-chaleur"}
+  {
+   "q": "Mon employeur doit-il me protéger pendant une canicule ?",
+   "r": "Oui. Depuis le 1er juillet 2025, il doit évaluer le risque lié à la chaleur, prendre des mesures de prévention et fournir de l'eau potable fraîche : au moins 3 litres par jour et par personne s'il n'y a pas d'eau courante.",
+   "org": "ministère du Travail",
+   "url": "https://travail-emploi.gouv.fr/publication-du-decret-relatif-la-protection-des-travailleurs-contre-les-risques-lies-la-chaleur"
+  }
  ],
  "argent-liquide-kit-urgence": [
-  {"q": "Un commerçant peut-il refuser les espèces pendant une panne ?", "r": "En principe, non : il risque une amende de 150 €. Il peut toutefois refuser des billets abîmés, plus de 50 pièces, ou un achat pour lequel il ne peut pas rendre la monnaie. D'où l'intérêt des petites coupures.", "org": "Service Public", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10999"}
+  {
+   "q": "Un commerçant peut-il refuser les espèces pendant une panne ?",
+   "r": "En principe, non : il risque une amende de 150 €. Il peut toutefois refuser des billets abîmés, plus de 50 pièces, ou un achat pour lequel il ne peut pas rendre la monnaie. D'où l'intérêt des petites coupures.",
+   "org": "Service Public",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10999"
+  }
+ ],
+ "monoxyde-de-carbone-detecteur": [
+  {
+   "q": "Quels signes chez un bébé intoxiqué au monoxyde de carbone ?",
+   "r": "Ils sont souvent trompeurs : refus de téter, pleurs inexpliqués, torpeur, convulsions. Un bébé peut être le premier, voire le seul, à être touché dans le logement. Au moindre doute, aérez, sortez tout le monde et appelez le 15, le 18 ou le 112.",
+   "org": "ministère de la Santé",
+   "url": "https://sante.gouv.fr/intoxications-au-monoxyde-de-carbone"
+  }
+ ],
+ "cueillette-plantes-champignons-intoxication": [
+  {
+   "q": "Quels sont les signes d'une intoxication par des champignons ?",
+   "r": "Surtout des maux de ventre, des nausées, des vomissements et de la diarrhée. Ils peuvent apparaître quelques heures après le repas, ou plus de 12 heures après. N'attendez pas qu'ils passent : appelez un centre antipoison, ou le 15 si c'est grave.",
+   "org": "Santé.fr",
+   "url": "https://www.sante.fr/cueillette-de-champignons-comment-prevenir-les-intoxications"
+  }
+ ],
+ "deces-domicile-situation-crise-demarches": [
+  {
+   "q": "Quels documents faut-il pour déclarer un décès ?",
+   "r": "Votre pièce d'identité et un document sur l'identité du défunt : livret de famille, pièce d'identité ou acte de naissance. La mairie établit ensuite l'acte de décès.",
+   "org": "Service Public",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F909"
+  }
+ ],
+ "degat-des-eaux-assurance-constat": [
+  {
+   "q": "Comment contester l'indemnisation proposée par l'assurance ?",
+   "r": "Demandez d'abord le rapport de l'expert : il n'est pas envoyé d'office. Contestez ensuite l'offre auprès de votre assureur par lettre recommandée.",
+   "org": "Institut national de la consommation",
+   "url": "https://www.inc-conso.fr/content/degats-des-eaux-que-faire"
+  }
+ ],
+ "detecteur-de-fumee": [
+  {
+   "q": "Faut-il prévenir son assurance quand on a un détecteur de fumée ?",
+   "r": "Oui. L'occupant prévient l'assureur de son logement qu'un détecteur est installé, avec une attestation et une preuve d'achat.",
+   "org": "Service Public",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19950"
+  }
+ ],
+ "indemnisation-coupure-electricite": [
+  {
+   "q": "Est-on indemnisé pour une coupure de moins de 5 heures ?",
+   "r": "Non, aucun dédommagement forfaitaire n'est prévu quand la coupure dure moins de 5 heures d'affilée. Cherchez l'origine de la panne sur le site d'Enedis et appelez le dépannage si besoin.",
+   "org": "Enedis",
+   "url": "https://www.enedis.fr/indemnisation-apres-une-coupure-de-courant-demarches-et-dedommagements"
+  }
+ ],
+ "medicaments-chaleur-canicule-conservation": [
+  {
+   "q": "Où ranger ses médicaments pendant un voyage en avion ?",
+   "r": "En cabine, avec vous, si vous suivez un traitement au long cours. Gardez aussi l'ordonnance sur vous.",
+   "org": "ANSM",
+   "url": "https://ansm.sante.fr/dossiers-thematiques/transport-et-conservation-des-medicaments"
+  }
+ ],
+ "personne-agee-confusion-aigue-delirium": [
+  {
+   "q": "Qu'est-ce qui favorise une confusion soudaine chez une personne âgée ?",
+   "r": "Une maladie de la mémoire, l'immobilité, une mauvaise vue ou une mauvaise audition, la dénutrition, plusieurs maladies et la prise de nombreux médicaments. Une confusion déjà vécue augmente aussi le risque.",
+   "org": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr/upload/docs/application/pdf/2009-07/confusion_aigue_chez_la_personne_agee_-_recommandations_2009-07-08_16-58-24_661.pdf"
+  }
+ ],
+ "travail-revenus-coupure-internet": [
+  {
+   "q": "L'employeur peut-il refuser le télétravail ?",
+   "r": "Oui, dans certains cas. Sans accord ni charte dans l'entreprise, il n'est pas obligé d'expliquer son refus, sauf si le salarié est travailleur handicapé ou aidant.",
+   "org": "Service Public",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F13851"
+  }
  ]
 }
