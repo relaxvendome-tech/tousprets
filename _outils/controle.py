@@ -33,6 +33,14 @@ if shutil.which('node'):
     r = subprocess.run(['node', '_outils/test_recherche.mjs', '--detail'], capture_output=True, text=True)
     if r.returncode: E['recherche'] += [l.strip() for l in (r.stdout + r.stderr).splitlines() if l.strip().startswith('!')] or [(r.stdout + r.stderr).strip()[-300:]]
 
+# notes de travail d'une IA oubliées dans le texte, adresse brute dans la ligne « Sources » du haut
+NOTE = re.compile(r"contrôler avant publication|vérifier avant publication|confirmer avant publication|consultation web|source à (?:vérifier|confirmer)|en tant qu['’]IA|mes connaissances s['’]arrêtent|turn\d+(?:search|view)|oaicite|contentReference|\[à compléter\]|lorem ipsum", re.I)
+for f, t in T.items():
+    v = ech(re.sub(r'<[^>]+>', ' ', re.sub(r'<(script|style)\b.*?</\1>', ' ', t, flags=re.S)))
+    for m in NOTE.finditer(v): E['note de travail oubliée'].append('%s : …%s…' % (f, re.sub(r'\s+', ' ', v[max(0, m.start() - 40):m.end() + 20])))
+    m = re.search(r'<span[^>]*>\s*Sources\s*(?:&nbsp;|\xa0|\s)*:(.*?)</span>', t, re.S)
+    if m and 'http' in m[1]: E['adresse brute dans la ligne Sources (lancer sources_affichees.py)'].append(f)
+
 for f, t in T.items():
     tete = t[:t.find('</head>')]; url = B + ('' if f == 'index.html' else f)
     noindex = bool(re.search(r'<meta name="robots" content="[^"]*noindex', tete))

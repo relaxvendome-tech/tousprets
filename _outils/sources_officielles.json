@@ -6,6 +6,13 @@
    "url": "https://www.ameli.fr/assure/sante/urgence/accidents-domestiques/electrisation-electrocution"
   }
  ],
+ "accident-ecrasement-ensevelissement": [
+  {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Premiers secours en équipe, références nationales de juillet 2026 : compression de membre (PDF, p. 317)",
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf"
+  }
+ ],
  "alimentation-equilibree-reserves-longue-duree": [
   {
    "org": "Manger Bouger (Santé publique France)",
@@ -67,6 +74,18 @@
    "org": "Sécurité civile (ministère de l’Intérieur)",
    "titre": "Tempête et cyclone : conseils",
    "url": "https://www.securite-civile.interieur.gouv.fr/reagir/risques-majeurs/tempete-et-cyclone"
+  }
+ ],
+ "archives-urgence-cartes-documents-hors-ligne": [
+  {
+   "org": "Ministère de la Transition écologique",
+   "titre": "Préparer son kit d’urgence 72 h",
+   "url": "https://www.ecologie.gouv.fr/dossiers/comprendre-risques-naturels-sen-proteger/preparer-son-kit-durgence-72-h"
+  },
+  {
+   "org": "Cybermalveillance.gouv.fr",
+   "titre": "Bien gérer ses sauvegardes",
+   "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/sauvegardes"
   }
  ],
  "arnaque-kit-urgence-gratuit": [
@@ -352,6 +371,13 @@
    "url": "https://www.ameli.fr/assure/sante/themes/epilepsie/symptomes-diagnostic"
   }
  ],
+ "crise-humanitaire-alimentation-abri-protection": [
+  {
+   "org": "Ministère de la Transition écologique",
+   "titre": "Préparer son kit d’urgence 72 h",
+   "url": "https://www.ecologie.gouv.fr/dossiers/comprendre-risques-naturels-sen-proteger/preparer-son-kit-durgence-72-h"
+  }
+ ],
  "crise-humanitaire-eau-hygiene-cholera": [
   {
    "org": "Santé.fr",
@@ -548,6 +574,13 @@
    "url": "https://www.ameli.fr/assure/sante/urgence/corps-etrangers/nez"
   }
  ],
+ "enfant-pendu-strangulation-accidentelle": [
+  {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Premiers secours en équipe, références nationales de juillet 2026 : pendaison, strangulation (PDF, p. 312)",
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf"
+  }
+ ],
  "entorse-luxation-traumatisme-articulaire": [
   {
    "org": "Santé.fr",
@@ -602,6 +635,13 @@
    "org": "Gouvernement",
    "titre": "Se préparer aux situations d’urgence : guide et conseils pratiques",
    "url": "https://www.info.gouv.fr/risques/se-preparer-a-une-situation-durgence"
+  }
+ ],
+ "evacuation-personne-mobilite-reduite": [
+  {
+   "org": "INRS",
+   "titre": "Incendie au travail : évacuation et consignes, dont les personnes en situation de handicap",
+   "url": "https://www.inrs.fr/risques/incendie-lieu-travail/evacuation-intervention-consignes-securite.html"
   }
  ],
  "feu-casserole-debut-incendie": [
@@ -672,6 +712,13 @@
    "org": "Sapeurs-pompiers de France",
    "titre": "Fuite de gaz",
    "url": "https://www.pompiers.fr/fuite-de-gaz/"
+  }
+ ],
+ "garde-enfants-parents-separes-crise": [
+  {
+   "org": "Service Public",
+   "titre": "Droit de visite et d’hébergement en cas de séparation des parents",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F18786"
   }
  ],
  "gel-canalisations-degel-fuite-eau": [
@@ -966,6 +1013,20 @@
    "url": "https://www.mayotte.gouv.fr/Politiques-publiques/Prevention-des-risques-et-securite/Prevention-des-risques2/Risques-naturels/Risques-meteorologiques"
   }
  ],
+ "kit-urgence-saint-martin-saint-barthelemy": [
+  {
+   "org": "Préfecture de Saint-Barthélemy et de Saint-Martin",
+   "titre": "Risque cyclonique : réserves, niveaux d’alerte et abris",
+   "url": "https://www.saint-barth-saint-martin.gouv.fr/grands-dossiers/risque-cyclonique"
+  }
+ ],
+ "kit-urgence-travail-bureau": [
+  {
+   "org": "INRS",
+   "titre": "Matériel de premiers secours dans l’entreprise",
+   "url": "https://www.inrs.fr/demarche/organisation-secours/materiel-premiers-secours.html"
+  }
+ ],
  "lampe-frontale-lanterne-kit-urgence": [
   {
    "org": "Gouvernement",
@@ -1204,6 +1265,13 @@
    "url": "https://www.ameli.fr/assure/sante/bons-gestes/soins/soigner-plaie"
   }
  ],
+ "plaie-thoracique-traumatisme-poitrine": [
+  {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Premiers secours citoyen, références nationales de juillet 2026 : plaies (PDF, p. 43)",
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf"
+  }
+ ],
  "plan-familial-mise-en-surete": [
   {
    "org": "Préfecture de Saint-Pierre-et-Miquelon",
@@ -1267,6 +1335,18 @@
    "url": "https://www.georisques.gouv.fr/minformer-sur-un-risque/radon"
   }
  ],
+ "recharger-telephone-coupure-courant": [
+  {
+   "org": "Ministère de la Transition écologique",
+   "titre": "Préparer son kit d’urgence 72 h",
+   "url": "https://www.ecologie.gouv.fr/dossiers/comprendre-risques-naturels-sen-proteger/preparer-son-kit-durgence-72-h"
+  },
+  {
+   "org": "INRS",
+   "titre": "Batterie lithium-ion : les risques",
+   "url": "https://www.inrs.fr/actualites/batterie-lithium-ion.html"
+  }
+ ],
  "rechaud-camping-barbecue-risques-interieur": [
   {
    "org": "Santé publique France",
@@ -1321,6 +1401,13 @@
    "org": "Ministère de la Santé",
    "titre": "Que faire et à qui s'adresser face à une crise suicidaire ?",
    "url": "https://sante.gouv.fr/que-faire-et-qui-sadresser-face-une-crise-suicidaire"
+  }
+ ],
+ "rupture-barrage-alerte-evacuation": [
+  {
+   "org": "Géorisques",
+   "titre": "Rupture de barrage : reconnaître le signal et réagir",
+   "url": "https://www.georisques.gouv.fr/minformer-sur-un-risque/rupture-de-barrage"
   }
  ],
  "rupture-traitement-maladie-chronique": [
@@ -1442,6 +1529,18 @@
    "url": "https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-753.pdf"
   }
  ],
+ "stomie-materiel-soins-situation-crise": [
+  {
+   "org": "Santé.fr",
+   "titre": "Soin d’hygiène des stomies urinaires et digestives",
+   "url": "https://www.sante.fr/soin-dhygiene-des-stomies-urinaires-et-digestives"
+  },
+  {
+   "org": "Santé.fr",
+   "titre": "La stomie digestive",
+   "url": "https://www.sante.fr/la-stomie-digestive-0"
+  }
+ ],
  "submersion-marine-houle-cyclonique": [
   {
    "org": "Météo-France",
@@ -1557,6 +1656,13 @@
    "org": "Assurance Maladie",
    "titre": "Traumatisme dentaire : dent contuse, fêlée, cassée ou luxée",
    "url": "https://www.ameli.fr/assure/sante/urgence/accidents-domestiques/traumatisme-dentaire"
+  }
+ ],
+ "urgence-obstetricale-accouchement-imprevu": [
+  {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Premiers secours en équipe, références nationales de juillet 2026 : accouchement inopiné (PDF, p. 279)",
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf"
   }
  ],
  "vague-de-froid-que-faire": [
