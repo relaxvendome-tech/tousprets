@@ -1,65 +1,15 @@
 {
- "id": "2026-12-24-r1",
- "mission": "rediger",
- "minutes": 60,
- "sujets": {
-  "porter-plainte-comment-faire": {
-   "sujet": "Porter plainte : où et comment faire (commissariat, gendarmerie, en ligne, par courrier), quelles preuves apporter, différence avec la main courante, suites de la plainte",
-   "pages": [
-    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/comment-porter-plainte",
-    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/main-courante",
-    "https://www.service-public.gouv.fr/particuliers/vosdroits/F1435"
-   ]
-  },
-  "arnaque-voix-clonee-ia-que-faire": {
-   "sujet": "Arnaques à l'intelligence artificielle : voix clonée d'un proche, faux appel, vidéo truquée. Comment les reconnaître et que faire",
-   "pages": [
-    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/numerique/arnaques-utilisant-intelligence-artificielle-ia",
-    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/numerique/arnaques-escroquerie-en-ligne-identifier-et-agir"
-   ]
-  },
-  "delit-de-fuite-que-faire": {
-   "sujet": "Victime ou témoin d'un délit de fuite : que faire, que noter, plainte, assurance, indemnisation",
-   "pages": [
-    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/securite-routiere-et-transport/delit-de-fuite",
-    "https://www.service-public.gouv.fr/particuliers/vosdroits/F19465"
-   ]
-  },
-  "demarchage-domicile-arnaques-que-faire": {
-   "sujet": "Démarchage à domicile, faux agent, faux policier : reconnaître une arnaque à la porte et réagir, se rétracter",
-   "pages": [
-    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/habitation/demarchage-a-domicile-comment-reperer-arnaques",
-    "https://www.service-public.gouv.fr/particuliers/vosdroits/F10485"
-   ]
-  },
-  "operation-tranquillite-vacances-absence": {
-   "sujet": "Partir en vacances l'esprit tranquille : opération tranquillité vacances (OTV), comment la demander, protéger son logement pendant une absence",
-   "pages": [
-    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/habitation/partir-en-vacances-en-toute-securite-otv",
-    "https://www.service-public.gouv.fr/particuliers/vosdroits/F34634"
-   ]
-  },
-  "logement-squatte-que-faire": {
-   "sujet": "Mon logement est squatté : que faire, plainte, demande au préfet, délais, erreurs à éviter",
-   "pages": [
-    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/habitation/comment-faire-logement-est-squatte",
-    "https://www.service-public.gouv.fr/particuliers/vosdroits/F35254"
-   ]
-  },
-  "fraude-carte-bancaire-que-faire": {
-   "sujet": "Fraude à la carte bancaire : opposition, signalement Perceval, remboursement par la banque, délais",
-   "pages": [
-    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/vol-coordonnees-bancaires",
-    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/aide-support-perceval",
-    "https://www.service-public.gouv.fr/particuliers/vosdroits/F31324"
-   ]
-  },
-  "violences-conjugales-preparer-depart": {
-   "sujet": "Violences conjugales : préparer son départ en toute sécurité, papiers et affaires à prévoir, téléphone, enfants, hébergement, numéros d'aide",
-   "pages": [
-    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/violences-conjugales-guide-preparer-son-depart-en-toute-securite",
-    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/numeros-utiles-lutte-violences-conjugales"
-   ]
-  }
- }
+ "id": "2026-12-24-s5",
+ "guides": [
+  "porter-plainte-comment-faire",
+  "logement-squatte-que-faire",
+  "arnaque-voix-clonee-ia-que-faire",
+  "delit-de-fuite-que-faire",
+  "demarchage-domicile-arnaques-que-faire",
+  "operation-tranquillite-vacances-absence",
+  "fraude-carte-bancaire-que-faire",
+  "violences-conjugales-preparer-depart"
+ ],
+ "pdf": 600,
+ "minutes": 40
 }
