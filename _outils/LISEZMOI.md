@@ -44,3 +44,5 @@ Pas de longues boucles JS dans browser_batch (l'extension plante) : utiliser des
 - `atelier_photos.html` : crée les photos par une IA ouverte, sans jetons. `indexnow.html?depuis=AAAA-MM-JJ` : signale les pages modifiées à Bing et aux autres moteurs IndexNow.
   Ces deux pages s'ouvrent par https://raw.githack.com/relaxvendome-tech/tousprets/NUMERO_DE_COMMIT/_outils/NOM.html
 - `missions_ia.md` : travail à confier aux autres IA dans Chrome (photos, relecture, sources, mesure GEO).
+- `affiche_relais.py` : affiche A4 (PDF et image). `encart-kit-72h.html` : encart que d'autres sites intègrent ; ne pas changer son adresse. Page de relais : `guides_v385.py`.
+- Ajout de sources sans déranger l'utilisateur : n'ouvrir avec WebFetch que des adresses rendues par une recherche ; les autres affichent une demande d'autorisation.
