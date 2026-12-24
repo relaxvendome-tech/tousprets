@@ -1,0 +1,300 @@
+{
+ "id": "2026-12-24-r1",
+ "guides": {
+  "porter-plainte-comment-faire": {
+   "modele": "step-3.7-flash",
+   "brouillon": {
+    "titre": "Porter plainte : où et comment faire ?",
+    "description": "Guide pour savoir où et comment porter plainte, les preuves à apporter, la différence avec la main courante et les suites de la démarche.",
+    "reponse": "Vous pouvez porter plainte sur place au commissariat ou à la gendarmerie, en ligne sur masecurite.interieur.gouv.fr, par courrier au procureur de la République ou par visioplainte. La démarche est gratuite et déclenche une enquête pénale. Vous devez apporter des preuves comme des certificats médicaux, des captures d'écran ou des photos.",
+    "faire": [
+     "Rendez-vous au commissariat ou à la gendarmerie de votre choix.",
+     "Utilisez le service de plainte en ligne si vous ne connaissez pas l'auteur.",
+     "Apportez tous vos justificatifs lors du dépôt de plainte.",
+     "Conservez précieusement le récépissé de votre plainte.",
+     "Déposez plainte dans les délais de prescription applicables."
+    ],
+    "eviter": [
+     "Ne déposez pas de plainte en ligne si vous connaissez l'auteur.",
+     "Ne tardez pas à déposer plainte pour respecter les délais.",
+     "Ne confondez pas plainte et main courante pour des infractions.",
+     "Ne jetez pas vos preuves avant la fin de l'enquête."
+    ],
+    "sections": [
+     {
+      "titre": "Où porter plainte ?",
+      "paragraphes": [
+       "Vous avez plusieurs options pour déposer votre plainte selon votre situation. Vous pouvez vous rendre au commissariat de police ou à la brigade de gendarmerie de votre choix. Vous pouvez aussi utiliser les services en ligne ou envoyer un courrier au procureur de la République. Pour certaines infractions, la visioplainte par vidéo est possible."
+      ],
+      "liste": [
+       "Sur place au commissariat ou à la gendarmerie",
+       "En ligne sur masecurite.interieur.gouv.fr",
+       "Par courrier au procureur de la République",
+       "Par visioplainte si votre infraction est éligible"
+      ]
+     },
+     {
+      "titre": "Quelles preuves apporter ?",
+      "paragraphes": [
+       "Les preuves aident les forces de l'ordre à vérifier vos dires et à identifier l'auteur des faits. Vous devez fournir tous les documents en votre possession au moment du dépôt de plainte."
+      ],
+      "liste": [
+       "Certificats médicaux en cas de blessures",
+       "Captures d'écran de messages ou de transactions",
+       "Photos des dégradations ou des objets volés",
+       "Factures des biens endommagés ou disparus",
+       "Témoignages de personnes ayant assisté aux faits"
+      ]
+     },
+     {
+      "titre": "Différence entre plainte et main courante ?",
+      "paragraphes": [
+       "La plainte est réservée aux infractions pénales, des actes interdits par la loi. Elle déclenche une enquête judiciaire et peut mener à des poursuites contre l'auteur. La main courante sert seulement à signaler des faits qui ne sont pas des infractions pénales, comme des troubles de voisinage. Elle ne déclenche pas d'enquête sauf cas exceptionnel."
+      ],
+      "liste": [
+       "La plainte est pour une infraction pénale",
+       "La main courante est pour signaler des faits non pénaux",
+       "La plainte déclenche une enquête judiciaire",
+       "La main courante ne déclenche pas d'enquête sauf exception",
+       "Vous ne pouvez pas déposer de main courante pour des violences conjugales"
+      ]
+     },
+     {
+      "titre": "Quelles sont les suites de la plainte ?",
+      "paragraphes": [
+       "Le dépôt de plainte est gratuit et déclenche une enquête pénale confiée à la police ou à la gendarmerie. Les enquêteurs vérifient l'existence de l'infraction et cherchent à identifier l'auteur. À la fin de l'enquête, le procureur de la République peut classer l'affaire sans suite, proposer une mesure alternative, ouvrir une information judiciaire ou faire juger le suspect."
+      ],
+      "liste": [
+       "Enquête menée par la police ou la gendarmerie",
+       "Décision du procureur de la République",
+       "Possible classement sans suite",
+       "Possible jugement du suspect par le tribunal"
+      ]
+     },
+     {
+      "titre": "Délais pour porter plainte ?",
+      "paragraphes": [
+       "Vous devez respecter les délais de prescription pour que votre plainte puisse aboutir. Ces délais varient selon la gravité de l'infraction. Pour les contraventions, le délai est d'un an. Pour les délits comme le vol ou les coups et blessures, il est de 6 ans. Pour les crimes comme le viol ou le meurtre, il est de 20 ans. Certains délais sont réduits ou allongés pour des infractions spécifiques."
+      ],
+      "liste": [
+       "1 an pour les contraventions",
+       "6 ans pour les délits",
+       "20 ans pour les crimes",
+       "Délais particuliers pour certaines infractions",
+       "Pour un crime sur mineur, le délai commence à la majorité"
+      ]
+     }
+    ],
+    "tableau": {
+     "titre": "Récapitulatif des démarches de dépôt de plainte",
+     "entetes": [
+      "Situation",
+      "Que faire"
+     ],
+     "lignes": [
+      [
+       "Vous connaissez l'auteur des faits",
+       "Déposez plainte sur place ou par courrier au procureur de la République"
+      ],
+      [
+       "Vous ne connaissez pas l'auteur des faits",
+       "Déposez plainte en ligne sur masecurite.interieur.gouv.fr"
+      ],
+      [
+       "Vous êtes victime d'une arnaque sur internet",
+       "Utilisez la plateforme THESEE pour porter plainte en ligne"
+      ],
+      [
+       "Vous ne pouvez pas vous déplacer",
+       "Utilisez la visioplainte par vidéo si votre infraction est éligible"
+      ],
+      [
+       "Vous voulez seulement signaler des faits non pénaux",
+       "Déposez une main courante au commissariat ou à la gendarmerie"
+      ]
+     ]
+    },
+    "faq": [
+     {
+      "question": "Peut-on retirer une plainte après l'avoir déposée ?",
+      "reponse": "Vous pouvez demander le retrait de votre plainte, mais le procureur peut poursuivre l'enquête si l'infraction est avérée."
+     },
+     {
+      "question": "La plainte en ligne est-elle possible pour tous les types d'infractions ?",
+      "reponse": "Non, elle n'est possible que pour les atteintes aux biens quand vous ne connaissez pas l'auteur, ou pour les arnaques sur internet via THESEE."
+     },
+     {
+      "question": "Faut-il prendre rendez-vous pour déposer plainte au commissariat ?",
+      "reponse": "Vous pouvez prendre rendez-vous en ligne pour les situations non urgentes, pour éviter d'attendre sur place."
+     },
+     {
+      "question": "La main courante est-elle gratuite ?",
+      "reponse": "Oui, le dépôt d'une main courante est totalement gratuit, comme le dépôt de plainte."
+     },
+     {
+      "question": "Que se passe-t-il si les faits sont prescrits ?",
+      "reponse": "Votre plainte ne pourra pas aboutir, car les délais pour agir sont dépassés selon la gravité de l'infraction."
+     }
+    ]
+   },
+   "non_sourcees": [],
+   "pages": {
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/comment-porter-plainte": "Comment porter plainte ?\nEn fonction de votre situation, si vous êtes victime d'un vol (téléphone, portefeuille, …), de dégradations , d’un cambriolage … d’une arnaque sur internet ... Vous avez plusieurs services à votre disposition pour déposer une plainte, soit en ligne, soit en vous déplaçant.\nInformations mises à jour le\n10/11/2026\nPartager la page\nPartager sur Twitter\nPartager sur LinkedIn\nPartager sur Facebook\nPartager par mail\nUne orientation personnalisée\nQuelles que soient votre situation et l’infraction dont vous êtes victime, nous vous conseillons de consulter notre orienteur « Plainte et signalements ». Il vous accompagne jusqu’à la démarche à entreprendre. Il est classé par types d’infractions pour plus d'efficacité.\nLes démarches totalement dématérialisées\nDe nombreuses démarches peuvent être réalisées par internet, vous évitant ainsi de vous déplacer au commissariat de police ou dans une brigade de gendarmerie.\nDépôt de plainte en ligne\nAinsi, vous pouvez porter plainte en ligne pour toutes les atteintes aux biens dont vous ignorez l’identité de l’auteur, telles que :\nvol de téléphone, portefeuille, sac à main ;\nvol de carte bancaire ;\ncambriolage ;\nvol de véhicule ;\nvol avec violences ;\narnaques hors internet ;\ndégradations...\nJe porte plainte en ligne\nEn cas d'arnaques sur internet\nSi vous êtes victime d’une escroquerie sur internet, vous avez également la possibilité de porter plainte en ligne via la plateforme d'arnaques sur internet (THESEE) pour les infractions comme :\nle piratage de comptes (messagerie électronique ou réseaux sociaux) ;\nle faux acheteur, faux vendeur, fausse location ;\nle chantage en ligne avec demande d'argent ;\nla demande de rançon pour débloquer un ordinateur ( ransomware )…\nJe porte plainte pour des arnaques sur internet\nSe déplacer en commissariat ou en brigade de gendarmerie\nToutes les démarches pour porter plainte peuvent se réaliser en se déplaçant au commissariat de police ou dans une brigade de gendarmerie.\nPolice Rendez-vous\nVous pouvez également prendre rendez-vous en ligne avant de vous rendre en commissariat pour déposer votre plainte ou votre main courante, pour des situations non urgentes. Ce service vous permet de planifier votre déplacement et d'être pris en charge dès votre arrivée au commissariat. Je prends rendez-vous\nLes points d'accueil\nSi vous préférez vous rendre directement dans un commissariat ou une brigade de gendarmerie, consultez notre carte pour trouver les coordonnées des points d’accueil près de chez vous.\nJe trouve un point d'accueil\nL’objectif de l’ensemble de ces dispositifs est de faciliter le dépôt de plainte des victimes et d'améliorer leur prise en charge.\nÀ lire aussi\nFICHES PRATIQUES\nComment accompagner les victimes de violences conjugales ?\nLa main courante\nbtopofpage#resetFocus\">Haut de page\nJ'ai besoin d'aide",
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/main-courante": "La main courante\nVous souhaitez déposer une main courante auprès de la police ou de la gendarmerie, pour déclarer des faits sans porter plainte.\nInformations mises à jour le\n10/11/2026\nPartager la page\nPartager sur Twitter\nPartager sur LinkedIn\nPartager sur Facebook\nPartager par mail\nTranscription\nPlainte ou main courante\nCette vidéo n'a pas de son\nUne infraction pénale = plainte Pas d’infraction pénale = main courante (mais je veux informer les policiers de ma commune de certains faits)\nPlainte et après ? = ouverture d’une procédure judiciaire\nLes policiers mènent une enquête. Auditions, perquisitions, constatations et vérifications\nCertains actes seront accomplis selon les besoins de l’enquête.\nMain courante et après ? = pas de procédure judiciaire, sauf cas exceptionnel, l’auteur présumé des faits ne sera ni convoqué, ni informé du dépôt de la main courante.\nOù s’adresser : dans un commissariat de police ou une brigade de gendarmerie.\nQu'est-ce qu'une main courante ?\nVous pouvez déposer une main courante (également appelée déclaration d’usager) auprès de la police ou de la gendarmerie si vous souhaitez déclarer des faits que vous avez subis ou dont vous avez été témoin. Par exemple :\nLe départ de votre époux(se) ou partenaire de pacte civil de solidarité (pacs) du domicile.\nLa non-présentation d'enfant dans le cadre de l'exercice d'un droit de visite et d'hébergement malgré une décision de justice.\nDes bruits de voisinage.\nSignaler des faits\nContrairement à une plainte, le but de la main courante n'est pas d'engager des poursuites à l'encontre de l'auteur des faits , mais de signaler la nature et la date des faits.\nLe fait de déposer une ou plusieurs mains courantes concernant les mêmes faits répétés (par exemple : tapage nocturne, harcèlement, menace ...) peut servir en cas de plainte future.\nL 'auteur des faits n'aura pas connaissance de votre main courante et ne sera pas convoqué s’il ne s’agit pas d’une infraction pénale.\nMême en l'absence de plainte, le procureur de la République , informé d'une infraction dans une main courante, peut décider de lancer une enquête .\nLa main courante est un début de preuve , mais peut ne pas suffire car ce n'est qu'une simple déclaration de votre part. Vous aurez besoin de la compléter par d'autres éléments (témoignages, constat d'huissier, messages texte, messages vocaux...).\nVous pouvez demander une copie de la main courante ainsi enregistrée et la conserver.\nUne exception\nIl n’est pas possible de déposer une main courante dans le cadre de violences conjugales : une plainte sera privilégiée.\nÀ savoir\nIl est possible de déposer une main courante longtemps après les faits concernés . Cependant, si vous envisagez une action en justice, vous devez respecter le délai de prescription. Le dépôt d'une main courante n'interrompt pas le calcul de ce délai.\nPar exemple, en cas de délit, vous devez porter plainte dans le délai maximum de 6 ans après les faits, même si vous avez déposé une main courante entre-temps.\nUne main courante ne peut pas être modifiée après avoir été déposée. Au mieux, il est possible d’en faire une complémentaire.\nLe dépôt d’une main courante est gratuit .\nJe dépose une main courante\nRecommandé\nSe rendre au commissariat ou en gendarmerie\nTrouvez une unité proche de chez vous : créneaux de rendez-vous, adresse, téléphone, horaires et conditions d’accès.\nChargement…\nÀ lire aussi\nDÉMARCHES EN LIGNE\nLa plainte en ligne\nPlateforme numérique d'accompagnement des victimes de violences sexuelles, sexistes ou conjugales\nbtopofpage#resetFocus\">Haut de page\nJ'ai besoin d'aide",
+    "https://www.service-public.gouv.fr/particuliers/vosdroits/F1435": "Partager la page\nFacebook\nX\nLinkedin\nCourriel\nLien copié\nCe sujet vous intéresse ?\nAjoutez cette page à vos favoris et recevez un courriel\ndès que l’information « Porter plainte » est mise à jour.\nAjouter à mes favoris\nCe sujet a été ajouté à vos favoris\nVous recevrez un courriel dès que la page «\nPorter plainte\n» sera mise à jour.\nVous pouvez à tout moment supprimer votre abonnement dans\nmon compte > mes alertes\nVotre abonnement n’a pas pu être pris en compte.\nVous devez vous connecter à votre espace personnel afin de vous abonner à la mise à jour de cette page.\nPour vous abonner aux mises à jour des pages Service Public, vous devez activer votre\nespace personnel .\nVous serez alerté(e) par courriel dès que la page « Porter plainte » sera mise à jour significativement.\nLe lien vers cette page a été envoyé avec succès aux destinataires.\nPorter plainte\nVérifié le 08 juillet 2026 - Service Public / Direction de l'information légale et administrative (Premier ministre)\nAutres cas ?\nAutre cas : porter plainte pour une escroquerie sur internet\nVous êtes victime d'une infraction : titleContent et vous voulez porter plainte ? Nous vous présentons comment faire.\nInfographie - Comment déposer plainte ?\nOuvrir l’image dans une nouvelle fenêtre\nCas 1 Sur place\nOù ? En gendarmerie ou au commissariat de votre choix\nQue faut-il apporter ? Les justificatifs (certificat médical, capture d'écran, photos ...).\nQue faut-il conserver ?\nLe récépissé (preuve du dépôt de plainte).\nle procès-verbal de plainte (vos déclarations) remis sur demande.\nCas 2 En ligne\nOù ? Sur masecurite.interieur.gouv.fr\nDans quels cas ? Vous êtes victime d'une atteinte aux biens (vol, dégradation, escroquerie, délit de fuite...) ET vous ne connaissez pas l'auteur des faits.\nQue faut-il conserver ? Le récépissé (preuve du dépôt de plainte).\nCas 3 Par courrier\nOù ? À adresser au procureur de la République du tribunal judiciaire du lieu des faits ou du domicile de l'auteur des faits.\nQue faut-il écrire ?\n• Décrire les faits dans le courrier. Un modèle est disponible sur Service-Public.fr.\n• Joindre les justificatifs (certificat médical, capture d'écran, photos...)\nÀ savoir\nPour une fraude à la carte bancaire ou une escroquerie en ligne, utilisez les téléservices Perceval et Thesee, disponibles sur Service-Public.fr.\nComment déposer plainte ?\nTélécharger\nCas 1 Sur place\nOù ? En gendarmerie ou au commissariat de votre choix\nQue faut-il apporter ? Les justificatifs (certificat médical, capture d'écran, photos ...).\nQue faut-il conserver ?\nLe récépissé (preuve du dépôt de plainte).\nle procès-verbal de plainte (vos déclarations) remis sur demande.\nCas 2 En ligne\nOù ? Sur masecurite.interieur.gouv.fr\nDans quels cas ? Vous êtes victime d'une atteinte aux biens (vol, dégradation, escroquerie, délit de fuite...) ET vous ne connaissez pas l'auteur des faits.\nQue faut-il conserver ? Le récépissé (preuve du dépôt de plainte).\nCas 3 Par courrier\nOù ? À adresser au procureur de la République du tribunal judiciaire du lieu des faits ou du domicile de l'auteur des faits.\nQue faut-il écrire ?\n• Décrire les faits dans le courrier. Un modèle est disponible sur Service-Public.fr.\n• Joindre les justificatifs (certificat médical, capture d'écran, photos...)\nÀ savoir\nPour une fraude à la carte bancaire ou une escroquerie en ligne, utilisez les téléservices Perceval et Thesee, disponibles sur Service-Public.fr.\nVous pouvez vous déplacer dans un commissariat de police ou à la gendarmerie ou faire la démarche par courrier ou la faire en ligne (dans certains cas) ou, pour certaines infractions, en utilisant la visioplainte :\nSur place\nVous devez vous rendre dans un commissariat de police ou à la gendarmerie de votre choix.\nOù s’adresser ?\nCommissariat\nBrigade de gendarmerie\nÀ savoir\nLes services de police ou de gendarmerie sont obligés d'enregistrer votre plainte si vous êtes victime d'une infraction.\nLes officiers : titleContent et agents de police judiciaire : titleContent doivent recevoir votre plainte même si les faits ne relèvent pas de leur zone géographique de compétence.\nÀ la fin de votre audition par la police ou la gendarmerie, vous recevez un récépissé et une copie de votre plainte si vous la demandez .\nEn ligne\nLa plainte en ligne est possible uniquement dans certains cas.\nVous êtes victime d'une atteinte aux biens (vol, dégradation, escroquerie, délit de fuite...)\nVous ne connaissez pas l'auteur des faits\nVous pouvez utiliser le service de plainte en ligne lorsque vous êtes victime de l'une des infractions suivantes :\nVol, cambriolage\nAbus de confiance\nEscroquerie (sauf certaines arnaques commises sur internet)\nDélit de fuite (le fait, pour le conducteur d'un véhicule quelconque, de ne pas s'arrêter, sachant qu'il vient de causer ou d'occasionner un accident)\nDestruction, dégradation volontaire ou involontaire\nInfractions concernant le dépôt sauvage ou la collecte des ordures\nVente forcée par correspondance.\nLa plainte peut être effectuée en ligne à l'aide du service suivant :\nPlainte en ligne\nEn fonction des éléments déclarés, vous pouvez être contacté par un policier ou un gendarme pour venir compléter votre déclaration en commissariat ou en gendarmerie.\nVotre déclaration est traitée par un agent qui détermine si elle remplit les conditions pour faire l'objet d'un procès verbal de plainte.\nSi votre déclaration est acceptée, vous êtes informé qu'une copie numérique du procès-verbal de plainte est mise en ligne.\nSinon, vous recevez un mail vous indiquant le motif du rejet de votre déclaration.\nVous connaissez l'auteur des faits\nVous ne pouvez pas porter plainte en ligne . Vous devez déposer plainte sur place ou par courrier .\nVous êtes victime d'une arnaque sur internet (THESEE)\nVous pouvez déposer plainte en ligne sur THESEE uniquement dans les cas suivants :\nVous êtes victime d'un rançongiciel\nVotre messagerie électronique a été piratée et votre identité a été usurpée pour entrer en relation avec vos contacts\nVous êtes victime de phishing (hameçonnage)\nVous avez acheté sur un faux site commercial\nVous avez acheté auprès d'un faux vendeur sur un site de petites annonces ( escroquerie à la petite annonce )\nVous êtes victime de chantage\nVous êtes victime de chantage ou de menaces lors d'une relation amoureuse ou amicale sur internet .\nL'utilisation du service en ligne THESEE est recommandée, mais n'est pas une obligation . La police ou la gendarmerie ne peut pas vous imposer l'utilisation de cet outil.\nLa déclaration effectuée sur THESEE est par la suite transmise à la police nationale.\nAttention\nSi vous n'êtes pas dans un cas prévu par le service en ligne THESEE, vous ne pouvez pas porter plainte en ligne . Vous pouvez utiliser le service de plainte en ligne si vous ne connaissez pas l'auteur des faits ou bien déposer plainte sur place ou par courrier ou éventuellement par visioplainte.\nVous êtes victime d'une autre infraction\nVous ne pouvez pas porter plainte en ligne .\nVous devez déposer plainte sur place ou par courrier .\nPar courrier\nVous pouvez déposer plainte auprès du procureur de la République.\nPour cela, vous devez envoyer un courrier au tribunal judiciaire du lieu de l'infraction ou du domicile de l'auteur de l'infraction .\nOù s’adresser ?\nTribunal judiciaire ou tribunal de proximité\nVotre courrier doit préciser les éléments suivants :\nVotre état civil et vos coordonnées complètes (adresse et numéro de téléphone)\nRécit détaillé des faits, date et lieu de l'infraction\nNom de l'auteur supposé si vous le connaissez (sinon, la plainte sera déposée contre X)\nNom et adresse des éventuels témoins de l'infraction\nDescription et estimation provisoire ou définitive du préjudice\nVos documents de preuve : certificats médicaux, arrêts de travail, photographies, vidéos, factures diverses, constats...\nVous pouvez utiliser le modèle de courrier suivant :\nPorter plainte auprès du procureur de la République\nVous pouvez envoyer votre plainte par courrier ou la déposer directement à l'accueil du tribunal.\nPar visioplainte\nPour certaines infractions, vous pouvez déposer plainte auprès d'un policier ou d'un gendarme en visioconférence .\nLa visioplainte peut être réalisée depuis votre domicile ou dans un lieu où vous n’êtes pas exposé au regard des autres. Il nécessite une authentification depuis le portail FranceConnect. Votre ordinateur, tablette ou téléphone doit être équipé d'une caméra intégrée ou d'une webcam pour réaliser la visioplainte.\nVous choisissez un créneau de rendez-vous en fonction de votre emploi du temps et de la disponibilité du service à partir du service en ligne suivant :\nAttention\nLa visioplainte n’est pas possible pour toutes les infractions. Vous devez vérifier votre situation pour voir si votre infraction et la disponibilité du service le permet.\nPorter plainte par visioconférence\nVous pouvez porter plainte contre une personne physique : titleContent ou une personne morale (une entreprise, une association...).\nSi vous ne connaissez pas l'auteur des faits ou que vous n'êtes pas "
+   },
+   "illisibles": [],
+   "fautes": [],
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "logement-squatte-que-faire": {
+   "modele": "step-3.7-flash",
+   "brouillon": {
+    "titre": "Mon logement est squatté : que faire ?",
+    "description": "Guide pour réagir si votre logement est squatté : démarches, délais, erreurs à éviter, plainte, demande au préfet, procédure judiciaire.",
+    "reponse": "Vous devez d'abord signaler le squat à la police ou la gendarmerie, puis porter plainte pour violation de domicile. Deux démarches sont possibles : la procédure accélérée auprès du préfet, ou une procédure judiciaire avec un avocat. La trêve hivernale ne s'applique pas aux squatteurs.",
+    "faire": [
+     "Signalez immédiatement le squat à la police ou la gendarmerie.",
+     "Déposez plainte pour violation de domicile au commissariat.",
+     "Faites constater le squat par un commissaire de justice.",
+     "Envoyez votre demande au préfet avec les justificatifs.",
+     "Consultez un avocat gratuitement avant toute démarche."
+    ],
+    "eviter": [
+     "N'intervenez pas vous-même contre les squatteurs.",
+     "Ne forcez pas l'entrée du logement squatté.",
+     "N'oubliez pas de joindre les justificatifs à votre demande.",
+     "Ne tardez pas à signaler le squat aux autorités."
+    ],
+    "sections": [
+     {
+      "titre": "Qu'est-ce qu'un squat ?",
+      "paragraphes": [
+       "Squatter c'est occuper un logement sans l'accord du propriétaire. C'est illégal et puni par la loi. La trêve hivernale ne protège pas les squatteurs."
+      ],
+      "liste": [
+       "Occupation sans accord du propriétaire",
+       "Interdiction d'effraction ou de menace",
+       "Pas de trêve hivernale pour les squatteurs"
+      ]
+     },
+     {
+      "titre": "Quelles situations ne sont pas un squat ?",
+      "paragraphes": [
+       "Un locataire qui reste après la fin du bail sans payer loyer n'est pas un squatteur. Une personne hébergée qui refuse de partir non plus. La sous-location sans accord du propriétaire aussi n'est pas un squat."
+      ],
+      "liste": [
+       "Locataire qui reste après la fin du bail",
+       "Personne hébergée qui refuse de quitter",
+       "Sous-location sans accord du propriétaire"
+      ]
+     },
+     {
+      "titre": "Quelle procédure accélérée utiliser ?",
+      "paragraphes": [
+       "Si c'est votre résidence principale squattée, déposez plainte pour violation de domicile. Le préfet a 48 heures pour décider d'une mise en demeure. Les squatteurs ont 24 heures pour partir après ça."
+      ],
+      "liste": [
+       "Dépôt de plainte pour violation de domicile",
+       "Décision du préfet sous 48 heures",
+       "Mise en demeure de 24 heures pour les squatteurs"
+      ]
+     },
+     {
+      "titre": "Quelle procédure judiciaire utiliser ?",
+      "paragraphes": [
+       "Si la procédure accélérée n'est pas possible, prenez un avocat. Il saisira le juge des contentieux de la protection pour demander l'expulsion. Un commandement de quitter les lieux est délivré ensuite."
+      ],
+      "liste": [
+       "Saisine du juge par votre avocat",
+       "Signification du jugement aux squatteurs",
+       "Commandement de quitter les lieux sans délai"
+      ]
+     },
+     {
+      "titre": "Quels documents fournir ?",
+      "paragraphes": [
+       "Vous devez prouver vos droits sur le logement : titre de propriété, factures, avis d'imposition. Vous devez aussi prouver le squat : constat d'un commissaire de justice ou d'un officier de police."
+      ],
+      "liste": [
+       "Preuve de vos droits sur le logement",
+       "Constat de squat par un officier ou commissaire",
+       "Récépissé de dépôt de plainte"
+      ]
+     }
+    ],
+    "tableau": {
+     "titre": "Délais et démarches selon la situation",
+     "entetes": [
+      "Situation",
+      "Que faire"
+     ],
+     "lignes": [
+      [
+       "Résidence principale squattée",
+       "Plainte pour violation de domicile, demande au préfet sous 48h"
+      ],
+      [
+       "Logement secondaire squatté",
+       "Procédure judiciaire avec avocat, saisir le juge"
+      ],
+      [
+       "Meublé de tourisme squatté après contrat",
+       "Plainte, preuve de location, demande au préfet"
+      ],
+      [
+       "Refus de quitter après mise en demeure",
+       "Évacuation forcée par la police ou gendarmerie"
+      ],
+      [
+       "Refus de la demande au préfet",
+       "Saisine du juge pour obtenir l'expulsion"
+      ]
+     ]
+    },
+    "faq": [
+     {
+      "question": "Qui peut déposer plainte pour squat ?",
+      "reponse": "Le propriétaire, le locataire ou une personne agissant pour leur compte peut déposer plainte."
+     },
+     {
+      "question": "Quel délai a le préfet pour répondre ?",
+      "reponse": "Le préfet doit rendre sa décision sous 48 heures à réception de votre demande."
+     },
+     {
+      "question": "La trêve hivernale s'applique-t-elle aux squatteurs ?",
+      "reponse": "Non, la trêve hivernale ne s'applique pas aux squatteurs, l'évacuation est possible toute l'année."
+     },
+     {
+      "question": "Combien de temps les squatteurs ont-ils pour partir après la mise en demeure ?",
+      "reponse": "Pour une résidence principale, c'est 24 heures minimum. Pour les autres cas, c'est 7 jours minimum."
+     },
+     {
+      "question": "Que faire si le préfet refuse mon expulsion ?",
+      "reponse": "Vous pouvez saisir le juge des contentieux de la protection avec votre avocat pour demander l'expulsion."
+     }
+    ]
+   },
+   "non_sourcees": [],
+   "pages": {
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/habitation/comment-faire-logement-est-squatte": "Comment faire si mon logement est squatté ?\nVotre logement est squatté ? Des démarches existent afin d'obtenir l'expulsion ou l'évacuation forcée des squatteurs.\nInformations mises à jour le\n10/11/2026\nPartager la page\nPartager sur Twitter\nPartager sur LinkedIn\nPartager sur Facebook\nPartager par mail\nQu'est-ce que le squat ?\nSquatter (de l'anglais to squat : « occuper sans permission ») est le fait d'occuper un logement sans l'accord de son propriétaire, quels que soient les moyens employés pour le faire (effraction, menaces, contrainte). Il est illégal et puni par la loi. La trêve hivernale ne concerne pas les squats et ne protège donc pas les squatteurs.\nCe qui change depuis la loi Ripost\nDésormais, la loi n° 2026-798 du 18 août 2026 a élargi la procédure sur le squat, sont également concernés :\nLes meublés de tourisme dont les contrats ont expiré.\nLes locaux à usage commercial, agricole ou professionnel entrent dans le champ de la procédure, sauf si l’occupant y a établi son domicile.\nÀ noter : Lorsque le propriétaire ne peut apporter la preuve de son droit en raison de l'occupation, le représentant de l’État dans le département sollicite, dans un délai de 72 heures, l'administration fiscale pour établir ce droit.\nCe qui ne relève pas du squat\nUn locataire qui se maintient dans le logement après la fin du bail sans payer de loyer et sans l'accord du propriétaire.\nUne personne qui refuse de quitter les lieux après y avoir été hébergée par la personne qui y vit.\nLa sous-location : le locataire loue son logement à une autre personne sans l’autorisation du propriétaire.\nCes situations ne relèvent pas de la loi antisquat de 2025 , mais d'une procédure civile d'expulsion. Pour en savoir plus : consultez l'article Loyers impayés et expulsion du locataire par Service-public\nLes bons gestes\nVous constatez la présence d'un squat\nN'intervenez pas et signalez immédiatement le squat à la police ou la gendarmerie nationale ou bien à la police municipale. Dans tous les cas, une enquête devra être ouverte auprès du commissariat de police ou de la brigade de gendarmerie locale.\nIl n'est pas possible de forcer les squatteurs à libérer le logement ( art. 226-4-2 du code pénal). Il faut faire les démarches pour obtenir leur expulsion ou leur évacuation forcée.\nUne fois l’existence du squat avérée, deux démarches sont possibles.\nDeux démarches\n1 - La procédure accélérée : l’évacuation forcée\nDans le cas où les squatteurs ont pénétré dans votre domicile (résidence principale) vous devez porter plainte pour violation de domicile afin de pouvoir demander l’évacuation des squatteurs.\nQui peut déposer une plainte ?\nVous pouvez porter plainte si vous êtes : - propriétaire, locataire ou titulaire d'un droit d'occupation du domicile squatté ; - une personne agissant pour le compte de celle dont le domicile est squatté (par exemple, en cas d'absence prolongée).\nComment ?\nVous devrez vous rendre dans le commissariat ou la gendarmerie de votre choix pour porter plainte.\nQue se passe-t-il après le dépôt de plainte ?\nUn officier de police judiciaire établira un constat de squat et recueillera les identités des squatteurs. Il reviendra ensuite au préfet d'agir : sous 48 heures, il doit décider ou non de mettre en demeure les squatteurs de quitter le logement. Si le préfet décide de la mise en demeure, les squatteurs ont 24 heures pour quitter les lieux. Si les squatteurs n'ont pas quitté votre domicile dans le délai imparti, le préfet devra le faire évacuer par les policiers ou les gendarmes. Le procureur de la République peut décider d’engager des poursuites pénales en parallèle de l'expulsion.\nPourquoi la procédure a été refusée ?\nDeux motifs :\nLes conditions préalables ne sont pas réunies (dépôt de plainte, preuve du domicile, constat d'occupation, difficultés à collecter les pièces justificatives…).\nL'existence d'un motif impérieux d'intérêt général (présence d'enfants mineurs ou de personnes vulnérables – femmes enceintes, personnes âgées sans solution de relogement – ou en situation de précarité, nécessitant une protection sociale).\nEn cas de refus d'expulsion, le propriétaire peut envisager de demander une indemnisation.\n2 - La procédure devant le juge : l’expulsion\nLorsque la procédure accélérée n’est pas possible, ou bien qu'elle concerne un logement secondaire ou occasionnel , vous devez prendre un avocat qui saisira le tribunal pour autoriser l’expulsion des squatteurs.\nUne fois le jugement rendu, les squatteurs sont informés par le commissaire de justice de leur obligation de quitter le logement. S’ils ne respectent pas la décision de justice, le commissaire de justice les informe une seconde fois de leur obligation de quitter les lieux et, le cas échéant, demande au préfet le concours de la force publique pour procéder à l’expulsion.\nBon à savoir\nDans ces deux procédures, il est nécessaire de :\nProuver vos droits sur le logement squatté à l'aide de documents justificatifs (titre de propriété, factures, avis d'imposition).\nProuver également que le logement est squatté. Il est recommandé de faire appel à un commissaire de justice pour dresser un constat.\nPour aller plus loin, vous pouvez consulter les textes de référence : code des procédures civiles d’exécution : articles L412-1 à L412-8 .\nJe porte plainte\nRecommandé\nSe rendre au commissariat ou en gendarmerie\nTrouvez une unité proche de chez vous : créneaux de rendez-vous, adresse, téléphone, horaires et conditions d’accès.\nChargement…\nÀ lire aussi\nDÉMARCHE EN LIGNE\nL'Opération Tranquillité Vacances (OTV)\nFICHE PRATIQUE\nCambriolage : comment réagir et limiter les risques ?\nbtopofpage#resetFocus\">Haut de page\nJ'ai besoin d'aide",
+    "https://www.service-public.gouv.fr/particuliers/vosdroits/F35254": "Partager la page\nFacebook\nX\nLinkedin\nCourriel\nLien copié\nCe sujet vous intéresse ?\nAjoutez cette page à vos favoris et recevez un courriel\ndès que l’information « Que faire quand des squatteurs occupent un logement ? » est mise à jour.\nAjouter à mes favoris\nCe sujet a été ajouté à vos favoris\nVous recevrez un courriel dès que la page «\nQue faire quand des squatteurs occupent un logement ?\n» sera mise à jour.\nVous pouvez à tout moment supprimer votre abonnement dans\nmon compte > mes alertes\nVotre abonnement n’a pas pu être pris en compte.\nVous devez vous connecter à votre espace personnel afin de vous abonner à la mise à jour de cette page.\nPour vous abonner aux mises à jour des pages Service Public, vous devez activer votre\nespace personnel .\nVous serez alerté(e) par courriel dès que la page « Que faire quand des squatteurs occupent un logement ? » sera mise à jour significativement.\nLe lien vers cette page a été envoyé avec succès aux destinataires.\nQue faire quand des squatteurs occupent un logement ?\nVérifié le 20 août 2026 - Service Public / Direction de l'information légale et administrative (Premier ministre)\nSquatter un lieu d’habitation est le fait d'entrer dans un domicile par effraction : titleContent , tromperie, menace ou violence, pour l'occuper sans autorisation du propriétaire. Il peut aussi s’agir de réserver un meublé de tourisme : titleContent et d’y rester malgré la fin de la location. Il est interdit de forcer par soi-même les squatteurs à quitter les lieux : vous devez engager des démarches pour obtenir leur expulsion ou évacuation forcée. Nous vous expliquons comment faire.\nAttention\nLe locataire qui se maintient dans le logement après la fin du bail et sans l'accord du propriétaire, la personne qui refuse de quitter le logement après y avoir été hébergée par la personne qui y vit, le sous-locataire qui se maintient dans le logement après la fin du contrat de sous-location non autorisé par le propriétaire ne sont pas considérés comme squatteurs .\nNous vous présentons les 2 cas de figure : entrée par effraction (ou menace ou contrainte) et maintien dans un meublé de tourisme.\nEntrée par effraction, menace ou contrainte\nLe fait de squatter une résidence principale ou une résidence secondaire meublée est puni :\nPour être entré dans le logement, de 3 ans d'emprisonnement et de 45 000 € d'amende\nEt, pour avoir occupé ce logement, de 3 ans d'emprisonnement et de 45 000 € d'amende.\nLe fait de dégrader le logement est puni de 2 ans d'emprisonnement et de 30 000 € d'amende.\nÀ savoir\nEn cas de squat, la trêve hivernale : titleContent ne s'applique pas. L’expulsion ou l’évacuation forcée du squatteur peut avoir lieu quelle que soit la période de l'année.\nPour obtenir l’expulsion ou l’évacuation forcée du squatteur, 2 types de démarches sont possibles : la procédure accélérée ou, sinon, la procédure devant le juge.\nRépondez aux questions successives et les réponses s’afficheront automatiquement\nProcédure accélérée\nLa personne dont le domicile est squatté (locataire ou propriétaire occupant) ou une personne agissant pour son compte ou le propriétaire du logement squatté peut demander l'évacuation forcée des squatteurs.\nPour cela, le demandeur doit d’abord :\nPorter plainte pour violation de domicile au commissariat de police ou à la gendarmerie\nProuver que le logement est son domicile ou sa propriété , par exemple à l'aide de factures, de documents fiscaux, d'une attestation fournie par un voisin. Si le propriétaire ne peut pas prouver son droit de propriété du fait qu'il n'a plus accès au logement, le préfet de département, dans un délai de 72 heures, demande à l'administration fiscale de lui indiquer à qui appartient le logement squatté.\nFaire constater par un officier de police judiciaire ou par le maire ou par un commissaire de justice (anciennement huissier de justice), que le logement est squatté (introduction par manoeuvres, menaces, voies de fait ou contrainte, et maintien dans les lieux).\nAvant de lancer la procédure :\nIl est possible de prendre conseil gratuitement auprès d'un avocat .\nIl est possible de contacter un commissaire de justice pour qu'il donne des conseils et aide dans cette procédure. Ses honoraires sont libres et sont à la charge du demandeur. Il doit lui remettre un devis personnalisé avant d'intervenir.\nOù s’adresser ?\nCommissariat\nBrigade de gendarmerie\nMairie\nCommissaire de justice (anciennement huissier de justice et commissaire-priseur judiciaire)\nEnsuite , le demandeur doit s’adresser au préfet de département pour que celui-ci mette en demeure les squatteurs de quitter le logement. Pour cela, il doit lui envoyer une demande de mise en demeure. Il doit joindre à sa demande les justificatifs suivants :\nRécépissé du dépôt de plainte,\nCopie de la preuve que le logement est son domicile ou sa propriété,\nCopie du constat attestant que le logement est squatté.\nÀ savoir\nLe demandeur peut charger un avocat de rédiger la demande de mise en demeure à envoyer au préfet de département.\nOù s’adresser ?\nPréfecture\nPréfecture de région - Île-de-France et Paris\nLe préfet de département prend sa décision en tenant compte de la situation personnelle et familiale du squatteur. Il doit rendre sa décision dans un délai de 48 heures, à partir de la réception de la demande.\nÀ savoir\nEn cas de refus, le préfet de département doit indiquer le motif de ce refus.\nLa mise en demeure : titleContent indique le délai dans lequel les squatteurs ont l’obligation de quitter le logement. Dans le cas d’un domicile squatté, le délai est d’au moins 24 heures, mais dans les autres cas, le délai est de 7 jours minimum.\nLa mise en demeure est :\nnotifiée : titleContent aux squatteurs,\naffichée en mairie et sur l'immeuble concerné,\nnotifiée au demandeur (facultatif).\nSi les squatteurs ne libèrent pas les lieux dans le délai prévu , le préfet de département doit faire évacuer le logement sans délai par la force publique, sauf si le demandeur s'y est opposé.\nRappel\nDans le cas de squatteurs, la trêve hivernale : titleContent ne s'applique pas. Leur évacuation forcée peut avoir lieu tout au long de l'année.\nDevant le juge\nLe propriétaire peut demander l'expulsion des squatteurs.\nPour cela, il doit d’abord :\nPorter plainte pour violation de domicile au commissariat de police ou à la gendarmerie\nPrendre un avocat qui saisira le juge (il s'agit de demander au juge d'autoriser l'expulsion des squatteurs et de les condamner à payer une indemnité d'occupation des lieux)\nProuver que le logement lui appartient (titre de propriété, documents fiscaux, factures...).\nProuver que le logement est squatté (introduction par manoeuvres, menaces, voies de fait ou contrainte, et maintien dans les lieux). Pour cela, il est recommandé de charger un commissaire de justice de se rendre sur les lieux pour dresser un constat et identifier si possible au moins 1 des squatteurs (en les interrogeant, en relevant leur nom sur la boîte aux lettres...).\nL'avocat doit saisir en référé : titleContent le juge des contentieux de la protection dont dépend le logement squatté.\nÀ savoir\nSi aucun squatteur n'est connu (situation très rare), l'avocat peut saisir le juge par requête : titleContent .\nLe propriétaire doit ensuite charger un commissaire de justice de transmettre aux squatteurs une convocation à l'audience ( assignation : titleContent ).\nÀ noter\nLors de l'audience, le propriétaire a le droit d'obtenir l'expulsion des squatteurs, sans entrer dans une discussion sur le droit au respect de leur vie privée et familiale, ni de leur droit à occuper un logement décent.\nLe propriétaire doit charger un commissaire de justice de signifier : titleContent aux squatteurs le jugement rendu.\nSi les squatteurs ne quittent pas le logement dans le mois qui suit la signification , le propriétaire doit charger un commissaire de justice de délivrer aux squatteurs un commandement de quitter les lieux .\nDès que le commissaire de justice a délivré le commandement de quitter les lieux , les squatteurs doivent quitter le logement, ils ne peuvent bénéficier d'aucun délai.\nDans le cas où les squatteurs resteraient tout de même dans le logement, le commissaire de justice doit demander au préfet de département le concours de la force publique pour les expulser du logement.\nRappel\nDans le cas de squatteurs, la trêve hivernale : titleContent ne s'applique pas. Leur expulsion peut avoir lieu tout au long de l'année.\nMaintien dans le meublé de tourisme\nPour obtenir l’expulsion ou l’évacuation forcée du squatteur, 2 types de démarches sont possibles : la procédure accélérée ou, sinon, la procédure devant le juge.\nProcédure accélérée\nLa personne dont le domicile est squatté (locataire ou propriétaire occupant) ou une personne agissant pour son compte ou le propriétaire du logement squatté peut demander l'évacuation forcée des squatteurs.\nPour cela, le demandeur doit d’abord :\nPorter plainte pour violation de domicile au commissariat de police ou à la gendarmerie\nProuver que le logement est son domi"
+   },
+   "illisibles": [],
+   "fautes": [],
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  }
+ },
+ "echecs": {
+  "delit-de-fuite-que-faire": "JSONDecodeError Expecting ',' delimiter: line 1 column 3382 (char 3381)",
+  "arnaque-voix-clonee-ia-que-faire": "JSONDecodeError Expecting ',' delimiter: line 1 column 3785 (char 3784)",
+  "demarchage-domicile-arnaques-que-faire": "ValueError substring not found",
+  "operation-tranquillite-vacances-absence": "JSONDecodeError Expecting ',' delimiter: line 1 column 2707 (char 2706)",
+  "fraude-carte-bancaire-que-faire": "JSONDecodeError Expecting ',' delimiter: line 1 column 3689 (char 3688)",
+  "violences-conjugales-preparer-depart": "ValueError statut success None contenu vide"
+ }
+}
