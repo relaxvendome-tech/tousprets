@@ -4444,7 +4444,7 @@ URL : https://tousprets.fr/orage-violent-foudre-tornade.html · Rubrique : Catas
 
 Les orages peuvent provoquer foudre, grêle, rafales, pluies intenses et, plus rarement, tornades. En cas de vigilance orange ou rouge, mettez-vous à l'abri dans un bâtiment en dur, limitez vos déplacements et suivez les consignes des autorités. Cette fiche rappelle les réflexes à adopter avant, pendant et après l'événement.
 
-Mis à jour le 23 décembre 2026 Sources : Météo-France
+Mis à jour le 23 décembre 2026 Sources : Météo-France ; Sécurité civile
 
 ### L'essentiel
 
@@ -4511,6 +4511,10 @@ La meilleure protection consiste à rejoindre rapidement un bâtiment en dur. En
 - Accroupissez-vous, pieds joints. Cette position réduit la surface de contact avec le sol. Elle limite le risque de foudroiement par tension de pas. Elle ne protège pas en cas d’impact direct. Ce n’est qu’une solution d’attente. La priorité reste de rejoindre un bâtiment en dur ou un véhicule fermé. Ne vous allongez pas et ne vous appuyez pas contre un mur.
 
 - Isolez-vous du sol avec un objet tel qu'un sac à dos, un sac de couchage ou un rouleau de corde posé à terre.
+
+- En groupe, gardez plus de 3 mètres entre vous. La foudre peut passer d’une personne à l’autre.
+
+Des crépitements dans l’air ou des lueurs bleues ou violettes annoncent un danger immédiat. Vous pouvez toucher une personne foudroyée sans risque : appelez le 112 et commencez les gestes de secours.
 
 En montagne, évitez les crêtes et les sommets. Si vous êtes en altitude, redescendez le plus bas et le plus vite possible, à distance du matériel métallique (piolet, crampons, bâtons).
 
@@ -4591,6 +4595,8 @@ Considérez-le comme dangereux, ne le touchez pas et restez à distance, y compr
 ### Sources officielles
 
 - Météo-France — Orages : quels dangers et comment s’en protéger ?
+
+- Sécurité civile (ministère de l’Intérieur) — Premiers secours en équipe, références nationales de juillet 2026 : accidents liés à la foudre (PDF, p. 321)
 
 Préparer mon kit dans l'appli gratuite
 
@@ -9658,7 +9664,7 @@ URL : https://tousprets.fr/emeutes-violences-urbaines-couvre-feu.html · Rubriqu
 
 Lorsque des violences urbaines perturbent votre secteur, évitez les rassemblements présentant un danger et reportez les déplacements non indispensables. Consultez les informations de votre préfecture et respectez les restrictions en vigueur. En présence d'un incendie, d'une menace immédiate ou d'une urgence médicale, contactez les services compétents depuis un emplacement sûr.
 
-Mis à jour le 8 décembre 2026 Sources : Ministère de l'Intérieur ; Police nationale ; Gendarmerie nationale ; Service Public ; Préfectures
+Mis à jour le 8 décembre 2026 Sources : Gouvernement
 
 ### L'essentiel
 
@@ -9671,6 +9677,8 @@ Mis à jour le 8 décembre 2026 Sources : Ministère de l'Intérieur ; Police na
 - Respectez les périmètres de sécurité et les déviations
 
 - Consultez le texte applicable et les communications de votre préfecture
+
+- Si vos biens sont abîmés, portez plainte avant de déclarer le sinistre à votre assureur
 
 - Éloignez-vous des ouvertures exposées si des violences surviennent
 
@@ -9778,6 +9786,26 @@ Lors de votre appel, indiquez votre localisation précise, la nature du danger e
 
 Après la fin des perturbations, vérifiez la réouverture des voies et des services avant de reprendre vos déplacements habituels.
 
+### Voiture brûlée, commerce pillé : comment être indemnisé ?
+
+- Portez plainte. C’est obligatoire avant de déclarer le sinistre à votre assureur.
+
+- Déclarez le sinistre. Le délai est écrit dans votre contrat. Après les violences d’octobre 2026, les assureurs l’ont porté à 30 jours, à titre exceptionnel.
+
+- Refusez les sociétés de recours payantes. Le Gouvernement décrit cette activité comme illégale et abusive. Une association d’aide aux victimes vous aide gratuitement : appelez le 116 006, tous les jours de 9 h à 20 h.
+
+Qui paie les dégâts après des violences urbaines ?
+
+Dégât | Qui paie et à quelle condition
+
+Voiture brûlée ou abîmée | Votre assurance auto, avec la garantie incendie ou « dommages tous accidents ». Ces garanties sont facultatives.
+
+Voiture brûlée, assurance au tiers sans garantie incendie | La commission d’indemnisation des victimes d’infractions (Civi) : 4 857 € au plus, si vos ressources ne dépassent pas 29 149,50 € par an.
+
+Immeuble ou commerce dégradé, pillé | L’assurance des locaux, avec la garantie « émeutes et mouvements populaires ».
+
+Fermeture du commerce | L’assurance professionnelle, avec la garantie facultative « perte d’exploitation ».
+
 ### Questions fréquentes
 
 Faut-il rester chez soi pendant des violences urbaines ?
@@ -9799,6 +9827,18 @@ Appelez le 17 ou le 112 depuis un emplacement sûr lorsqu'une menace immédiate 
 Comment vérifier une annonce de restriction de circulation ?
 
 Recherchez une confirmation auprès de la préfecture, de la commune ou des services publics compétents. Vérifiez que l'information concerne votre secteur et qu'elle est toujours valable. Une photographie d'un ancien arrêté ou un message transféré ne constitue pas une confirmation suffisante.
+
+Voiture brûlée pendant une émeute : qui rembourse ?
+
+Votre assurance, si le contrat comprend la garantie incendie ou « dommages tous accidents ». Portez plainte avant de déclarer le sinistre. Sans cette garantie, la commission d’indemnisation des victimes d’infractions (Civi) peut verser jusqu’à 4 857 €, si vos ressources ne dépassent pas 29 149,50 € par an. Source : Gouvernement
+
+Mon commerce a été pillé : l’assurance rembourse-t-elle la fermeture ?
+
+Seulement si vous avez la garantie « perte d’exploitation », qui est facultative. Les dégâts et le pillage relèvent de la garantie « émeutes et mouvements populaires ». Portez plainte avant de déclarer le sinistre. Source : Gouvernement
+
+### Sources officielles
+
+- Gouvernement — Victimes des violences, dégradations et pillages : la déclaration de sinistre et d’indemnisation (27 octobre 2026)
 
 Préparer mon kit dans l'appli gratuite
 
@@ -19439,7 +19479,7 @@ Faites immédiatement alerter les secours et demandez qu'un défibrillateur auto
 
 Si vous maîtrisez les insufflations, alternez 30 compressions et 2 insufflations. Si vous ne pouvez pas effectuer les insufflations, poursuivez les compressions thoraciques.
 
-Dès qu'un défibrillateur est disponible, mettez-le en marche et suivez ses instructions vocales. Ne touchez pas la victime pendant l'analyse du rythme cardiaque ou la délivrance d'un choc. Reprenez les compressions selon les indications de l'appareil.
+Dès qu'un défibrillateur est disponible, mettez-le en marche et suivez ses instructions vocales. Avec ou sans choc, reprenez ensuite le massage tout de suite, sans attendre la voix de l’appareil. Ne touchez pas la victime pendant l'analyse du rythme cardiaque ou la délivrance d'un choc. Reprenez les compressions selon les indications de l'appareil.
 
 Poursuivez les gestes jusqu'au relais des secours, à la reprise d'une respiration normale ou si vous êtes physiquement incapable de continuer.
 
@@ -21386,7 +21426,7 @@ URL : https://tousprets.fr/malaise-vagal-que-faire.html · Rubrique : Gestes de 
 
 Devant un malaise évoquant un malaise vagal, aidez la personne à s’allonger pour prévenir une chute et laissez-la au repos. Vérifiez son état de conscience et sa respiration. Demandez un avis médical au 15, particulièrement si le malaise est inhabituel ou accompagné de symptômes inquiétants. Une perte de connaissance ne doit jamais être considérée automatiquement comme bénigne.
 
-Mis à jour le 23 décembre 2026 Sources : Croix-Rouge française
+Mis à jour le 23 décembre 2026 Sources : Sécurité civile ; Croix-Rouge française
 
 ### L'essentiel
 
@@ -21440,6 +21480,18 @@ Selon l’Assurance maladie, une syncope dure généralement quelques secondes �
 
 Ne forcez pas la personne à boire ou à manger pendant le malaise.
 
+### Trois gestes pour éviter de s’évanouir
+
+Vous faites souvent des malaises vagaux et vous sentez venir le suivant ? Les signes habituels sont un étourdissement, des nausées, des sueurs, une sensation de chaleur ou des points noirs devant les yeux. Allongez-vous. Si vous ne pouvez pas tout de suite, par exemple dans un bus ou un train, faites vous-même l’un de ces gestes :
+
+- Croiser les jambes, le plus efficace : allongé, ou debout contre un mur, croisez les jambes et tendez-les. Serrez les fesses et le ventre.
+
+- S’accroupir : baissez la tête, comme pour la mettre entre vos genoux.
+
+- Tirer sur ses mains : accrochez vos deux mains par les doigts. Écartez les coudes et tirez fort, comme pour séparer vos mains.
+
+Continuez le geste une fois allongé. Il ne remplace pas la position allongée.
+
 ### Que faire si la personne perd connaissance ?
 
 Si la victime ne répond plus, libérez ses voies aériennes, puis vérifiez si elle respire normalement pendant 10 secondes au maximum., conformément aux recommandations de premiers secours.
@@ -21482,7 +21534,13 @@ Un malaise vagal peut-il révéler un problème cardiaque ?
 
 Certains malaises d’origine cardiaque ressemblent initialement à un malaise vagal. Seule une évaluation médicale permet d’en déterminer la cause. Une douleur thoracique, des palpitations ou un malaise pendant un effort doivent particulièrement alerter.
 
+Comment éviter de s’évanouir quand on sent venir un malaise vagal ?
+
+Allongez-vous. Si c’est impossible tout de suite, croisez les jambes, tendez-les et serrez les fesses et le ventre. C’est le geste le plus efficace. Vous pouvez aussi vous accroupir, tête baissée entre les genoux. Continuez une fois allongé. Source : Sécurité civile
+
 ### Sources officielles
+
+- Sécurité civile (ministère de l’Intérieur) — Premiers secours citoyen, références nationales de juillet 2026 : malaises et manœuvres physiques (PDF, p. 40 et 42)
 
 - Croix-Rouge française — Comment reconnaître un malaise vagal et y réagir ?
 
@@ -21495,7 +21553,7 @@ URL : https://tousprets.fr/defibrillateur-trouver-proximite.html · Rubrique : G
 
 Les défibrillateurs automatisés externes, ou DAE, sont notamment installés dans des lieux publics, des équipements sportifs et certains commerces. La base nationale Géo’DAE recense leur localisation et leurs conditions d’accès. En présence d’un arrêt cardiaque, appelez immédiatement les secours, commencez les compressions thoraciques et demandez à un témoin d’apporter un défibrillateur sans interrompre la réanimation.
 
-Mis à jour le 8 décembre 2026 Sources : Ministère de la Santé
+Mis à jour le 8 décembre 2026 Sources : Ministère de la Santé ; Sécurité civile
 
 ### L'essentiel
 
@@ -21545,7 +21603,7 @@ Chez l’adulte, effectuez 100 à 120 compressions par minute au centre de la po
 
 - Ne touchez pas la victime pendant l’analyse et le choc.
 
-- Reprenez les compressions selon les indications de l’appareil.
+- Avec ou sans choc, reprenez les compressions tout de suite, sans attendre la voix de l’appareil.
 
 ### Comment anticiper une urgence cardiaque ?
 
@@ -21568,6 +21626,8 @@ Non. Certains appareils se trouvent dans des bâtiments fermés en dehors des ho
 ### Sources officielles
 
 - Ministère de la Santé — Les défibrillateurs automatisés externes (DAE)
+
+- Sécurité civile (ministère de l’Intérieur) — Premiers secours citoyen, références nationales de juillet 2026 : arrêt cardiaque (PDF, p. 26)
 
 Préparer mon kit dans l'appli gratuite
 
@@ -22851,7 +22911,7 @@ URL : https://tousprets.fr/accident-route-que-faire.html · Rubrique : Accidents
 
 En cas d’accident de voiture, protégez les lieux (feux de détresse, gilet, personnes valides à l’abri), alertez le 112 ou le 18 s’il y a des blessés, puis secourez sans déplacer les victimes, sauf danger immédiat. Sans blessé, remplissez un constat à l’écart de la circulation et déclarez l’accident à votre assureur sous cinq jours ouvrés.
 
-Mis à jour le 23 décembre 2026 Sources : Service Public
+Mis à jour le 23 décembre 2026 Sources : Sécurité civile ; Service Public
 
 ### L'essentiel
 
@@ -22893,7 +22953,13 @@ Lorsqu’un accident survient, la circulation représente souvent un danger supp
 
 - Éloignez les personnes valides de la circulation.
 
-- Placez le triangle de présignalisation à au moins 30 mètres en amont du véhicule immobilisé lorsque cette opération peut être réalisée sans danger ; sur autoroute, ne vous exposez pas au trafic pour installer le triangle.
+- Placez le triangle de présignalisation à au moins 30 mètres en amont du véhicule immobilisé si vous pouvez le faire sans danger. N’en installez pas sur autoroute ni sur voie rapide.
+
+- Faites prévenir les conducteurs des deux côtés de l’accident, à 150 ou 200 mètres, depuis le bas-côté. Une lampe ou un linge blanc suffit.
+
+- Coupez le contact des véhicules accidentés et serrez le frein à main. Éloignez la carte ou la clé sans contact à plus de 5 mètres.
+
+- Ne fumez pas et ne laissez personne fumer à proximité.
 
 Sur autoroute, privilégiez la mise à l’abri derrière les dispositifs de retenue. Sortez du véhicule du côté opposé à la circulation lorsque cela est possible. Ne vous exposez pas au trafic pour installer un triangle. La protection des personnes reste prioritaire sur celle des véhicules et des biens matériels. Si une victime inconsciente respire après un traumatisme, laissez-la sur le dos. Surveillez continuellement sa respiration et appliquez les consignes des secours. En cas de vomissement, tournez-la sur le côté en limitant les mouvements de la colonne vertébrale. Si elle ne respire pas normalement, commencez la RCP et faites chercher un défibrillateur.
 
@@ -22998,6 +23064,10 @@ Dans les cinq jours ouvrés après l'accident, sauf délai plus favorable prévu
 Que faire si l’autre conducteur refuse de signer le constat ?
 
 Notez son immatriculation, relevez les coordonnées des témoins, mentionnez le refus dans la rubrique « Observations » et déclarez tout de même l’accident à votre assureur.
+
+### Sources officielles
+
+- Sécurité civile (ministère de l’Intérieur) — Premiers secours en équipe, références nationales de juillet 2026 : protection d’un accident de la route (PDF, p. 40)
 
 Préparer mon kit dans l'appli gratuite
 
@@ -39434,7 +39504,7 @@ URL : https://tousprets.fr/dialyse-interruption-soins-urgence.html · Rubrique :
 
 Si une séance de dialyse ne peut pas être réalisée, contactez immédiatement votre centre ou votre néphrologue pour organiser sa continuité. N'attendez pas l'apparition de complications. En cas d'essoufflement important, de palpitations ou de malaise, faites appeler le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
-Mis à jour le 8 décembre 2026 Sources : Assurance Maladie ; Société francophone de néphrologie, dialyse et transplantation ; France Rein ; Hospices civils de Lyon ; Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises
+Mis à jour le 8 décembre 2026 Sources : ARS Île-de-France
 
 ### L'essentiel
 
@@ -39530,6 +39600,8 @@ En cas de coupure électrique, de panne du générateur ou du cycleur, ou d'inte
 
 - Ne tentez pas de réparer vous-même le circuit médical.
 
+Si une coupure est annoncée, prévoyez votre séance en dehors des heures de coupure, avec votre équipe de dialyse. Notez son numéro d’astreinte sur papier et gardez votre téléphone chargé. Si le courant s’arrête pendant la séance, appelez-la. Pour une urgence pendant un délestage, préférez le 112.
+
 Certaines personnes pratiquant une dialyse péritonéale automatisée disposent d'un protocole permettant des échanges manuels. Cette solution ne doit être utilisée que si elle a été prescrite et enseignée préalablement.
 
 Une coupure d'eau peut également compromettre certaines modalités d'hémodialyse à domicile. N'alimentez jamais un dispositif avec une eau non conforme aux exigences du matériel.
@@ -39609,6 +39681,10 @@ Un liquide trouble peut signaler une infection péritonéale. Contactez immédia
 Peut-on effectuer une dialyse péritonéale manuelle sans formation ?
 
 Non. Les échanges manuels nécessitent un protocole médical, du matériel adapté et une formation préalable aux techniques d'asepsie. Si votre cycleur tombe en panne, appliquez uniquement la solution de remplacement enseignée par votre équipe et contactez son service d'assistance.
+
+### Sources officielles
+
+- Agence régionale de santé Île-de-France — Note aux structures de dialyse à domicile : délestage électrique (PDF)
 
 Préparer mon kit dans l'appli gratuite
 
@@ -48558,7 +48634,7 @@ URL : https://tousprets.fr/laver-linge-sans-electricite.html · Rubrique : Eau p
 
 Pendant une coupure électrique prolongée, le lavage manuel permet d’entretenir les vêtements et le linge de maison. Utilisez une bassine, de l’eau adaptée et une lessive prévue pour le lavage à la main. Privilégiez les sous-vêtements, les chaussettes et le linge des personnes dépendantes. Séparez les textiles fortement souillés et assurez un séchage complet avant leur rangement.
 
-Mis à jour le 8 décembre 2026 Sources : OMS ; Assurance maladie ; ANSES ; Solidarités International
+Mis à jour le 8 décembre 2026 Sources : ADEME ; ANSES
 
 ### L'essentiel
 
@@ -48610,7 +48686,7 @@ Réservez prioritairement l’eau potable à la boisson, aux repas et aux usages
 
 - Essorez sans endommager les fibres.
 
-Respectez le dosage indiqué par le fabricant.
+Respectez la dose indiquée par le fabricant. Trop de lessive ne lave pas mieux.
 
 ### Comment traiter le linge d’une personne malade ?
 
@@ -48632,11 +48708,17 @@ Oui, pour le linge courant, avec une lessive adaptée et un lavage soigneux. L�
 
 Peut-on laver ses vêtements avec de l’eau de pluie ?
 
-En France, le lavage du linge avec de l’eau de pluie est autorisé sous certaines conditions sanitaires et techniques. N’utilisez pas directement une eau provenant d’une cuve de récupération ordinaire non adaptée à cet usage. Respectez les exigences applicables à l’installation, à la qualité de l’eau et à son entretien. Une eau de pluie récupérée sans dispositif adapté ne garantit pas un lavage sûr. Vérifiez la réglementation et les éventuelles restrictions locales.
+En France, le lavage du linge avec de l’eau de pluie est autorisé sous certaines conditions sanitaires et techniques. N’utilisez pas directement une eau provenant d’une cuve de récupération ordinaire non adaptée à cet usage. Respectez les exigences applicables à l’installation, à la qualité de l’eau et à son entretien. Une eau de pluie récupérée sans dispositif adapté ne garantit pas un lavage sûr. L’Anses la déconseille pour le linge des personnes qui ont une maladie de peau ou un risque d’allergie cutanée. Vérifiez la réglementation et les éventuelles restrictions locales.
 
 Faut-il ajouter de la Javel à chaque lessive manuelle ?
 
 Non. Une lessive adaptée suffit généralement à l’entretien courant. La désinfection doit répondre à un besoin sanitaire identifié. Respectez les instructions du produit et ne mélangez jamais la Javel avec du vinaigre ou un autre nettoyant.
+
+### Sources officielles
+
+- Ademe — Entretien du linge : 10 conseils santé et environnement
+
+- Anses — Utilisation de l’eau de pluie pour le lavage du linge chez les particuliers
 
 Préparer mon kit dans l'appli gratuite
 
@@ -63029,6 +63111,8 @@ Une information vous semble fausse ou dépassée ? Écrivez-nous en précisant l
 ### Journal des corrections
 
 Les corrections de fond apportées aux contenus, d’après l’historique des modifications du site. Les changements de présentation n’y figurent pas. Vous avez repéré une erreur ? Utilisez le lien « Signaler une erreur » présent sur chaque page.
+
+- 24 décembre 2026 : Violences urbaines : ajout des démarches d’indemnisation publiées par le Gouvernement en octobre 2026.
 
 - 24 décembre 2026 : Dent cassée ou tombée : nous conseillions aussi le sérum physiologique pour garder la dent. Les références nationales de secourisme de juillet 2026 le déconseillent. Gardez-la dans du film alimentaire, du lait de vache ou la salive de la personne.
 

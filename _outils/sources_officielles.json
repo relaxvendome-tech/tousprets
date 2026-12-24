@@ -729,6 +729,11 @@
    "org": "Ministère de la Santé",
    "titre": "Les défibrillateurs automatisés externes (DAE)",
    "url": "https://sante.gouv.fr/les-defibrillateurs-automatises-externes-dae"
+  },
+  {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Premiers secours citoyen, références nationales de juillet 2026 : arrêt cardiaque (PDF, p. 26)",
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf"
   }
  ],
  "degagement-urgence-victime-danger-immediat": [
@@ -1478,6 +1483,11 @@
  ],
  "malaise-vagal-que-faire": [
   {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Premiers secours citoyen, références nationales de juillet 2026 : malaises et manœuvres physiques (PDF, p. 40 et 42)",
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf"
+  },
+  {
    "org": "Croix-Rouge française",
    "titre": "Comment reconnaître un malaise vagal et y réagir ?",
    "url": "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/comment-reconnaitre-un-malaise-vagal-et-y-reagir"
@@ -1558,6 +1568,11 @@
    "org": "Météo-France",
    "titre": "Orages : quels dangers et comment s’en protéger ?",
    "url": "https://meteofrance.com/vigilance-et-securite/orages-quels-dangers-et-comment-sen-proteger"
+  },
+  {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Premiers secours en équipe, références nationales de juillet 2026 : accidents liés à la foudre (PDF, p. 321)",
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf"
   }
  ],
  "orientation-carte-boussole-sans-gps": [
@@ -2226,6 +2241,39 @@
    "org": "DIR Méditerranée",
    "titre": "En cas de panne sur la route",
    "url": "https://www.dir.mediterranee.developpement-durable.gouv.fr/en-cas-de-panne-a1259.html"
+  }
+ ],
+ "emeutes-violences-urbaines-couvre-feu": [
+  {
+   "org": "Gouvernement",
+   "titre": "Victimes des violences, dégradations et pillages : la déclaration de sinistre et d’indemnisation (27 octobre 2026)",
+   "url": "https://www.info.gouv.fr/victimes-des-violences-degradations-pillages/la-declaration-de-sinistre-et-d-indemnisation"
+  }
+ ],
+ "dialyse-interruption-soins-urgence": [
+  {
+   "org": "Agence régionale de santé Île-de-France",
+   "titre": "Note aux structures de dialyse à domicile : délestage électrique (PDF)",
+   "url": "https://www.iledefrance.ars.sante.fr/media/104058/download"
+  }
+ ],
+ "laver-linge-sans-electricite": [
+  {
+   "org": "Ademe",
+   "titre": "Entretien du linge : 10 conseils santé et environnement",
+   "url": "https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/entretenir/entretien-linge-conseils-sante-environnement"
+  },
+  {
+   "org": "Anses",
+   "titre": "Utilisation de l’eau de pluie pour le lavage du linge chez les particuliers",
+   "url": "https://www.anses.fr/fr/content/utilisation-de-leau-de-pluie-pour-le-lavage-du-linge-chez-les-particuliers-les"
+  }
+ ],
+ "accident-route-que-faire": [
+  {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Premiers secours en équipe, références nationales de juillet 2026 : protection d’un accident de la route (PDF, p. 40)",
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf"
   }
  ]
 }

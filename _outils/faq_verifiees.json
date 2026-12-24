@@ -228,5 +228,27 @@
    "org": "Sécurité civile",
    "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf"
   }
+ ],
+ "emeutes-violences-urbaines-couvre-feu": [
+  {
+   "q": "Voiture brûlée pendant une émeute : qui rembourse ?",
+   "r": "Votre assurance, si le contrat comprend la garantie incendie ou « dommages tous accidents ». Portez plainte avant de déclarer le sinistre. Sans cette garantie, la commission d’indemnisation des victimes d’infractions (Civi) peut verser jusqu’à 4 857 €, si vos ressources ne dépassent pas 29 149,50 € par an.",
+   "org": "Gouvernement",
+   "url": "https://www.info.gouv.fr/victimes-des-violences-degradations-pillages/la-declaration-de-sinistre-et-d-indemnisation"
+  },
+  {
+   "q": "Mon commerce a été pillé : l’assurance rembourse-t-elle la fermeture ?",
+   "r": "Seulement si vous avez la garantie « perte d’exploitation », qui est facultative. Les dégâts et le pillage relèvent de la garantie « émeutes et mouvements populaires ». Portez plainte avant de déclarer le sinistre.",
+   "org": "Gouvernement",
+   "url": "https://www.info.gouv.fr/victimes-des-violences-degradations-pillages/la-declaration-de-sinistre-et-d-indemnisation"
+  }
+ ],
+ "malaise-vagal-que-faire": [
+  {
+   "q": "Comment éviter de s’évanouir quand on sent venir un malaise vagal ?",
+   "r": "Allongez-vous. Si c’est impossible tout de suite, croisez les jambes, tendez-les et serrez les fesses et le ventre. C’est le geste le plus efficace. Vous pouvez aussi vous accroupir, tête baissée entre les genoux. Continuez une fois allongé.",
+   "org": "Sécurité civile",
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf"
+  }
  ]
 }
