@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """liens_externes.py : vérifie dans GitHub Actions que les pages officielles citées existent toujours (mission « liens » de l'atelier).
 Une seule lecture par adresse, une à la fois par site, avec notre nom ; robots.txt respecté. Rapport : resultats/ID.json {mortes, deplacees, bloquees, bonnes}.
-Usage : python3 _outils/liens_externes.py   liste les adresses (sans les ouvrir)"""
-import collections, glob, html, json, os, re, socket, ssl, time, urllib.error, urllib.parse, urllib.request, urllib.robotparser
+Usage : python3 _outils/liens_externes.py   liste les adresses (sans les ouvrir)
+Dans GitHub Actions (liens.yml), commande _outils/commande_liens.json : {"id": "2026-12-24-l", "tout": true} relit tout ;
+{"id": …, "tester": ["https://…"], "chercher": [{"site": "https://www.pompiers.fr", "mots": "incendie|feu"}]} essaie des adresses et cherche dans les plans de site."""
+import collections, glob, gzip, html, json, os, re, socket, ssl, sys, time, urllib.error, urllib.parse, urllib.request, urllib.robotparser
 from concurrent.futures import ThreadPoolExecutor
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
@@ -59,4 +61,37 @@ def main(ident, dossier):
     print(len(U), 'adresses :', R['bonnes'], 'bonnes,', len(R['deplacees']), 'déplacées,', len(R['mortes']), 'mortes,', len(R['bloquees']), 'non vérifiables')
 
 
-if __name__ == '__main__': U = adresses(); print(len(U), 'adresses')
+def plan(q, limite=60):
+    """Adresses du plan de site public dont l'adresse contient un des mots."""
+    b, mots = q['site'].rstrip('/'), re.compile(q['mots'], re.I); rp = urllib.robotparser.RobotFileParser(); out, vus, n = [], set(), 0
+    try:
+        with urllib.request.urlopen(urllib.request.Request(b + '/robots.txt', headers={'User-Agent': AGENT}), timeout=20) as f: rp.parse(f.read().decode('utf-8', 'ignore').splitlines())
+    except Exception as e: rp.parse([])
+    file = list(rp.site_maps() or [b + '/sitemap.xml', b + '/sitemap_index.xml'])
+    while file and len(vus) < 60 and len(out) < limite:
+        u = file.pop(0)
+        if u in vus or not rp.can_fetch(AGENT, u): continue
+        vus.add(u); time.sleep(.5)
+        try:
+            with urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': AGENT}), timeout=40) as f: x = f.read(30_000_000)
+            if x[:2] == b'\x1f\x8b': x = gzip.decompress(x)
+        except Exception as e: out.append('illisible : %s %s' % (u, str(e)[:60])); continue
+        L = [html.unescape(z.strip()) for z in re.findall(r'<loc>\s*(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?\s*</loc>', x.decode('utf-8', 'ignore'), re.S)]; n += len(L)
+        if b'<sitemapindex' in x[:3000]: file += L; continue
+        out += [z for z in L if mots.search(urllib.parse.unquote(urllib.parse.urlparse(z).path))]
+    return {'site': b, 'lues': n, 'trouvees': out[:limite]}
+
+
+def enquete(C, dossier):
+    S = collections.defaultdict(list); [S[urllib.parse.urlparse(u).netloc].append(u) for u in C.get('tester', [])]; R = {'id': C['id'], 'tests': [], 'plans': []}
+    with ThreadPoolExecutor(8) as pool:
+        for L in pool.map(site, S.values()): R['tests'] += [{'url': u, 'code': c, 'fin': f if f != u else '', 'titre': t} for u, c, f, t in L]
+        R['plans'] = list(pool.map(plan, C.get('chercher', [])))
+    json.dump(R, open(os.path.join(dossier, C['id'] + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1); print(json.dumps(R, ensure_ascii=False)[:3000])
+
+
+if __name__ == '__main__':
+    f = os.path.join(ROOT, '_outils/commande_liens.json')
+    if '--commande' in sys.argv:
+        C = json.load(open(f, encoding='utf-8')); d = os.path.join(ROOT, 'resultats'); os.makedirs(d, exist_ok=True); main(C['id'], d) if C.get('tout') else enquete(C, d)
+    else: U = adresses(); print(len(U), 'adresses')

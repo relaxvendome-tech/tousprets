@@ -1,0 +1,34 @@
+# Vérifie que les pages officielles citées répondent encore, sans IA. Se lance seulement quand la commande change.
+# Rien n'est publié : le rapport va dans la branche « atelier ».
+name: Liens officiels
+on:
+  push:
+    branches: [main]
+    paths: ['_outils/commande_liens.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: liens-officiels
+  cancel-in-progress: false
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 _outils/liens_externes.py --commande
+      - name: Ranger le rapport dans la branche atelier
+        run: |
+          git config user.name "tousprets-atelier"
+          git config user.email "actions@users.noreply.github.com"
+          mv resultats /tmp/resultats
+          for i in 1 2 3 4 5; do
+            git fetch -q --depth 1 origin atelier && git checkout -qf -B atelier FETCH_HEAD
+            mkdir -p resultats && cp -r /tmp/resultats/. resultats/ && git add resultats
+            git diff --cached --quiet && exit 0
+            git commit -qm "Liens officiels : rapport"
+            git push -q origin HEAD:atelier && exit 0
+            sleep 7
+          done
+          exit 1
