@@ -220,5 +220,13 @@
    "org": "Institut Pasteur",
    "url": "https://www.pasteur.fr/fr/votre-sante/se-proteger/faq-sante/je-vais-me-rendre-dans-un-pays-ou-il-ny-pas-deau-potable-combien-de-temps-faut-il-faire-bouillir"
   }
+ ],
+ "urgence-dentaire-dent-cassee-expulsee": [
+  {
+   "q": "Peut-on garder une dent tombée dans l’eau ou le sérum physiologique ?",
+   "r": "Non. Ils servent seulement à la rincer, 10 secondes au maximum, si elle est sale. Enveloppez la dent dans du film alimentaire. À défaut, gardez-la dans du lait de vache ou dans la salive de la personne. Allez tout de suite chez un chirurgien-dentiste.",
+   "org": "Sécurité civile",
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf"
+  }
  ]
 }
