@@ -236,7 +236,7 @@ def relire(s, ia=''):
         try: r, m = gemini(LANGUE % (titre, g), FAUTES, MODELES[::-1])
         except SystemExit: pass  # quota gratuit fini : Step prend le relais
     if r is None:
-        with UN: r, m = step(LANGUE % (titre, g) + '\n\nRéponds seulement par cet objet JSON, sans autre texte : {"fautes": [{"phrase": "…", "corrigee": "…", "raison": "…"}], "contradictions": [{"phrase_a": "…", "phrase_b": "…", "raison": "…"}]}', True, 'medium'), 'step-3.7-flash'
+        with UN: r, m = step(LANGUE % (titre, g) + '\n\nRéponds seulement par cet objet JSON, sans autre texte : {"fautes": [{"phrase": "…", "corrigee": "…", "raison": "…"}], "contradictions": [{"phrase_a": "…", "phrase_b": "…", "raison": "…"}]}', True, 'medium'), NOM[0]
         r = {k: [x for x in r.get(k, []) if isinstance(x, dict) and all(isinstance(x.get(c), str) for c in ch)] for k, ch in (('fautes', ('phrase', 'corrigee', 'raison')), ('contradictions', ('phrase_a', 'phrase_b', 'raison')))}
     if r is None: return None, 'Gemini sans réponse'
     n0 = len(r['fautes']) + len(r['contradictions'])
@@ -269,6 +269,18 @@ def step(q, objet=False, effort='low'):
     if o.get('status') == 'success' and not o.get('content') and effort != 'low': return step(q, objet, 'low')  # tout le crédit de mots est parti dans la réflexion : on redemande en réflexion courte
     if o.get('status') != 'success' or not o.get('content'): raise ValueError('statut %s %s %s' % (o.get('status'), str(o.get('message'))[:120], 'contenu vide' if not o.get('content') else ''))
     c = re.sub(r'<think>.*?</think>', '', o['content'], flags=re.S); d, f = ('{', '}') if objet else ('[', ']')
+    return json.loads(c[c.index(d):c.rindex(f) + 1])
+
+
+HY = []
+def hy3(q, objet=False, effort='low'):
+    """Hy3 (Tencent) par l'API annoncée de sa démonstration publique, sans compte : une demande à la fois, avec notre nom."""
+    if not HY:
+        from gradio_client import Client
+        HY.append(Client('tencent/Hy3', headers={'User-Agent': AGENT}, verbose=False))
+    o = HY[0].submit(message=q, think_level='low' if effort == 'low' else 'high', temperature=0.2, max_tokens=12000, api_name='/chat').result(timeout=420)
+    c = re.sub(r'<think>.*?</think>', '', o[0] or '', flags=re.S); d, f = ('{', '}') if objet else ('[', ']')
+    if d not in c: raise ValueError('réponse sans JSON : ' + repr(c[:120]))
     return json.loads(c[c.index(d):c.rindex(f) + 1])
 
 
@@ -370,12 +382,14 @@ def comparer(s, refs, n=9):
         with UN: a = step(VRAIE % '\n\n'.join('%d. Guide : « %s »\nPassage officiel : « %s »\nContexte : « … %s … »' % (k + 1, x['phrase_guide'], x['passage_officiel'], x['contexte']) for k, x in enumerate(r['contradictions'])), True, 'medium')
         ok = {int(x['numero']) for x in a.get('avis', []) if x.get('fidele') is True}
         for k, x in enumerate(r['contradictions']): x['confirmee'] = k + 1 in ok
-    return dict(modele='step-3.7-flash', extraits=[m[1] for m in C], ecartees=n0 - len(r['contradictions']) - len(r['manques']), questions=[], **r), None
+    return dict(modele=NOM[0], extraits=[m[1] for m in C], ecartees=n0 - len(r['contradictions']) - len(r['manques']), questions=[], **r), None
 
 
-MORCEAUX, FREQ = [], collections.Counter()
+MORCEAUX, FREQ, NOM = [], collections.Counter(), ['step-3.7-flash']
 def main():
-    C = json.load(open(os.path.join(ROOT, '_outils/commande_atelier.json'), encoding='utf-8'))
+    global step
+    C = json.load(open(os.path.join(ROOT, os.environ.get('COMMANDE') or '_outils/commande_atelier.json'), encoding='utf-8'))
+    if C.get('moteur') == 'hy3': step, NOM[0] = hy3, 'hy3'
     if C.get('mission') == 'liens': import liens_externes; os.makedirs(os.path.join(ROOT, 'resultats'), exist_ok=True); return liens_externes.main(C['id'], os.path.join(ROOT, 'resultats'))
     if C.get('mission') in ('phrases', 'clair'): os.makedirs(os.path.join(ROOT, 'resultats'), exist_ok=True); return couper(C, os.path.join(ROOT, 'resultats'))
     if C.get('reference'): LIMITE_PDF[0] = 600

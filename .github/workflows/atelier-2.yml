@@ -1,0 +1,41 @@
+# Second atelier, en parallèle du premier : Hy3 (Tencent), par l'API annoncée de sa démonstration publique. Se lance seulement quand la commande change.
+# Rien n'est publié : les remarques vont dans la branche « atelier », puis elles sont relues avant toute correction.
+name: Atelier 2 (Hy3)
+on:
+  push:
+    branches: [main]
+    paths: ['_outils/commande_atelier2.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: atelier-2
+  cancel-in-progress: false
+jobs:
+  relire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pypdf gradio_client
+      - name: Faire travailler Hy3
+        run: python3 _outils/atelier_gemini.py
+        env:
+          COMMANDE: _outils/commande_atelier2.json
+      - name: Ranger les remarques dans la branche atelier
+        if: always()
+        run: |
+          test -d resultats || exit 0
+          git config user.name "tousprets-atelier"
+          git config user.email "actions@users.noreply.github.com"
+          mv resultats /tmp/resultats
+          for i in 1 2 3 4; do
+            git fetch -q --depth 1 origin atelier && git checkout -qf -B atelier FETCH_HEAD
+            mkdir -p resultats && cp -r /tmp/resultats/. resultats/
+            git add resultats
+            git diff --cached --quiet && exit 0
+            git commit -qm "Atelier 2 : remarques à relire"
+            git push -q origin HEAD:atelier && exit 0
+            sleep 15
+          done
+          exit 1
