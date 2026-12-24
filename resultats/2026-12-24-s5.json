@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-24-s5",
+ "guides": {
+  "logement-squatte-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "sources": [
+    "https://www.service-public.gouv.fr/particuliers/vosdroits/F35254",
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/habitation/comment-faire-logement-est-squatte"
+   ],
+   "titres": [
+    "Que faire quand des squatteurs occupent un logement ?",
+    "Comment faire si mon logement est squatté ?"
+   ],
+   "trouvees": false,
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": [
+    {
+     "question": "Comment contacter gratuitement un avocat ?",
+     "reponse": "Vous pouvez prendre conseil gratuitement auprès d'un avocat avant de lancer la procédure.",
+     "passage_officiel": "Il est possible de prendre conseil gratuitement auprès d'un avocat .",
+     "interet": 3,
+     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35254",
+     "contexte": "ion fiscale de lui indiquer à qui appartient le logement squatté. Faire constater par un officier de police judiciaire ou par le maire ou par un commissaire de justice (anciennement huissier de justice), que le logement est squatté (introduction par manoeuvres, menaces, voies de fait ou contrainte, et maintien dans les lieux). Avant de lancer la procédure : Il est possible de prendre conseil gratuitement auprès d'un avocat . Il est possible de contacter un commissaire de justice pour qu'il donne des conseils et aide dans cette procédure. Ses honoraires sont libres et sont à la charge du demandeur. Il doit lui remettre un devis personnalisé avant d'intervenir. Où s’adresser ? Commissariat Brigade de gendarmerie Mairie Commissaire de justice (anciennement huissier de justice et commissaire-priseur judiciaire) Ensuite , le demandeur doit s’adresser au préfet de département pour que celui-ci"
+    }
+   ]
+  }
+ },
+ "echecs": {
+  "arnaque-voix-clonee-ia-que-faire": "quota gratuit épuisé",
+  "delit-de-fuite-que-faire": "quota gratuit épuisé",
+  "operation-tranquillite-vacances-absence": "quota gratuit épuisé",
+  "porter-plainte-comment-faire": "quota gratuit épuisé",
+  "demarchage-domicile-arnaques-que-faire": "quota gratuit épuisé",
+  "violences-conjugales-preparer-depart": "quota gratuit épuisé",
+  "fraude-carte-bancaire-que-faire": "quota gratuit épuisé"
+ }
+}
