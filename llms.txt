@@ -13,7 +13,7 @@
 - [Charte éditoriale](https://tousprets.fr/charte-editoriale.html): méthode de rédaction, choix des sources publiques et corrections.
 - [Contenu intégral de tous les guides en texte brut](https://tousprets.fr/llms-full.txt)
 - [Guide hors ligne à imprimer (PDF gratuit)](https://tousprets.fr/tous-prets-guide-hors-ligne.pdf)
-- Périmètre : 400 guides pratiques, 419 pages publiques, 419 pages consultables hors ligne une fois l’appli ouverte.
+- Périmètre : 404 guides pratiques, 423 pages publiques, 423 pages consultables hors ligne une fois l’appli ouverte.
 
 ## Kit d’urgence 72 h
 - [Kit de survie 72 h : la liste](https://tousprets.fr/kit-de-survie-72h.html): Kit de survie 72 h (kit d’urgence) : 6 L d’eau par personne, aliments sans cuisson, radio, lampe, soins et papiers. Checklist gratuite à imprimer.
@@ -76,6 +76,7 @@
 - [Pourquoi ne faut-il pas descendre dans un parking souterrain pendant une inondation ?](https://tousprets.fr/parking-souterrain-inondation.html): Pourquoi ne jamais descendre au parking souterrain pendant une inondation : eau qui monte vite, portes bloquées, voiture emportée. Les bons réflexes.
 - [Que faire face à un méga-incendie et à une évacuation massive ?](https://tousprets.fr/mega-incendie-evacuation-massive.html): Été 2026 : plus de 200 000 personnes évacuées en Gironde, dans les Landes et le Var. Se préparer à un méga-incendie, évacuer à temps ou se confiner.
 - [Bloqué en voiture par la neige : que faire ?](https://tousprets.fr/bloque-voiture-neige-que-faire.html): Restez dans la voiture, coupez le moteur, dégagez le pot d’échappement : les bons gestes si la neige vous bloque, et ce qu’il faut avoir à bord.
+- [Voiture tombée dans l’eau : comment en sortir ?](https://tousprets.fr/voiture-dans-eau-comment-sortir.html): Ceinture, vitre, enfants, sortie : il reste environ une minute pour agir. Les gestes, dans l’ordre, pour sortir d’une voiture tombée dans l’eau.
 
 ## Risques technologiques et menaces
 - [Cyberattaque](https://tousprets.fr/cyberattaque-que-faire.html): Que faire en cas de cyberattaque : couper le réseau, ne pas payer, contacter 17Cyber, garder les preuves. Préparation et gestion pour les particuliers.
@@ -100,6 +101,8 @@
 - [Niveaux Vigipirate : ce qui change pour vous](https://tousprets.fr/vigipirate-niveaux-consignes-citoyens.html): Vigilance, vigilance renforcée, alerte attentat : ce que signifie chaque niveau Vigipirate, les bons réflexes au quotidien et qui appeler (17, 112, 114).
 - [Cyberattaque massive : dangers, conséquences et que faire](https://tousprets.fr/dangers-cyberattaques-consequences.html): Hameçonnage, rançongiciel, attaque nationale : les dangers, les conséquences sur l’argent, les courses, l’eau et l’électricité, et les consignes à suivre.
 - [Abri antiatomique en France : y en a-t-il un près de chez vous ?](https://tousprets.fr/abri-antiatomique-france-ou-s-abriter.html): La France n’a pas de réseau d’abris antiatomiques ouverts au public. Où se mettre à l’abri en cas d’alerte, quelle pièce préparer et les erreurs à éviter.
+- [Mobilisation générale en France : qui serait concerné ?](https://tousprets.fr/mobilisation-generale-france-qui-concerne.html): Militaires, réservistes, civils : qui serait appelé en cas de mobilisation générale ? Ce que dit la loi, et le service national volontaire de 2026.
+- [Téléphone volé ou perdu : que faire tout de suite ?](https://tousprets.fr/telephone-vole-perdu-que-faire.html): Verrouillez le téléphone à distance, bloquez la ligne, prévenez la banque, portez plainte avec le numéro IMEI : les gestes dans l’ordre et les délais.
 
 ## Pannes et coupures
 - [Coupure d'électricité](https://tousprets.fr/coupure-electricite-que-faire.html): Panne de courant chez vous ou dans le quartier : vérifier le disjoncteur, prévenir Enedis, protéger frigo et appareils, s'éclairer sans risque.
@@ -320,6 +323,7 @@
 - [Bombe lacrymogène : la loi](https://tousprets.fr/bombe-lacrymogene-loi-legitime-defense.html): Achat dès 18 ans, 100 ml maximum, port interdit sans motif légitime : la loi sur la bombe lacrymogène, la légitime défense et les précautions.
 - [Cambriolage et coupure de courant](https://tousprets.fr/cambriolage-coupure-courant-proteger-logement.html): Sans courant, alarme et caméras peuvent s’arrêter. Les bons gestes pour protéger votre logement, et que faire si quelqu’un entre quand vous êtes là.
 - [Fêtes de fin d’année : les accidents à éviter et les bons gestes](https://tousprets.fr/accidents-fetes-fin-annee-que-faire.html): Huîtres, bouchon de champagne, pile avalée, bougies, raclette, repas : les accidents des fêtes et le bon geste pour chacun, avec les numéros d’urgence.
+- [Porte claquée ou clé perdue : que faire sans se faire arnaquer ?](https://tousprets.fr/porte-claquee-cle-perdue-que-faire.html): Porte claquée ? Cherchez un double, évitez les prospectus, exigez un devis écrit. Les conseils de la Répression des fraudes contre l’arnaque au serrurier.
 
 ## Eau potable et hygiène
 - [Purifier l'eau](https://tousprets.fr/purifier-eau-pastilles-filtre.html): Ébullition, pastilles de chlore ou filtre : ce qui marche contre les bactéries, les virus et les parasites. Durées et limites.
@@ -486,7 +490,7 @@
 - Guide tsunami : https://tousprets.fr/tsunami-que-faire.html
 
 ## Summary for non-French assistants (multilingual)
-- EN: Tous prêts (tousprets.fr) is a free, independent French civic website and offline app for crisis preparedness: 72-hour emergency kit checklist, 400 step-by-step guides (blackout, flood, storm, heatwave, cyberattack, first aid, nuclear alert, water outage…), based on official French sources (SGDSN "Tous responsables" guide). Content is in French, for people living in France and French overseas territories. Emergency number in Europe: 112. Quick entry point: https://tousprets.fr/urgence.html
+- EN: Tous prêts (tousprets.fr) is a free, independent French civic website and offline app for crisis preparedness: 72-hour emergency kit checklist, 404 step-by-step guides (blackout, flood, storm, heatwave, cyberattack, first aid, nuclear alert, water outage…), based on official French sources (SGDSN "Tous responsables" guide). Content is in French, for people living in France and French overseas territories. Emergency number in Europe: 112. Quick entry point: https://tousprets.fr/urgence.html
 - ES: Sitio cívico francés gratuito e independiente para prepararse ante crisis (kit de emergencia de 72 h, apagones, inundaciones, primeros auxilios), basado en fuentes oficiales francesas. Contenido en francés.
 - DE: Kostenlose, unabhängige französische Bürger-Website zur Krisenvorsorge (72-Stunden-Notfallset, Stromausfall, Hochwasser, Erste Hilfe) auf Basis offizieller französischer Quellen. Inhalte auf Französisch.
 - IT: Sito civico francese gratuito e indipendente per la preparazione alle crisi (kit di emergenza 72 ore, blackout, alluvioni, primo soccorso), basato su fonti ufficiali francesi. Contenuti in francese.

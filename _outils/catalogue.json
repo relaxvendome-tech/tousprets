@@ -1,9 +1,9 @@
 {
  "_lisez": "Rubrique, type et titre court des pages. Compteurs calculés par catalogue.py. Type « guide » : compté et affiché dans tous-les-guides.html ; « service » : le reste.",
  "compteurs": {
-  "urls_publiques": 419,
-  "guides": 400,
-  "hors_ligne": 419
+  "urls_publiques": 423,
+  "guides": 404,
+  "hors_ligne": 423
  },
  "pages": {
   "abri-antiatomique-france-ou-s-abriter.html": {
@@ -1535,6 +1535,11 @@
    "rubrique": "alimentation",
    "titre": "Comment protéger ses réserves alimentaires des insectes ?"
   },
+  "mobilisation-generale-france-qui-concerne.html": {
+   "type": "guide",
+   "rubrique": "technologiques",
+   "titre": "Mobilisation générale en France : qui serait concerné ?"
+  },
   "moisissures-logement-humide-decontamination.html": {
    "type": "guide",
    "rubrique": "apres",
@@ -1798,6 +1803,11 @@
    "rubrique": "technologiques",
    "titre": "Pollution de l'air",
    "publics": "reagir"
+  },
+  "porte-claquee-cle-perdue-que-faire.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Porte claquée ou clé perdue : que faire sans se faire arnaquer ?"
   },
   "pourquoi.html": {
    "type": "service",
@@ -2148,6 +2158,11 @@
    "rubrique": "pannes",
    "titre": "Téléphone hors ligne : cartes, docs, applis"
   },
+  "telephone-vole-perdu-que-faire.html": {
+   "type": "guide",
+   "rubrique": "technologiques",
+   "titre": "Téléphone volé ou perdu : que faire tout de suite ?"
+  },
   "temperature-logement-froid-personne-agee.html": {
    "type": "guide",
    "rubrique": "vulnerables",
@@ -2301,6 +2316,11 @@
    "rubrique": "alerte",
    "titre": "Violences et protection",
    "publics": "reagir"
+  },
+  "voiture-dans-eau-comment-sortir.html": {
+   "type": "guide",
+   "rubrique": "naturels",
+   "titre": "Voiture tombée dans l’eau : comment en sortir ?"
   },
   "voiture-immobilisee-route-isolee-panne.html": {
    "type": "guide",
