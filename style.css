@@ -1143,7 +1143,7 @@ main :is(p,li,td,dd,a){overflow-wrap:break-word}
 #contenu .guide-photo.schema{max-width:860px}
 #contenu .guide-photo.schema img{aspect-ratio:auto;max-height:none;object-fit:contain;background:none}
 /* tableaux de 2 ou 3 colonnes : tiennent dans la largeur du téléphone, sans défilement */
-@media (max-width:640px){main .tscroll>table.tbl-fit{min-width:0}main .tscroll>table.tbl-fit th,main .tscroll>table.tbl-fit td{padding-inline:8px}}
+@media (max-width:640px){main .tscroll>table.tbl-fit{min-width:0}#contenu .tscroll>table.tbl-fit :is(th,td){padding-inline:8px;hyphens:auto;hyphenate-limit-chars:10 4 4;overflow-wrap:break-word}}
 /* v376 : petit calculateur dans un guide (affiché seulement si JavaScript est actif) */
 .calc{margin:var(--s4) 0;padding:var(--s4);border:1px solid var(--border);border-radius:var(--r);background:var(--alt)}
 .calc[hidden]{display:none}
