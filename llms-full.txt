@@ -556,7 +556,7 @@ Vous devez partir vite ? Utilisez la checklist du sac d’évacuation, différen
 
 - Trousse de premiers secours (pansements, compresses, désinfectant)
 
-- Médicaments personnels et ordonnances. Ajoutez une liste écrite des traitements en cours (nom, dose, fréquence, prescripteur) et, pour les traitements à conservation froide, une pochette isotherme avec pain de glace : une coupure de courant de plus de 24 heures peut rendre un médicament inutilisable.
+- Médicaments personnels et ordonnances. Ajoutez une liste écrite des traitements en cours. Elle indique le nom, la dose, la fréquence et le prescripteur. Pour les traitements à conservation froide, ajoutez une pochette isotherme avec pain de glace. Une coupure de courant de plus de 24 heures peut rendre un médicament inutilisable.
 
 - Paire de lunettes de secours
 
@@ -8145,7 +8145,7 @@ Ce qu’il faut savoir : Une cyberattaque peut viser votre compte, votre ordinat
 
 - Changez les mots de passe concernés depuis un appareil sain, en commençant par les comptes les plus importants, et activez la double authentification lorsque c'est possible.
 
-- Faites-vous aider sur cybermalveillance.gouv.fr et portez plainte. Pour certaines arnaques sur internet, la plainte se dépose en ligne avec le service THESEE du ministère de l’Intérieur ; sinon, au commissariat ou à la gendarmerie, qui doivent la recevoir ; conservez tous les éléments (messages de rançon, captures d'écran, identifiants de transaction) pour appuyer la procédure.
+- Faites-vous aider sur cybermalveillance.gouv.fr et portez plainte. Pour certaines arnaques sur internet, la plainte se dépose en ligne avec le service THESEE. Ce service appartient au ministère de l’Intérieur. Sinon, déposez plainte au commissariat ou à la gendarmerie, qui doivent la recevoir. Conservez tous les éléments pour appuyer la procédure : messages de rançon, captures d’écran, identifiants de transaction.
 
 ### Ce qu’il ne faut pas faire
 
@@ -8693,7 +8693,7 @@ Lorsque les autorités demandent de quitter votre logement, prenez votre sac d'�
 
 Un confinement n'a pas de durée fixée à l'avance. Avoir un kit d'urgence prévu pour 72 heures permet de rester chez soi sans devoir sortir.
 
-Gardez à portée de main votre kit d'urgence : eau, nourriture, radio à piles, lampe, médicaments. L'appli Tous prêts calcule les quantités pour votre foyer. La fin d'alerte est signalée par un son continu de 30 secondes. Ne sortez pas avant ce signal ou avant une consigne explicite des autorités : un silence après la sirène ne signifie pas que le danger est écarté, et les consignes de fin d'alerte peuvent être diffusées par la radio ou FR-Alert.
+Gardez à portée de main votre kit d'urgence : eau, nourriture, radio à piles, lampe, médicaments. L'appli Tous prêts calcule les quantités pour votre foyer. La fin d'alerte est signalée par un son continu de 30 secondes. Ne sortez pas avant ce signal ou avant une consigne explicite des autorités. Un silence après la sirène ne signifie pas que le danger est écarté. Les consignes de fin d’alerte peuvent être diffusées par la radio ou FR-Alert.
 
 Informations pratiques, sources officielles (guide « Tous responsables » (SGDSN, 2025)). Elles ne remplacent pas les consignes des autorités. En cas d'urgence, appelez le 112 et suivez les consignes de la préfecture, de la radio et de FR-Alert.
 
@@ -11942,7 +11942,7 @@ C'est rare, mais possible. RTE, le gestionnaire du réseau de transport d'élect
 
 - 28 avril 2025 : l'Espagne et le Portugal ont été plongés dans le noir à 12 h 33. Des protections installées sur les interconnexions ont isolé la France et le reste de l'Europe de l'incident ; en France, les effets sont restés limités.
 
-Selon le rapport final du panel d'experts européens (20 mars 2026), présenté par RTE, le black-out ibérique n'a pas eu une cause unique, mais plusieurs facteurs combinés : un réglage de la tension insuffisamment efficace, des protections mal paramétrées qui ont déconnecté des moyens de production, et une mauvaise coordination entre les acteurs du système électrique.
+Selon le rapport final du panel d’experts européens du 20 mars 2026, présenté par RTE, le black-out ibérique n’a pas eu une cause unique. Plusieurs facteurs se sont combinés : un réglage de la tension insuffisamment efficace, des protections mal paramétrées qui ont déconnecté des moyens de production, et une mauvaise coordination entre les acteurs du système électrique.
 
 Méfiez-vous des rumeurs. Aucune date de black-out n'est annoncée à l'avance. L'application EcoWatt de RTE signale les périodes de tension sur le réseau, sans prédire un black-out ; l'information officielle passe aussi par les médias, la préfecture et FR-Alert.
 
@@ -14289,7 +14289,7 @@ Dangers : hypothermie, rupture de traitement, aliments mal conservés, monoxyde 
 
 ### J+2 – jeudi : la fatigue et les premières pénuries locales
 
-Certaines communes peuvent ouvrir des lieux chauffés et des points d'information. Les entrepôts de la grande distribution expédient peu. Les différences entre foyers deviennent nettes : un appartement bien isolé entouré de voisins tient mieux qu'une maison mal isolée tout électrique ; une maison avec un poêle à bois sûr tient mieux qu'un immeuble dépendant du chauffage collectif.
+Certaines communes peuvent ouvrir des lieux chauffés et des points d'information. Les entrepôts de la grande distribution expédient peu. Les différences entre foyers deviennent nettes. Un appartement bien isolé entouré de voisins tient mieux qu’une maison mal isolée tout électrique. Une maison avec un poêle à bois sûr tient mieux qu’un immeuble dépendant du chauffage collectif.
 
 Décision clé : évaluer les ressources pour les cinq jours suivants et trouver une solution de réapprovisionnement avant d'être à court.
 
@@ -14733,7 +14733,7 @@ Eau | Robinet d'arrêt général près du compteur d'eau (cave, placard techniqu
 
 ### Remettre en service
 
-- Électricité : vérifiez que les appareils et les prises sont secs, puis réenclenchez le disjoncteur. Après une inondation, faites contrôler l'installation par un électricien avant de remettre le courant. Même si le disjoncteur se réenclenche, l'eau peut avoir pénétré dans les gaines, les prises ou le tableau : une remise sous tension sans contrôle expose à un risque d'électrocution et d'incendie, et l'assureur peut refuser l'indemnisation si cette vérification n'a pas été faite.
+- Électricité : vérifiez que les appareils et les prises sont secs, puis réenclenchez le disjoncteur. Après une inondation, faites contrôler l'installation par un électricien avant de remettre le courant. Même si le disjoncteur se réenclenche, l’eau peut avoir pénétré dans les gaines, les prises ou le tableau. Une remise sous tension sans contrôle expose à un risque d’électrocution. Elle expose aussi à un risque d’incendie. L’assureur peut refuser l’indemnisation si cette vérification n’a pas été faite.
 
 - Gaz : ne rouvrez qu'en l'absence d'odeur. Si la coupure vient du réseau ou si un appareil ne redémarre pas, appelez GRDF ou votre chauffagiste plutôt que de bricoler.
 
@@ -18421,7 +18421,7 @@ L'arrêt cardiaque correspond à une interruption de la circulation sanguine eff
 
 - Si la victime ne réagit pas, installez-la sur le dos et libérez ses voies aériennes : basculez doucement la tête en arrière et relevez le menton. Chez le nourrisson, maintenez la tête en position neutre et relevez le menton, sans basculer la tête en arrière. Une courte phase de mouvements ressemblant à des convulsions peut survenir au début d'un arrêt cardiaque. Dès la fin de ces mouvements, vérifiez immédiatement la conscience et la respiration.
 
-- Recherchez une respiration pendant 10 secondes au maximum, en observant les mouvements du thorax, en écoutant et en recherchant un souffle. Si la victime ne réagit pas et ne respire pas normalement, faites alerter le 15, le 18 ou le 112 et commencez immédiatement les compressions thoraciques : chaque minute de retard réduit fortement les chances de survie.
+- Recherchez une respiration pendant 10 secondes au maximum, en observant les mouvements du thorax, en écoutant et en recherchant un souffle. Si la victime ne réagit pas et ne respire pas normalement, faites alerter le 15, le 18 ou le 112. Commencez immédiatement les compressions thoraciques. Chaque minute de retard réduit fortement les chances de survie.
 
 Une respiration irrégulière, agonique ou constituée de halètements espacés n'est pas une respiration normale. Ne perdez pas de temps à rechercher un pouls. En présence d'une respiration absente ou anormale associée à une perte de connaissance, commencez la réanimation.
 
@@ -22030,7 +22030,7 @@ Lorsqu’un accident survient, la circulation représente souvent un danger supp
 
 - Placez le triangle de présignalisation à au moins 30 mètres en amont du véhicule immobilisé lorsque cette opération peut être réalisée sans danger ; sur autoroute, ne vous exposez pas au trafic pour installer le triangle.
 
-Sur autoroute, privilégiez la mise à l’abri derrière les dispositifs de retenue. Sortez du véhicule du côté opposé à la circulation lorsque cela est possible. Ne vous exposez pas au trafic pour installer un triangle. La protection des personnes reste prioritaire sur celle des véhicules et des biens matériels. Si une victime inconsciente respire après un traumatisme, laissez-la sur le dos, surveillez continuellement sa respiration et appliquez les consignes des secours ; en cas de vomissement, tournez-la sur le côté en limitant les mouvements de la colonne vertébrale, et si elle ne respire pas normalement, commencez la RCP et faites chercher un défibrillateur.
+Sur autoroute, privilégiez la mise à l’abri derrière les dispositifs de retenue. Sortez du véhicule du côté opposé à la circulation lorsque cela est possible. Ne vous exposez pas au trafic pour installer un triangle. La protection des personnes reste prioritaire sur celle des véhicules et des biens matériels. Si une victime inconsciente respire après un traumatisme, laissez-la sur le dos. Surveillez continuellement sa respiration et appliquez les consignes des secours. En cas de vomissement, tournez-la sur le côté en limitant les mouvements de la colonne vertébrale. Si elle ne respire pas normalement, commencez la RCP et faites chercher un défibrillateur.
 
 ### Comment transmettre une alerte efficace aux secours ?
 
@@ -24069,7 +24069,7 @@ Une tentative de traitement improvisé peut provoquer une réaction chimique sup
 
 - Ne touchez pas les vêtements contaminés sans protection appropriée.
 
-Si le produit a également été avalé, ne faites pas vomir la victime et ne lui donnez rien à boire sans instruction médicale. Ne tentez pas de rincer la bouche avec un grand volume d'eau : en cas d'ingestion de produit moussant ou de solvant, cela peut provoquer une fausse route ; contentez-vous de faire cracher la salive et alertez le centre antipoison. Si des vapeurs ont été inhalées, éloignez-vous de l'atmosphère contaminée sans vous exposer.
+Si le produit a également été avalé, ne faites pas vomir la victime et ne lui donnez rien à boire sans instruction médicale. Ne tentez pas de rincer la bouche avec un grand volume d’eau. En cas d’ingestion de produit moussant ou de solvant, cela peut provoquer une fausse route. Contentez-vous de faire cracher la salive. Alertez ensuite le centre antipoison. Si des vapeurs ont été inhalées, éloignez-vous de l'atmosphère contaminée sans vous exposer.
 
 Conservez les informations figurant sur l'emballage du produit, son étiquette et sa fiche de données de sécurité lorsqu'elle est disponible. Ne transportez pas un récipient qui fuit ou présente un danger supplémentaire.
 
@@ -25115,7 +25115,7 @@ Ne cherchez pas à ligaturer les vaisseaux sanguins, à recoudre la blessure ou 
 
 Une partie amputée peut parfois être réimplantée chirurgicalement. La décision appartient à l'équipe médicale et dépend notamment de la nature des lésions, des conditions de conservation et du délai de prise en charge.
 
-Une fois les gestes prioritaires réalisés, recherchez la partie amputée uniquement si cela ne présente aucun danger : placez-la dans un premier sac plastique propre et étanche, puis dans un second contenant rempli de glace ou d'eau glacée, en maintenant une séparation étanche avec le liquide de refroidissement.
+Une fois les gestes prioritaires réalisés, recherchez la partie amputée uniquement si cela ne présente aucun danger. Placez-la dans un premier sac plastique propre et étanche. Mettez ensuite ce sac dans un second contenant rempli de glace ou d’eau glacée. Maintenez une séparation étanche avec le liquide de refroidissement.
 
 - Récupérez les fragments sectionnés, même lorsqu'ils paraissent fortement endommagés.
 
@@ -33249,7 +33249,7 @@ Nettoyez le matériel après chaque utilisation avec de l'eau sûre et du liquid
 
 Lorsque votre préparation infantile habituelle devient indisponible, sollicitez rapidement un pharmacien, un pédiatre ou une sage-femme pour identifier une alternative compatible avec les besoins de l'enfant.
 
-- Ne fabriquez pas de lait infantile maison, ne remplacez pas une préparation infantile par une boisson végétale ordinaire et n'utilisez pas de lait de vache ou de chèvre ordinaire comme substitut improvisé chez un jeune nourrisson : sollicitez rapidement un pharmacien, un pédiatre ou une sage-femme.
+- Ne fabriquez pas de lait infantile maison. Ne remplacez pas une préparation infantile par une boisson végétale ordinaire. N’utilisez pas de lait de vache ou de chèvre ordinaire comme substitut chez un jeune nourrisson. Sollicitez rapidement un pharmacien, un pédiatre ou une sage-femme.
 
 - Ne remplacez pas une préparation infantile par une boisson végétale ordinaire.
 
@@ -33952,7 +33952,7 @@ Ne retenez pas ses mouvements et n’introduisez rien dans sa bouche.
 
 L’Assurance maladie recommande un appel immédiat notamment si l’enfant a moins de 1 an ou plus de 5 ans, si les convulsions durent au moins 15 minutes, se répètent dans les 24 heures ou touchent un seul côté du corps.
 
-Appelez également immédiatement le 15 ou le 112 en cas de première crise dont la nature est incertaine, de difficulté respiratoire, de coloration bleutée, de maladie neurologique connue, de convulsions sans fièvre ou de paralysie après la crise. N’attendez pas 15 minutes en présence de ces signes.
+Appelez immédiatement le 15 ou le 112 dans ces cas. Appelez en cas de première crise dont la nature est incertaine. Appelez en cas de difficulté respiratoire ou de coloration bleutée. Appelez aussi en cas de maladie neurologique connue, de convulsions sans fièvre ou de paralysie après la crise. N’attendez pas 15 minutes en présence de ces signes.
 
 ### Que faire après la crise ?
 
@@ -40394,7 +40394,7 @@ L'article 12 de l'arrêté du 23 février 2018 encadre notamment l'emplacement d
 
 Les seuils réglementaires correspondent à la masse de gaz contenue dans la bouteille, et non au poids total du récipient rempli.
 
-L'article 12.1.2 de l'arrêté du 23 février 2018 interdit de conserver dans un même local plus d'une bouteille non branchée contenant plus de 3 kg de gaz. En pratique, une bouteille de butane de 13 kg non branchée est déjà concernée par cette limite : ne constituez pas de réserve de plusieurs bouteilles de butane dans une cave ou un cellier, et vérifiez auprès de votre bailleur ou syndic les clauses du règlement de copropriété. Il ne faut donc pas multiplier les bouteilles de réserve dans une même pièce. D'autres prescriptions réglementaires, techniques ou contractuelles peuvent limiter le stockage et l'installation.
+L'article 12.1.2 de l'arrêté du 23 février 2018 interdit de conserver dans un même local plus d'une bouteille non branchée contenant plus de 3 kg de gaz. En pratique, une bouteille de butane de 13 kg non branchée est déjà concernée par cette limite. Ne constituez pas de réserve de plusieurs bouteilles de butane dans une cave ou un cellier. Vérifiez auprès de votre bailleur ou syndic les clauses du règlement de copropriété. Il ne faut donc pas multiplier les bouteilles de réserve dans une même pièce. D'autres prescriptions réglementaires, techniques ou contractuelles peuvent limiter le stockage et l'installation.
 
 Les caves, sous-sols et emplacements dans lesquels une fuite pourrait entraîner une accumulation de gaz présentent des risques particuliers. Évitez également les espaces utilisés pour l'évacuation des occupants.
 
@@ -56663,7 +56663,7 @@ Préparer mon kit dans l'appli gratuite
 ## Comment limiter son exposition à la chlordécone aux Antilles ?
 URL : https://tousprets.fr/chlordecone-antilles-prevention.html · Rubrique : Outre-mer · Mis à jour : 2026-12-17
 
-Pour limiter son exposition à la chlordécone, ne consommez aucun poisson ni crustacé de rivière, respectez les zones d’interdiction de pêche en mer, achetez auprès de vendeurs déclarés et contrôlés, épluchez généreusement les légumes racines en cas de doute et faites analyser gratuitement le sol de votre jardin. Un dosage sanguin gratuit existe sur prescription.
+Pour limiter votre exposition à la chlordécone, ne consommez aucun poisson ni crustacé de rivière. Respectez les zones d’interdiction de pêche en mer. Achetez vos produits auprès de vendeurs déclarés et contrôlés. Épluchez généreusement les légumes racines en cas de doute. Faites analyser gratuitement le sol de votre jardin. Un dosage sanguin gratuit existe sur prescription.
 
 Mis à jour le 17 décembre 2026 Sources : ARS Guadeloupe ; Anses ; Santé publique France
 
@@ -57610,7 +57610,7 @@ D'autres solutions de proximité existent sans dépendre des opérateurs mobiles
 
 ### Messagerie et SOS par satellite : quelles limites ?
 
-Certains téléphones récents et certains boîtiers dédiés permettent d'envoyer des messages courts ou une alerte SOS par satellite. En France, l'iPhone 14 et les modèles suivants ainsi que les Google Pixel depuis le Pixel 9 (sauf 9a) proposent cette fonction, mais il faut être dehors avec une vue dégagée du ciel, et le service est gratuit pour une durée limitée avant facturation. Ce moyen peut dépanner lorsque les réseaux terrestres sont absents. Limites à connaître : il faut un ciel dégagé, un abonnement souvent requis et une transmission parfois lente. Ce n'est pas un réseau de secours universel pour toute la population.
+Certains téléphones récents et certains boîtiers dédiés permettent d'envoyer des messages courts ou une alerte SOS par satellite. En France, l’iPhone 14 et les modèles suivants proposent cette fonction. Les Google Pixel depuis le Pixel 9, sauf le 9a, la proposent aussi. Il faut être dehors avec une vue dégagée du ciel. Le service est gratuit pour une durée limitée avant facturation. Ce moyen peut dépanner lorsque les réseaux terrestres sont absents. Limites à connaître : il faut un ciel dégagé, un abonnement souvent requis et une transmission parfois lente. Ce n'est pas un réseau de secours universel pour toute la population.
 
 ### S'organiser en famille et entre voisins
 
@@ -57618,7 +57618,7 @@ Sans réseau, la coordination repose sur des accords simples pris à froid. Int�
 
 ### Ce que les secours n'écoutent pas et qui relaye
 
-Les services de secours n'assurent pas d'écoute permanente sur les talkies-walkies PMR446, la CB ou les réseaux LoRa personnels. Ne comptez pas sur ces canaux pour joindre directement les pompiers ou les forces de l'ordre. Si le 112 ou les numéros d'urgence ne répondent pas, déplacez-vous vers la mairie, une caserne de pompiers ou une brigade de gendarmerie lorsque la situation le permet. En cas de black-out prolongé, les radioamateurs de l'ADRASEC peuvent établir des liaisons pour le préfet : renseignez-vous sur les fréquences locales avant la crise, car ces réseaux ne sont pas accessibles au public en permanence. Pour les transmissions d'urgence organisées en lien avec les autorités, renseignez-vous sur les radioamateurs et l'ADRASEC en cas de black-out.
+Les services de secours n'assurent pas d'écoute permanente sur les talkies-walkies PMR446, la CB ou les réseaux LoRa personnels. Ne comptez pas sur ces canaux pour joindre directement les pompiers ou les forces de l'ordre. Si le 112 ou les numéros d'urgence ne répondent pas, déplacez-vous vers la mairie, une caserne de pompiers ou une brigade de gendarmerie lorsque la situation le permet. En cas de black-out prolongé, les radioamateurs de l’ADRASEC peuvent établir des liaisons pour le préfet. Renseignez-vous sur les fréquences locales avant la crise. Ces réseaux ne sont pas accessibles au public en permanence. Pour les transmissions d'urgence organisées en lien avec les autorités, renseignez-vous sur les radioamateurs et l'ADRASEC en cas de black-out.
 
 ### Préserver l'énergie des appareils de communication
 
@@ -60817,7 +60817,7 @@ Faites le test en 10 questions : il donne votre niveau de préparation et les 3 
 
 Comment s'organiser avec ses voisins ?
 
-Échangez vos coordonnées avec vos voisins, soyez attentif aux personnes isolées ou vulnérables et orientez-les vers les dispositifs municipaux (mairie, CCAS) en cas de besoin. Les personnes âgées ou handicapées isolées peuvent demander leur inscription au registre communal des personnes vulnérables afin de faciliter leur accompagnement lors de certaines crises ; contactez votre mairie ou votre CCAS pour connaître les modalités locales.
+Échangez vos coordonnées avec vos voisins, soyez attentif aux personnes isolées ou vulnérables et orientez-les vers les dispositifs municipaux (mairie, CCAS) en cas de besoin. Les personnes âgées ou handicapées isolées peuvent demander leur inscription au registre communal des personnes vulnérables. Cette inscription facilite leur accompagnement lors de certaines crises. Contactez votre mairie ou votre CCAS pour les modalités locales.
 
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite

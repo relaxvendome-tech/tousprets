@@ -10,6 +10,7 @@ SEUIL = 36
 SERVICE = {'accessibilite', 'confidentialite', 'mentions-legales', 'cgu', 'charte-editoriale', 'sources', 'licence-visuels', 'index', '404', 'aide-application', 'emergency-numbers-france-english'}
 VIDES = set("a au aux avec ce ces cet cette ceux celle celles celui dans de des du elle elles en et eux il ils la le les leur leurs lui ma mais me mes mon ne nos notre nous on ou par pas pour qu que qui quoi sa se ses son sur ta te tes ton tu un une vos votre vous c d j l m n s t y est sont ete etre sera seront soit doit doivent peut peuvent a ont fait faites font cela ceci ainsi donc alors aussi puis ensuite enfin car comme dont ou lors lorsque quand tout tous toute toutes plus moins tres bien meme memes autre autres afin permet permettent faut concerne agit s'agit cas".split())
 CLES = {'ne': r"\b(?:ne|n'|ni|sans|jamais|aucune?s?|rien|pas)(?=\W)", 'si': r"\b(?:si|s'il|s'ils|sauf|sinon|hors|seulement|uniquement|exclusivement|a condition|a moins|tant que|jusqu)", 'temps': r"\b(?:avant|apres|pendant|des que|immediatement|sans attendre|d'abord)",
+        'nuance': r"\b(?:peut|peuvent|pourrai\w*|risquent?|generalement|souvent|parfois|notamment|surtout|particulier|particulierement|habituellement|en principe|presque|toujours|rarement|doit|doivent|devrai\w*)\b",
         'obligation': r"\b(?:obligatoire|interdit|interdite|recommande|conseille|deconseille|maximum|minimum|au moins|au plus|environ)"}
 sa = lambda x: ''.join(c for c in unicodedata.normalize('NFD', x.lower().replace('’', "'")) if unicodedata.category(c) != 'Mn')
 net = lambda x: re.sub(r'\s+', ' ', html.unescape(x)).replace('’', "'").strip()
@@ -27,6 +28,7 @@ def valider(avant, apres):
     if len(P) < 2: return 'pas coupée'
     if max(len(p.split()) for p in P) > 28: return 'encore trop longue'
     if min(len(p.split()) for p in P) < 3: return 'morceau trop court'
+    if any(re.match(r'(?:Ou|Et|Car|Dont|Qui|Que|Puis|Cela s.applique|C.est (?:aussi|le cas|notamment|également))\b', p) for p in P): return 'morceau de phrase'
     if not re.search(r'[.!?»)]$', b) or not re.match(r'[A-ZÀ-Ý«0-9]', b): return 'début ou fin de phrase'
     if re.findall(r'\d+(?:[.,]\d+)?', a) != re.findall(r'\d+(?:[.,]\d+)?', b): return 'chiffres changés'
     if len(b.split()) > 1.25 * len(a.split()) + 3 or len(b.split()) < .8 * len(a.split()): return 'longueur'
@@ -35,7 +37,7 @@ def valider(avant, apres):
         if x != y: return 'mot clé changé (%s) %s / %s' % (k, ','.join(x), ','.join(y))
     ra, rb = racines(a), racines(b); neufs = [w for w in set(rb) if w not in ra]; perdus = [w for w in set(ra) if w not in rb]
     if len(neufs) > 1: return 'mots ajoutés : ' + ', '.join(neufs[:4])
-    if len(perdus) > max(1, .08 * len(set(ra))): return 'mots perdus : ' + ', '.join(perdus[:4])
+    if len(perdus) > max(1, .05 * len(set(ra))): return 'mots perdus : ' + ', '.join(perdus[:4])
     return None
 
 
@@ -56,13 +58,21 @@ def trouver():
     return out
 
 
+def motif(phrase):
+    """Expression qui retrouve la phrase quelle que soit la forme des apostrophes et des espaces."""
+    return re.compile(r'\s+'.join(re.escape(w).replace("'", "(?:'|’|&#x27;|&#39;)").replace('&', '(?:&amp;|&)') for w in net(phrase).split(' ')))
+
+
 def poser(chemin):
     R = json.load(open(chemin, encoding='utf-8'))['phrases']; n = collections.Counter()
     for x in R:
-        f = os.path.join(ROOT, x['slug'] + '.html'); t = o = open(f, encoding='utf-8').read(); neuf = re.sub(r"(?<=\w)'(?=\w)", '’', net(x['coupee']))
+        f = os.path.join(ROOT, x['slug'] + '.html'); t = o = open(f, encoding='utf-8').read(); neuf = re.sub(r"(?<=\w)'(?=\w)", '’', net(x['coupee'])); m = motif(x['phrase'])
         if valider(x['phrase'], x['coupee']): n['refusée'] += 1; continue
-        t = t.replace(x['phrase'], html.escape(neuf, quote=False))
-        for v in {net(x['phrase']), net(x['phrase']).replace("'", '’')}: t = t.replace(json.dumps(v, ensure_ascii=False)[1:-1], json.dumps(neuf, ensure_ascii=False)[1:-1])  # données structurées
+
+        def ld(b):  # données structurées : mêmes phrases que dans le texte visible
+            def v(y): return [v(z) for z in y] if isinstance(y, list) else {k: v(z) for k, z in y.items()} if isinstance(y, dict) else m.sub(lambda _: neuf, y) if isinstance(y, str) else y
+            d = json.loads(b[2]); e = v(d); return b[0] if e == d else b[1] + json.dumps(e, ensure_ascii=False) + b[3]
+        i = t.find('<main'); corps = m.sub(lambda _: html.escape(neuf, quote=False), t[i:]); t = re.sub(r'(<script type="application/ld\+json">)(.*?)(</script>)', ld, t[:i], flags=re.S) + re.sub(r'(<script type="application/ld\+json">)(.*?)(</script>)', ld, corps, flags=re.S)
         if t != o: open(f, 'w', encoding='utf-8').write(t); n['posée'] += 1
         else: n['introuvable'] += 1
     print(dict(n))

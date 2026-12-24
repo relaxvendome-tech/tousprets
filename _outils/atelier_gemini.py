@@ -244,11 +244,12 @@ def relire(s, ia=''):
 
 
 COUPER = """Tu réécris des phrases trop longues d'un site grand public français. Coupe chaque phrase en 2 à 4 phrases courtes de 20 mots au plus.
-Règles : garde exactement le sens, l'ordre des idées, tous les chiffres, toutes les conditions (si, sauf, seulement, au moins, au plus), toutes les négations, le vouvoiement et les mots importants tels quels. N'ajoute aucune information, n'en retire aucune. Pas de point-virgule. Chaque phrase commence par une majuscule, a un verbe et se comprend seule.
+Règles : garde exactement le sens, l'ordre des idées, tous les chiffres, toutes les conditions (si, sauf, seulement, au moins, au plus), toutes les nuances (peut, risque de, généralement, souvent, notamment), toutes les négations, le vouvoiement et les mots importants tels quels. N'ajoute aucune information, n'en retire aucune. Pas de point-virgule.
+Chaque phrase a un sujet et un verbe et se comprend seule. Aucune ne commence par « Ou », « Et », « Car », « Puis », « Cela s'applique », « C'est aussi ». Si une énumération est trop longue, garde-la après deux points. Si une phrase ne peut pas être coupée sans changer le sens, recopie-la telle quelle.
 Réponds seulement par un tableau JSON, sans autre texte : [{"n": 1, "texte": "…"}]
 
 %s"""
-FIDELE = """Pour chaque numéro, compare la version coupée à la phrase d'origine. fidele = true seulement si elle dit exactement la même chose : mêmes personnes, mêmes conditions, même ordre, rien d'ajouté, rien d'oublié, un français correct. Dans le doute, false.
+FIDELE = """Pour chaque numéro, compare la version coupée à la phrase d'origine. fidele = true seulement si elle dit exactement la même chose : mêmes personnes, mêmes conditions, mêmes nuances, même ordre, rien d'ajouté, rien d'oublié, chaque phrase complète et en bon français. Dans le doute, false.
 
 %s"""
 TEXTES = {'type': 'ARRAY', 'items': {'type': 'OBJECT', 'properties': {'n': {'type': 'INTEGER'}, 'texte': {'type': 'STRING'}}, 'required': ['n', 'texte']}}
@@ -259,37 +260,50 @@ def step(q, objet=False, effort='low'):
     u = 'https://stepfun-ai-step-3-7-flash-dev.hf.space/gradio_api/call/chat_with_step'
     r = urllib.request.Request(u, data=json.dumps({'data': [json.dumps([{'role': 'user', 'content': q}]), effort, 6000, 0.2]}).encode(), headers={'Content-Type': 'application/json', 'User-Agent': AGENT})
     with urllib.request.urlopen(r, timeout=60) as f: i = json.load(f)['event_id']
-    with urllib.request.urlopen(urllib.request.Request(u + '/' + i, headers={'User-Agent': AGENT}), timeout=180) as f: x = f.read().decode()
+    with urllib.request.urlopen(urllib.request.Request(u + '/' + i, headers={'User-Agent': AGENT}), timeout=240) as f: x = f.read().decode()
     m = re.search(r'event: complete\s*\ndata: (.*)', x)
     if not m: raise ValueError('pas de réponse : ' + x[-120:])
     o = json.loads(json.loads(m[1])[0])
-    if o.get('status') != 'success' or not o.get('content'): raise ValueError(str(o.get('message'))[:120])
+    if o.get('status') != 'success' or not o.get('content'): raise ValueError('statut %s %s %s' % (o.get('status'), str(o.get('message'))[:120], 'contenu vide' if not o.get('content') else ''))
     c = re.sub(r'<think>.*?</think>', '', o['content'], flags=re.S); d, f = ('{', '}') if objet else ('[', ']')
     return json.loads(c[c.index(d):c.rindex(f) + 1])
 
 
+def juger(q):
+    """Relecture de fidélité : Gemini tant que son quota gratuit dure, puis Step dans une demande séparée."""
+    try:
+        a = gemini(q, AVIS, MODELES[::-1])[0]
+        if a: return 'gemini', {x['numero'] for x in a['avis'] if x['fidele']}
+    except SystemExit: pass
+    a = step(q + '\n\nRéponds seulement par cet objet JSON : {"avis": [{"numero": 1, "fidele": true}]}', True, 'medium')
+    return 'step', {int(x['numero']) for x in a['avis'] if x.get('fidele') is True}
+
+
 def couper(C, out):
-    L = phrases_longues.trouver()[:C.get('max', 500)]; R = {'id': C['id'], 'phrases': [], 'refus': []}; fin = time.time() + 60 * C.get('minutes', 100); panne = 0
+    deja = set(C.get('sauf', [])); L = [x for x in phrases_longues.trouver() if x['slug'] not in deja][:C.get('max', 500)]
+    R = {'id': C['id'], 'phrases': [], 'refus': []}; fin = time.time() + 60 * C.get('minutes', 100); panne = 0; motif = {}
     ecrire = lambda: json.dump(R, open(os.path.join(out, C['id'] + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(len(L), 'phrases', flush=True); reste = L
-    for tour, nom in enumerate(('step', 'gemini')):
-        lots = [reste[i:i + 8] for i in range(0, len(reste), 8)]; reste = []
+    for tour, taille in ((1, 6), (2, 4)):
+        lots = [reste[i:i + taille] for i in range(0, len(reste), taille)]; reste = []
         for k, lot in enumerate(lots):
-            if time.time() > fin or nom == 'step' and panne > 3: reste += lot; continue
-            q = COUPER % '\n'.join('%d. %s' % (n + 1, html.unescape(x['phrase'])) for n, x in enumerate(lot))
-            try: r = step(q) if nom == 'step' else gemini(q, TEXTES, MODELES[::-1])[0]
-            except SystemExit as e: print(e, flush=True); reste += lot; break
-            except Exception as e: print('  ', nom, type(e).__name__, str(e)[:120], flush=True); r = None; panne += 1; time.sleep(8)
+            if time.time() > fin or panne > 25: reste += lot; continue
+            q = COUPER % '\n'.join('%d. %s%s' % (n + 1, html.unescape(x['phrase']), ' [Version refusée avant : %s. Corrige ce défaut.]' % motif[x['phrase']] if x['phrase'] in motif else '') for n, x in enumerate(lot))
+            try: r = step(q)
+            except Exception as e: print('  ', type(e).__name__, str(e)[:160], flush=True); r = None; panne += 1; time.sleep(15)
             v = {int(x['n']): str(x['texte']) for x in r or [] if isinstance(x, dict) and 'n' in x and 'texte' in x}; bons = []
             for n, x in enumerate(lot):
                 c = v.get(n + 1, ''); e = phrases_longues.valider(x['phrase'], c) if c else 'sans réponse'
-                if e: reste.append(x); R['refus'].append({'ia': nom, 'slug': x['slug'], 'raison': e, 'coupee': c[:600]})
-                else: bons.append(dict(x, coupee=c, ia=nom))
-            try: a = bons and gemini(FIDELE % '\n\n'.join('%d. Origine : « %s »\nCoupée : « %s »' % (n + 1, html.unescape(x['phrase']), x['coupee']) for n, x in enumerate(bons)), AVIS, MODELES[::-1])[0]
-            except SystemExit: a = None
-            ok = {x['numero'] for x in a['avis'] if x['fidele']} if a else set()
-            for n, x in enumerate(bons): R['phrases'].append(dict(x, relue=n + 1 in ok))
-            print(nom, k + 1, '/', len(lots), ':', len(bons), 'bonnes,', len(ok), 'relues', flush=True); ecrire()
+                if e:
+                    reste.append(x); motif[x['phrase']] = e if c else ''; motif = {a: b for a, b in motif.items() if b}
+                    if tour == 2: R['refus'].append({'slug': x['slug'], 'raison': e, 'coupee': c[:600]})
+                else: bons.append(dict(x, coupee=c))
+            qui, ok = '', set()
+            if bons:
+                try: qui, ok = juger(FIDELE % '\n\n'.join('%d. Origine : « %s »\nCoupée : « %s »' % (n + 1, html.unescape(x['phrase']), x['coupee']) for n, x in enumerate(bons)))
+                except Exception as e: print('   juge', type(e).__name__, str(e)[:160], flush=True)
+            for n, x in enumerate(bons): R['phrases'].append(dict(x, relue=n + 1 in ok, juge=qui))
+            print('tour', tour, k + 1, '/', len(lots), ':', len(bons), 'bonnes,', len(ok), 'relues par', qui, flush=True); ecrire()
     print(len(R['phrases']), 'phrases coupées,', len(reste), 'laissées telles quelles')
 
 
