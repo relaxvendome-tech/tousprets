@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>Atelier photos</title>
-<!-- Outil interne : fait créer les photos de photos_ia.json par ERNIE-Image-Turbo (Baidu) ou Z-Image-Turbo (Alibaba, ?ia=zimage), API publiques Hugging Face.
+<!-- Outil interne : fait créer les photos de photos_ia.json par ERNIE-Image-Turbo (Baidu) ou Z-Image-Turbo (Alibaba, ?ia=zimage) ou HiDream-O1-Image (?ia=hidream), API publiques Hugging Face.
      Sans paramètre : tableau de bord, un bouton crée les photos puis les télécharge sur l'ordinateur sous le nom SLUG.png.
      ?i=3 ou ?i=3&g=205 : une seule photo, plein cadre (fenêtre 1280×720), pour une capture. g = numéro de tirage, pe = laisser l'IA enrichir la demande. -->
 <style>
@@ -18,7 +18,7 @@ figure{margin:0;border:1px solid #d5dbe6;border-radius:10px;overflow:hidden}
 figure img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#eef2f8}
 figcaption{padding:10px;font-size:14px}
 figcaption button{padding:4px 10px;margin-top:6px;background:#e8eef8;color:#14213d}
-.une{background:#0e0e0e}.une img{display:block;width:100vw;height:56.25vw}.une p{color:#fff;padding:20px;font-size:20px}
+.une{background:#0e0e0e}.une img{display:block;width:100vw;height:56.25vw;object-fit:cover}.une p{color:#fff;padding:20px;font-size:20px}
 </style>
 </head>
 <body>
@@ -27,7 +27,9 @@ const q = new URLSearchParams(location.search);
 // Deux modèles ouverts chinois, licence Apache 2.0. ERNIE (Baidu) par défaut : sa démonstration n'a pas de quota de carte graphique.
 const IA = {
   ernie: ['https://baidu-ernie-image-turbo.hf.space/gradio_api/call/generate_image', (d, g) => [d, '1376x768', g, q.has('pe')]],
-  zimage: ['https://mcp-tools-z-image-turbo.hf.space/gradio_api/call/generate', (d, g) => [d, '1280x720 ( 16:9 )', g, 8, 3, false]]
+  zimage: ['https://mcp-tools-z-image-turbo.hf.space/gradio_api/call/generate', (d, g) => [d, '1280x720 ( 16:9 )', g, 8, 3, false]],
+  // HiDream (Chine, licence MIT) : image carrée, d'où le recadrage 16:9 par object-fit.
+  hidream: ['https://hidream-ai-hidream-o1-image-dev-2604.hf.space/gradio_api/call/text_to_image', (d, g) => ['Wide horizontal framing, main subject centred with free space above and below. ' + d, g, q.has('pe')]]
 };
 const [API, donnees] = IA[q.get('ia')] || IA.ernie;
 const LISTE = 'https://raw.githubusercontent.com/relaxvendome-tech/tousprets/main/_outils/photos_ia.json';
