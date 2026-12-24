@@ -1,0 +1,56 @@
+{
+ "id": "2026-12-24-s4",
+ "tests": [
+  {
+   "url": "https://travail-emploi.gouv.fr/faq-mesures-de-soutien-aux-employeurs-et-salaries-des-commerces-et-entreprises-impactes-par-les-violences-urbaines-et-degradations-des-17-et-18-octobre-2026",
+   "code": 200,
+   "fin": "",
+   "titre": "Vérification de sécurité"
+  },
+  {
+   "url": "https://www.info.gouv.fr/victimes-des-violences-degradations-pillages/la-declaration-de-sinistre-et-d-indemnisation",
+   "code": 403,
+   "fin": "",
+   "titre": ""
+  },
+  {
+   "url": "https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/entretenir/entretien-linge-conseils-sante-environnement",
+   "code": 403,
+   "fin": "",
+   "titre": ""
+  }
+ ],
+ "plans": [],
+ "lectures": [
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "signes": 94300,
+   "debut": " 2 Préface L’unité d’enseignement « Premiers Secours Citoyen » (PSC) a pour objectif de faire acquérir à toute personne les compétences nécessaires à l’exécutio",
+   "passages": [
+    "e notamment la position allongée. Cependant, si le secouriste (ou la victime elle-même) est dans l'impossibilité immédiate d'allonger la victime (malaise dans un bus, un avion, le train), les manœuvres physiques peuvent précéder la mise en position allongée. L'accroupissement (peut être un préalable à la mise en position allongée) • se placer en position accroupie ; • baisser la tête comme pour la mettre entre les deux genoux. Croisement des membres inférieurs La victime peut être en position allongée ou debout en prenant appui contre un mur : • croiser les membres inférieurs ; • contracter les muscles en essayant de tendre les jambes ; • serrer les fesses ; • contracter la ceinture abdominale. Crochetage des doigts et tension des bras • agripper les deux mains par les doigts en crochet ; • écarter les coudes de la poitrine au maximum ; • contracter les deux membres supérieurs en tirant comme pour essayer de séparer les deux mains. N. B. Le croisement des membres inférieurs a une efficacité supérieure aux deux autres techniques. Points clés Les manœuvres physiques sont réalisées par la victime dès l’apparition des premiers signes de malaise et poursuivies après la mise en position allongée. 43 [02PR06 / 07-2026] PSC Plaies Définition - Signes La plaie est une lésion de la peau, revêtement protecteur du corps, avec une atteinte possible des tissus situés dessous. Elle est qualifiée de : • plaie simple, lorsqu’il s’agit d’une petite coupure superficielle, d’une éraflure saignant peu ; • plaie grave du fait : o d’une hémorragie associée ; o d’un mécanisme pénétrant : objet tranchant ou perforant, morsures, projectiles, injection de liquide sous pression ; o de sa localisation : thoracique, abdominale, oculaire ou proche d’un orifice naturel ; o de son aspect : déchiqueté, écrasé ; o de la multiplicité"
+   ]
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
+   "signes": 777729,
+   "debut": " 2 Préface Les « références techniques nationales » contenues dans ce document ont pour objectif d’assurer la cohérence, au plan national, des bonnes pratiques ",
+   "passages": [
+    "surer que la victime n’est pas en contact direct ou indirect (eau, surface métallique…) avec un appareil ou un câble électrique (fil électrique, appareils ménagers sous tension, câble haute tension…) ; Si c’est le cas, faire écarter immédiatement les personnes présentes et leur interdire de toucher la victime. • si la victime est en contact avec un appareil électrique, couper le courant (disjoncteur) ou débrancher l’appareil en cause ; Ne pas s’approcher ou toucher la victime avant d’être certain que l’alimentation est coupée1. • en présence d’un câble électrique basse ou haute tension sur le sol, ne pas s’approcher et attendre l’intervention d’équipes spécialisées. Protection d’un accident de la route Si les intervenants sont en véhicules, il convient de : • mettre en œuvre les moyens de protection collective s’ils en possèdent (gyrophares, etc) ; • allumer les feux de détresse du véhicule dès qu’il approche du lieu de l’accident et ralentir ; • garer2 son véhicule équipé de signalisation en amont, en protection de la zone d’accident ; • si le véhicule n’est pas équipé de signalisation, ou si la sécurité est déjà assurée, se garer après le lieu de l’accident ; • mettre un gilet de sécurité haute visibilité, avant même de quitter le véhicule. Dans tous les cas, pour éviter un suraccident, il convient de : • baliser3 ou faire baliser de part et d’autre de l’accident, à une distance de 150 à 200 m ; • interdire toute approche si un danger persiste (ex. : fuite de matières dangereuses, danger électrique…) ; • ne pas fumer et ne pas laisser fumer ; • en présence d’un feu naissant dans un compartiment moteur, utiliser un extincteur ou de la terre ; • couper le contact de chaque véhicule accidenté ; Si le véhicule possède une clé ou carte de démarrage à distance, éloigner la carte à plus de 5 mètres du véhicule. • serrer le frein à main ou caler le véhicule. Protection contre le monoxyde de carbone Pour faire face à ce risque4, il convient de : • faire évacuer les personnes présentes dans le local et les rassembler ; • alerter immédiatement les sapeurs-pompiers qui ont des détecteurs de ce gaz ; • attendre les secours en sécurité. 1 Les matériaux, tels que le bois humide ou les vêtements, ne procurent aucune protection contre le courant électrique 2 Sur le bas-côté ou la bande d’arrêt d’urgence sur les voies rapides ou autoroutes ; 3 A l’aide d’un triangle de signalisation (sauf sur les voies rapides ou autoroutes) ou d’une lampe électrique, d’un linge blanc, de feux de détresse du véhicule ; 4 Dans un endroit fermé, où plusieurs personnes présentent des signes communs de malaises avec des maux de tête et des vomissements, une intoxication par libération de monoxyde de carbone doit être suspectée. 41 Protection contre l’incendie Pour faire face à ce risque1, il convient d’assurer la protection des personnes et de limiter l’extension du sinistre, pour cela : • alerter immédiatement les sapeurs-pompiers, • appliquer les consignes sapeurs-pompiers, notamment concernant l’évacuation des occupants ou leur confinement ; • fermer ou faire fermer chaque porte derrière soi au cours de son déplacement ; • ne jamais utiliser les ascenseurs ou monte-charges ; • se baisser le plus près possible du sol ; • ne pas s’engager dans un local ou escalier enfumé ; • ne pas pénétrer dans un local en feu. En présence d’une victime dans un local enfumé et non ventilé • procéder à son dégagement en urgence : o si elle est visible depuis l’entrée du local enfumé ; o si le sauveteur juge que ses capacités sont suffisantes pour réaliser ce sauvetage ; o si la configuration des lieux l"
+   ]
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
+   "signes": 777729,
+   "debut": " 2 Préface Les « références techniques nationales » contenues dans ce document ont pour objectif d’assurer la cohérence, au plan national, des bonnes pratiques ",
+   "passages": [
+    "ceinture, o les brûlures internes sont moins importantes que lors des électrisations industrielles. • Troubles de la vision par atteinte directe du cristallin. 1 Il peut être question de paraplégie ou de tétraplégie, plus ou moins complète. Ces paralysies peuvent régresser spontanément dans les 48 heures. Dans ces cas, la victime doit être systématiquement considérée comme suspecte d’un traumatisme de la colonne vertébrale. 322 [08PR17 / 11-2021] Accidents liés à la foudre Prise en charge de la victime • Mettre en sécurité de la victime ; En cas de risque de sur accident par foudroiement ou lié au milieu hostile (chute de pierres, etc.), il conviendra de réaliser une extraction d’urgence. • Appliquer la conduite à tenir en cas d’arrêt cardiorespiratoire • Appliquer la conduite à tenir en cas d’hypothermie avérée et /ou de prévention de l’hypothermie. • Si la victime présente des troubles neurologiques (sensibilité et/ou motricité) : o Il est peut-être difficile de rattacher le déficit à l’effet de foudre ou à un éventuel traumatisme post-chute o Appliquer la conduite à tenir en cas de traumatisme du dos et du cou. • Si la victime présente des brûlures : o Appliquer la procédure face à des brûlures thermiques • Si la victime présente un trouble de conscience : o Appliquer la conduite à tenir face à un trouble de conscience. Rappels de sécurité • En cas de risque persistant de foudre, il convient de respecter les règles suivantes afin d’intervenir avec un minimum de risque : o porter un casque de protection ; o respecter une distance entre individus > 3 m o progresser en faisant des petits pas o protéger les moyens de communication (radios et téléphone) au fond du sac ; o s’éloigner des arêtes, des sommets, des arbres isolés ; o éviter les clairières. • En montagne, s’installer dans un cône de protection dont le rayon est égal à la hauteur du pic qui domine la zone et s’éloigner de la paroi de plus d’un mètre ; • dans une grotte : o ne pas se mettre à l’entrée, mais au fond et à distance des parois ; • quand le risque de foudre est élevé : o se tenir en position assise en boule sur un sac ou sur une corde, o se délester du matériel métallique conducteur. 323 - Souffrance psychique et comportements inhabituels 324 [09AC01 / 11-2021] PSE② Les personnes en situation de crise Les états de crise Lors de l’action de secours, le secouriste peut être confronté à une victime présentant des réactions inhabituelles, d’intensité variable et de formes diverses, traduisant un état de crise. Ce dernier peut se manifester par un contact impossible à établir, une agitation extrême, un état d'ébriété, un vécu délirant, des hallucinations, une angoisse massive, un comportement agressif, une violence incontrôlable ou encore des intentions suicidaires. Les origines de ces troubles peuvent être diverses : physiques, psychologiques ou psychiatriques. La plupart du temps, la demande de secours n’émane pas de la victime, mais de son entourage et nécessite une réponse urgente et immédiate du fait : • De"
+   ]
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
+   "signes": 777729,
+   "debut": " 2 Préface Les « références techniques nationales » contenues dans ce document ont pour objectif d’assurer la cohérence, au plan national, des bonnes pratiques ",
+   "passages": []
+  }
+ ]
+}
