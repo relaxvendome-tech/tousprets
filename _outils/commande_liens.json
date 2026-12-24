@@ -1,40 +1,75 @@
 {
- "id": "2026-12-24-z",
- "tester": [
-  "https://www.service-public.gouv.fr/particuliers/vosdroits/F31912",
-  "https://www.service-public.gouv.fr/particuliers/vosdroits/F2003",
-  "https://www.sports.gouv.fr/conseils-de-securite-activites-nordiques-712"
- ],
+ "id": "2026-12-24-a2",
  "lire": [
   {
-   "url": "https://www.ecologie.gouv.fr/politiques-publiques/tri-dechets",
-   "mots": "biodéchets|brûl|interdit|bac",
-   "limite": 6,
-   "large": 200
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "30 compressions|15 compressions|quinze compressions|trente compressions|alternance",
+   "limite": 3,
+   "large": 300,
+   "pages": 400
   },
   {
-   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31912",
-   "mots": "interdit|brûl",
-   "limite": 4,
-   "large": 200
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "profondeur d.environ 5 cm|sans dépasser 6",
+   "limite": 2,
+   "large": 200,
+   "pages": 400
   },
   {
-   "url": "https://www.auvergne-rhone-alpes.ars.sante.fr/pesticides-en-interieur-quelles-sont-les-precautions-prendre-dans-son-logement",
-   "mots": "hermétique|aliment|aérer",
-   "limite": 5,
-   "large": 200
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "articulation",
+   "limite": 2,
+   "large": 300,
+   "pages": 400
   },
   {
-   "url": "https://www.sports.gouv.fr/conseils-de-securite-activites-nordiques-712",
-   "mots": "sifflet|112",
-   "limite": 4,
-   "large": 250
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "8 ans|1 an\\b|électrodes",
+   "limite": 3,
+   "large": 260,
+   "pages": 400
   },
   {
-   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2003",
-   "mots": "115|urgence",
-   "limite": 4,
-   "large": 200
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "jambes? surélev|surélever",
+   "limite": 2,
+   "large": 200,
+   "pages": 400
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "Position latérale de sécurité - PLS Indication",
+   "limite": 1,
+   "large": 700,
+   "pages": 400
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "crochet|bras en",
+   "limite": 2,
+   "large": 200,
+   "pages": 400
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "Traumatismes Définition",
+   "limite": 1,
+   "large": 1500,
+   "pages": 400
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "Dégagement d.urgence|dégager la victime",
+   "limite": 2,
+   "large": 400,
+   "pages": 400
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "signes? (?:suivants|qui doivent alerter)",
+   "limite": 2,
+   "large": 600,
+   "pages": 400
   }
  ]
 }
