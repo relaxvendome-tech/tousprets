@@ -1093,6 +1093,11 @@
    "org": "Service Public",
    "titre": "Diagnostic état des risques",
    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12239"
+  },
+  {
+   "org": "Service Public",
+   "titre": "Portail national des impacts du changement climatique (21 décembre 2026)",
+   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19194"
   }
  ],
  "gerer-stress-crise": [
@@ -1547,6 +1552,11 @@
    "org": "Météo-France",
    "titre": "Neige-verglas : quels dangers et comment s'en protéger ?",
    "url": "https://meteofrance.com/vigilance-et-securite/neige-verglas-quels-dangers-et-comment-sen-proteger"
+  },
+  {
+   "org": "Ministère de la Transition écologique",
+   "titre": "Le vrai du faux sur la circulation en cas de neige ou de verglas (décembre 2026)",
+   "url": "https://www.ecologie.gouv.fr/actualites/vrai-du-faux-circulation-cas-neige-verglas"
   }
  ],
  "noyade-prevention-premiers-secours": [

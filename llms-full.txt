@@ -4607,7 +4607,7 @@ URL : https://tousprets.fr/neige-verglas-deplacements-securite.html · Rubrique 
 
 En cas de vigilance neige-verglas, limitez vos déplacements, consultez les prévisions météorologiques et respectez les restrictions de circulation. Si un trajet reste indispensable, équipez correctement votre véhicule et adaptez votre conduite. Préparez également votre logement à une éventuelle interruption des transports, de l'électricité ou des moyens de communication.
 
-Mis à jour le 23 décembre 2026 Sources : Météo-France
+Mis à jour le 23 décembre 2026 Sources : Météo-France ; ministère de la Transition écologique
 
 ### L'essentiel
 
@@ -4617,7 +4617,7 @@ Mis à jour le 23 décembre 2026 Sources : Météo-France
 
 - Respectez les fermetures de routes et les déviations
 
-- Réduisez votre vitesse en fonction de l'adhérence disponible
+- Roulez au moins deux fois moins vite dès que la route glisse
 
 - Augmentez les distances de sécurité
 
@@ -4671,7 +4671,7 @@ Pour les voitures particulières concernées, l'obligation peut être satisfaite
 
 Le marquage 3PMSF est requis pour que des pneumatiques soient reconnus comme équipements hiver équivalents aux dispositifs antidérapants dans le cadre de cette réglementation.
 
-- Réduisez votre vitesse en fonction de l'adhérence disponible.
+- Roulez au moins deux fois moins vite dès que la route glisse.
 
 - Augmentez les distances de sécurité.
 
@@ -4682,6 +4682,22 @@ Le marquage 3PMSF est requis pour que des pneumatiques soient reconnus comme éq
 - Ne dépassez pas les engins de déneigement lorsqu'ils sont en action sur la chaussée.
 
 Un équipement hivernal adapté améliore les conditions de circulation, mais ne rend pas tous les trajets possibles. Renoncez au déplacement lorsque les conditions présentent un danger trop important.
+
+### Conduire sur la neige : le vrai et le faux
+
+Conduire sur la neige, idées reçues
+
+On entend souvent | Vrai ou faux ?
+
+« Il ne neige jamais chez moi, les pneus hiver ne servent à rien. » | Faux. Ils tiennent mieux la route dès que la température passe sous 7 °C.
+
+« Le sel suffit à rendre la route sûre. » | Faux. Il évite le verglas jusqu’à −7 ou −8 °C environ. Sur une route déjà gelée ou enneigée, il ne suffit pas.
+
+« Il suffit de dégager le pare-brise. » | Faux. Dégagez aussi les vitres, le toit, les phares et les plaques. Sinon, vous risquez une contravention.
+
+« Il faut rouler deux fois moins vite. » | Vrai. Réduisez votre vitesse au moins de moitié. Laissez plus de distance et freinez doucement.
+
+« On ne double pas une déneigeuse au gyrophare bleu. » | Vrai. C’est interdit quand il est allumé. Devant elle, la route n’est pas encore traitée.
 
 ### Limiter les risques de chute lors des déplacements à pied
 
@@ -4738,6 +4754,8 @@ Conservez une réserve raisonnable d'eau, de nourriture, de traitements habituel
 ### Sources officielles
 
 - Météo-France — Neige-verglas : quels dangers et comment s'en protéger ?
+
+- Ministère de la Transition écologique — Le vrai du faux sur la circulation en cas de neige ou de verglas (décembre 2026)
 
 Préparer mon kit dans l'appli gratuite
 
@@ -61854,6 +61872,12 @@ Selon Service Public, ce document doit être établi depuis moins de 6 mois et r
 
 Le rapport général Géorisques et l’état des risques réglementaire ne répondent pas exactement au même objectif.
 
+### Et demain, avec le réchauffement ?
+
+Un nouveau site public complète Géorisques depuis le 15 décembre 2026 : le portail national des impacts du changement climatique. Il montre ce qui attend votre territoire en 2030, 2050 et 2100.
+
+Choisissez un thème, puis cliquez sur « afficher la carte ». Vous verrez par exemple où les fortes chaleurs toucheront le plus les personnes âgées, ou les logements mal isolés.
+
 ### Comment adapter sa préparation aux risques locaux ?
 
 Consultez le document d’information communal sur les risques majeurs, appelé DICRIM, auprès de votre mairie. Repérez les consignes de mise à l’abri, les zones dangereuses et les modalités locales d’évacuation.
@@ -61877,6 +61901,8 @@ Oui. Les cartographies ne représentent pas nécessairement tous les phénomène
 ### Sources officielles
 
 - Service Public — Diagnostic état des risques
+
+- Service Public — Portail national des impacts du changement climatique (21 décembre 2026)
 
 Préparer mon kit dans l'appli gratuite
 
