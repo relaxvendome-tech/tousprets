@@ -8,7 +8,7 @@ import glob, html, os, re
 from urllib.parse import urlparse
 from sources_liens import ROOT, texte
 
-NOMS = {'ameli.fr': 'Assurance Maladie', 'service-public.gouv.fr': 'Service Public', 'service-public.fr': 'Service Public', 'entreprendre.service-public.gouv.fr': 'Service Public', 'service-public.pf': 'Service public de Polynésie française',
+NOMS = {'ameli.fr': 'Assurance Maladie', 'fondsdegarantie.fr': 'Fonds de garantie des victimes', 'arretonslesviolences.gouv.fr': 'Arrêtons les violences', 'skppsc.ch': 'Prévention suisse de la criminalité', 'service-public.gouv.fr': 'Service Public', 'service-public.fr': 'Service Public', 'entreprendre.service-public.gouv.fr': 'Service Public', 'service-public.pf': 'Service public de Polynésie française',
         'sante.fr': 'Santé.fr', 'sante.gouv.fr': 'ministère de la Santé', 'baignades.sante.gouv.fr': 'ministère de la Santé', 'info.gouv.fr': 'Gouvernement', 'gouvernement.fr': 'Gouvernement', 'economie.gouv.fr': 'ministère de l’Économie', 'data.economie.gouv.fr': 'ministère de l’Économie', 'prix-carburants.gouv.fr': 'ministère de l’Économie',
         'securite-civile.interieur.gouv.fr': 'Sécurité civile', 'interieur.gouv.fr': 'ministère de l’Intérieur', 'masecurite.interieur.gouv.fr': 'Ma Sécurité (ministère de l’Intérieur)', 'gendarmerie.interieur.gouv.fr': 'Gendarmerie nationale', 'prefecturedepolice.interieur.gouv.fr': 'Préfecture de police',
         'anses.fr': 'ANSES', 'legifrance.gouv.fr': 'Légifrance', 'georisques.gouv.fr': 'Géorisques', 'enedis.fr': 'Enedis', 'sgdsn.gouv.fr': 'SGDSN', 'croix-rouge.fr': 'Croix-Rouge française', 'meteofrance.com': 'Météo-France', 'meteofrance.fr': 'Météo-France', 'vigilance.meteofrance.fr': 'Météo-France',

@@ -1,9 +1,9 @@
 {
  "_lisez": "Rubrique, type et titre court des pages. Compteurs calculés par catalogue.py. Type « guide » : compté et affiché dans tous-les-guides.html ; « service » : le reste.",
  "compteurs": {
-  "urls_publiques": 423,
-  "guides": 404,
-  "hors_ligne": 423
+  "urls_publiques": 431,
+  "guides": 412,
+  "hors_ligne": 431
  },
  "pages": {
   "abri-antiatomique-france-ou-s-abriter.html": {
@@ -187,6 +187,11 @@
    "type": "guide",
    "rubrique": "alerte",
    "titre": "Arnaques au « kit gratuit »"
+  },
+  "arnaque-voix-clonee-ia-que-faire.html": {
+   "type": "guide",
+   "rubrique": "technologiques",
+   "titre": "Voix clonée par une IA : comment déjouer l’arnaque au faux proche ?"
   },
   "arnaques-depannage-apres-sinistre.html": {
    "type": "guide",
@@ -678,6 +683,16 @@
    "rubrique": "pannes",
    "titre": "Comment savoir si une coupure électrique est programmée ?"
   },
+  "delit-de-fuite-que-faire.html": {
+   "type": "guide",
+   "rubrique": "blessures",
+   "titre": "Délit de fuite : que faire quand l’autre conducteur s’en va ?"
+  },
+  "demarchage-domicile-arnaques-que-faire.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Démarchage à domicile : comment repérer un faux agent ou une arnaque ?"
+  },
   "demarches-administratives-argent-sans-internet.html": {
    "type": "guide",
    "rubrique": "pannes",
@@ -991,6 +1006,11 @@
    "rubrique": "blessures",
    "titre": "Fractures et immobilisation",
    "publics": "reagir"
+  },
+  "fraude-carte-bancaire-que-faire.html": {
+   "type": "guide",
+   "rubrique": "technologiques",
+   "titre": "Fraude à la carte bancaire : que faire, et qui rembourse ?"
   },
   "frelon-asiatique-nid-piqure-que-faire.html": {
    "type": "guide",
@@ -1471,6 +1491,11 @@
    "titre": "Alarme et domotique sans Internet",
    "publics": "reagir"
   },
+  "logement-squatte-que-faire.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Logement squatté : que faire, et dans quel ordre ?"
+  },
   "mal-de-tete-brutal-urgence.html": {
    "type": "guide",
    "rubrique": "medical",
@@ -1600,6 +1625,11 @@
    "rubrique": "medical",
    "titre": "Occlusion intestinale",
    "publics": "reagir"
+  },
+  "operation-tranquillite-vacances-absence.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Opération tranquillité vacances : comment faire surveiller son logement ?"
   },
   "orage-violent-foudre-tornade.html": {
    "type": "guide",
@@ -1808,6 +1838,11 @@
    "type": "guide",
    "rubrique": "maison",
    "titre": "Porte claquée ou clé perdue : que faire sans se faire arnaquer ?"
+  },
+  "porter-plainte-comment-faire.html": {
+   "type": "guide",
+   "rubrique": "alerte",
+   "titre": "Comment porter plainte : sur place, en ligne ou par courrier ?"
   },
   "pourquoi.html": {
    "type": "service",
@@ -2316,6 +2351,11 @@
    "rubrique": "alerte",
    "titre": "Violences et protection",
    "publics": "reagir"
+  },
+  "violences-conjugales-preparer-depart.html": {
+   "type": "guide",
+   "rubrique": "alerte",
+   "titre": "Violences conjugales : comment préparer son départ en sécurité ?"
   },
   "voiture-dans-eau-comment-sortir.html": {
    "type": "guide",
