@@ -2322,7 +2322,7 @@ La plupart se trouvent pour quelques euros en grande surface. Voir le kit pas ch
 
 Faut-il prévoir plus de 72 heures ?
 
-Le guide français demande 72 heures, la durée pendant laquelle les secours peuvent être débordés. D'autres pays visent plus long : la Suède, la Norvège ou l'Estonie demandent environ une semaine. Commencez par 72 heures bien faites, puis élargissez petit à petit en achetant un peu plus de ce que vous mangez déjà.
+Le guide français demande 72 heures, la durée pendant laquelle les secours peuvent être débordés. D'autres pays visent plus long : la Suède, la Norvège ou l'Estonie demandent environ une semaine. Commencez par 72 heures bien faites, puis élargissez petit à petit en achetant un peu plus de ce que vous mangez déjà. Vous manquez de place ? Voyez comment faire tenir le kit dans un studio.
 
 Quels aliments sont impérissables ?
 
@@ -3785,7 +3785,7 @@ Danger immédiat ? Appelez le 112 (ou le 15, 17, 18). Personnes sourdes ou malen
 
 Portez des bottes en caoutchouc, des gants étanches, un masque et un tablier. Si les conditions le permettent, ouvrez portes et fenêtres pour aider le logement à sécher.
 
-Gardez les enfants à l’écart des zones boueuses ou contaminées pendant au moins une semaine après le retrait des eaux.
+Gardez les enfants à l’écart des zones boueuses ou contaminées pendant au moins une semaine après le retrait des eaux. Outre-mer, surveillez aussi les signes de leptospirose après une inondation.
 
 Conseils de l’OMS Europe pour le retour au domicile (en anglais)
 
@@ -4376,7 +4376,7 @@ Chaque petit pas compte.
 
 - Fermer volets et fenêtres. Éloignez-vous des fenêtres pendant le passage du vent et ne restez pas dans les abris de jardin ou caravanes, moins solides qu'un bâtiment en dur.
 
-- Garer la voiture loin des arbres
+- Garer la voiture loin des arbres. Si la grêle est annoncée, voyez aussi comment abriter la voiture.
 
 ### 🔋Se préparer à une coupure
 
@@ -4544,7 +4544,7 @@ Une fois le phénomène passé, restez prudent : des débris, des éléments de 
 
 ### Grêle et véhicule : limiter les risques
 
-La grêle peut blesser et endommager les véhicules, les toitures et les vitres, tout en réduisant la visibilité. Elle accompagne souvent les orages les plus violents.
+La grêle peut blesser et endommager les véhicules, les toitures et les vitres, tout en réduisant la visibilité. Elle accompagne souvent les orages les plus violents. Avant l’orage, voyez comment protéger la maison et la voiture de la grêle.
 
 - Rentrez à l'abri, dans un bâtiment en dur, dès que la grêle commence.
 
@@ -12883,7 +12883,7 @@ Avec de jeunes enfants à la maison, ne laissez jamais une baignoire ou un seau 
 
 - Ne la buvez pas, même bouillie
 
-- Eau en bouteille pour boire, cuisiner, préparer les biberons
+- Eau en bouteille pour boire, cuisiner, préparer les biberons. Une bouteille ancienne ? Voyez combien de temps elle se conserve.
 
 Lisez l'avis exact diffusé par la mairie, le service des eaux ou l'Agence régionale de santé (ARS) : c'est lui qui dit ce que vous pouvez faire avec l'eau du robinet, et quand la restriction est levée.
 
@@ -12893,7 +12893,7 @@ Lisez l'avis exact diffusé par la mairie, le service des eaux ou l'Agence régi
 
 - Toilettes : ne tirez pas la chasse avec l'eau potable, passez aux toilettes sèches d'urgence.
 
-- Hygiène : gel hydroalcoolique et lingettes à la place de la douche.
+- Hygiène : gel hydroalcoolique et lingettes à la place de la douche. Pour le linge, voyez comment laver sans machine.
 
 - Vaisselle : assiettes réutilisées, papier ou vaisselle jetable le temps de la coupure.
 
@@ -13083,7 +13083,7 @@ Pour le détail du premier jour, tranche horaire par tranche horaire, voyez que 
 
 - Paiement : distributeurs de billets et terminaux de carte bancaire ne fonctionnent plus. Gardez un peu d'argent liquide.
 
-- Chauffage : la plupart des chaudières au gaz ou au fioul ont besoin d'électricité pour fonctionner.
+- Chauffage : la plupart des chaudières au gaz ou au fioul ont besoin d'électricité pour fonctionner. Si c’est le gaz qui manque, voyez que faire en cas de coupure de gaz.
 
 - Froid : réfrigérateur et congélateur ; les médicaments qui se gardent au frais demandent une solution prévue à l'avance.
 
@@ -13446,7 +13446,7 @@ Un litre d’eau pèse environ un kilogramme. Répartissez les charges lorsque v
 
 ### Comment sortir lorsque les portes et portails électriques sont bloqués ?
 
-Les digicodes, interphones, badges électroniques, portails et portes de garage peuvent devenir inutilisables. Leur comportement dépend du dispositif installé.
+Les digicodes, interphones, badges électroniques, portails et portes de garage peuvent devenir inutilisables. Leur comportement dépend du dispositif installé. Sans Internet, vérifiez aussi l’alarme, le portail et la domotique.
 
 - Identifiez les sorties piétonnes indépendantes des accès motorisés.
 
@@ -13802,7 +13802,7 @@ Des perturbations électriques peuvent accompagner certains incidents sur le ré
 
 - Utilisez des dispositifs de protection adaptés à vos équipements et conformes aux exigences applicables.
 
-- Ne confondez pas une multiprise ordinaire avec une protection contre les surtensions.
+- Ne confondez pas une multiprise ordinaire avec une protection contre les surtensions. Voyez aussi les dangers d’une multiprise surchargée.
 
 - Ne raccordez jamais une source électrique autonome à une prise murale pour réalimenter votre logement.
 
@@ -16957,7 +16957,7 @@ Risques prioritaires : interruption d'un dispositif médical, accidents de circu
 
 ### De 2 à 12 heures : organiser l'autonomie immédiate
 
-Lorsque la coupure se prolonge, il devient nécessaire de gérer les ressources disponibles sans présumer de la durée restante.
+Lorsque la coupure se prolonge, il devient nécessaire de gérer les ressources disponibles sans présumer de la durée restante. Pour les semaines suivantes, lisez comment tenir pendant une crise durable.
 
 - Inventorier l'eau potable, la nourriture, les médicaments, les piles et les batteries.
 
@@ -19650,7 +19650,7 @@ Demandez à un témoin d'appeler le 15, le 18 ou le 112 et de rapporter un défi
 
 Si vous êtes seul avec un téléphone portable, activez le haut-parleur afin de commencer les gestes pendant l'appel. Sans téléphone ni réseau, allez donner l'alerte puis revenez immédiatement auprès de la victime.
 
-Ne retardez pas le massage pour rechercher du matériel éloigné. Si vous êtes seul, récupérez vous-même un défibrillateur uniquement s'il est immédiatement accessible sans devoir quitter la victime plus de dix secondes. Confiez si possible cette recherche à une autre personne. Organisez également l'accueil des secours sans interrompre les compressions.
+Ne retardez pas le massage pour rechercher du matériel éloigné. Si vous êtes seul, récupérez vous-même un défibrillateur uniquement s'il est immédiatement accessible sans devoir quitter la victime plus de dix secondes. Confiez si possible cette recherche à une autre personne. Organisez également l'accueil des secours sans interrompre les compressions. Avant l’urgence, repérez le défibrillateur le plus proche de chez vous.
 
 ### Comment pratiquer un massage cardiaque chez l'adulte ?
 
@@ -21739,7 +21739,7 @@ Ces durées correspondent au cadre défini par la Sécurité civile et la régle
 
 - Assister une personne inconsciente.
 
-- Pratiquer une réanimation et utiliser un défibrillateur.
+- Pratiquer une réanimation et utiliser un défibrillateur. Repérez aussi le défibrillateur près de chez vous.
 
 - Réagir devant un malaise, une plaie, une brûlure ou un traumatisme.
 
@@ -22298,7 +22298,7 @@ Lorsque vous ne disposez plus d’un cheminement sûr ou qu’une personne ne pe
 
 - Interrompez la progression si l’orientation devient incertaine.
 
-- Quittez les zones exposées avant l’arrivée d’un orage.
+- Quittez les zones exposées avant l’arrivée d’un orage. En canyon, apprenez à repérer une montée brutale des eaux.
 
 - Privilégiez un retour anticipé à la poursuite d’un objectif devenu dangereux.
 
@@ -22880,7 +22880,7 @@ Avant de reprendre une activité subaquatique, le médecin peut demander des exa
 
 La prévention commence par une formation auprès d’encadrants qualifiés. Les techniques de plongée avec bouteilles et celles de l’apnée nécessitent des apprentissages spécifiques qui ne peuvent pas être remplacés par la lecture d’un guide.
 
-Le ministère chargé de la Mer recommande de pratiquer avec un équipier et d’organiser une surveillance mutuelle. Lorsqu’une plongée est réalisée depuis un bateau, une présence en surface disposant de moyens d’alerte contribue à la sécurité.
+Le ministère chargé de la Mer recommande de pratiquer avec un équipier et d’organiser une surveillance mutuelle. Lorsqu’une plongée est réalisée depuis un bateau, une présence en surface disposant de moyens d’alerte contribue à la sécurité. Vérifiez aussi le matériel de sécurité obligatoire à bord.
 
 Vérifiez les conditions météorologiques, les courants, les restrictions locales et la compatibilité du site avec votre niveau. Renoncez à la sortie si les conditions ou votre état de santé ne permettent pas une pratique sûre.
 
@@ -30811,7 +30811,7 @@ Si la naissance semble imminente, ne tentez pas de rejoindre la maternité en vo
 
 ### Alerter le SAMU et préparer un environnement sécurisé
 
-Appelez immédiatement le 15, le 18 ou le 112. Les personnes sourdes ou malentendantes peuvent joindre le 114. Utilisez le haut-parleur du téléphone pour rester disponible auprès de la mère.
+Appelez immédiatement le 15, le 18 ou le 112. Les personnes sourdes ou malentendantes peuvent joindre le 114. Utilisez le haut-parleur du téléphone pour rester disponible auprès de la mère. Voyez comment alerter par SMS avec le 114.
 
 Préparez les informations suivantes :
 
@@ -34972,7 +34972,7 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
 ### Reconnaître une obstruction des voies respiratoires
 
-Un nourrisson peut s'étouffer en avalant un aliment ou en portant un petit objet à sa bouche. Il est essentiel de distinguer une obstruction partielle, laissant circuler de l'air, d'une obstruction complète ou d'une toux devenue inefficace.
+Un nourrisson peut s'étouffer en avalant un aliment ou en portant un petit objet à sa bouche. Il est essentiel de distinguer une obstruction partielle, laissant circuler de l'air, d'une obstruction complète ou d'une toux devenue inefficace. Une toux rauque avec une respiration bruyante peut aussi venir d’une laryngite de l’enfant.
 
 Lorsque le bébé tousse efficacement, pleure avec force ou continue à respirer, laissez-le tousser. Interrompez son alimentation, maintenez-le confortablement et surveillez son état. Demandez un avis médical urgent.
 
@@ -38698,7 +38698,7 @@ Les médicaments antiagrégants plaquettaires agissent différemment, mais peuve
 
 Lorsqu'une blessure survient, la formation du caillot peut être moins efficace. Un saignement habituellement bénin peut alors durer davantage ou devenir plus important.
 
-Une hémorragie peut également survenir à l'intérieur de l'organisme, sans écoulement de sang visible. Les traumatismes crâniens et abdominaux nécessitent donc une attention particulière.
+Une hémorragie peut également survenir à l'intérieur de l'organisme, sans écoulement de sang visible. Les traumatismes crâniens et abdominaux nécessitent donc une attention particulière. Sous anticoagulant, réagissez aussi devant du sang dans les selles ou les vomissements.
 
 La prise d'un anticoagulant ne signifie pas que toute petite blessure constitue une urgence vitale. Elle justifie néanmoins une vigilance renforcée et un recours précoce aux professionnels lorsque le saignement persiste ou que les circonstances sont préoccupantes.
 
@@ -40814,7 +40814,7 @@ Mis à jour le 14 décembre 2026 Guide citoyen · Sources françaises
 
 ### Qui peut en faire la demande ?
 
-Parmi les personnes résidant à domicile, le dispositif vise les personnes de 65 ans ou plus. Il vise aussi celles de plus de 60 ans reconnues inaptes au travail. Il cible enfin certains adultes en situation de handicap, bénéficiant des prestations ou pensions prévues par les textes. En cas de doute, demandez au service municipal de vérifier votre situation.
+Parmi les personnes résidant à domicile, le dispositif vise les personnes de 65 ans ou plus. Il vise aussi celles de plus de 60 ans reconnues inaptes au travail. Il cible enfin certains adultes en situation de handicap, bénéficiant des prestations ou pensions prévues par les textes. En cas de doute, demandez au service municipal de vérifier votre situation. Pour une personne autiste, préparez aussi une évacuation adaptée.
 
 ### Comment s’adresser à la mairie ?
 
@@ -42619,7 +42619,7 @@ Installez le détecteur de manière à pouvoir être alerté pendant votre somme
 
 - Évitez les branchements électriques susceptibles de provoquer une surcharge.
 
-- Faites entretenir les installations de chauffage et les conduits concernés.
+- Faites entretenir les installations de chauffage et les conduits concernés. Vous avez un poêle ou un insert ? Apprenez à prévenir un feu de conduit.
 
 - Éloignez les matières combustibles des sources de chaleur.
 
@@ -42917,7 +42917,7 @@ Une diminution inhabituelle du débit, suivie d'une interruption complète de l'
 
 Vérifiez si plusieurs points d'eau sont concernés. Si vos voisins subissent également une interruption, le problème peut provenir du réseau public. Contactez alors votre distributeur d'eau.
 
-Une canalisation gelée peut être fissurée sans qu'aucune fuite soit immédiatement visible. L'eau peut commencer à s'écouler uniquement lorsque la glace fond.
+Une canalisation gelée peut être fissurée sans qu'aucune fuite soit immédiatement visible. L'eau peut commencer à s'écouler uniquement lorsque la glace fond. L’eau coule déjà ? Suivez les gestes face à une fuite d’eau importante.
 
 Une absence d'eau pendant une vague de froid ne doit donc pas être considérée comme un simple dysfonctionnement temporaire dépourvu de conséquences matérielles.
 
@@ -42937,7 +42937,7 @@ Les services français de distribution d'eau recommandent de couper l'alimentati
 
 - Contactez un plombier si la partie gelée reste inaccessible ou endommagée.
 
-Un sèche-cheveux peut permettre de réchauffer progressivement une canalisation accessible, à condition que l'environnement soit parfaitement sec et que son utilisation ne présente aucun risque électrique. Dans une cave humide ou près d'une fuite, cette solution est dangereuse : préférez des linges tièdes essorés et renouvelés, qui évitent tout risque d'électrocution.
+Un sèche-cheveux peut permettre de réchauffer progressivement une canalisation accessible, à condition que l'environnement soit parfaitement sec et que son utilisation ne présente aucun risque électrique. Dans une cave humide ou près d'une fuite, cette solution est dangereuse : préférez des linges tièdes essorés et renouvelés, qui évitent tout risque d'électrocution. En cas de dégâts, préparez le constat et la déclaration à l’assurance.
 
 Des linges tièdes peuvent également contribuer à un réchauffement progressif.
 
@@ -43692,7 +43692,7 @@ Si le feu se trouve à l'extérieur de votre logement et que les parties commune
 
 Ne tentez pas de saisir ou de déplacer une batterie en feu. Une batterie lithium en emballement thermique peut projeter des matières chaudes et des flammes à plusieurs mètres, et elle peut se rallumer plusieurs heures après une extinction apparente : seule l'évacuation et l'appel aux sapeurs-pompiers permettent une prise en charge sûre. Ne cherchez pas à l'enfermer dans un récipient improvisé ni à la jeter par une fenêtre.
 
-Un extincteur domestique ordinaire ne permet pas nécessairement d'interrompre l'emballement thermique à l'intérieur d'une batterie. Un extincteur à eau ou à poudre éteint les flammes visibles mais ne refroidit pas les cellules : le feu peut reprendre quelques minutes plus tard, et les sapeurs-pompiers utilisent des techniques de refroidissement prolongé, voire d'immersion, pour éteindre une batterie. Les techniques de refroidissement et d'extinction spécialisées dépendent notamment du type de batterie et des circonstances.
+Un extincteur domestique ordinaire ne permet pas nécessairement d'interrompre l'emballement thermique à l'intérieur d'une batterie. Un extincteur à eau ou à poudre éteint les flammes visibles mais ne refroidit pas les cellules : le feu peut reprendre quelques minutes plus tard, et les sapeurs-pompiers utilisent des techniques de refroidissement prolongé, voire d'immersion, pour éteindre une batterie. Les techniques de refroidissement et d'extinction spécialisées dépendent notamment du type de batterie et des circonstances. Pour les autres départs de feu, voyez quel extincteur choisir pour la maison.
 
 Ne retardez jamais l'évacuation pour tenter une extinction improvisée. Les interventions sur une batterie en feu relèvent des professionnels équipés.
 
@@ -44673,7 +44673,7 @@ Un plafond déformé ou fortement imbibé peut présenter un risque de chute. É
 
 ### Quand prévenir son assurance habitation ?
 
-Déclarez le dégât des eaux dès que vous en avez connaissance, dans le délai fixé par votre contrat d’assurance, lequel ne peut être inférieur à 5 jours ouvrés.
+Déclarez le dégât des eaux dès que vous en avez connaissance, dans le délai fixé par votre contrat d’assurance, lequel ne peut être inférieur à 5 jours ouvrés. Voyez comment remplir le constat de dégât des eaux.
 
 Conservez les photographies, factures et justificatifs de réparation. Complétez un constat amiable si plusieurs logements sont concernés. Informez également votre propriétaire si vous êtes locataire.
 
@@ -47884,7 +47884,7 @@ Une eau consommée depuis longtemps sans symptôme apparent ne doit pas non plus
 
 ### Comment vérifier la potabilité d'une eau de puits ou de forage ?
 
-Une analyse réalisée par un laboratoire agréé permet d'évaluer différents paramètres microbiologiques et physico-chimiques. Le choix des paramètres doit tenir compte de l'origine de l'eau et des risques environnementaux locaux.
+Une analyse réalisée par un laboratoire agréé permet d'évaluer différents paramètres microbiologiques et physico-chimiques. Le choix des paramètres doit tenir compte de l'origine de l'eau et des risques environnementaux locaux. Vous êtes raccordé au réseau ? Voyez plutôt comment vérifier l’eau du robinet de votre commune.
 
 Dans le cadre d'un puits ou d'un forage domestique destiné à la consommation humaine, la réglementation française prévoit une analyse réglementaire de type P1, hors chlore, lors de la déclaration correspondante. Cette analyse P1 est réalisée par un laboratoire agréé par le ministère de la Santé. Elle porte notamment sur les paramètres microbiologiques et les nitrates. Les pesticides et certains métaux nécessitent des analyses complémentaires. Son coût est de l’ordre de 100 à 200 € selon les laboratoires.
 
@@ -48511,7 +48511,7 @@ Cette recommandation concerne un contexte de crise sanitaire. Elle ne constitue 
 
 - Renouvelez régulièrement les réserves conformément aux recommandations sanitaires applicables.
 
-Pour une réserve alimentaire conservée longtemps sans manipulation, les bouteilles d'eau conditionnées et non ouvertes constituent une solution simple. Respectez leurs conditions de conservation et les dates figurant sur les emballages.
+Pour une réserve alimentaire conservée longtemps sans manipulation, les bouteilles d'eau conditionnées et non ouvertes constituent une solution simple. Respectez leurs conditions de conservation et les dates figurant sur les emballages. La date est passée ? Voyez combien de temps se conserve l’eau en bouteille.
 
 ### Reconnaître une contamination et organiser sa réserve d'urgence
 
@@ -50675,7 +50675,7 @@ Fermez tout de suite l’arrivée d’eau du ballon. L’eau stockée avant la p
 
 - Attendez que l’eau coule sans air ni à-coups : le ballon est plein.
 
-- Fermez le robinet et vérifiez qu’il n’y a pas de fuite.
+- Fermez le robinet et vérifiez qu’il n’y a pas de fuite. Si l’eau coule, voyez que faire en cas de grosse fuite d’eau.
 
 - Rallumez au tableau, puis laissez chauffer complètement avant la première douche.
 
@@ -51724,7 +51724,7 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
 Une difficulté d'approvisionnement peut concerner un produit particulier, un commerce ou une zone géographique. Elle ne signifie pas nécessairement que l'ensemble des denrées alimentaires devient indisponible.
 
-Des perturbations des transports, des événements météorologiques ou des interruptions des réseaux peuvent compliquer temporairement l'accès aux commerces. Les conséquences varient selon la durée du phénomène, les infrastructures disponibles et les possibilités de distribution.
+Des perturbations des transports, des événements météorologiques ou des interruptions des réseaux peuvent compliquer temporairement l'accès aux commerces. Les conséquences varient selon la durée du phénomène, les infrastructures disponibles et les possibilités de distribution. Si la crise dure, voyez comment se nourrir, s’abriter et se protéger.
 
 Une préparation raisonnable permet de disposer de produits essentiels lorsque les déplacements deviennent difficiles. Elle ne repose pas sur la prévision d'une pénurie nationale ni sur l'accumulation systématique de grandes quantités.
 
@@ -55971,7 +55971,7 @@ Depuis un emplacement sûr, observez l'état extérieur de votre habitation. Rec
 
 En présence de tels signes, n'entrez pas dans le logement avant d'avoir obtenu un avis compétent. Ne tentez pas de vérifier vous-même la résistance d'une structure endommagée.
 
-Après une tempête, évitez notamment de monter sur une toiture fragilisée. Après une inondation, ne descendez pas dans un sous-sol encore rempli d'eau. Après un séisme, tenez compte du risque de nouvelles secousses et de chutes d'éléments de construction.
+Après une tempête, évitez notamment de monter sur une toiture fragilisée. Après une inondation, ne descendez pas dans un sous-sol encore rempli d'eau. Après un séisme, tenez compte du risque de nouvelles secousses et de chutes d'éléments de construction. Outre-mer, l’eau stagnante expose aussi à la leptospirose.
 
 Un examen visuel ne remplace pas une évaluation technique lorsque la stabilité du bâtiment est incertaine.
 
@@ -57749,7 +57749,7 @@ Eau : au moins 10 litres par personne, demande la préfecture de Guadeloupe. C'e
 
 - Numéros utiles et plan de regroupement familial papier.
 
-Après un cyclone, les coupures d'eau et d'électricité peuvent durer plusieurs jours : prévoyez plus d'eau que le minimum, et un réchaud à gaz avec des recharges.
+Après un cyclone, les coupures d'eau et d'électricité peuvent durer plusieurs jours : prévoyez plus d'eau que le minimum, et un réchaud à gaz avec des recharges. Près d’une plage envahie, voyez les risques liés aux sargasses.
 
 ### Où suivre les alertes officielles
 
@@ -57893,7 +57893,7 @@ Chaque année en mai, avant l'ouverture de la saison cyclonique le 1er juin, vé
 
 - Écrire les contacts à joindre hors zone touchée sur papier.
 
-- Montrez aux enfants où se trouve le kit. Apprenez-leur comment couper l’eau, le gaz et l’électricité. Entraînez-les à se mettre à l’abri lors d’un séisme. Entraînez-les à gagner les hauteurs si la mer se retire ou si un séisme est fort sur le littoral.
+- Montrez aux enfants où se trouve le kit. Apprenez-leur comment couper l’eau, le gaz et l’électricité. Entraînez-les à se mettre à l’abri lors d’un séisme. Entraînez-les à gagner les hauteurs si la mer se retire ou si un séisme est fort sur le littoral. Sur le littoral, informez-vous aussi sur les gestes face aux sargasses.
 
 - Prévoir le kit spécifique bébé et animaux si besoin, voir kit urgence bébé et kit urgence animaux.
 
@@ -58095,7 +58095,7 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
 ### Sécheresse, restrictions et tours d'eau : quelles différences ?
 
-La sécheresse réduit la disponibilité des ressources en eau. Lorsque les réserves deviennent insuffisantes, les autorités peuvent limiter certains usages pour préserver notamment l'alimentation en eau potable.
+La sécheresse réduit la disponibilité des ressources en eau. Lorsque les réserves deviennent insuffisantes, les autorités peuvent limiter certains usages pour préserver notamment l'alimentation en eau potable. En métropole, voyez les restrictions d’eau en cas de sécheresse.
 
 Les tours d'eau correspondent à une organisation de la distribution par périodes. Ils permettent de répartir une ressource disponible en quantité limitée ou de tenir compte des difficultés du réseau. Ils ne signifient pas nécessairement que l'eau distribuée est impropre à la consommation.
 
@@ -58240,7 +58240,7 @@ Le socle reste : au moins 6 litres d'eau par personne pour 72 heures, aliments s
 
 - Étanchéité renforcée : conteneur ou sacs étanches, car l'humidité et l'eau sont l'ennemi numéro un.
 
-- Produits anti-moustiques : après une inondation, les moustiques se multiplient et peuvent transmettre des maladies (dengue, paludisme).
+- Produits anti-moustiques : après une inondation, les moustiques se multiplient et peuvent transmettre des maladies (dengue, paludisme). Voyez la prévention et les signes du paludisme en Guyane.
 
 - Plus d'autonomie : les routes peuvent être coupées plusieurs jours en saison des pluies, notamment vers l'intérieur. Visez une réserve d'eau et d'aliments supérieure au minimum.
 
@@ -58654,7 +58654,7 @@ En 2025, l’ANSES a identifié 67 espèces de poissons à risque dans les Antil
 
 ### Comment éviter une nouvelle intoxication ?
 
-Respectez les interdictions locales de pêche et de commercialisation. Évitez les parties très exposées aux toxines, notamment les viscères et la tête. En cas d’intoxication, conservez si possible un échantillon du repas au congélateur pour permettre une analyse. Demandez conseil concernant le risque de réactivation des symptômes.
+Respectez les interdictions locales de pêche et de commercialisation. Évitez les parties très exposées aux toxines, notamment les viscères et la tête. En cas d’intoxication, conservez si possible un échantillon du repas au congélateur pour permettre une analyse. Demandez conseil concernant le risque de réactivation des symptômes. Aux Antilles, un autre risque concerne l’alimentation : voyez comment limiter son exposition à la chlordécone.
 
 ### Questions fréquentes
 
@@ -61015,7 +61015,7 @@ Bon à savoir. En pratique, fixez deux dates fixes dans l'année (par exemple au
 
 En situation d'urgence, répartir les rôles à l'avance évite la précipitation et les oublis. Chaque membre du foyer doit connaître les consignes selon l'endroit où il se trouve.
 
-- À la maison : répartissez les gestes simples (prendre le kit d'urgence 72 h, fermer portes et fenêtres ou couper les fluides si nécessaire et sans danger, aider les personnes fragiles).
+- À la maison : répartissez les gestes simples (prendre le kit d'urgence 72 h, fermer portes et fenêtres ou couper les fluides si nécessaire et sans danger, aider les personnes fragiles). Pour un proche atteint de la maladie d’Alzheimer, voyez comment le protéger pendant une crise.
 
 - À l'école ou au travail : chacun suit les consignes locales (le Plan particulier de mise en sûreté - PPMS - dans les établissements scolaires, ou les consignes de l'employeur et des autorités) sans se déplacer tant que ce n'est pas sûr.
 
@@ -62817,7 +62817,7 @@ Choisissez un thème, puis cliquez sur « afficher la carte ». Vous verrez par 
 
 Consultez le document d’information communal sur les risques majeurs, appelé DICRIM, auprès de votre mairie. Repérez les consignes de mise à l’abri, les zones dangereuses et les modalités locales d’évacuation.
 
-Préparez ensuite votre plan familial, vos contacts et votre kit d’urgence de 72 heures, conformément aux recommandations de Géorisques.
+Préparez ensuite votre plan familial, vos contacts et votre kit d’urgence de 72 heures, conformément aux recommandations de Géorisques. Pour les sigles officiels, lisez à quoi servent les plans ORSEC, PPI, PCS et DICRIM.
 
 ### Questions fréquentes
 
