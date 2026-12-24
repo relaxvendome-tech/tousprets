@@ -5,11 +5,11 @@
 ---
 
 ## Kit de survie 72h : la liste complète
-URL : https://tousprets.fr/kit-de-survie-72h.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-23
+URL : https://tousprets.fr/kit-de-survie-72h.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-24
 
 La liste du kit de survie 72 h (« kit d'urgence » du guide public « Tous responsables »). Par personne : 6 litres d'eau, des repas sans cuisson, des vêtements chauds, ses médicaments et ses papiers. Pour le foyer : une lampe et des piles, une radio à piles, une trousse de secours et un peu d'argent liquide. De quoi tenir trois jours, même pendant un black-out.
 
-Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 24 décembre 2026
 
 - Lecture : 6 min
 
@@ -138,6 +138,8 @@ Calculez les quantités exactes pour votre foyer (adultes, enfants, bébés, ani
 
 Informations pratiques, sources officielles (guide « Tous responsables » (SGDSN, 2025)). Elles ne remplacent pas les consignes des autorités. En cas d'urgence, appelez le 112 et suivez les consignes de la préfecture, de la radio et de FR-Alert.
 
+In English: emergency numbers, alerts and 72-hour kit in France
+
 ### Questions fréquentes
 
 Combien d'eau prévoir dans un kit de survie 72h ?
@@ -178,11 +180,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Kit d'urgence 72h du gouvernement : gratuit, pourquoi, fake ou pas ?
-URL : https://tousprets.fr/kit-urgence-72h-gouvernement.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-23
+URL : https://tousprets.fr/kit-urgence-72h-gouvernement.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-24
 
 Le kit d’urgence 72h du gouvernement n’est pas un fake : le guide officiel « Tous responsables » (SGDSN, 2025) invite chaque foyer à pouvoir tenir trois jours en autonomie. Le guide est gratuit, mais aucun kit n’est distribué : vous le composez vous-même avec de l’eau, des repas sans cuisson, une lampe et une radio à piles. Liste officielle sur Géorisques.
 
-Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 24 décembre 2026
 
 - Catégorie : Le kit d'urgence 72 h
 
@@ -275,6 +277,8 @@ La liste détaillée, objet par objet : kit de survie 72h, la liste complète.
 Tous prêts est une application indépendante et gratuite qui reprend ces recommandations. Ce n'est pas un service de l'État et elle ne vend aucun kit.
 
 Informations pratiques, sources officielles (guide « Tous responsables » (SGDSN, 2025)). Elles ne remplacent pas les consignes des autorités. En cas d'urgence, appelez le 112 et suivez les consignes de la préfecture, de la radio et de FR-Alert.
+
+In English: emergency numbers, alerts and 72-hour kit in France
 
 ### Questions fréquentes
 
@@ -60382,6 +60386,203 @@ L’état des risques ne couvre que les risques réglementés. Le rapport Géori
 Un logement en zone réglementée est-il forcément dangereux ?
 
 Non. Le zonage signale une exposition et peut imposer des règles ou des travaux. Il permet surtout d’anticiper : assurance, aménagements, kit d’urgence et plan familial.
+
+Préparer mon kit dans l'appli gratuite
+
+---
+
+## Emergencies in France: numbers, alerts and 72-hour kit
+URL : https://tousprets.fr/emergency-numbers-france-english.html · Rubrique : Alerte et information · Mis à jour : 2026-12-24
+
+Call 112 for any emergency in France. It is free and works everywhere in the European Union. This page explains the French numbers, the alerts and the 72-hour kit in plain English.
+
+Mis à jour le 24 décembre 2026Sources : Service Public ; ministère de l’Intérieur ; Union européenne
+
+### Four numbers to remember
+
+- 112any emergency, anywhere in the EU
+
+- 15medical emergency
+
+- 17police
+
+- 18fire service
+
+### The essentials
+
+### What to do
+
+- Call 112, or 15 if someone’s life is in danger
+
+- Say where you are first, then what happened
+
+- Go inside and close the windows if the siren sounds
+
+- Listen to France Info or to the local “ici” radio station
+
+- Keep water, food, a torch and a radio at home for 72 hours
+
+### What not to do
+
+- Don’t hang up before the operator tells you to
+
+- Don’t fetch your children from school during an alert: they are looked after there
+
+- Don’t walk or drive through floodwater
+
+- Don’t call 112 for information
+
+In immediate danger, call 112. Our method (in French)
+
+### Which number should I call in France?
+
+French emergency numbers
+
+Number | Who answers | When to call
+
+112 | European emergency number | Any emergency, or if you are not sure
+
+15 | SAMU, medical emergencies | Heart attack, stroke, breathing problems, serious injury
+
+17 | Police or gendarmerie | Violence, burglary, immediate danger
+
+18 | Pompiers, the fire service | Fire, road accident, gas leak, rescue
+
+114 | Text message, app or video call | If you can’t hear or speak, or if speaking would put you in danger
+
+196 | Rescue at sea | Boat, swimmer or diver in trouble, when you are on the coast
+
+115 | Emergency housing | Someone has nowhere to sleep tonight
+
+All these calls are free. If you are not sure, dial 112: you will be put through to the right service. Full list in French.
+
+### Will the operator speak English?
+
+Not always. The European Union says that 112 is answered in the language of the country, and in English in some places. Speak slowly, give your address first and use these phrases.
+
+What to say in French
+
+English | French
+
+Help! | Au secours !
+
+I don’t speak French | Je ne parle pas français
+
+I am at… (address, town) | Je suis à… (adresse, ville)
+
+There is a fire | Il y a le feu
+
+There has been an accident | Il y a eu un accident
+
+He / she is not breathing | Il / elle ne respire pas
+
+He / she is unconscious | Il / elle est inconscient(e)
+
+He / she is bleeding a lot | Il / elle saigne beaucoup
+
+Send an ambulance, please | Envoyez une ambulance, s’il vous plaît
+
+Then say how many people are hurt and give your phone number. Stay on the line: the operator can tell you what to do while help is on its way.
+
+### What do FR-Alert and the siren mean?
+
+FR-Alert is a message sent to the mobile phones in a danger area, often with a loud sound. There is nothing to install and nothing to sign up for. It does not appear on a phone that is switched off or in flight mode. FR-Alert guide in French.
+
+The siren goes up and down for 1 minute 41 seconds, three times, with 5 seconds of silence in between. It means serious danger. Then:
+
+- go into the nearest building, close doors and windows, and switch off the ventilation;
+
+- listen to the radio: France Info, France Inter or your local “ici” station;
+
+- use your phone only for a real emergency;
+
+- wait for the end of the alert: one steady sound for 30 seconds.
+
+Siren at noon on a Wednesday? It is a test. It takes place around noon on the first Wednesday of the month, with a single sequence instead of three.
+
+### What goes in the official 72-hour kit?
+
+The French State advises every household to be able to manage alone for 72 hours. The kit contains:
+
+- water: 6 litres per person;
+
+- food that needs no cooking, and a tin opener;
+
+- a battery or wind-up radio, a torch and spare batteries;
+
+- a first-aid kit, your medicines and your prescriptions;
+
+- a power bank for your phone;
+
+- warm clothes and a blanket;
+
+- copies of your papers, spare keys and some cash.
+
+If you have a baby or a pet, add what they need for three days. Detailed list in French, with a free calculator for your household on the home page.
+
+### Weather warnings: one rule for each risk
+
+Météo-France, the national weather service, uses four colours: green, yellow, orange and red. Orange means be very careful. Red means extreme danger: follow the instructions of the authorities.
+
+What to do
+
+Risk | The rule | Guide in French
+
+Heatwave | Drink water often and stay somewhere cool. Call 15 if someone is confused or very hot. | Canicule
+
+Flood | Go upstairs. 30 cm of moving water can carry a car away. | Inondation
+
+Storm | Stay indoors. Never touch a power line on the ground. | Tempête
+
+Forest fire | Call 18 or 112. Shelter in a solid building unless you are told to leave. | Feu de forêt
+
+Severe cold, power cut | Never use a barbecue or a camping stove indoors: carbon monoxide kills. | Monoxyde de carbone
+
+### Visiting France? Prepare in five minutes
+
+- Save 112 and your embassy’s number in your phone.
+
+- Write the address of the place where you are staying on paper.
+
+- Ask your host or your hotel where the stairs, the exits and the electricity meter are.
+
+- Keep your medicines and prescriptions in your hand luggage.
+
+- If you are insured in a European Union country, carry your European Health Insurance Card.
+
+### Frequently asked questions
+
+What is the emergency number in France?
+
+112 works for every emergency. You can also dial 15 for medical help, 17 for the police and 18 for the fire service. All these calls are free.
+
+Can I text the emergency services in France?
+
+Yes, on 114. It is for people who can’t hear or speak, and for situations where speaking would put you in danger. Give your exact address first.
+
+Why is there a siren on the first Wednesday of the month in France?
+
+It is the monthly test of the national warning system, around noon. A real alert has three sequences of 1 minute 41 seconds.
+
+Do I need an app to receive FR-Alert?
+
+No. The message reaches the phones that are in the danger area, without an app or registration.
+
+How much water should I keep at home in France?
+
+6 litres of drinking water per person for 72 hours, which is 2 litres a day, according to the official French guide.
+
+### Sources
+
+- Service Public: emergency numbers (in English)
+
+- Service Public: FR-Alert (in English)
+
+- European Union: 112, frequently asked questions
+
+- Ministère de l’Intérieur: kit d’urgence (in French)
+
+General information, checked on the official pages listed above. Always follow the instructions of the authorities and the emergency services first. Tous prêts is an independent, free website: it is not a government service.
 
 Préparer mon kit dans l'appli gratuite
 

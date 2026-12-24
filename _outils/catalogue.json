@@ -1,9 +1,9 @@
 {
  "_lisez": "Rubrique, type et titre court des pages. Compteurs calculés par catalogue.py. Type « guide » : compté et affiché dans tous-les-guides.html ; « service » : le reste.",
  "compteurs": {
-  "urls_publiques": 409,
-  "guides": 390,
-  "hors_ligne": 409
+  "urls_publiques": 410,
+  "guides": 391,
+  "hors_ligne": 410
  },
  "pages": {
   "accessibilite.html": {
@@ -778,6 +778,11 @@
    "rubrique": "blessures",
    "titre": "Accident électrique",
    "publics": "reagir"
+  },
+  "emergency-numbers-france-english.html": {
+   "type": "guide",
+   "rubrique": "alerte",
+   "titre": "Emergencies in France: numbers, alerts and 72-hour kit"
   },
   "emeutes-violences-urbaines-couvre-feu.html": {
    "type": "guide",

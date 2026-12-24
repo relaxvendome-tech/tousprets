@@ -42,13 +42,19 @@ def typo(h):
         return re.sub(r'(\d) (%|€|°C|litres?\b|cm\b|mm\b|ml\b|kg\b|km\b|m\b|h\b|W\b|Wh\b|kWh\b|minutes?\b|heures?\b|jours?\b|j\b|semaines?\b|mois\b|ans\b|000\b)', r'\1' + NB + r'\2', s)
     return ''.join(x if x.startswith('<') else f(x) for x in re.split(r'(<[^>]+>)', h))
 
+ANGLAIS = [("L'essentiel</h2>", 'The essentials</h2>'), ('<h3>Ce qu’il faut faire</h3>', '<h3>What to do</h3>'), ('<h3>Ce qu’il ne faut pas faire</h3>', '<h3>What not to do</h3>'),
+           ('Résumé de cette fiche ; en danger immédiat, appelez le <a href="tel:112">112</a>. <a href="sources.html">Notre méthode</a>', 'In immediate danger, call <a href="tel:112">112</a>. <a href="sources.html">Our method (in French)</a>'),
+           ('Questions fréquentes</h2>', 'Frequently asked questions</h2>'), ('À lire aussi</h2>', 'Read next (in French)</h2>'), ('<span>Mis à jour le ', '<span lang="fr">Mis à jour le '),
+           ('<div class="share noprint">', '<div class="share noprint" lang="fr">'), ('<div class="cta-box noprint">', '<div class="cta-box noprint" lang="fr">')]
+
+
 def photo(base, alt=''):
     c = next((x for x in json.load(open(os.path.join(ROOT, 'img/photos/credits.json'), encoding='utf-8')) if x['slug'] == base), {})
     n = 'img/photos/' + base
     return '<figure class="hero-img guide-photo"><picture><source srcset="%s.webp" type="image/webp"><img src="%s.jpg" alt="%s" width="960" height="540" decoding="async" loading="lazy"></picture><figcaption class="photo-credit"></figcaption></figure>\n' % (n, n, html.escape(c.get('titre', alt), quote=True))
 
 
-def guide(slug, rub, fil, court, emoji, T, H, D, LEAD, ORG, DO, NO, SEC, FAQ, SRC, REL, KW, sante=False, figure='', note='', script='', jour=None):
+def guide(slug, rub, fil, court, emoji, T, H, D, LEAD, ORG, DO, NO, SEC, FAQ, SRC, REL, KW, sante=False, figure='', note='', script='', jour=None, langue='fr'):
     j = jour or datetime.date.today().isoformat(); a, m_, d = j.split('-'); fr = '%s %s %s' % ('1er' if d == '01' else int(d), MOIS[int(m_) - 1], a)
     e = lambda x: html.escape(html.unescape(x), quote=True)
     mod = open(os.path.join(ROOT, MODELE), encoding='utf-8').read()
@@ -95,5 +101,11 @@ def guide(slug, rub, fil, court, emoji, T, H, D, LEAD, ORG, DO, NO, SEC, FAQ, SR
     m += '<p class="v14-src">%s</p>\n' % (note or 'Informations pratiques, à jour à la date indiquée. Suivez en priorité les consignes des autorités et des secours.') + boite
     m += '<section id="voir-aussi" aria-labelledby="voir-aussi-t"><h2 id="voir-aussi-t">À lire aussi</h2><ul>' + ''.join('<li><a href="%s.html">%s</a></li>' % x for x in REL) + '</ul></section>\n' + cta + '\n</div>'
     manque = [x for x in re.findall(r'href="([a-z0-9-]+\.html)', m) if not os.path.exists(os.path.join(ROOT, x)) and x != slug + '.html']
-    open(os.path.join(ROOT, slug + '.html'), 'w', encoding='utf-8').write(head + avant + typo(m) + script + apres)
+    if langue == 'en':  # contenu en anglais dans l'habillage français du site
+        head = head.replace('<html lang="fr">', '<html lang="en">').replace('"inLanguage": "fr-FR"', '"inLanguage": "en"').replace('content="fr_FR"', 'content="en_GB"')
+        for x in ('header', 'nav', 'footer'): avant = re.sub(r'<%s\b(?![^>]*\blang=)' % x, '<%s lang="fr"' % x, avant); apres = re.sub(r'<%s\b(?![^>]*\blang=)' % x, '<%s lang="fr"' % x, apres)
+        m = m.replace('<main id="contenu">', '<main id="contenu" lang="en">')
+        for x, y in ANGLAIS: m = m.replace(x, y)
+    else: m = typo(m)
+    open(os.path.join(ROOT, slug + '.html'), 'w', encoding='utf-8').write(head + avant + m + script + apres)
     print('%s : titre %d, description %d, %d mots%s' % (slug, len(T), len(D), len(brut(m).split()), ' ; LIENS ABSENTS ' + str(sorted(set(manque))) if manque else ''))

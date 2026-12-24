@@ -290,8 +290,9 @@
   if (!('speechSynthesis' in window)) return;
   var main = document.querySelector('main'), h1 = main && main.querySelector('h1');
   if (!h1 || !document.querySelector('section.essentiel, #faq')) return;
+  var EN = main.lang === 'en', LIRE = EN ? '🔊 Listen to this guide' : '🔊 Écouter ce guide', STOP = EN ? '⏹ Stop reading' : '⏹ Arrêter la lecture', LG = EN ? 'en-GB' : 'fr-FR';
   var btn = document.createElement('button');
-  btn.type = 'button'; btn.className = 'tp-listen noprint'; btn.setAttribute('aria-pressed', 'false'); btn.textContent = '🔊 Écouter ce guide';
+  btn.type = 'button'; btn.className = 'tp-listen noprint'; btn.setAttribute('aria-pressed', 'false'); btn.textContent = LIRE;
   btn.style.cssText = 'display:flex;align-items:center;min-height:44px;margin:-54px 0 10px;padding:0 16px;border-radius:22px;border:1px solid var(--teal,#1E4F8C);background:var(--bg-raised,#fff);color:var(--teal,#1E4F8C);font:600 1rem/1.4 var(--sans,Inter,system-ui,sans-serif);cursor:pointer';
   var lead = main.querySelector('.lead'); (lead || h1).insertAdjacentElement('afterend', btn);
   // Navigateur d'avant Chrome 120 : la feuille de style ne réserve pas la place du bouton, on n'empiète pas sur le texte
@@ -303,14 +304,14 @@
     return parts;
   }
   var on = false;
-  function stop() { speechSynthesis.cancel(); on = false; btn.textContent = '🔊 Écouter ce guide'; btn.setAttribute('aria-pressed', 'false'); }
+  function stop() { speechSynthesis.cancel(); on = false; btn.textContent = LIRE; btn.setAttribute('aria-pressed', 'false'); }
   btn.addEventListener('click', function () {
     if (on) { stop(); return; }
-    on = true; btn.textContent = '⏹ Arrêter la lecture'; btn.setAttribute('aria-pressed', 'true');
-    var v = speechSynthesis.getVoices().filter(function (x) { return /^fr/i.test(x.lang); })[0];
+    on = true; btn.textContent = STOP; btn.setAttribute('aria-pressed', 'true');
+    var v = speechSynthesis.getVoices().filter(function (x) { return x.lang.slice(0, 2).toLowerCase() === LG.slice(0, 2); })[0];
     var P = text();
     P.forEach(function (p, i) {
-      var u = new SpeechSynthesisUtterance(p); u.lang = 'fr-FR'; if (v) u.voice = v; u.rate = 1;
+      var u = new SpeechSynthesisUtterance(p); u.lang = LG; if (v) u.voice = v; u.rate = 1;
       if (i === P.length - 1) u.onend = stop;
       speechSynthesis.speak(u);
     });
