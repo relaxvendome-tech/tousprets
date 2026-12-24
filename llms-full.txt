@@ -2821,7 +2821,7 @@ Préparer mon kit dans l'appli gratuite
 ## Comment préparer son kit d'urgence quand on vit dans un petit appartement ?
 URL : https://tousprets.fr/kit-urgence-petit-appartement-studio.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-17
 
-Même dans un studio, le kit d'urgence recommandé par les autorités tient dans un sac à dos : radio et lampe à piles, trousse de secours, médicaments, documents, argent liquide, nourriture sans cuisson. Le plus encombrant est l'eau, 6 litres par personne. Rangez le sac près de la porte, facile d'accès, et vérifiez-le au moins une fois par an.
+Même dans un studio, le kit d'urgence recommandé par les autorités tient dans un sac à dos : radio et lampe à piles, trousse de secours, médicaments, documents, argent liquide, nourriture sans cuisson. Le plus encombrant est l'eau, 6 litres par personne. Rangez le sac près de la porte, facile d'accès, et vérifiez-le deux fois par an.
 
 Mis à jour le 17 décembre 2026 Sources : Sécurité civile ; SGDSN
 
@@ -2835,7 +2835,7 @@ Mis à jour le 17 décembre 2026 Sources : Sécurité civile ; SGDSN
 
 - Rangez le sac près de la porte, facile d'accès
 
-- Vérifiez le contenu au moins une fois par an
+- Vérifiez le contenu deux fois par an
 
 ### Ce qu’il ne faut pas faire
 
@@ -5355,7 +5355,7 @@ Chaque petit pas compte.
 
 - Rangez le kit à un endroit facile d'accès hors de portée de l'eau
 
-- Renouvelez votre kit chaque année
+- Vérifiez votre kit deux fois par an
 
 ### Ce qu’il ne faut pas faire
 
@@ -10175,7 +10175,7 @@ URL : https://tousprets.fr/foule-mouvement-panique-ecrasement.html · Rubrique :
 
 Dans une foule devenue dangereusement dense, évitez de pousser, protégez votre espace respiratoire et recherchez progressivement une zone moins encombrée lorsque cela est possible. Respectez les instructions des agents de sécurité. En présence de victimes ou d'un danger immédiat, appelez le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
-Mis à jour le 8 décembre 2026 Sources : Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises ; Préfecture de police ; Société française de médecine d'urgence ; recommandations générales PSC
+Mis à jour le 8 décembre 2026 Sources : Police belge ; Sécurité civile
 
 ### L'essentiel
 
@@ -10231,7 +10231,7 @@ Lorsque vous vous trouvez dans une foule très dense, privilégiez les comportem
 
 - Évitez de pousser les personnes situées devant vous.
 
-- Ne tentez pas de remonter brutalement un mouvement collectif.
+- Ne luttez pas contre la poussée : elle est plus forte que vous. Suivez le mouvement et restez debout à tout prix.
 
 - Gardez autant que possible une position stable.
 
@@ -10336,6 +10336,12 @@ Oui. Une compression importante du thorax peut empêcher une respiration efficac
 Faut-il consulter après avoir été fortement comprimé dans une foule ?
 
 Une compression importante peut provoquer des lésions internes sans blessure extérieure évidente. Des douleurs thoraciques, un essoufflement, un malaise ou une faiblesse inhabituelle nécessitent un avis médical rapide. En présence de signes graves, appelez immédiatement les secours.
+
+### Sources officielles
+
+- Police belge — Dix conseils pour survivre dans un mouvement de foule
+
+- Sécurité civile (ministère de l’Intérieur) — Premiers secours citoyen, références nationales de juillet 2026 (PDF)
 
 Préparer mon kit dans l'appli gratuite
 
@@ -35984,7 +35990,7 @@ Préparer mon kit dans l'appli gratuite
 ## Comment gérer la garde d'un enfant entre parents séparés pendant une situation de crise ?
 URL : https://tousprets.fr/garde-enfants-parents-separes-crise.html · Rubrique : Bébés et enfants · Mis à jour : 2026-12-24
 
-En cas d'évacuation, de confinement ou de catastrophe, la sécurité de l'enfant prime. Prévenez l'autre parent sans délai par tout moyen (SMS, appel, message vocal). L'autorité parentale conjointe ne disparaît pas pendant une crise : les décisions urgentes (soins, mise à l'abri) sont prises dans l'intérêt de l'enfant puis documentées et transmises.
+En cas d'évacuation, de confinement ou de catastrophe, la sécurité de l'enfant prime. Prévenez l’autre parent sans délai, par SMS de préférence : les lignes restent libres pour les secours. L'autorité parentale conjointe ne disparaît pas pendant une crise : les décisions urgentes (soins, mise à l'abri) sont prises dans l'intérêt de l'enfant puis documentées et transmises.
 
 Mis à jour le 24 décembre 2026 Sources : Service Public
 
@@ -60148,7 +60154,7 @@ Préparer mon kit dans l'appli gratuite
 ## Plan familial de mise en sûreté (PFMS) : organiser son foyer
 URL : https://tousprets.fr/plan-familial-mise-en-surete.html · Rubrique : Alerte et information · Mis à jour : 2026-12-24
 
-Un plan familial de mise en sûreté (PFMS) est un document écrit qui prépare chaque membre du foyer à une crise : rôles de chacun, point de rendez-vous, contacts et numéros d'urgence (15, 17, 18, 112), kit d'urgence 72 h avec 6 litres d'eau par personne. Gardez-le sur papier et vérifiez le kit chaque année.
+Un plan familial de mise en sûreté (PFMS) est un document écrit qui prépare chaque membre du foyer à une crise : rôles de chacun, point de rendez-vous, contacts et numéros d'urgence (15, 17, 18, 112), kit d'urgence 72 h avec 6 litres d'eau par personne. Gardez-le sur papier et vérifiez le kit deux fois par an.
 
 Par l’éditeur de Tous prêts · Mis à jour le 24 décembre 2026
 
@@ -60256,7 +60262,7 @@ Notez le 15 (Samu), le 17 (police/gendarmerie), le 18 (pompiers) et le 112 (num�
 
 Que mettre dans un kit d'urgence 72 h ?
 
-Le kit doit permettre de tenir les 72 premières heures. Il contient : eau potable (6 litres par personne), denrées sans cuisson, radio à piles, lampe, trousse de premiers secours, médicaments, chargeur, argent liquide et copies de documents. Vérifiez-le chaque année (dates de péremption, piles).
+Le kit doit permettre de tenir les 72 premières heures. Il contient : eau potable (6 litres par personne), denrées sans cuisson, radio à piles, lampe, trousse de premiers secours, médicaments, chargeur, argent liquide et copies de documents. Vérifiez-le deux fois par an (dates de péremption, piles).
 
 Comment suivre les consignes pendant une crise ?
 

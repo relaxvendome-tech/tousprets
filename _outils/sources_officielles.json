@@ -2295,5 +2295,18 @@
    "titre": "Premiers secours en équipe, références nationales de juillet 2026 : protection d’un accident de la route (PDF, p. 40)",
    "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf"
   }
+ ],
+ "foule-mouvement-panique-ecrasement": [
+  {
+   "org": "Police belge",
+   "titre": "Dix conseils pour survivre dans un mouvement de foule",
+   "url": "https://www.police.be/5337/node/19493",
+   "reconnue": true
+  },
+  {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Premiers secours citoyen, références nationales de juillet 2026 (PDF)",
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf"
+  }
  ]
 }
