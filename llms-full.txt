@@ -4649,7 +4649,7 @@ Météo-France publie des bulletins de vigilance précisant les phénomènes att
 
 En vigilance orange, limitez vos déplacements et renseignez-vous sur les conditions de circulation. Si vous devez utiliser votre véhicule, prévoyez un équipement adapté ainsi que des provisions et des couvertures.
 
-En vigilance rouge, restez chez vous autant que possible et respectez les instructions des autorités. Un déplacement peut devenir particulièrement dangereux lorsque les conditions météorologiques perturbent les interventions de secours.
+En vigilance rouge, restez chez vous autant que possible et respectez les instructions des autorités. Si vous êtes déjà bloqué sur la route, ne quittez votre véhicule que sur ordre des autorités. Un déplacement peut devenir particulièrement dangereux lorsque les conditions météorologiques perturbent les interventions de secours.
 
 - Consultez les informations routières et météorologiques avant de partir.
 
@@ -5563,6 +5563,10 @@ Faut-il attendre un arrêté de catastrophe naturelle pour déclarer la grêle ?
 
 Non. Les dommages dus à la grêle relèvent généralement des garanties prévues dans les contrats d’assurance. Contactez votre assureur rapidement sans attendre un arrêté de catastrophe naturelle et vérifiez précisément les conditions de prise en charge.
 
+À partir de quelle taille un grêlon est-il dangereux ?
+
+Au-delà de 2 cm de diamètre, il peut abîmer des vitres et des plastiques. Au-delà de 2,5 cm, il menace les personnes, les voitures et les toits en tuiles. Source : Météo-France
+
 ### Sources officielles
 
 - Météo-France — La grêle
@@ -6371,6 +6375,10 @@ Combien de temps faut-il surveiller sa santé après un contact avec un oiseau i
 
 Santé publique France recommande une surveillance pendant dix jours après la dernière exposition à risque. Si une fièvre, une toux, une irritation oculaire ou d'autres symptômes apparaissent, consultez immédiatement un médecin en signalant votre exposition. Limitez vos contacts et portez un masque chirurgical ou FFP2 en présence d'autres personnes.
 
+Peut-on manger de la volaille et des œufs pendant la grippe aviaire ?
+
+Oui. Selon le ministère de l’Agriculture, la viande de volaille, le foie gras et les œufs ne présentent aucun risque pour l’Homme. Source : Ministère de l’Agriculture
+
 ### Sources officielles
 
 - Ministère de l'Agriculture — Infographie - Influenza aviaire : les informations essentielles
@@ -7099,6 +7107,10 @@ C’est l’altitude, en mètres NGF, atteinte par l’eau lors de l’événeme
 Une maison hors zone du PPRI peut-elle être inondée ?
 
 Oui. Le PPRI couvre un aléa de référence et un type d’inondation donnés. Ruissellement, remontée de nappe ou événement plus fort que la référence peuvent toucher des secteurs non zonés.
+
+Quel délai pour faire les travaux imposés par un PPRI ?
+
+Cinq ans au maximum. Le délai peut être plus court en cas d’urgence. Le règlement du PPRI précise les travaux obligatoires et leur délai. Source : Ministère de la Transition écologique
 
 Préparer mon kit dans l'appli gratuite
 
@@ -8152,7 +8164,7 @@ Gardez votre téléphone chargé, écoutez la radio locale et le site de la pré
 
 Faut-il partir en voiture quand le feu approche ?
 
-Non, sauf ordre d’évacuation. Une voiture peut être prise par les flammes ou les fumées. Si le feu est proche et qu’aucune évacuation n’a été ordonnée, abritez-vous dans une habitation en dur et débroussaillée.
+Non, sauf ordre d’évacuation. Une voiture peut être prise par les flammes ou les fumées. Si le feu est proche et qu’aucune évacuation n’a été ordonnée, abritez-vous dans une habitation en dur et débroussaillée. Si le feu vous surprend en voiture, n’en sortez pas et garez-vous dans une zone dégagée. N’essayez jamais de traverser les flammes ou la fumée.
 
 Que faire si l’évacuation est ordonnée ?
 
@@ -9121,7 +9133,7 @@ Phénomène | Délai avant d'atteindre la Terre | Effets principaux
 
 Particules à haute énergie | environ 1 heure (de quelques dizaines de minutes à quelques heures) | satellites, astronautes, vols en haute altitude
 
-Éjection de masse coronale (nuage de plasma) | 1 à 3 jours, parfois plus | orage géomagnétique : réseaux électriques, GPS, radio
+Éjection de masse coronale (nuage de plasma) | 1 à 3 jours en général, quelques heures dans les cas extrêmes | orage géomagnétique : réseaux électriques, GPS, radio
 
 L'éjection de masse coronale est la plus surveillée, car elle laisse en général un à trois jours d'avance pour se préparer. Les spécialistes classent les orages géomagnétiques sur une échelle de G1 (faible) à G5 (extrême).
 
@@ -9568,6 +9580,10 @@ Les particules proviennent notamment de différentes activités de combustion et
 Où consulter les alertes officielles concernant la qualité de l'air ?
 
 Consultez les informations de l'association agréée de surveillance de la qualité de l'air compétente pour votre région, ainsi que les communications de votre préfecture. Les recommandations et les restrictions éventuelles sont adaptées à la situation observée ou prévue localement.
+
+Peut-on sortir un bébé pendant un pic de pollution ?
+
+Oui. Limitez seulement la durée des sorties près des grands axes routiers et aux heures où l’air est le plus pollué. Source : Santé.fr
 
 ### Sources officielles
 
@@ -10549,6 +10565,10 @@ Peut-on porter plainte en ligne après un piratage ?
 
 Oui, pour certaines infractions prises en charge par THESEE, notamment certaines escroqueries numériques. L'éligibilité dépend des faits. Si la démarche proposée ne correspond pas à votre situation, déposez plainte auprès de la police ou de la gendarmerie.
 
+Peut-on porter plainte par écrit après une cyberattaque ?
+
+Oui. Écrivez au procureur de la République du tribunal judiciaire dont vous dépendez, avec toutes vos preuves. Vous pouvez aussi aller au commissariat ou à la gendarmerie. France Victimes vous aide gratuitement au 116 006. Source : Cybermalveillance.gouv.fr
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -10693,6 +10713,10 @@ Adaptez la fréquence à l'importance des fichiers et à leur évolution. Sauveg
 Un gestionnaire de mots de passe est-il suffisamment sûr ?
 
 Un gestionnaire fiable facilite l'utilisation de mots de passe uniques et robustes. Protégez son accès par une phrase secrète, activez les protections supplémentaires disponibles et maintenez-le à jour. Aucun outil ne garantit toutefois une sécurité absolue.
+
+Le Wi-Fi public est-il sûr ?
+
+Non. Il est souvent mal sécurisé, et un pirate peut l’imiter ou le contrôler. Utilisez plutôt la connexion de votre abonnement mobile. Évitez surtout d’y saisir un mot de passe ou un numéro de carte bancaire. Source : Cybermalveillance.gouv.fr
 
 ### Sources officielles
 
@@ -12263,7 +12287,7 @@ Blocage | Qui le demande | Effet
 
 La ligne (carte SIM) | Vous, auprès de l’opérateur, en ligne ou par téléphone | Plus d’appels ni de SMS à vos frais
 
-L’appareil (numéro IMEI) | La police ou la gendarmerie, après votre plainte | Le téléphone ne marche plus, même avec une autre carte SIM, sous quatre jours
+L’appareil (numéro IMEI) | La police ou la gendarmerie, après votre plainte | Le téléphone ne marche plus, même avec une autre carte SIM, sous quatre jours ouvrés
 
 Les appels passés par le voleur avant votre déclaration vous sont facturés. Appelez donc l’opérateur sans attendre.
 
@@ -14011,6 +14035,10 @@ Transférez-le gratuitement au 33700. Pour un courriel, utilisez Signal Spam. En
 Puis-je porter plainte en ligne pour un hameçonnage ?
 
 Oui, l’hameçonnage fait partie des cas prévus par le service THESEE du ministère de l’Intérieur. Vous pouvez aussi vous rendre dans un commissariat ou une gendarmerie.
+
+Que préparer avant de porter plainte sur Thésée ?
+
+L’IBAN du compte qui a servi au paiement : il est obligatoire dans la déclaration. Gardez aussi les messages reçus et vos captures d’écran. Le service est gratuit. Les mineurs peuvent faire un signalement. Source : Ma Sécurité (ministère de l’Intérieur)
 
 Informations pratiques, sans valeur de conseil juridique. Suivez en priorité les consignes de votre banque et des services publics.
 
@@ -16888,6 +16916,10 @@ Combien de temps tient un smartphone en mode économie d'énergie ?
 
 Cela dépend du modèle et de l'usage. Le mode économie d'énergie peut prolonger l'autonomie, sans durée garantie. Ne laissez pas votre téléphone en mode avion lorsque vous devez pouvoir recevoir des alertes ou des appels importants. Prévoyez une batterie externe et une radio à piles en complément.
 
+L’application Cartes IGN marche-t-elle sans internet ?
+
+Oui, si vous téléchargez avant de partir les zones utiles du plan IGN. Vous pourrez ensuite les consulter sans connexion, où que vous soyez. Source : IGN
+
 ### Sources officielles
 
 - IGN — Application Cartes IGN : cartes hors ligne
@@ -17137,7 +17169,7 @@ URL : https://tousprets.fr/s-informer-rumeurs-sans-internet.html · Rubrique : P
 
 Pendant une coupure internet, appuyez-vous sur la radio à piles, les SMS d'alerte, FR-Alert et les consignes préfectorales. Vérifiez toute information avant de la relayer, méfiez-vous des rumeurs et des fausses aides, et privilégiez les sources officielles : préfecture, mairie, Météo-France, Géorisques et service-public.gouv.fr. En urgence, appelez le 15, 17, 18 ou 112.
 
-Mis à jour le 23 décembre 2026 Sources : Ministère de l’Intérieur
+Mis à jour le 23 décembre 2026 Sources : Ministère de l’Intérieur ; CNIL
 
 ### L'essentiel
 
@@ -17229,6 +17261,8 @@ Une crise s'accompagne souvent de faux communiqués, d'anciennes vidéos présen
 
 - Beaucoup de comptes publient le même texte presque en même temps.
 
+- L’image fait très peur ou met en colère. Demandez-vous pourquoi on vous la montre, et cherchez s’il existe une autre version de l’image.
+
 - Un compte « officiel » vient d'être créé ou son nom diffère légèrement du vrai.
 
 - La vidéo n'a ni date ni lieu vérifiable, ou n'existe qu'en capture d'écran.
@@ -17270,6 +17304,8 @@ Appelez le 15 pour le SAMU, le 17 pour la police, le 18 pour les pompiers ou le 
 ### Sources officielles
 
 - Ministère de l’Intérieur — FR-Alert : être informé en temps réel
+
+- Cnil et Viginum — 8 conseils pour éviter d’être manipulé en ligne (14 décembre 2026)
 
 Préparer mon kit dans l'appli gratuite
 
@@ -18785,6 +18821,10 @@ Non. L’indemnisation dépend des garanties souscrites, des événements couver
 L'employeur peut-il refuser le télétravail ?
 
 Oui, dans certains cas. Sans accord ni charte dans l'entreprise, il n'est pas obligé d'expliquer son refus, sauf si le salarié est travailleur handicapé ou aidant. Source : Service Public
+
+Suis-je payé si j’exerce mon droit de retrait ?
+
+Oui, si le retrait est justifié par un danger grave et imminent : l’employeur vous paie normalement. S’il n’est pas justifié, l’employeur peut retenir la part de salaire correspondant à votre absence. Source : Service Public
 
 Préparer mon kit dans l'appli gratuite
 
@@ -26406,11 +26446,15 @@ Désinfectez la zone et surveillez-la. En cas de doute ou de rougeur, demandez c
 
 Peut-on retirer une tique avec une pince à épiler ?
 
-Les autorités sanitaires recommandent un tire-tique, vendu en pharmacie, pour éviter d’écraser la tique.
+Les autorités sanitaires recommandent un tire-tique, vendu en pharmacie, pour éviter d’écraser la tique. Si vous n’en avez pas, prenez une pince fine ou, à défaut, une pince à épiler, au plus près de la peau.
 
 Toutes les morsures de tique transmettent-elles la maladie de Lyme ?
 
 Non. Toutes les tiques ne sont pas infectées, mais toute morsure justifie une surveillance de la peau.
+
+Existe-t-il un vaccin contre la maladie de Lyme ?
+
+Non, pas actuellement. Un vaccin existe contre une autre maladie transmise par les tiques, l’encéphalite à tiques. Il ne protège pas contre la maladie de Lyme. Source : Santé publique France
 
 Préparer mon kit dans l'appli gratuite
 
@@ -26456,6 +26500,8 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 - Prenez une douche et rincez-vous abondamment pour éliminer les poils (ANSES).
 
 - Ne frottez pas les lésions, pour éviter de casser les poils invisibles (ANSES).
+
+- Décollez les poils restés sur la peau avec du ruban adhésif, sans frotter, conseille l’agence régionale de santé Auvergne-Rhône-Alpes. Lavez-vous ensuite à l’eau et au savon.
 
 - Lavez les vêtements portés à plus de 60 °C et séchez-les au sèche-linge (ARS Auvergne-Rhône-Alpes).
 
@@ -33704,7 +33750,7 @@ Elle ne réagit pas et ne respire pas normalement | Appelez le 15, commencez le 
 
 Elle est somnolente mais répond | Allongez-la sur le côté, réchauffez-la, parlez-lui. Au moindre doute, appelez le 15.
 
-Elle a la nausée et reste consciente | Aérez, desserrez son col, donnez-lui de l’eau par petites gorgées. Ne l’empêchez pas de vomir.
+Elle a la nausée et reste consciente | Aérez et desserrez son col. Donnez-lui de l’eau par petites gorgées et quelque chose de sucré. Ne l’empêchez pas de vomir.
 
 Elle est tombée ou a reçu un coup sur la tête ? Laissez-la sur le dos si elle respire normalement, et suivez les consignes du 15. Si elle vomit, tournez-la sur le côté en gardant la tête, le cou et le dos alignés.
 
@@ -33749,6 +33795,10 @@ Le coma éthylique. Le risque augmente s’il boit vite et sans avoir mangé. S�
 Où trouver de l’aide pour un problème d’alcool ?
 
 Appelez Alcool Info Service au 0 980 980 930, 7 jours sur 7. Vous pouvez aussi en parler à votre médecin.
+
+Quel est le risque au volant avec 0,5 g d’alcool par litre de sang ?
+
+Entre 0,5 et 0,8 g/l, soit environ deux verres, le risque de causer un accident mortel est multiplié par 6. Au-delà de 2 g/l, il est multiplié par 40. Si vous avez bu, ne conduisez pas. Source : Santé.fr
 
 ### Sources
 
@@ -33890,6 +33940,10 @@ Ne la laissez pas seule. Mettez-la à l’abri et prévenez la sécurité. Si el
 Qu’est-ce que le CRAFS ?
 
 C’est le Centre de référence sur les agressions facilitées par les substances. Il conseille les victimes et leurs proches par téléphone, en semaine, au 01 40 05 42 70.
+
+Les kits pour détecter une drogue dans un verre sont-ils fiables ?
+
+Non. Les pailles et languettes vendues en ligne se trompent dans les deux sens. Un résultat faussement négatif rassure à tort. En cas de doute, voyez vite un médecin : il peut prescrire des analyses. Source : Ministère de la Santé
 
 ### Sources
 
@@ -37060,6 +37114,10 @@ Qui prévenir si mon logement est dégradé ?
 
 Informez d’abord le propriétaire par écrit. Si rien n’est fait, contactez l’Agence régionale de santé (ARS) ou le service communal d’hygiène et de santé.
 
+Un taux de plomb sous 50 µg/L est-il sans danger pour un enfant ?
+
+Non. Même sous ce seuil, le plomb peut abîmer le système nerveux et gêner les apprentissages. Ces effets sont irréversibles. Demandez conseil à un médecin. Source : Santé publique France
+
 ### Sources officielles
 
 - Santé publique France — Saturnisme de l’enfant : la maladie (consulté le 17 décembre 2026)
@@ -37194,6 +37252,10 @@ Ce n’est pas conseillé d’office. Aucun appareil ne remplace le couchage sur
 Peut-on dormir avec son bébé ?
 
 Pas dans le même lit : le risque est cinq fois plus élevé avant trois mois. Placez plutôt son lit à côté du vôtre.
+
+Les vaccins augmentent-ils le risque de mort inattendue du nourrisson ?
+
+Non, aucun lien n’a été trouvé. Plusieurs grandes études montrent même un effet protecteur des vaccins, rappelle Santé publique France. Source : Santé publique France
 
 ### Sources
 
@@ -37564,6 +37626,10 @@ Non. Une exposition thermique inadaptée peut altérer son activité sans modifi
 Que faire si toute mon insuline devient inutilisable pendant une crise ?
 
 Contactez immédiatement votre pharmacien, votre diabétologue ou le SAMU pour organiser la continuité du traitement. Ne remplacez pas vous-même votre insuline par une autre spécialité et n'interrompez pas l'insuline basale indispensable. Des signes d'acidocétose nécessitent une intervention médicale urgente.
+
+Que faire d’une insuline restée à plus de 30 °C ?
+
+Demandez conseil avant de l’utiliser. Contactez votre pharmacien, ou le laboratoire dont les coordonnées figurent sur la boîte et la notice. Source : ANSM
 
 ### Sources officielles
 
@@ -41087,7 +41153,11 @@ Non. L’alcool ne réchauffe pas et il est dangereux par grand froid, car il fa
 
 Peut-on chauffer avec un chauffage d’appoint au pétrole ?
 
-Il faut éviter d’utiliser en continu les appareils de chauffage d’appoint à combustible, qui exposent à une intoxication au monoxyde de carbone.
+Mieux vaut l’éviter. Santé.fr écarte les chauffages d’appoint à combustible, au pétrole ou au butane : ils peuvent causer un incendie ou une intoxication au monoxyde de carbone. Sans autre solution, ne l’utilisez jamais en continu et aérez.
+
+Faut-il aérer quand il fait très froid ?
+
+Oui, au moins deux fois par jour, pour garder un air sain. Gardez entre 19 et 21 °C chez vous et ne bouchez jamais les bouches d’aération. Source : Santé.fr
 
 ### Sources officielles
 
@@ -41428,7 +41498,9 @@ Bon à savoir. Il se fixe de préférence dans le couloir qui dessert les chambr
 
 La loi du 9 mars 2010 rend obligatoire l’installation d’un détecteur de fumée normalisé dans tous les logements, qu’ils soient individuels ou collectifs. L’échéance était fixée au 8 mars 2015. Le DAAF doit émettre un signal sonore d’au moins 85 décibels à 3 mètres et porter la norme EN 14604.
 
-En location, le propriétaire installe le détecteur et vérifie qu’il marche à la remise des clés. L’occupant l’entretient ensuite et le remplace si besoin.
+En location, le propriétaire installe le détecteur et vérifie qu’il marche à la remise des clés. L’occupant l’entretient ensuite et le remplace si besoin. En location meublée ou saisonnière, c’est le propriétaire qui s’occupe de tout.
+
+N’achetez pas de détecteur à ionisation : ce modèle est interdit en France, car il est radioactif.
 
 ### Où l’installer
 
@@ -41507,6 +41579,10 @@ Que faire si le détecteur sonne et qu’il y a le feu ?
 Faut-il prévenir son assurance quand on a un détecteur de fumée ?
 
 Oui. L'occupant prévient l'assureur de son logement qu'un détecteur est installé, avec une attestation et une preuve d'achat. Source : Service Public
+
+Peut-on poser un détecteur de fumée dans les parties communes ?
+
+Non, c’est interdit dans les parties communes d’un immeuble. Installez-le dans votre logement : un au moins, et de préférence un par étage. Source : Service Public
 
 ### Sources officielles
 
@@ -43899,6 +43975,10 @@ Peut-on signaler un cambriolage découvert pendant ses vacances ?
 
 Oui. Contactez les forces de l’ordre et votre assureur dès que vous avez connaissance des faits. Demandez les instructions permettant de sécuriser le logement, de préserver les indices et d’organiser le dépôt de plainte.
 
+Qui peut venir m’aider à mieux protéger mon logement ?
+
+Un correspondant sûreté, policier ou gendarme, peut venir chez vous. Sa visite et ses conseils sont gratuits. Demandez-le à votre commissariat ou à votre brigade de gendarmerie. Source : Ma Sécurité (ministère de l’Intérieur)
+
 ### Sources officielles
 
 - Ma Sécurité (ministère de l’Intérieur) — Cambriolage : comment réagir ?
@@ -44516,6 +44596,10 @@ Le nuage formé pendant la projection peut gêner la vision et rendre la sortie 
 Comment apprendre à utiliser le modèle acheté ?
 
 Lisez les commandes illustrées puis recherchez une formation pratique au maniement d’un appareil du même type. Vous pourrez notamment reconnaître la différence entre la mise sous pression et la commande du jet.
+
+À quelle distance utiliser un extincteur sur un appareil électrique ?
+
+À 1 mètre au moins, et seulement si l’extincteur porte une mention comme « utilisable sur tension inférieure à 1 000 volts ». Coupez d’abord le courant si vous le pouvez sans danger. Source : INRS
 
 Préparer mon kit dans l'appli gratuite
 
@@ -46745,7 +46829,7 @@ Les contaminants possibles comprennent :
 
 Une filtration domestique ou une ébullition ne permet pas de garantir l'élimination de tous ces contaminants.
 
-N'utilisez pas l'eau de pluie récupérée pour la boisson, la préparation des repas, le lavage de la vaisselle, les biberons, le brossage des dents ou la toilette corporelle. L'Anses déconseille également l'usage de l'eau de pluie pour l'arrosage des végétaux consommés crus et pour le lavage des légumes destinés à être mangés crus, en raison du risque de contamination microbiologique et chimique.
+N'utilisez pas l'eau de pluie récupérée pour la boisson, la préparation des repas, le lavage de la vaisselle, les biberons, le brossage des dents ou la toilette corporelle. Vous pouvez arroser votre potager avec l’eau de pluie récupérée et manger vos légumes, indique Santé.fr. Lavez-les ensuite à l’eau potable, jamais à l’eau de pluie.
 
 En cas d'ingestion accidentelle accompagnée de symptômes, demandez un avis médical. Lorsqu'une contamination chimique est suspectée, contactez un centre antipoison.
 
@@ -46808,7 +46892,7 @@ Préparer mon kit dans l'appli gratuite
 ## Toilettes sèches d'urgence et hygiène sans eau
 URL : https://tousprets.fr/toilettes-seches-hygiene-sans-eau.html · Rubrique : Eau potable et hygiène · Mis à jour : 2026-12-24
 
-Quand l'eau est coupée, gardez votre réserve pour boire et cuisiner, pas pour la chasse d'eau. Un seau de 15 à 20 litres, deux sacs poubelle solides et de la sciure ou de la litière suffisent pour faire des toilettes sèches. Lavez-vous les mains au gel hydroalcoolique après chaque passage pour éviter les maladies.
+Quand l'eau est coupée, gardez votre réserve pour boire et cuisiner, pas pour la chasse d'eau. Un seau de 15 à 20 litres, deux sacs poubelle solides et de la sciure ou de la litière suffisent pour faire des toilettes sèches. Lavez-vous les mains après chaque passage : à l’eau et au savon si possible, sinon au gel hydroalcoolique quand elles ne sont pas visiblement sales.
 
 Par l’éditeur de Tous prêts · Mis à jour le 24 décembre 2026
 
@@ -47757,6 +47841,8 @@ Les performances d'un équipement dépendent notamment des contaminants ciblés,
 Ne tentez pas de rendre potable une eau chimiquement contaminée par un traitement domestique improvisé. Utilisez une source de remplacement sûre tant que les autorités n'ont pas confirmé les conditions de consommation autorisées.
 
 ### Quels usages faut-il interrompre en cas d'alerte sanitaire ?
+
+Du plomb dans vos canalisations ? N’utilisez pas l’eau chaude du robinet pour boire ou cuisiner : elle dissout davantage le plomb. Après une nuit ou une absence, laissez couler l’eau froide une à deux minutes avant de la boire. Vous pouvez vous doucher et laver la vaisselle.
 
 Les restrictions décidées par les autorités sanitaires peuvent concerner certains usages de l'eau, certaines zones géographiques ou des catégories particulières de population.
 
@@ -49161,6 +49247,10 @@ Peut-on manger des poissons pêchés dans une eau contaminée par des cyanobact�
 
 Non, il convient d’éviter leur consommation. Certaines cyanotoxines peuvent s’accumuler dans les poissons. Respectez les restrictions sanitaires locales et consultez les informations préfectorales.
 
+Mon chien a vomi après s’être baigné : que faire ?
+
+Consultez un vétérinaire sans attendre. Apportez-lui si possible un peu des vomissures. Consultez aussi si votre chien a nagé ou bu à un endroit où des amas d’algues sont visibles. Source : Agence régionale de santé Grand Est
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -50219,7 +50309,7 @@ Le site officiel RappelConso recense les produits rappelés en France, notamment
 
 ### Réserve d'urgence : conserves, botulisme et chaîne du froid
 
-Une conserve bombée, fuyante, rouillée ou fortement abîmée ne doit pas être consommée. Une boîte bombée peut signaler une fermentation bactérienne ou la production de toxine botulique : ne l'ouvrez pas, ne la goûtez pas et rapportez-la en déchetterie ou au point de collecte prévu, sans la jeter avec les ordures ménagères. Un bocal dont le couvercle ne produit aucun bruit à l'ouverture doit également être jeté. Ne goûtez jamais pour vérifier : la toxine botulique n'a ni goût ni odeur et ne provoque pas toujours de gonflement. Au moindre doute, ne consommez pas.
+Une conserve bombée, fuyante, rouillée ou fortement abîmée ne doit pas être consommée. Une boîte bombée peut signaler une fermentation bactérienne : ne l'ouvrez pas, ne la goûtez pas et rapportez-la en déchetterie ou au point de collecte prévu, sans la jeter avec les ordures ménagères. Un bocal dont le couvercle ne produit aucun bruit à l'ouverture doit également être jeté. Ne goûtez jamais pour vérifier : la toxine du botulisme n’a ni goût ni odeur, et elle ne fait pas gonfler la boîte. Au moindre doute, ne consommez pas.
 
 Le botulisme est une maladie rare mais grave, liée à une toxine produite par une bactérie qui prolifère en l'absence d'air, notamment dans des conserves mal stérilisées. Une simple ébullition ne suffit pas à éliminer les spores de la bactérie. La toxine botulique est détruite par une ébullition de 10 minutes. Les spores résistent à 100 °C. Pour les conserves maison de produits peu acides (haricots verts, viande, poisson), seule une stérilisation en autoclave à 116-121 °C permet de les inactiver. Les conserves familiales de produits peu acides sont donc à risque si la stérilisation n'est pas maîtrisée.
 
@@ -50358,7 +50448,7 @@ La DDM n’est pas obligatoire notamment pour les fruits et légumes frais, les 
 
 La date imprimée sur un emballage ne suffit pas à évaluer la sécurité d'un aliment. Une réserve domestique doit également faire l'objet d'une inspection régulière.
 
-- Écartez les boîtes de conserve bombées ou présentant une fuite. Une boîte bombée peut signaler une fermentation bactérienne ou une production de gaz par Clostridium botulinum : ne l'ouvrez pas, ne la goûtez pas et rapportez-la en déchetterie ou au point de collecte prévu, sans la jeter avec les ordures ménagères.
+- Écartez les boîtes de conserve bombées ou présentant une fuite. Une boîte bombée peut signaler une fermentation bactérienne : ne l'ouvrez pas, ne la goûtez pas et rapportez-la en déchetterie ou au point de collecte prévu, sans la jeter avec les ordures ménagères.
 
 - Examinez les déformations et les traces de corrosion.
 
@@ -50447,6 +50537,10 @@ Non. Les recommandations de la DGCCRF prévoient de respecter la DLC, même lors
 La date figurant sur une conserve reste-t-elle valable après son ouverture ?
 
 Non. L'ouverture modifie les conditions de conservation du produit. Respectez les indications de l'emballage concernant la température et le délai de consommation après ouverture. Pendant une panne électrique, privilégiez les portions pouvant être consommées immédiatement lorsque la réfrigération est indisponible.
+
+Un magasin peut-il vendre un produit dont la DDM est dépassée ?
+
+Oui, la loi ne l’interdit pas. Le vendeur reste responsable du produit : il ne doit pas vendre un aliment abîmé ou dangereux pour la santé. Source : Service Public
 
 Préparer mon kit dans l'appli gratuite
 
@@ -50573,7 +50667,7 @@ Non, des aliments du supermarché suffisent. Choisissez ce que votre famille man
 
 Que faire d'une conserve gonflée ou déformée ?
 
-Ne la mangez pas et jetez-la. Le ministère de la Santé déconseille toute conserve dont la boîte est déformée ou gonflée, à cause du botulisme, une intoxication rare mais grave. Source : ministère de la Santé
+Ne la mangez pas et jetez-la. Jetez aussi un aliment dont la couleur ou l’odeur est anormale, ou un bocal qui ne fait pas de bruit à l’ouverture. Attention : la toxine du botulisme n’a ni goût ni odeur, et elle ne fait pas gonfler la boîte. Source : ministère de la Santé
 
 Peut-on manger un aliment après sa date en cas de crise ?
 
@@ -50874,7 +50968,7 @@ La date de durabilité minimale, ou DDM, indique principalement une période pen
 
 - Vérifiez l'intégrité des emballages et des conserves.
 
-- Écartez les boîtes bombées, présentant une fuite ou une altération suspecte. Une boîte bombée peut signaler une fermentation bactérienne ou la production de toxine botulique : ne l'ouvrez pas, ne la goûtez pas et rapportez-la en déchetterie ou au point de collecte prévu, sans la jeter avec les ordures ménagères.
+- Écartez les boîtes bombées, présentant une fuite ou une altération suspecte. Une boîte bombée peut signaler une fermentation bactérienne : ne l'ouvrez pas, ne la goûtez pas et rapportez-la en déchetterie ou au point de collecte prévu, sans la jeter avec les ordures ménagères.
 
 - Respectez les indications de conservation après ouverture.
 
@@ -50999,7 +51093,7 @@ Ne transposez pas une méthode de conservation prévue pour un aliment à une pr
 
 Si vous ne disposez pas d'un procédé validé ou d'un équipement adapté, privilégiez d'autres modes de conservation sûrs ou des conserves commerciales intactes.
 
-En cas de doute sur la fiabilité d'une préparation déjà réalisée, ne cherchez pas à la rendre consommable par un simple réchauffage. La toxine botulique n'est pas détruite par une recuisson domestique et les spores résistent à l'ébullition : seule une stérilisation en autoclave au-delà de 100 °C maîtrise le risque pour les aliments peu acides. Écartez le produit suspect. Ne donnez jamais de miel à un enfant de moins de douze mois, même en petite quantité ou mélangé à d'autres aliments : il peut contenir des spores responsables du botulisme infantile. Le botulisme infantile se traduit par de l'apathie, une faiblesse, des difficultés à s'alimenter et, dans les formes sévères, une insuffisance respiratoire : consultez sans délai si un nourrisson présente ces signes.
+En cas de doute sur la fiabilité d'une préparation déjà réalisée, ne cherchez pas à la rendre consommable par un simple réchauffage. Une ébullition prolongée détruit la toxine, selon l’Institut Pasteur, mais pas les spores. Un simple réchauffage ne rend donc pas l’aliment sûr : dans le doute, jetez-le. Pour les aliments peu acides, seule une stérilisation sous pression, au-delà de 100 °C, maîtrise le risque. Écartez le produit suspect. Ne donnez jamais de miel à un enfant de moins de douze mois, même en petite quantité ou mélangé à d'autres aliments : il peut contenir des spores responsables du botulisme infantile. Le botulisme infantile se traduit par de l'apathie, une faiblesse, des difficultés à s'alimenter et, dans les formes sévères, une insuffisance respiratoire : consultez sans délai si un nourrisson présente ces signes.
 
 ### Reconnaître une conserve suspecte et éviter son ingestion
 
@@ -52120,7 +52214,7 @@ Les batteries lithium-ion peuvent, en cas de défaut ou de mauvaise utilisation,
 
 - Utilisez le câble et le chargeur prévus par le fabricant.
 
-- En cas de gonflement, placez-la à l’écart, sur une surface non inflammable, et rapportez-la en point de collecte. Ne tentez pas de percer, d’écraser ou de recharger une batterie gonflée : une cellule lithium endommagée peut s’enflammer brutalement, et l’incendie de batterie ne s’éteint pas à l’eau en petite quantité.
+- En cas de gonflement, placez-la à l’écart, de préférence dehors, sur une surface non inflammable, et rapportez-la en point de collecte. Ne tentez pas de percer, d’écraser ou de recharger une batterie gonflée : une cellule lithium endommagée peut s’enflammer brutalement, et l’incendie de batterie ne s’éteint pas à l’eau en petite quantité.
 
 ### Quelle capacité pour un kit 72 h ?
 
@@ -54416,7 +54510,7 @@ Préparer mon kit dans l'appli gratuite
 ## Comment refaire ses papiers d'identité lorsqu'ils ont été perdus ou détruits après un sinistre ?
 URL : https://tousprets.fr/documents-identite-perdus-detruits-sinistre.html · Rubrique : Après une catastrophe · Mis à jour : 2026-12-23
 
-Après la perte ou la destruction de vos documents d'identité, contactez une mairie équipée pour demander leur renouvellement. En cas de vol, effectuez une déclaration auprès de la police ou de la gendarmerie. Reconstituez progressivement vos justificatifs administratifs et protégez vos données personnelles contre les risques d'usurpation d'identité.
+Après la perte ou la destruction de vos documents d'identité, contactez une mairie équipée pour demander leur renouvellement. En cas de vol, déposez plainte à la police ou à la gendarmerie avant de demander un nouveau document. Reconstituez progressivement vos justificatifs administratifs et protégez vos données personnelles contre les risques d'usurpation d'identité.
 
 Mis à jour le 23 décembre 2026 Sources : Ma Sécurité (ministère de l’Intérieur)
 
@@ -54430,7 +54524,7 @@ Mis à jour le 23 décembre 2026 Sources : Ma Sécurité (ministère de l’Int�
 
 - Demandez une assistance administrative si plus d'accès à Internet
 
-- Effectuez une déclaration auprès de la police en cas de vol
+- En cas de vol, déposez plainte avant toute démarche de renouvellement
 
 - Surveillez les opérations bancaires inhabituelles
 
@@ -54472,7 +54566,7 @@ Les demandes de titres d'identité sont généralement déposées dans une mairi
 
 Lorsque vous demandez immédiatement un nouveau titre après une perte, la déclaration de perte peut être effectuée lors du dépôt du dossier en mairie.
 
-En cas de vol, une déclaration auprès des services de police ou de gendarmerie est nécessaire.
+En cas de vol, déposez d’abord plainte à la police ou à la gendarmerie.
 
 Les documents demandés peuvent notamment comprendre :
 
@@ -55075,7 +55169,7 @@ Faites intervenir un professionnel qualifié lorsque les installations ont été
 
 - Vérifiez les recommandations sanitaires avant de recommencer à consommer l'eau du réseau.
 
-Une eau apparemment claire peut être contaminée après une catastrophe. En cas de doute, utilisez une eau dont la potabilité est confirmée. Respectez les instructions concernant les puits privés et les éventuelles restrictions de consommation.
+Une eau apparemment claire peut être contaminée après une catastrophe. En cas de doute, utilisez une eau dont la potabilité est confirmée. Ne buvez pas l’eau d’un puits privé : après une inondation, elle n’est pas potable. Demandez à la mairie avant de le remettre en service.
 
 ### Nettoyer et assainir un logement après une inondation
 
@@ -55130,6 +55224,14 @@ Si les fissures sont importantes ou accompagnées d'une déformation du bâtimen
 Faut-il attendre l'assurance avant de sécuriser son logement ?
 
 Non. Les mesures urgentes nécessaires à la sécurité des personnes et à la limitation des dommages restent prioritaires. Contactez toutefois votre assureur rapidement et conservez, lorsque cela est possible sans danger, les photographies et justificatifs utiles à l'examen du sinistre.
+
+Quelle dose d’eau de Javel pour désinfecter après une inondation ?
+
+Un verre d’eau de Javel dans un seau de 10 litres d’eau, après avoir lavé à l’eau et au détergent. Laissez agir 30 minutes, puis rincez. Ne mélangez jamais la Javel avec un autre produit. Source : Agence régionale de santé Auvergne-Rhône-Alpes
+
+Que faire d’un animal mort trouvé après une inondation ?
+
+Prévenez votre mairie. Mettez l’animal dans un sac en plastique et éloignez-le de votre logement. Portez des gants et lavez-vous soigneusement ensuite. Source : Agence régionale de santé Auvergne-Rhône-Alpes
 
 ### Sources officielles
 
@@ -56596,7 +56698,7 @@ Si vous habitez dans une zone côtière exposée, renseignez-vous à l'avance su
 
 - Respectez immédiatement toute consigne d'évacuation.
 
-Si l'eau commence à envahir votre logement, gagnez un emplacement en hauteur lorsque cela est possible et sûr. Ne descendez pas dans les caves ou les parkings souterrains. L'eau peut envahir ces espaces en quelques secondes et les issues peuvent être bloquées : si vous êtes déjà dans un sous-sol, remontez immédiatement dès les premiers signes d'eau, sans tenter de récupérer un véhicule ou des objets. Ne tentez pas de récupérer un véhicule dans une zone déjà inondée.
+Si l’eau envahit votre logement, montez à l’étage ou au point le plus haut. En dernier recours, réfugiez-vous sur le toit. Ne descendez pas dans les caves ou les parkings souterrains. L'eau peut envahir ces espaces en quelques secondes et les issues peuvent être bloquées : si vous êtes déjà dans un sous-sol, remontez immédiatement dès les premiers signes d'eau, sans tenter de récupérer un véhicule ou des objets. Ne tentez pas de récupérer un véhicule dans une zone déjà inondée.
 
 Après le phénomène, restez attentif aux instructions des secours. Ne retournez pas dans une zone interdite simplement parce que la mer semble s'être calmée.
 
@@ -59397,6 +59499,10 @@ Plusieurs dispositifs nationaux permettent d'obtenir une écoute, des conseils e
 
 - Le 116 006, numéro d'aide aux victimes, permet de solliciter une orientation juridique, psychologique ou sociale.
 
+- Le 3133 (ancien 3977) écoute les personnes âgées ou handicapées victimes de maltraitance, et leurs proches.
+
+- La plateforme en ligne Mémo de vie garde en sécurité vos preuves : photos, messages, enregistrements, certificats médicaux.
+
 - Le 119 concerne les enfants en danger ou risquant de l'être.
 
 - Le 115 permet de solliciter une orientation vers un hébergement d'urgence.
@@ -61614,6 +61720,8 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
 - 3919 : violences faites aux femmes, écoute et orientation.
 
+- 3133 : maltraitance des personnes âgées ou handicapées (remplace le 3977).
+
 - 116 006 : aide aux victimes, gratuit, 7 jours sur 7, de 9 h à 20 h.
 
 - 0 980 980 930 : Alcool Info Service, 7 jours sur 7. Personne inconsciente : coma éthylique, que faire ?
@@ -61953,6 +62061,14 @@ Météo-France utilise une échelle de 4 niveaux :
 
 - Rouge : phénomènes exceptionnellement dangereux nécessitant une vigilance absolue.
 
+### Pourquoi voit-on plusieurs couleurs dans un même département ?
+
+La carte principale donne une seule couleur par département : la plus élevée. Les cartes par phénomène sont plus précises. Pour le vent, la pluie-inondation, les orages et la neige-verglas, elles peuvent désormais montrer plusieurs zones dans un même département. C’était déjà le cas pour les avalanches et les vagues-submersion.
+
+Exemple : pendant une tempête, la côte peut être en orange et l’intérieur des terres en jaune.
+
+Pour voir ces zones, ouvrez la carte de vigilance. Touchez ensuite le bouton Vent, Orages, Pluie-inondation ou Neige-verglas. Ce détail existe en France hexagonale et en Corse, seulement quand la prévision est assez sûre. Outre-mer, le découpage ne change pas.
+
 ### Comment réagir en vigilance orange ?
 
 - Consultez les prévisions et les conseils propres au phénomène annoncé.
@@ -62011,9 +62127,19 @@ Une vigilance jaune peut-elle être dangereuse ?
 
 Oui. Une vigilance jaune peut correspondre à des phénomènes localement dangereux, notamment des orages, du verglas ou des montées d’eau. Les personnes pratiquant des activités exposées doivent rester attentives aux conditions locales.
 
+Pourquoi mon département a-t-il deux couleurs de vigilance ?
+
+Les cartes par phénomène de Météo-France peuvent montrer plusieurs zones dans un département, pour le vent, la pluie-inondation, les orages et la neige-verglas. La couleur du département reste la plus élevée. Regardez la zone où vous êtes, et celle où vous allez. Source : Météo-France
+
+Faut-il aller chercher ses enfants à l’école en vigilance rouge inondation ?
+
+Non. Météo-France demande de rester chez soi, de ne pas prendre la voiture et de ne pas aller chercher les enfants. L’école les met à l’abri. Attendez les consignes des autorités. Source : Météo-France
+
 ### Sources officielles
 
 - Météo-France — Conseils en cas de Vigilance orange
+
+- Météo-France — L’information infra-départementale de la Vigilance météorologique
 
 Préparer mon kit dans l'appli gratuite
 
@@ -62115,6 +62241,10 @@ Météo-France informe sur les phénomènes météorologiques dangereux, tandis 
 Une vigilance verte garantit-elle l’absence de risque d’inondation ?
 
 Non. Une vigilance verte signifie qu’aucune vigilance particulière n’est requise sur le tronçon surveillé à ce moment. Des ruissellements, débordements de petits cours d’eau ou phénomènes locaux peuvent néanmoins présenter un danger.
+
+Pourquoi Vigicrues affiche-t-il des hauteurs d’eau négatives ?
+
+La hauteur se mesure à partir d’un repère fixe, propre à chaque station. Si l’eau passe sous ce repère, le chiffre devient négatif. Cela ne veut pas dire que la rivière est à sec. Source : Vigicrues
 
 ### Sources officielles
 
@@ -62257,6 +62387,10 @@ Comparez la date avec celle indiquée par la mairie. Si plusieurs éditions circ
 Que noter si mon logement est en bordure de zone ?
 
 Gardez la référence du secteur et posez la question à la commune avant la crise. Une carte générale ne permet pas toujours de trancher à l’échelle d’une habitation.
+
+Toutes les communes doivent-elles avoir un DICRIM ?
+
+Non, seulement celles qui sont exposées à au moins un risque majeur. Pour elles, c’est une obligation. Demandez-le en mairie. Source : Géorisques
 
 ### Sources et méthode
 
@@ -62541,7 +62675,7 @@ En cas de vente, si le vendeur a reçu un rapport d’expertise de son assureur 
 
 Combien de temps l’état des risques est-il valable ?
 
-Il doit avoir été établi depuis moins de six mois à la date de la première visite. Il doit être actualisé si ses informations ne sont plus exactes à la signature de la promesse, de l’acte de vente ou du bail.
+Il doit avoir été établi depuis moins de six mois à la date de la première visite. Il doit être actualisé si ses informations ne sont plus exactes à la signature de la promesse, de l’acte de vente ou du bail. Si l’acheteur ne l’a pas reçu à la promesse de vente, son délai de rétractation ne commence que le lendemain de la remise du document.
 
 Qui doit fournir l’état des risques ?
 
@@ -62626,7 +62760,7 @@ Number | Who answers | When to call
 
 115 | Emergency housing | Someone has nowhere to sleep tonight
 
-All these calls are free. If you are not sure, dial 112: you will be put through to the right service. Full list in French.
+All these calls are free. If you are not sure, dial 112: you will be put through to the right service. If the emergency services call you back, your phone shows 0 800 112 112. Pick up: the call is free and it is not spam. Full list in French.
 
 ### Will the operator speak English?
 

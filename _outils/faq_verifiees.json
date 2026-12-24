@@ -2,7 +2,7 @@
  "aliments-sans-cuisson-kit-urgence": [
   {
    "q": "Que faire d'une conserve gonflée ou déformée ?",
-   "r": "Ne la mangez pas et jetez-la. Le ministère de la Santé déconseille toute conserve dont la boîte est déformée ou gonflée, à cause du botulisme, une intoxication rare mais grave.",
+   "r": "Ne la mangez pas et jetez-la. Jetez aussi un aliment dont la couleur ou l’odeur est anormale, ou un bocal qui ne fait pas de bruit à l’ouverture. Attention : la toxine du botulisme n’a ni goût ni odeur, et elle ne fait pas gonfler la boîte.",
    "org": "ministère de la Santé",
    "url": "https://sante.gouv.fr/botulisme"
   },
@@ -75,6 +75,12 @@
    "r": "Oui. L'occupant prévient l'assureur de son logement qu'un détecteur est installé, avec une attestation et une preuve d'achat.",
    "org": "Service Public",
    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19950"
+  },
+  {
+   "q": "Peut-on poser un détecteur de fumée dans les parties communes ?",
+   "r": "Non, c’est interdit dans les parties communes d’un immeuble. Installez-le dans votre logement : un au moins, et de préférence un par étage.",
+   "org": "Service Public",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19950"
   }
  ],
  "indemnisation-coupure-electricite": [
@@ -107,6 +113,12 @@
    "r": "Oui, dans certains cas. Sans accord ni charte dans l'entreprise, il n'est pas obligé d'expliquer son refus, sauf si le salarié est travailleur handicapé ou aidant.",
    "org": "Service Public",
    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F13851"
+  },
+  {
+   "q": "Suis-je payé si j’exerce mon droit de retrait ?",
+   "r": "Oui, si le retrait est justifié par un danger grave et imminent : l’employeur vous paie normalement. S’il n’est pas justifié, l’employeur peut retenir la part de salaire correspondant à votre absence.",
+   "org": "Service Public",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1136"
   }
  ],
  "kit-urgence-guadeloupe": [
@@ -249,6 +261,202 @@
    "r": "Allongez-vous. Si c’est impossible tout de suite, croisez les jambes, tendez-les et serrez les fesses et le ventre. C’est le geste le plus efficace. Vous pouvez aussi vous accroupir, tête baissée entre les genoux. Continuez une fois allongé.",
    "org": "Sécurité civile",
    "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf"
+  }
+ ],
+ "vigilance-meteo-orange-rouge": [
+  {
+   "q": "Pourquoi mon département a-t-il deux couleurs de vigilance ?",
+   "r": "Les cartes par phénomène de Météo-France peuvent montrer plusieurs zones dans un département, pour le vent, la pluie-inondation, les orages et la neige-verglas. La couleur du département reste la plus élevée. Regardez la zone où vous êtes, et celle où vous allez.",
+   "org": "Météo-France",
+   "url": "https://meteofrance.com/actualites/meteo-france-renforce-linformation-infra-departementale-de-la-vigilance-meteorologique"
+  },
+  {
+   "q": "Faut-il aller chercher ses enfants à l’école en vigilance rouge inondation ?",
+   "r": "Non. Météo-France demande de rester chez soi, de ne pas prendre la voiture et de ne pas aller chercher les enfants. L’école les met à l’abri. Attendez les consignes des autorités.",
+   "org": "Météo-France",
+   "url": "https://vigilance.meteofrance.fr/fr/consequences-et-conseils-en-cas-de-vigilance-orange"
+  }
+ ],
+ "cambriolage-que-faire-demarches": [
+  {
+   "q": "Qui peut venir m’aider à mieux protéger mon logement ?",
+   "r": "Un correspondant sûreté, policier ou gendarme, peut venir chez vous. Sa visite et ses conseils sont gratuits. Demandez-le à votre commissariat ou à votre brigade de gendarmerie.",
+   "org": "Ma Sécurité (ministère de l’Intérieur)",
+   "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/habitation/cambriolage-reagir-limiter-risques"
+  }
+ ],
+ "cyanobacteries-baignade-chien-danger": [
+  {
+   "q": "Mon chien a vomi après s’être baigné : que faire ?",
+   "r": "Consultez un vétérinaire sans attendre. Apportez-lui si possible un peu des vomissures. Consultez aussi si votre chien a nagé ou bu à un endroit où des amas d’algues sont visibles.",
+   "org": "Agence régionale de santé Grand Est",
+   "url": "https://www.grand-est.ars.sante.fr/system/files/2022-08/Fiche%20CYANO.pdf"
+  }
+ ],
+ "cyberattaque-particulier-premiers-reflexes": [
+  {
+   "q": "Peut-on porter plainte par écrit après une cyberattaque ?",
+   "r": "Oui. Écrivez au procureur de la République du tribunal judiciaire dont vous dépendez, avec toutes vos preuves. Vous pouvez aussi aller au commissariat ou à la gendarmerie. France Victimes vous aide gratuitement au 116 006.",
+   "org": "Cybermalveillance.gouv.fr",
+   "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/rancongiciel-ransomware-particuliers"
+  }
+ ],
+ "dates-peremption-dlc-ddm-stock-alimentaire": [
+  {
+   "q": "Un magasin peut-il vendre un produit dont la DDM est dépassée ?",
+   "r": "Oui, la loi ne l’interdit pas. Le vendeur reste responsable du produit : il ne doit pas vendre un aliment abîmé ou dangereux pour la santé.",
+   "org": "Service Public",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10990"
+  }
+ ],
+ "grele-proteger-maison-voiture": [
+  {
+   "q": "À partir de quelle taille un grêlon est-il dangereux ?",
+   "r": "Au-delà de 2 cm de diamètre, il peut abîmer des vitres et des plastiques. Au-delà de 2,5 cm, il menace les personnes, les voitures et les toits en tuiles.",
+   "org": "Météo-France",
+   "url": "https://meteofrance.com/meteo-a-z/la-grele"
+  }
+ ],
+ "hameconnage-sms-mail-que-faire": [
+  {
+   "q": "Que préparer avant de porter plainte sur Thésée ?",
+   "r": "L’IBAN du compte qui a servi au paiement : il est obligatoire dans la déclaration. Gardez aussi les messages reçus et vos captures d’écran. Le service est gratuit. Les mineurs peuvent faire un signalement.",
+   "org": "Ma Sécurité (ministère de l’Intérieur)",
+   "url": "https://www.masecurite.interieur.gouv.fr/fr/demarches-en-ligne/thesee-arnaques-internet-plainte-en-ligne"
+  }
+ ],
+ "grippe-aviaire-oiseaux-morts-basse-cour": [
+  {
+   "q": "Peut-on manger de la volaille et des œufs pendant la grippe aviaire ?",
+   "r": "Oui. Selon le ministère de l’Agriculture, la viande de volaille, le foie gras et les œufs ne présentent aucun risque pour l’Homme.",
+   "org": "Ministère de l’Agriculture",
+   "url": "https://agriculture.gouv.fr/influenza-aviaire-la-situation-en-france"
+  }
+ ],
+ "ivresse-coma-ethylique-que-faire": [
+  {
+   "q": "Quel est le risque au volant avec 0,5 g d’alcool par litre de sang ?",
+   "r": "Entre 0,5 et 0,8 g/l, soit environ deux verres, le risque de causer un accident mortel est multiplié par 6. Au-delà de 2 g/l, il est multiplié par 40. Si vous avez bu, ne conduisez pas.",
+   "org": "Santé.fr",
+   "url": "https://www.sante.fr/alcool-et-fete-quels-sont-les-risques-0"
+  }
+ ],
+ "mort-inattendue-nourrisson-coucher-bebe": [
+  {
+   "q": "Les vaccins augmentent-ils le risque de mort inattendue du nourrisson ?",
+   "r": "Non, aucun lien n’a été trouvé. Plusieurs grandes études montrent même un effet protecteur des vaccins, rappelle Santé publique France.",
+   "org": "Santé publique France",
+   "url": "https://www.santepubliquefrance.fr/mort-inattendue-du-nourrisson/le-syndrome"
+  }
+ ],
+ "morsure-tique-que-faire": [
+  {
+   "q": "Existe-t-il un vaccin contre la maladie de Lyme ?",
+   "r": "Non, pas actuellement. Un vaccin existe contre une autre maladie transmise par les tiques, l’encéphalite à tiques. Il ne protège pas contre la maladie de Lyme.",
+   "org": "Santé publique France",
+   "url": "https://www.santepubliquefrance.fr/borreliose-de-lyme/la-maladie"
+  }
+ ],
+ "plomb-saturnisme-enfant-logement-ancien": [
+  {
+   "q": "Un taux de plomb sous 50 µg/L est-il sans danger pour un enfant ?",
+   "r": "Non. Même sous ce seuil, le plomb peut abîmer le système nerveux et gêner les apprentissages. Ces effets sont irréversibles. Demandez conseil à un médecin.",
+   "org": "Santé publique France",
+   "url": "https://www.santepubliquefrance.fr/saturnisme-de-lenfant/la-maladie"
+  }
+ ],
+ "pollution-air-pic-pollution-que-faire": [
+  {
+   "q": "Peut-on sortir un bébé pendant un pic de pollution ?",
+   "r": "Oui. Limitez seulement la durée des sorties près des grands axes routiers et aux heures où l’air est le plus pollué.",
+   "org": "Santé.fr",
+   "url": "https://www.sante.fr/recommandations-en-cas-depisode-de-pollution"
+  }
+ ],
+ "retour-logement-apres-catastrophe": [
+  {
+   "q": "Quelle dose d’eau de Javel pour désinfecter après une inondation ?",
+   "r": "Un verre d’eau de Javel dans un seau de 10 litres d’eau, après avoir lavé à l’eau et au détergent. Laissez agir 30 minutes, puis rincez. Ne mélangez jamais la Javel avec un autre produit.",
+   "org": "Agence régionale de santé Auvergne-Rhône-Alpes",
+   "url": "https://www.auvergne-rhone-alpes.ars.sante.fr/intemperies-comment-se-proteger-en-cas-dinondation-dans-son-logement"
+  },
+  {
+   "q": "Que faire d’un animal mort trouvé après une inondation ?",
+   "r": "Prévenez votre mairie. Mettez l’animal dans un sac en plastique et éloignez-le de votre logement. Portez des gants et lavez-vous soigneusement ensuite.",
+   "org": "Agence régionale de santé Auvergne-Rhône-Alpes",
+   "url": "https://www.auvergne-rhone-alpes.ars.sante.fr/intemperies-comment-se-proteger-en-cas-dinondation-dans-son-logement"
+  }
+ ],
+ "se-proteger-cyberattaques-avant-crise": [
+  {
+   "q": "Le Wi-Fi public est-il sûr ?",
+   "r": "Non. Il est souvent mal sécurisé, et un pirate peut l’imiter ou le contrôler. Utilisez plutôt la connexion de votre abonnement mobile. Évitez surtout d’y saisir un mot de passe ou un numéro de carte bancaire.",
+   "org": "Cybermalveillance.gouv.fr",
+   "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/10-mesures-essentielles-assurer-securite-numerique"
+  }
+ ],
+ "soumission-chimique-que-faire": [
+  {
+   "q": "Les kits pour détecter une drogue dans un verre sont-ils fiables ?",
+   "r": "Non. Les pailles et languettes vendues en ligne se trompent dans les deux sens. Un résultat faussement négatif rassure à tort. En cas de doute, voyez vite un médecin : il peut prescrire des analyses.",
+   "org": "Ministère de la Santé",
+   "url": "https://sante.gouv.fr/experimentation-de-lutte-contre-la-soumission-chimique"
+  }
+ ],
+ "telephone-hors-ligne-applis-cartes-documents": [
+  {
+   "q": "L’application Cartes IGN marche-t-elle sans internet ?",
+   "r": "Oui, si vous téléchargez avant de partir les zones utiles du plan IGN. Vous pourrez ensuite les consulter sans connexion, où que vous soyez.",
+   "org": "IGN",
+   "url": "https://www.ign.fr/telechargez-application-cartographique-cartes-ign"
+  }
+ ],
+ "lire-ppri-zone-inondable": [
+  {
+   "q": "Quel délai pour faire les travaux imposés par un PPRI ?",
+   "r": "Cinq ans au maximum. Le délai peut être plus court en cas d’urgence. Le règlement du PPRI précise les travaux obligatoires et leur délai.",
+   "org": "Ministère de la Transition écologique",
+   "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Guide%20PPRI%20debordement%20de%20cours%20d%27eau%202024.pdf"
+  }
+ ],
+ "lire-dicrim-commune": [
+  {
+   "q": "Toutes les communes doivent-elles avoir un DICRIM ?",
+   "r": "Non, seulement celles qui sont exposées à au moins un risque majeur. Pour elles, c’est une obligation. Demandez-le en mairie.",
+   "org": "Géorisques",
+   "url": "https://www.georisques.gouv.fr/communiquer-aupres-de-mes-administres/dicrim"
+  }
+ ],
+ "vigicrues-carte-alerte-inondation": [
+  {
+   "q": "Pourquoi Vigicrues affiche-t-il des hauteurs d’eau négatives ?",
+   "r": "La hauteur se mesure à partir d’un repère fixe, propre à chaque station. Si l’eau passe sous ce repère, le chiffre devient négatif. Cela ne veut pas dire que la rivière est à sec.",
+   "org": "Vigicrues",
+   "url": "https://www.vigicrues.gouv.fr/categorie/1"
+  }
+ ],
+ "insuline-conservation-sans-refrigerateur": [
+  {
+   "q": "Que faire d’une insuline restée à plus de 30 °C ?",
+   "r": "Demandez conseil avant de l’utiliser. Contactez votre pharmacien, ou le laboratoire dont les coordonnées figurent sur la boîte et la notice.",
+   "org": "ANSM",
+   "url": "https://ansm.sante.fr/uploads/2022/06/15/20220610-canicule-conservation-medicaments-juin2017-1.pdf"
+  }
+ ],
+ "temperature-logement-froid-personne-agee": [
+  {
+   "q": "Faut-il aérer quand il fait très froid ?",
+   "r": "Oui, au moins deux fois par jour, pour garder un air sain. Gardez entre 19 et 21 °C chez vous et ne bouchez jamais les bouches d’aération.",
+   "org": "Santé.fr",
+   "url": "https://www.sante.fr/quels-gestes-adopter-en-periode-de-grand-froid"
+  }
+ ],
+ "extincteur-maison-choisir-utiliser": [
+  {
+   "q": "À quelle distance utiliser un extincteur sur un appareil électrique ?",
+   "r": "À 1 mètre au moins, et seulement si l’extincteur porte une mention comme « utilisable sur tension inférieure à 1 000 volts ». Coupez d’abord le courant si vous le pouvez sans danger.",
+   "org": "INRS",
+   "url": "https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6054.pdf"
   }
  ]
 }
