@@ -1,0 +1,61 @@
+{
+ "id": "2026-12-24-g13",
+ "tests": [],
+ "plans": [
+  {
+   "site": "https://www.i-cad.fr",
+   "lues": 100,
+   "trouvees": []
+  }
+ ],
+ "lectures": [
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/N19810",
+   "passages": []
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/N19812",
+   "passages": []
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/N19809",
+   "passages": [
+    "Animal de compagnie → https://www.service-public.gouv.fr/particuliers/vosdroits/N18944"
+   ]
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/N19803",
+   "passages": []
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/N19806",
+   "passages": []
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31985",
+   "signes": 19152,
+   "debut": " Harcèlement scolaire au collège et au lycée | Service Public Javascript est desactivé dans votre navigateur. Ajouter à mes favoris Focus Partager la page Faceb",
+   "passages": [
+    "ts ou à une personne de votre famille. Vous pouvez également vous rapprocher d'un élève ambassadeur de la lutte contre le harcèlement dans votre établissement scolaire. Vous pouvez aussi contacter le 3018 , numéro national pour les victimes de harcèlement. Ce numéro vous permet de signaler le problème de harcèlement scolaire dont vous êtes victime. Vous y obtiendrez des conseils et du soutien pour fai"
+   ]
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F32239",
+   "signes": 22231,
+   "debut": " Cyberharcèlement (harcèlement sur internet) | Service Public Javascript est desactivé dans votre navigateur. Ajouter à mes favoris Focus Partager la page Faceb",
+   "passages": [
+    "gnalement en ligne, à la police ou à la gendarmerie. Les victimes peuvent uniquement porter plainte. Victime mineure Il est possible de signaler les faits aux forces de l’ordre, aux professionnels du 3018 et/ou à l’hébergeur : titleContent du site sur lequel se trouve les contenus illicites. Chacun joue un rôle différent. Signalement aux forces de l’ordre Une messagerie instantanée (tchat) permet aux "
+   ]
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34717",
+   "signes": 7746,
+   "debut": " Comment obtenir la nationalité française ? | Service Public Javascript est desactivé dans votre navigateur. Ajouter à mes favoris Focus Partager la page Facebo",
+   "passages": []
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21756",
+   "erreur": "HTTP Error 404: Not Found"
+  }
+ ]
+}
