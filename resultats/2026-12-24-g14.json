@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-24-g14",
+ "tests": [],
+ "plans": [
+  {
+   "site": "https://agriculture.gouv.fr",
+   "lues": 5011,
+   "trouvees": [
+    "illisible : https://agriculture.gouv.fr/sitemap_index.xml HTTP Error 404: Not Found",
+    "https://agriculture.gouv.fr/les-10-reflexes-pour-securiser-lachat-et-lutilisation-de-vos-produits-phytos",
+    "https://agriculture.gouv.fr/le-rachat-de-points-de-retraite-proportionnelle-par-les-collaborateurs-dexploitation-ou-dentreprise",
+    "https://agriculture.gouv.fr/identification-des-animaux",
+    "https://agriculture.gouv.fr/identification-des-animaux-0",
+    "https://agriculture.gouv.fr/identification-du-cheptel-porcin",
+    "https://agriculture.gouv.fr/identification-animale",
+    "https://agriculture.gouv.fr/agrement-des-materiels-relatifs-lidentification-des-animaux-des-especes-bovine-ovine-caprine-et",
+    "https://agriculture.gouv.fr/convention-relative-la-gestion-du-fichier-national-didentification-des-carnivores-domestiques",
+    "https://agriculture.gouv.fr/annexes-un-arrete-relatif-lidentification-des-carnivores-domestiques",
+    "https://agriculture.gouv.fr/convention-interministerielle-de-groupement-dachat-du-09082010",
+    "https://agriculture.gouv.fr/petites-retraites-agricoles-marisol-touraine-et-stephane-le-foll-agissent-pour-le-pouvoir-dachat",
+    "https://agriculture.gouv.fr/cas-dintoxication-de-chiens-en-lien-avec-la-consommation-de-croquettes",
+    "https://agriculture.gouv.fr/modernisation-du-marche-dinteret-national-min-de-chateaurenard-mise-en-valeur-des-produits-du",
+    "https://agriculture.gouv.fr/la-modernisation-du-min-de-chateaurenard-provence-pour-relancer-la-filiere-des-fruits-et-legumes-de",
+    "https://agriculture.gouv.fr/brexit-quelles-seront-les-regles-pour-voyager-avec-des-chiens-chats-et-furets",
+    "https://agriculture.gouv.fr/le-dispositif-de-rachat-dannees-detudes-superieures-ou-incompletes",
+    "https://agriculture.gouv.fr/le-rachat-des-cotisations-des-periodes-daide-familial-en-agriculture",
+    "https://agriculture.gouv.fr/encre-du-chataignier",
+    "https://agriculture.gouv.fr/identification-des-alternatives-au-glyphosate-pour-les-usages-non-agricoles",
+    "https://agriculture.gouv.fr/diagnostiquer-lencre-du-chataignier-laide-des-jeunes-semis",
+    "https://agriculture.gouv.fr/lidentification-des-animaux-de-compagnie-une-obligation-legale-qui-les-protege",
+    "https://agriculture.gouv.fr/identification-des-alternatives-au-glyphosate-pour-les-usages-non-agricoles-0",
+    "https://agriculture.gouv.fr/lecole-du-chat-libre-du-parisis-va-enfin-pouvoir-faire-tout-ce-quon-na-pas-pu-par-le-passe",
+    "https://agriculture.gouv.fr/conference-franco-autrichienne-sur-les-proteines-vegetales",
+    "https://agriculture.gouv.fr/phytophthora-ramorum-sur-chataignier-une-tournee-au-pays-de-galles-entre-dsf-et-forestry-commission",
+    "https://agriculture.gouv.fr/identification-et-tracabilite-des-animaux-de-rente",
+    "https://agriculture.gouv.fr/restauration-collective-la-campagne-de-collecte-dinformations-sur-les-achats-de-denrees-est",
+    "https://agriculture.gouv.fr/mission-de-conseil-relative-au-statut-des-chiens-de-protection-des-troupeaux",
+    "https://agriculture.gouv.fr/le-statut-des-chiens-de-protection-des-troupeaux"
+   ]
+  }
+ ],
+ "lectures": [
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/N18944",
+   "passages": []
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34717",
+   "signes": 7746,
+   "debut": " Comment obtenir la nationalité française ? | Service Public Javascript est desactivé dans votre navigateur. Ajouter à mes favoris Focus Partager la page Facebo",
+   "passages": [
+    "tionalité française ? » sera mise à jour significativement. ACTIVER MON ESPACE PERSONNEL Le lien vers cette page a été envoyé avec succès aux destinataires. Comment obtenir la nationalité française ? Vérifié le 24 avril 2025 - Service Public / Direction de l'information légale et administrative (Premier ministre) Il y a 2 principales manières d'obtenir la nationalité française : la déclaration de nationalit"
+   ]
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34634",
+   "passages": [
+    "Vol - Vandalisme - Escroquerie → https://www.service-public.gouv.fr/particuliers/vosdroits/N283",
+    "Vol, cambriolage → https://www.service-public.gouv.fr/particuliers/vosdroits/F1523",
+    "Vandalisme → https://www.service-public.gouv.fr/particuliers/vosdroits/F1514"
+   ]
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/N31151",
+   "erreur": "HTTP Error 404: Not Found"
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/N31154",
+   "erreur": "HTTP Error 404: Not Found"
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/N31138",
+   "passages": []
+  },
+  {
+   "url": "https://www.i-cad.fr/",
+   "passages": [
+    "Déclarer un animal trouvé → https://www.i-cad.fr/articles/animal_trouve",
+    "Déclarer mon animal perdu → https://www.i-cad.fr/articles/animal_perdu",
+    "Déclarer mon animal retrouvé → https://www.i-cad.fr/articles/declaration-animal-retrouve",
+    "Déclarer mon animal volé → https://www.i-cad.fr/articles/animal-vole-demarches-vol",
+    "Animal trouvé → https://www.i-cad.fr/animal_trouve",
+    "Animal Perdu → https://www.i-cad.fr/articles/animal_perdu"
+   ]
+  },
+  {
+   "url": "https://www.i-cad.fr/articles/animal_perdu",
+   "signes": 3754,
+   "debut": " J'ai perdu mon animal : quelles sont les démarches à effectuer ? > Déclarer mon animal perdu Retour Vous avez perdu votre chien ou votre chat ? Pas de panique ",
+   "passages": [
+    " J'ai perdu mon animal : quelles sont les démarches à effectuer ? > Déclarer mon animal perdu Retour Vous avez perdu votre chien ou votre chat ? Pas de panique ! En adoptant les bons réflexes, vous maximiserez vos chances de le retrouver rapidement. 1. Déclarer la perte de votre animal auprès du Fichier National I-CAD Pourquoi déclarer la perte ? La déclaration auprès du Fichier National I-CAD est cruciale. C'est le fichier national qui recense tous les chiens, chats et furets identifiés en France (par puce ou tatouage). Cela permet de faire le lien entre vous et votre animal s'il est retrouvé. Avez-vous",
+    "pourra pas enregistrer la déclaration. Comment déclarer la perte en ligne ? La déclaration se fait facilement et rapidement sur le site internet du Fichier National I-CAD ( www.i-cad.fr ). Rendez-vous sur votre espace « DÉTENTEUR » . Connectez-vous avec le numéro d'identification de votre animal et votre mot de passe (S’il s’agit de votre première connexion, vous pourrez en créer un avec l’adresse email communiquée à votre vétérinaire lors de l’identification de votre animal). Suivez les instructions pour déclarer la perte. Consultez notre tutoriel vidéo pour savoir comment déclarer un animal perdu : 2. Multiplier les recherches et les annonces Pour augmenter vos chances de retrouver votre compagnon, il est important de diffuser l'information au maximum : Utilisez les réseaux sociaux : Partagez une annonce avec une photo de votre animal sur les réseaux sociaux, notamment sur les groupes d'entraide dédiés aux animaux perdus (comme les groupes Facebook Filalapat ). Parlez-en autour de vous : Prévenez votre voisinage, les commerçants, les vétérinaires, les refuges et les fourrières de votre secteur. Consultez les annonces d'animaux trouvés : Vérifiez régulièrement les annonces d'animaux tr",
+    "e votre secteur. Consultez les annonces d'animaux trouvés : Vérifiez régulièrement les annonces d'animaux trouvés, que ce soit en ligne, par exemple sur les groupes Facebook Filalapat , dans les journaux locaux ou chez les vétérinaires. 3. Déclarer le retour de votre animal Une fois que vous avez retrouvé votre animal, n'oubliez pas de le déclarer « retrouvé » auprès du Fichier National I-CAD, via votre espace détenteur . C'est important pour plusieurs raisons : Mettre à jour le statut de l'animal : Cela permet de clarifier la situation et d'indiquer officiellement que votre animal n'est plus perdu. Informer les professionnels : Les vétérinaires, les refuges et les fourrières consultent le Fichier National I-CAD. En déclarant le retour de votre animal, vous évitez toute confusion. Consultez le tutoriel vidéo pour savoir comment déclarer un animal retrouvé : CAS PARTICULIER Vous n’êtes pas encore enregistré en tant que détenteur chez I-CAD ? Si vous avez perdu votre animal et que vous n'êtes pas encore enregistré comme détenteur officiel auprès du Fichier National I-CAD, une solution temporaire existe : Enregistrement temporaire : Un enregistrement temporaire de vos coordonnées (valable "
+   ]
+  },
+  {
+   "url": "https://agriculture.gouv.fr/",
+   "passages": [
+    "Filières animales → https://agriculture.gouv.fr/filieres-animales",
+    "Santé / Protection des animaux → https://agriculture.gouv.fr/sante-protection-des-animaux",
+    "Assises du sanitaire animal → https://agriculture.gouv.fr/assises-du-sanitaire-animal"
+   ]
+  }
+ ]
+}
