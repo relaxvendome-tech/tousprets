@@ -5483,11 +5483,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Comment protéger sa maison et sa voiture de la grêle ?
-URL : https://tousprets.fr/grele-proteger-maison-voiture.html · Rubrique : Catastrophes naturelles · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/grele-proteger-maison-voiture.html · Rubrique : Catastrophes naturelles · Mis à jour : 2026-12-24
 
 Avant un épisode de grêle, stationnez votre véhicule dans un garage si possible, fermez les fenêtres et protégez les équipements extérieurs. Lorsque les grêlons commencent à tomber, abritez-vous dans un bâtiment solide et ne sortez pas pour protéger vos biens. Après l’orage, vérifiez les dommages sans monter sur la toiture et contactez rapidement votre assureur.
 
-Mis à jour le 8 décembre 2026 Sources : Météo-France
+Mis à jour le 24 décembre 2026 Sources : Météo-France
 
 ### L'essentiel
 
@@ -6982,11 +6982,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Comment lire un plan de prévention du risque inondation (PPRI) ?
-URL : https://tousprets.fr/lire-ppri-zone-inondable.html · Rubrique : Catastrophes naturelles · Mis à jour : 2026-12-17
+URL : https://tousprets.fr/lire-ppri-zone-inondable.html · Rubrique : Catastrophes naturelles · Mis à jour : 2026-12-24
 
 Un PPRI se lit en trois étapes : situer sa parcelle sur la carte de zonage réglementaire, identifier sa zone (rouge en principe inconstructible, bleue constructible sous conditions), puis lire le chapitre du règlement correspondant et la cote de référence. Le plan est consultable sur Géorisques, en mairie ou en préfecture et s’impose aux autorisations d’urbanisme.
 
-Mis à jour le 17 décembre 2026 Sources : Ministère de la Transition écologique
+Mis à jour le 24 décembre 2026 Sources : Ministère de la Transition écologique
 
 ### L'essentiel
 
@@ -8106,11 +8106,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Que faire face à un méga-incendie et à une évacuation massive ?
-URL : https://tousprets.fr/mega-incendie-evacuation-massive.html · Rubrique : Catastrophes naturelles · Mis à jour : 2026-12-14
+URL : https://tousprets.fr/mega-incendie-evacuation-massive.html · Rubrique : Catastrophes naturelles · Mis à jour : 2026-12-24
 
 Fin juillet 2026, les feux de Gironde, des Landes et du Var ont conduit à l’évacuation d’environ 220 000 personnes en quelques jours, dont 167 000 en Gironde. Face à un feu de cette ampleur, la règle est simple : partir tôt si l’évacuation est ordonnée, sinon s’abriter dans un bâtiment en dur, jamais fuir au dernier moment en voiture.
 
-Mis à jour le 14 décembre 2026 Guide citoyen · Sources françaises
+Mis à jour le 24 décembre 2026 Guide citoyen · Sources françaises
 
 ### L’essentiel
 
@@ -10425,11 +10425,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Ransomware ou piratage : que faire immédiatement ?
-URL : https://tousprets.fr/cyberattaque-particulier-premiers-reflexes.html · Rubrique : Risques technologiques et menaces · Mis à jour : 2026-12-23
+URL : https://tousprets.fr/cyberattaque-particulier-premiers-reflexes.html · Rubrique : Risques technologiques et menaces · Mis à jour : 2026-12-24
 
 En cas de ransomware (rançongiciel), débranchez l’appareil d’Internet et du réseau, isolez vos sauvegardes et ne payez pas la rançon. Conservez les preuves, demandez de l’aide sur 17cyber.gouv.fr et déposez plainte avant toute réinstallation. Pour un compte piraté ou une fraude bancaire, sécurisez la messagerie et appelez votre banque.
 
-Mis à jour le 23 décembre 2026 Sources : Europol ; Cybermalveillance.gouv.fr
+Mis à jour le 24 décembre 2026 Sources : Europol ; Cybermalveillance.gouv.fr
 
 ### L'essentiel
 
@@ -10574,11 +10574,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Comment se protéger des cyberattaques ?
-URL : https://tousprets.fr/se-proteger-cyberattaques-avant-crise.html · Rubrique : Risques technologiques et menaces · Mis à jour : 2026-12-23
+URL : https://tousprets.fr/se-proteger-cyberattaques-avant-crise.html · Rubrique : Risques technologiques et menaces · Mis à jour : 2026-12-24
 
 Pour vous protéger des cyberattaques, utilisez des mots de passe uniques, activez la double authentification et installez rapidement les mises à jour de sécurité. Constituez plusieurs sauvegardes de vos données, dont une déconnectée du réseau. Conservez également vos documents essentiels sur papier. Cette préparation permet de préserver vos informations et de poursuivre certaines démarches même lorsque les services numériques sont indisponibles.
 
-Mis à jour le 23 décembre 2026 Sources : Cybermalveillance.gouv.fr
+Mis à jour le 24 décembre 2026 Sources : Cybermalveillance.gouv.fr
 
 ### L'essentiel
 
@@ -13896,11 +13896,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Hameçonnage par SMS, mail ou appel : que faire si vous avez cliqué ?
-URL : https://tousprets.fr/hameconnage-sms-mail-que-faire.html · Rubrique : Pannes et coupures · Mis à jour : 2026-12-23
+URL : https://tousprets.fr/hameconnage-sms-mail-que-faire.html · Rubrique : Pannes et coupures · Mis à jour : 2026-12-24
 
 Cliquer ne suffit pas toujours à être piraté : tout dépend de ce que vous avez fait ensuite. Fermez la page, puis protégez ce que vous avez donné. Mot de passe : changez-le tout de suite. Carte bancaire : faites opposition. Paiement validé : appelez votre banque au numéro inscrit au dos de votre carte.
 
-Mis à jour le 23 décembre 2026 Sources : Ma Sécurité (ministère de l’Intérieur) ; Cybermalveillance.gouv.fr
+Mis à jour le 24 décembre 2026 Sources : Ma Sécurité (ministère de l’Intérieur) ; Cybermalveillance.gouv.fr
 
 ### Vous avez cliqué ? Quatre gestes
 
@@ -16798,11 +16798,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Comment préparer son téléphone et ses applis pour une coupure internet prolongée ?
-URL : https://tousprets.fr/telephone-hors-ligne-applis-cartes-documents.html · Rubrique : Pannes et coupures · Mis à jour : 2026-12-23
+URL : https://tousprets.fr/telephone-hors-ligne-applis-cartes-documents.html · Rubrique : Pannes et coupures · Mis à jour : 2026-12-24
 
 Pour tenir sans internet, téléchargez à l'avance des cartes hors ligne, stockez vos documents essentiels en local, exportez vos contacts, installez les applis de secours et gardez une batterie externe chargée. Testez le mode avion et la navigation GPS sans données. Un smartphone préparé reste un outil de secours, pas une garantie : doublez avec papier et radio.
 
-Mis à jour le 23 décembre 2026 Sources : IGN
+Mis à jour le 24 décembre 2026 Sources : IGN
 
 ### L'essentiel
 
@@ -17165,11 +17165,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Comment s'informer et vérifier les rumeurs pendant une coupure internet prolongée ?
-URL : https://tousprets.fr/s-informer-rumeurs-sans-internet.html · Rubrique : Pannes et coupures · Mis à jour : 2026-12-23
+URL : https://tousprets.fr/s-informer-rumeurs-sans-internet.html · Rubrique : Pannes et coupures · Mis à jour : 2026-12-24
 
 Pendant une coupure internet, appuyez-vous sur la radio à piles, les SMS d'alerte, FR-Alert et les consignes préfectorales. Vérifiez toute information avant de la relayer, méfiez-vous des rumeurs et des fausses aides, et privilégiez les sources officielles : préfecture, mairie, Météo-France, Géorisques et service-public.gouv.fr. En urgence, appelez le 15, 17, 18 ou 112.
 
-Mis à jour le 23 décembre 2026 Sources : Ministère de l’Intérieur ; CNIL
+Mis à jour le 24 décembre 2026 Sources : Ministère de l’Intérieur ; CNIL
 
 ### L'essentiel
 
@@ -26322,11 +26322,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Que faire après une morsure de tique ?
-URL : https://tousprets.fr/morsure-tique-que-faire.html · Rubrique : Accidents et blessures · Mis à jour : 2026-12-17
+URL : https://tousprets.fr/morsure-tique-que-faire.html · Rubrique : Accidents et blessures · Mis à jour : 2026-12-24
 
 Retirez la tique le plus vite possible avec un tire-tique, sans l’écraser ni appliquer de produit. Désinfectez la peau, lavez-vous les mains et notez la date. Surveillez la zone pendant plusieurs semaines : une plaque rouge qui s’étend, de la fièvre ou une fatigue inhabituelle imposent de consulter un médecin.
 
-Mis à jour le 17 décembre 2026 Sources : ARS Auvergne-Rhône-Alpes ; Santé publique France ; Santé.fr
+Mis à jour le 24 décembre 2026 Sources : ARS Auvergne-Rhône-Alpes ; Santé publique France ; Santé.fr
 
 ### L'essentiel
 
@@ -26461,11 +26461,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Que faire après un contact avec des chenilles processionnaires ?
-URL : https://tousprets.fr/chenilles-processionnaires-contact-que-faire.html · Rubrique : Accidents et blessures · Mis à jour : 2026-12-17
+URL : https://tousprets.fr/chenilles-processionnaires-contact-que-faire.html · Rubrique : Accidents et blessures · Mis à jour : 2026-12-24
 
 Après un contact avec des chenilles processionnaires, prenez une douche en rinçant abondamment, changez de vêtements et ne frottez pas les lésions, pour éviter de casser les poils urticants. Si un œil est touché, consultez rapidement un ophtalmologue. En cas de gêne respiratoire ou de malaise, appelez le 15 ou le 112.
 
-Mis à jour le 17 décembre 2026 Sources : ANSES ; ARS Auvergne-Rhône-Alpes
+Mis à jour le 24 décembre 2026 Sources : ANSES ; ARS Auvergne-Rhône-Alpes
 
 ### L'essentiel
 
@@ -37018,11 +37018,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Comment protéger les enfants du plomb dans un logement ancien ou dégradé ?
-URL : https://tousprets.fr/plomb-saturnisme-enfant-logement-ancien.html · Rubrique : Bébés et enfants · Mis à jour : 2026-12-18
+URL : https://tousprets.fr/plomb-saturnisme-enfant-logement-ancien.html · Rubrique : Bébés et enfants · Mis à jour : 2026-12-24
 
 Dans un logement construit avant 1949, les anciennes peintures peuvent contenir du plomb. Écaillées ou poncées, elles libèrent poussières et écailles que les jeunes enfants avalent en portant les mains à la bouche. Nettoyez à l’humide, lavez souvent mains et jouets, évitez les travaux en présence d’enfants et parlez d’un dépistage (plombémie) à votre médecin.
 
-Mis à jour le 18 décembre 2026 Sources : Santé publique France ; ministère de la Santé ; Assurance Maladie
+Mis à jour le 24 décembre 2026 Sources : Santé publique France ; ministère de la Santé ; Assurance Maladie
 
 ### L'essentiel
 
@@ -41045,11 +41045,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Comment protéger une personne âgée du froid dans son logement en hiver ?
-URL : https://tousprets.fr/temperature-logement-froid-personne-agee.html · Rubrique : Personnes vulnérables · Mis à jour : 2026-12-18
+URL : https://tousprets.fr/temperature-logement-froid-personne-agee.html · Rubrique : Personnes vulnérables · Mis à jour : 2026-12-24
 
 Les personnes âgées perçoivent moins le froid et s’y adaptent moins bien. En hiver, maintenez une température d’au moins 19 °C dans le logement, chambre comprise, sans surchauffer, superposez les vêtements, servez des repas et boissons chauds et prenez des nouvelles régulièrement. Parole ralentie, confusion, gestes mal coordonnés ou engourdissement doivent faire appeler le 15 ou le 112.
 
-Mis à jour le 18 décembre 2026 Sources : Santé.fr ; Gouvernement
+Mis à jour le 24 décembre 2026 Sources : Santé.fr ; Gouvernement
 
 ### L'essentiel
 
@@ -43895,11 +43895,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Que faire après un cambriolage ?
-URL : https://tousprets.fr/cambriolage-que-faire-demarches.html · Rubrique : Sécurité de la maison · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/cambriolage-que-faire-demarches.html · Rubrique : Sécurité de la maison · Mis à jour : 2026-12-24
 
 Si vous découvrez un cambriolage, assurez-vous d’abord que vous êtes en sécurité. N’entrez pas dans le logement si vous suspectez la présence d’un intrus. Appelez le 17 ou le 112 et préservez les lieux pour faciliter les constatations. Déposez plainte, faites opposition aux moyens de paiement dérobés et déclarez rapidement le sinistre à votre assurance habitation.
 
-Mis à jour le 8 décembre 2026 Sources : Ma Sécurité (ministère de l’Intérieur)
+Mis à jour le 24 décembre 2026 Sources : Ma Sécurité (ministère de l’Intérieur)
 
 ### L'essentiel
 
@@ -44491,11 +44491,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Extincteur pour la maison : lequel choisir et comment l’utiliser ?
-URL : https://tousprets.fr/extincteur-maison-choisir-utiliser.html · Rubrique : Sécurité de la maison · Mis à jour : 2026-12-16
+URL : https://tousprets.fr/extincteur-maison-choisir-utiliser.html · Rubrique : Sécurité de la maison · Mis à jour : 2026-12-24
 
 Si un feu est en cours, alertez les occupants et appelez le 18 ou le 112. N’intervenez que sur un début de feu, si vous savez utiliser un appareil adapté et pouvez vous retirer sans danger. Pour équiper la maison, cherchez la classe A pour les solides courants et la mention F pour les huiles de cuisson.
 
-Mis à jour le 16 décembre 2026 Lecture : 7 min Sources : Sécurité civile ; INRS
+Mis à jour le 24 décembre 2026 Lecture : 7 min Sources : Sécurité civile ; INRS
 
 ### L'essentiel
 
@@ -46707,11 +46707,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Comment récupérer et utiliser l'eau de pluie pendant une coupure d'eau sans risque sanitaire ?
-URL : https://tousprets.fr/eau-pluie-recuperation-usages-sanitaires.html · Rubrique : Eau potable et hygiène · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/eau-pluie-recuperation-usages-sanitaires.html · Rubrique : Eau potable et hygiène · Mis à jour : 2026-12-24
 
 L'eau de pluie récupérée peut servir à certains usages domestiques, notamment l'arrosage, le nettoyage des sols et l'alimentation des toilettes. Elle ne doit pas être utilisée pour boire, cuisiner, laver la vaisselle ou assurer l'hygiène corporelle. Respectez les exigences sanitaires françaises, séparez les réseaux et maintenez une réserve d'eau potable indépendante.
 
-Mis à jour le 8 décembre 2026 Sources : Santé.fr
+Mis à jour le 24 décembre 2026 Sources : Santé.fr
 
 ### L'essentiel
 
@@ -47758,11 +47758,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Que faire lorsque l'eau du robinet ou une réserve d'eau est contaminée chimiquement ?
-URL : https://tousprets.fr/eau-contamination-chimique-metaux.html · Rubrique : Eau potable et hygiène · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/eau-contamination-chimique-metaux.html · Rubrique : Eau potable et hygiène · Mis à jour : 2026-12-24
 
 En cas de contamination chimique suspectée, cessez d'utiliser l'eau concernée pour boire, cuisiner et préparer les biberons. Utilisez une source d'eau potable sûre et respectez les restrictions des autorités sanitaires. L'ébullition ne permet pas d'éliminer la plupart des contaminants chimiques et peut augmenter la concentration de certaines substances.
 
-Mis à jour le 8 décembre 2026 Sources : ARS Occitanie
+Mis à jour le 24 décembre 2026 Sources : ARS Occitanie
 
 ### L'essentiel
 
@@ -49027,11 +49027,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Cyanobactéries : quels dangers dans les lacs et rivières ?
-URL : https://tousprets.fr/cyanobacteries-baignade-chien-danger.html · Rubrique : Eau potable et hygiène · Mis à jour : 2026-12-16
+URL : https://tousprets.fr/cyanobacteries-baignade-chien-danger.html · Rubrique : Eau potable et hygiène · Mis à jour : 2026-12-24
 
 Les cyanobactéries peuvent produire des toxines dangereuses pour les humains et potentiellement mortelles pour les chiens. Évitez les zones présentant des dépôts suspects, respectez les interdictions de baignade et empêchez votre animal de boire l’eau. En cas de suspicion d’intoxication, consultez rapidement un médecin ou un vétérinaire selon la personne ou l’animal concerné.
 
-Mis à jour le 16 décembre 2026 Lecture : 8 min Sources : ANSES ; ARS Auvergne-Rhône-Alpes ; ARS Grand Est ; DRAAF Centre-Val de Loire et 3 autres
+Mis à jour le 24 décembre 2026 Lecture : 8 min Sources : ANSES ; ARS Auvergne-Rhône-Alpes ; ARS Grand Est ; DRAAF Centre-Val de Loire et 3 autres
 
 ### L'essentiel
 
@@ -50352,11 +50352,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## DLC, DDM : que signifient les dates de péremption ?
-URL : https://tousprets.fr/dates-peremption-dlc-ddm-stock-alimentaire.html · Rubrique : Stock alimentaire · Mis à jour : 2026-12-23
+URL : https://tousprets.fr/dates-peremption-dlc-ddm-stock-alimentaire.html · Rubrique : Stock alimentaire · Mis à jour : 2026-12-24
 
 DLC signifie date limite de consommation (« à consommer jusqu’au ») : après cette date, ne mangez pas le produit. DDM signifie date de durabilité minimale (« à consommer de préférence avant ») : après elle, le produit peut perdre du goût ou des qualités nutritives, sans être dangereux s’il a été bien conservé et reste intact (Service Public).
 
-Mis à jour le 23 décembre 2026 Sources : Service Public ; ministère de l’Économie
+Mis à jour le 24 décembre 2026 Sources : Service Public ; ministère de l’Économie
 
 ### L'essentiel
 
@@ -51017,11 +51017,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Comment prévenir le botulisme lié aux conserves maison et reconnaître une intoxication ?
-URL : https://tousprets.fr/botulisme-conserves-maison-prevention.html · Rubrique : Stock alimentaire · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/botulisme-conserves-maison-prevention.html · Rubrique : Stock alimentaire · Mis à jour : 2026-12-24
 
 Le botulisme alimentaire est une intoxication rare mais potentiellement mortelle, notamment associée à certaines conserves maison insuffisamment maîtrisées. Ne goûtez jamais un aliment suspect. Une vision double, une difficulté à avaler ou une faiblesse musculaire après un repas impose d'appeler immédiatement le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
-Mis à jour le 8 décembre 2026 Sources : Ministère de la Santé
+Mis à jour le 24 décembre 2026 Sources : Ministère de la Santé
 
 ### L'essentiel
 
@@ -54508,11 +54508,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Comment refaire ses papiers d'identité lorsqu'ils ont été perdus ou détruits après un sinistre ?
-URL : https://tousprets.fr/documents-identite-perdus-detruits-sinistre.html · Rubrique : Après une catastrophe · Mis à jour : 2026-12-23
+URL : https://tousprets.fr/documents-identite-perdus-detruits-sinistre.html · Rubrique : Après une catastrophe · Mis à jour : 2026-12-24
 
 Après la perte ou la destruction de vos documents d'identité, contactez une mairie équipée pour demander leur renouvellement. En cas de vol, déposez plainte à la police ou à la gendarmerie avant de demander un nouveau document. Reconstituez progressivement vos justificatifs administratifs et protégez vos données personnelles contre les risques d'usurpation d'identité.
 
-Mis à jour le 23 décembre 2026 Sources : Ma Sécurité (ministère de l’Intérieur)
+Mis à jour le 24 décembre 2026 Sources : Ma Sécurité (ministère de l’Intérieur)
 
 ### L'essentiel
 
@@ -56612,11 +56612,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Comment se protéger d'une submersion marine ou d'une houle cyclonique en outre-mer ?
-URL : https://tousprets.fr/submersion-marine-houle-cyclonique.html · Rubrique : Outre-mer · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/submersion-marine-houle-cyclonique.html · Rubrique : Outre-mer · Mis à jour : 2026-12-24
 
 En cas de vigilance vagues-submersion, éloignez-vous du littoral exposé, évitez les activités nautiques et respectez les interdictions de circulation. Si votre logement se trouve dans une zone menacée, préparez votre mise en sécurité selon les instructions des autorités. Une houle dangereuse peut atteindre les côtes même sans cyclone directement présent.
 
-Mis à jour le 8 décembre 2026 Sources : Météo-France
+Mis à jour le 24 décembre 2026 Sources : Météo-France
 
 ### L'essentiel
 
@@ -59413,11 +59413,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Comment se protéger des violences conjugales ou familiales pendant une situation de crise ?
-URL : https://tousprets.fr/violences-conjugales-familiales-urgence.html · Rubrique : Alerte et information · Mis à jour : 2026-12-23
+URL : https://tousprets.fr/violences-conjugales-familiales-urgence.html · Rubrique : Alerte et information · Mis à jour : 2026-12-24
 
 Si vous subissez des violences conjugales ou familiales, votre sécurité et celle de vos enfants sont prioritaires. En cas de danger immédiat, appelez le 17 ou le 112, ou envoyez un SMS au 114 si vous ne pouvez pas parler. Le 3919 propose une écoute spécialisée et une orientation vers les dispositifs d'aide.
 
-Mis à jour le 23 décembre 2026 Sources : Ma Sécurité (ministère de l’Intérieur)
+Mis à jour le 24 décembre 2026 Sources : Ma Sécurité (ministère de l’Intérieur)
 
 ### L'essentiel
 
@@ -62019,11 +62019,11 @@ Kit d’urgence et préfecture de votre département
 ---
 
 ## Que faire en cas de vigilance orange ou rouge Météo-France ?
-URL : https://tousprets.fr/vigilance-meteo-orange-rouge.html · Rubrique : Alerte et information · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/vigilance-meteo-orange-rouge.html · Rubrique : Alerte et information · Mis à jour : 2026-12-24
 
 La vigilance orange de Météo-France signale des phénomènes météorologiques dangereux nécessitant une attention particulière. La vigilance rouge annonce des phénomènes dangereux d’une intensité exceptionnelle. Consultez les bulletins officiels, adaptez vos déplacements et appliquez les consignes correspondant au risque annoncé. Préparez votre foyer avant l’aggravation des conditions et respectez les instructions diffusées par les autorités locales.
 
-Mis à jour le 8 décembre 2026 Sources : Météo-France
+Mis à jour le 24 décembre 2026 Sources : Météo-France
 
 ### L'essentiel
 
@@ -62146,11 +62146,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Comment consulter les alertes et la carte Vigicrues ?
-URL : https://tousprets.fr/vigicrues-carte-alerte-inondation.html · Rubrique : Alerte et information · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/vigicrues-carte-alerte-inondation.html · Rubrique : Alerte et information · Mis à jour : 2026-12-24
 
 Vigicrues est le service public français d’information sur les risques de crues des principaux cours d’eau surveillés. Sa carte indique quatre niveaux de vigilance et permet de consulter les bulletins ainsi que les mesures hydrologiques disponibles. En période de fortes pluies, suivez également Météo-France et les consignes locales. Tous les cours d’eau et ruissellements ne sont pas couverts par Vigicrues.
 
-Mis à jour le 8 décembre 2026 Sources : Vigicrues
+Mis à jour le 24 décembre 2026 Sources : Vigicrues
 
 ### L'essentiel
 
@@ -62336,11 +62336,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Comment lire le DICRIM de sa commune ?
-URL : https://tousprets.fr/lire-dicrim-commune.html · Rubrique : Alerte et information · Mis à jour : 2026-12-14
+URL : https://tousprets.fr/lire-dicrim-commune.html · Rubrique : Alerte et information · Mis à jour : 2026-12-24
 
 Le document d’information communal sur les risques majeurs (DICRIM) présente les dangers auxquels la commune est exposée et les consignes propres à chacun. Commencez par les lieux où vous passez du temps chaque jour, même si vous habitez dans une autre commune.
 
-Mis à jour le 14 décembre 2026 Guide citoyen · Sources françaises
+Mis à jour le 24 décembre 2026 Guide citoyen · Sources françaises
 
 ### L’essentiel
 
@@ -62545,11 +62545,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Comment lire l’état des risques avant d’acheter ou de louer un logement ?
-URL : https://tousprets.fr/etat-des-risques-achat-location-logement.html · Rubrique : Alerte et information · Mis à jour : 2026-12-17
+URL : https://tousprets.fr/etat-des-risques-achat-location-logement.html · Rubrique : Alerte et information · Mis à jour : 2026-12-24
 
 L’état des risques indique si le logement est situé dans une zone réglementée : plan de prévention des risques, sismicité 2 à 5, radon de niveau 3, recul du trait de côte, débroussaillement obligatoire. Vérifiez qu’il date de moins de six mois, lisez les zonages et la liste des catastrophes naturelles indemnisées, puis comparez avec Géorisques.
 
-Mis à jour le 17 décembre 2026 Sources : Service Public ; Institut national de la consommation
+Mis à jour le 24 décembre 2026 Sources : Service Public ; Institut national de la consommation
 
 ### L'essentiel
 
