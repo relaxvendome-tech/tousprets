@@ -6,6 +6,7 @@ Commande : _outils/commande_atelier.json {"id": "2026-12-24-a", "guides": "tous"
 « rapide » : guides confiés d'abord au meilleur modèle (une vingtaine par jour), les autres vont au modèle léger.
 « chercher » : si aucune source du guide n'est lisible par ce robot, il cherche une page officielle proche dans les plans de site publics.
 « mission » : "langue" : relecture de correcteur, sans page officielle (fautes, phrases coupées, contradictions à l'intérieur du guide).
+« mission » : "liens" : vérifie les pages officielles citées (liens_externes.py), sans IA.
 « mission » : "phrases" : Step 3.7 (StepFun, IA chinoise, démonstration publique) puis Gemini coupent les phrases trop longues ; phrases_longues.py refuse toute version qui change le sens, Gemini relit le reste.
 Une remarque n'est gardée que si la phrase existe dans le guide ET si le passage existe dans la page officielle. Respecte robots.txt."""
 import collections, gzip, html, io, json, math, os, re, sys, threading, time, unicodedata, urllib.error, urllib.parse, urllib.request, urllib.robotparser
@@ -224,10 +225,17 @@ def traiter(s, plus, rapide=False, force=False):
     return dict(modele=m, sources=[u for u, _ in X], titres=[TITRES.get(u, '') for u, _ in X], trouvees=bool(trouvees), ecartees=n0 - sum(len(r[k]) for k in ('contradictions', 'manques', 'questions')), **r), None
 
 
-def relire(s):
+UN = threading.Lock()  # Step : une seule demande à la fois
+def relire(s, ia=''):
     """Mission « langue » : la phrase signalée doit être dans le guide, lettre pour lettre."""
     titre, g, _ = guide(s, 45000); net = lambda x: re.sub(r'\s+', ' ', x.replace('’', "'").replace('\xa0', ' ').replace('\u202f', ' ')).strip(); G = net(g)
-    r, m = gemini(LANGUE % (titre, g), FAUTES, MODELES[::-1])
+    r = m = None
+    if ia != 'step':
+        try: r, m = gemini(LANGUE % (titre, g), FAUTES, MODELES[::-1])
+        except SystemExit: pass  # quota gratuit fini : Step prend le relais
+    if r is None:
+        with UN: r, m = step(LANGUE % (titre, g) + '\n\nRéponds seulement par cet objet JSON, sans autre texte : {"fautes": [{"phrase": "…", "corrigee": "…", "raison": "…"}], "contradictions": [{"phrase_a": "…", "phrase_b": "…", "raison": "…"}]}', True, 'medium'), 'step-3.7-flash'
+        r = {k: [x for x in r.get(k, []) if isinstance(x, dict) and all(isinstance(x.get(c), str) for c in ch)] for k, ch in (('fautes', ('phrase', 'corrigee', 'raison')), ('contradictions', ('phrase_a', 'phrase_b', 'raison')))}
     if r is None: return None, 'Gemini sans réponse'
     n0 = len(r['fautes']) + len(r['contradictions'])
     r['fautes'] = [x for x in r['fautes'] if net(x['phrase']) in G and net(x['phrase']) != net(x['corrigee'])]
@@ -246,17 +254,18 @@ FIDELE = """Pour chaque numéro, compare la version coupée à la phrase d'origi
 TEXTES = {'type': 'ARRAY', 'items': {'type': 'OBJECT', 'properties': {'n': {'type': 'INTEGER'}, 'texte': {'type': 'STRING'}}, 'required': ['n', 'texte']}}
 
 
-def step(q):
+def step(q, objet=False, effort='low'):
     """Step 3.7 Flash (StepFun) par sa démonstration publique, sans compte : une demande à la fois, avec notre nom."""
     u = 'https://stepfun-ai-step-3-7-flash-dev.hf.space/gradio_api/call/chat_with_step'
-    r = urllib.request.Request(u, data=json.dumps({'data': [json.dumps([{'role': 'user', 'content': q}]), 'low', 6000, 0.2]}).encode(), headers={'Content-Type': 'application/json', 'User-Agent': AGENT})
+    r = urllib.request.Request(u, data=json.dumps({'data': [json.dumps([{'role': 'user', 'content': q}]), effort, 6000, 0.2]}).encode(), headers={'Content-Type': 'application/json', 'User-Agent': AGENT})
     with urllib.request.urlopen(r, timeout=60) as f: i = json.load(f)['event_id']
     with urllib.request.urlopen(urllib.request.Request(u + '/' + i, headers={'User-Agent': AGENT}), timeout=180) as f: x = f.read().decode()
     m = re.search(r'event: complete\s*\ndata: (.*)', x)
     if not m: raise ValueError('pas de réponse : ' + x[-120:])
     o = json.loads(json.loads(m[1])[0])
     if o.get('status') != 'success' or not o.get('content'): raise ValueError(str(o.get('message'))[:120])
-    c = re.sub(r'<think>.*?</think>', '', o['content'], flags=re.S); return json.loads(c[c.index('['):c.rindex(']') + 1])
+    c = re.sub(r'<think>.*?</think>', '', o['content'], flags=re.S); d, f = ('{', '}') if objet else ('[', ']')
+    return json.loads(c[c.index(d):c.rindex(f) + 1])
 
 
 def couper(C, out):
@@ -286,6 +295,7 @@ def couper(C, out):
 
 def main():
     C = json.load(open(os.path.join(ROOT, '_outils/commande_atelier.json'), encoding='utf-8'))
+    if C.get('mission') == 'liens': import liens_externes; os.makedirs(os.path.join(ROOT, 'resultats'), exist_ok=True); return liens_externes.main(C['id'], os.path.join(ROOT, 'resultats'))
     if C.get('mission') == 'phrases': os.makedirs(os.path.join(ROOT, 'resultats'), exist_ok=True); return couper(C, os.path.join(ROOT, 'resultats'))
     if C.get('rapide'): lister()
     if C.get('chercher'): indexer()
@@ -297,7 +307,7 @@ def main():
     def un(s):
         if time.time() > fin: e, r = 'temps écoulé', None
         else:
-            try: r, e = relire(s) if langue else traiter(s, C.get('sources', {}).get(s, []), s in C.get('rapide', []), s in C.get('chercher_pour', []))
+            try: r, e = relire(s, C.get('ia', '')) if langue else traiter(s, C.get('sources', {}).get(s, []), s in C.get('rapide', []), s in C.get('chercher_pour', []))
             except SystemExit as x: r, e = None, str(x)
             except Exception as x: r, e = None, '%s %s' % (type(x).__name__, str(x)[:120])
         with verrou:

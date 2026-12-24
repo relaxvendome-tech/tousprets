@@ -6241,7 +6241,7 @@ Les petits élevages et les basses-cours familiales peuvent participer à la pro
 
 - Déclarez les volailles et oiseaux captifs non commerciaux élevés en extérieur auprès de la mairie ou par la démarche officielle en ligne.
 
-- Appliquez les obligations de mise à l'abri correspondant au niveau de risque. Au niveau élevé, protégez les oiseaux des basses-cours concernés dans un bâtiment fermé ou par des filets conformément aux prescriptions sanitaires applicables.
+- Appliquez les obligations de mise à l'abri correspondant au niveau de risque. Au niveau élevé, protégez les oiseaux des basses-cours concernées dans un bâtiment fermé ou par des filets conformément aux prescriptions sanitaires applicables.
 
 - Protégez les aliments et l'eau de boisson des contacts avec les oiseaux sauvages.
 
@@ -12927,7 +12927,7 @@ Préparer mon kit dans l'appli gratuite
 ## Bloqué dans un ascenseur : que faire ?
 URL : https://tousprets.fr/bloque-ascenseur-que-faire.html · Rubrique : Pannes et coupures · Mis à jour : 2026-12-16
 
-Appuyez quelques secondes sur le bouton d'alarme marqué d'une cloche jaune : il relie la cabine à un centre d'assistance. Ne forcez jamais les portes et ne sortez pas seul si la cabine est entre deux étages. Si la cabine est immobilisée entre deux niveaux, restez à l'intérieur et attendez l'ascensoriste ou les pompiers : le vide sous la cabine donne directement sur la cage et une chute dans ce espace est mortelle. Restez calme, l'air se renouvelle. Si personne ne répond après quelques minutes, ou en cas de malaise, appelez le 112.
+Appuyez quelques secondes sur le bouton d'alarme marqué d'une cloche jaune : il relie la cabine à un centre d'assistance. Ne forcez jamais les portes et ne sortez pas seul si la cabine est entre deux étages. Si la cabine est immobilisée entre deux niveaux, restez à l'intérieur et attendez l'ascensoriste ou les pompiers : le vide sous la cabine donne directement sur la cage et une chute dans cet espace est mortelle. Restez calme, l'air se renouvelle. Si personne ne répond après quelques minutes, ou en cas de malaise, appelez le 112.
 
 Par l’éditeur de Tous prêts · Mis à jour le 16 décembre 2026
 
@@ -19334,7 +19334,7 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
 ### Reconnaître une hémorragie et protéger les intervenants
 
-Une hémorragie est une perte de sang importante qui persiste spontanément. Elle peut survenir après une chute, une coupure profonde, un accident domestique, un accident de la circulation ou la rupture d'un vaisseau sanguin.
+Une hémorragie est une perte de sang importante qui ne s’arrête pas seule. Elle peut survenir après une chute, une coupure profonde, un accident domestique, un accident de la circulation ou la rupture d'un vaisseau sanguin.
 
 Le sang peut s'accumuler rapidement sous la victime ou imprégner ses vêtements. Une plaie apparemment peu étendue peut provoquer un saignement important.
 
@@ -20132,7 +20132,7 @@ Plusieurs dangers peuvent menacer simultanément la victime et les personnes pr�
 
 - Un risque électrique, mécanique ou lié à une fuite de gaz.
 
-Lorsqu'une masse musculaire importante reste comprimée, des complications métaboliques et circulatoires peuvent apparaître, notamment lors de la libération de la victime. Cette complication est appelée syndrome d'écrasement : elle justifie une prise en charge médicale spécialisée (remplissage vasculaire, alcalinisation) avant et pendant le dégagement, sur instruction du SAMU. Cette complication est appelée syndrome d'écrasement.
+Lorsqu'une masse musculaire importante reste comprimée, des complications métaboliques et circulatoires peuvent apparaître, notamment lors de la libération de la victime. Cette complication est appelée syndrome d'écrasement : elle justifie une prise en charge médicale spécialisée (remplissage vasculaire, alcalinisation) avant et pendant le dégagement, sur instruction du SAMU.
 
 Une personne consciente et capable de parler peut néanmoins présenter des blessures internes graves. Son état apparent ne suffit pas à déterminer si un dégagement improvisé est sans danger.
 
@@ -20199,8 +20199,6 @@ Lorsque la victime peut être atteinte sans danger, recherchez en priorité les 
 - Surveillez en permanence sa conscience et sa respiration. Rappelez immédiatement les secours en cas d'aggravation.
 
 Si la victime perd connaissance, vérifiez immédiatement sa respiration. Si elle respire normalement après un traumatisme, laissez-la sur le dos, maintenez ses voies aériennes dégagées et surveillez en permanence ; si elle ne respire pas normalement et qu'elle est accessible en sécurité, commencez immédiatement une RCP et faites apporter un défibrillateur. Si elle vomit ou régurgite, tournez-la sur le côté en préservant autant que possible l'alignement tête-cou-tronc. Suivez les instructions des secours.
-
-Si elle ne respire plus normalement et qu'elle est accessible dans des conditions sûres, commencez immédiatement une réanimation cardio-pulmonaire et faites apporter un défibrillateur.
 
 Ne donnez ni nourriture ni boisson sans instruction médicale lorsqu'une blessure grave est suspectée.
 
@@ -21927,7 +21925,7 @@ Pour une brûlure grave, faites appeler le 15, le 18 ou le 112. Les personnes so
 
 - Ne donnez ni nourriture ni boisson à une personne gravement brûlée sans instruction médicale.
 
-Pour une brûlure simple, poursuivez le refroidissement jusqu'à disparition de la douleur. Protégez ensuite la lésion avec un pansement stérile ou un film plastique non adhésif, sans serrer ni entourer complètement un membre, en évitant le refroidissement général. Protégez ensuite la zone avec un pansement stérile non adhérent ou, conformément au référentiel PSC, un film plastique non adhésif posé sans serrer.
+Pour une brûlure simple, poursuivez le refroidissement jusqu'à disparition de la douleur. Protégez ensuite la lésion avec un pansement stérile non adhérent ou un film plastique non adhésif, posé sans serrer et sans entourer complètement un membre. Évitez le refroidissement général.
 
 Vérifiez la protection vaccinale contre le tétanos avec un professionnel de santé. Une consultation est nécessaire chez l'enfant ou le nourrisson, ainsi qu'en présence de signes d'infection.
 
@@ -25770,7 +25768,7 @@ Les manifestations ne sont pas identiques chez toutes les personnes. Certains sy
 
 - Des sueurs, des nausées, une pâleur ou une sensation de malaise important.
 
-- Une fatigue brutale et inexpliquée, notamment lorsqu’elle accompagne d’autres signes inhabituels.
+- Une fatigue brutale et inexpliquée, notamment lorsqu’elle s’accompagne d’autres signes inhabituels.
 
 Un infarctus peut survenir sans douleur thoracique caractéristique, notamment chez les femmes, les personnes âgées et les personnes diabétiques. Ne cherchez pas à confirmer vous-même le diagnostic. Une manifestation inhabituelle pouvant évoquer un infarctus justifie un appel immédiat au SAMU.
 
@@ -27719,7 +27717,7 @@ Mis à jour le 23 décembre 2026 Sources : Assurance Maladie ; Ministère de l'I
 
 - Isolez-la du sol avec un tapis ou des vêtements secs
 
-- Retirez délicatement les vêtements mouillés avec un abri
+- Une fois à l’abri, retirez délicatement les vêtements mouillés
 
 - Recouvrez son corps de plusieurs couches sèches et isolantes
 
@@ -34304,7 +34302,7 @@ La conservation des échanges et des justificatifs peut contribuer à établir l
 
 - Informez l'autre parent de la situation de l'enfant et de sa mise en sécurité par un canal autorisé. En cas de violences intrafamiliales, respectez les mesures judiciaires de protection et ne communiquez jamais une adresse bénéficiant d'une autorisation de dissimulation.
 
-- Contactez éventuellement un proche commun de confiance si l'autre parent ne répond pas, à condition de ne compromettre la sécurité de personne et de respecter les éventuelles interdictions judiciaires de contact direct ou indirect.
+- Contactez éventuellement un proche commun de confiance si l'autre parent ne répond pas, à condition de ne mettre personne en danger et de respecter les éventuelles interdictions judiciaires de contact direct ou indirect.
 
 - Notez l'heure de chaque tentative et conservez les échanges.
 
@@ -38079,7 +38077,7 @@ Mis à jour le 23 décembre 2026 Sources : Ministère de la Santé ; Enedis ; Ag
 
 - Ne comptez pas sur une alerte individuelle systématique lors d'une panne soudaine
 
-- Ne vous passez pas d'une solution médicale de secours anticipée
+- N’attendez pas la panne pour préparer une solution médicale de secours
 
 Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
@@ -39404,7 +39402,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire si mon fauteuil roulant électrique tombe en panne ?
 URL : https://tousprets.fr/fauteuil-roulant-electrique-panne.html · Rubrique : Personnes vulnérables · Mis à jour : 2026-12-18
 
-Mettez-vous d’abord en sécurité et prévenez un proche ; en cas de danger, appelez le 112 ou le 114 par SMS. Contactez ensuite votre revendeur ou prestataire pour la réparation et un prêt éventuel. Sous garantie, elle s’applique ; hors garantie, l’Assurance maladie peut prendre en charge les réparations sous conditions.
+Mettez-vous d’abord en sécurité et prévenez un proche ; en cas de danger, appelez le 112 ou le 114 par SMS. Contactez ensuite votre revendeur ou prestataire pour la réparation et un prêt éventuel. Sous garantie, la réparation est couverte ; hors garantie, l’Assurance maladie peut prendre en charge les réparations sous conditions.
 
 Mis à jour le 18 décembre 2026 Sources : Mon Parcours Handicap ; pour-les-personnes-agees.gouv.fr ; ministère chargé des personnes handicapées ; ARS
 
@@ -45072,7 +45070,7 @@ Si l'eau atteint des prises, des appareils ou des installations électriques, ne
 
 Ne soulevez pas un tampon d'égout et ne pénétrez jamais dans un regard, une fosse septique ou une installation d'assainissement. Ces espaces peuvent contenir des gaz toxiques et présenter un manque d'oxygène.
 
-Ne versez pas de déboucheurs chimiques dans une installation qui refoule. Ces produits peuvent remonter dans le logement, brûler les intervenants et, en se mélangeant aux matières organiques, dégager des gaz toxiques : seul un professionnel équipé doit intervenir sur un réseau bouché ou en charge. Ces produits peuvent remonter dans le logement ou exposer les intervenants à des brûlures chimiques.
+Ne versez pas de déboucheurs chimiques dans une installation qui refoule. Ces produits peuvent remonter dans le logement, brûler les intervenants et, en se mélangeant aux matières organiques, dégager des gaz toxiques : seul un professionnel équipé doit intervenir sur un réseau bouché ou en charge.
 
 Si la situation menace directement les occupants ou la stabilité du bâtiment, évacuez les lieux conformément aux instructions des secours.
 
@@ -50097,7 +50095,7 @@ Pas toujours. Si seule la capacité en mAh est indiquée, demandez la tension (V
 
 Combien de temps une batterie externe se conserve-t-elle ?
 
-La capacité diminue avec le temps et les cycles de charge. Une batterie lithium-ion perd quelques pour cent par an même si elle n’est pas utilisée. Vérifiez sa charge tous les six mois.
+La capacité diminue avec le temps et les cycles de charge. Une batterie lithium-ion perd quelques pour cent par an même si elle n’est pas utilisée. Vérifiez sa charge tous les trois mois.
 
 Puis-je laisser une batterie externe dans la voiture ?
 
@@ -50507,7 +50505,7 @@ Préparer mon kit dans l'appli gratuite
 ## Lampe frontale ou lanterne : l'éclairage sûr du kit d'urgence
 URL : https://tousprets.fr/lampe-frontale-lanterne-kit-urgence.html · Rubrique : Énergie et chauffage · Mis à jour : 2026-12-24
 
-Une lampe frontale ou une lanterne à piles éclaire sans flamme ni fumée. Préférez la lampe à la bougie. Certaines listes officielles citent des bougies, mais une flamme expose à un risque d'incendie, de fuite de gaz non détectée et d'intoxication. Privilégiez un éclairage portatif à main libres, avec piles de rechange.
+Une lampe frontale ou une lanterne à piles éclaire sans flamme ni fumée. Préférez la lampe à la bougie. Certaines listes officielles citent des bougies, mais une flamme expose à un risque d'incendie, de fuite de gaz non détectée et d'intoxication. Privilégiez un éclairage portatif à mains libres, avec piles de rechange.
 
 Par l’éditeur de Tous prêts · Mis à jour le 24 décembre 2026
 
@@ -50521,7 +50519,7 @@ Par l’éditeur de Tous prêts · Mis à jour le 24 décembre 2026
 
 ### Ce qu’il faut faire
 
-- Privilégiez un éclairage portatif à main libres avec piles de rechange
+- Privilégiez un éclairage portatif à mains libres avec piles de rechange
 
 - Vérifiez le type de piles et prévoyez un jeu de rechange
 
@@ -52365,7 +52363,7 @@ Des documents perdus lors d'une évacuation ou dispersés pendant une catastroph
 
 - Conservez les références des déclarations et des demandes effectuées.
 
-Une carte nationale d'identité ou un passeport déclaré perdu ou volé est définitivement invalidé. Si vous retrouvez le document, rapportez-le à la mairie ou à la préfecture pour destruction : le conserver ou l'utiliser vous expose à une suspicion de fraude et à une confiscation lors d'un contrôle. Si vous retrouvez ensuite le document, vous ne devez pas le réutiliser.
+Une carte nationale d'identité ou un passeport déclaré perdu ou volé est définitivement invalidé. Si vous retrouvez le document, rapportez-le à la mairie ou à la préfecture pour destruction : le conserver ou l'utiliser vous expose à une suspicion de fraude et à une confiscation lors d'un contrôle.
 
 Une photocopie ou une photographie de votre pièce d'identité peut faciliter certaines démarches, mais elle ne remplace pas systématiquement un titre original valide.
 
@@ -54230,7 +54228,7 @@ Mis à jour le 23 décembre 2026 Sources : Ministère de la Santé (dengue, chik
 
 ### Ce qu’il ne faut pas faire
 
-- N'éliminez pas les eaux stagnantes autour du logement
+- Ne laissez pas d’eau stagner autour du logement
 
 - Ne prenez pas d'aspirine ou d'anti-inflammatoires sans avis
 
@@ -55259,7 +55257,7 @@ Le socle reste le même : au moins 6 litres d'eau par personne pour 3 jours, ali
 
 - Réflexe tsunami : repérer à l'avance les zones en hauteur ou éloignées du littoral et les points de rassemblement indiqués par les autorités.
 
-- Évidence d'hydratation : en zone tropicale, manquer d'eau se dégrade vite. Voir combien d'eau stocker.
+- Eau : en zone tropicale, le manque d’eau devient vite dangereux. Voir combien d'eau stocker.
 
 ### Où suivre les alertes officielles
 
@@ -59008,7 +59006,7 @@ Mis à jour le 8 décembre 2026 Sources : Ministère de l'Intérieur – Sécuri
 
 - Constituer un dossier avec les copies des documents essentiels.
 
-- Regrouper les copies papier dans une pochette étanches.
+- Regrouper les copies papier dans une pochette étanche.
 
 - Conserver une copie locale accessible sans connexion.
 
