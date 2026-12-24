@@ -488,7 +488,7 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Checklist du kit d'urgence 72h à imprimer (PDF gratuit)
-URL : https://tousprets.fr/checklist-kit-urgence-72h.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-23
+URL : https://tousprets.fr/checklist-kit-urgence-72h.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-24
 
 Tous prêts · Checklist du kit d'urgence 72 h · tousprets.fr/checklist-kit-urgence-72h.html
 
@@ -496,7 +496,7 @@ Cette checklist du kit d'urgence 72h s'imprime (Ctrl + P, ou Partager › Imprim
 
 📄 Télécharger le guide hors ligne (PDF gratuit, 138 pages)
 
-Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 24 décembre 2026
 
 - Catégorie : Le kit d'urgence 72 h
 
@@ -14643,11 +14643,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Couper le gaz, l'eau et l'électricité : où, quand et comment
-URL : https://tousprets.fr/couper-gaz-eau-electricite.html · Rubrique : Pannes et coupures · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/couper-gaz-eau-electricite.html · Rubrique : Pannes et coupures · Mis à jour : 2026-12-24
 
 Savoir couper l'eau, l'électricité et le gaz fait partie des réflexes de sécurité du logement cités par le guide « Tous responsables ». Repérez dès aujourd'hui le disjoncteur général, le robinet de gaz et la vanne d'arrêt d'eau. En cas d'odeur de gaz, ne touchez à aucun interrupteur, sortez, puis appelez le 0 800 47 33 33 ou le 18. Ne composez pas ces numéros depuis l'intérieur du logement : un téléphone mobile peut produire une étincelle, et l'appel doit être passé depuis l'extérieur, à distance de l'habitation.
 
-Par l’éditeur de Tous prêts · Mis à jour le 8 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 24 décembre 2026
 
 - Catégorie : Réagir en cas de crise
 
@@ -25037,11 +25037,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Que faire en cas d'amputation accidentelle d'un doigt, d'une main ou d'un membre ?
-URL : https://tousprets.fr/amputation-accidentelle-premiers-secours.html · Rubrique : Accidents et blessures · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/amputation-accidentelle-premiers-secours.html · Rubrique : Accidents et blessures · Mis à jour : 2026-12-24
 
 En cas d'amputation accidentelle, protégez la victime et arrêtez immédiatement toute hémorragie. Faites appeler le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger). Conservez la partie sectionnée dans un contenant étanche, refroidi indirectement, sans contact avec la glace ni immersion dans l'eau.
 
-Mis à jour le 8 décembre 2026 Sources : Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises ; Références techniques nationales PSC de juillet 2026 ; Hospices civils de Lyon ; CHU de Montpellier
+Mis à jour le 24 décembre 2026 Sources : Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises ; Références techniques nationales PSC de juillet 2026 ; Hospices civils de Lyon ; CHU de Montpellier
 
 ### L'essentiel
 
@@ -33898,11 +33898,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Que faire si mon enfant convulse avec de la fièvre ?
-URL : https://tousprets.fr/convulsions-febriles-enfant.html · Rubrique : Bébés et enfants · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/convulsions-febriles-enfant.html · Rubrique : Bébés et enfants · Mis à jour : 2026-12-24
 
 Si votre enfant convulse pendant un épisode de fièvre, protégez-le des blessures, placez-le sur le côté sans forcer ses mouvements et notez l’heure de début de la crise. Ne placez rien dans sa bouche. Surveillez sa respiration. En cas de première crise incertaine, de difficulté respiratoire ou de signe inhabituel, appelez immédiatement le 15 ou le 112.
 
-Mis à jour le 8 décembre 2026 Sources : Assurance maladie ; Haute Autorité de santé ; Sécurité civile
+Mis à jour le 24 décembre 2026 Sources : Assurance maladie ; Haute Autorité de santé ; Sécurité civile
 
 ### L'essentiel
 
