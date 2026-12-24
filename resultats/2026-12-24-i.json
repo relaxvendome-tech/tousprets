@@ -1,0 +1,1483 @@
+{
+ "id": "2026-12-24-i",
+ "phrases": [
+  {
+   "slug": "accident-baignade-electrique-eau-inondee",
+   "phrase": "Une victime consciente peut présenter des brûlures électriques ou des complications cardiaques sans lésion extérieure importante : après une électrisation avérée ou suspectée, appelez le 15 ou le 112 pour une évaluation médicale, même si la victime semble aller bien, et surveillez toute douleur thoracique ou trouble de conscience.",
+   "coupee": "Une victime consciente peut avoir des brûlures électriques ou des complications cardiaques sans lésion extérieure importante. Après une électrisation avérée ou suspectée, appelez le 15 ou le 112 pour une évaluation médicale. Appelez même si la victime semble aller bien. Surveillez toute douleur thoracique ou trouble de conscience.",
+   "relue": true,
+   "juge": "gemini"
+  },
+  {
+   "slug": "accident-ecrasement-ensevelissement",
+   "phrase": "Face à une personne écrasée ou ensevelie, protégez-vous contre tout nouvel effondrement et faites immédiatement appeler le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).",
+   "coupee": "Face à une personne écrasée ou ensevelie, protégez-vous contre tout nouvel effondrement. Faites immédiatement appeler le 15, le 18 ou le 112. Utilisez le 114 par SMS si vous êtes sourd, malentendant ou si parler vous mettrait en danger.",
+   "relue": true,
+   "juge": "gemini"
+  },
+  {
+   "slug": "accident-ecrasement-ensevelissement",
+   "phrase": "Ne posez pas préventivement un garrot dans le seul objectif d'éviter les complications d'un écrasement : le garrot n'a pas sa place dans la prévention du syndrome d'écrasement et peut aggraver l'ischémie ; réservez-le à une hémorragie de membre incontrôlable par compression directe.",
+   "coupee": "Ne posez pas préventivement un garrot dans le seul objectif d'éviter les complications d'un écrasement. Le garrot n'a pas sa place dans la prévention du syndrome d'écrasement. Il peut aggraver l'ischémie. Réservez-le à une hémorragie de membre incontrôlable par compression directe.",
+   "relue": true,
+   "juge": "gemini"
+  },
+  {
+   "slug": "accident-ecrasement-ensevelissement",
+   "phrase": "Si elle respire normalement après un traumatisme, laissez-la sur le dos, maintenez ses voies aériennes dégagées et surveillez en permanence ; si elle ne respire pas normalement et qu&#x27;elle est accessible en sécurité, commencez immédiatement une RCP et faites apporter un défibrillateur.",
+   "coupee": "Si elle respire normalement après un traumatisme, laissez-la sur le dos. Maintenez ses voies aériennes dégagées et surveillez-la en permanence. Si elle ne respire pas normalement et qu'elle est accessible en sécurité, commencez immédiatement une RCP. Faites apporter un défibrillateur.",
+   "relue": true,
+   "juge": "gemini"
+  },
+  {
+   "slug": "accident-industriel-nuage-toxique",
+   "phrase": "La France compte environ 1 300 établissements Seveso, dont près de 700 « seuil haut » et environ 600 « seuil bas », classés selon les quantités de substances dangereuses qu’ils stockent ; la liste officielle est consultable sur Georisques.",
+   "coupee": "La France compte environ 1 300 établissements Seveso. Près de 700 sont « seuil haut » et environ 600 sont « seuil bas ». Ils sont classés selon les quantités de substances dangereuses qu'ils stockent. La liste officielle est consultable sur Georisques.",
+   "relue": true,
+   "juge": "gemini"
+  },
+  {
+   "slug": "alimentation-equilibree-reserves-longue-duree",
+   "phrase": "Pour les réserves de longue durée, privilégiez également les protéines végétales, limitez la charcuterie à 150 g par semaine et les viandes hors volaille à 500 g par semaine chez l&#x27;adulte, conformément aux repères du PNNS 4.",
+   "coupee": "Pour les réserves de longue durée, privilégiez également les protéines végétales. Limitez la charcuterie à 150 g par semaine chez l’adulte. Limitez les viandes hors volaille à 500 g par semaine chez l’adulte. Ces limites sont conformes aux repères du PNNS 4.",
+   "relue": false,
+   "juge": "gemini"
+  },
+  {
+   "slug": "avalanche-prevention-alerte-secours",
+   "phrase": "Une victime d&#x27;avalanche peut être en hypothermie profonde avec une respiration et un pouls très difficiles à percevoir : poursuivez la réanimation jusqu&#x27;à l&#x27;arrivée des secours, en limitant les interruptions des compressions au strict nécessaire, et protégez la victime du froid.",
+   "coupee": "Une victime d'avalanche peut être en hypothermie profonde. Sa respiration et son pouls sont très difficiles à percevoir. Poursuivez la réanimation jusqu'à l'arrivée des secours. Limitez les interruptions des compressions au strict nécessaire. Protégez la victime du froid.",
+   "relue": true,
+   "juge": "gemini"
+  },
+  {
+   "slug": "batterie-externe-station-electrique",
+   "phrase": "En avion, la DGAC et les compagnies limitent généralement les batteries externes au lithium à 100 Wh en cabine, et interdisent leur transport en soute ; vérifiez la capacité en Wh gravée sur l&#x27;appareil avant l&#x27;embarquement.",
+   "coupee": "En avion, la DGAC et les compagnies limitent généralement les batteries externes au lithium à 100 Wh en cabine. Elles interdisent leur transport en soute. Vérifiez la capacité en Wh gravée sur l'appareil avant l'embarquement.",
+   "relue": true,
+   "juge": "gemini"
+  },
+  {
+   "slug": "coup-de-chaleur-insolation",
+   "phrase": "Ne cherchez pas à mesurer la température rectale sur le terrain : le diagnostic de coup de chaleur est clinique, et des troubles neurologiques (confusion, convulsions, coma) associés à une exposition à la chaleur suffisent à déclencher l&#x27;alerte et le refroidissement immédiat.",
+   "coupee": "Ne cherchez pas à mesurer la température rectale sur le terrain. Le diagnostic de coup de chaleur est clinique. Des troubles neurologiques associés à la chaleur suffisent. Ces troubles sont la confusion, les convulsions ou le coma. Ils déclenchent l'alerte et le refroidissement immédiat.",
+   "relue": false,
+   "juge": "gemini"
+  },
+  {
+   "slug": "coupure-eau-que-faire",
+   "phrase": "Si un avis « eau à ne pas consommer » a été émis, l'eau du robinet reste impropre même après avoir coulé : ne la buvez pas et ne l'utilisez pas pour les biberons avant la levée officielle de l'avis par l'ARS ou la mairie.",
+   "coupee": "Si un avis \"eau à ne pas consommer\" a été émis, l'eau du robinet reste impropre. Cela reste vrai même après avoir coulé. Ne la buvez pas. Ne l'utilisez pas pour les biberons avant la levée officielle de l'avis par l'ARS ou la mairie.",
+   "relue": true,
+   "juge": "gemini"
+  },
+  {
+   "slug": "crise-epilepsie-convulsions",
+   "phrase": "Au-delà de cinq minutes, on parle d'état de mal épileptique : c'est une urgence médicale qui expose à des séquelles neurologiques et à une détresse respiratoire, et qui nécessite un traitement médicamenteux pour interrompre la crise.",
+   "coupee": "Au-delà de cinq minutes, on parle d'état de mal épileptique. C'est une urgence médicale. Elle expose à des séquelles neurologiques et à une détresse respiratoire. Elle nécessite un traitement médicamenteux pour interrompre la crise.",
+   "relue": true,
+   "juge": "gemini"
+  },
+  {
+   "slug": "cueillette-plantes-champignons-intoxication",
+   "phrase": "Les signes d&#x27;une intoxication grave peuvent apparaître après un délai de 6 à 24 heures pour l&#x27;amanite phalloïde, et l&#x27;absence de symptôme immédiat ne signifie pas que le champignon était comestible : conservez les restes et photographiez la récolte pour l&#x27;identification.",
+   "coupee": "Les signes d'une intoxication grave peuvent apparaître après un délai de 6 à 24 heures pour l'amanite phalloïde. L'absence de symptôme immédiat ne signifie pas que le champignon était comestible. Conservez les restes et photographiez la récolte pour l'identification.",
+   "relue": true,
+   "juge": "gemini"
+  },
+  {
+   "slug": "cuisson-economie-eau-combustible",
+   "phrase": "Ce chiffre concerne la cuisson sur plaque électrique ou au gaz ; l'effet réel dépend fortement du couvercle (bien ajusté) et de la puissance utilisée, et ne se cumule pas avec une réduction de puissance déjà appliquée.",
+   "coupee": "Ce chiffre concerne la cuisson sur plaque électrique ou au gaz. L'effet réel dépend fortement du couvercle bien ajusté. Il dépend de la puissance utilisée. Il ne se cumule pas avec une réduction de puissance déjà appliquée.",
+   "relue": false,
+   "juge": "gemini"
+  },
+  {
+   "slug": "cyberattaque-massive-scenario-heure-par-heure",
+   "phrase": "En décembre 2015, une attaque contre des distributeurs d’électricité d’Europe de l’Est a privé environ 225 000 clients de courant pendant une à six heures, puis le réseau a fonctionné en mode dégradé pendant des semaines.",
+   "coupee": "En décembre 2015, une attaque a visé des distributeurs d’électricité d’Europe de l’Est. Elle a privé environ 225 000 clients de courant pendant une à six heures. Ensuite, le réseau a fonctionné en mode dégradé pendant des semaines.",
+   "relue": true,
+   "juge": "gemini"
+  },
+  {
+   "slug": "dates-peremption-dlc-ddm-stock-alimentaire",
+   "phrase": "Les conserves commerciales intactes peuvent généralement être consommées plusieurs années après leur DDM si la boîte n'est ni bombée, ni rouillée, ni percée ; en revanche, les produits déshydratés et les biscuits perdent leurs qualités nutritionnelles et gustatives au-delà de quelques mois.",
+   "coupee": "Les conserves commerciales intactes peuvent généralement être consommées plusieurs années après leur DDM. Cela est possible si la boîte n'est ni bombée, ni rouillée, ni percée. En revanche, les produits déshydratés perdent leurs qualités nutritionnelles et gustatives au-delà de quelques mois. Il en est de même pour les biscuits.",
+   "relue": true,
+   "juge": "gemini"
+  },
+  {
+   "slug": "dechets-menagers-interruption-collecte",
+   "phrase": "Le brûlage à l&#x27;air libre des ordures ménagères est interdit (règlement sanitaire départemental) et passible d&#x27;une amende ; les fumées dégagées par les plastiques et les emballages contiennent des substances toxiques (dioxines, furanes) et peuvent intoxiquer les occupants du logement.",
+   "coupee": "Le brûlage à l'air libre des ordures ménagères est interdit par le règlement sanitaire départemental. Il est passible d'une amende. Les fumées des plastiques et emballages contiennent des substances toxiques comme les dioxines et furanes. Ces fumées peuvent intoxiquer les occupants du logement.",
+   "relue": false,
+   "juge": "gemini"
+  },
+  {
+   "slug": "degagement-urgence-victime-danger-immediat",
+   "phrase": "En cas de crue, ne vous engagez jamais à pied dans une zone inondée, même si la hauteur d'eau paraît faible : un adulte peut être emporté, et l&#x27;eau peut masquer des obstacles ou une chaussée effondrée.",
+   "coupee": "En cas de crue, ne vous engagez jamais à pied dans une zone inondée. Même si la hauteur d'eau paraît faible, un adulte peut être emporté. L'eau peut aussi masquer des obstacles ou une chaussée effondrée.",
+   "relue": true,
+   "juge": "gemini"
+  },
+  {
+   "slug": "dengue-chikungunya-outre-mer",
+   "phrase": "Selon Santé publique France, l&#x27;épisode a débuté en mars 2025 et a touché plusieurs dizaines de milliers de personnes ; la surveillance renforcée a été maintenue jusqu&#x27;à la fin de la saison des pluies, et Mayotte a également connu une circulation active de la dengue.",
+   "coupee": "Selon Santé publique France, l'épisode a débuté en mars 2025. Il a touché plusieurs dizaines de milliers de personnes. La surveillance renforcée a été maintenue jusqu'à la fin de la saison des pluies. Mayotte a également connu une circulation active de la dengue.",
+   "relue": true,
+   "juge": "gemini"
+  },
+  {
+   "slug": "deshydratation-severe-adulte-enfant",
+   "phrase": "Le soda contient trop de sucre et pas assez de sodium, le jus de fruits aggrave la diarrhée par son osmolarité, et l'eau seule ne compense pas les pertes en sels : une solution de réhydratation orale du commerce, reconstituée selon la notice, est le seul substitut validé.",
+   "coupee": "Le soda contient trop de sucre et pas assez de sodium. Le jus de fruits aggrave la diarrhée par son osmolarité. L'eau seule ne compense pas les pertes en sels. Une solution de réhydratation orale du commerce est le seul substitut validé. Reconstituez-la selon la notice.",
+   "relue": false,
+   "juge": "gemini"
+  },
+  {
+   "slug": "detecteur-de-fumee",
+   "phrase": "Si vous avez une chaudière, un poêle, une cheminée ou un chauffage d’appoint, installez en plus un détecteur de monoxyde de carbone conforme à la norme NF EN 50291 : ce gaz invisible et inodore fait une centaine de morts par an en France.",
+   "coupee": "Si vous avez une chaudière, un poêle, une cheminée ou un chauffage d’appoint. Installez un détecteur de monoxyde de carbone conforme à la norme NF EN 50291. Ce gaz est invisible et inodore. Il fait une centaine de morts par an en France.",
+   "relue": false,
+   "juge": "gemini"
+  },
+  {
+   "slug": "dialyse-interruption-soins-urgence",
+   "phrase": "Ces produits, vendus comme « sel de régime », contiennent du chlorure de potassium et peuvent provoquer une hyperkaliémie grave chez un patient dialysé ; vérifiez également les étiquettes des eaux minérales, dont certaines sont riches en potassium.",
+   "coupee": "Ces produits sont vendus comme « sel de régime ». Ils contiennent du chlorure de potassium. Ils peuvent provoquer une hyperkaliémie grave chez un patient dialysé. Vérifiez également les étiquettes des eaux minérales. Certaines de ces eaux sont riches en potassium.",
+   "relue": false,
+   "juge": "gemini"
+  },
+  {
+   "slug": "eau-pluie-recuperation-usages-sanitaires",
+   "phrase": "Les citernes et fosses sont des espaces confinés où peuvent s&#x27;accumuler des gaz toxiques et où l&#x27;oxygène peut manquer : faites appel à un professionnel équipé et formé, et ne tentez jamais de secourir une personne inconsciente dans une cuve sans protection respiratoire.",
+   "coupee": "Les citernes et fosses sont des espaces confinés. Des gaz toxiques peuvent y s'accumuler. L'oxygène peut aussi manquer dans ces espaces. Faites appel à un professionnel équipé et formé. Ne tentez jamais de secourir une personne inconsciente sans protection respiratoire.",
+   "relue": true,
+   "juge": "gemini"
+  },
+  {
+   "slug": "eau-puits-source-potabilite-risques",
+   "phrase": "Cette analyse P1 est réalisée par un laboratoire agréé par le ministère de la Santé et porte notamment sur les paramètres microbiologiques et les nitrates ; les pesticides et certains métaux nécessitent des analyses complémentaires ; son coût est de l'ordre de 100 à 200 € selon les laboratoires.",
+   "coupee": "Cette analyse P1 est réalisée par un laboratoire agréé par le ministère de la Santé. Elle porte notamment sur les paramètres microbiologiques et les nitrates. Les pesticides et certains métaux nécessitent des analyses complémentaires. Son coût est de l'ordre de 100 à 200 € selon les laboratoires.",
+   "relue": true,
+   "juge": "gemini"
+  },
+  {
+   "slug": "eaux-usees-refoulement-egouts",
+   "phrase": "Protégez également vos yeux avec des lunettes ou un masque, et couvrez toute plaie ou éraflure avec un pansement étanche avant de commencer : les eaux usées peuvent transmettre des bactéries, des virus et des parasites par contact avec une peau lésée ou les muqueuses.",
+   "coupee": "Protégez également vos yeux avec des lunettes ou un masque. Couvrez toute plaie ou éraflure avec un pansement étanche avant de commencer. Les eaux usées peuvent transmettre des bactéries, des virus et des parasites. Elles transmettent ces agents par contact avec une peau lésée ou les muqueuses.",
+   "relue": false,
+   "juge": "gemini"
+  },
+  {
+   "slug": "eaux-usees-refoulement-egouts",
+   "phrase": "Ces mélanges libèrent du chlore gazeux ou de la chloramine, gaz irritants pour les poumons qui peuvent provoquer une détresse respiratoire dans un espace confiné : aérez avant et pendant le nettoyage, et rincez les surfaces à l'eau claire entre deux produits différents.",
+   "coupee": "Ces mélanges libèrent du chlore gazeux ou de la chloramine. Ce sont des gaz irritants pour les poumons. Ils peuvent provoquer une détresse respiratoire en espace confiné. Aérez avant et pendant le nettoyage. Rincez les surfaces à l'eau claire entre deux produits différents.",
+   "relue": true,
+   "juge": "gemini"
+  },
+  {
+   "slug": "emeutes-violences-urbaines-couvre-feu",
+   "phrase": "Si le feu est à l'extérieur et que les fumées envahissent votre logement, fermez portes et fenêtres, calfeutrez les bas de porte avec des linges humides et signalez votre présence aux secours par la fenêtre ou par téléphone ; ne descendez pas dans un hall envahi par les fumées.",
+   "coupee": "Si le feu est à l'extérieur et que les fumées envahissent votre logement, fermez portes et fenêtres. Calfeutrez les bas de porte avec des linges humides. Signalez votre présence aux secours par la fenêtre ou par téléphone. Ne descendez pas dans un hall envahi par les fumées.",
+   "relue": true,
+   "juge": "gemini"
+  },
+  {
+   "slug": "enfant-chute-fenetre-balcon-prevention",
+   "phrase": "Une enquête conduite en 2013 dans trois régions françaises, dont les résultats ont été présentés par Santé publique France en 2017, indique que 62 % des enfants victimes de ces chutes avaient moins de 6 ans.",
+   "coupee": "Une enquête a été conduite en 2013 dans trois régions françaises. Ses résultats ont été présentés par Santé publique France en 2017. 62 % des enfants victimes de ces chutes avaient moins de 6 ans.",
+   "relue": true,
+   "juge": "gemini"
+  },
+  {
+   "slug": "entorse-luxation-traumatisme-articulaire",
+   "phrase": "Chez l'enfant, une douleur articulaire après un traumatisme même minime peut correspondre à une fracture du cartilage de croissance, qui ne se voit pas toujours sur une radiographie standard : un avis médical est nécessaire, et l'immobilisation doit être maintenue jusqu'à l'examen.",
+   "coupee": "Chez l'enfant, une douleur articulaire après un traumatisme même minime est suspecte. Elle peut correspondre à une fracture du cartilage de croissance. Cette fracture ne se voit pas toujours sur une radiographie standard. Un avis médical est nécessaire, l'immobilisation doit être maintenue jusqu'à l'examen.",
+   "relue": true,
+   "juge": "gemini"
+  },
+  {
+   "slug": "entraide-voisins-crise",
+   "phrase": "Pour préparer une crise avec ses voisins : échangez dès maintenant vos coordonnées avec quelques voisins, repérez les personnes isolées de votre immeuble ou quartier, notez qui dispose d’une radio, d’une lampe ou de compétences utiles, et convenez d’un point de rendez-vous.",
+   "coupee": "Pour préparer une crise avec vos voisins, échangez vos coordonnées dès maintenant. Repérez les personnes isolées de votre immeuble ou quartier. Notez qui dispose d'une radio, d'une lampe ou de compétences utiles. Convenez d'un point de rendez-vous.",
+   "relue": true,
+   "juge": "gemini"
+  },
+  {
+   "slug": "entraide-voisins-crise",
+   "phrase": "Ce registre, prévu par l&#x27;article L121-6-1 du Code de l&#x27;action sociale et des familles, permet à la mairie de contacter les inscrits lors de la vigilance canicule ou grand froid ; l&#x27;inscription se fait en mairie ou via le CCAS, sur demande de la personne ou d&#x27;un tiers.",
+   "coupee": "Ce registre est prévu par l'article L121-6-1 du Code de l'action sociale et des familles. Il permet à la mairie de contacter les inscrits lors de la vigilance canicule ou grand froid. L'inscription se fait en mairie ou via le CCAS. Elle se fait sur demande de la personne ou d'un tiers.",
+   "relue": true,
+   "juge": "gemini"
+  },
+  {
+   "slug": "epidemie-pandemie-que-faire",
+   "phrase": "Un masque chirurgical suffit pour se protéger et protéger les autres dans la vie courante ; les masques FFP2 sont réservés aux situations d&#x27;exposition prolongée ou aux soignants, et un masque humide ou souillé doit être remplacé immédiatement.",
+   "coupee": "Un masque chirurgical suffit pour se protéger et protéger les autres dans la vie courante. Les masques FFP2 sont réservés aux situations d'exposition prolongée ou aux soignants. Un masque humide ou souillé doit être remplacé immédiatement.",
+   "relue": true,
+   "juge": "gemini"
+  },
+  {
+   "slug": "epidemie-pandemie-que-faire",
+   "phrase": "Ils détruisent la flore intestinale protectrice et favorisent l'émergence de bactéries résistantes, ce qui peut rendre une infection ultérieure plus difficile à traiter ; seul un médecin peut juger si une surinfection bactérienne justifie une prescription.",
+   "coupee": "Ils détruisent la flore intestinale protectrice. Ils favorisent l'émergence de bactéries résistantes. Cela peut rendre une infection ultérieure plus difficile à traiter. Seul un médecin peut juger si une surinfection bactérienne justifie une prescription.",
+   "relue": true,
+   "juge": "gemini"
+  },
+  {
+   "slug": "escarres-prevention-personne-alitee",
+   "phrase": "En attendant, augmentez la fréquence des changements de position manuels, au moins toutes les deux heures, et vérifiez la peau à chaque repositionnement : un matelas dynamique à l'arrêt perd sa fonction de prévention en quelques heures.",
+   "coupee": "En attendant, augmentez la fréquence des changements de position manuels. Faites-les au moins toutes les deux heures. Vérifiez la peau à chaque repositionnement. Un matelas dynamique à l'arrêt perd sa fonction de prévention en quelques heures.",
+   "relue": false,
+   "juge": "gemini"
+  },
+  {
+   "slug": "etouffement-adulte-enfant",
+   "phrase": "Si la toux est efficace, elle suffit à expulser l&#x27;objet dans la majorité des cas : votre rôle est d&#x27;encourager la personne, de rester auprès d&#x27;elle et de surveiller l&#x27;apparition d&#x27;une inefficacité respiratoire qui déclencherait les manœuvres.",
+   "coupee": "Si la toux est efficace, elle expulse l'objet dans la majorité des cas. Votre rôle est d'encourager la personne et de rester auprès d'elle. Surveillez l'apparition d'une inefficacité respiratoire qui déclencherait les manœuvres.",
+   "relue": false,
+   "juge": "gemini"
+  },
+  {
+   "slug": "feu-de-foret-que-faire",
+   "phrase": "Un véhicule peut être bloqué par les flammes ou les fumées, et son réservoir de carburant présente un risque d'explosion : si vous êtes surpris par un front de feu en voiture, garez-vous dans une zone dégagée, fermez les vitres et les aérations, allumez les phares et couchez-vous sous les vitres, en attendant les secours.",
+   "coupee": "Un véhicule peut être bloqué par les flammes ou les fumées. Son réservoir de carburant présente un risque d'explosion. Si vous êtes surpris par un front de feu en voiture, garez-vous dans une zone dégagée. Fermez les vitres et les aérations, puis allumez les phares. Couchez-vous sous les vitres en attendant les secours.",
+   "relue": false,
+   "juge": "gemini"
+  },
+  {
+   "slug": "feu-de-foret-que-faire",
+   "phrase": "En cas de départ de feu ou d'alerte locale, agissez sans panique et ne prenez pas la route sans consigne d'évacuation des autorités : une voiture n'offre pas une protection suffisante face aux flammes et aux fumées.",
+   "coupee": "En cas de départ de feu ou d'alerte locale, agissez sans panique. Ne prenez pas la route sans consigne d'évacuation des autorités. Une voiture n'offre pas de protection suffisante face aux flammes et aux fumées.",
+   "relue": true,
+   "juge": "gemini"
+  },
+  {
+   "slug": "fievre-adulte-enfant-mesures-surveillance",
+   "phrase": "Ces méthodes provoquent une vasoconstriction réflexe qui empêche la déperdition de chaleur et peuvent déclencher des frissons, qui augmentent la température centrale : privilégiez le retrait des couvertures excessives, une pièce à température modérée et une hydratation régulière.",
+   "coupee": "Ces méthodes provoquent une vasoconstriction réflexe qui empêche la déperdition de chaleur. Elles peuvent aussi déclencher des frissons qui augmentent la température centrale. Privilégiez alors le retrait des couvertures excessives. Privilégiez aussi une pièce à température modérée et une hydratation régulière.",
+   "relue": true,
+   "juge": "gemini"
+  },
+  {
+   "slug": "fievre-adulte-enfant-mesures-surveillance",
+   "phrase": "Le paracétamol masque la fièvre sans traiter l'infection sous-jacente : si l'état général reste altéré (somnolence, refus de boire, gêne respiratoire) malgré la baisse de température, la consultation reste urgente, et ne retardez jamais l'appel aux secours pour attendre l'effet du médicament.",
+   "coupee": "Le paracétamol masque la fièvre sans traiter l'infection sous-jacente. Si l'état général reste altéré (somnolence, refus de boire, gêne respiratoire) malgré la baisse de température, la consultation est urgente. Ne retardez jamais l'appel aux secours pour attendre l'effet du médicament.",
+   "relue": true,
+   "juge": "gemini"
+  },
+  {
+   "slug": "gel-canalisations-degel-fuite-eau",
+   "phrase": "Laissez ensuite ouvert le robinet le plus proche de la partie gelée : c'est par là que l'eau s'écoulera à mesure que la glace fond, et vous entendrez le bruit de l'écoulement qui signale la fin du dégel.",
+   "coupee": "Laissez ouvert le robinet le plus proche de la partie gelée. L'eau s'écoulera par là à mesure que la glace fond. Vous entendrez le bruit de l'écoulement. Ce bruit signale la fin du dégel.",
+   "relue": false,
+   "juge": "gemini"
+  },
+  {
+   "slug": "gerer-stress-crise",
+   "phrase": "Les CUMP interviennent dans les heures qui suivent l’événement, sur les lieux ou dans un centre d’accueil, et peuvent être mobilisées par le préfet ou par le Samu ; un suivi post-immédiat est organisé dans les semaines qui suivent.",
+   "coupee": "Les CUMP interviennent dans les heures qui suivent l'événement. Elles interviennent sur les lieux ou dans un centre d'accueil. Elles peuvent être mobilisées par le préfet ou par le Samu. Un suivi post-immédiat est organisé dans les semaines qui suivent.",
+   "relue": true,
+   "juge": "gemini"
+  },
+  {
+   "slug": "glossaire-preparation-crise",
+   "phrase": "Obligations légales de débroussaillement (OLD) prévues par le Code forestier : mesures de réduction des combustibles végétaux imposées dans les zones exposées aux feux de forêt et de végétation pour limiter leur propagation et faciliter l'action des secours.",
+   "coupee": "Les obligations légales de débroussaillement (OLD) sont prévues par le Code forestier. Ce sont des mesures de réduction des combustibles végétaux. Elles sont imposées dans les zones exposées aux feux de forêt et de végétation. Elles visent à limiter leur propagation. Elles facilitent aussi l'action des secours.",
+   "relue": true,
+   "juge": "gemini"
+  },
+  {
+   "slug": "grossesse-preparation-kit-urgence",
+   "phrase": "Maux de tête intenses, troubles visuels, douleurs persistantes dans le haut de l’abdomen, gonflement soudain du visage ou diminution importante des urines : ces symptômes peuvent notamment évoquer une pré-éclampsie et nécessitent une évaluation médicale urgente.",
+   "coupee": "Des maux de tête intenses, des troubles visuels, des douleurs persistantes dans le haut de l’abdomen sont des symptômes. Un gonflement soudain du visage ou une diminution importante des urines est aussi un symptôme. Ces symptômes peuvent notamment évoquer une pré-éclampsie. Ils nécessitent une évaluation médicale urgente.",
+   "relue": true,
+   "juge": "gemini"
+  },
+  {
+   "slug": "guide-tous-responsables-resume",
+   "phrase": "Le signal national d'alerte est un son modulé, montant et descendant, en trois cycles d'une minute et quarante et une secondes ; un essai d'un seul cycle a lieu le premier mercredi de chaque mois, généralement à midi (11 h 45 ou 12 h 15 dans certaines zones).",
+   "coupee": "Le signal national d'alerte est un son modulé, montant et descendant. Il dure trois cycles d'une minute et quarante et une secondes. Un essai d'un seul cycle a lieu le premier mercredi de chaque mois. Cet essai est généralement à midi. Il a lieu à 11 h 45 ou 12 h 15 dans certaines zones.",
+   "relue": false,
+   "juge": "gemini"
+  },
+  {
+   "slug": "hebergement-urgence-sans-logement-apres-sinistre",
+   "phrase": "En cas de sinistre, le 115 n'est pas le canal prioritaire : la mairie et la préfecture organisent l'accueil d'urgence des sinistrés, et le 115 intervient en complément si aucune solution n'est trouvée ; les places d'hôtel ne sont pas garanties immédiatement.",
+   "coupee": "En cas de sinistre, le 115 n'est pas le canal prioritaire. La mairie et la préfecture organisent l'accueil d'urgence des sinistrés. Le 115 intervient en complément si aucune solution n'est trouvée. Les places d'hôtel ne sont pas garanties immédiatement.",
+   "relue": false,
+   "juge": ""
+  },
+  {
+   "slug": "hemorragie-compression-garrot",
+   "phrase": "Face à un saignement abondant qui ne s'arrête pas spontanément, comprimez immédiatement la plaie et faites alerter le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).",
+   "coupee": "Face à un saignement abondant qui ne s'arrête pas spontanément, comprimez immédiatement la plaie. Faites alerter le 15, le 18 ou le 112. Utilisez le 114 par SMS si vous êtes sourd, malentendant ou si parler vous mettrait en danger.",
+   "relue": false,
+   "juge": ""
+  },
+  {
+   "slug": "hemorragie-compression-garrot",
+   "phrase": "Selon les références techniques nationales PSC de juillet 2026, le garrot est indiqué uniquement pour une hémorragie d'un membre lorsque la compression directe ne peut pas être effectuée ou ne permet pas de maîtriser le saignement.",
+   "coupee": "Selon les références techniques nationales PSC de juillet 2026, le garrot est indiqué uniquement pour une hémorragie d'un membre. Il est indiqué lorsque la compression directe ne peut pas être effectuée ou ne permet pas de maîtriser le saignement.",
+   "relue": false,
+   "juge": ""
+  },
+  {
+   "slug": "hemorragie-compression-garrot",
+   "phrase": "En cas d'amputation, placez-le de la même façon sur la partie restante du membre, entre la plaie et le tronc ; sur l&#x27;avant-bras ou la jambe, placez-le au-dessus du coude ou du genou si la plaie est proche de l&#x27;articulation, car un garrot sur une articulation est inefficace.",
+   "coupee": "En cas d'amputation, placez le garrot de la même façon sur la partie restante du membre, entre la plaie et le tronc. Sur l'avant-bras ou la jambe, placez-le au-dessus du coude ou du genou. Faites-le si la plaie est proche de l'articulation, car un garrot sur une articulation est inefficace.",
+   "relue": false,
+   "juge": ""
+  },
+  {
+   "slug": "incendie-batterie-lithium-trottinette",
+   "phrase": "Un extincteur à eau ou à poudre éteint les flammes visibles mais ne refroidit pas les cellules : le feu peut reprendre quelques minutes plus tard, et les sapeurs-pompiers utilisent des techniques de refroidissement prolongé, voire d'immersion, pour éteindre une batterie.",
+   "coupee": "Un extincteur à eau ou à poudre éteint les flammes visibles. Il ne refroidit pas les cellules. Le feu peut reprendre quelques minutes plus tard. Les sapeurs-pompiers utilisent un refroidissement prolongé, voire l'immersion, pour éteindre une batterie.",
+   "relue": false,
+   "juge": "step"
+  },
+  {
+   "slug": "incendie-habitation-evacuation",
+   "phrase": "Le monoxyde de carbone et le cyanure d&#x27;hydrogène traversent le tissu : un linge humide peut limiter les particules et l&#x27;irritation, mais ne protège pas contre l&#x27;asphyxie, et ne justifie jamais de traverser un espace enfumé.",
+   "coupee": "Le monoxyde de carbone et le cyanure d'hydrogène traversent le tissu. Un linge humide peut limiter les particules et l'irritation. Il ne protège pas contre l'asphyxie. Un linge humide ne justifie jamais de traverser un espace enfumé.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "incendie-hotel-que-faire",
+   "phrase": "En présence de fumée dans le couloir ou dans l&#x27;escalier, ne les empruntez pas : restez dans la chambre : fermez la porte, calfeutrez-la avec des linges mouillés, signalez-vous à la fenêtre et appelez le 18 ou le 112.",
+   "coupee": "En cas de fumée dans le couloir ou l'escalier, ne les empruntez pas. Restez dans la chambre. Fermez la porte et calfeutrez-la avec des linges mouillés. Signalez-vous à la fenêtre et appelez le 18 ou le 112.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "inhalation-fumees-incendie",
+   "phrase": "Une voix rauque, une toux, un stridor ou une difficulté à avaler dans les heures qui suivent l'incendie signale une atteinte des voies aériennes supérieures : c'est une urgence qui peut évoluer vers une obstruction complète, et tout patient ayant inhalé des fumées doit être surveillé au moins 24 heures.",
+   "coupee": "Une voix rauque, une toux, un stridor ou une difficulté à avaler dans les heures suivant l'incendie signale une atteinte des voies aériennes supérieures. C'est une urgence qui peut évoluer vers une obstruction complète. Tout patient ayant inhalé des fumées doit être surveillé au moins 24 heures.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "inhalation-fumees-incendie",
+   "phrase": "Après un incendie, l'atmosphère peut rester chargée en monoxyde de carbone, en suie et en composés organiques volatils pendant plusieurs heures : aérez abondamment et faites vérifier les installations avant de réoccuper les lieux, même si l'odeur de brûlé a disparu.",
+   "coupee": "Après un incendie, l'atmosphère peut rester chargée en monoxyde de carbone, suie et composés organiques volatils pendant plusieurs heures. Aérez abondamment avant de réoccuper les lieux. Faites vérifier les installations même si l'odeur de brûlé a disparu.",
+   "relue": false,
+   "juge": "step"
+  },
+  {
+   "slug": "inondation-que-faire",
+   "phrase": "Si les autorités demandent l'évacuation du logement, partez avec eux : si l'eau monte et menace votre sécurité sans chemin sûr pour partir, réfugiez-vous en hauteur et signalez-vous aux secours ; on ne revient pas chez soi sans autorisation.",
+   "coupee": "Si les autorités demandent l'évacuation du logement, partez avec eux. Si l'eau monte et menace votre sécurité sans chemin sûr pour partir, réfugiez-vous en hauteur. Signalez-vous aux secours. On ne revient pas chez soi sans autorisation.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "insuline-conservation-sans-refrigerateur",
+   "phrase": "Ne placez jamais l&#x27;insuline directement au contact des pains de glace : interposez une serviette ou la boîte d&#x27;origine, et vérifiez avec un thermomètre que les réserves non entamées restent entre 2 et 8 °C (les stylos en cours d'utilisation se conservent selon leur notice, souvent hors du réfrigérateur).",
+   "coupee": "Ne placez jamais l'insuline au contact direct des pains de glace. Interposez une serviette ou la boîte d'origine entre eux. Vérifiez avec un thermomètre que les réserves non entamées restent entre 2 et 8 °C. Les stylos en cours d'utilisation se conservent selon leur notice, souvent hors du réfrigérateur.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "kit-urgence-72h-famille-appartement-voiture",
+   "phrase": "En appartement, évitez la cave ou le local à vélos, souvent inondables et inaccessibles en cas de coupure d'ascenseur : gardez le kit dans le logement, près de la porte d'entrée, pour pouvoir le prendre en quelques secondes en cas d'évacuation.",
+   "coupee": "En appartement, évitez la cave ou le local à vélos. Ils sont souvent inondables et inaccessibles en cas de coupure d'ascenseur. Gardez le kit dans le logement, près de la porte d'entrée. Vous pourrez le prendre en quelques secondes en cas d'évacuation.",
+   "relue": false,
+   "juge": ""
+  },
+  {
+   "slug": "kit-urgence-72h-gouvernement",
+   "phrase": "Il est vrai : la liste du kit d'urgence figure dans le guide officiel « Tous responsables », publié par le Secrétariat général de la défense et de la sécurité nationale (SGDSN) et repris sur info.gouv.fr.",
+   "coupee": "Il est vrai. La liste du kit d'urgence figure dans le guide officiel « Tous responsables ». Ce guide est publié par le Secrétariat général de la défense et de la sécurité nationale (SGDSN). Il est repris sur info.gouv.fr.",
+   "relue": false,
+   "juge": ""
+  },
+  {
+   "slug": "kit-urgence-animaux",
+   "phrase": "En France, lors d'une évacuation ordonnée par le préfet, les animaux de compagnie peuvent être acceptés dans certains centres d'hébergement mais pas tous : appelez la mairie ou la préfecture à l'avance pour connaître les sites qui les acceptent, et préparez une caisse de transport adaptée à l'espèce et à la taille de l'animal.",
+   "coupee": "En France, lors d'une évacuation ordonnée par le préfet, les animaux de compagnie peuvent être acceptés. Certains centres d'hébergement les acceptent, mais pas tous. Appelez la mairie ou la préfecture à l'avance. Vous connaîtrez les sites qui les acceptent. Préparez une caisse de transport adaptée à l'espèce et à la taille de l'animal.",
+   "relue": false,
+   "juge": ""
+  },
+  {
+   "slug": "kit-urgence-animaux",
+   "phrase": "Si les secours vous demandent d&#x27;évacuer sans lui, détachez-le, laissez de l&#x27;eau et de la nourriture à sa portée, fermez les portes intérieures pour qu&#x27;il ne se cache pas, et signalez sa présence aux pompiers en précisant la pièce où il se trouve : un animal enfermé dans une pièce fermée peut être retrouvé et sauvé par les secours.",
+   "coupee": "Si les secours vous demandent d'évacuer sans lui, détachez-le. Laissez de l'eau et de la nourriture à sa portée. Fermez les portes intérieures pour qu'il ne se cache pas. Signalez sa présence aux pompiers. Précisez la pièce où il se trouve. Un animal enfermé dans une pièce fermée peut être retrouvé et sauvé par les secours.",
+   "relue": false,
+   "juge": ""
+  },
+  {
+   "slug": "kit-urgence-enfants-ecole",
+   "phrase": "Le PPMS prévoit la mise à l'abri ou l'évacuation des élèves par les personnels, et l'école ne confiera un enfant qu'à une personne habilitée et sur instruction officielle : votre déplacement sous l'alerte vous exposerait et encombrerait les accès des secours.",
+   "coupee": "Le PPMS prévoit la mise à l'abri ou l'évacuation des élèves par les personnels. L'école ne confiera un enfant qu'à une personne habilitée sur instruction officielle. Votre déplacement sous l'alerte vous exposerait. Il encombrerait les accès des secours.",
+   "relue": false,
+   "juge": "step"
+  },
+  {
+   "slug": "kit-urgence-guadeloupe",
+   "phrase": "En alerte violette, le confinement est absolu et les secours ne peuvent plus intervenir : restez dans la pièce la plus sûre, éloigné des ouvertures, et attendez la consigne officielle de retour en alerte rouge ou en phase de sauvegarde.",
+   "coupee": "En alerte violette, le confinement est absolu. Les secours ne peuvent plus intervenir à ce moment. Restez dans la pièce la plus sûre, éloigné des ouvertures. Attendez la consigne officielle de retour en alerte rouge ou en phase de sauvegarde.",
+   "relue": false,
+   "juge": "step"
+  },
+  {
+   "slug": "kit-urgence-guyane",
+   "phrase": "En Guyane, la leptospirose est endémique et se transmet par contact avec de l'eau ou de la boue contaminée par l'urine de rongeurs : portez bottes et gants lors du nettoyage, et consultez en cas de fièvre après une exposition.",
+   "coupee": "En Guyane, la leptospirose est endémique. Elle se transmet par contact avec de l'eau ou de la boue contaminée. Cette contamination vient de l'urine de rongeurs. Portez bottes et gants lors du nettoyage. Consultez en cas de fièvre après exposition.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "kit-urgence-handicap",
+   "phrase": "Le registre communal est tenu par le CCAS et permet à la mairie de contacter les inscrits lors d'une alerte canicule, grand froid ou d'une évacuation : vérifiez chaque année que vos coordonnées sont à jour, car un numéro obsolète rend le dispositif inopérant.",
+   "coupee": "Le registre communal est tenu par le CCAS. Il permet à la mairie de contacter les inscrits. Cela sert lors d'alerte canicule, grand froid ou évacuation. Vérifiez chaque année que vos coordonnées sont à jour. Un numéro obsolète rend le dispositif inopérant.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "kit-urgence-la-reunion",
+   "phrase": "Le préfet de La Réunion déclenche l'alerte rouge avec un préavis minimum de 3 heures, et l'alerte violette peut suivre sans préavis si les vents dépassent les seuils : la phase de sauvegarde (grise) n'est annoncée qu'après reconnaissance des équipes et ne signifie pas la fin de tout danger.",
+   "coupee": "Le préfet de La Réunion déclenche l'alerte rouge. Le préavis minimum est de 3 heures. L'alerte violette peut suivre sans préavis. Cela arrive si les vents dépassent les seuils. La phase de sauvegarde grise n'est annoncée qu'après reconnaissance des équipes. Elle ne signifie pas la fin de tout danger.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "kit-urgence-la-reunion",
+   "phrase": "Les zones habitées sont surtout exposées aux retombées de cendres et aux restrictions de circulation, tandis que les coulées de lave restent généralement dans l'enclos, mais peuvent exceptionnellement en sortir et atteindre des secteurs habités ; suivez l'observatoire et la préfecture.",
+   "coupee": "Les zones habitées sont surtout exposées aux retombées de cendres. Elles subissent aussi des restrictions de circulation. Les coulées de lave restent généralement dans l'enclos. Elles peuvent exceptionnellement en sortir. Elles atteignent alors des secteurs habités. Suivez l'observatoire et la préfecture.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "kit-urgence-la-reunion",
+   "phrase": "Les éruptions du Piton de la Fournaise se produisent le plus souvent dans l'Enclos Fouqué, et les coulées atteignent rarement les zones habitées, mais les gaz volcaniques et les cendres peuvent affecter la santé et la circulation aérienne.",
+   "coupee": "Les éruptions du Piton de la Fournaise se produisent le plus souvent dans l'Enclos Fouqué. Les coulées atteignent rarement les zones habitées. Les gaz volcaniques et les cendres peuvent affecter la santé et la circulation aérienne.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "kit-urgence-martinique",
+   "phrase": "Chaque année en mai, avant l'ouverture de la saison cyclonique le 1er juin, vérifiez piles, médicaments, eau, aliments et papiers d'identité, et vérifiez l'emplacement de votre kit en hauteur si votre logement est exposé aux crues.",
+   "coupee": "Chaque année en mai, vérifiez piles, médicaments, eau, aliments et papiers d'identité. Faites-le avant l'ouverture de la saison cyclonique le 1er juin. Vérifiez l'emplacement de votre kit en hauteur si votre logement est exposé aux crues.",
+   "relue": false,
+   "juge": "step"
+  },
+  {
+   "slug": "kit-urgence-martinique",
+   "phrase": "Montrez aux enfants où se trouve le kit, comment couper l'eau, le gaz et l'électricité, et entraînez-les à se mettre à l'abri lors d'un séisme puis à gagner les hauteurs si la mer se retire ou si un séisme est fort sur le littoral.",
+   "coupee": "Montrez aux enfants où se trouve le kit. Apprenez-leur comment couper l'eau, le gaz et l'électricité. Entraînez-les à se mettre à l'abri lors d'un séisme. Entraînez-les à gagner les hauteurs si la mer se retire ou si un séisme est fort sur le littoral.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "kit-urgence-martinique",
+   "phrase": "En cas de séisme, ne sortez pas pendant les secousses : abritez-vous sous une table solide, loin des fenêtres, puis évacuez dès la fin des secousses par l&#x27;escalier, en coupant le gaz et l&#x27;électricité si possible sans danger.",
+   "coupee": "En cas de séisme, ne sortez pas pendant les secousses. Abritez-vous sous une table solide, loin des fenêtres. Évacuez dès la fin des secousses par l'escalier. Coupez le gaz et l'électricité si possible sans danger.",
+   "relue": false,
+   "juge": "step"
+  },
+  {
+   "slug": "kit-urgence-polynesie-francaise",
+   "phrase": "Préparez des réserves d’eau potable et de nourriture pour trois jours, une radio autonome, des lampes, des piles, une trousse de secours, les traitements habituels, des vêtements, des documents protégés de l’humidité et de l’argent liquide.",
+   "coupee": "Préparez des réserves d’eau potable et de nourriture pour trois jours. Préparez une radio autonome, des lampes et des piles. Préparez une trousse de secours et vos traitements habituels. Préparez des vêtements, des documents protégés de l’humidité et de l’argent liquide.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "kit-urgence-saint-martin-saint-barthelemy",
+   "phrase": "La préfecture de Saint-Barthélemy et de Saint-Martin distingue les phases de vigilance cyclonique (jaune, orange, rouge, violette, phase de sauvegarde) : en phase violette, les vents peuvent dépasser 150 km/h et les secours ne peuvent plus intervenir.",
+   "coupee": "La préfecture de Saint-Barthélemy et de Saint-Martin distingue des phases de vigilance cyclonique. Ces phases sont : jaune, orange, rouge, violette, phase de sauvegarde. En phase violette, les vents peuvent dépasser 150 km/h. Les secours ne peuvent plus intervenir en phase violette.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "meningite-symptomes-urgence",
+   "phrase": "La manœuvre de la nuque (recherche d'une raideur méningée) est douloureuse et peut aggraver une lésion cervicale associée : seule l'évaluation médicale permet de distinguer une raideur méningée d'une contracture ou d'une raideur cervicale d'origine traumatique.",
+   "coupee": "La manœuvre de la nuque (recherche d'une raideur méningée) est douloureuse. Elle peut aggraver une lésion cervicale associée. Seule l'évaluation médicale distingue la raideur méningée. Elle différencie contracture et raideur cervicale traumatique.",
+   "relue": false,
+   "juge": "step"
+  },
+  {
+   "slug": "monoxyde-de-carbone-detecteur",
+   "phrase": "Une chaudière mal entretenue, un conduit bouché, un chauffage d’appoint utilisé en continu ou un groupe électrogène placé à l’intérieur produisent du CO en quelques minutes : faites entretenir annuellement les appareils à combustion par un professionnel qualifié, comme l’exige la réglementation (pour les chaudières de 4 à 400 kW : article R. 224-41-4 du Code de l’environnement).",
+   "coupee": "Une chaudière mal entretenue produit du CO en quelques minutes. Un conduit bouché aussi. Un chauffage d’appoint utilisé en continu produit aussi du CO. Un groupe électrogène placé à l’intérieur également. Faites entretenir annuellement les appareils à combustion par un professionnel qualifié. La réglementation l’exige. Pour les chaudières de 4 à 400 kW, c’est l’article R. 224-41-4 du Code de l’environnement.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "monoxyde-de-carbone-detecteur",
+   "phrase": "Le détecteur de CO reste volontaire, mais il est vivement conseillé dès que le logement compte un appareil à combustion : chaudière gaz ou fioul, chauffe-eau gaz, poêle, cheminée, insert, cuisinière à gaz, chauffage d’appoint, garage attenant.",
+   "coupee": "Le détecteur de CO reste volontaire. Il est vivement conseillé dès que le logement compte un appareil à combustion. Les appareils concernés sont : chaudière gaz ou fioul, chauffe-eau gaz, poêle, cheminée, insert, cuisinière à gaz, chauffage d’appoint, garage attenant.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "morsures-piqures-que-faire",
+   "phrase": "Placez le membre mordu au repos et au-dessous du niveau du cœur si possible, et ne posez ni garrot, ni glace, ni ventouse : un garrot concentre le venin dans le membre et peut provoquer une nécrose, tandis que la glace aggrave les lésions tissulaires.",
+   "coupee": "Placez le membre mordu au repos et au-dessous du niveau du cœur si possible. Ne posez ni garrot, ni glace, ni ventouse. Un garrot concentre le venin dans le membre. Il peut provoquer une nécrose. La glace aggrave les lésions tissulaires.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "orage-violent-foudre-tornade",
+   "phrase": "Météo-France recommande de s'éloigner des arbres et des cours d'eau, de s'abriter dans un bâtiment solide, de se tenir informé, d'éviter de se déplacer, de protéger les biens exposés et d'éviter le téléphone et les appareils électriques.",
+   "coupee": "Météo-France recommande de s'éloigner des arbres et des cours d'eau. Il faut s'abriter dans un bâtiment solide. Il faut se tenir informé et éviter de se déplacer. Il faut protéger les biens exposés et éviter le téléphone et les appareils électriques.",
+   "relue": false,
+   "juge": "step"
+  },
+  {
+   "slug": "orientation-carte-boussole-sans-gps",
+   "phrase": "Téléphone, montre connectée, clés, couteau, boucle de ceinture et appareil photo peuvent fausser l&#x27;aiguille : tenez la boussole à au moins 50 cm de tout objet métallique et de tout appareil électronique, et vérifiez la cohérence de la direction en la comparant avec le soleil ou un repère connu.",
+   "coupee": "Téléphone, montre connectée, clés, couteau, boucle de ceinture et appareil photo peuvent fausser l'aiguille. Tenez la boussole à au moins 50 cm de tout objet métallique. Tenez-la aussi loin de tout appareil électronique. Vérifiez la cohérence de la direction avec le soleil ou un repère connu.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "orientation-carte-boussole-sans-gps",
+   "phrase": "En France métropolitaine, la déclinaison magnétique est actuellement de l'ordre de 1 à 3° vers l'est selon la région, et elle augmente légèrement chaque année (valeurs actualisées sur les cartes IGN) : pour une randonnée, l'écart est négligeable, mais pour une navigation précise, reportez-vous à la valeur indiquée dans la légende de votre carte IGN.",
+   "coupee": "En France métropolitaine, la déclinaison magnétique est de l'ordre de 1 à 3° vers l'est selon la région. Elle augmente légèrement chaque année, valeurs actualisées sur les cartes IGN. Pour une randonnée, l'écart est négligeable. Pour une navigation précise, reportez-vous à la valeur indiquée dans la légende de votre carte IGN.",
+   "relue": false,
+   "juge": "step"
+  },
+  {
+   "slug": "panne-paiements-bancaires-droits-solutions",
+   "phrase": "Si un terminal est en panne, demandez au commerçant de vous délivrer un reçu manuscrit daté et signé : un reçu reste votre meilleure preuve en cas de contestation ultérieure d'un paiement en espèces, et un commerçant peut exiger l&#x27;appoint pour limiter la monnaie à rendre.",
+   "coupee": "Si un terminal est en panne, demandez au commerçant de vous délivrer un reçu manuscrit daté et signé. Un reçu reste votre meilleure preuve en cas de contestation ultérieure d'un paiement en espèces. Un commerçant peut exiger l'appoint pour limiter la monnaie à rendre.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "panne-paiements-bancaires-droits-solutions",
+   "phrase": "Ce plafond est fixé par les articles L112-6 et D112-3 du Code monétaire et financier ; il ne limite pas la détention d&#x27;espèces, seulement leur usage pour régler un professionnel ; au guichet des finances publiques, le paiement en espèces est plafonné à 300 €.",
+   "coupee": "Ce plafond est fixé par les articles L112-6 et D112-3 du Code monétaire et financier. Il ne limite pas la détention d'espèces, seulement leur usage pour régler un professionnel. Au guichet des finances publiques, le paiement en espèces est plafonné à 300 €.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "plaie-desinfection-pansement-infection",
+   "phrase": "Le pied diabétique est exposé à une perte de sensibilité et à une mauvaise circulation : une plaie même minime peut s&#x27;infecter, s&#x27;étendre et évoluer vers une amputation, et doit être examinée dans la journée par un professionnel de santé.",
+   "coupee": "Le pied diabétique est exposé à une perte de sensibilité et à une mauvaise circulation. Une plaie même minime peut s'infecter, s'étendre et évoluer vers une amputation. Cette plaie doit être examinée dans la journée par un professionnel de santé.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "plaie-thoracique-traumatisme-poitrine",
+   "phrase": "En cas d'arrêt cardiaque, la priorité est la réanimation : le massage peut aggraver une lésion interne, mais l'absence de massage est mortelle à coup sûr, et le rapport bénéfice-risque est toujours en faveur de la réanimation.",
+   "coupee": "En cas d'arrêt cardiaque, la priorité est la réanimation. Le massage cardiaque peut aggraver une lésion interne. L'absence de massage est mortelle à coup sûr. Le rapport bénéfice-risque est toujours en faveur de la réanimation.",
+   "relue": false,
+   "juge": "step"
+  },
+  {
+   "slug": "plan-familial-mise-en-surete",
+   "phrase": "En pratique, fixez deux dates fixes dans l&#x27;année (par exemple au changement d&#x27;heure, en mars et en octobre) pour vérifier les dates de péremption, les piles et la mise à jour des contacts, et glissez une copie du PFMS dans le kit d&#x27;urgence.",
+   "coupee": "En pratique, fixez deux dates fixes dans l'année pour ces vérifications. Par exemple, choisissez le changement d'heure en mars et en octobre. Vérifiez alors les dates de péremption, les piles et la mise à jour des contacts. Glissez ensuite une copie du PFMS dans le kit d'urgence.",
+   "relue": false,
+   "juge": "step"
+  },
+  {
+   "slug": "plan-familial-mise-en-surete",
+   "phrase": "Il est aussi accessible aux personnes aphasiques, sourdaveugles, et à toute personne dans l&#x27;impossibilité de parler, par SMS, visioconférence, tchat ou application : inscrivez-le dans votre PFMS avec la mention de ses canaux d&#x27;accès, et non seulement comme un numéro vocal.",
+   "coupee": "Il est accessible aux personnes aphasiques et sourdaveugles. Il est aussi accessible à toute personne dans l'impossibilité de parler. L'accès se fait par SMS, visioconférence, tchat ou application. Inscrivez-le dans votre PFMS avec ses canaux d'accès, et non seulement comme un numéro vocal.",
+   "relue": false,
+   "juge": "step"
+  },
+  {
+   "slug": "plan-familial-mise-en-surete",
+   "phrase": "Le kit doit permettre de tenir les 72 premières heures : eau potable (6 litres par personne), denrées sans cuisson, radio à piles, lampe, trousse de premiers secours, médicaments, chargeur, argent liquide et copies de documents.",
+   "coupee": "Le kit doit permettre de tenir les 72 premières heures. Il contient : eau potable (6 litres par personne), denrées sans cuisson, radio à piles, lampe, trousse de premiers secours, médicaments, chargeur, argent liquide et copies de documents.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "plan-orsec-ppi-pcs-dicrim-comprendre",
+   "phrase": "Le DICRIM est obligatoire dans les communes exposées à un risque majeur et doit être mis à jour au moins tous les 5 ans ; il est mis à disposition du public en mairie et, lorsque la commune dispose d'un site internet, publié sur celui-ci.",
+   "coupee": "Le DICRIM est obligatoire dans les communes exposées à un risque majeur. Il doit être mis à jour au moins tous les 5 ans. Il est mis à disposition du public en mairie. Lorsque la commune dispose d'un site internet, il est publié sur celui-ci.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "plomb-saturnisme-enfant-logement-ancien",
+   "phrase": "Ramassez les écailles avec un chiffon humide, lavez les sols et rebords à la serpillière humide et n’utilisez ni balai ni aspirateur ordinaire, qui dispersent les microparticules ; seul un aspirateur équipé d’un filtre Très Haute Efficacité (THE) est adapté.",
+   "coupee": "Ramassez les écailles avec un chiffon humide. Lavez les sols et rebords à la serpillière humide. N'utilisez ni balai ni aspirateur ordinaire, qui dispersent les microparticules. Seul un aspirateur équipé d’un filtre Très Haute Efficacité (THE) est adapté.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "pollution-air-pic-pollution-que-faire",
+   "phrase": "L'ozone se forme sous l'effet du soleil à partir des polluants émis par le trafic et l'industrie : les concentrations maximales surviennent l'après-midi et en début de soirée, entre 14 h et 20 h en été, et il est préférable de pratiquer une activité physique le matin.",
+   "coupee": "L'ozone se forme sous l'effet du soleil. Il provient des polluants émis par le trafic et l'industrie. Les concentrations maximales d'ozone surviennent l'après-midi et en début de soirée, entre 14 h et 20 h en été. Il est préférable de pratiquer une activité physique le matin.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "pollution-air-pic-pollution-que-faire",
+   "phrase": "Un nuage toxique lié à un accident industriel impose la mise à l'abri (fermeture des portes et fenêtres, arrêt de la ventilation), alors que la pollution atmosphérique ordinaire ne nécessite pas de confiner : appliquer l'une à la place de l'autre peut aggraver l'exposition.",
+   "coupee": "Un nuage toxique lié à un accident industriel impose la mise à l'abri. Il faut fermer les portes et fenêtres, arrêter la ventilation. La pollution atmosphérique ordinaire ne nécessite pas de confiner. Appliquer l'une à la place de l'autre peut aggraver l'exposition.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "pourquoi",
+   "phrase": "En cas d’urgence, appelez le 15, le 18 ou le 112 ; utilisez le 114 par l'application ou le site Urgence 114 si vous êtes sourd, sourdaveugle, malentendant, aphasique ou non oralisant, et par SMS en dernier recours ou si parler vous expose à un danger immédiat.",
+   "coupee": "En cas d'urgence, appelez le 15, le 18 ou le 112. Utilisez le 114 par l'application ou le site Urgence 114 si vous êtes sourd, sourdaveugle, malentendant, aphasique ou non oralisant. Vous pouvez l'utiliser par SMS en dernier recours. Utilisez-le aussi si parler vous expose à un danger immédiat.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "pourquoi",
+   "phrase": "Le site rassemble plus de 370 guides pratiques sur le kit d’urgence 72 h, les coupures d’électricité, l’eau, les inondations, les alertes ou la cybersécurité, ainsi qu’une checklist qui calcule les quantités selon la composition du foyer.",
+   "coupee": "Le site rassemble plus de 370 guides pratiques. Ils concernent : le kit d'urgence 72 h, les coupures d'électricité, l'eau, les inondations, les alertes, la cybersécurité. Une checklist calcule les quantités selon la composition du foyer.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "premiers-secours-chien-chat-urgence",
+   "phrase": "Mouillez plutôt l'animal à l'eau fraîche (jamais glacée) en insistant sur le ventre, les pattes et la tête, et placez-le devant un ventilateur : l'évaporation est le mécanisme de refroidissement le plus efficace, alors qu'une serviette mouillée posée sur le dos isole et empêche la chaleur de s'échapper.",
+   "coupee": "Mouillez plutôt l'animal à l'eau fraîche, jamais glacée. Insistez sur le ventre, les pattes et la tête. Placez-le devant un ventilateur. L'évaporation est le mécanisme de refroidissement le plus efficace, contrairement à une serviette mouillée posée sur le dos qui isole et empêche la chaleur de s'échapper.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "preparation-catastrophe-naturelle",
+   "phrase": "Ne coupez le gaz et l&#x27;électricité que si vous pouvez le faire sans danger, et ne rallumez rien avant un contrôle professionnel : après un séisme, une fuite de gaz peut provoquer une explosion au premier interrupteur actionné.",
+   "coupee": "Ne coupez le gaz et l'électricité que si vous pouvez le faire sans danger. Ne rallumez rien avant un contrôle professionnel. Après un séisme, une fuite de gaz peut provoquer une explosion. Cela arrive au premier interrupteur actionné.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "protections-hygiene-menstruelle-crise",
+   "phrase": "Dans un hébergement collectif ou un centre d'accueil, demandez aux responsables un accès prioritaire aux sanitaires et un point de distribution de protections : la promiscuité et le manque d'intimité sont des obstacles majeurs à une hygiène menstruelle correcte en situation de crise.",
+   "coupee": "Dans un hébergement collectif ou un centre d'accueil, demandez aux responsables un accès prioritaire aux sanitaires. Demandez aussi un point de distribution de protections. La promiscuité et le manque d'intimité sont des obstacles majeurs. Ils empêchent une hygiène menstruelle correcte en situation de crise.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "protections-hygiene-menstruelle-crise",
+   "phrase": "L'Anses recommande de changer un tampon toutes les 4 à 6 heures et de ne jamais le garder la nuit : préférez une serviette ou une culotte menstruelle pendant le sommeil, et retirez immédiatement toute protection interne en cas de fièvre soudaine, d'éruption cutanée ou de malaise.",
+   "coupee": "L'Anses recommande de changer un tampon toutes les 4 à 6 heures. Ne gardez jamais de tampon la nuit. Préférez une serviette ou une culotte menstruelle pendant le sommeil. Retirez immédiatement toute protection interne en cas de fièvre soudaine. Retirez-la aussi en cas d'éruption cutanée ou de malaise.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "proteger-son-foyer",
+   "phrase": "Ce registre est prévu par l'article L121-6-1 du Code de l'action sociale et des familles ; l'inscription est gratuite et confidentielle ; elle peut être demandée par la personne ou par un tiers, et certains bénéficiaires d'aides à l'autonomie ou au handicap peuvent y être inscrits sauf opposition.",
+   "coupee": "Ce registre est prévu par l'article L121-6-1 du Code de l'action sociale et des familles. L'inscription est gratuite et confidentielle. Elle peut être demandée par la personne ou par un tiers. Certains bénéficiaires d'aides à l'autonomie ou au handicap peuvent y être inscrits. Cette inscription est possible sauf opposition.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "purifier-eau-pastilles-filtre",
+   "phrase": "La dose varie selon la concentration du produit et la turbidité de l&#x27;eau : une eau trouble ou froide nécessite souvent une dose plus élevée ou un temps de contact plus long, et les pastilles ne retirent pas les particules en suspension, donc filtrez l'eau avant si elle est trouble.",
+   "coupee": "La dose varie selon la concentration du produit et la turbidité de l'eau. Une eau trouble ou froide nécessite souvent une dose plus élevée. Elle nécessite aussi un temps de contact plus long. Les pastilles ne retirent pas les particules en suspension. Filtrez l'eau avant si elle est trouble.",
+   "relue": false,
+   "juge": "step"
+  },
+  {
+   "slug": "radon-maison-risque",
+   "phrase": "Ce niveau de référence est fixé par l’article R. 1333-28 du Code de la santé publique (transposant la directive Euratom 2013/59) : au-delà, des actions de réduction sont recommandées, et une valeur inférieure à 100 Bq/m³ est considérée comme satisfaisante pour une habitation.",
+   "coupee": "Ce niveau de référence est fixé par l’article R. 1333-28 du Code de la santé publique. Il transpose la directive Euratom 2013/59. Au-delà de ce niveau, des actions de réduction sont recommandées. Une valeur inférieure à 100 Bq/m³ est satisfaisante pour une habitation.",
+   "relue": false,
+   "juge": "step"
+  },
+  {
+   "slug": "radon-maison-risque",
+   "phrase": "L&#x27;aération réduit ponctuellement la concentration de radon mais ne suffit pas si le gaz pénètre en continu depuis le sol : elle doit être complétée par le traitement des voies d&#x27;entrée (fissures, passages de canalisations, vide sanitaire) et par une ventilation mécanique adaptée, notamment en zone 3.",
+   "coupee": "L'aération réduit ponctuellement la concentration de radon. Elle ne suffit pas si le gaz pénètre en continu depuis le sol. Elle doit être complétée par le traitement des voies d'entrée. Ces voies sont les fissures, les passages de canalisations et le vide sanitaire. Une ventilation mécanique adaptée est aussi nécessaire, notamment en zone 3.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "reagir-en-cas-de-crise",
+   "phrase": "À la fin de l&#x27;alerte, aérez en grand pendant au moins 10 minutes pour évacuer les gaz résiduels, nettoyez les surfaces avec un linge humide si un dépôt est visible, et jetez les aliments restés exposés à l&#x27;air extérieur pendant la mise à l&#x27;abri.",
+   "coupee": "À la fin de l'alerte, aérez en grand pendant au moins 10 minutes. Cela évacue les gaz résiduels. Nettoyez les surfaces avec un linge humide si un dépôt est visible. Jetez les aliments restés exposés à l'air extérieur pendant la mise à l'abri.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "recharger-telephone-coupure-courant",
+   "phrase": "Cette estimation suppose un rendement de conversion d'environ 60 à 70 % : une batterie externe perd de l'énergie en chaleur lors de la conversion de tension, et le froid réduit encore sa capacité, d'où l'importance de la conserver au chaud en hiver.",
+   "coupee": "Cette estimation suppose un rendement de conversion d'environ 60 à 70 %. Une batterie externe perd de l'énergie en chaleur lors de la conversion de tension. Le froid réduit encore sa capacité. Il est donc important de la conserver au chaud en hiver.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "recharger-telephone-coupure-courant",
+   "phrase": "Réduisez aussi la durée de veille de l’écran à 30 secondes et désactivez les mises à jour automatiques des applications : ces réglages peuvent doubler l’autonomie restante d’un smartphone, qui est le premier moyen d’alerte en cas de danger.",
+   "coupee": "Réduisez aussi la durée de veille de l’écran à 30 secondes. Désactivez les mises à jour automatiques des applications. Ces réglages peuvent doubler l’autonomie restante d’un smartphone. Ce dernier est le premier moyen d’alerte en cas de danger.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "rechaud-camping-barbecue-risques-interieur",
+   "phrase": "Une personne inconsciente dans une pièce envahie par le CO ne peut pas être secourue sans masque respiratoire isolant : appelez les sapeurs-pompiers au 18 ou le 112, qui disposent des appareils de protection, et ne devenez pas la deuxième victime.",
+   "coupee": "Une personne inconsciente dans une pièce envahie par le CO ne peut pas être secourue sans masque respiratoire isolant. Appelez les sapeurs-pompiers au 18 ou le 112. Ils disposent des appareils de protection. Ne devenez pas la deuxième victime.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "registre-communal-personnes-vulnerables",
+   "phrase": "Parmi les personnes résidant à domicile, le dispositif vise les personnes de 65 ans ou plus, celles de plus de 60 ans reconnues inaptes au travail et certains adultes en situation de handicap bénéficiant des prestations ou pensions prévues par les textes.",
+   "coupee": "Parmi les personnes résidant à domicile, le dispositif vise les personnes de 65 ans ou plus. Il vise aussi celles de plus de 60 ans reconnues inaptes au travail. Il cible certains adultes en situation de handicap. Ces adultes bénéficient de prestations ou pensions prévues par les textes.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "restrictions-eau-secheresse-outre-mer",
+   "phrase": "VigiEau est le service public d&#x27;information sur les restrictions d&#x27;eau, accessible sur vigieau.gouv.fr : saisissez votre adresse pour connaître le niveau de restriction (vigilance, alerte, alerte renforcée, crise) et les usages interdits ou limités dans votre commune.",
+   "coupee": "VigiEau est le service public d'information sur les restrictions d'eau. Il est accessible sur vigieau.gouv.fr. Saisissez votre adresse pour connaître le niveau de restriction : vigilance, alerte, alerte renforcée ou crise. Vous saurez les usages interdits ou limités dans votre commune.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "s-equiper-kit-urgence",
+   "phrase": "L'État ne vend ni ne distribue de kit : le guide « Tous responsables » donne une liste à constituer soi-même, et toute offre de « kit officiel » payant ou « gratuit » reçue par SMS ou courriel est une arnaque : signalez les SMS au 33700 et les courriels à Signal Spam.",
+   "coupee": "L'État ne vend ni ne distribue de kit. Le guide « Tous responsables » donne une liste à constituer vous-même. Toute offre de « kit officiel » payant ou gratuit reçue par SMS ou courriel est une arnaque. Signalez les SMS au 33700 et les courriels à Signal Spam.",
+   "relue": false,
+   "juge": "step"
+  },
+  {
+   "slug": "sac-urgence-croix-rouge-catakit",
+   "phrase": "Le Catakit est un sac d'urgence lancé le 16 avril 2026 par la Croix-Rouge française et commercialisé par son partenaire GFAP France (Genuine First Aid) : 79,90 € en version solo, 149,90 € en version famille.",
+   "coupee": "Le Catakit est un sac d'urgence lancé le 16 avril 2026 par la Croix-Rouge française. Il est commercialisé par son partenaire GFAP France (Genuine First Aid). Il coûte 79,90 € en version solo et 149,90 € en version famille.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "se-chauffer-sans-electricite",
+   "phrase": "Ces appareils produisent du monoxyde de carbone, un gaz invisible et inodore qui peut tuer en moins d'une heure dans une pièce fermée : même une fenêtre entrouverte ne suffit pas à évacuer le CO, et les intoxications mortelles surviennent souvent dans un garage ou une pièce avec une fenêtre ouverte.",
+   "coupee": "Ces appareils produisent du monoxyde de carbone. C'est un gaz invisible et inodore. Il peut tuer en moins d'une heure dans une pièce fermée. Même une fenêtre entrouverte ne suffit pas à évacuer le CO. Les intoxications mortelles surviennent souvent dans un garage. Elles surviennent aussi dans une pièce avec une fenêtre ouverte.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "se-chauffer-sans-electricite",
+   "phrase": "La ventilation évacue l'humidité et le CO₂ et prévient la condensation et les moisissures : si vous devez calfeutrer les bas de porte, faites-le avec un linge que vous retirez régulièrement pour laisser passer un filet d'air, et n'utilisez jamais de ruban adhésif sur les grilles.",
+   "coupee": "La ventilation évacue l'humidité et le CO₂. Elle prévient la condensation et les moisissures. Si vous devez calfeutrer les bas de porte, utilisez un linge. Retirez-le régulièrement pour laisser passer un filet d'air. N'utilisez jamais de ruban adhésif sur les grilles.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "se-deplacer-sans-gps-coupure-internet",
+   "phrase": "En cas de panne mécanique, dégagez autant que possible les voies de circulation, utilisez les feux de détresse et portez le gilet de haute visibilité lorsque vous quittez le véhicule immobilisé sur la chaussée ou ses abords.",
+   "coupee": "En cas de panne mécanique, dégagez autant que possible les voies de circulation. Utilisez les feux de détresse. Portez le gilet de haute visibilité en quittant le véhicule immobilisé. Ce véhicule se trouve sur la chaussée ou ses abords.",
+   "relue": false,
+   "juge": ""
+  },
+  {
+   "slug": "securite-plaisance-materiel-urgence-mer",
+   "phrase": "En France, la division 240 du règlement annexé à l’arrêté du 23 novembre 1987 fixe les conditions d’utilisation et les équipements de sécurité applicables aux embarcations de plaisance à usage personnel ou de formation dont la longueur de coque ne dépasse pas 24 mètres.",
+   "coupee": "En France, la division 240 du règlement annexé à l’arrêté du 23 novembre 1987 fixe les conditions d’utilisation. Ces conditions concernent l’utilisation d’embarcations de plaisance. Elles concernent aussi leurs équipements de sécurité. Ces règles s’appliquent aux embarcations à usage personnel ou de formation. La longueur de coque de ces embarcations ne dépasse pas 24 mètres.",
+   "relue": false,
+   "juge": ""
+  },
+  {
+   "slug": "seisme-que-faire",
+   "phrase": "En cas de fuite de gaz après un séisme, n'actionnez aucun interrupteur, ne prenez pas l'ascenseur, ne téléphonez pas depuis l'intérieur et ne rallumez rien avant le contrôle d'un professionnel : une étincelle peut provoquer une explosion dans tout le bâtiment.",
+   "coupee": "En cas de fuite de gaz après un séisme, n’actionnez aucun interrupteur. Ne prenez pas l’ascenseur. Ne téléphonez pas depuis l’intérieur. Ne rallumez rien avant le contrôle d’un professionnel. Une étincelle peut provoquer une explosion dans tout le bâtiment.",
+   "relue": false,
+   "juge": ""
+  },
+  {
+   "slug": "seisme-que-faire",
+   "phrase": "Ne prenez pas votre voiture : les routes côtières seront saturées et une voiture peut être emportée par le tsunami, alors que la marche vers les hauteurs est le moyen le plus fiable et le plus rapide.",
+   "coupee": "Ne prenez pas votre voiture. Les routes côtières seront saturées. Une voiture peut être emportée par le tsunami. La marche vers les hauteurs est le moyen le plus fiable. C'est le moyen le plus rapide.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "sepsis-infection-grave-signes-alerte",
+   "phrase": "Une fièvre isolée chez un nourrisson de 1 à 3 mois nécessite une évaluation médicale en urgence, avec des examens complémentaires (prise de sang, analyse d'urines) : ne vous contentez pas d'un antipyrétique qui ferait baisser la température sans traiter l'infection.",
+   "coupee": "Une fièvre isolée chez un nourrisson de 1 à 3 mois nécessite une évaluation médicale en urgence. Des examens complémentaires sont requis : prise de sang, analyse d'urines. Ne vous contentez pas d'un antipyrétique. Il ferait baisser la température sans traiter l'infection.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "sepsis-infection-grave-signes-alerte",
+   "phrase": "Les anti-inflammatoires peuvent masquer les signes d'infection et favoriser une aggravation, et l'aspirine augmente le risque hémorragique en cas de choc septique : seul le paracétamol peut être utilisé contre la fièvre, et il ne remplace jamais l'évaluation médicale.",
+   "coupee": "Les anti-inflammatoires peuvent masquer les signes d'infection. Ils favorisent aussi une aggravation. L'aspirine augmente le risque hémorragique en cas de choc septique. Seul le paracétamol peut être utilisé contre la fièvre. Il ne remplace jamais l'évaluation médicale.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "sevrage-medicaments-alcool-risques",
+   "phrase": "Ces centres sont gratuits et confidentiels, répartis sur tout le territoire ; on peut les contacter soi-même ou pour un proche, et le 0 800 23 13 13 (Drogues Info Service) ou le 0 980 980 930 (Alcool Info Service) permettent une première orientation anonyme.",
+   "coupee": "Ces centres sont gratuits et confidentiels. Ils sont répartis sur tout le territoire. On peut les contacter soi-même ou pour un proche. Le 0 800 23 13 13 est Drogues Info Service. Le 0 980 980 930 est Alcool Info Service. Ces numéros permettent une première orientation anonyme.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "signal-alerte-sirene",
+   "phrase": "Le calfeutrage n&#x27;est nécessaire que pour un danger de type nuage toxique ou radioactif : pour un risque d&#x27;inondation ou de tempête, il faut au contraire se protéger des ouvertures et ne pas s&#x27;enfermer dans une pièce exposée.",
+   "coupee": "Le calfeutrage n'est nécessaire que pour un danger de type nuage toxique ou radioactif. Pour un risque d'inondation ou de tempête, il faut au contraire se protéger des ouvertures. Ne vous enfermez pas dans une pièce exposée.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "soutien-psychologique-apres-catastrophe",
+   "phrase": "Elles sont activées par le SAMU (15) ou par le préfet, et interviennent dans les heures qui suivent l'événement, sur les lieux ou dans un centre d'accueil : demandez au 15 si une CUMP est activée pour l'événement qui vous concerne.",
+   "coupee": "Elles sont activées par le SAMU (15) ou par le préfet. Elles interviennent dans les heures qui suivent l'événement. Elles interviennent sur les lieux ou dans un centre d'accueil. Demandez au 15 si une CUMP est activée pour l'événement qui vous concerne.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "tetanos-plaie-souillee-vaccination",
+   "phrase": "Elles sont indiquées pour les plaies majeures ou tetanigènes chez une personne non ou mal vaccinée, en association avec une dose de vaccin : l&#x27;immunité passive dure environ 3 à 4 semaines, le temps que la vaccination produise ses propres anticorps.",
+   "coupee": "Elles sont indiquées pour les plaies majeures ou tétanigènes. Cela concerne une personne non ou mal vaccinée, en association avec une dose de vaccin. L'immunité passive dure environ 3 à 4 semaines. C'est le temps que la vaccination produise ses propres anticorps.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "argent-liquide-kit-urgence",
+   "phrase": "Ajoutez un mot dans la pochette étanche indiquant le montant total et la date de la dernière vérification, pour que le contrôle soit traçable et que la somme soit reconstituée sans hésitation après une période de stress.",
+   "coupee": "Ajoutez un mot dans la pochette étanche. Indiquez le montant total et la date de la dernière vérification. Le contrôle sera traçable. La somme sera reconstituée sans hésitation après une période de stress.",
+   "relue": false,
+   "juge": "step"
+  },
+  {
+   "slug": "argent-liquide-kit-urgence",
+   "phrase": "Une étude de la Banque centrale européenne cite un repère d'environ 70 à 100 € par personne, ou de quoi couvrir les besoins essentiels pendant 72 heures, suggéré par les autorités des Pays-Bas, d'Autriche et de Finlande.",
+   "coupee": "Une étude de la Banque centrale européenne cite un repère. Ce repère est d'environ 70 à 100 € par personne. Il couvre les besoins essentiels pendant 72 heures. Il est suggéré par les autorités des Pays-Bas, d'Autriche et de Finlande.",
+   "relue": false,
+   "juge": "step"
+  },
+  {
+   "slug": "arnaque-kit-urgence-gratuit",
+   "phrase": "Conservez le SMS ou l&#x27;e-mail frauduleux (capture d&#x27;écran, numéro expéditeur, adresse du site, date et heure) : ces éléments sont demandés par la banque pour contester les débits et par les enquêteurs en cas de plainte.",
+   "coupee": "Conservez le SMS ou l'e-mail frauduleux (capture d'écran, numéro expéditeur, adresse du site, date et heure). Ces éléments sont demandés par la banque pour contester les débits. Ils sont aussi demandés par les enquêteurs en cas de plainte.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "bloque-ascenseur-que-faire",
+   "phrase": "En l’absence de réseau de votre opérateur, le 112 peut toutefois être composé depuis un téléphone verrouillé équipé d’une carte SIM, mais il ne fonctionnera que si au moins un réseau mobile est capté dans la cabine.",
+   "coupee": "En l’absence de réseau de votre opérateur, le 112 peut toutefois être composé. Il fonctionne depuis un téléphone verrouillé équipé d’une carte SIM. Il ne marche que si au moins un réseau mobile est capté dans la cabine.",
+   "relue": false,
+   "juge": "step"
+  },
+  {
+   "slug": "canicule-que-faire",
+   "phrase": "Dans un véhicule stationné au soleil, la température de l&#x27;habitacle peut devenir dangereuse en quelques minutes, même avec une vitre entrouverte : si vous voyez un enfant seul dans une voiture par forte chaleur, appelez immédiatement le 112 et suivez les instructions des secours pour le sortir au plus vite.",
+   "coupee": "Dans un véhicule stationné au soleil, la température de l'habitacle peut devenir dangereuse. Ceci arrive en quelques minutes, même avec une vitre entrouverte. Si vous voyez un enfant seul dans une voiture par forte chaleur, appelez immédiatement le 112. Suivez les instructions des secours pour le sortir au plus vite.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "choc-anaphylactique-adrenaline",
+   "phrase": "Vérifiez que les deux stylos sont bien présents dans la trousse et non périmés : un seul stylo en réserve est insuffisant, car la seconde dose peut être nécessaire avant l&#x27;arrivée des secours, et un stylo périmé peut être moins efficace.",
+   "coupee": "Vérifiez que les deux stylos sont présents dans la trousse et non périmés. Un seul stylo en réserve est insuffisant. La seconde dose peut être nécessaire avant l’arrivée des secours. Un stylo périmé peut être moins efficace.",
+   "relue": false,
+   "juge": "step"
+  },
+  {
+   "slug": "commerce-tpe-coupure-prolongee-preparer",
+   "phrase": "En principe non : un paiement en espèces ne peut pas être refusé, sous peine d’une amende de 150 €, sauf exceptions comme l’absence de monnaie quand l’appoint est exigé ou plus de 50 pièces dans un même paiement.",
+   "coupee": "En principe non : un paiement en espèces ne peut pas être refusé. Sous peine d’une amende de 150 €, sauf exceptions. L’absence de monnaie quand l’appoint est exigé est une exception. Plus de 50 pièces dans un même paiement est aussi une exception.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "cyberattaque-massive-scenario-heure-par-heure",
+   "phrase": "Une grande partie des services peut avoir retrouvé un fonctionnement habituel, avec des perturbations résiduelles ; les retards de soins peuvent durer des mois, les dossiers administratifs et les sinistres s'accumulent, et certaines personnes gardent troubles du sommeil, anxiété et difficultés financières.",
+   "coupee": "Une grande partie des services peut avoir retrouvé un fonctionnement habituel. Des perturbations résiduelles subsistent. Les retards de soins peuvent durer des mois. Les dossiers administratifs et les sinistres s'accumulent. Certaines personnes gardent troubles du sommeil, anxiété et difficultés financières.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "deshydratation-severe-adulte-enfant",
+   "phrase": "Chez le nourrisson, on considère qu&#x27;une perte de poids de 5 à 10 % correspond à une déshydratation modérée, et au-delà de 10 % à une déshydratation sévère nécessitant une prise en charge hospitalière urgente, avec perfusion si nécessaire : pesez l&#x27;enfant sur la même balance, à la même heure, si possible.",
+   "coupee": "Chez le nourrisson, une perte de poids de 5 à 10 % correspond à une déshydratation modérée. Au-delà de 10 %, elle correspond à une déshydratation sévère. Celle-ci nécessite une prise en charge hospitalière urgente. Une perfusion est nécessaire si besoin. Pesez l'enfant sur la même balance, à la même heure si possible.",
+   "relue": false,
+   "juge": "step"
+  },
+  {
+   "slug": "dialyse-interruption-soins-urgence",
+   "phrase": "Une prise de poids supérieure à 1 kg par jour ou à 2 kg en 48 heures traduit une rétention hydrosodée liée à l'arrêt de la dialyse : c'est un signe d'alerte d'œdème pulmonaire imminent, qui impose un appel au 15.",
+   "coupee": "Une prise de poids supérieure à 1 kg par jour traduit une rétention hydrosodée. Une prise de poids supérieure à 2 kg en 48 heures traduit aussi cette rétention. Celle-ci est liée à l'arrêt de la dialyse. C'est un signe d'alerte d'œdème pulmonaire imminent. Cela impose un appel au 15.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "documents-identite-perdus-detruits-sinistre",
+   "phrase": "Une attestation d'hébergement signée par l'hébergeur, accompagnée de sa pièce d'identité et d'un justificatif de son domicile, peut être acceptée en mairie pour une demande de titre ; en cas de sinistre, une attestation de la mairie ou de l'assureur peut aussi être recevable.",
+   "coupee": "Une attestation d'hébergement est signée par l'hébergeur. Elle est accompagnée de sa pièce d'identité. Elle comporte aussi un justificatif de son domicile. Elle peut être acceptée en mairie pour une demande de titre. En cas de sinistre, une attestation de la mairie est recevable. Celle de l'assureur peut aussi l'être.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "eau-contamination-chimique-metaux",
+   "phrase": "Une restriction d'usage de l'eau est prise par arrêté préfectoral et affichée en mairie : ne vous fiez pas aux rumeurs sur les réseaux sociaux, et vérifiez la levée officielle de la restriction avant de reprendre la consommation.",
+   "coupee": "Une restriction d'usage de l'eau est prise par arrêté préfectoral. Elle est affichée en mairie. Ne vous fiez pas aux rumeurs sur les réseaux sociaux. Vérifiez la levée officielle de la restriction avant de reprendre la consommation.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "enfant-pendu-strangulation-accidentelle",
+   "phrase": "Une voix rauque, éteinte ou un pleur modifié après une strangulation peut signaler un œdème laryngé en constitution, qui peut s&#x27;aggraver rapidement et obstruer les voies aériennes : c&#x27;est un signe qui impose un appel immédiat au 15, même si l&#x27;enfant respire normalement au moment où vous l&#x27;observez.",
+   "coupee": "Une voix rauque, éteinte ou un pleur modifié après une strangulation peut signaler un œdème laryngé en constitution. Cet œdème peut s'aggraver rapidement et obstruer les voies aériennes. C'est un signe qui impose un appel immédiat au 15. Appelez même si l'enfant respire normalement au moment où vous l'observez.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "feu-casserole-debut-incendie",
+   "phrase": "Pour un feu de cuisine, utilisez un extincteur de classe F (huiles et graisses) ou, à défaut, un extincteur à CO2 : un extincteur à eau pulvérisée ou à poudre ABC projeté sur de l'huile en feu peut provoquer une projection de liquide enflammé.",
+   "coupee": "Pour un feu de cuisine, utilisez un extincteur de classe F (huiles et graisses). À défaut, utilisez un extincteur à CO2. Un extincteur à eau pulvérisée ou à poudre ABC projeté sur de l'huile en feu peut provoquer une projection de liquide enflammé.",
+   "relue": true,
+   "juge": "step"
+  },
+  {
+   "slug": "fievre-nourrisson-moins-trois-mois",
+   "phrase": "La fièvre chez un nourrisson de moins de 3 mois est une urgence médicale en raison du risque de méningite ou d&#x27;infection urinaire sévère : l&#x27;examen et les examens complémentaires (prise de sang, analyse d&#x27;urines, ponction lombaire selon les cas) doivent être réalisés sans délai, et un antipyrétique ne remplace jamais cette évaluation.",
+   "coupee": "La fièvre chez un nourrisson de moins de 3 mois est une urgence médicale. Le risque de méningite ou d'infection urinaire sévère explique cette urgence. L'examen et les examens complémentaires (prise de sang, analyse d'urines, ponction lombaire selon les cas) doivent être réalisés sans délai. Un antipyrétique ne remplace jamais cette évaluation.",
+   "relue": true,
+   "juge": "step"
+  }
+ ],
+ "refus": [
+  {
+   "slug": "accident-nucleaire-iode",
+   "raison": "pas coupée",
+   "coupee": "La posologie doit être adaptée à l'âge : nourrissons, enfants, adultes, femmes enceintes."
+  },
+  {
+   "slug": "accident-nucleaire-iode",
+   "raison": "pas coupée",
+   "coupee": "Respectez aussi les consignes de prise d'iode diffusées par les autorités."
+  },
+  {
+   "slug": "accident-nucleaire-iode",
+   "raison": "pas coupée",
+   "coupee": "Ils les retirent dans les pharmacies partenaires, selon les modalités prévues pour leur commune."
+  },
+  {
+   "slug": "accident-route-que-faire",
+   "raison": "pas coupée",
+   "coupee": "Secourez les victimes sans les déplacer, sauf danger immédiat."
+  },
+  {
+   "slug": "accident-route-que-faire",
+   "raison": "mot clé changé (ne) ne,pas,sans / ne,ne,pas,sans",
+   "coupee": "Placez le triangle de présignalisation à au moins 30 mètres en amont du véhicule immobilisé. Ne le faites que si cette opération peut être réalisée sans danger. Sur autoroute, ne vous exposez pas au trafic pour installer le triangle."
+  },
+  {
+   "slug": "aides-financieres-sociales-apres-catastrophe",
+   "raison": "chiffres changés",
+   "coupee": "En cas de catastrophe naturelle reconnue par arrêté interministériel, déclarez le sinistre à votre assurance. Faites cette déclaration dès que vous connaissez le sinistre. Le délai maximum est de trente jours après la publication de l'arrêté. Ce délai a été fixé par la loi n° 2021-1837 du 28 décembre 2021. Cette loi est applicable depuis le 1er janvier 2023."
+  },
+  {
+   "slug": "amputation-accidentelle-premiers-secours",
+   "raison": "morceau de phrase",
+   "coupee": "Lorsque l'amputation concerne un membre, un garrot peut être nécessaire. C'est le cas si une hémorragie grave ne peut pas être maîtrisée par compression directe. Placez le garrot entre la plaie et le cœur, à distance de la blessure. Ne le placez jamais sur une articulation. Serrez-le jusqu'à l'arrêt du saignement. Notez l'heure de pose du garrot."
+  },
+  {
+   "slug": "archives-urgence-cartes-documents-hors-ligne",
+   "raison": "mot clé changé (nuance)  / peut",
+   "coupee": "Ajoutez une fiche réflexe en tête du dossier. Cette fiche liste les numéros utiles : 15, 18, 112, 114. Elle indique le nom de la mutuelle, le médecin traitant et la pharmacie habituelle. Tout membre du foyer ou un voisin peut ainsi agir sans fouiller les archives."
+  },
+  {
+   "slug": "argent-liquide-kit-urgence",
+   "raison": "mot clé changé (nuance) en principe,particulier / en principe",
+   "coupee": "Il n'existe pas de plafond légal pour conserver des espèces chez soi. Les articles L. 112-6 et D. 112-3 du Code monétaire et financier limitent les paiements en espèces. Le plafond est de 1 000 € en principe pour les particuliers fiscalement domiciliés en France. Ce plafond s'applique aux paiements à un professionnel."
+  },
+  {
+   "slug": "arnaques-depannage-apres-sinistre",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "slug": "autisme-troubles-cognitifs-evacuation-crise",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "slug": "black-out-immeuble-appartement-que-faire",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "slug": "black-out-que-faire",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "slug": "black-out-que-faire",
+   "raison": "mot clé changé (ne) ne,ni,ni / ne,ne,pas,pas",
+   "coupee": "Le dispositif « Patient à haut risque vital » de l'ARS ne garantit pas l'alimentation électrique permanente. Il ne garantit pas non plus une intervention immédiate. Toute personne sous oxygène ou ventilation à domicile doit anticiper avec son médecin et son prestataire. Elle organise une solution de secours adaptée à son traitement et à son matériel."
+  },
+  {
+   "slug": "black-out-tempetes-retour-experience-etats-unis",
+   "raison": "mot clé changé (si) si / si,si",
+   "coupee": "Le 6 septembre 2021, le ministère de la Santé de Louisiane signale 141 passages aux urgences. Ces passages sont pour intoxication au monoxyde de carbone en une semaine. Ils concernent quatre régions sanitaires. Le ministère signale aussi quatre décès liés à ce gaz depuis le passage d'Ida."
+  },
+  {
+   "slug": "black-out-tempetes-retour-experience-etats-unis",
+   "raison": "mots ajoutés : etudi, exami",
+   "coupee": "Une étude publiée en 2025 analyse les recours aux urgences de Houston pendant cette crise. Elle étudie notamment les pathologies liées à la chaleur. Elle analyse aussi les intoxications au monoxyde de carbone. Elle examine les besoins de dialyse et le renouvellement des médicaments."
+  },
+  {
+   "slug": "black-out-tempetes-retour-experience-etats-unis",
+   "raison": "mot clé changé (nuance)  / peuvent",
+   "coupee": "Des maux de tête, nausées, vertiges ou malaises peuvent évoquer une intoxication au monoxyde de carbone. En présence de ces symptômes, il faut sortir immédiatement à l'air libre. Il faut aérer et arrêter les appareils seulement si cela ne retarde pas l'évacuation et ne présente aucun danger. Il faut ensuite alerter les secours depuis l'extérieur."
+  },
+  {
+   "slug": "blessure-oeil-corps-etranger",
+   "raison": "pas coupée",
+   "coupee": "Une blessure pénétrante, une baisse soudaine de la vision ou une projection corrosive nécessite une prise en charge urgente."
+  },
+  {
+   "slug": "blessure-oeil-corps-etranger",
+   "raison": "pas coupée",
+   "coupee": "Composez le 15, le 18 ou le 112."
+  },
+  {
+   "slug": "bloque-ascenseur-que-faire",
+   "raison": "pas coupée",
+   "coupee": "Utilisez le 114 par SMS si vous êtes sourd ou malentendant."
+  },
+  {
+   "slug": "bloque-ascenseur-que-faire",
+   "raison": "pas coupée",
+   "coupee": "Utilisez-le aussi si parler vous mettrait en danger."
+  },
+  {
+   "slug": "bloque-ascenseur-que-faire",
+   "raison": "mot clé changé (ne) pas / ne,pas",
+   "coupee": "En cas d'incendie, de séisme, d'orage violent ou de coupure de courant annoncée, prenez l'escalier. Ne l'utilisez pas s'il est enfumé. En cas de séisme, attendez la fin des secousses d'abord. Une cabine peut s'arrêter entre deux étages ou à l'étage du feu."
+  },
+  {
+   "slug": "bombe-lacrymogene-loi-legitime-defense",
+   "raison": "mots ajoutés : premi, secon",
+   "coupee": "La loi présume la légitime défense dans deux cas. Le premier est de repousser, la nuit, une personne entrée dans un lieu habité par effraction, violence ou ruse. Le second est de se défendre contre un vol ou un pillage commis avec violence."
+  },
+  {
+   "slug": "botulisme-conserves-maison-prevention",
+   "raison": "mots ajoutés : utili, compo, met",
+   "coupee": "Une vision double, une difficulté à avaler ou une faiblesse musculaire après un repas impose d'appeler immédiatement. Composez le 15, le 18 ou le 112. Utilisez le 114 par SMS si vous êtes sourd, malentendant ou si parler vous met en danger."
+  },
+  {
+   "slug": "botulisme-conserves-maison-prevention",
+   "raison": "pas coupée",
+   "coupee": "Les symptômes apparaissent généralement 12 à 72 heures après l'ingestion, mais peuvent se manifester jusqu'à 10 jours."
+  },
+  {
+   "slug": "bouteille-gaz-butane-propane-stockage",
+   "raison": "pas coupée",
+   "coupee": "Surveillez toute personne ayant consommé l'aliment suspect pendant cette période."
+  },
+  {
+   "slug": "cable-electrique-tombe-sol-danger",
+   "raison": "pas coupée",
+   "coupee": "Signalez cette consommation lors de toute consultation."
+  },
+  {
+   "slug": "camping-inondation-tempete-evacuation",
+   "raison": "pas coupée",
+   "coupee": "Si la fuite est importante ou si vous ne pouvez pas atteindre le robinet sans vous exposer, n'entrez pas."
+  },
+  {
+   "slug": "canicule-que-faire",
+   "raison": "mots ajoutés : possi, obser",
+   "coupee": "Le coup de chaleur se reconnaît à une température corporelle élevée. On observe aussi une peau chaude, sèche ou non. Des maux de tête, une confusion ou une perte de connaissance sont possibles. Refroidissez immédiatement la victime avec des linges humides et de la ventilation. Appelez le 15 sans attendre."
+  },
+  {
+   "slug": "catastrophe-etranger-francais-ariane",
+   "raison": "mot clé changé (nuance) peut / peut,peut",
+   "coupee": "Lorsqu’un proche resté en France ne parvient plus à contacter un voyageur après une catastrophe, il peut commencer par vérifier les informations disponibles sur France Diplomatie. Il peut aussi tenter de joindre l’établissement où cette personne devait séjourner."
+  },
+  {
+   "slug": "catastrophe-naturelle-assurance-indemnisation",
+   "raison": "mot clé changé (si) s'il,si / si",
+   "coupee": "Ce délai est fixé par l'article L. 125-2 du Code des assurances. Passé ce délai, l'assureur ne peut opposer une déchéance que si le contrat la prévoit. Il doit aussi prouver que le retard lui a causé un préjudice. Elle est exclue en cas fortuit ou de force majeure."
+  },
+  {
+   "slug": "catastrophe-naturelle-assurance-indemnisation",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "slug": "catastrophe-naturelle-assurance-indemnisation",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "slug": "checklist-kit-urgence-72h",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "slug": "checklist-kit-urgence-72h",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "slug": "checklist-sac-evacuation",
+   "raison": "mot clé changé (ne) sans / pas,sans",
+   "coupee": "Dans un sac d’évacuation, mettez vos médicaments et vos ordonnances. Ajoutez les copies de vos papiers et de l’argent liquide. Prévoyez aussi une lampe, une radio, votre téléphone et son chargeur. N’oubliez pas de l’eau pour la route, au moins 1,5 L par personne. Des aliments sans cuisson et des vêtements chauds sont aussi nécessaires."
+  },
+  {
+   "slug": "cheminee-poele-tirage-feu-conduit",
+   "raison": "mot clé changé (nuance) peut / doit,peut",
+   "coupee": "L’article R1331-71 impose un ramonage annuel. Certains arrêtés préfectoraux ou règlements sanitaires départementaux imposent deux passages par an. L’un de ces passages doit avoir lieu pendant la période de chauffe. Vérifiez l’arrêté applicable à votre commune. L’assureur peut refuser l’indemnisation en cas de défaut d’entretien."
+  },
+  {
+   "slug": "commerce-tpe-coupure-prolongee-preparer",
+   "raison": "mots ajoutés : inclu, ajout",
+   "coupee": "Identifiez les activités qui ne peuvent pas s’arrêter. Prévoyez pour chacune une solution sans électricité ni internet. Ces solutions incluent : sauvegardes hors ligne, caisse et facturation papier, fond de caisse en espèces. Ajoutez une procédure d’arrêt des machines et un plan pour les produits frais."
+  },
+  {
+   "slug": "communiquer-sans-reseau",
+   "raison": "mot clé changé (si)  / seulement",
+   "coupee": "L'Arcep fixe la bande à 446,0-446,2 MHz. La puissance y est limitée à 0,5 W. L'antenne doit être fixe et non démontable. Un appareil dépassant ces limites n'est pas autorisé sur cette bande. Cela vaut même pour un radioamateur. Sa licence ouvre seulement d'autres bandes."
+  },
+  {
+   "slug": "confinement-que-faire",
+   "raison": "mot clé changé (nuance) particulier / ",
+   "coupee": "Les établissements scolaires mettent en œuvre un PPMS. Ce plan prévoit la mise à l'abri des élèves. Il prévoit aussi leur prise en charge jusqu'à la fin de l'alerte. Vous exposer à l'extérieur pour les rejoindre les mettrait en danger. Cela encombrerait aussi les accès pour les secours."
+  },
+  {
+   "slug": "convulsions-febriles-enfant",
+   "raison": "mot clé changé (si) a moins,si,si / a moins,si,si,si,si,si",
+   "coupee": "L’Assurance maladie recommande un appel immédiat. Appelez notamment si l’enfant a moins de 1 an. Appelez aussi si l’enfant a plus de 5 ans. Appelez si les convulsions durent au moins 15 minutes. Appelez si elles se répètent dans les 24 heures. Appelez si elles touchent un seul côté du corps."
+  },
+  {
+   "slug": "coupure-eau-que-faire",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "slug": "coupure-electricite-que-faire",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "slug": "coupure-electricite-que-faire",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "slug": "coupure-electricite-que-faire",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "slug": "crise-asthme-difficulte-respiratoire",
+   "raison": "pas coupée",
+   "coupee": "Utilisez le SMS si parler vous mettrait en danger."
+  },
+  {
+   "slug": "crise-asthme-difficulte-respiratoire",
+   "raison": "pas coupée",
+   "coupee": "Ne prêtez jamais votre inhalateur à une autre personne."
+  },
+  {
+   "slug": "crise-asthme-difficulte-respiratoire",
+   "raison": "pas coupée",
+   "coupee": "N'attendez pas l'effet du traitement de secours."
+  },
+  {
+   "slug": "crise-asthme-difficulte-respiratoire",
+   "raison": "pas coupée",
+   "coupee": "Consultez rapidement, même en dehors d'une crise."
+  },
+  {
+   "slug": "crise-epilepsie-convulsions",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "slug": "crise-humanitaire-eau-hygiene-cholera",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "slug": "cueillette-plantes-champignons-intoxication",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "slug": "cyberattaque-banque-que-faire-se-preparer",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "slug": "cyberattaque-dangers-vie-sante",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "slug": "cyberattaque-dangers-vie-sante",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "slug": "cyberattaque-dangers-vie-sante",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "slug": "cyberattaque-distributeurs-supermarches-essence",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "slug": "cyberattaque-que-faire",
+   "raison": "mot clé changé (obligation) recommande / recommande,recommande",
+   "coupee": "Payer ne garantit pas la récupération des données. Payer finance les groupes criminels. Payer peut vous désigner comme une cible solvable pour de futures attaques. La CNIL et l'ANSSI recommandent de signaler l'incident. Elles recommandent aussi de restaurer les données à partir d'une sauvegarde saine."
+  },
+  {
+   "slug": "cyclone-que-faire",
+   "raison": "mot clé changé (ne) ne,pas,pas,pas,sans / pas,pas,pas,sans",
+   "coupee": "Après un cyclone, l'eau du réseau peut être contaminée. Des infiltrations d'eaux usées ou de produits chimiques en sont la cause. Faites-la bouillir 5 minutes à gros bouillons si vous n'avez pas d'eau en bouteille. L'ébullition n'élimine pas les pollutions chimiques. Suivez alors les consignes de l'ARS. N'utilisez pas cette eau pour les biberons sans instruction de l'ARS."
+  },
+  {
+   "slug": "dangers-cyberattaques-consequences",
+   "raison": "mot clé changé (ne) aucun,ne,sans / aucun,ne,ne,pas",
+   "coupee": "Si aucun réseau ne fonctionne, demandez à quelqu'un de transmettre l'alerte. Il doit le faire depuis un lieu accessible et sûr. Ne laissez pas seule une victime qui a besoin d'être surveillée. Suivez les indications locales sur les points de secours ouverts."
+  },
+  {
+   "slug": "dates-peremption-dlc-ddm-stock-alimentaire",
+   "raison": "mot clé changé (ne) ne,ne,pas,pas,sans / ne,ne,ne,pas,pas,pas",
+   "coupee": "Une boîte bombée peut signaler une fermentation bactérienne. Elle peut aussi indiquer une production de gaz par Clostridium botulinum. Ne l'ouvrez pas. Ne la goûtez pas. Rapportez-la en déchetterie ou au point de collecte prévu. Ne la jetez pas avec les ordures ménagères."
+  },
+  {
+   "slug": "dechets-menagers-interruption-collecte",
+   "raison": "mot clé changé (ne) ne,pas,pas,sans / ne,ne,pas,pas,pas",
+   "coupee": "En pratique, toutes les communes ne proposent pas encore de solution de collecte ou de compostage. Si la vôtre n'en dispose pas, conservez les biodéchets dans un contenant fermé et aéré. Vous pouvez aussi les composter si vous avez un jardin. Ne les mêlez pas aux ordures résiduelles."
+  },
+  {
+   "slug": "dechets-menagers-interruption-collecte",
+   "raison": "mot clé changé (obligation)  / interdit,interdit",
+   "coupee": "Le règlement de copropriété interdit le stockage des ordures dans les halls, cages d'escalier et passages communs. Le règlement sanitaire départemental interdit aussi ce stockage. En cas d'interruption prolongée, contactez le syndic pour connaître l'emplacement temporaire autorisé. Vous éviterez une amende pour trouble de voisinage et un risque d'incendie, sous peine d'amende."
+  },
+  {
+   "slug": "degagement-urgence-victime-danger-immediat",
+   "raison": "mots ajoutés : tirez, garde",
+   "coupee": "En cas de suspicion de lésion de la colonne cervicale, le dégagement d'urgence se fait en tirant sur les vêtements. Vous tirez au niveau des épaules. Vous gardez la tête dans l'axe du tronc. Ce dégagement se fait uniquement si le danger ne peut pas être supprimé autrement."
+  },
+  {
+   "slug": "degagement-urgence-victime-danger-immediat",
+   "raison": "mot clé changé (ne) sans / ne,pas",
+   "coupee": "Le massage cardiaque doit commencer dans les secondes après l'arrêt. Il ne faut pas attendre un brancard ou un plan dur parfait. Le sol ou un tapis ferme suffisent. Chaque minute de retard réduit de 10 % les chances de survie."
+  },
+  {
+   "slug": "dengue-chikungunya-outre-mer",
+   "raison": "chiffres changés",
+   "coupee": "Le paracétamol peut être utilisé pour la fièvre et les douleurs. La dose usuelle ne dépasse pas 3 g par jour chez l'adulte de 50 kg ou plus. Aucun avis médical n'est nécessaire dans ce cas. La dose est adaptée au poids pour les adultes de moins de 50 kg. Respectez la posologie indiquée sur la boîte. Vérifiez qu'aucun autre médicament n'en contient."
+  },
+  {
+   "slug": "dengue-chikungunya-outre-mer",
+   "raison": "mot clé changé (ne) jamais,pas / jamais,ne,pas,pas",
+   "coupee": "En France, le vaccin Dengvaxia n'est pas recommandé pour certaines personnes. Il ne l'est pas pour celles n'ayant jamais été infectées par la dengue. Un risque d'aggravation existe en cas d'infection ultérieure. La vaccination doit être décidée par un médecin après sérologie. Cela respecte les recommandations de la HAS."
+  },
+  {
+   "slug": "deshydratation-severe-adulte-enfant",
+   "raison": "morceau de phrase",
+   "coupee": "Une SRO reconstituée se conserve au réfrigérateur. Elle doit être jetée après 24 heures. Ou après la durée indiquée par le fabricant si elle est plus courte. Au-delà, la solution peut se contaminer. Elle peut provoquer une infection digestive."
+  },
+  {
+   "slug": "detecteur-de-fumee",
+   "raison": "mot clé changé (ne) jamais / jamais,ne",
+   "coupee": "Le monoxyde de carbone a une densité proche de celle de l’air. Il se diffuse dans tout le logement. Placez tout appareil à combustion à l’extérieur. Placez-le loin des portes, fenêtres et prises d’air. Ne le placez jamais sous un auvent fermé."
+  },
+  {
+   "slug": "diarrhee-vomissements-rehydratation-orale",
+   "raison": "chiffres changés",
+   "coupee": "Si une déshydratation grave apparaît, faites appeler le 15. Si des troubles de la conscience apparaissent, faites appeler le 15. Vous pouvez aussi appeler le 18 ou le 112. Par SMS, appelez le 114 si vous êtes sourd ou malentendant. Appelez aussi le 114 si parler vous mettrait en danger."
+  },
+  {
+   "slug": "diarrhee-vomissements-rehydratation-orale",
+   "raison": "mots ajoutés : appli, regle, risqu",
+   "coupee": "Une SRO reconstituée se conserve au réfrigérateur. Elle doit être jetée après 24 heures. La même règle s'applique après la durée indiquée par le fabricant si elle est plus courte. Au-delà, la solution peut se contaminer. Elle risque de provoquer une infection digestive."
+  },
+  {
+   "slug": "doigt-coince-porte-ongle-ecrase",
+   "raison": "morceau de phrase",
+   "coupee": "Consultez notamment si l'hématome sous l'ongle nécessite une évacuation. C'est le cas chez un enfant de moins de 12 ans. Consultez aussi si la douleur reste intense. Consultez aussi si la personne est diabétique. La même consigne s'applique si elle est immunodéprimée. Consultez si elle a une artériopathie des membres inférieurs. Consultez enfin si elle est insuffisamment protégée contre le tétanos."
+  },
+  {
+   "slug": "douleur-abdominale-aigue-signes-graves",
+   "raison": "longueur",
+   "coupee": "Une douleur abdominale brutale peut survenir chez une femme enceinte. Elle peut révéler une grossesse extra-utérine. Elle peut aussi révéler une pré-éclampsie. Elle peut aussi révéler un hématome rétro-placentaire. C'est une urgence obstétricale. Elle impose un appel immédiat au 15. Vous pouvez aussi appeler le 112. N'attendez pas de saignement pour appeler."
+  },
+  {
+   "slug": "droit-de-retrait-catastrophe-intemperies",
+   "raison": "mot clé changé (si) si,si / si",
+   "coupee": "Oui, si vous avez un motif raisonnable de penser que votre travail présente un danger grave et imminent. Ce danger menace votre vie ou votre santé. Les postes exposés à une tempête, une crue ou un incendie sont concernés."
+  },
+  {
+   "slug": "eau-contamination-chimique-metaux",
+   "raison": "mot clé changé (ne) ne,ni,pas / ne,ne,pas,pas",
+   "coupee": "Les pastilles de chlore, les filtres à charbon et les lampes UV ne retiennent pas les métaux lourds dissous. Ils ne retiennent pas non plus les nitrates. Seule une source d'eau de remplacement déclarée potable permet de confirmer la sécurité. Une analyse par un laboratoire agréé est aussi valable."
+  },
+  {
+   "slug": "eau-pluie-recuperation-usages-sanitaires",
+   "raison": "mot clé changé (obligation)  / obligatoire",
+   "coupee": "Le lavage du linge à l'eau de pluie nécessite une qualité de type A+. Ce type inclut un traitement adapté et un suivi analytique. Une déclaration en mairie est aussi obligatoire. Sans ces conditions, réservez l'eau de pluie aux chasses d'eau. Utilisez-la aussi pour l'arrosage et le nettoyage des sols."
+  },
+  {
+   "slug": "eau-puits-source-potabilite-risques",
+   "raison": "mot clé changé (nuance) peuvent / peut,peuvent",
+   "coupee": "Un puits est un espace confiné. Le dioxyde de carbone et le sulfure d'hydrogène peuvent s'accumuler. Cela peut provoquer une perte de connaissance immédiate. Faites appel à un professionnel équipé. Ne tentez jamais de secourir une personne inconsciente dans un puits sans appareil respiratoire."
+  },
+  {
+   "slug": "eau-robinet-non-potable-alerte-ars",
+   "raison": "mot clé changé (nuance) peut,peut / peut,peut,peuvent",
+   "coupee": "Lorsque l’eau présente un risque pour la santé, le préfet peut imposer des mesures d’urgence. Ces mesures peuvent être la restriction d’usage ou l’interruption de la distribution. Dans les cas microbiologiques les plus graves, une interdiction de consommation peut être prononcée."
+  },
+  {
+   "slug": "eaux-usees-refoulement-egouts",
+   "raison": "mot clé changé (nuance)  / peut",
+   "coupee": "Le tétanos se contracte par contamination d'une plaie. Cette contamination peut venir de la terre ou de matières fécales. Si vous n’êtes pas à jour de vos rappels, consultez rapidement un médecin. Si la date de votre dernier rappel est incertaine, consultez aussi un médecin. Il évaluera la nécessité d’un rappel antitétanique. Selon la plaie, une injection d’immunoglobulines pourra être nécessaire."
+  },
+  {
+   "slug": "electrocution-accident-electrique",
+   "raison": "longueur",
+   "coupee": "Si vous ne pouvez pas couper le courant, suivez ces consignes. Ces consignes sont seulement pour un accident domestique en basse tension. L’accident concerne une prise, un appareil ou une rallonge. L’endroit où se trouve la victime doit être sec. Écartez le conducteur ou dégagez la victime avec un objet sec non conducteur. Vous pouvez utiliser du bois ou du plastique comme objet. Isolez-vous du sol pendant l’intervention. Ne saisissez jamais la victime à mains nues."
+  },
+  {
+   "slug": "emeutes-violences-urbaines-couvre-feu",
+   "raison": "mot clé changé (ne) ne,pas / ne,ne,pas,pas",
+   "coupee": "Chaque arrêté préfectoral ou municipal définit ses propres exceptions. Ces exceptions concernent les soins, le travail, l'assistance à personne vulnérable. Il définit aussi le justificatif accepté. Lisez l'arrêté lui-même, disponible en préfecture et en mairie. Ne consultez pas un modèle en ligne. Il pourrait ne pas correspondre à la mesure en vigueur."
+  },
+  {
+   "slug": "enfant-chute-fenetre-balcon-prevention",
+   "raison": "mot clé changé (nuance) notamment / doivent,notamment",
+   "coupee": "Le 17 juin 2010, la Commission de la sécurité des consommateurs a rendu un avis. Cet avis concernait la sécurité des fenêtres et des balcons. Elle recommandait notamment des entrebâilleurs. Ils doivent être installés hors de portée des enfants. Ils s'installent sur les fenêtres en bois. L'ouverture est limitée à moins de 11 cm."
+  },
+  {
+   "slug": "enfant-chute-fenetre-balcon-prevention",
+   "raison": "mot clé changé (si) a moins,sauf,si,si / a moins,sauf,si,si,si",
+   "coupee": "Si une fenêtre en étage a sa partie basse à moins de 90 cm du plancher. Une barre d’appui est alors prévue. Elle doit être située à au moins 1 mètre du plancher. Un élément de protection complémentaire est aussi prévu. Sauf si la fenêtre donne notamment sur un balcon, une terrasse ou une galerie."
+  },
+  {
+   "slug": "enfant-enferme-voiture-chaleur",
+   "raison": "mot clé changé (ne) jamais,ne,ne / jamais,jamais,ne,ne,ne",
+   "coupee": "À 25 °C extérieurs, l'habitacle peut dépasser 45 °C en moins d'une heure. C'est vrai même à l'ombre partielle. Les vitres entrouvertes ne ralentissent que très peu cette montée en température. Ne considérez jamais l'ombre comme une sécurité. Ne considérez jamais une vitre entrouverte comme une sécurité."
+  },
+  {
+   "slug": "enfant-enferme-voiture-chaleur",
+   "raison": "mot clé changé (nuance)  / doivent",
+   "coupee": "En France, la loi protège la personne qui brise une vitre pour extraire un enfant en danger imminent. L'article 122-7 du Code pénal exclut la responsabilité pénale en cas de nécessité. Les moyens employés doivent être proportionnés au danger."
+  },
+  {
+   "slug": "enfant-pendu-strangulation-accidentelle",
+   "raison": "mot clé changé (ne) sans / ne,pas",
+   "coupee": "Après une strangulation, une lésion des artères cervicales ou de la trachée peut se manifester secondairement. Maintenez la tête dans la position où elle se trouve. Ne la mobilisez pas. Laissez les secours évaluer la nécessité d'une immobilisation."
+  },
+  {
+   "slug": "enfant-pendu-strangulation-accidentelle",
+   "raison": "mot clé changé (si) s'il / s'il,si",
+   "coupee": "Surveillez l'enfant pendant au moins 24 heures après l'accident. Faites-le même s'il semble avoir complètement récupéré. Une douleur ou un gonflement du cou peut apparaître. Une difficulté à avaler ou une modification de la respiration peut aussi apparaître. Ces signes peuvent apparaître plusieurs heures après la compression. Ils nécessitent un retour immédiat aux urgences."
+  },
+  {
+   "slug": "entorse-luxation-traumatisme-articulaire",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "slug": "entorse-luxation-traumatisme-articulaire",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "slug": "entorse-luxation-traumatisme-articulaire",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "slug": "entraide-voisins-crise",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "slug": "eruption-volcanique-que-faire",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "slug": "etouffement-adulte-enfant",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "slug": "evacuation-personne-mobilite-reduite",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "slug": "evacuation-personne-mobilite-reduite",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "slug": "feu-de-foret-que-faire",
+   "raison": "mots ajoutés : utili, eleme",
+   "coupee": "Prévoyez également de l'eau en bouteille pour boire et humidifier les linges. Prévoyez aussi un linge humide à portée de main. Utilisez-le pour vous couvrir le nez et la bouche si la fumée pénètre. La fumée d'incendie de forêt contient du monoxyde de carbone et des particules fines. Ces éléments peuvent être mortels en quelques minutes dans une pièce non protégée."
+  },
+  {
+   "slug": "fievre-adulte-enfant-mesures-surveillance",
+   "raison": "mots ajoutés : envoy, met, possi, pouve",
+   "coupee": "En présence de troubles de la conscience, de difficultés respiratoires ou de taches violacées, appelez le 15, le 18 ou le 112. Vous pouvez aussi envoyer un SMS au 114. C'est possible si vous êtes sourd ou malentendant ou si parler vous met en danger."
+  },
+  {
+   "slug": "fievre-adulte-enfant-mesures-surveillance",
+   "raison": "morceau de phrase",
+   "coupee": "Une consultation est notamment nécessaire dans plusieurs cas. Si la fièvre persiste plus de deux jours chez un enfant de moins de deux ans. Si elle persiste plus de trois jours chez un enfant plus âgé. Ou si la fièvre réapparaît après avoir disparu depuis plus de 24 heures."
+  },
+  {
+   "slug": "fievre-nourrisson-moins-trois-mois",
+   "raison": "mot clé changé (nuance)  / doit",
+   "coupee": "L'ibuprofène est contre-indiqué chez le nourrisson de moins de 3 mois. Cela s'explique par le risque d'atteinte rénale et de complications infectieuses. Le paracétamol est le seul antipyrétique utilisable pour ce nourrisson. Il doit être pris à dose adaptée au poids réel et sur avis médical."
+  },
+  {
+   "slug": "fissures-batiment-risque-effondrement",
+   "raison": "mot clé changé (nuance) doit,peut / doit,peut,peut",
+   "coupee": "Signalez également la situation à votre mairie. Toute personne ayant connaissance d'une situation de péril doit la signaler au maire. Le maire peut engager une procédure de péril imminent. Il peut ordonner l'évacuation ou des travaux d'office si le danger est confirmé."
+  },
+  {
+   "slug": "fissures-batiment-risque-effondrement",
+   "raison": "mot clé changé (ne) sans / pas",
+   "coupee": "Déclarez le sinistre à votre assurance habitation dès que vous en avez connaissance. N'attendez pas une éventuelle reconnaissance de l'état de catastrophe naturelle. Si la commune fait l'objet d'un arrêté Cat Nat, une déclaration complémentaire est nécessaire. Elle doit être faite dans les 30 jours suivant sa publication au Journal officiel."
+  },
+  {
+   "slug": "fortes-chaleurs-travail",
+   "raison": "pas coupée",
+   "coupee": "Ce n'est pas seulement en orange ou rouge."
+  },
+  {
+   "slug": "fortes-chaleurs-travail",
+   "raison": "pas coupée",
+   "coupee": "Cela respecte le décret du 27 mai 2025."
+  },
+  {
+   "slug": "fortes-chaleurs-travail",
+   "raison": "pas coupée",
+   "coupee": "Un travailleur isolé victime d'un coup de chaleur peut perdre connaissance en quelques minutes sans pouvoir appeler."
+  },
+  {
+   "slug": "foule-mouvement-panique-ecrasement",
+   "raison": "pas coupée",
+   "coupee": "Rester allongé au sol dans une foule dense expose à un écrasement mortel par asphyxie."
+  },
+  {
+   "slug": "foule-mouvement-panique-ecrasement",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "slug": "fr-alert-que-faire",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "slug": "fracture-ouverte-fermee-immobilisation",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "slug": "fuite-gaz-odeur-gaz-que-faire",
+   "raison": "sans réponse",
+   "coupee": ""
+  }
+ ]
+}
