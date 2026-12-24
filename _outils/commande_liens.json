@@ -1,11 +1,20 @@
 {
- "id": "2026-12-24-n1",
+ "id": "2026-12-24-n2",
  "lire": [
-  {"url": "https://www.service-public.gouv.fr/particuliers/actualites", "mots": "décembre 2026|novembre 2026", "limite": 30, "large": 160},
-  {"url": "https://www.service-public.gouv.fr/abonnements/rss/actu-actu-part.rss", "mots": "<title>|title", "limite": 40, "large": 160},
-  {"url": "https://www.georisques.gouv.fr/actualites", "mots": "2026", "limite": 12, "large": 160},
-  {"url": "https://sante.gouv.fr/actualites/", "mots": "2026", "limite": 12, "large": 160},
-  {"url": "https://www.ecologie.gouv.fr/actualites", "mots": "2026", "limite": 12, "large": 160},
-  {"url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites", "mots": "2026|décembre|novembre", "limite": 12, "large": 160}
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/actualites",
+   "liens": "janvier 2027|plateforme pour constater|Dossier médical|décembre 2026",
+   "limite": 10
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/actualites",
+   "liens": "neige|verglas|climat|risque",
+   "limite": 10
+  },
+  {
+   "url": "https://sante.gouv.fr/actualites/",
+   "liens": "fête|Noël|Nouvel An|hiver",
+   "limite": 6
+  }
  ]
 }

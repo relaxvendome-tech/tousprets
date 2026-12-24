@@ -84,7 +84,7 @@ def plan(q, limite=60):
 
 
 def extraits(q):
-    """Passages d'une page ou d'un PDF public autour des mots demandés (large : signes gardés de chaque côté ; limite : nombre de passages)."""
+    """Passages d'une page ou d'un PDF public autour des mots demandés (large : signes gardés de chaque côté ; limite : nombre de passages ; liens : rend plutôt les liens dont le texte contient ces mots)."""
     import io; large, limite = q.get('large', 160), q.get('limite', 14)
     b = urllib.parse.urlparse(q['url']); rp = urllib.robotparser.RobotFileParser()
     try:
@@ -95,6 +95,9 @@ def extraits(q):
         with urllib.request.urlopen(urllib.request.Request(urllib.parse.quote(q['url'], safe=":/?&=%#+,;@!$'()*~[]-._"), headers={'User-Agent': AGENT}), timeout=60) as f: x = f.read(40_000_000)
         if x[:4] == b'%PDF':
             import pypdf; t = ' '.join(p.extract_text() or '' for p in pypdf.PdfReader(io.BytesIO(x)).pages[:q.get('pages', 80)])
+        elif q.get('liens'):  # les liens dont le texte contient ces mots
+            A = [(re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', t))).strip(), urllib.parse.urljoin(q['url'], html.unescape(h))) for h, t in re.findall(r'<a\b[^>]*?href="([^"]+)"[^>]*>(.*?)</a>', x.decode('utf-8', 'ignore'), re.S | re.I)]
+            return {'url': q['url'], 'passages': list(dict.fromkeys('%s → %s' % (t[:140], h) for t, h in A if re.search(q['liens'], t, re.I)))[:limite]}
         else: t = html.unescape(re.sub(r'<[^>]+>', ' ', re.sub(r'<(script|style|nav|footer|header).*?</\1>', ' ', x.decode('utf-8', 'ignore'), flags=re.S | re.I)))
     except Exception as e: return {'url': q['url'], 'erreur': str(e)[:120]}
     t = re.sub(r'\s+', ' ', t); L, fin = [], -1
