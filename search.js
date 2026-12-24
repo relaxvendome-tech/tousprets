@@ -6,12 +6,13 @@
   var data = null, results = [];
   function norm(s) { return ' ' + (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').replace(/\bblack out/g, 'blackout') + ' '; }
   function texte(p) { return norm(p.t + ' ' + p.d + ' ' + p.k + ' ' + (p.u || '').replace('.html', '')); }
+  var attente = null;
+  /* Un seul téléchargement à la fois ; un échec n'est pas retenu, la frappe suivante réessaie. */
   function load(cb) {
     if (data) return cb();
-    fetch('search-index.json').then(function (r) { return r.json(); }).then(function (j) {
-      data = j;
-      cb();
-    }).catch(function () { data = []; cb(); });
+    if (!attente) attente = fetch('search-index.json').then(function (r) { if (!r.ok) throw 0; return r.json(); })
+      .then(function (j) { data = j; }).catch(function () {}).then(function () { attente = null; });
+    attente.then(cb);
   }
   var SYN = {courant:'electricite coupure', panne:'coupure', blackout:'coupure electricite', tremblement:'seisme', incendie:'feu', flamme:'feu',
     nucleaire:'iode', radioactif:'iode nucleaire', ouragan:'cyclone', typhon:'cyclone', chaleur:'canicule', froid:'vague', neige:'froid voiture',
@@ -68,9 +69,11 @@
   var dit = document.createElement('p');
   dit.className = 'sr'; dit.setAttribute('role', 'status'); form.appendChild(dit);
   function esc(s) { return s.replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function message(h, annonce) { list.innerHTML = '<li class="none">' + h + '</li>'; list.hidden = false; dit.textContent = annonce; }
   function render() {
-    results = find(input.value);
     if (!input.value.trim()) { list.hidden = true; list.innerHTML = ''; dit.textContent = ''; return; }
+    if (!data) return message('La recherche n’a pas pu charger. Vérifiez la connexion, puis retapez, ou ouvrez <a href="urgence.html">Que faire ?</a>.', 'La recherche n’a pas pu charger.');
+    results = find(input.value);
     list.innerHTML = results.length ? results.map(function (p) {
       var u = /^[a-z0-9-]+\.html(#[\w-]*)?$/i.test(p.u || '') ? p.u : 'tous-les-guides.html';
       return '<li><a href="' + esc(u) + '"><em class="sr-cat">' + esc(p.c || '') + '</em><strong>' + esc(p.t) + '</strong><span>' + esc(p.d) + '</span></a></li>';
@@ -78,13 +81,13 @@
     list.hidden = false;
     dit.textContent = results.length > 1 ? results.length + ' résultats. Touche Tabulation pour les parcourir.' : results.length ? '1 résultat.' : 'Aucun guide trouvé.';
   }
-  input.addEventListener('input', function () { load(render); });
+  input.addEventListener('input', function () { if (!data && input.value.trim()) message('Recherche en cours…', 'Recherche en cours.'); load(render); });
   input.addEventListener('focus', function () { if (input.value) load(render); });
   form.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !list.hidden) { e.preventDefault(); input.focus(); list.hidden = true; dit.textContent = ''; } });
   document.addEventListener('click', function (e) { if (!form.contains(e.target)) list.hidden = true; });
   form.addEventListener('submit', function (e) {
     e.preventDefault();
-    load(function () { results = find(input.value); if (results[0]) location.href = results[0].u; else render(); });
+    load(function () { results = data ? find(input.value) : []; if (results[0]) location.href = results[0].u; else render(); });
   });
   var q = new URLSearchParams(location.search).get('q');
   if (q) { input.value = q; load(render); }

@@ -38,7 +38,22 @@ def ecouter_tableau(nav):
         "[...document.querySelectorAll('main section[id]:not(#sources):not(#faq):not(#voir-aussi) tbody tr')].every(r=>lu.some(t=>t.startsWith(r.cells[0].textContent.trim()+' : ')))"))
     c.close()
 
-TESTS = [recherche, lien_preparation, ecouter_tableau]
+def recherche_reseau(nav):
+    c = nav.new_context(viewport={'width': 360, 'height': 740}, service_workers='block'); g = c.new_page()
+    n = []
+    g.route('**/search-index.json', lambda r: (n.append(1), r.abort() if len(n) == 1 else r.continue_()))
+    g.goto(B + 'urgence.html'); g.wait_for_function('window.TPSearch')
+    g.fill('#q', 'malaise'); g.wait_for_timeout(500)
+    t = g.inner_text('.search-res')
+    ok('réseau coupé : la recherche dit qu’elle n’a pas chargé', 'pas pu charger' in t, t[:80])
+    g.fill('#q', ''); g.fill('#q', 'malaise'); g.wait_for_timeout(800)
+    ok('réseau revenu : la recherche réessaie et trouve', g.locator('.search-res a').count() > 0)
+    g.goto(B + 'urgence.html'); g.wait_for_function('window.TPSearch'); n.clear(); n.append(1)
+    g.locator('#q').press_sequentially('malaise', delay=5); g.wait_for_timeout(800)
+    ok('une seule demande de la liste pendant la frappe', len(n) == 2, len(n) - 1)
+    c.close()
+
+TESTS = [recherche, lien_preparation, ecouter_tableau, recherche_reseau]
 if __name__ == '__main__':
     with sync_playwright() as p:
         nav = p.chromium.launch()
