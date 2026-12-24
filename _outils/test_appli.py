@@ -30,7 +30,15 @@ def lien_preparation(nav):
        g.evaluate("!!document.querySelector('#screen-prep.active')"))
     c.close()
 
-TESTS = [recherche, lien_preparation]
+def ecouter_tableau(nav):
+    c = nav.new_context(viewport={'width': 360, 'height': 740}, service_workers='block'); g = c.new_page()
+    g.add_init_script("window.lu=[];window.SpeechSynthesisUtterance=function(t){this.text=t};Object.defineProperty(window,'speechSynthesis',{value:{speak:u=>lu.push(u.text),cancel(){},getVoices:()=>[]}})")
+    g.goto(B + 'black-out-que-faire.html'); g.click('.tp-listen')
+    ok('Écouter ce guide : les lignes des tableaux sont lues', g.evaluate(
+        "[...document.querySelectorAll('main section[id]:not(#sources):not(#faq):not(#voir-aussi) tbody tr')].every(r=>lu.some(t=>t.startsWith(r.cells[0].textContent.trim()+' : ')))"))
+    c.close()
+
+TESTS = [recherche, lien_preparation, ecouter_tableau]
 if __name__ == '__main__':
     with sync_playwright() as p:
         nav = p.chromium.launch()
