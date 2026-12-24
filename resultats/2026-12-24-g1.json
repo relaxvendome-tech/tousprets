@@ -1,0 +1,41 @@
+{
+ "id": "2026-12-24-g1",
+ "tests": [],
+ "plans": [
+  {
+   "site": "https://www.fondsdegarantie.fr",
+   "lues": 122,
+   "trouvees": [
+    "https://www.fondsdegarantie.fr/victime-dun-accident-de-la-circulation-en-france-cause-par-un-vehicule-motorise",
+    "https://www.fondsdegarantie.fr/victime-circulation-etranger",
+    "https://www.fondsdegarantie.fr/victime-accident-chasse",
+    "https://www.fondsdegarantie.fr/un-accident-circulation-international"
+   ]
+  }
+ ],
+ "lectures": [
+  {
+   "url": "https://www.fondsdegarantie.fr/",
+   "passages": [
+    "un accident de chasse → https://www.fondsdegarantie.fr/victime-accident-chasse",
+    "Formulaire d'indemnisation des victimes d'accidents de la circulation → https://www.fondsdegarantie.fr/sites/default/files/documents/2026-06/Forumlaire%20de%20demande%20d%27indemnisation%20CIRCU%20-%20Victime.pdf"
+   ]
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2693",
+   "signes": 6141,
+   "debut": " Le bail (ou contrat de location) peut-il interdire les animaux dans le logement ? | Service Public Javascript est desactivé dans votre navigateur. Ajouter à me",
+   "passages": []
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19460",
+   "signes": 17855,
+   "debut": " Vitesse au volant | Service Public Javascript est desactivé dans votre navigateur. Ajouter à mes favoris Focus Partager la page Facebook X Linkedin Courriel Co",
+   "passages": []
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/N19129",
+   "erreur": "HTTP Error 404: Not Found"
+  }
+ ]
+}
