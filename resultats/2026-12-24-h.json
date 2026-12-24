@@ -1,0 +1,248 @@
+{
+ "id": "2026-12-24-h",
+ "guides": {
+  "plomb-saturnisme-enfant-logement-ancien": {
+   "modele": "step-3.7-flash",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Lavez les mains des enfants avant les repas et au retour de l’extérieur, coupez leurs ongles court, lavez régulièrement jouets et tétines.",
+     "corrigee": "Lavez les mains des enfants avant les repas et au retour de l’extérieur, coupez leurs ongles courts, lavez régulièrement jouets et tétines.",
+     "raison": "Accord de l'adjectif \"court\" avec le nom masculin pluriel \"ongles\"."
+    }
+   ],
+   "contradictions": [
+    {
+     "phrase_a": "Demander le constat de risque d’exposition au plomb (CREP), obligatoire lors de la vente ou de la location d’un logement construit avant le 1er janvier 1949 ( ministère chargé de la Santé ).",
+     "phrase_b": "Le constat de risque d’exposition au plomb est un diagnostic obligatoire lors de la vente ou de la location d’un logement construit avant 1949.",
+     "raison": "Les deux phrases indiquent des dates limites différentes pour l'obligation du CREP, incompatibles entre elles."
+    }
+   ]
+  },
+  "poids-neige-toiture-danger": {
+   "modele": "step-3.7-flash",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "premiers-secours-chien-chat-urgence": {
+   "modele": "step-3.7-flash",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Une modification importante du comportement, une faiblesse inhabituelle ou un refus persistant de s'alimenter peut également nécessiter une consultation.",
+     "corrigee": "Une modification importante du comportement, une faiblesse inhabituelle ou un refus persistant de s'alimenter peuvent également nécessiter une consultation.",
+     "raison": "Accord du verbe avec un sujet pluriel (trois éléments coordonnés par « ou »)."
+    }
+   ],
+   "contradictions": [
+    {
+     "phrase_a": "Résumé de cette fiche ; en danger immédiat, appelez le 112 .",
+     "phrase_b": "Le 15, le 18 et le 112 ne traitent pas les urgences animales, et le Centre antipoison animal et environnemental de l'Ouest (CAPAE-Ouest) est joignable pour les intoxications, mais pas pour les urgences médicales ou chirurgicales.",
+     "raison": "Consigne incompatible pour une urgence vétérinaire : le résumé conseille d'appeler le 112, mais le texte indique qu'il ne traite pas les urgences animales."
+    }
+   ]
+  },
+  "que-mettre-dans-un-kit-d-urgence": {
+   "modele": "step-3.7-flash",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Résumé de cette fiche ; en danger immédiat, appelez le 112 .",
+     "corrigee": "Résumé de cette fiche : en danger immédiat, appelez le 112.",
+     "raison": "Point-virgule remplacé par deux-points, espace en trop avant le point final supprimé."
+    },
+    {
+     "phrase": "Un peu d' argent liquide",
+     "corrigee": "Un peu d'argent liquide",
+     "raison": "Espace en trop entre l'apostrophe et le mot 'argent' supprimé."
+    },
+    {
+     "phrase": "L' appli Tous prêts calcule l'eau et la nourriture pour votre foyer.",
+     "corrigee": "L'appli Tous prêts calcule l'eau et la nourriture pour votre foyer.",
+     "raison": "Espace en trop entre l'apostrophe et le mot 'appli' supprimé."
+    },
+    {
+     "phrase": "Pour les quantités par foyer, voir la liste complète du kit de survie 72h .",
+     "corrigee": "Pour les quantités par foyer, voir la liste complète du kit de survie 72h.",
+     "raison": "Espace en trop avant le point final supprimé."
+    },
+    {
+     "phrase": "utilisable hors ligne .",
+     "corrigee": "utilisable hors ligne.",
+     "raison": "Espace en trop avant le point final supprimé."
+    }
+   ],
+   "contradictions": []
+  },
+  "relayer-kit-urgence-mairie-ecole-association": {
+   "modele": "step-3.7-flash",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Entraider penser aux voisins isolés",
+     "corrigee": "Pensez à entraider vos voisins isolés",
+     "raison": "Phrase incomplète sans verbe conjugué, incompréhensible"
+    },
+    {
+     "phrase": "Ne collectez pas de données personnelles pour la distribuer",
+     "corrigee": "Ne collectez pas de données personnelles pour les distribuer",
+     "raison": "Accord du pronom COD avec le nom « données » (féminin pluriel)"
+    }
+   ],
+   "contradictions": []
+  },
+  "reserve-communale-securite-civile": {
+   "modele": "step-3.7-flash",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Quelle différence existe-t-il entre un réserviste communal et un pompier volontaire ?",
+     "corrigee": "Quelle différence existe-t-elle entre un réserviste communal et un pompier volontaire ?",
+     "raison": "Accord du pronom inversé avec le nom féminin singulier « différence »"
+    }
+   ],
+   "contradictions": [
+    {
+     "phrase_a": "Les activités accomplies au titre de la réserve ne peuvent dépasser 15 jours ouvrables par année civile.",
+     "phrase_b": "Service Public précise également une limite de 24 heures par semaine.",
+     "raison": "Ces deux limites horaires pour les activités de réserviste sont incompatibles : 24h par semaine correspondent à plus de 15 jours ouvrables annuels."
+    }
+   ]
+  },
+  "s-informer-rumeurs-sans-internet": {
+   "modele": "step-3.7-flash",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "service-public.fr",
+     "corrigee": "service-public.gouv.fr",
+     "raison": "Adresse officielle incomplète, identique à celle citée dans le reste du guide."
+    },
+    {
+     "phrase": "Le système national comprend aussi les sirènes SAIP. Le signal national d'alerte comporte trois séquences modulées de 1 minute et 41 secondes, séparées par 5 secondes de silence. Mettez-vous immédiatement en sécurité et écoutez les consignes officielles. La fin de l'alerte est signalée par un son continu de 30 secondes.",
+     "corrigee": "Suppression de la deuxième occurrence de la phrase dans la FAQ FR-Alert",
+     "raison": "Phrase recopiée mot à mot dans une autre section du guide."
+    }
+   ],
+   "contradictions": []
+  },
+  "secours-mer-cross-196": {
+   "modele": "step-3.7-flash",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "signaux-detresse-sifflet-lampe-visuels": {
+   "modele": "step-3.7-flash",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Ne déclenchez pas de feu pour vous signaler en risque d'incendie",
+     "corrigee": "Ne déclenchez pas de feu pour vous signaler en cas de risque d'incendie",
+     "raison": "Formulation incorrecte, l'expression correcte est « en cas de risque »"
+    }
+   ],
+   "contradictions": []
+  },
+  "tensions-internationales-se-preparer": {
+   "modele": "step-3.7-flash",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "urgence-114-sms-sans-parler": {
+   "modele": "step-3.7-flash",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": [
+    {
+     "phrase_a": "Renvoyez votre SMS après une minute si aucune réponse",
+     "phrase_b": "Si aucune réponse ne vous parvient après une minute, renvoyez votre SMS si cela ne vous expose pas davantage.",
+     "raison": "Pour la même situation d'absence de réponse après une minute, la première consigne impose un renvoi systématique, la seconde le conditionne à l'absence de risque d'exposition supplémentaire."
+    }
+   ]
+  },
+  "vigicrues-carte-alerte-inondation": {
+   "modele": "step-3.7-flash",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "vigilance-meteo-orange-rouge": {
+   "modele": "step-3.7-flash",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  }
+ },
+ "echecs": {
+  "pollution-air-pic-pollution-que-faire": "ValueError None",
+  "preparation-catastrophe-naturelle": "ValueError None",
+  "produits-menagers-ne-jamais-melanger": "ValueError None",
+  "protections-hygiene-menstruelle-crise": "ValueError None",
+  "qualite-eau-baignade-danger-sanitaire": "ValueError None",
+  "questions-reponses-kit-urgence": "ValueError None",
+  "quitter-domicile-coupure-prolongee-ou-aller": "ValueError None",
+  "radio-a-piles-kit-urgence": "ValueError None",
+  "radioamateurs-adrasec-black-out": "ValueError None",
+  "radon-maison-risque": "ValueError None",
+  "rappel-produit-dangereux-rappelconso": "ValueError None",
+  "recharger-telephone-coupure-courant": "ValueError None",
+  "rechaud-camping-barbecue-risques-interieur": "ValueError None",
+  "reconnaissance-catastrophe-naturelle-mairie": "ValueError None",
+  "registre-communal-personnes-vulnerables": "ValueError None",
+  "regle-des-trois-survie": "ValueError None",
+  "renouveler-stock-kit-urgence-rotation": "ValueError None",
+  "reserve-nourriture-courses-habituelles": "ValueError None",
+  "reserves-alimentaires-allergies-regimes-specifiques": "ValueError None",
+  "restrictions-eau-secheresse-outre-mer": "ValueError None",
+  "retour-courant-apres-black-out-surtension": "ValueError None",
+  "retour-logement-apres-catastrophe": "ValueError None",
+  "retrait-gonflement-argiles-secheresse": "ValueError None",
+  "risque-suicidaire-aider-proche": "ValueError None",
+  "rupture-barrage-alerte-evacuation": "ValueError None",
+  "rupture-traitement-maladie-chronique": "ValueError None",
+  "sac-de-secours": "ValueError None",
+  "sac-urgence-croix-rouge-catakit": "ValueError None",
+  "saignement-nez-epistaxis": "ValueError None",
+  "sang-selles-vomissements-urgence": "ValueError None",
+  "sante-sans-internet-ordonnances-ameli": "ValueError None",
+  "sapin-noel-guirlandes-risque-incendie": "ValueError None",
+  "sargasses-risques-sante": "ValueError None",
+  "se-deplacer-sans-gps-coupure-internet": "ValueError None",
+  "se-proteger-cyberattaques-avant-crise": "ValueError None",
+  "secheresse-restrictions-eau-france": "ValueError None",
+  "securiser-portes-fenetres-vitres-brisees": "ValueError None",
+  "securite-plaisance-materiel-urgence-mer": "ValueError None",
+  "sepsis-infection-grave-signes-alerte": "ValueError None",
+  "sevrage-medicaments-alcool-risques": "ValueError None",
+  "signal-alerte-sirene": "ValueError None",
+  "soutien-psychologique-apres-catastrophe": "ValueError None",
+  "stockage-carburant-essence-gazole-securite": "ValueError None",
+  "stomie-materiel-soins-situation-crise": "ValueError None",
+  "submersion-marine-houle-cyclonique": "ValueError None",
+  "submersion-marine-tempete-cotiere-xynthia": "ValueError None",
+  "surdose-medicaments-opioides": "ValueError None",
+  "syndrome-bebe-secoue-symptomes-prevention": "ValueError None",
+  "telephone-hors-ligne-applis-cartes-documents": "ValueError None",
+  "temperature-logement-froid-personne-agee": "ValueError None",
+  "tempete-solaire-que-faire": "ValueError None",
+  "tetanos-plaie-souillee-vaccination": "ValueError None",
+  "toilettes-seches-hygiene-sans-eau": "ValueError None",
+  "torsion-testiculaire-douleur-urgence": "ValueError None",
+  "train-immobilise-plusieurs-heures-que-faire": "ValueError None",
+  "transport-matieres-dangereuses-accident": "ValueError None",
+  "traumatisme-abdominal-hemorragie-interne": "ValueError None",
+  "traumatisme-colonne-vertebrale": "ValueError None",
+  "traumatisme-cranien-chute": "ValueError None",
+  "travail-revenus-coupure-internet": "ValueError None",
+  "tri-dechets-crise-stockage-exterieur": "ValueError None",
+  "urgence-dentaire-dent-cassee-expulsee": "ValueError None",
+  "urgence-obstetricale-accouchement-imprevu": "ValueError None",
+  "verifier-qualite-eau-robinet-commune": "ValueError None",
+  "vigipirate-niveaux-consignes-citoyens": "ValueError None",
+  "violences-conjugales-familiales-urgence": "ValueError None",
+  "voiture-immobilisee-route-isolee-panne": "ValueError None"
+ }
+}
