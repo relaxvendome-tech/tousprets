@@ -62,7 +62,20 @@ def hors_ligne(nav):
     g.goto(B + 'page-jamais-vue.html'); ok('hors ligne : page absente annoncée clairement', 'pas disponible sans internet' in g.inner_text('h1'), g.inner_text('h1'))
     c.close()
 
-TESTS = [recherche, lien_preparation, ecouter_tableau, recherche_reseau, hors_ligne]
+def texte_200(nav):
+    for u in ['', 'urgence.html', 'tous-les-guides.html', 'kit-de-survie-72h.html', 'checklist-kit-urgence-72h.html', 'coupure-electricite-que-faire.html']:
+        c = nav.new_context(viewport={'width': 360, 'height': 740}, service_workers='block'); g = c.new_page()
+        s = c.new_cdp_session(g); s.send('Page.enable'); s.send('Page.setFontSizes', {'fontSizes': {'standard': 32, 'fixed': 26}})
+        g.goto(B + u); g.wait_for_timeout(1500 if not u else 300)
+        w = g.evaluate('document.documentElement.scrollWidth')
+        ok('texte à 200 %% sans défilement horizontal : /%s' % u, w <= 362, w)
+        croise = g.evaluate("""(()=>{const a=document.querySelector('header .site-head .brand, .topbar .brand');
+          const t=a&&(a.querySelector('.brand-n,.brand-name')||a).getBoundingClientRect();
+          return !!t&&[...document.querySelectorAll('.nav-toggle,#openSettings,#openEmergency')].some(b=>{const r=b.getBoundingClientRect();return r.width&&r.left<t.right-2&&r.right>t.left+2&&r.top<t.bottom-2&&r.bottom>t.top+2})})()""")
+        ok('texte à 200 %% : nom du site non recouvert : /%s' % u, not croise)
+        c.close()
+
+TESTS = [recherche, lien_preparation, ecouter_tableau, recherche_reseau, hors_ligne, texte_200]
 if __name__ == '__main__':
     with sync_playwright() as p:
         nav = p.chromium.launch()
