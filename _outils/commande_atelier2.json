@@ -1,107 +1,16 @@
 {
- "id": "2026-12-24-r3",
+ "id": "2026-12-24-l5",
  "moteur": "qwen",
- "mission": "rediger",
- "minutes": 90,
- "sujets": {
-  "compte-pirate-mail-reseaux-sociaux-que-faire": {
-   "sujet": "Compte piraté (boîte mail, Facebook, Instagram, WhatsApp) : comment s'en rendre compte, reprendre la main, prévenir ses contacts, porter plainte",
-   "pages": [
-    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/piratage-de-compte",
-    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/que-faire-en-cas-de-piratage-de-boite-mail",
-    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/que-faire-en-cas-de-piratage-de-compte-sur-les-reseaux-sociaux",
-    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/numerique/comment-bien-securiser-ses-comptes-reseaux-sociaux"
-   ]
-  },
-  "sextorsion-chantage-intime-que-faire": {
-   "sujet": "Chantage à la vidéo ou à la photo intime (sextorsion), vrai ou inventé : que faire, qui prévenir, comment protéger un adolescent",
-   "pages": [
-    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/sextorsion",
-    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/chantage-a-lordinateur-ou-a-la-webcam-pretendus-pirates",
-    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/mineurs/dis-non-sextorsion"
-   ]
-  },
-  "harcelement-scolaire-cyberharcelement-que-faire": {
-   "sujet": "Mon enfant est harcelé à l'école ou en ligne : signes, premiers gestes, école, 3018, plainte, ce qu'il faut garder comme preuve",
-   "pages": [
-    "https://www.service-public.gouv.fr/particuliers/vosdroits/F31985",
-    "https://www.service-public.gouv.fr/particuliers/vosdroits/F32239",
-    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/que-faire-en-cas-de-cyberharcelement-ou-harcelement-en-ligne",
-    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/harcelement-proteger-mineurs"
-   ]
-  },
-  "faux-support-technique-ecran-bloque": {
-   "sujet": "Écran bloqué avec un numéro à appeler (faux support technique Microsoft ou Apple) : que faire, comment débloquer, que faire si on a payé ou laissé prendre la main",
-   "pages": [
-    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/arnaques-au-faux-support-technique",
-    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/comment-reagir-en-cas-darnaque-au-faux-support-technique"
-   ]
-  },
-  "faux-rib-virement-frauduleux-que-faire": {
-   "sujet": "Faux RIB reçu par mail, virement envoyé à un escroc : que faire dans l'heure, banque, plainte, comment vérifier un RIB",
-   "pages": [
-    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/que-faire-en-cas-de-fraude-au-virement-ou-au-faux-rib"
-   ]
-  },
-  "arnaque-location-logement-vacances": {
-   "sujet": "Fausse annonce de location de logement ou de vacances : repérer l'arnaque avant de payer, que faire si on a payé ou envoyé ses papiers",
-   "pages": [
-    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/arnaques-location-immobiliere",
-    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/habitation/dossier-facile-proteger-documents-location"
-   ]
-  },
-  "arnaque-sentimentale-que-faire": {
-   "sujet": "Arnaque sentimentale en ligne (faux amoureux, brouteur) : repérer, arrêter, récupérer son argent, aider un proche qui n'y croit pas",
-   "pages": [
-    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/comment-reagir-en-cas-descroquerie-sentimentale"
-   ]
-  },
-  "agression-sexuelle-viol-que-faire": {
-   "sujet": "Viol ou agression sexuelle : que faire dans les premières heures, soins, preuves, plainte, aide, accompagner une victime",
-   "pages": [
-    "https://www.service-public.gouv.fr/particuliers/vosdroits/F1526",
-    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/comment-se-passe-depot-plainte-victime-violences-sexuelles-sexistes",
-    "https://www.masecurite.interieur.gouv.fr/fr/orientation-police/victime-temoin-violence-sexuelle-sexiste"
-   ]
-  },
-  "papiers-identite-perdus-voles-que-faire": {
-   "sujet": "Carte d'identité, passeport, permis ou carte grise perdus ou volés : déclarer, éviter l'usurpation d'identité, refaire ses papiers, à l'étranger",
-   "pages": [
-    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/perte-ou-vol-documents-officiels-identite",
-    "https://www.masecurite.interieur.gouv.fr/fr/orientation-police/perte-vol-carte-identite-passeport-permis-de-conduire-carte-grise"
-   ]
-  },
-  "chien-chat-perdu-que-faire": {
-   "sujet": "Chien ou chat perdu : que faire dans les premières heures, fichier I-CAD, fourrière, animal trouvé, animal volé, arnaques",
-   "pages": [
-    "https://www.i-cad.fr/articles/animal_perdu",
-    "https://www.i-cad.fr/articles/animal_trouve",
-    "https://www.i-cad.fr/articles/animal-vole-demarches-vol",
-    "https://agriculture.gouv.fr/lidentification-des-animaux-de-compagnie-une-obligation-legale-qui-les-protege"
-   ]
-  },
-  "voiture-volee-que-faire": {
-   "sujet": "Voiture, moto ou scooter volé : vérifier la fourrière, plainte, assurance, indemnisation, voiture retrouvée",
-   "pages": [
-    "https://www.service-public.gouv.fr/particuliers/vosdroits/F21138",
-    "https://www.service-public.gouv.fr/particuliers/vosdroits/F2692",
-    "https://www.masecurite.interieur.gouv.fr/fr/orientation-police/victime-vol-voiture-moto-scooter"
-   ]
-  },
-  "agression-rue-victime-temoin-que-faire": {
-   "sujet": "Agression dans la rue ou les transports : que faire quand on est victime ou témoin, se mettre à l'abri, appeler, certificat médical, plainte",
-   "pages": [
-    "https://www.service-public.gouv.fr/particuliers/vosdroits/F1524",
-    "https://www.masecurite.interieur.gouv.fr/fr/orientation-police/victime-temoin-violence-physique-verbale-psychologique",
-    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/securite-routiere-et-transport/prevention-violences-sexuelles-sexistes-transports-en-commun"
-   ]
-  },
-  "punaises-de-lit-que-faire": {
-   "sujet": "Punaises de lit : reconnaître, traiter sans produit dangereux, qui paie entre locataire et propriétaire, aide officielle",
-   "pages": [
-    "https://sante.gouv.fr/punaises-de-lit",
-    "https://www.ecologie.gouv.fr/politiques-publiques/punaises-lit-letat-vous-accompagne"
-   ]
-  }
- }
+ "mission": "langue",
+ "guides": [
+  "porter-plainte-comment-faire",
+  "logement-squatte-que-faire",
+  "arnaque-voix-clonee-ia-que-faire",
+  "delit-de-fuite-que-faire",
+  "demarchage-domicile-arnaques-que-faire",
+  "operation-tranquillite-vacances-absence",
+  "fraude-carte-bancaire-que-faire",
+  "violences-conjugales-preparer-depart"
+ ],
+ "minutes": 30
 }
