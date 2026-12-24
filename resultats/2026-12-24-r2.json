@@ -1,0 +1,968 @@
+{
+ "id": "2026-12-24-r2",
+ "guides": {
+  "delit-de-fuite-que-faire": {
+   "modele": "qwen3.5-omni",
+   "brouillon": {
+    "titre": "Délit de fuite : que faire, porter plainte et être indemnisé ?",
+    "description": "Victime ou témoin d'un délit de fuite ? Découvrez les gestes urgents, comment porter plainte et obtenir réparation sans l'autre conducteur.",
+    "reponse": "Le délit de fuite survient quand un conducteur ne s'arrête pas après un accident. Vous devez immédiatement porter plainte au commissariat ou à la gendarmerie. Notez tous les détails et cherchez des témoins. Votre assurance peut intervenir même sans constat signé par le fuyard.",
+    "faire": [
+     "Arrêtez-vous immédiatement en toute sécurité près du lieu.",
+     "Portez plainte vite au commissariat ou à la gendarmerie.",
+     "Notez l'heure, le lieu et la description du véhicule.",
+     "Recherchez des témoins et notez leurs coordonnées précises.",
+     "Envoyez le constat non signé à votre assureur rapidement."
+    ],
+    "eviter": [
+     "Ne poursuivez jamais le véhicule qui a pris la fuite.",
+     "Ne signez pas un constat laissé vide par l'autre.",
+     "N'oubliez pas d'avertir les secours si besoin urgent.",
+     "Ne partez pas sans avoir relevé les preuves possibles."
+    ],
+    "sections": [
+     {
+      "titre": "Qu'est-ce qu'un délit de fuite ?",
+      "paragraphes": [
+       "C'est quand un conducteur sait qu'il a causé un accident.",
+       "Il ne s'arrête pas pour échapper à ses responsabilités.",
+       "Cela concerne les voitures, bateaux ou même engins volants."
+      ],
+      "liste": [
+       "L'accident doit avoir des conséquences corporelles ou matérielles.",
+       "Le lieu doit être ouvert à la circulation publique ou privée."
+      ]
+     },
+     {
+      "titre": "Quelles sont les obligations du conducteur ?",
+      "paragraphes": [
+       "Le conducteur doit s'arrêter le plus vite possible près du choc.",
+       "Il doit prendre soin de ne pas créer un nouveau danger.",
+       "Il doit donner son identité et celle de son véhicule."
+      ],
+      "liste": [
+       "Échangez vos adresses avec les autres personnes impliquées.",
+       "Appelez les secours immédiatement si quelqu'un est blessé."
+      ]
+     },
+     {
+      "titre": "Comment porter plainte efficacement ?",
+      "paragraphes": [
+       "Rendez-vous au commissariat ou à la gendarmerie la plus proche.",
+       "Les policiers pourront constater les dégâts sur votre véhicule.",
+       "Ils exploiteront les images des caméras de surveillance publiques."
+      ],
+      "liste": [
+       "Les témoins présents seront auditionnés par les forces de l'ordre.",
+       "Apportez tous les éléments visuels ou écrits en votre possession."
+      ]
+     },
+     {
+      "titre": "Que faire si l'autre refuse de signer ?",
+      "paragraphes": [
+       "Le refus de signer le constat n'est pas un délit de fuite.",
+       "Vous devez tout de même envoyer ce document à votre assureur.",
+       "Ajoutez les coordonnées des témoins pour appuyer votre dossier."
+      ],
+      "liste": [
+       "Votre assurance traitera le dossier même sans signature adverse.",
+       "Conservez une copie de tous les documents envoyés par courrier."
+      ]
+     },
+     {
+      "titre": "Quelles sanctions risque le conducteur ?",
+      "paragraphes": [
+       "La peine maximale est de trois ans de prison ferme.",
+       "L'amende peut atteindre soixante-quinze mille euros maximum.",
+       "Le permis de conduire perd automatiquement six points."
+      ],
+      "liste": [
+       "Ces sanctions s'appliquent sauf circonstances aggravantes spécifiques.",
+       "La justice prononce ces peines après enquête et jugement."
+      ]
+     },
+     {
+      "titre": "Qui peut être considéré comme conducteur ?",
+      "paragraphes": [
+       "C'est la personne qui assume la direction du véhicule au moment.",
+       "Cela vaut pour tout type d'engin terrestre, fluvial ou maritime.",
+       "La loi vise celui qui cause l'accident puis s'enfuit."
+      ],
+      "liste": [
+       "Le propriétaire n'est pas forcément le conducteur responsable ici.",
+       "Seul celui qui conduit et fuit commet cette infraction précise."
+      ]
+     }
+    ],
+    "tableau": {
+     "titre": "Récapitulatif des situations et actions",
+     "entetes": [
+      "Situation",
+      "Que faire"
+     ],
+     "lignes": [
+      [
+       "Accident avec blessés et fuite",
+       "Appelez les secours puis portez plainte immédiatement."
+      ],
+      [
+       "Dégâts matériels seulement",
+       "Prenez des photos et allez au commissariat."
+      ],
+      [
+       "Témoin oculaire de la scène",
+       "Donnez vos coordonnées aux victimes et à la police."
+      ],
+      [
+       "Refus de signer le constat",
+       "Envoyez le document non signé à votre assurance."
+      ]
+     ]
+    },
+    "faq": [
+     {
+      "question": "Dois-je poursuivre le véhicule qui fuit ?",
+      "reponse": "Non, ne poursuivez jamais le véhicule car cela crée un danger supplémentaire pour vous et les autres usagers de la route."
+     },
+     {
+      "question": "Mon assurance paie-t-elle sans constat signé ?",
+      "reponse": "Oui, envoyez le constat même non signé à votre assureur avec les coordonnées des témoins pour ouvrir votre dossier."
+     },
+     {
+      "question": "Combien de points perds-je si je fuis ?",
+      "reponse": "Le conducteur qui commet un délit de fuite perd automatiquement six points sur son permis de conduire selon la loi."
+     },
+     {
+      "question": "Les caméras peuvent-elles aider à retrouver le fuyard ?",
+      "reponse": "Oui, les images des caméras de surveillance sur la voie publique peuvent être exploitées par la police lors de l'enquête."
+     },
+     {
+      "question": "Quelle est l'amende maximale pour délit de fuite ?",
+      "reponse": "L'amende maximale encourue pour un délit de fuite sans circonstance aggravante est de soixante-quinze mille euros."
+     }
+    ]
+   },
+   "non_sourcees": [
+    "Notez l'heure, le lieu et la description du véhicule.",
+    "Ne poursuivez jamais le véhicule qui a pris la fuite.",
+    "Ne signez pas un constat laissé vide par l'autre.",
+    "Ne partez pas sans avoir relevé les preuves possibles.",
+    "Apportez tous les éléments visuels ou écrits en votre possession.",
+    "Conservez une copie de tous les documents envoyés par courrier.",
+    "La justice prononce ces peines après enquête et jugement.",
+    "Le propriétaire n'est pas forcément le conducteur responsable ici.",
+    "Seul celui qui conduit et fuit commet cette infraction précise.",
+    "Dégâts matériels seulement : Prenez des photos et allez au commissariat.",
+    "Dois-je poursuivre le véhicule qui fuit ? Non, ne poursuivez jamais le véhicule car cela crée un danger supplémentaire pour vous et les autres usagers de la route."
+   ],
+   "pages": {
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/securite-routiere-et-transport/delit-de-fuite": "Le délit de fuite\nLe délit de fuite est le fait pour un conducteur de véhicule, sachant qu'il vient de causer ou d'occasionner un accident, de ne pas s'arrêter et de tenter ainsi d'échapper à sa responsabilité civile ou pénale.\nInformations mises à jour le\n10/11/2026\nPartager la page\nPartager sur Twitter\nPartager sur LinkedIn\nPartager sur Facebook\nPartager par mail\nL'infraction\n1 - La définition\nLes articles 434-10 du code pénal et L231-1 du code de la route prévoient et répriment le délit de fuite.\n« Le fait, pour tout conducteur d'un véhicule ou engin terrestre, fluvial ou maritime, sachant qu'il vient de causer ou d'occasionner un accident, de ne pas s'arrêter et de tenter ainsi d'échapper à la responsabilité pénale ou civile qu'il peut avoir encourue, constitue une infraction. »\n2 - L’infraction est constituée quand ces conditions sont réunies\nUn conducteur : la personne qui assume la direction du véhicule.\nUn véhicule (routier, fluvial ou maritime), engins volants.\nQui a causé ou occasionné un accident :\nL'accident a des conséquences corporelles, matérielles (dommages à des véhicules, bâtiments, mobiliers urbains, clôtures, récoltes, etc.). L'accident doit s'être produit dans un lieu ouvert à la circulation et au stationnement sur le domaine public ou privé.\nUne omission de s’arrêter\nLe conducteur dont le véhicule vient de causer ou d'occasionner un accident doit selon l'article R231-1 code de la route ) :\n- s'arrêter le plus rapidement et le plus près possible de l'accident en prenant toutes les précautions afin de ne pas créer un danger pour les autres usagers, - communiquer son identité ainsi que celle de son véhicule (échange d'adresses avec les autres parties), - avertir les secours si nécessaire.\nLes bons gestes\nSe rendre en brigade de gendarmerie ou au commissariat pour porte r plainte .\nLors de cette prise de plainte, des constatations pourront être effectuées sur le véhicule du plaignant.\nS’il existe des caméras de surveillance implantées sur la voie publique, les images pourront être exploitées.\nLes témoins pourront être auditionnés.\nLe refus de constat\nLe fait de refuser de signer le constat amiable ne constitue pas un délit de fuite : il convient dans ce cas d'envoyer le constat, même non signé par l'autre conducteur, à votre compagnie d'assurances, avec les coordonnées des témoins éventuels.\nÀ savoir\nLe délit de fuite, sans circonstance aggravante, après un accident de la route, conduit à une amende de 75 000 € maximum, 3 ans de prison et une perte de 6 points sur le permis de conduire.\nJe porte plainte\nRecommandé\nSe rendre au commissariat ou en gendarmerie\nTrouvez une unité proche de chez vous : créneaux de rendez-vous, adresse, téléphone, horaires et conditions d’accès.\nChargement…\nÀ lire aussi\nDÉMARCHE\nLa plainte en ligne\nFICHE PRATIQUE\nLes règles de bonne conduite sur la route\nSITE INTERNET\nSite de la Sécurité routière\nbtopofpage#resetFocus\">Haut de page\nJ'ai besoin d'aide"
+   },
+   "illisibles": [
+    "https://www.service-public.gouv.fr/particuliers/vosdroits/F19465"
+   ],
+   "fautes": [],
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "arnaque-voix-clonee-ia-que-faire": {
+   "modele": "qwen3.5-omni",
+   "brouillon": {
+    "titre": "Arnaques IA : voix clonée, faux appel, que faire ?",
+    "description": "Découvrez comment repérer les arnaques par IA comme les voix clonées ou les deepfakes. Suivez nos conseils pour vous protéger et agir vite si vous êtes victime.",
+    "reponse": "Les escrocs utilisent l'intelligence artificielle pour imiter vos proches ou créer de fausses offres. Ils volent ainsi vos données ou votre argent. Vérifiez toujours la source par un autre moyen avant d'agir. Ne cliquez jamais sur des liens suspects et protégez bien vos comptes personnels.",
+    "faire": [
+     "Vérifiez l'identité de votre interlocuteur par un autre canal.",
+     "Changez immédiatement vos mots de passe en cas de doute.",
+     "Contactez votre banque pour bloquer tout paiement suspect.",
+     "Déposez une plainte en ligne sur la plateforme THESEE.",
+     "Signalez les messages frauduleux sur le site Signal-spam."
+    ],
+    "eviter": [
+     "Ne cliquez jamais sur un lien dans un message inattendu.",
+     "Ne répondez pas aux demandes de rançon ou au chantage.",
+     "Ne partagez pas vos données personnelles sur les réseaux.",
+     "Ne payez jamais par virement urgent ou cryptomonnaie."
+    ],
+    "sections": [
+     {
+      "titre": "Qu'est-ce qu'une arnaque par IA ?",
+      "paragraphes": [
+       "L'intelligence artificielle permet de créer de fausses vidéos ou des voix très réalistes.",
+       "Des cybercriminels utilisent ces outils pour tromper les victimes et voler leurs informations."
+      ],
+      "liste": [
+       "Faux appels imitant la voix d'un proche",
+       "Fausses annonces d'emploi avec salaires élevés",
+       "Vidéos truquées de célébrités demandant de l'argent"
+      ]
+     },
+     {
+      "titre": "Comment reconnaître un deepfake ?",
+      "paragraphes": [
+       "Observez attentivement les mouvements du visage et les gestes dans la vidéo.",
+       "Écoutez les nuances de la voix qui peuvent manquer de naturel ou d'hésitation."
+      ],
+      "liste": [
+       "Décalage entre les lèvres et la voix",
+       "Voix parfaitement imitée mais sans émotion",
+       "Anomalies dans les mouvements des yeux"
+      ]
+     },
+     {
+      "titre": "Que faire en cas de doute ?",
+      "paragraphes": [
+       "Ne paniquez pas et ne cliquez sur aucun lien sans vérifier l'expéditeur.",
+       "Contactez directement la personne ou l'organisme via un numéro officiel connu."
+      ],
+      "liste": [
+       "Appelez votre proche sur son vrai numéro",
+       "Vérifiez l'adresse email de l'expéditeur",
+       "Utilisez un outil de détection de deepfake"
+      ]
+     },
+     {
+      "titre": "Vous avez déjà payé ?",
+      "paragraphes": [
+       "Changez tous vos mots de passe compromis sans attendre une seule seconde.",
+       "Contactez votre banque immédiatement pour tenter d'annuler le virement effectué."
+      ],
+      "liste": [
+       "Faites des captures d'écran des échanges",
+       "Déposez plainte sur la plateforme THESEE",
+       "Rendez-vous au commissariat de police"
+      ]
+     },
+     {
+      "titre": "Comment se protéger à l'avenir ?",
+      "paragraphes": [
+       "Mettez régulièrement à jour vos logiciels pour contrer les nouvelles menaces.",
+       "Rendez votre profil privé et évitez de partager trop d'informations personnelles."
+      ],
+      "liste": [
+       "Activez la double authentification sur vos comptes",
+       "Utilisez un réseau privé virtuel (VPN) public",
+       "Créez des mots de passe robustes et uniques"
+      ]
+     }
+    ],
+    "tableau": {
+     "titre": "Réactions face aux situations courantes",
+     "entetes": [
+      "Situation",
+      "Que faire"
+     ],
+     "lignes": [
+      [
+       "Appel d'un proche demandant de l'argent",
+       "Raccrochez et rappelez-le sur son vrai numéro"
+      ],
+      [
+       "Email de votre banque demandant un clic",
+       "Vérifiez l'adresse et contactez la banque directement"
+      ],
+      [
+       "Offre d'investissement avec rendements énormes",
+       "Méfiez-vous et vérifiez sur le site de l'AMF"
+      ],
+      [
+       "Message menaçant avec preuve de piratage",
+       "Ne répondez pas, ne payez pas et portez plainte"
+      ]
+     ]
+    },
+    "faq": [
+     {
+      "question": "Peut-on détecter une voix clonée facilement ?",
+      "reponse": "C'est difficile car l'IA imite bien la voix. Écoutez les hésitations manquantes ou les tons trop parfaits pour repérer une anomalie suspecte."
+     },
+     {
+      "question": "Où signaler un email frauduleux reçu ?",
+      "reponse": "Vous pouvez signaler tout courriel ou SMS suspect directement sur le site officiel Signal-spam pour aider à lutter contre ces arnaques."
+     },
+     {
+      "question": "Dois-je payer la rançon d'un rançongiciel ?",
+      "reponse": "Ne payez jamais la rançon demandée. Les criminels ne garantissent pas le déblocage de vos fichiers après le paiement de la somme exigée."
+     },
+     {
+      "question": "Comment porter plainte pour une arnaque en ligne ?",
+      "reponse": "Déposez votre plainte en ligne sur la plateforme THESEE ou rendez-vous directement au commissariat de police le plus proche de chez vous."
+     },
+     {
+      "question": "Pourquoi ne pas partager sa vie privée en ligne ?",
+      "reponse": "Les escrocs utilisent vos infos personnelles pour créer des messages crédibles. Protégez votre adresse, vos enfants et vos projets futurs."
+     }
+    ]
+   },
+   "non_sourcees": [
+    "Utilisez un réseau privé virtuel (VPN) public"
+   ],
+   "pages": {
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/numerique/arnaques-utilisant-intelligence-artificielle-ia": "Les arnaques utilisant l’intelligence artificielle (IA)\nL’intelligence artificielle ou l’IA s’est rapidement intégrée à nos usages numériques. Certaines escroqueries utilisent cette technologie pour tromper les victimes ( deepfake , robots malveillants...), et il devient de plus en plus difficile de les détecter. Tour d’horizon.\nInformations mises à jour le\n10/11/2026\nPartager la page\nPartager sur Twitter\nPartager sur LinkedIn\nPartager sur Facebook\nPartager par mail\nLa Cnil définit l’intelligence artificielle (IA) comme un système qui utilise des mécanismes proches du raisonnement humain. L’IA repose sur des outils (assistants virtuels, logiciels d’analyse d’images, moteurs de recherche, systèmes de reconnaissance faciale et vocale) capables de reproduire des comportements humains, comme réfléchir, planifier ou être créatif.\nPlusieurs types d’arnaques\nDes cybercriminels créent de fausses annonces pour des emplois qui semblent intéressants. Elles promettent des salaires élevés, mais leur but est de voler vos informations personnelles, comme votre numéro de Sécurité sociale ou vos informations bancaires.\nLes cybercriminels envoient des messages automatisés créés par l’IA qui semblent venir de sources fiables (banque…) ou de personnes de confiance. Ces messages ont souvent des liens cliquables qui vous envoient vers des sites frauduleux où l’on vous demande de donner vos informations personnelles.\nCertaines personnes essaient de vous faire investir de l'argent dans des projets qui n'existent pas. Ils exploitent les promesses d'énormes rendements. Ces arnaques peuvent être diffusées via des vidéos, des articles, ou même des échanges automatisés dans des forums.\nCe sont des vidéos ou des sons qui sont modifiés par l’intelligence artificielle pour faire croire qu'une personne a dit ou a fait quelque chose. Les cybercriminels peuvent utiliser cette technologie pour créer de fausses vidéos de célébrités ou d’amis pour vous demander de l'argent. En outre, certaines fausses informations ( fake new s) sont également générées par de l’IA et utilisent des deepfakes.\nDes cybercriminels utilisent des enregistrements de voix, qu’ils récupèrent sur les réseaux sociaux ou autres plateformes, pour créer des messages qui semblent venir de vos proches. Ils peuvent ainsi essayer de vous tromper en se faisant passer pour un ami ou un membre de la famille.\nCertains sites imitent des sites légitimes. Ils peuvent être presque identiques, mais il y a souvent des petits détails qui changent, comme l’adresse du site.\nLes cybercriminels peuvent utiliser des robots (ou l’intelligence artificielle) pour créer des faux profils. Ces profils peuvent essayer de vous tromper en vous envoyant des messages pour obtenir de l’argent ou des informations personnelles.\nNos conseils pour vous protéger\nContrôlez toujours les sources : Si on vous demande des informations sensibles, vérifiez par un autre moyen, et appelez directement la personne ou l’entreprise en utilisant un numéro officiel.\nMettez à jour vos logiciels : Les mises à jour permettent de protéger votre appareil des nouvelles menaces. Et utilisez des mots de passe robustes avec une double authentification.\nUtilisez un réseau privé virtuel (VPN) : Il protège votre connexion internet, surtout quand vous utilisez des réseaux publics, comme ceux des cafés ou des aéroports.\nUtilisez des outils pour vérifier les deepfakes : Il existe des outils qui vous aident à savoir si une vidéo ou un son est truqué.\nNe partagez pas d’éléments personnels sur les réseaux sociaux. Rendez votre profil le plus privé possible et évitez de donner des informations sur votre vie privée (adresse, prénom des enfants, employeur, etc.) et vos projets (vacances…) au public.\nComment savoir si une arnaque utilise l'IA ?\nAnalysez la vidéo : Si un contenu semble extrêmement réaliste, mais artificiel (comme une voix parfaitement imitée ou une vidéo très fluide), il peut avoir été généré par l’intelligence artificielle. Parfois, vous pouvez aussi repérer des anomalies dans les mouvements du visage, les gestes ou les sons, comme des décalages entre les lèvres et la voix.\nSoyez attentif aux subtilités de la voix : L'IA peut recréer la voix, mais il peut manquer certaines nuances, comme des hésitations ou des variations naturelles dans le ton.\nVérifiez les sources et outils de détection : De plus en plus d'outils en ligne (comme les détecteurs de deepfake ) sont disponibles pour analyser les contenus numériques ou les modèles de langage suspects et identifier si une intelligence artificielle a été impliquée.\nMéfiez-vous d’une demande d’argent immédiate : par virement, carte prépayée ou cryptomonnaie.\nÀ lire aussi\nDÉMARCHES\nLa plainte en ligne pour les arnaques sur internet (THESEE)\nUn dispositif en ligne (17 Cyber) dédié à la cybersécurité\nFICHES PRATIQUES\nQue faire en cas d'hameçonnage (phishing) ?\nComment bien sécuriser vos comptes sur les réseaux sociaux ?\nbtopofpage#resetFocus\">Haut de page\nJ'ai besoin d'aide",
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/numerique/arnaques-escroquerie-en-ligne-identifier-et-agir": "Arnaques et escroqueries en ligne : comment les identifier et agir ?\nLes escroqueries en ligne peuvent prendre plusieurs formes mais leur but est toujours le même : vous extorquer des informations et de l'argent. Mots de passe, données personnelles, coordonnées bancaires, accès à vos comptes en ligne... Même si vous pensez être un cas isolé, n'oubliez pas qu'un cybercriminel peut toucher des milliers de personnes par jour.\nInformations mises à jour le\n10/11/2026\nPartager la page\nPartager sur Twitter\nPartager sur LinkedIn\nPartager sur Facebook\nPartager par mail\nComment identifier une arnaque ?\nLes sujets des arnaques en ligne se renouvellent régulièrement, mais le fonctionnement reste souvent le même : vous recevez une fausse information et vous êtes invité à cliquer sur un lien pour corriger une situation qui n'existe pas.\nLes exemples sont nombreux :\nVous recevez un courriel ou un SMS provenant d'un expéditeur ou d'un organisme de confiance, vous invitant à cliquer sur un lien pour mettre à jour votre compte, toucher une somme ou affranchir un colis.\nLors de votre navigation , vous découvrez un juteux filon pour investir simplement dans une crypto-monnaie (bitcoin, ethereum).\nQuelqu’un vous contacte par téléphone ou par SMS pour vous proposer une formation grâce à vos droits et on vous accompagne dans la création de votre compte.\nUn courriel vous indique qu'on a piraté votre webcam, enregistré votre historique de navigation sur des sites pornographiques et, bien entendu, recueilli la liste de tous vos codes et contacts.\nVous pouvez consulter la liste noire des sites ou entités non autorisés , tenue et mise à jour par l'Autorité de contrôle prudentiel et de résolution (ACPR) et l'autorité des marchés financiers (AMF).\nQue signifie rançongiciel ?\nEntreprises, particuliers, collectivités… Tout le monde peut subir une attaque par rançongiciels ( ransomware en anglais), ces logiciels malveillants bloquent un ordinateur ou l’accès à ses fichiers et réclament le paiement d’une rançon en échange d'un code permettant de le déverrouiller. Après le paiement de la rançon (le plus souvent sous forme de crypto-actifs comme les bitcoins), les cybercriminels communiquent généralement la clé de déchiffrement, permettant de débloquer l’ordinateur ou de récupérer ses données (sans aucune garantie que cela ne se reproduise pas). Chaque logiciel malveillant a son propre fonctionnement et les méthodes de désinfection diffèrent selon le type de logiciel.\nComment réagir ?\nVous avez un doute sur le message que vous avez reçu ?\nNe paniquez pas !\nNe cliquez pas sur un lien ou une pièce jointe sans être sûr de la fiabilité de son expéditeur.\nVérifiez l'adresse de l'expéditeur : contactez-le par un autre canal ou regardez l'adresse d'expédition. Un organisme officiel aura presque systématiquement une adresse de type « ne-pas-repondre@ministere.gouv.fr ».\nNe répondez jamais à un courriel suspect ou à du chantage, ne montrez pas à l'expéditeur que vous êtes réceptif au message et ne payez pas de demande de rançon.\nChangez vos mots de passe régulièrement, évitez d'avoir le même mot de passe pour chaque compte pour empêcher les contaminations en chaîne et si possible, activez l'authentification à double facteur.\nFaites des captures d'écran et signalez le courriel ou le SMS sur le site Signal-spam .\nVous avez déjà payé ou communiqué des informations personnelles ? Vous êtes victime d'une escroquerie.\nDans ce cas :\nVérifiez qui a accédé aux comptes dont vous avez communiqué les identifiants.\nChangez immédiatement les mots de passe des comptes compromis.\nAdressez-vous à votre banque pour tenter de faire annuler le paiement.\nDéposez une plainte en ligne sur la plateforme THESEE .\nPrésentez-vous au commissariat de police ou à la gendarmerie de votre lieu de résidence.\nVous pouvez également porter plainte par le biais d’un courrier papier adressé au procureur de la République ( téléchargez un modèle de courrier ).\nRecommandé\nJe dépose une plainte en ligne sur la plateforme dédiée (THESEE)\nJe dépose une plainte pour une arnaque internet\nÀ lire aussi\nDÉMARCHE EN LIGNE\nPlainte en ligne pour les arnaques sur internet (THESEE)\nFICHES PRATIQUES\nComment réagir face aux violations de données ?\nComment vous protéger des rançongiciels ou ransomwares qui peuvent infiltrer vos ordinateurs ?\nCyberattaques : comment déjouer phishing, QR codes et SMS frauduleux\nbtopofpage#resetFocus\">Haut de page\nJ'ai besoin d'aide"
+   },
+   "illisibles": [],
+   "fautes": [],
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "demarchage-domicile-arnaques-que-faire": {
+   "modele": "qwen3.5-omni",
+   "brouillon": {
+    "titre": "Arnaque à la porte : reconnaître et réagir face aux faux agents",
+    "description": "Faux policiers ou démarcheurs abusifs ? Apprenez à identifier les arnaques à domicile, protégez vos biens et exercez votre droit de rétractation sous 14 jours.",
+    "reponse": "Un vrai professionnel montre toujours sa carte officielle avant d'entrer. Refusez l'accès si vous avez le moindre doute sur son identité. Ne signez aucun document sans devis écrit préalable en main. Vous disposez de quatorze jours pour annuler tout achat réalisé à domicile. Appelez immédiatement le 17 si la personne se montre menaçante ou insistante.",
+    "faire": [
+     "Vérifiez l'identité via l'œilleton avant d'ouvrir la porte",
+     "Exigez la présentation d'une carte professionnelle officielle",
+     "Appelez l'organisme concerné pour confirmer la visite",
+     "Ne versez jamais d'argent ni ne signez de chèque",
+     "Composez le 17 en cas de comportement suspect ou menaçant"
+    ],
+    "eviter": [
+     "Ne laissez pas entrer un inconnu sans vérification préalable",
+     "Ne signez rien avant d'avoir reçu le devis complet",
+     "N'acceptez pas de payer avec un chèque antidaté",
+     "Ne croyez pas aux urgences inventées par le visiteur"
+    ],
+    "sections": [
+     {
+      "titre": "Comment distinguer un vrai agent ?",
+      "paragraphes": [
+       "Les vrais agents de recensement ne rentrent jamais chez vous.",
+       "Le recensement municipal est une démarche entièrement gratuite.",
+       "L'agent doit présenter une carte avec le cachet de la mairie."
+      ],
+      "liste": [
+       "Le seul site officiel est www.le-recensement-et-moi.fr",
+       "Refusez toute demande d'argent ou d'informations bancaires"
+      ]
+     },
+     {
+      "titre": "Quels sont les bons réflexes ?",
+      "paragraphes": [
+       "Utilisez l'entre-bailleur pour parler sans ouvrir complètement.",
+       "Vérifiez le nombre de personnes présentes devant votre porte.",
+       "Deux individus se présentent souvent ensemble lors d'arnaques."
+      ],
+      "liste": [
+       "Demandez systématiquement une carte professionnelle valide",
+       "Téléphonez à l'entreprise pour vérifier l'intervention prévue"
+      ]
+     },
+     {
+      "titre": "Qu'est-ce que l'abus de faiblesse ?",
+      "paragraphes": [
+       "C'est profiter de l'ignorance ou de la faiblesse d'une personne.",
+       "Le vendeur exerce des pressions pour obtenir votre signature.",
+       "Vous pouvez contester et annuler les contrats signés sous contrainte."
+      ],
+      "liste": [
+       "Déposez plainte au commissariat ou à la gendarmerie",
+       "La plainte sera transmise au procureur de la République"
+      ]
+     },
+     {
+      "titre": "Comment exercer mon droit de rétractation ?",
+      "paragraphes": [
+       "Vous avez quatorze jours calendaires pour changer d'avis.",
+       "Le délai commence le lendemain de la signature du contrat.",
+       "Aucune justification n'est nécessaire pour annuler votre achat."
+      ],
+      "liste": [
+       "Envoyez un courrier ou utilisez le formulaire en ligne",
+       "Conservez une preuve de l'envoi de votre rétractation"
+      ]
+     },
+     {
+      "titre": "Quels achats ne peuvent pas être annulés ?",
+      "paragraphes": [
+       "Les produits personnalisés selon vos besoins spécifiques sont exclus.",
+       "Les services entièrement réalisés avant la fin du délai sont exclus.",
+       "Les travaux urgents de réparation stricte ne sont pas concernés."
+      ],
+      "liste": [
+       "Les billets de spectacle ou réservations d'hôtel sont exclus",
+       "Les logiciels ouverts et les journaux ne sont pas repris"
+      ]
+     },
+     {
+      "titre": "Qui peut m'aider en cas de litige ?",
+      "paragraphes": [
+       "Appelez le 0809 540 550 pour obtenir des conseils juridiques.",
+       "Ce numéro gratuit est joignable du lundi au vendredi.",
+       "Un agent de la DGCCRF répondra à vos questions précises."
+      ],
+      "liste": [
+       "Horaires : lundi et mardi de 8h30 à 17h15",
+       "Mercredi de 13h15 à 17h15 et jeudi jusqu'à 12h30"
+      ]
+     }
+    ],
+    "tableau": {
+     "titre": "Situations courantes et réactions adaptées",
+     "entetes": [
+      "Situation",
+      "Que faire"
+     ],
+     "lignes": [
+      [
+       "Un faux policier demande d'ouvrir",
+       "Refusez et appelez immédiatement le 17"
+      ],
+      [
+       "Un vendeur insiste pour entrer",
+       "Gardez la porte fermée et exigez sa carte"
+      ],
+      [
+       "Vous avez signé sous la pression",
+       "Envoyez votre rétractation sous 14 jours"
+      ],
+      [
+       "On vous demande de l'argent liquide",
+       "Refusez catégoriquement tout paiement immédiat"
+      ]
+     ]
+    },
+    "faq": [
+     {
+      "question": "Le recensement est-il payant ?",
+      "reponse": "Non, le recensement municipal est totalement gratuit. Aucun agent officiel ne vous demandera jamais de l'argent ou des informations bancaires à domicile."
+     },
+     {
+      "question": "Puis-je annuler un achat soldé ?",
+      "reponse": "Oui, le droit de rétractation s'applique même si le produit était en solde, d'occasion ou déstocké. Le délai reste de quatorze jours minimum."
+     },
+     {
+      "question": "Dois-je justifier mon annulation ?",
+      "reponse": "Non, vous n'avez aucune obligation de motiver votre décision de rétractation. Votre simple volonté de changer d'avis suffit dans les délais légaux."
+     },
+     {
+      "question": "Que faire si le vendeur menace ?",
+      "reponse": "Composez aussitôt le 17 pour faire intervenir la police ou la gendarmerie. Ne restez pas seul face à une personne agressive ou insistante."
+     },
+     {
+      "question": "Le délai expire un dimanche ?",
+      "reponse": "Si le dernier jour du délai tombe un samedi, un dimanche ou un jour férié, il est automatiquement prolongé jusqu'au premier jour ouvrable suivant."
+     }
+    ]
+   },
+   "non_sourcees": [
+    "Un vrai professionnel montre toujours sa carte officielle avant d'entrer. Refusez l'accès si vous avez le moindre doute sur son identité. Ne signez aucun document sans devis écrit préalable en main. Vous disposez de quatorze jours pour annuler tout achat réalisé à domicile. Appelez immédiatement le 17 si la personne se montre menaçante ou insistante.",
+    "Ne croyez pas aux urgences inventées par le visiteur",
+    "Ce numéro gratuit est joignable du lundi au vendredi.",
+    "Horaires : lundi et mardi de 8h30 à 17h15",
+    "Mercredi de 13h15 à 17h15 et jeudi jusqu'à 12h30"
+   ],
+   "pages": {
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/habitation/demarchage-a-domicile-comment-reperer-arnaques": "Démarchage à domicile : comment repérer les arnaques ?\nLe démarchage à domicile (aussi appelé porte-à-porte ou vente à domicile) est une activité commerciale légale et encadrée par la loi. Mais certains délinquants utilisent ce prétexte pour pénétrer dans votre logement afin de commettre un vol ou effectuer un repérage.\nInformations mises à jour le\n10/11/2026\nPartager la page\nPartager sur Twitter\nPartager sur LinkedIn\nPartager sur Facebook\nPartager par mail\nAttention aux faux agents de recensement\nLe recensement a commencé le 15 janvier 2026 dans plusieurs villes de France. De faux agents de recensement peuvent se présenter à votre domicile dans le but de vous voler de l’argent ou des informations personnelles. Nous vous rappelons que :\nle recensement est 100 % gratuit ;\nl'agent doit vous montrer sa carte officielle avec le cachet de la mairie ;\nl’agent ne doit pas rentrer chez vous et vous donner le questionnaire ;\nle seul site officiel est www.le-recensement-et-moi.fr\nEn cas de doute ou de comportement suspect, refusez et signalez les faits à votre mairie, à la police ou la gendarmerie via notre page tchat\nDémarchage : distinguer le vrai du faux\nLes « vrais » démarcheurs sont des travailleurs indépendants ou rattachés à une entreprise (des VRP : voyageur, représentant et placier), qui doivent pouvoir justifier de leur identité et de leur profession. Le contrat signé doit aussi respecter plusieurs dispositions encadrées par la loi (délai de rétractation, devis, conditions de paiement) pour être considéré comme valide.\nLes « faux » démarcheurs utilisent le prétexte du porte-à-porte pour s'introduire chez vous afin d'effectuer un repérage en vue d'un cambriolage ou de voler de petits objets de valeur. Ils agissent en général par deux.\nUne visite inattendue\nLes vérifications à faire face aux démarcheurs.\nTranscription\nVisite inattendue\nSoyez vigilant, contre les vols\nVisite inattendue\nFaux livreur, faux policier, faux plombiers…\nProtégez-vous, protégez vos biens.\nUtilisez l’entre-bailleur et l’œilleton pour parler à travers la porte.\nDemandez une carte professionnelle.\nTéléphonez à l’organisme concerné pour vérifier s’il y a bien une intervention chez vous.\nLes bons gestes\nSi un démarcheur se présente à votre porte, quelques bons réflexes : • Si vous le pouvez, vérifiez le nombre de personnes présentes avant d'ouvrir la porte (par le visiophone ou le judas). • Exigez la présentation d'une carte professionnelle . • Ne signez rien avant d'avoir le devis en main . • Ne versez pas d'argent, ne signez pas de chèque , surtout antidaté . • En cas de doute, proposez d 'appeler l'organisme professionnel auquel est rattaché le démarcheur. • Si le vendeur se montre insistant ou menaçant, composez immédiatement le 17 pour faire intervenir la police ou la gendarmerie.\nL'abus de faiblesse\nL' abus de faiblesse est le fait de vendre un produit ou de faire signer un devis à une personne en profitant de son ignorance, de sa faiblesse physique ou mentale. Le vendeur a connaissance de la vulnérabilité de la personne et peut aller jusqu'à exercer des pressions répétées pour manipuler la victime de manière à obtenir son consentement.\nVous, ou un de vos proches, êtes victime d'un démarchage abusif menant à un abus de faiblesse ? Des voies de recours existent pour contester et annuler les contrats souscrits.\nVous pouvez également déposer une plainte en vous rendant dans le commissariat ou la gendarmerie de votre choix. La plainte sera ensuite transmise au procureur de la République pour qu'il décide des suites à donner à l'affaire.\nSi je ne connais pas l'auteur\nRecommandé\nPorter plainte en ligne\nChargement…\nDans la plupart des cas, si j'utilise FranceConnect, je pourrai finaliser ma démarche totalement en ligne. Si un déplacement est nécessaire, je pourrai choisir l'horaire de mon rendez-vous.\nPorter plainte en ligne\nDémarche alternative\nSe rendre au commissariat ou en gendarmerie\nTrouvez une unité proche de chez vous : créneaux de rendez-vous, adresse, téléphone, horaires et conditions d’accès.\nChargement…\nÀ lire aussi\nFICHE PRATIQUE\nCambriolage : comment réagir et limiter les risques ?\nDOCUMENTATIONS\nLe démarchage à domicile\nL'abus de faiblesse\nUn modèle de document de rétractation pour un achat à distance\nbtopofpage#resetFocus\">Haut de page\nJ'ai besoin d'aide",
+    "https://www.service-public.gouv.fr/particuliers/vosdroits/F10485": "Partager la page\nFacebook\nX\nLinkedin\nCourriel\nLien copié\nCe sujet vous intéresse ?\nAjoutez cette page à vos favoris et recevez un courriel\ndès que l’information « Achat à distance : droit de rétractation du consommateur » est mise à jour.\nAjouter à mes favoris\nCe sujet a été ajouté à vos favoris\nVous recevrez un courriel dès que la page «\nAchat à distance : droit de rétractation du consommateur\n» sera mise à jour.\nVous pouvez à tout moment supprimer votre abonnement dans\nmon compte > mes alertes\nVotre abonnement n’a pas pu être pris en compte.\nVous devez vous connecter à votre espace personnel afin de vous abonner à la mise à jour de cette page.\nPour vous abonner aux mises à jour des pages Service Public, vous devez activer votre\nespace personnel .\nVous serez alerté(e) par courriel dès que la page « Achat à distance : droit de rétractation du consommateur » sera mise à jour significativement.\nLe lien vers cette page a été envoyé avec succès aux destinataires.\nAchat à distance : droit de rétractation du consommateur\nVérifié le 01 janvier 2026 - Service Public / Direction de l'information légale et administrative (Premier ministre), Direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF)\nAchat de services financiers à distance : ce qui va changer en 2026\nUne ordonnance du 5 janvier 2026, complété d’un décret , renforcent les règles applicables à la commercialisation à distance de services financiers à destination des consommateurs.\nCes dispositions entreront en vigueur à partir du 19 juin 2026 , avec certaines mesures applicables à des dates ultérieures.\nLes modifications sont notamment les suivantes :\nRenforcement des obligations d’information précontractuelle du professionnel\nSimplification de l’exercice du droit de rétractation (notamment par voie électronique)\nEncadrement plus strict du démarchage téléphonique (procédure en plusieurs étapes)\nAmélioration de la transparence sur les caractéristiques et les risques des services proposés\nJusqu’à ces dates, les dispositions présentées sur cette page restent applicables.\nVous avez fait un achat par internet, par téléphone ou par voie postale (vente par catalogue). Vous avez un délai de 14 jours calendaires : titleContent pour changer d'avis : c'est le droit de rétractation. Comment l’exercer et dans quels cas s’applique-t-il ? Si vous exercez ce droit, le vendeur doit vous rembourser le bien ou la prestation commandé. Mais attention, certains achats ne sont pas concernés . Nous vous présentons les informations à connaître.\nVidéo - En cas de retour, un vendeur doit-il me rembourser un produit acheté sur son site ?\nSi vous achetez un bien ou un service à distance (par internet, par téléphone ou par courrier), vous avez le droit de changer d’avis sur votre achat pendant un délai minimum de 14 jours calendaires . Cela s’appelle le droit de rétractation .\nLe vendeur doit vous informer de l’existence ou de l’absence de ce droit avant que vous ne passiez votre commande . Cette information peut figurer dans un avis type ou dans les conditions générales de vente, mais elle doit être claire, compréhensible et accessible avant votre engagement.\nÀ savoir\nLe droit de rétractation s’applique même si le bien acheté en ligne provient d’un professionnel établi dans l’Union européenne : titleContent .\nSi le vendeur ne vous a pas informé de votre droit de rétractation, le délai peut être prolongé (jusqu’à 12 mois dans certains cas) : cela signifie que vous pourriez encore exercer votre droit après l’expiration des 14 jours usuels.\nExemple :\nAchat d’un bien\nVous recevez un colis contenant un appareil photo le 3 juin 2025 .\nVotre délai de rétractation court du 4 juin au 17 juin 2025 inclus .\nVous pouvez donc envoyer votre demande de rétractation jusqu’au 17 juin 2025 à minuit .\nSi vous informez le vendeur avant cette date, vous êtes dans les délais.\nPrestation de service à distance\nVous souscrivez un abonnement de coaching en ligne le 5 août 2025 .\nVotre délai de rétractation court du 6 août au 19 août 2025 inclus .\nVous pouvez exiger l’annulation du service et remboursement jusqu’au 19 août 2025 à minuit .\nLe jour de la conclusion du contrat n’est pas compté.\nLe droit de rétractation ne s'applique pas aux achats suivants :\nBiens ou services dont le prix dépend des fluctuations des taux du marché financier, susceptibles de se produire pendant le délai de rétractation (exemple : achat d'or)\nBiens confectionnés à votre demande ou nettement personnalisés dont la fabrication nécessite des adaptations particulières pour répondre à des exigences techniques et esthétiques très précises (par exemple, meuble ou vêtement confectionné sur mesure). Le choix d'options (couleur, finition...) dans les gammes d'éléments standards proposées par le professionnel ne modifie pas suffisamment la nature ou la destination des biens, pour les rendre nettement personnels.\nBiens détériorables ou périssables rapidement, sauf produits alimentaires avec une date de durabilité minimale (DDM)\nBiens que vous avez ouverts et non retournables pour des raisons d'hygiène ou de protection de la santé (par exemple, cosmétiques operculés, sous-vêtements vendus en sachets fermés)\nBiens indissociables d'autres articles (par exemple, télécommande pour un téléviseur)\nContenu numérique fourni sur un support immatériel et contrat d'abonnement à ces prestations dont l'exécution a commencé avec votre accord et pour lequel vous avez renoncé à votre droit de rétractation (par exemple, un film téléchargé)\nServices totalement exécutés avant la fin du délai de rétractation et dont l'exécution a commencé avec votre accord ou votre demande expresse. Un service peut être considéré comme exécuté si vous avez fait une réservation (par exemple, place de parking), mais que vous n'avez pas profité de la prestation et ce, sans annulation. Par exemple, si vous avez réservé une place de parking pour le 20 septembre mais que vous ne l'avez pas utilisée, vous ne pourrez pas utiliser votre droit de rétractation le 21 septembre.\nFourniture de boissons alcoolisées dont la livraison est différée au-delà de 30 jours et dont la valeur dépend des taux du marché financier (par exemple, grands crus réservés avant récolte)\nCD, DVD ou logiciels informatiques que vous avez ouverts\nFourniture de journaux, de périodiques ou de magazines, sauf s'il s'agit d'un contrat d'abonnement\nTravaux urgents d'entretien ou de réparation réalisés à votre domicile et à votre demande, dans la limite des pièces de rechange et travaux nécessaires pour la stricte réparation. Ainsi, le remplacement ou l'installation de matériels qui sont sans rapport avec la panne ou qui vont au-delà de la réparation sont soumis à l'exercice du droit de rétractation. Par exemple, vous installez une porte blindée à l'occasion d'une demande d'intervention pour une ouverture de porte\nConclus lors d'une enchère publique. En l'absence d'adjudication : titleContent , les opérations de courtage par voie électronique (intervention d'un tiers dans la description du bien et la conclusion de la vente) sont soumises au droit de rétractation.\nService d'hébergement (hôtel, camping...), de transport de biens, de location de voitures, de restauration ou d'activités de loisirs fournies à une date ou selon une périodicité déterminée (billet de spectacle...). La vente de bons ou chèques cadeaux pour des prestations de bien-être avec une durée de validité d'1 an n'entre pas dans l'exception au droit de rétractation.\nLe droit de rétractation ne s'applique pas aux contrats suivants :\nServices financiers, c'est-à-dire les services bancaires, de crédit, d'assurance, d'investissement, et de retraite\nContrats pour des services qui sont fournis à une date précise ou sur une période déterminée, comme une réservation d'hôtel, un billet de train ou un événement (concert, spectacle)\nTransport de personnes comme les billets de train, d’avion, de bus\nVentes réalisées par le biais de distributeurs automatiques ou de locaux commerciaux automatisés\nTélécommunication pour un appel unique (par exemple, lorsque vous utilisez une cabine téléphonique pour un appel ponctuel)\nAchats réalisés lors de ventes aux enchères publiques\nContrats pour la fourniture de service public, c'est-à-dire les contrats pour l'eau, le gaz, l'électricité ou les services de chauffage et de refroidissement, pour autant que le service ne soit pas fourni sur un support matériel.\nVous disposez d'un délai de 14 jours minimum pour changer d'avis sur votre achat à distance. Le même délai s'applique pour un démarchage par téléphone.\nLe délai de 14 jours est le délai légal minimum.\nLe professionnel peut proposer un délai plus long à ses clients.\nLe droit de rétractation s'applique aussi si le produit est soldé, d'occasion ou déstocké.\nAttention\nLe décompte du délai de 14 jours commence le lendemain de la conclusion du contrat ou de la livraison du bien. Si ce délai expire un samedi, un dimanche ou un jour férié, il est prolongé jusqu'au premier jou"
+   },
+   "illisibles": [],
+   "fautes": [],
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "operation-tranquillite-vacances-absence": {
+   "modele": "qwen3.5-omni",
+   "brouillon": {
+    "titre": "Comment demander l'OTV pour protéger sa maison ?",
+    "description": "Partez serein grâce à l'OTV. Inscrivez-vous en ligne ou sur place pour faire surveiller votre domicile gratuitement par la police ou la gendarmerie.",
+    "reponse": "L'Opération Tranquillité Vacances permet de faire surveiller votre logement gratuitement pendant vos absences. La police ou la gendarmerie effectue des rondes régulières jour et nuit. Vous devez vous inscrire en ligne ou vous déplacer au commissariat avant votre départ selon les délais imposés.",
+    "faire": [
+     "Inscrivez-vous en ligne au moins trois jours avant le départ.",
+     "Déplacez-vous en brigade si vous dépendez de la gendarmerie.",
+     "Équipez votre porte d'un système de fermeture très fiable.",
+     "Demandez à un voisin d'ouvrir et fermer vos fenêtres.",
+     "Faites suivre votre courrier pour éviter qu'il ne s'accumule."
+    ],
+    "eviter": [
+     "Ne laissez jamais vos clés sous le paillasson ou dans la boîte.",
+     "N'indiquez pas vos dates de vacances sur vos réseaux sociaux.",
+     "Ne laissez pas d'échelle ou d'outils accessibles dans le jardin.",
+     "Ne stockez pas de grosses sommes d'argent dans votre maison."
+    ],
+    "sections": [
+     {
+      "titre": "Qu'est-ce que l'OTV ?",
+      "paragraphes": [
+       "Ce service gratuit existe depuis 1974 dans chaque département français.",
+       "Il lutte contre les cambriolages lors de vos absences prolongées.",
+       "Des patrouilles vérifient l'absence d'effraction autour de votre domicile."
+      ],
+      "liste": [
+       "Surveillance de jour comme de nuit",
+       "Contact en cas d'anomalie constatée",
+       "Service disponible partout en France"
+      ]
+     },
+     {
+      "titre": "Comment s'inscrire en ligne ?",
+      "paragraphes": [
+       "Utilisez le service en ligne avec votre compte FranceConnect.",
+       "Aucun justificatif n'est nécessaire pour cette démarche sur internet.",
+       "Le site indique si votre logement dépend de la police ou gendarmerie."
+      ],
+      "liste": [
+       "Inscription possible 45 jours à l'avance",
+       "Délai limite de 3 jours pour la police",
+       "Délai limite de la veille pour la gendarmerie"
+      ]
+     },
+     {
+      "titre": "Comment s'inscrire sur place ?",
+      "paragraphes": [
+       "Rendez-vous au commissariat ou à la brigade de votre secteur.",
+       "Apportez un justificatif d'identité et un justificatif de domicile.",
+       "Respectez les délais maximaux fixés selon votre lieu de résidence."
+      ],
+      "liste": [
+       "Carte d'identité ou passeport obligatoire",
+       "Facture d'électricité ou avis d'imposition requis",
+       "Modification des dates impossible en ligne"
+      ]
+     },
+     {
+      "titre": "Que faire avant de partir ?",
+      "paragraphes": [
+       "Installez des équipements adaptés comme des volets ou une alarme.",
+       "Mettez vos bijoux et objets de valeur dans un lieu sûr.",
+       "Répertoriez et photographiez tous vos biens précieux importants."
+      ],
+      "liste": [
+       "Sécuriser toutes les ouvertures de la maison",
+       "Cacher les outils et échelles dans le jardin",
+       "Ne pas laisser de traces de départ visibles"
+      ]
+     },
+     {
+      "titre": "Comment modifier ma demande ?",
+      "paragraphes": [
+       "Vous pouvez modifier certains éléments comme l'accès à votre logement.",
+       "Un changement de dates oblige à annuler puis refaire toute la demande.",
+       "Ces opérations nécessitent obligatoirement un déplacement physique sur place."
+      ],
+      "liste": [
+       "Annulation uniquement au commissariat ou gendarmerie",
+       "Nouvelle demande obligatoire pour changer les dates",
+       "Pas de confirmation de surveillance reçue par courrier"
+      ]
+     },
+     {
+      "titre": "Qui contacte-t-on en cas de problème ?",
+      "paragraphes": [
+       "Vous n'êtes pas informé du déroulement quotidien de la surveillance.",
+       "Les forces de l'ordre vous appellent seulement si elles voient un souci.",
+       "Une intrusion ou une dégradation déclenche immédiatement cet appel."
+      ],
+      "liste": [
+       "Contact uniquement en cas d'anomalie",
+       "Vérification visuelle de l'extérieur du logement",
+       "Intervention rapide des patrouilles locales"
+      ]
+     }
+    ],
+    "tableau": {
+     "titre": "Délais et lieux d'inscription selon votre situation",
+     "entetes": [
+      "Situation",
+      "Que faire"
+     ],
+     "lignes": [
+      [
+       "Logement sous zone Police",
+       "Inscrivez-vous en ligne ou au commissariat 3 jours avant."
+      ],
+      [
+       "Logement sous zone Gendarmerie",
+       "Inscrivez-vous en ligne ou à la brigade la veille du départ."
+      ],
+      [
+       "Changement de dates de voyage",
+       "Annulez votre demande puis déposez-en une nouvelle sur place."
+      ],
+      [
+       "Modification d'accès au logement",
+       "Contactez directement le commissariat ou la brigade concernée."
+      ]
+     ]
+    },
+    "faq": [
+     {
+      "question": "Le service est-il payant pour les usagers ?",
+      "reponse": "Non, ce dispositif de surveillance est entièrement gratuit pour tous les habitants qui partent en vacances."
+     },
+     {
+      "question": "Puis-je m'inscrire depuis l'étranger ?",
+      "reponse": "Oui, l'inscription en ligne est accessible partout, mais le logement surveillé doit être situé en France."
+     },
+     {
+      "question": "Reçois-je un rapport après mon retour ?",
+      "reponse": "Non, vous ne recevez aucun bilan sauf si les patrouilles ont constaté une anomalie durant votre absence."
+     },
+     {
+      "question": "Dois-je fournir des preuves de voyage ?",
+      "reponse": "Non, aucun justificatif de billet de train ou d'avion n'est demandé lors de votre inscription au dispositif."
+     },
+     {
+      "question": "La surveillance couvre-t-elle l'intérieur ?",
+      "reponse": "Non, les patrouilles inspectent uniquement l'extérieur de votre habitation pour détecter des effractions visibles."
+     }
+    ]
+   },
+   "non_sourcees": [
+    "Inscrivez-vous en ligne au moins trois jours avant le départ.",
+    "Déplacez-vous en brigade si vous dépendez de la gendarmerie.",
+    "Ne pas laisser de traces de départ visibles",
+    "Ces opérations nécessitent obligatoirement un déplacement physique sur place.",
+    "Intervention rapide des patrouilles locales"
+   ],
+   "pages": {
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/habitation/partir-en-vacances-en-toute-securite-otv": "Pour partir en vacances en toute sécurité (OTV)\nL’Opération Tranquillité Vacances (OTV) existe depuis 1974 dans chaque département de France. Ce service gratuit permet de lutter contre les cambriolages ainsi que les intrusions dans vos domiciles, lors de vos absences prolongées.\nInformations mises à jour le\n10/11/2026\nPartager la page\nPartager sur Twitter\nPartager sur LinkedIn\nPartager sur Facebook\nPartager par mail\nFaites votre demande\nLa police et la gendarmerie assurent des passages réguliers à votre adresse afin de : • vérifier l’absence d’effraction ou d’intrusion, • dissuader les individus mal intentionnés.\nÀ la suite de votre inscription au dispositif, des patrouilles sont organisées de jour comme de nuit. L’extérieur de votre habitation est inspecté. En cas d’anomalie constatée, vous êtes contacté.\nLes bons réflexes avant votre départ\nDès que vous vous absentez plusieurs jours de votre logement, il est important de bien le sécuriser.\nÉquipez la porte d’un système de fermeture fiable.\nInstallez des équipements adaptés et agréés (volets, grilles, alarme/protection...).\nNe laissez pas dans le jardin une échelle, un échafaudage, des outils...\nN’inscrivez pas le nom et l’adresse du domicile sur le trousseau de clés.\nNe déposez pas les clés sous le paillasson ou dans la boîte aux lettres.\nNe laissez pas de grosses sommes d'argent dans votre habitation.\nMettez vos bijoux, objets d'art et valeurs en lieu sûr. Répertoriez et photographiez-les.\nFaites suivre votre courrier.\nDemandez à un voisin de passer régulièrement pour ouvrir et fermer les fenêtres.\nN’indiquez pas vos dates de vacances sur les réseaux sociaux.\nTranscription\nOpération Tranquillité Vacances\nLe bon réflexe contre les cambriolages\nVous prenez la route des vacances ?\nPartez sereinement en demandant la surveillance de votre domicile pendant votre absence.\nPour accéder au service\nS'inscrire en ligne\nChargement…\nRemplissez le formulaire en ligne au moins deux jours avant votre départ. Votre demande est transmise au commissariat ou à la brigade de gendarmerie de votre domicile.\nhttps://www.service-public.gouv.fr/particuliers/vosdroits/R43241\nÀ lire aussi\nDÉMARCHE EN LIGNE\nL'Opération Tranquillité Vacances (OTV)\nFICHE PRATIQUE\nCambriolage : comment réagir et limiter les risques ?\nbtopofpage#resetFocus\">Haut de page\nJ'ai besoin d'aide",
+    "https://www.service-public.gouv.fr/particuliers/vosdroits/F34634": "Partager la page\nFacebook\nX\nLinkedin\nCourriel\nLien copié\nCe sujet vous intéresse ?\nAjoutez cette page à vos favoris et recevez un courriel\ndès que l’information « Comment s'inscrire à l'opération tranquillité vacances (OTV) ? » est mise à jour.\nAjouter à mes favoris\nCe sujet a été ajouté à vos favoris\nVous recevrez un courriel dès que la page «\nComment s'inscrire à l'opération tranquillité vacances (OTV) ?\n» sera mise à jour.\nVous pouvez à tout moment supprimer votre abonnement dans\nmon compte > mes alertes\nVotre abonnement n’a pas pu être pris en compte.\nVous devez vous connecter à votre espace personnel afin de vous abonner à la mise à jour de cette page.\nPour vous abonner aux mises à jour des pages Service Public, vous devez activer votre\nespace personnel .\nVous serez alerté(e) par courriel dès que la page « Comment s'inscrire à l'opération tranquillité vacances (OTV) ? » sera mise à jour significativement.\nLe lien vers cette page a été envoyé avec succès aux destinataires.\nComment s'inscrire à l'opération tranquillité vacances (OTV) ?\nVérifié le 03 juillet 2025 - Service Public / Direction de l'information légale et administrative (Premier ministre)\nVous partez bientôt en vacances ? Afin d' éviter les cambriolages , vous pouvez vous inscrire à l' opération tranquillité vacances . Les services de police ou de gendarmerie se chargent alors de surveiller votre logement . Des patrouilles sont organisées pour passer aux abords de votre domicile. Vous serez prévenu en cas d'anomalies (dégradations, cambriolage...). Pour vous inscrire, vous pouvez utiliser le service sur internet ou vous rendre en commissariat de police ou en brigade de gendarmerie.\nIl n'est pas nécessaire de fournir des justificatifs pour l'inscription sur Internet.\nSur internet\nL'opération tranquillité vacances est possible en France métropolitaine et dans les départements et régions d'outre-mer : titleContent .\nVotre inscription peut être effectuée 45 jours à l'avance et au plus tard :\n3 jours avant votre départ si votre logement dépend de la police ,\nLa veille du départ si votre logement dépend de la gendarmerie .\nEn utilisant FranceConnect : titleContent , vous pouvez vous inscrire à l'opération tranquillité vacances avec le service en ligne suivant :\nS’inscrire à l’opération tranquillité vacances (OTV)\nÀ savoir\nLe service en ligne vous permet de déterminer si la surveillance de votre logement dépend des services de police ou de gendarmerie.\nVous pouvez modifier certains éléments de votre demande (par exemple, signaler une modification de l'accès à votre logement). En revanche, si vous souhaitez changer vos dates d'absence, vous devez d'abord annuler votre demande pour en déposer une nouvelle.\nAttention\nLa modification et l'annulation ne peuvent se faire qu'en vous déplaçant en brigade de gendarmerie ou au commissariat de police .\nUne fois la démarche en ligne complétée, vous n'êtes pas informé de la façon dont se déroule la surveillance . Vous êtes contacté par la police ou la gendarmerie uniquement si la patrouille constate quelque chose de suspect .\nSur place\nL'opération tranquillité vacances est possible en France métropolitaine et dans les départements et régions d'outre-mer : titleContent .\nVotre logement est surveillé par les services de police ou les brigades de gendarmerie selon le lieu où il se trouve.\nRépondez aux questions successives et les réponses s’afficheront automatiquement\nVous allez faire la démarche au commissariat de police\nVotre inscription doit être effectuée au commissariat de police maximum 45 jours à l'avance et jusqu’à 3 jours avant le départ .\nOù s’adresser ?\nCommissariat\nVous devez apporter les documents suivants :\nJustificatif d'identité (carte d'identité, passeport, permis de conduire...)\nJustificatif de domicile (quittance de loyer, facture électricité, dernier avis d'imposition...).\nAprès inscription, vous pouvez modifier certains éléments de votre demande (par exemple signaler une modification de l'accès à votre logement). En revanche, si vous souhaitez changer vos dates d'absence, vous devez d'abord annuler votre demande pour en déposer une nouvelle.\nAttention\nLa modification et l'annulation ne peuvent se faire qu'en vous déplaçant au commissariat de police .\nVous allez faire la démarche à la gendarmerie\nVotre inscription doit être effectuée à la brigade de gendarmerie maximum 45 jours à l'avance et au plus tard la veille du départ .\nOù s’adresser ?\nBrigade de gendarmerie\nAprès inscription, vous pouvez modifier certains éléments de votre demande (par exemple signaler une modification de l'accès à votre logement). En revanche, si vous souhaitez changer vos dates d'absence, vous devez d'abord annuler votre demande pour en déposer une nouvelle.\nAttention\nLa modification et l'annulation ne peuvent se faire qu'en vous déplaçant à la brigade de gendarmerie .\nUne fois la démarche réalisée, vous n'êtes pas informé de la façon dont se déroule la surveillance . Vous êtes contacté par la police ou la gendarmerie uniquement si la patrouille constate quelque chose de suspect.\nS’inscrire à l’opération tranquillité vacances (OTV)\nService en ligne\nVol, cambriolage\nService Public\nVandalisme\nService Public\nOpération Tranquillité Vacances (OTV)\nMinistère chargé de l'intérieur\nPartir en vacances en toute sécurité\nMinistère chargé de l'intérieur\nPrésentation de l'opération Tranquillité Vacances à Paris et petite couronne\nPréfecture de police de Paris\nCette page vous a-t-elle été utile ?\nCette page vous a-t-elle été utile ?\n1\n2\n3\n4\n5\nPas du tout\nUn peu\nMoyen\nBeaucoup\nParfait !\nL’équipe Service Public vous\nremercie\nJe vais sur la page d’accueil\nVous avez noté 1 sur 5 :\nPas du tout\nVous avez noté 2 sur 5 :\nUn\npeu\nVous avez noté 3 sur 5 :\nMoyen\nVous avez noté 4 sur 5 :\nBeaucoup\nVous avez noté 5 sur 5 :\nParfait !\nL’équipe Service Public vous\nremercie pour vos remarques utiles à l'amélioration du site.\nPour des raisons de sécurité, nous ne pouvons valider ce formulaire suite à une trop longue période\nd’inactivité. Merci de recharger la page si vous souhaitez le soumettre à nouveau.\nUne erreur technique s'est produite. Merci de réessayer ultérieurement.\nVos remarques pour améliorer\nla page\nAvez-vous rencontré une difficulté ?\nNon\nJe ne suis pas satisfait(e) de\ncette\nréglementation\nCette page ne correspond pas à ma\nsituation\nIl manque des\ninformations\nLes informations ne sont pas\nclaires\nIl y a une erreur dans la\npage\nGuadeloupe, Guyane, Martinique, Mayotte, La Réunion\nConnexion avec l'identifiant et le mot de passe de l'un des comptes suivants : Impots.gouv, Ameli, L'identite numerique (La Poste), Yris, MSA, France identité ou TrustMe"
+   },
+   "illisibles": [],
+   "fautes": [],
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "fraude-carte-bancaire-que-faire": {
+   "modele": "qwen3.5-omni",
+   "brouillon": {
+    "titre": "Fraude carte bancaire : opposition, signalement et remboursement",
+    "description": "Faites opposition, signalez la fraude sur Perceval et demandez le remboursement à votre banque selon les délais légaux.",
+    "reponse": "Faites immédiatement opposition auprès de votre banque pour bloquer la carte. Signalez ensuite la fraude en ligne via le service Perceval. Transmettez le récépissé à votre établissement pour obtenir le remboursement des sommes débitées. Agissez vite car certains délais limitent votre droit au remboursement total.",
+    "faire": [
+     "Appelez le 0 892 705 705 pour faire opposition immédiatement.",
+     "Conservez précieusement le numéro d'enregistrement de votre opposition.",
+     "Signalez la fraude en ligne sur le site officiel Perceval.",
+     "Joignez vos relevés bancaires lors de votre signalement en ligne.",
+     "Transmettez le récépissé de signalement à votre banque."
+    ],
+    "eviter": [
+     "Ne communiquez jamais les trois chiffres au dos de votre carte.",
+     "N'attendez pas plus de treize mois pour réclamer un remboursement.",
+     "Ne payez aucun site privé proposant de signaler la fraude.",
+     "Ne laissez jamais votre carte bancaire hors de votre vue."
+    ],
+    "sections": [
+     {
+      "titre": "Comment faire opposition ?",
+      "paragraphes": [
+       "Contactez votre banque ou appelez le serveur interbancaire sans délai.",
+       "Le numéro 0 892 705 705 est ouvert tous les jours et vingt-quatre heures sur vingt-quatre.",
+       "Un numéro d'enregistrement vous sera remis pour prouver la date de votre demande.",
+       "Votre contrat peut exiger une confirmation écrite par lettre recommandée avec accusé de réception."
+      ],
+      "liste": [
+       "Le coût de l'opposition varie selon votre banque et vos assurances.",
+       "Gardez ce numéro d'enregistrement pour toutes vos démarches futures."
+      ]
+     },
+     {
+      "titre": "Qu'est-ce que Perceval ?",
+      "paragraphes": [
+       "Perceval est le service officiel et gratuit pour signaler une fraude bancaire.",
+       "Ce signalement en ligne permet d'informer la gendarmerie nationale rapidement.",
+       "Vous recevrez un accusé de réception par courriel dans les heures suivantes.",
+       "Ce document facilite grandement vos démarches de régularisation auprès de votre banque."
+      ],
+      "liste": [
+       "Identifiez-vous obligatoirement via FranceConnect pour accéder au service.",
+       "Préparez votre numéro d'opposition et vos relevés bancaires avant de commencer."
+      ]
+     },
+     {
+      "titre": "Quels documents fournir ?",
+      "paragraphes": [
+       "Indiquez votre numéro de carte bancaire tel qu'il figure sur votre support.",
+       "Recopiez fidèlement le libellé, la date et le montant des opérations frauduleuses.",
+       "Vous pouvez joindre des photos ou copies de courriels en format PDF ou JPEG.",
+       "Chaque fichier ne doit pas dépasser cinq mégaoctets pour être accepté."
+      ],
+      "liste": [
+       "Ne donnez jamais le cryptogramme visuel situé au dos de votre carte.",
+       "Un brouillon non envoyé est conservé sept jours avant suppression automatique."
+      ]
+     },
+     {
+      "titre": "La banque rembourse-t-elle ?",
+      "paragraphes": [
+       "Votre banque doit rembourser les sommes débitées ainsi que les frais d'incident.",
+       "Le remboursement intervient au plus tard à la fin du premier jour ouvrable.",
+       "Un paiement frauduleux datant de plus de treize mois ne sera pas remboursé.",
+       "Le délai passe à soixante-dix jours si l'opération vient de hors Europe."
+      ],
+      "liste": [
+       "Une opposition tardive peut permettre à la banque de refuser le remboursement.",
+       "Contestez la décision de votre banque si le refus vous semble injustifié."
+      ]
+     },
+     {
+      "titre": "Que faire en cas de litige ?",
+      "paragraphes": [
+       "Saisissez le médiateur de votre banque si le remboursement est refusé.",
+       "Vous pourrez ensuite saisir la justice si le médiateur ne règle pas le problème.",
+       "Le tribunal de proximité traite les litiges inférieurs ou égaux à dix mille euros.",
+       "Le tribunal judiciaire est compétent pour les montants supérieurs à cette somme."
+      ],
+      "liste": [
+       "Votre signalement Perceval reste valable et consultable pendant deux ans.",
+       "Une fois validé, votre signalement n'est plus modifiable et nécessite une nouvelle démarche."
+      ]
+     },
+     {
+      "titre": "Comment se protéger ?",
+      "paragraphes": [
+       "Effectuez vos achats uniquement sur des sites sécurisés affichant un cadenas.",
+       "N'enregistrez jamais votre numéro de carte sur un site marchand ou un ordinateur.",
+       "Cachez toujours le pavé numérique lorsque vous tapez votre code secret.",
+       "Apprenez votre code par cœur et ne le notez jamais sur votre carte."
+      ],
+      "liste": [
+       "Protégez votre ordinateur avec un antivirus et un pare-feu efficaces.",
+       "Ne confiez jamais votre carte bancaire à un inconnu dans un magasin."
+      ]
+     }
+    ],
+    "tableau": {
+     "titre": "Récapitulatif des démarches essentielles",
+     "entetes": [
+      "Situation",
+      "Que faire"
+     ],
+     "lignes": [
+      [
+       "Découverte d'achats frauduleux",
+       "Faites opposition immédiatement au 0 892 705 705"
+      ],
+      [
+       "Carte toujours en possession",
+       "Signalez la fraude en ligne via le service Perceval"
+      ],
+      [
+       "Demande de remboursement",
+       "Transmettez le récépissé Perceval à votre conseiller bancaire"
+      ],
+      [
+       "Refus de remboursement",
+       "Saisissez le médiateur bancaire puis le tribunal compétent"
+      ],
+      [
+       "Erreur dans le signalement",
+       "Envoyez un nouveau signalement car le premier est figé"
+      ]
+     ]
+    },
+    "faq": [
+     {
+      "question": "Le signalement Perceval est-il payant ?",
+      "reponse": "Non, le signalement sur Perceval est entièrement gratuit. Méfiez-vous des sites privés qui facturent ce service car ils ne sont pas habilités."
+     },
+     {
+      "question": "Combien de temps ai-je pour être remboursé ?",
+      "reponse": "La banque doit rembourser sous un jour ouvrable. Aucun remboursement n'est possible après treize mois, sauf soixante-dix jours hors Europe."
+     },
+     {
+      "question": "Puis-je modifier mon signalement après envoi ?",
+      "reponse": "Non, une fois validé, le signalement n'est plus modifiable. Vous devez effectuer une nouvelle déclaration en cas d'erreur importante."
+     },
+     {
+      "question": "Dois-je porter plainte au commissariat ?",
+      "reponse": "Le signalement en ligne suffit souvent, mais vous pouvez aussi déposer plainte physiquement si vous préférez cette démarche traditionnelle."
+     },
+     {
+      "question": "Que faire si je n'ai plus ma carte ?",
+      "reponse": "Si la carte est perdue ou volée, signalez d'abord la perte, puis portez plainte contre les agissements frauduleux constatés."
+     }
+    ]
+   },
+   "non_sourcees": [
+    "Faites immédiatement opposition auprès de votre banque pour bloquer la carte. Signalez ensuite la fraude en ligne via le service Perceval. Transmettez le récépissé à votre établissement pour obtenir le remboursement des sommes débitées. Agissez vite car certains délais limitent votre droit au remboursement total.",
+    "Identifiez-vous obligatoirement via FranceConnect pour accéder au service.",
+    "Vous pouvez joindre des photos ou copies de courriels en format PDF ou JPEG."
+   ],
+   "pages": {
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/vol-coordonnees-bancaires": "Que faire en cas de vol de coordonnées bancaires ?\nEn consultant votre compte bancaire en ligne , vous découvrez des opérations réalisées à votre insu avec les références de votre carte bancaire que vous avez toujours en votre possession. Vous êtes victime d'un vol de coordonnées bancaires.\nInformations mises à jour le\n10/11/2026\nPartager la page\nPartager sur Twitter\nPartager sur LinkedIn\nPartager sur Facebook\nPartager par mail\n3 bons gestes à adopter\n1. Sur internet\nRéalisez des achats uniquement sur des sites de confiance signalés par le logo « cadenas » et dont l’adresse commence par « https: » au moment de la transaction.\nN'enregistrez pas votre numéro de carte bancaire sur le site commerçant, ni sur l’ordinateur.\nÉvitez le piratage de votre carte bancaire en protégeant votre ordinateur avec un antivirus et un pare-feu.\nFavorisez les paiements avec un numéro de carte bancaire unique.\n2. Au distributeur automatique de billets ou lors d’un paiement avec un distributeur\nCachez avec votre main le pavé numérique.\nNe vous laissez pas distraire par des inconnus qui vous proposent leur aide.\n3. Dans un magasin ou au restaurant\nNe quittez jamais votre carte bancaire des yeux.\nNe confiez jamais votre carte bancaire à un inconnu.\nNe conservez pas votre code secret au même endroit que votre carte. Apprenez plutôt votre code secret par cœur.\nJe suis victime, que faire ?\nPrévenez votre banque dès que possible pour faire opposition.\nDéposez une plainte auprès d'un policier ou d'un gendarme\nJe porte plainte dans un commissariat ou une brigade de gendarmerie\nJe trouve un point d'accueil\nÀ lire aussi\nDÉMARCHE EN LIGNE\nFraude à la carte bancaire\nFICHES PRATIQUES\nQue faire en cas d'hameçonnage (phishing) ?\nArnaques et escroqueries en ligne : comment les identifier et agir ?\nDOCUMENTATION\nMieux connaître les moyens de paiement\nbtopofpage#resetFocus\">Haut de page\nJ'ai besoin d'aide",
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/aide-support-perceval": "Besoin d’aide avec Perceval ?\nDécouvrez les réponses aux situations les plus fréquentes : avant, pendant ou après votre signalement\nInformations mises à jour le\n22/10/2026\nPartager la page\nPartager sur Twitter\nPartager sur LinkedIn\nPartager sur Facebook\nPartager par mail\nLe service Perceval évolue\nSi vous avez commencé un signalement sans le valider avant le 12 octobre 2026, il ne peut pas être repris. Recommencez votre démarche avec le bouton « Je signale une fraude » de la page Perceval.\nSignaler une fraude sur Perceval est gratuit\nPerceval est le service officiel et gratuit pour signaler une fraude à la carte bancaire. Certains sites privés proposent de faire cette démarche à votre place contre paiement : ils ne sont pas habilités à le faire. Si vous avez payé un site privé, contactez-le directement pour suivre votre dossier ou résilier l’abonnement souscrit.\nJe ne sais pas si je peux utiliser Perceval\nEn cas de doute sur votre situation : consultez la démarche Cybermenaces\nJe n’arrive pas à faire mon signalement\nUn signalement commencé, mais non envoyé, est enregistré en brouillon. Il n’a pas encore été transmis à la gendarmerie.\nPour le reprendre :\nConnectez-vous à votre espace usager .\nCliquez sur « Reprendre la déclaration ». Vos réponses déjà saisies sont conservées.\nTerminez la démarche et cliquez sur « Terminer la déclaration » pour l’envoyer.\nUn brouillon est conservé, vous avez sept jours pour le finaliser. Passé ce délai, il sera supprimé. Si vous aviez commencé avant le 12 octobre 2026, recommencez depuis le bouton « Je signale une fraude » de la page Perceval.\nCliquez sur « S’identifier autrement », en dessous du bouton FranceConnect. Vous pourrez vous identifier avec une carte nationale d’identité ou un passeport, quelle que soit sa nationalité.\nCes informations sont transmises automatiquement par FranceConnect ou lues sur votre titre d’identité. Elles garantissent votre identité. En cas d’erreur, la correction doit être faite auprès du site qui fournit l’information (Ameli, Impôt, La Poste, etc.).\nVous pouvez joindre à votre déclaration tout document utile à la compréhension des faits : photographies, copies de courriels ou de SMS, factures, devis, etc. Ils devront réunir les conditions suivantes :\nformat JPEG, PNG, HEIC ou PDF (les vidéos ne sont pas acceptées) ;\n5 Mo maximum par fichier et 20 Mo maximum au total.\nPour réduire la taille d’une photo, enregistrez-la sous une qualité plus faible ou convertissez-la en PDF.\nSi vous avez davantage de documents ou une vidéo à transmettre, contactez le service qui traite votre signalement. Les coordonnées sont indiquées sur votre récapitulatif ou dans votre espace personnel.\nConnectez-vous à votre espace usager\nNuméro de carte : il figure au recto ou au verso de votre carte, ou dans l’application de votre banque.\nIBAN : il figure sur votre RIB, disponible dans votre espace bancaire en ligne.\nLibellé, date et montant des opérations : recopiez-les tels qu’ils apparaissent sur votre relevé de compte.\nNe communiquez jamais le cryptogramme (les 3 chiffres au dos de votre carte) : il ne vous sera pas demandé.\nVous pouvez faire le signalement en tant que représentant légal de la victime.\nPréparez la version numérique du document qui prouve votre qualité à agir : jugement de tutelle, pouvoir, extrait Kbis, etc.\nJe rencontre un problème technique\nVotre navigateur conserve parfois une ancienne version des pages du site, ce qui peut bloquer l’accès au service.\nNos conseils\nVidez le cache de votre navigateur : sur ordinateur, utilisez le raccourci Ctrl + Maj + Suppr (Cmd + Maj + Suppr sur Mac), cochez « Images et fichiers en cache », puis validez.\nFermez puis rouvrez votre navigateur.\nEssayez avec un autre navigateur à jour : Chrome, Firefox, Safari ou Edge.\nJe contacte le service de support technique\nJ’ai fait mon signalement\nL’accusé de réception est envoyé par courriel dans les heures qui suivent votre signalement. Vérifiez vos courriers indésirables. Vous pouvez aussi vous connecter à votre espace usager pour vérifier que votre signalement a bien été envoyé.\nConnectez-vous à votre espace usager\nVotre numéro de dossier figure :\ndans le courriel de confirmation reçu après l’envoi de votre signalement (vérifiez vos courriers indésirables) ;\nsur le récépissé de signalement ;\ndans votre espace usager.\nVous êtes informé par courriel de l’état de votre signalement. Ce courriel indique votre numéro de dossier.\nVous avez deux ans. Votre signalement est valable aussi deux ans.\nUne fois validée, votre signalement n'est plus modifiable. En cas d'erreur, vous devez faire un nouveau signalement.\nVous devez envoyer une demande en précisant la référence de votre signalement, mentionnée sur votre récépissé et le motif de votre annulation à : dde-acces.fraude-cb@gendarmerie.interieur.gouv.fr\nSi vous envoyez votre demande d’annulation avec une adresse de messagerie différente de celle mentionnée dans votre signalement, vous devez joindre une copie de votre pièce d’identité.\nVotre signalement est immédiatement pris en compte et intégré dans la base de rapprochements.\nVous pouvez saisir le médiateur de votre banque. Si sa réponse ne règle pas le litige, vous pouvez saisir la justice :\nlitige jusqu’à 10 000 € : tribunal de proximité ou tribunal judiciaire ;\nlitige supérieur à 10 000 € : tribunal judiciaire.\nSur le même sujet\nSITE INTERNET\nFoire aux questions Perceval\nDÉMARCHES\nSignaler une arnaque sur internet (THESEE)\nFICHES PRATIQUES\nArnaques et escroqueries en ligne : comment les identifier et agir ?\nComment éviter les arnaques aux distributeurs ?\nbtopofpage#resetFocus\">Haut de page\nJ'ai besoin d'aide",
+    "https://www.service-public.gouv.fr/particuliers/vosdroits/F31324": "Partager la page\nFacebook\nX\nLinkedin\nCourriel\nLien copié\nCe sujet vous intéresse ?\nAjoutez cette page à vos favoris et recevez un courriel\ndès que l’information « Fraude à la carte bancaire » est mise à jour.\nAjouter à mes favoris\nCe sujet a été ajouté à vos favoris\nVous recevrez un courriel dès que la page «\nFraude à la carte bancaire\n» sera mise à jour.\nVous pouvez à tout moment supprimer votre abonnement dans\nmon compte > mes alertes\nVotre abonnement n’a pas pu être pris en compte.\nVous devez vous connecter à votre espace personnel afin de vous abonner à la mise à jour de cette page.\nPour vous abonner aux mises à jour des pages Service Public, vous devez activer votre\nespace personnel .\nVous serez alerté(e) par courriel dès que la page « Fraude à la carte bancaire » sera mise à jour significativement.\nLe lien vers cette page a été envoyé avec succès aux destinataires.\nFraude à la carte bancaire\nVérifié le 13 février 2026 - Service Public / Direction de l'information légale et administrative (Premier ministre)\nEn consultant vos comptes, vous constatez qu'un paiement suspect a été réalisé avec votre carte bancaire ? Vous devez d'abord faire opposition : titleContent sur votre carte au plus vite. Il est également conseillé de déclarer la fraude aux forces de l'ordre (police ou gendarmerie). Vous devez ensuite contacter votre banque pour vous faire rembourser la somme concernée. Les règles diffèrent selon que vous êtes victime d'une fraude sur internet ou non.\nVidéo - Fraude à la carte bancaire, que faire ?\nQu'appelle-t-on une fraude à la carte bancaire sur internet ?\nPlusieurs cas sont possibles. Parmi les plus courants :\nje remarque sur mon relevé bancaire des achats en ligne dont je ne suis pas à l'origine,\nj'ai reçu un code de confirmation sur mon téléphone pour un achat que je n'ai pas fait,\nj'ai été averti par ma banque d'une tentative d'utilisation frauduleuse de ma carte bancaire sur internet.\nQue faire si je suis victime d'une fraude à la carte bancaire sur internet?\nEn priorité, je fais opposition à ma carte, auprès de ma banque qui me remettra un numéro d'opposition à conserver pour la suite de la procédure. Ensuite, je signale la fraude sur service-public.fr. A la fin de ce signalement, j'obtiendrai un récépissé, qui facilitera mes démarches de régularisation auprès de ma banque.\nComment faire ce signalement ?\nAvant de démarrer la démarche en ligne également connue sous le nom de « Perceval », je prépare les informations dont j'ai besoin :\nmon numéro d'opposition,\nmon numéro de carte bancaire,\net mes relevés bancaires.\nPour accéder à la démarche en ligne sur service-public, il faut obligatoirement que je m'identifie avec FranceConnect. Pour cela j'utilise un des comptes que j'ai déjà créé auprès des organismes proposés tels que les impôts ou améli. Une fois connecté à la démarche en ligne, je fournis les informations sur les achats effectués à mon insu.\nMa demande sera traitée par la gendarmerie nationale et je recevrai sous quelques heures un email accusant réception de la déclaration. Le récépissé sera également disponible dans la partie « mes documents » de mon espace personnel service-public.fr.\nPourquoi signaler une fraude à la carte bancaire ?\nEn plus de simplifier mes démarches auprès de ma banque, mon signalement permet de faciliter les enquêtes\nQuelle est votre situation ?\nVeuillez patienter pendant le chargement de la page\nFraude sur internet\nVous êtes victime d'une fraude à la carte bancaire si vous réunissez toutes les conditions suivantes :\nLes coordonnées de votre carte bancaire ont été utilisées pour faire des achats en ligne\nVous n'avez pas effectué l'achat (et il ne s'agit pas non plus de l'achat d'un autre utilisateur habituel de la carte)\nLa carte bancaire est toujours en votre possession.\nAttention\nSi vous êtes victime d'une fraude alors que vous n'avez plus votre carte bancaire, vous devez signaler le vol ou la perte de votre carte, puis porter plainte contre les agissements.\nGénéralement, vous êtes averti de la fraude dans les cas suivants :\nVous remarquez sur votre relevé bancaire des achats en ligne dont vous n'êtes pas à l'origine\nVous avez reçu un code de confirmation sur votre téléphone pour un achat que vous n'avez pas fait\nVous avez été averti par votre banque d'une tentative d'utilisation frauduleuse de votre carte bancaire sur internet.\nVoici les démarches à faire si vous êtes victime d'une fraude à la carte bancaire.\nLa démarche par étapes\nVous devez au plus vite faire opposition , c'est-à-dire bloquer l'utilisation de votre carte.\nPour cela, contactez votre banque ou appelez le serveur interbancaire réservé aux oppositions.\nOù s’adresser ?\nPermet de faire immédiatement opposition sur sa carte bancaire.\nPar téléphone 0 892 705 705\nOuvert 7 jours/7 et 24h/24.\nNuméro violet ou majoré : coût d'un appel vers un numéro fixe + service payant , depuis un téléphone fixe ou mobile.\nUn numéro d'enregistrement vous est remis.\nVous possédez ainsi une trace datée de votre demande d'opposition.\nSi votre contrat de carte bancaire l'exige, vous devez avertir votre agence de votre démarche d'opposition par lettre recommandée avec accusé de réception ou sur place, au guichet. Cette démarche n'est pas nécessaire si vous avez contacté votre banque pour faire opposition.\nVous pouvez utiliser le modèle de courrier suivant :\nConfirmer sa déclaration d'opposition téléphonique à sa carte bancaire\nLa procédure d'opposition peut être payante. Son coût varie selon les banques et les garanties d'assurance éventuellement prises pour couvrir le risque.\nIl est conseillé de déclarer la fraude aux forces de l'ordre.\nPour cela, vous pouvez faire un signalement (en ligne) ou porter plainte (sur place ou par courrier) :\nLe signalement consiste à informer les services d'enquête de l'existence de la fraude. Vous pouvez rester anonyme. Vous ne serez pas informé des suites de l'affaire.\nLa plainte est l'acte par lequel la victime d'une fraude en informe l’autorité judiciaire. En déposant plainte, vous devez donner votre identité. Cette démarche vous engage et les enquêteurs peuvent vous contacter.\nLe signalement, comme la plainte, vous permettent d'obtenir un récépissé, c'est-à-dire un document attestant de l'enregistrement de votre déclaration. Vous pouvez transmettre le récépissé à votre banque lors de votre demande de remboursement.\nRépondez aux questions successives et les réponses s’afficheront automatiquement\nSignaler la fraude (en ligne)\nAvant de démarrer la démarche en ligne, aussi appelée Perceval , préparez les informations dont vous avez besoin :\nVotre numéro d'enregistrement d'opposition\nVotre numéro de carte bancaire\nVos relevés bancaires.\nSignaler une fraude à la carte bancaire (Perceval)\nUne fois connecté à la démarche en ligne, indiquez les informations sur les achats frauduleux effectués.\nVotre demande sera traitée par la gendarmerie nationale et vous recevrez sous quelques heures un email accusant réception de la déclaration.\nÀ noter\nSi vous possédez un compte Service Public, le récépissé sera également disponible dans la partie « Mes documents » de votre espace personnel.\nPorter plainte (sur place)\nPour déposer plainte, vous devez vous rendre au commissariat de police ou à la gendarmerie de votre choix.\nOù s’adresser ?\nCommissariat\nBrigade de gendarmerie\nLes services de police ou de gendarmerie sont obligés d'enregistrer votre plainte si vous êtes victime d'une infraction : titleContent .\nC'est le procureur de la République : titleContent qui décide de la suite à donner à la plainte (enquête, classement sans suite : titleContent ...).\nPorter plainte (par courrier)\nVous pouvez déposer plainte auprès du procureur de la République.\nPour cela, vous devez envoyer un courrier au tribunal judiciaire du lieu de l'infraction ou du domicile de l'auteur de l'infraction .\nOù s’adresser ?\nTribunal judiciaire ou tribunal de proximité\nVotre courrier doit préciser les éléments suivants :\nVotre état civil et vos coordonnées complètes (adresse et numéro de téléphone)\nRécit détaillé des faits, date et lieu de l'infraction\nNom de l'auteur supposé si vous le connaissez (sinon, la plainte sera déposée contre X)\nNom et adresse des éventuels témoins de l'infraction\nDescription et estimation provisoire ou définitive du préjudice\nVos documents de preuve : certificats médicaux, arrêts de travail, photographies, vidéos, factures diverses, constats...\nVous pouvez utiliser le modèle de courrier suivant :\nPorter plainte auprès du procureur de la République\nVous pouvez envoyer votre plainte par courrier ou la déposer directement à l'accueil du tribunal.\nProcédure\nVous devez demander le remboursement du montant débité à votre banque. Renseignez-vous auprès de votre banque pour savoir comment la demande doit être présentée.\nSi vous avez signalé la fraude en ligne aux forces de l'ordre, vous devez transmettre le récépissé à votre banque.\nLa banque doit vous rembourser toutes les sommes débitées. Elle doit aussi vous rembourser les agios évent"
+   },
+   "illisibles": [],
+   "fautes": [],
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "violences-conjugales-preparer-depart": {
+   "modele": "qwen3.5-omni",
+   "brouillon": {
+    "titre": "Violences conjugales : préparer son départ en sécurité",
+    "description": "Guide pratique pour quitter un conjoint violent. Préparez vos papiers, protégez vos enfants et trouvez un hébergement sûr grâce aux numéros d'urgence.",
+    "reponse": "Préparez un sac avec vos papiers et de l'argent liquide avant de partir. Choisissez des personnes de confiance et définissez un mot secret. Contactez le 17 en danger immédiat ou le 3919 pour être orienté. Protégez votre vie numérique et informez l'école de vos enfants. Des associations spécialisées vous aideront à trouver un logement sûr.",
+    "faire": [
+     "Préparez un sac d'urgence avec vos documents importants.",
+     "Définissez un mot secret avec vos proches de confiance.",
+     "Appelez le 17 si vous êtes en danger immédiat.",
+     "Changez tous vos mots de passe et adresses e-mail.",
+     "Contactez le 3919 pour obtenir une aide spécialisée."
+    ],
+    "eviter": [
+     "N'utilisez pas votre carte bancaire habituelle traçable.",
+     "Ne communiquez jamais votre nouvelle adresse à personne.",
+     "Évitez les lieux connus de votre ancien conjoint violent.",
+     "Ne laissez pas d'historique sur votre navigateur internet."
+    ],
+    "sections": [
+     {
+      "titre": "Quels papiers emporter ?",
+      "paragraphes": [
+       "Préparez des copies de vos cartes d'identité et livrets de famille.",
+       "Gardez aussi les certificats médicaux prouvant les violences subies.",
+       "Ajoutez une photo de votre conjoint pour faciliter toute enquête future."
+      ],
+      "liste": [
+       "Effets personnels comme des vêtements ou une trousse de toilette",
+       "De l'argent liquide pour payer vos premiers besoins urgents",
+       "Documents judiciaires tels que plaintes ou décisions de justice"
+      ]
+     },
+     {
+      "titre": "Comment protéger les enfants ?",
+      "paragraphes": [
+       "Les enfants témoins sont aussi des victimes qu'il faut protéger.",
+       "Affichez les numéros d'urgence bien en vue dans la maison.",
+       "Demandez-leur de se réfugier chez les voisins en cas de problème."
+      ],
+      "liste": [
+       "Informez l'école de la situation de violences intrafamiliales",
+       "Vérifiez l'absence de traceurs dans leurs doudous ou téléphones",
+       "Partez avec eux si nécessaire pour assurer leur sécurité physique"
+      ]
+     },
+     {
+      "titre": "Où trouver un hébergement ?",
+      "paragraphes": [
+       "Rendez-vous chez un proche ou une personne de confiance d'abord.",
+       "Contactez le 115 si vous n'avez aucune solution pour vous loger.",
+       "Des associations spécialisées peuvent vous aider à trouver un refuge."
+      ],
+      "liste": [
+       "Logement d'urgence via les services sociaux ou associations",
+       "Hébergement prioritaire mentionné dans une ordonnance de protection",
+       "Accompagnement par la police pour vos démarches de relogement"
+      ]
+     },
+     {
+      "titre": "Quels numéros appeler ?",
+      "paragraphes": [
+       "Composez le 17 uniquement en cas de danger immédiat et urgent.",
+       "Le 3919 vous écoute et vous oriente vers les bonnes structures.",
+       "Utilisez le 114 par SMS si vous ne pouvez pas parler fort."
+      ],
+      "liste": [
+       "18 pour les pompiers en cas de blessure ou incendie",
+       "15 pour le SAMU si une urgence médicale survient soudainement",
+       "112 comme numéro d'appel d'urgence européen depuis tout pays"
+      ]
+     },
+     {
+      "titre": "Comment sécuriser son téléphone ?",
+      "paragraphes": [
+       "Achetez un autre téléphone pour contacter les secours discrètement.",
+       "Créez une adresse e-mail secrète connue de vous seule absolument.",
+       "Désactivez la géolocalisation et la synchronisation de vos appareils."
+      ],
+      "liste": [
+       "Supprimez régulièrement l'historique de votre navigation privée",
+       "Vérifiez que votre conjoint n'a pas accès à vos factures",
+       "Changez tous vos mots de passe sur tous vos comptes numériques"
+      ]
+     },
+     {
+      "titre": "Quelles aides après le départ ?",
+      "paragraphes": [
+       "Changez vos habitudes et évitez les lieux connus du conjoint.",
+       "Consultez un professionnel de santé pour un soutien psychologique.",
+       "Conservez toutes les preuves comme les messages ou appels reçus."
+      ],
+      "liste": [
+       "Dispositif Mon soutien psy pour douze séances remboursées",
+       "Aide d'urgence auprès de la Caisse des allocations familiales",
+       "Ordonnance de protection demandée au juge sans dépôt de plainte"
+      ]
+     }
+    ],
+    "tableau": {
+     "titre": "Situations d'urgence et actions",
+     "entetes": [
+      "Situation",
+      "Que faire"
+     ],
+     "lignes": [
+      [
+       "Danger immédiat dans le logement",
+       "Appelez le 17 Police Secours sans hésiter immédiatement"
+      ],
+      [
+       "Impossibilité de parler à voix haute",
+       "Envoyez un SMS au 114 ou utilisez le tchat policier"
+      ],
+      [
+       "Besoin d'un hébergement ce soir",
+       "Contactez le 115 ou une association spécialisée rapidement"
+      ],
+      [
+       "Volonté de porter plainte bientôt",
+       "Rendez-vous au commissariat accompagné d'une personne"
+      ],
+      [
+       "Peur que le conjoint vous retrouve",
+       "Demandez l'anonymat de votre adresse aux impôts"
+      ]
+     ]
+    },
+    "faq": [
+     {
+      "question": "Puis-je partir sans déposer plainte ?",
+      "reponse": "Oui, vous pouvez demander une ordonnance de protection au juge sans avoir déposé plainte auparavant. Ce dispositif offre une protection rapide sous quelques jours."
+     },
+     {
+      "question": "Mon conjoint verra-t-il mes appels ?",
+      "reponse": "Il peut voir l'historique via les factures téléphoniques. Achetez un autre téléphone ou utilisez le tchat des forces de l'ordre pour rester discret."
+     },
+     {
+      "question": "Existe-t-il une aide financière urgente ?",
+      "reponse": "Vous pouvez demander une aide d'urgence à la CAF. Vérifiez aussi le solde de votre compte joint pour récupérer vos fonds si besoin."
+     },
+     {
+      "question": "Qui peut m'aider à refaire ma vie ?",
+      "reponse": "Des associations spécialisées et le Pack nouveau départ vous accompagnent. Vous bénéficierez aussi de séances de psychologie remboursées par l'assurance maladie."
+     },
+     {
+      "question": "Comment cacher mon sac d'urgence ?",
+      "reponse": "Cachez votre sac contenant papiers et argent sur votre lieu de travail ou chez une personne de confiance qui habite loin de chez vous."
+     }
+    ]
+   },
+   "non_sourcees": [
+    "Préparez un sac avec vos papiers et de l'argent liquide avant de partir. Choisissez des personnes de confiance et définissez un mot secret. Contactez le 17 en danger immédiat ou le 3919 pour être orienté. Protégez votre vie numérique et informez l'école de vos enfants. Des associations spécialisées vous aideront à trouver un logement sûr.",
+    "Contactez le 3919 pour obtenir une aide spécialisée.",
+    "Le 3919 vous écoute et vous oriente vers les bonnes structures."
+   ],
+   "pages": {
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/violences-conjugales-guide-preparer-son-depart-en-toute-securite": "Violences conjugales : le guide pour préparer son départ en toute sécurité\nCe mémo s’adresse aux victimes de violences conjugales qui souhaitent préparer leur départ, quitter un conjoint violent et se protéger efficacement . Il propose des actions concrètes avant, pendant et après le départ , pour garantir leur sécurité et celle de leurs enfants.\nInformations mises à jour le\n10/11/2026\nPartager la page\nPartager sur Twitter\nPartager sur LinkedIn\nPartager sur Facebook\nPartager par mail\nVous n’êtes pas seul : des dispositifs existent pour vous protéger !\nEn cas de danger immédiat : appelez le 17 .\nVous avez la possibilité d’ échanger par tchat avec un policier ou un gendarme spécialement formé 7j/7, 24h/24 en 130 langues.\nTrouver un commissariat ou une gendarmerie de proximité.\nRecherchez une association d’aides aux victimes via notre page Les numéros utiles dans la lutte contre les violences conjugales\nÉtape 1 : Comment préparer son départ en cas de violences conjugales ?\nChoisissez une ou plusieurs personnes de confiance à contacter en cas d’urgence.\nDéfinissez un mot secret pour signaler discrètement une situation de danger. Ces personnes pourront :\nappeler le 17 Police Secours ;\neffectuer un signalement sur la plateforme numérique d'accompagnement des victimes de violences sexuelles, sexistes ou conjugales (Pnav) .\n17 Police Secours ;\n114 par SMS ;\n15 SAMU ;\n18 Pompiers ;\n112 Numéro d’appel d’urgence européen ;\nPensez au tchat pour échanger avec un policier ou un gendarme , si impossible d’atteindre un téléphone.\nPréparez un sac d’urgence (trousse de départ) contenant :\ndes effets personnels (vêtements, trousse de toilette…) ;\nde l’argent liquide ;\nles copies de vos documents importants et ceux des enfants (carte d’identité, livret de famille, carnet de santé…) ;\nles documents attestant des violences (certificats médicaux, témoignages, plaintes, mains courantes, décisions de justice…).\nConservez également une photo du conjoint ou ex-conjoint afin de faciliter l’enquête.\nCachez le sac sur le lieu de travail ou chez une personne de confiance.\nScannez et enregistrez les documents d’identité dans la boîte e-mail connue de vous seule ou sur l’application sécurisée « Mémo de vie » .\nImportant ! N’utilisez pas votre carte bancaire (traçable).\nAvec les enfants :\nMettez en évidence les numéros d’urgence (sur le réfrigérateur, par exemple).\nEn cas de problème, demandez-leur de se réfugier chez les voisins.\nÀ savoir Le Pack nouveau départ (PND) aide les victimes de violences conjugales à accomplir toutes les démarches nécessaires pour se séparer d’un partenaire violent. Il est actuellement expérimenté dans plusieurs départements : Val-d’Oise, Côte-d’Or, Bouches-du-Rhône, Réunion, Lot-et-Garonne, Loiret, Oise, Vendée, Doubs, Nord, Seine-Maritime et Aube. Des professionnels de proximité (médecins, policiers, gendarmes, associations, etc.) sont spécialement formés pour vous accompagner. Si vous acceptez de bénéficier du Pack nouveau départ , ces professionnels transmettront votre demande à un référent coordinateur, qui assurera le suivi de votre situation.\nEffectuez vos recherches en navigation privée.\nSupprimez régulièrement l’historique.\nAssurez-vous que votre conjoint n’a pas accès à l’historique de vos appels (notamment via les factures téléphoniques).\nAchetez un autre téléphone pour contacter des associations ou les numéros d’urgence.\nCréez une adresse e-mail secrète pour vos échanges liés aux violences subies. Important !\nChangez tous vos mots de passe.\nDésactivez la synchronisation (iCloud, tablette, ordinateur, téléphone…).\nContactez des associations d’aide aux victimes\nRapprochez-vous d’une assistance sociale : commissariat, mairie, département, Centre communal d'action sociale (CCAS).\nRapprochez-vous de la Maison des femmes .\nAccédez à notre fiche pratique « Contacts utiles de proximité » . Elles peuvent vous orienter et vous accompagner :\nvers un avocat ou une maison de la justice et du droit pour bénéficier de conseils et services juridiques gratuits.\nvers un logement d’urgence ou social (l’ordonnance de protection peut aussi le mentionner pour faciliter et prioriser les démarches).\ndans la procédure judiciaire et civile.\nOuvrez un compte bancaire inconnu de votre conjoint.\nConservez toujours un peu d’argent liquide.\nÀ savoir En cas de compte joint, vérifiez le solde afin de pouvoir, si nécessaire, récupérer la moitié des fonds en urgence, et si possible, faire un constat par huissier de l’argent qui s’y trouve.\nÉtape 2 : Comment quitter un conjoint violent ?\nQuittez le domicile en vous rendant chez un proche ou une personne de confiance.\nEn cas de danger : appelez le 17 ou contactez via le tchat un policier ou un gendarme .\nSi vous n’avez pas de solution pour vous reloger : → Contactez des associations spécialisées qui pourront vous aider dans vos démarches à trouver un logement d’urgence. → Contactez le 115 pour une demande d’hébergement d’urgence. → Les services de police peuvent vous accompagner dans ces démarches. Sécurité numérique et physique :\nVérifiez l’absence de traceurs (AirTag, objets connectés, voiture…), notamment dans les doudous des enfants, les téléphones des enfants, sur la voiture, etc.\nDésactivez la géolocalisation et le Bluetooth (téléphone, montre, objets connectés, badge de télépéage, réseaux sociaux : Snapchat…).\nLes enfants témoins sont des victimes, il est possible de partir avec eux pour les protéger.\nSaisissez en urgence le juge aux affaires familiales.\nInformez l’école de la situation de violences intrafamiliales en cours.\n1. Rendez-vous au commissariat ou en brigade de gendarmerie pour porter plainte (vous avez la possibilité de vous faire accompagner par la personne de votre choix).\n2. Il existe des dispositifs de protection • Téléphone grave danger ; • Bracelet anti-rapprochement ; • Ordonnance de protection même sans dépôt de plainte.\nÀ savoir L’ordonnance peut être demandée au juge aux affaires familiales, même sans dépôt de plainte, et elle permet une protection rapide dans un délai de 24 heures à 6 jours.\nPour plus de détails sur ces dispositifs, consultez notre fiche pratique sur Comment accompagner les victimes de violences conjugales ?\n3. Anonymisez votre adresse\nNe communiquez pas votre nouvelle adresse, ni votre numéro de téléphone lors du dépôt de plainte.\nContactez la direction générale des Finances publiques (DGFiP), auprès du service des impôts ou par téléphone au 0 809 401 401 , qui prévoit un dispositif de confidentialité des adresses sur les documents administratifs .\n• Demandez l’aide d’urgence auprès de la Caisse des allocations familiales (CAF). • Saisissez la Commission d’indemnisation des victimes d’infractions (Civi).\nConseil\nIl est recommandé de se faire accompagner par une association spécialisée. Ces professionnels peuvent vous soutenir, vous orienter et vous aider à avancer plus sereinement dans vos démarches et votre parcours.\nÉtape 3 : Après le départ, comment se reconstruire et se protéger durablement ?\nChangez vos habitudes (trajets, horaires).\nÉvitez les lieux connus de votre ancien conjoint.\nInformez vos proches de ne rien divulguer.\nSignalez toute tentative de contact.\nConservez toutes les preuves (messages, appels…). Sécurité numérique :\nRestez discret sur votre localisation.\nLimitez votre visibilité en ligne.\nSécurisez vos réseaux sociaux.\nInformez les structures (école, activités, loisirs, sport).\nRappelez les consignes de sécurité.\nConsultez un professionnel de santé.\nConseil Faites-vous accompagner par des associations pour l’ensemble des démarches post-séparation. Retrouvez les coordonnées d'associations sur le site Arrêtons les violences\nBénéficiez d’un accompagnement psychologique par des professionnels. Le dispositif Mon soutien psy permet aux enfants dès 3 ans, aux adolescents et aux adultes de bénéficier jusqu’à 12 séances remboursées par l’Assurance Maladie avec un psychologue conventionné. Vous pouvez passer par votre médecin ou prendre rendez-vous via l’annuaire du site Mon soutien psy .\nParticipez à des groupes de parole.\nMaintenez le lien avec les associations.\nJe fais un signalement en ligne\nÊtre accompagné par tchat\nEn précisant votre code postal, un policier ou un gendarme, formé à ces situations, vous écoute et vous accompagne, 24 heures sur 24.\nChargement…\nÀ lire aussi\nDÉMARCHE\nViolences sexuelles, sexistes ou conjugales\nFICHES PRATIQUES\nComment accompagner les victimes de violences sexuelles ?\nComment se passe le dépôt de plainte d'une victime de violences sexuelles ?\nDOCUMENTATION\nViolences économiques intrafamiliales\nbtopofpage#resetFocus\">Haut de page\nJ'ai besoin d'aide",
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/numeros-utiles-lutte-violences-conjugales": "Les contacts utiles dans la lutte contre les violences conjugales ou sexuelles\nVous êtes victime de violences conjugales ? Quelle que soit votre situation, obtenez aide et protection.\nInformations mises à jour le\n10/11/2026\nPartager la page\nPartager sur Twitter\nPartager sur LinkedIn\nPartager sur Facebook\nPartager par mail\nEn cas d'urgence, j'appelle le 17\nTranscription\nSOS\nVictime ou témoin d’une infraction\nComposez le 17 uniquement en cas d’urgence\nVotre appel peut être déterminant\nLes moyens à votre disposition\nDéposez une plainte dans un commissariat de police ou une gendarmerie\nContactez un policier ou un gendarme de la plateforme numérique d’accompagnement des victimes\nAppelez le 3919 - Violences femmes info.\nContactez le 114 si vous êtes sourd, malentendant ou dans l’impossibilité de parler à voix haute (par exemple si l’auteur des violences est présent dans la même pièce) ;\nAppelez le 3133 – (remplace le 3977) Maltraitances des personnes âgées/majeures en situation de handicap.\nContactez un service d'accès au droit via la page « Lieux d'accueil et d'information » du site Justice.gouv.fr\nUtilisez la plateforme numérique Mémo de vie pour conserver des preuves et des documents importants (photos, vidéos, audios, certificats médicaux…), tenir un journal de bord, accéder à des informations utiles et faciliter vos démarches juridiques, sociales ou psychologiques.\nContactez une association spécialisée dans l’aide aux victimes via le site Arrêtons les violences\nLien utile\nContacter les dispositifs locaux d'accompagnement des victimes\nJ'accède à l'ensemble des coordonnées du commissariat ou de la brigade de gendarmerie en renseignant mon code postal.\nbtopofpage#resetFocus\">Haut de page\nJ'ai besoin d'aide"
+   },
+   "illisibles": [],
+   "fautes": [],
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  }
+ },
+ "echecs": {}
+}
