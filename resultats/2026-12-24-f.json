@@ -1,0 +1,2160 @@
+{
+ "id": "2026-12-24-f",
+ "guides": {
+  "combien-eau-stocker-par-personne": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "kit-de-survie-72h": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "coupure-electricite-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "fr-alert-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "inondation-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "tempete-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "canicule-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "black-out-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "feu-de-foret-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 1,
+   "fautes": [
+    {
+     "phrase": "N'arrosez les abords du bâtiment avant le passage du feu que si les conditions le permettent sans aucune exposition dangereuse et conformément aux consignes locales.",
+     "corrigee": "N'arrosez pas les abords du bâtiment avant le passage du feu que si les conditions le permettent sans aucune exposition dangereuse et conformément aux consignes locales.",
+     "raison": "Mot manquant (pas)."
+    }
+   ],
+   "contradictions": []
+  },
+  "cyberattaque-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "kit-urgence-bebe": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "groupe-electrogene-securite": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "accident-nucleaire-iode": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "seisme-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "purifier-eau-pastilles-filtre": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "vague-de-froid-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "numeros-urgence-france": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "arret-cardiaque-massage-defibrillateur": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "se-chauffer-sans-electricite": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "personne-inconsciente-position-laterale-securite": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "etouffement-adulte-enfant": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "hemorragie-compression-garrot": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Une hémorragie est une perte de sang importante qui persiste spontanément.",
+     "corrigee": "Une hémorragie est une perte de sang importante qui ne s'arrête pas spontanément.",
+     "raison": "Sens contraire contredit par la phrase précédente et le contexte médical."
+    }
+   ],
+   "contradictions": []
+  },
+  "hypothermie-rechauffement-secours": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Retirez délicatement les vêtements mouillés avec un abri",
+     "corrigee": "Retirez délicatement les vêtements mouillés dans un abri",
+     "raison": "La préposition avec est incorrecte pour indiquer un lieu."
+    }
+   ],
+   "contradictions": []
+  },
+  "etouffement-bebe-nourrisson": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "choc-anaphylactique-adrenaline": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "noyade-prevention-premiers-secours": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "brulure-thermique-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Protégez ensuite la lésion avec un pansement stérile ou un film plastique non adhésif, sans serrer ni entourer complètement un membre, en évitant le refroidissement général. Protégez ensuite la zone avec un pansement stérile non adhérent ou, conformément au référentiel PSC, un film plastique non adhésif posé sans serrer.",
+     "corrigee": "Protégez ensuite la zone avec un pansement stérile non adhérent ou, conformément au référentiel PSC, un film plastique non adhésif posé sans serrer.",
+     "raison": "Phrase recopiée deux fois de suite avec de légères variations."
+    }
+   ],
+   "contradictions": []
+  },
+  "convulsions-febriles-enfant": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "coup-de-chaleur-insolation": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "malaise-cardiaque-avc-reconnaitre": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Une fatigue brutale et inexpliquée, notamment lorsqu’elle accompagne d’autres signes inhabituels.",
+     "corrigee": "Une fatigue brutale et inexpliquée, notamment lorsqu’elle s’accompagne d’autres signes inhabituels.",
+     "raison": "Verbe pronominal manquant."
+    }
+   ],
+   "contradictions": []
+  },
+  "intoxication-produits-menagers-centre-antipoison": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "electrocution-accident-electrique": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "bronchiolite-detresse-respiratoire-bebe": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "aliments-sans-cuisson-kit-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "frigo-congelateur-coupure-electricite": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "coupure-eau-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "ingestion-pile-bouton-aimant-enfant": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "incendie-habitation-evacuation": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "fuite-gaz-odeur-gaz-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "hameconnage-sms-mail-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "faux-conseiller-bancaire-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "usurpation-identite-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "fuite-donnees-personnelles-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "trousse-de-secours-kit-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "cyclone-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "tsunami-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "catastrophe-naturelle-assurance-indemnisation": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "intoxication-alimentaire-rappel-produits": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "accident-baignade-electrique-eau-inondee": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "delestage-electrique-ecowatt": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 1,
+   "fautes": [],
+   "contradictions": []
+  },
+  "accident-ecrasement-ensevelissement": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Cette complication est appelée syndrome d'écrasement : elle justifie une prise en charge médicale spécialisée (remplissage vasculaire, alcalinisation) avant et pendant le dégagement, sur instruction du SAMU. Cette complication est appelée syndrome d'écrasement.",
+     "corrigee": "Cette complication est appelée syndrome d'écrasement : elle justifie une prise en charge médicale spécialisée (remplissage vasculaire, alcalinisation) avant et pendant le dégagement, sur instruction du SAMU.",
+     "raison": "La dernière phrase est une copie exacte de la précédente."
+    },
+    {
+     "phrase": "Si la victime perd connaissance, vérifiez immédiatement sa respiration. Si elle respire normalement après un traumatisme, laissez-la sur le dos, maintenez ses voies aériennes dégagées et surveillez en permanence ; si elle ne respire pas normalement et qu'elle est accessible en sécurité, commencez immédiatement une RCP et faites apporter un défibrillateur. Si elle vomit ou régurgite, tournez-la sur le côté en préservant autant que possible l'alignement tête-cou-tronc. Suivez les instructions des secours. Si elle ne respire plus normalement et qu'elle est accessible dans des conditions sûres, commencez immédiatement une réanimation cardio-pulmonaire et faites apporter un défibrillateur.",
+     "corrigee": "Si la victime perd connaissance, vérifiez immédiatement sa respiration. Si elle respire normalement après un traumatisme, laissez-la sur le dos, maintenez ses voies aériennes dégagées et surveillez en permanence. Si elle vomit ou régurgite, tournez-la sur le côté en préservant autant que possible l'alignement tête-cou-tronc. Suivez les instructions des secours. Si elle ne respire plus normalement et qu'elle est accessible dans des conditions sûres, commencez immédiatement une réanimation cardio-pulmonaire et faites apporter un défibrillateur.",
+     "raison": "Répétition presque identique d'une phrase sur la non-respiration."
+    }
+   ],
+   "contradictions": []
+  },
+  "accident-plongee-decompression-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "accident-randonnee-montagne-secours": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "accident-industriel-nuage-toxique": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "accident-route-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "affichage-hall-residence-securite": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "affaissement-terrain-cavite-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "aide-domicile-interruption-crise": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "aider-personne-sans-abri-grand-froid": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "aidant-hospitalise-urgence-relais": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "algues-vertes-danger-plage": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "alimentation-equilibree-reserves-longue-duree": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "aides-financieres-sociales-apres-catastrophe": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "allaitement-lait-infantile-situation-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "amiante-debris-toiture-sinistre-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "alzheimer-desorientation-crise-domicile": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "anticoagulants-blessure-saignement": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "appareil-apnee-sommeil-ppc-coupure-courant": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "amputation-accidentelle-premiers-secours": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "applications-utiles-crise-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "apres-tempete-arbres-toiture-deblaiement": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "kit-urgence-animaux": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "appendicite-aigue-symptomes-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "archives-urgence-cartes-documents-hors-ligne": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Regrouper les copies papier dans une pochette étanches.",
+     "corrigee": "Regrouper les copies papier dans une pochette étanche.",
+     "raison": "Accord incorrect de l'adjectif étanche avec pochette."
+    },
+    {
+     "phrase": "Rien ne remplace une formation aux premiers secours citoyen (PSC).",
+     "corrigee": "Rien ne remplace une formation aux premiers secours citoyens (PSC).",
+     "raison": "Accord incorrect de l'adjectif citoyen avec secours."
+    }
+   ],
+   "contradictions": []
+  },
+  "arnaque-kit-urgence-gratuit": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "assurance-incendie-habitation-indemnisation": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "arnaques-depannage-apres-sinistre": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "attaque-terroriste-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "argent-liquide-kit-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "avalanche-prevention-alerte-secours": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "assurance-tempete-grele-neige-indemnisation": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "autisme-troubles-cognitifs-evacuation-crise": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "baine-courant-arrachement-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "ballon-eau-chaude-reserve-coupure-eau": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "batardeau-protection-maison-inondation": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "black-out-circulation-feux-carburant-deplacements": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "black-out-espagne-portugal-28-avril-2025": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "black-out-immeuble-appartement-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "black-out-tempetes-retour-experience-etats-unis": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "black-out-total-premieres-24-heures": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "blessure-oeil-corps-etranger": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "bloque-ascenseur-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "le vide sous la cabine donne directement sur la cage et une chute dans ce espace est mortelle.",
+     "corrigee": "le vide sous la cabine donne directement sur la cage et une chute dans cet espace est mortelle.",
+     "raison": "Faute d'élision : 'cet espace' au lieu de 'ce espace'."
+    }
+   ],
+   "contradictions": []
+  },
+  "bombe-lacrymogene-loi-legitime-defense": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "botulisme-conserves-maison-prevention": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "black-out-besoins-heure-par-heure-jour-par-jour": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "batterie-externe-station-electrique": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Vérifiez sa charge tous les six mois.",
+     "corrigee": "Vérifiez sa charge tous les trois mois.",
+     "raison": "Contredit le texte principal qui préconise un contrôle tous les trois mois."
+    }
+   ],
+   "contradictions": []
+  },
+  "cable-electrique-tombe-sol-danger": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "cambriolage-coupure-courant-proteger-logement": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Gardez une lampe et un téléphone chargé près du lit",
+     "corrigee": "Gardez une lampe et un téléphone chargés près du lit",
+     "raison": "Accord de l'adjectif avec deux noms au masculin."
+    },
+    {
+     "phrase": "Résumé de cette fiche ; en danger immédiat, appelez le 112 .",
+     "corrigee": "Résumé de cette fiche : en danger immédiat, appelez le 112.",
+     "raison": "Espace superflu avant la ponctuation et mauvais signe."
+    }
+   ],
+   "contradictions": []
+  },
+  "bouteille-gaz-butane-propane-stockage": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "cambriolage-que-faire-demarches": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "canicule-animaux-elevage-compagnie-protection": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "brulure-chimique-peau-yeux": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "catastrophe-etranger-francais-ariane": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "camping-inondation-tempete-evacuation": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "cellule-information-public-prefecture-cip": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "chauffage-collectif-panne-immeuble": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "centre-accueil-regroupement-evacues-care": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "checklist-kit-urgence-72h": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "cheminee-poele-tirage-feu-conduit": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "checklist-sac-evacuation": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "chenilles-processionnaires-contact-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "chute-personne-agee-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "ciguatera-intoxication-poisson-tropical": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "colique-nephretique-calcul-renal-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "communiquer-sans-reseau": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "chlordecone-antilles-prevention": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "conservation-eau-bouteille-longue-duree": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "commerce-tpe-coupure-prolongee-preparer": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "confinement-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "coulee-de-boue-maison-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "coupure-approvisionnement-gaz": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "coupure-electricite-prolongee-hiver-survivre": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "couverture-de-survie": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "crise-asthme-difficulte-respiratoire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "crise-epilepsie-convulsions": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "couper-gaz-eau-electricite": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "crise-humanitaire-eau-hygiene-cholera": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "crise-humanitaire-alimentation-abri-protection": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "cryptomonnaies-vol-arnaques-protection": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Résumé de cette fiche ; en danger immédiat, appelez le 112 . Notre méthode",
+     "corrigee": "Résumé de cette fiche : en danger immédiat, appelez le 112. Notre méthode",
+     "raison": "Erreur de ponctuation et phrase agglomérée par erreur."
+    }
+   ],
+   "contradictions": [
+    {
+     "phrase_a": "Menacé ? La vie d’abord, puis le 17.",
+     "phrase_b": "Appelez le 17 ou le 112 dès que c’est possible, ou le 114 par SMS.",
+     "raison": "Le premier indique d'appeler le 17, tandis que le second propose le 17, le 112 ou le 114 de manière équivalente sans ordre précis."
+    }
+   ]
+  },
+  "crue-soudaine-randonnee-gorges": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "cueillette-plantes-champignons-intoxication": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "cuisiner-sans-electricite-solutions": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Cuisinière à gaz fenêtre ouverte",
+     "corrigee": "Cuisinière à gaz, fenêtre ouverte",
+     "raison": "Manque de ponctuation dans l'énumération."
+    }
+   ],
+   "contradictions": []
+  },
+  "cyanobacteries-baignade-chien-danger": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "cuisson-economie-eau-combustible": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "cyberattaque-banque-que-faire-se-preparer": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "cyberattaque-distributeurs-supermarches-essence": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "cyberattaque-massive-scenario-heure-par-heure": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "cyberattaque-particulier-premiers-reflexes": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "dangers-cyberattaques-consequences": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "dates-peremption-dlc-ddm-stock-alimentaire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "deces-domicile-situation-crise-demarches": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "coordonnees-gps-localiser-victime-hors-ligne": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": [
+    {
+     "phrase_a": "Ne supposez cependant pas que cette transmission a nécessairement fonctionné.",
+     "phrase_b": "Donnez verbalement votre localisation lorsque vous en avez la possibilité.",
+     "raison": "Les phrases se suivent et répètent presque la même idée avec une formulation légèrement différente."
+    }
+   ]
+  },
+  "dechets-menagers-interruption-collecte": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "degagement-urgence-victime-danger-immediat": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "degat-des-eaux-assurance-constat": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "defibrillateur-trouver-proximite": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "demarches-administratives-argent-sans-internet": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "dengue-chikungunya-outre-mer": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 1,
+   "fautes": [
+    {
+     "phrase": "N'éliminez pas les eaux stagnantes autour du logement",
+     "corrigee": "Éliminez les eaux stagnantes autour du logement",
+     "raison": "Conseil contradictoire avec l'objectif de prévention et le reste du texte."
+    }
+   ],
+   "contradictions": []
+  },
+  "deshydratation-severe-adulte-enfant": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "detecteur-de-fumee": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "dialyse-interruption-soins-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "diarrhee-vomissements-rehydratation-orale": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "disjoncteur-saute-panne-electrique": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "diagnostic-suis-je-pret": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "cyberattaque-dangers-vie-sante": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "documents-papier-a-imprimer-avant-coupure": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "documents-identite-perdus-detruits-sinistre": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Rien ne remplace une formation aux premiers secours citoyen (PSC) pour intervenir auprès d'une victime.",
+     "corrigee": "Rien ne remplace une formation aux premiers secours citoyens (PSC) pour intervenir auprès d'une victime.",
+     "raison": "Accord au pluriel pour premiers secours citoyens."
+    }
+   ],
+   "contradictions": [
+    {
+     "phrase_a": "Si vous retrouvez le document, rapportez-le à la mairie ou à la préfecture pour destruction : le conserver ou l'utiliser vous expose à une suspicion de fraude et à une confiscation lors d'un contrôle.",
+     "phrase_b": "Si vous retrouvez ensuite le document, vous ne devez pas le réutiliser.",
+     "raison": "Ces deux phrases consécutives répètent la même consigne sur un ton direct, constituant une redondance textuelle évidente."
+    }
+   ]
+  },
+  "drepanocytose-crise-douleur-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "doigt-coince-porte-ongle-ecrase": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "douleur-abdominale-aigue-signes-graves": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "duree-batterie-station-electrique": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "droit-de-retrait-catastrophe-intemperies": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "eau-contamination-chimique-metaux": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "eau-robinet-non-potable-alerte-ars": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "eau-puits-source-potabilite-risques": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "eau-pluie-recuperation-usages-sanitaires": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "emergency-numbers-france-english": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "emeutes-violences-urbaines-couvre-feu": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "enfant-avale-objet-corps-etranger": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "enfant-danger-maltraitance-119": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "enfant-chute-fenetre-balcon-prevention": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "enfant-objet-coince-nez-oreille": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "eaux-usees-refoulement-egouts": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Ces produits peuvent remonter dans le logement, brûler les intervenants et, en se mélangeant aux matières organiques, dégager des gaz toxiques : seul un professionnel équipé doit intervenir sur un réseau bouché ou en charge. Ces produits peuvent remonter dans le logement ou exposer les intervenants à des brûlures chimiques.",
+     "corrigee": "Ces produits peuvent remonter dans le logement et exposer les intervenants à des brûlures chimiques.",
+     "raison": "La phrase est presque entièrement répétée deux fois."
+    }
+   ],
+   "contradictions": []
+  },
+  "enfants-ecole-coupure-internet": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "entorse-luxation-traumatisme-articulaire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "entraide-voisins-crise": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "enfant-pendu-strangulation-accidentelle": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "eruption-volcanique-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "escarres-prevention-personne-alitee": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "etat-des-risques-achat-location-logement": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "epidemie-pandemie-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "evacuation-personne-mobilite-reduite": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "enfant-enferme-voiture-chaleur": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Si l'enfant présente une détresse médicale, le 15, le 18 ou le 112 doivent être contactés immédiatement.",
+     "corrigee": "Si l'enfant présente une détresse médicale, le 15, le 18 ou le 112 doit être contacté immédiatement.",
+     "raison": "Accord au singulier du verbe avec un sujet énuméré."
+    }
+   ],
+   "contradictions": []
+  },
+  "fauteuil-roulant-electrique-panne": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Sous garantie, elle s’applique ; hors garantie, l’Assurance maladie peut prendre en charge les réparations sous conditions.",
+     "corrigee": "Sous garantie, la garantie s’applique ; hors garantie, l’Assurance maladie peut prendre en charge les réparations sous conditions.",
+     "raison": "Le pronom 'elle' n'a pas de référent clair."
+    }
+   ],
+   "contradictions": []
+  },
+  "extincteur-maison-choisir-utiliser": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "feu-casserole-debut-incendie": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "fievre-adulte-enfant-mesures-surveillance": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 1,
+   "fautes": [],
+   "contradictions": []
+  },
+  "fermeture-cols-puy-de-dome-inforoute": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "filtre-eau-gravite-efficacite-limites": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "fissures-batiment-risque-effondrement": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "formation-premiers-secours-psc": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "fortes-chaleurs-travail": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "evacuation-domicile-ordre-prefecture": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "foule-mouvement-panique-ecrasement": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "fuite-eau-importante-logement": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "fracture-ouverte-fermee-immobilisation": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "gaz-lacrymogene-yeux-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "fievre-nourrisson-moins-trois-mois": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "gelures-extremites-premiers-secours": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "garde-enfants-parents-separes-crise": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Contactez éventuellement un proche commun de confiance si l'autre parent ne répond pas, à condition de ne compromettre la sécurité de personne et de respecter les éventuelles interdictions judiciaires de contact direct ou indirect.",
+     "corrigee": "Contactez éventuellement un proche commun de confiance si l'autre parent ne répond pas, à condition de ne pas compromettre la sécurité de personne et de respecter les éventuelles interdictions judiciaires de contact direct ou indirect.",
+     "raison": "Mot manquant 'pas'."
+    }
+   ],
+   "contradictions": []
+  },
+  "generateur-electrique-panneau-solaire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "gel-canalisations-degel-fuite-eau": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "gestes-premiers-secours-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "gerer-stress-crise": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "glossaire-preparation-crise": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "georisques-risques-adresse-maison": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "glissement-terrain-effondrement-eboulement": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "grippe-aviaire-oiseaux-morts-basse-cour": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Au niveau élevé, protégez les oiseaux des basses-cours concernés dans un bâtiment fermé ou par des filets conformément aux prescriptions sanitaires applicables.",
+     "corrigee": "Au niveau élevé, protégez les oiseaux des basses-cours concernées dans un bâtiment fermé ou par des filets conformément aux prescriptions sanitaires applicables.",
+     "raison": "Accord incorrect avec le féminin pluriel 'basses-cours'."
+    }
+   ],
+   "contradictions": []
+  },
+  "grossesse-extra-uterine-symptomes-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "guide-tous-responsables-resume": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "grele-proteger-maison-voiture": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "hebergement-urgence-sans-logement-apres-sinistre": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "grossesse-preparation-kit-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "hyperglycemie-acidocetose-diabetique": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "hemorragie-grossesse-post-partum": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "incendie-batterie-lithium-trottinette": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "hygiene-corporelle-sans-douche": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "hypoglycemie-diabete-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "incendie-hotel-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "incendie-voiture-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "infection-urinaire-pyelonephrite-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "indemnisation-coupure-electricite": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Résumé de cette fiche ; en danger immédiat, appelez le 112 . Notre méthode",
+     "corrigee": "Résumé de cette fiche : en danger immédiat, appelez le 112. Notre méthode",
+     "raison": "Erreur de ponctuation et espace avant le point."
+    }
+   ],
+   "contradictions": []
+  },
+  "insuffisance-surrenale-aigue-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "insuline-conservation-sans-refrigerateur": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "inhalation-fumees-incendie": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "ischemie-aigue-jambe-pied-froid-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "isole-plusieurs-jours-apres-tempete": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "jerricans-nettoyage-desinfection-eau": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "incendie-panne-tunnel-routier": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "kit-de-survie-72h-pas-cher": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "interruption-oxygene-medical-respirateur": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "kit-7-jours-strategie-europeenne-72h": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "kit-de-survie-tout-pret-comment-choisir": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Résumé de cette fiche ; en danger immédiat, appelez le 112 .",
+     "corrigee": "Résumé de cette fiche : en danger immédiat, appelez le 112.",
+     "raison": "Erreur de ponctuation avec un point-virgule et des espaces superflus."
+    }
+   ],
+   "contradictions": []
+  },
+  "kit-urgence-72h-famille-appartement-voiture": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "kit-urgence-72h-gouvernement": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "kit-urgence-enfants-ecole": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "kit-urgence-guadeloupe": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 2,
+   "fautes": [
+    {
+     "phrase": "Résumé de cette fiche ; en danger immédiat, appelez le 112 .",
+     "corrigee": "Résumé de cette fiche : en danger immédiat, appelez le 112.",
+     "raison": "Espace avant la ponctuation double et mauvaise utilisation du point-virgule."
+    }
+   ],
+   "contradictions": []
+  },
+  "kit-de-survie-gouvernement-pdf": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "kit-urgence-la-reunion": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "kit-urgence-martinique": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "kit-urgence-handicap": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "kit-urgence-guyane": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "kit-urgence-nac-lapin-oiseau": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "kit-urgence-mayotte": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "kit-urgence-petit-appartement-studio": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": [
+    {
+     "phrase_a": "Vérifiez le contenu au moins une fois par an",
+     "phrase_b": "La Sécurité civile conseille une vérification au moins une fois par an et le guide « Tous responsables » deux fois par an",
+     "raison": "Le texte indique d'abord une fréquence annuelle puis deux fois par an pour la vérification."
+    }
+   ]
+  },
+  "kit-urgence-polynesie-francaise": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "kit-urgence-saint-martin-saint-barthelemy": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "en zone tropicale, manquer d'eau se dégrade vite.",
+     "corrigee": "en zone tropicale, la situation se dégrade vite.",
+     "raison": "On ne peut pas dire que manquer d'eau se dégrade."
+    }
+   ],
+   "contradictions": []
+  },
+  "kit-urgence-personne-agee": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "kit-urgence-saint-pierre-et-miquelon": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "kit-urgence-voiture": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "kit-urgence-nouvelle-caledonie": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "kit-urgence-wallis-et-futuna": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "lampe-frontale-lanterne-kit-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Privilégiez un éclairage portatif à main libres, avec piles de rechange.",
+     "corrigee": "Privilégiez un éclairage portatif à mains libres, avec piles de rechange.",
+     "raison": "Accord incorrect de l'expression mains libres."
+    }
+   ],
+   "contradictions": []
+  },
+  "kit-urgence-travail-bureau": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "laver-linge-sans-electricite": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "laryngite-enfant-detresse-respiratoire-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "lavage-mains-hygiene-sans-eau-courante": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "legionelles-eau-chaude-apres-absence": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "lire-dicrim-commune": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "logement-alarme-domotique-coupure-internet": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "lire-ppri-zone-inondable": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "mal-de-tete-brutal-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "leptospirose-inondation-outre-mer": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "malaise-vagal-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "medicaments-chaleur-canicule-conservation": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "medicaments-automedication-sans-medecin": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "medecin-de-garde-soins-non-programmes": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Résumé de cette fiche ; en danger immédiat, appelez le 112 . Notre méthode",
+     "corrigee": "Résumé de cette fiche : en danger immédiat, appelez le 112. Notre méthode",
+     "raison": "Erreur de ponctuation et espace avant le point."
+    }
+   ],
+   "contradictions": []
+  },
+  "medicaments-traitement-crise": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "meteo-des-forets-risque-incendie": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "meningite-symptomes-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "moisissures-logement-humide-decontamination": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "mega-incendie-evacuation-massive": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "mites-alimentaires-charancons-proteger-stock": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "monoxyde-de-carbone-detecteur": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "morsures-piqures-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "multiprise-rallonge-danger-incendie": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "morsure-tique-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "neige-verglas-deplacements-securite": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "objet-suspect-munition-decouverte": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "occlusion-intestinale-aigue-symptomes-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "orage-violent-foudre-tornade": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "pai-changement-ecole-continuite": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "orientation-carte-boussole-sans-gps": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "paludisme-guyane-prevention-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "panne-autoroute-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Résumé de cette fiche ; en danger immédiat, appelez le 112 .",
+     "corrigee": "Résumé de cette fiche : en danger immédiat, appelez le 112.",
+     "raison": "Erreur de ponctuation et espace avant le point."
+    }
+   ],
+   "contradictions": []
+  },
+  "panne-numerique-cyberattaque-72h": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "panne-paiements-bancaires-droits-solutions": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "palpitations-cardiaques-tachycardie": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "panne-telecommunications-internet": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Résumé de cette fiche ; en danger immédiat, appelez le 112 .",
+     "corrigee": "Résumé de cette fiche : en danger immédiat, appelez le 112.",
+     "raison": "Erreur de ponctuation et espace avant le point."
+    }
+   ],
+   "contradictions": []
+  },
+  "participer-exercice-communal-crise": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "passage-niveau-voiture-bloquee-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "patient-haut-risque-vital-enedis-ars": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Ne vous passez pas d'une solution médicale de secours anticipée",
+     "corrigee": "Ne vous passez pas d'une solution médicale de secours",
+     "raison": "Erreur de syntaxe et pléonasme avec le mot anticipée"
+    }
+   ],
+   "contradictions": []
+  },
+  "parking-souterrain-inondation": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "panneaux-solaires-coupure-reseau": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "penurie-carburant-essence-gazole-que-faire": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "personne-agee-confusion-aigue-delirium": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "personne-dependante-teleassistance-coupure-internet": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "perte-brutale-vision-urgence-ophtalmologique": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "personne-disparue-crise": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "pharmacie-fermee-ordonnance-renouvellement": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "penurie-alimentaire-approvisionnement": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "phlebite-embolie-pulmonaire-symptomes": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "plaie-desinfection-pansement-infection": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "piles-kit-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "piscine-securite-enfant-prevention-noyade": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "plan-blanc-hopital": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "plan-bleu-ehpad-familles": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "plan-familial-mise-en-surete": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "plan-orsec-ppi-pcs-dicrim-comprendre": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "pneumothorax-spontane-symptomes-urgence": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "plaie-thoracique-traumatisme-poitrine": {
+   "modele": "gemini-flash-lite-latest",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  }
+ },
+ "echecs": {
+  "plomb-saturnisme-enfant-logement-ancien": "quota gratuit épuisé",
+  "premiers-secours-chien-chat-urgence": "quota gratuit épuisé",
+  "preparation-catastrophe-naturelle": "quota gratuit épuisé",
+  "produits-menagers-ne-jamais-melanger": "quota gratuit épuisé",
+  "protections-hygiene-menstruelle-crise": "quota gratuit épuisé",
+  "qualite-eau-baignade-danger-sanitaire": "quota gratuit épuisé",
+  "que-mettre-dans-un-kit-d-urgence": "quota gratuit épuisé",
+  "questions-reponses-kit-urgence": "quota gratuit épuisé",
+  "quitter-domicile-coupure-prolongee-ou-aller": "quota gratuit épuisé",
+  "radio-a-piles-kit-urgence": "quota gratuit épuisé",
+  "radioamateurs-adrasec-black-out": "quota gratuit épuisé",
+  "radon-maison-risque": "quota gratuit épuisé",
+  "rappel-produit-dangereux-rappelconso": "quota gratuit épuisé",
+  "recharger-telephone-coupure-courant": "quota gratuit épuisé",
+  "rechaud-camping-barbecue-risques-interieur": "quota gratuit épuisé",
+  "reconnaissance-catastrophe-naturelle-mairie": "quota gratuit épuisé",
+  "registre-communal-personnes-vulnerables": "quota gratuit épuisé",
+  "regle-des-trois-survie": "quota gratuit épuisé",
+  "relayer-kit-urgence-mairie-ecole-association": "quota gratuit épuisé",
+  "renouveler-stock-kit-urgence-rotation": "quota gratuit épuisé",
+  "reserve-communale-securite-civile": "quota gratuit épuisé",
+  "reserve-nourriture-courses-habituelles": "quota gratuit épuisé",
+  "reserves-alimentaires-allergies-regimes-specifiques": "quota gratuit épuisé",
+  "restrictions-eau-secheresse-outre-mer": "quota gratuit épuisé",
+  "retour-courant-apres-black-out-surtension": "quota gratuit épuisé",
+  "retour-logement-apres-catastrophe": "quota gratuit épuisé",
+  "retrait-gonflement-argiles-secheresse": "quota gratuit épuisé",
+  "risque-suicidaire-aider-proche": "quota gratuit épuisé",
+  "rupture-barrage-alerte-evacuation": "quota gratuit épuisé",
+  "rupture-traitement-maladie-chronique": "quota gratuit épuisé",
+  "s-informer-rumeurs-sans-internet": "quota gratuit épuisé",
+  "sac-de-secours": "quota gratuit épuisé",
+  "sac-urgence-croix-rouge-catakit": "quota gratuit épuisé",
+  "saignement-nez-epistaxis": "quota gratuit épuisé",
+  "sang-selles-vomissements-urgence": "quota gratuit épuisé",
+  "sante-sans-internet-ordonnances-ameli": "quota gratuit épuisé",
+  "sapin-noel-guirlandes-risque-incendie": "quota gratuit épuisé",
+  "sargasses-risques-sante": "quota gratuit épuisé",
+  "se-deplacer-sans-gps-coupure-internet": "quota gratuit épuisé",
+  "se-proteger-cyberattaques-avant-crise": "quota gratuit épuisé",
+  "secheresse-restrictions-eau-france": "quota gratuit épuisé",
+  "secours-mer-cross-196": "quota gratuit épuisé",
+  "securiser-portes-fenetres-vitres-brisees": "quota gratuit épuisé",
+  "securite-plaisance-materiel-urgence-mer": "quota gratuit épuisé",
+  "sepsis-infection-grave-signes-alerte": "quota gratuit épuisé",
+  "sevrage-medicaments-alcool-risques": "quota gratuit épuisé",
+  "signal-alerte-sirene": "quota gratuit épuisé",
+  "signaux-detresse-sifflet-lampe-visuels": "quota gratuit épuisé",
+  "soutien-psychologique-apres-catastrophe": "quota gratuit épuisé",
+  "stockage-carburant-essence-gazole-securite": "quota gratuit épuisé",
+  "stomie-materiel-soins-situation-crise": "quota gratuit épuisé",
+  "submersion-marine-houle-cyclonique": "quota gratuit épuisé",
+  "submersion-marine-tempete-cotiere-xynthia": "quota gratuit épuisé",
+  "surdose-medicaments-opioides": "quota gratuit épuisé",
+  "syndrome-bebe-secoue-symptomes-prevention": "quota gratuit épuisé",
+  "telephone-hors-ligne-applis-cartes-documents": "quota gratuit épuisé",
+  "temperature-logement-froid-personne-agee": "quota gratuit épuisé",
+  "tempete-solaire-que-faire": "quota gratuit épuisé",
+  "tensions-internationales-se-preparer": "quota gratuit épuisé",
+  "tetanos-plaie-souillee-vaccination": "quota gratuit épuisé",
+  "toilettes-seches-hygiene-sans-eau": "quota gratuit épuisé",
+  "torsion-testiculaire-douleur-urgence": "quota gratuit épuisé",
+  "train-immobilise-plusieurs-heures-que-faire": "quota gratuit épuisé",
+  "transport-matieres-dangereuses-accident": "quota gratuit épuisé",
+  "traumatisme-abdominal-hemorragie-interne": "quota gratuit épuisé",
+  "traumatisme-colonne-vertebrale": "quota gratuit épuisé",
+  "traumatisme-cranien-chute": "quota gratuit épuisé",
+  "travail-revenus-coupure-internet": "quota gratuit épuisé",
+  "tri-dechets-crise-stockage-exterieur": "quota gratuit épuisé",
+  "urgence-114-sms-sans-parler": "quota gratuit épuisé",
+  "urgence-dentaire-dent-cassee-expulsee": "quota gratuit épuisé",
+  "urgence-obstetricale-accouchement-imprevu": "quota gratuit épuisé",
+  "verifier-qualite-eau-robinet-commune": "quota gratuit épuisé",
+  "vigicrues-carte-alerte-inondation": "quota gratuit épuisé",
+  "vigilance-meteo-orange-rouge": "quota gratuit épuisé",
+  "vigipirate-niveaux-consignes-citoyens": "quota gratuit épuisé",
+  "violences-conjugales-familiales-urgence": "quota gratuit épuisé",
+  "voiture-immobilisee-route-isolee-panne": "quota gratuit épuisé",
+  "poids-neige-toiture-danger": "quota gratuit épuisé",
+  "pollution-air-pic-pollution-que-faire": "quota gratuit épuisé"
+ }
+}
