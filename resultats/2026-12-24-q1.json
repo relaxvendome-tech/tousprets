@@ -1,0 +1,734 @@
+{
+ "id": "2026-12-24-q1",
+ "guides": {
+  "hemorragie-compression-garrot": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    27500,
+    27500,
+    27500,
+    28750,
+    28750,
+    28750,
+    245000,
+    248750,
+    250000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "etouffement-adulte-enfant": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    32500,
+    36250,
+    36250,
+    36250,
+    37500,
+    37500,
+    37500,
+    265000,
+    265000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "etouffement-bebe-nourrisson": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    35000,
+    35000,
+    35000,
+    36250,
+    36250,
+    36250,
+    263750,
+    263750,
+    263750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "arret-cardiaque-massage-defibrillateur": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    45000,
+    45000,
+    45000,
+    277500,
+    277500,
+    277500,
+    282500,
+    282500,
+    282500
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "defibrillateur-trouver-proximite": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    56250,
+    56250,
+    56250,
+    313750,
+    313750,
+    313750,
+    318750,
+    318750,
+    318750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "personne-inconsciente-position-laterale-securite": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    66250,
+    66250,
+    66250,
+    67500,
+    67500,
+    67500,
+    330000,
+    330000,
+    330000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "Libérez les voies respiratoires en relevant son menton et en basculant doucement sa tête vers l'arrière.",
+     "passage_officiel": "Ne pas procéder à la bascule de la tête de la victime en arrière, ne pas tenter de lui ouvrir la bouche",
+     "phrase_corrigee": "Surveillez la respiration sans basculer la tête ni ouvrir la bouche de la victime.",
+     "gravite": 2,
+     "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+     "contexte": "tion de la victime en regardant si son ventre et sa poitrine se soulèvent. Ne pas procéder à la bascule de la tête de la victime en arrière, ne pas tenter de lui ouvrir la bouche, ne pas se pencher au-dessus de la face de la victime et ne pas mettre son oreille et sa joue au-dessus de la bouche et du nez de la victime ; Si la victime ne répond pas, ne réagit pas et respire : • laisser la victime dans la position où elle se trouve ; • faire alerter ou alerter les secours, respecter leurs consignes ; • surveiller en permanence la respiration de la victime en regardant son ventre et sa poitrine. Dès que possible, se lave",
+     "confirmee": true
+    }
+   ],
+   "manques": []
+  },
+  "gestes-premiers-secours-urgence": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    45000,
+    45000,
+    45000,
+    278750,
+    278750,
+    278750,
+    282500,
+    282500,
+    282500
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "Dès qu'un défibrillateur est disponible, mettez-le en marche et suivez ses instructions vocales.",
+     "passage_officiel": "si un DAE est installé, reprendre la RCP immédiatement après la délivrance, ou non, d'un choc électrique par le DAE, sans attendre ses instructions vocales.",
+     "phrase_corrigee": "Reprenez immédiatement les compressions après un choc, sans attendre les instructions de l'appareil.",
+     "gravite": 2,
+     "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+     "contexte": " réanimation cardio-pulmonaire : • si aucun tiers n’est présent : o alerter les secours : § avec un téléphone portable, si vous disposez du mode haut-parleur, l’activer et débuter immédiatement la RCP en même temps que vous alertez ; § en l’absence de téléphone ou de réseau, quitter la victime pour aller alerter puis revenir auprès de la victime. o si un DAE est proche2 : § le mettre en œuvre le plus tôt possible et suivre ses indications vocales ; § interrompre le massage cardiaque le moins possible. • si un tiers est présent, lui demander d’alerter3 les secours, et de ramener et installer un DAE • débuter immédiatement4 une RCP en répétant des cycles de : o adulte : 30 compressions thoraciques / 2 insufflations5 ; o enfant et nourrisson : 15 compressions thoraciques / 2 insufflations². • si un DAE est installé, reprendre la RCP immédiatement après la délivrance, ou non, d'un choc élect",
+     "confirmee": true
+    }
+   ],
+   "manques": []
+  },
+  "malaise-cardiaque-avc-reconnaitre": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    71250,
+    71250,
+    71250,
+    377500,
+    377500,
+    377500,
+    378750,
+    378750,
+    378750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "brulure-thermique-que-faire": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    83750,
+    83750,
+    83750,
+    85000,
+    85000,
+    85000,
+    410000,
+    410000,
+    410000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "electrocution-accident-electrique": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    87500,
+    87500,
+    87500,
+    530000,
+    530000,
+    530000,
+    535000,
+    535000,
+    535000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "malaise-vagal-que-faire": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    360000,
+    360000,
+    360000,
+    361250,
+    361250,
+    361250,
+    397500,
+    397500,
+    397500
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "Ne forcez pas la personne à boire ou à manger pendant le malaise",
+     "passage_officiel": "aider la victime : à sa demande ou à la demande des secours, à prendre : son traitement prescrit ; du sucre en morceaux.",
+     "phrase_corrigee": "Ne donnez rien à boire ou à manger sauf si la victime le demande explicitement ou si les secours vous le conseillent.",
+     "gravite": 2,
+     "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
+     "contexte": "re la victime aux facteurs1 qui pourraient avoir déclenché la crise ; • installer la victime en position d'attente, confortablement2 et sans délai : o allongée ; o assise en cas de difficultés à respirer ; o sinon, dans la position où elle se sent le mieux. • poursuivre le bilan ; • aider la victime : o à dégrafer ses vêtements, en cas de gêne ; o à sa demande ou à la demande des secours, à prendre : § son traitement prescrit ; § du sucre en morceaux. • rassurer la victime, lui demander de rester calme ; • transmettre les informations recueillies pour avoir un avis médical et appliquer les consignes ; • protéger de la chaleur, du froid ou des intempéries ; • poursuivre le bilan et surveiller attentivement : o l’évolution des signes ; o l’aggravation vers une détresse vitale. Devant des signes de maladie infectieuse3, appliquer les mesures barrières4, de distance physique et d'isolement ;",
+     "confirmee": false
+    }
+   ],
+   "manques": [
+    {
+     "passage_officiel": "inviter la victime à réaliser des manœuvres physiques si la victime déclare faire régulièrement des malaises vagaux et présente des signes tels que étourdissement, nausées, sueurs.",
+     "ajout": "Si la victime connaît ses malaises vagaux et ressent les premiers signes, invitez-la à effectuer des manœuvres physiques pour éviter l'évanouissement.",
+     "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
+     "contexte": " détresse vitale. Devant des signes de maladie infectieuse3, appliquer les mesures barrières4, de distance physique et d'isolement ; Cas particulier, devant un malaise vagal ou orthostatique • appliquer la conduite à tenir devant une victime qui présente un malaise ; • adapter la conduite à tenir avec : o inviter la victime à réaliser des manœuvres physiques si la victime : § déclare faire régulièrement des malaises « vagaux » ; § et présente des signes tels que : étourdissement, nausées, sueurs, sensation de chaleur, points noirs devant les yeux ou sentiment de perte de conscience imminente. 1 Exemple : foule, bruit, etc. 2 Par exemple sur un brancard, un lit, une chaise, ou un canapé, ou à défaut sur le sol. 3 Et plus particulièrement en période épidémique. 4 Exemple : demander à la victime de porter un masque, toutefois, lui proposer de le ret"
+    }
+   ]
+  },
+  "blessure-oeil-corps-etranger": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    411250,
+    411250,
+    411250,
+    442500,
+    442500,
+    442500,
+    612500,
+    612500,
+    612500
+   ],
+   "ecartees": 1,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "amputation-accidentelle-premiers-secours": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    430000,
+    430000,
+    430000,
+    431250,
+    431250,
+    431250,
+    432500,
+    432500,
+    432500
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "Placez ce sac dans un second contenant rempli de glace, sans contact direct.",
+     "passage_officiel": "Enveloppez la partie dans un pansement stérile ou un tissu propre humidifié avec une solution saline ou de l'eau.",
+     "phrase_corrigee": "Enveloppez d'abord la partie amputée dans un tissu propre humide avant de la mettre dans le sac.",
+     "gravite": 2,
+     "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
+     "contexte": " • Sacs ou récipients en plastique propres et étanches ; • Eau et glace. Il existe des dispositifs commerciaux qui permettent de réaliser cette conservation et qui sont basés sur le même principe que la procédure décrite ci-dessous. Réalisation • Récupérez la partie du corps aussi rapidement que possible et conservez-la au frais sans la congeler. • Enveloppez la partie dans un pansement stérile ou un tissu propre humidifié avec une solution saline ou de l'eau. o Placez la partie enveloppée dans un sac ou un récipient en plastique propre et étanche. o Placez le sac ou le récipient contenant la partie du corps dans un autre sac contenant de la glace ou de l'eau glacée. Si vous ne disposez pas de glace, vous pouvez utiliser une glacière avec des accumulateurs de froid instantanés. • Maintenez la partie du corps au frais en permanence. Évitez tout contact direct avec la glace ou l’accumulate",
+     "confirmee": false
+    }
+   ],
+   "manques": []
+  },
+  "traumatisme-cranien-chute": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    518750,
+    518750,
+    518750,
+    520000,
+    520000,
+    520000,
+    521250,
+    521250,
+    521250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "gaz-lacrymogene-yeux-que-faire": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    195000,
+    195000,
+    195000,
+    378750,
+    378750,
+    378750,
+    411250,
+    411250,
+    411250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "Rincez les yeux au moins 15 minutes à l’eau froide",
+     "passage_officiel": "demander à la victime de se rincer immédiatement et abondamment à l’eau courante tempérée",
+     "phrase_corrigee": "Rincez les yeux abondamment à l'eau courante tempérée.",
+     "gravite": 2,
+     "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
+     "contexte": "ace à une brûlure thermique grave, en adaptant comme suit : o ne jamais toucher la victime avant la suppression du risque électrique ; o arroser les zones visiblement brûlées à l’eau courante tempérée ; En présence d’une brûlure par produit chimique ou interne par inhalation • se protéger pour éviter tout contact avec l’origine de la brûlure ; • demander à la victime de se rincer immédiatement et abondamment à l’eau courante tempérée : o en cas de projection sur les vêtements ou la peau : rincer3 l’ensemble du corps de la victime et ôter sous l’eau ses vêtements imbibés de produit ; o en cas de projection dans l’œil : rincer5 l’œil atteint et faire retirer les lentilles de contact pendant le rinçage ; • en cas d’ingestion : ne jamais faire vomir ou boire, et conserver les informations4 du produit ; • en cas d’inhalation5 : en présence de difficultés respiratoires, placer la victi",
+     "confirmee": true
+    }
+   ],
+   "manques": []
+  },
+  "traumatisme-abdominal-hemorragie-interne": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    416250,
+    416250,
+    416250,
+    433750,
+    433750,
+    433750,
+    435000,
+    435000,
+    435000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "entorse-luxation-traumatisme-articulaire": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    87500,
+    87500,
+    87500,
+    445000,
+    445000,
+    445000,
+    447500,
+    447500,
+    447500
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "plaie-desinfection-pansement-infection": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    77500,
+    77500,
+    77500,
+    125000,
+    125000,
+    125000,
+    126250,
+    126250,
+    126250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "tetanos-plaie-souillee-vaccination": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    77500,
+    77500,
+    77500,
+    81250,
+    81250,
+    81250,
+    413750,
+    413750,
+    413750
+   ],
+   "ecartees": 1,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "fracture-ouverte-fermee-immobilisation": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    238750,
+    238750,
+    238750,
+    455000,
+    455000,
+    455000,
+    456250,
+    456250,
+    456250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "Ne tentez jamais de réaligner un membre déformé.",
+     "passage_officiel": "En l'absence de médecin, on peut être amené, sur avis médical, à réaligner un avant-bras ou une jambe qui présente une fracture fermée.",
+     "phrase_corrigee": "Ne réalignez un membre déformé que sur ordre explicite du médecin régulateur.",
+     "gravite": 2,
+     "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
+     "contexte": "e provisoire, d’un membre traumatisé, peut provoquer une mobilisation de celui-ci et entraîner douleur et complications. Évaluation L’immobilisation est correcte si : • le membre est maintenu ; • la douleur diminue. 229 [07FT07 / 09-2014] PSE② Réalignement de membre Indication Le réalignement est effectué chaque fois que possible par un médecin. En l’absence de médecin, on peut être amené, sur avis médical, à réaligner un avant-bras ou une jambe qui présente une fracture fermée, c’est-à-dire lui faire recouvrer un axe proche de la normale. Ce réalignement est indiqué par la présence de signes de complications vasculaires ou neurologiques (membre froid, pâle, insensible) ou si la déformation empêche la mise en place d’un dispositif d’immobilisation. Justification La présence d’une déformation angulaire au niveau d’un membre fracturé peut entraîner une complication nerveuse ou vasculai",
+     "confirmee": true
+    }
+   ],
+   "manques": []
+  },
+  "anticoagulants-blessure-saignement": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    241250,
+    241250,
+    241250,
+    382500,
+    382500,
+    382500,
+    651250,
+    651250,
+    651250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "saignement-nez-epistaxis": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    25000,
+    25000,
+    25000,
+    71250,
+    71250,
+    71250,
+    521250,
+    521250,
+    521250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "Mouchez-vous avant la compression pour évacuer les caillots",
+     "passage_officiel": "lui demander de se moucher vigoureusement ;",
+     "phrase_corrigee": "Mouchez-vous vigoureusement avant la compression.",
+     "gravite": 1,
+     "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+     "contexte": " secours et pratiquer les gestes qui s’imposent. Conduites à tenir particulières La victime saigne du nez • l’asseoir, tête penchée en avant (ne jamais l’allonger) ; • lui demander de se moucher vigoureusement ; • lui demander de comprimer les deux narines avec les doigts, durant 10 minutes sans relâcher ; • demander un avis médical si : o le saignement ne s’arrête pas ou se reproduit ; o le saignement survient après une chute ou un coup ; o la victime prend des médicaments, en particulier ceux qui augmentent les saignements. La victime perd du sang par un orifice1 naturel • Si la victime vomit ou crache du sang2 , installer la victime dans la position : o où elle se sent le mieux si elle est consciente ; ",
+     "confirmee": false
+    }
+   ],
+   "manques": []
+  },
+  "crise-epilepsie-convulsions": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    385000,
+    385000,
+    385000,
+    386250,
+    386250,
+    386250,
+    387500,
+    387500,
+    387500
+   ],
+   "ecartees": 1,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "monoxyde-de-carbone-detecteur": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    88750,
+    88750,
+    88750,
+    90000,
+    90000,
+    90000,
+    171250,
+    171250,
+    171250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "morsures-piqures-que-faire": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    606250,
+    606250,
+    606250,
+    607500,
+    607500,
+    607500,
+    610000,
+    610000,
+    610000
+   ],
+   "ecartees": 1,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "accident-ski-piste-que-faire": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    18750,
+    18750,
+    18750,
+    481250,
+    481250,
+    481250,
+    542500,
+    542500,
+    542500
+   ],
+   "ecartees": 1,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "accident-baignade-electrique-eau-inondee": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    87500,
+    87500,
+    87500,
+    530000,
+    530000,
+    530000,
+    535000,
+    535000,
+    535000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "accident-route-que-faire": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    87500,
+    87500,
+    87500,
+    88750,
+    88750,
+    88750,
+    755000,
+    755000,
+    755000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "Placez le triangle de présignalisation à au moins 30 mètres en amont du véhicule immobilisé lorsque cette opération peut être réalisée sans danger",
+     "passage_officiel": "baliser ou faire baliser de part et d’autre de l’accident, à une distance de 150 à 200 m",
+     "phrase_corrigee": "Balisez la zone à 150 ou 200 mètres si vous pouvez le faire sans danger, sinon utilisez vos feux de détresse.",
+     "gravite": 2,
+     "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
+     "contexte": "de signalisation en amont, en protection de la zone d’accident ; • si le véhicule n’est pas équipé de signalisation, ou si la sécurité est déjà assurée, se garer après le lieu de l’accident ; • mettre un gilet de sécurité haute visibilité, avant même de quitter le véhicule. Dans tous les cas, pour éviter un suraccident, il convient de : • baliser3 ou faire baliser de part et d’autre de l’accident, à une distance de 150 à 200 m ; • interdire toute ap",
+     "confirmee": true
+    }
+   ],
+   "manques": [
+    {
+     "passage_officiel": "couper le contact de chaque véhicule accidenté ; Si le véhicule possède une clé ou carte de démarrage à distance, éloigner la carte à plus de 5 mètres du véhicule.",
+     "ajout": "Coupez le contact des véhicules et éloignez les clés ou cartes de démarrage à plus de cinq mètres.",
+     "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
+     "contexte": " de : • baliser3 ou faire baliser de part et d’autre de l’accident, à une distance de 150 à 200 m ; • interdire toute approche si un danger persiste (ex. : fuite de matières dangereuses, danger électrique…) ; • ne pas fumer et ne pas laisser fumer ; • en présence d’un feu naissant dans un compartiment moteur, utiliser un extincteur ou de la terre ; • couper le contact de chaque véhicule accidenté ; Si le véhicule possède une clé ou carte de démarrage à distance, éloigner la carte à plus de 5 mètres du véhicule. • serrer le frein à main ou caler le véhicule. Protection contre le monoxyde de carbone Pour faire face à ce risque4, il convient de : • faire évacuer les personnes présentes dans le local et les rassembler ; • alerter immédiatement les sapeurs-pompiers qui ont des détecteurs de ce gaz ; • attendre les secours en sécurité. 1 Les matériaux, tels que le bois humide ou les vêtements,"
+    }
+   ]
+  },
+  "accidents-fetes-fin-annee-que-faire": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    86250,
+    86250,
+    86250,
+    195000,
+    195000,
+    195000,
+    411250,
+    411250,
+    411250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "orage-violent-foudre-tornade": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    633750,
+    633750,
+    633750,
+    635000,
+    635000,
+    635000,
+    637500,
+    637500,
+    637500
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "Accroupissez-vous, pieds joints.",
+     "passage_officiel": "se tenir en position assise en boule sur un sac ou sur une corde",
+     "phrase_corrigee": "Asseyez-vous en boule sur un sac ou une corde pour vous isoler du sol.",
+     "gravite": 2,
+     "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
+     "contexte": "des sommets, des arbres isolés ; o éviter les clairières. • En montagne, s’installer dans un cône de protection dont le rayon est égal à la hauteur du pic qui domine la zone et s’éloigner de la paroi de plus d’un mètre ; • dans une grotte : o ne pas se mettre à l’entrée, mais au fond et à distance des parois ; • quand le risque de foudre est élevé : o se tenir en position assise en boule sur un sac ou sur une corde, o se délester du matériel métallique conducteur. 323 - Souffrance psychique et comportements inhabituels 324 [09AC01 / 11-2021] PSE② Les personnes en situation de crise Les états de crise Lors de l’action de secours, le secouriste peut être confronté à une victime présentant des réactions inhabituelles, d’intensité variable et de formes diverses, traduisant un état de crise. Ce dernier peut se manifester par un contact impossible à établir, une agitation extrême, un état d'éb",
+     "confirmee": true
+    }
+   ],
+   "manques": [
+    {
+     "passage_officiel": "respecter une distance entre individus > 3 m",
+     "ajout": "Si vous êtes en groupe, écartez-vous d'au moins trois mètres les uns des autres.",
+     "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
+     "contexte": "ace à un trouble de conscience. Rappels de sécurité • En cas de risque persistant de foudre, il convient de respecter les règles suivantes afin d’intervenir avec un minimum de risque : o porter un casque de protection ; o respecter une distance entre individus > 3 m o progresser en faisant des petits pas o protéger les moyens de communication (radios et téléphone) au fond du sac ; o s’éloigner des arêtes, des sommets, des arbres isolés ; o éviter les clairières. • En montagne, s’installer dans un cône de protection dont le rayon est égal à la hauteur du pic qui domine la zone et s’éloigner de la paroi de plus d’un mètre ; • dans une grotte : o ne pas se mettre à l’entrée, mais au fond et à distance des parois ; • quand le risque de foudre est élevé : o se tenir"
+    }
+   ]
+  },
+  "piscine-securite-enfant-prevention-noyade": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    537500,
+    537500,
+    537500,
+    540000,
+    540000,
+    540000,
+    541250,
+    541250,
+    541250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "cable-electrique-tombe-sol-danger": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    87500,
+    87500,
+    87500,
+    535000,
+    535000,
+    535000,
+    633750,
+    633750,
+    633750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "trousse-de-secours-kit-urgence": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    28750,
+    28750,
+    28750,
+    421250,
+    421250,
+    421250,
+    762500,
+    762500,
+    762500
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "sac-de-secours": {
+   "modele": "qwen3.5-omni",
+   "extraits": [
+    18750,
+    18750,
+    18750,
+    432500,
+    432500,
+    432500,
+    755000,
+    755000,
+    755000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  }
+ },
+ "echecs": {
+  "convulsions-febriles-enfant": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "hypoglycemie-diabete-urgence": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "coup-de-chaleur-insolation": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "inhalation-fumees-incendie": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T"
+ }
+}
