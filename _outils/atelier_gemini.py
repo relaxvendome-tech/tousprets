@@ -266,6 +266,7 @@ def step(q, objet=False, effort='low'):
     m = re.search(r'event: complete\s*\ndata: (.*)', x)
     if not m: raise ValueError('pas de réponse : ' + x[-120:])
     o = json.loads(json.loads(m[1])[0])
+    if o.get('status') == 'success' and not o.get('content') and effort != 'low': return step(q, objet, 'low')  # tout le crédit de mots est parti dans la réflexion : on redemande en réflexion courte
     if o.get('status') != 'success' or not o.get('content'): raise ValueError('statut %s %s %s' % (o.get('status'), str(o.get('message'))[:120], 'contenu vide' if not o.get('content') else ''))
     c = re.sub(r'<think>.*?</think>', '', o['content'], flags=re.S); d, f = ('{', '}') if objet else ('[', ']')
     return json.loads(c[c.index(d):c.rindex(f) + 1])

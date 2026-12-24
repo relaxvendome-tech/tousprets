@@ -1,17 +1,40 @@
 {
- "id": "2026-12-24-b2",
+ "id": "2026-12-24-u2",
  "lire": [
   {
-   "url": "https://handicap.gouv.fr/sites/handicap/files/2022-05/Fiche_pr%C3%A9vention_disparition%20et%20NOTICE.pdf",
-   "mots": "notice|remplir|forces de l.ordre|17|autis",
-   "limite": 5,
-   "large": 220
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
+   "mots": "dent expuls|dents? .{0,40}(lait|salive|physiologique)|conserv.{0,60}dent",
+   "limite": 8,
+   "large": 600,
+   "pages": 600
   },
   {
-   "url": "https://www.has-sante.fr/upload/docs/application/pdf/2018-03/web_anesm_synthese-outils_rbpp-2.pdf",
-   "mots": "consigne|comportements?-probl|calme",
-   "limite": 5,
-   "large": 200
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
+   "mots": "hypothermie .{0,80}(modérée|sévère|légère)|réchauffement passif|réchauffement actif",
+   "limite": 10,
+   "large": 500,
+   "pages": 600
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "dent |dents|hypotherm|déshydrat|réhydrat",
+   "limite": 10,
+   "large": 350,
+   "pages": 300
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
+   "mots": "déshydrat|réhydrat|jus de fruits",
+   "limite": 8,
+   "large": 350,
+   "pages": 600
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
+   "mots": "vêtements .{0,30}en feu|strangul|pendaison",
+   "limite": 10,
+   "large": 450,
+   "pages": 600
   }
  ]
 }
