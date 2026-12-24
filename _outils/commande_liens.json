@@ -1,121 +1,53 @@
 {
- "id": "2026-12-24-t",
- "tester": [
-  "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
-  "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet_2026.pdf",
-  "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE.pdf"
- ],
+ "id": "2026-12-24-v",
  "lire": [
   {
    "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
-   "mots": "accouchement inopin",
-   "limite": 4,
-   "large": 900,
+   "mots": "éléments spécifiques de l.accouchement",
+   "limite": 1,
+   "large": 200,
    "pages": 600
   },
   {
    "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
-   "mots": "compression de membre|ensevel|garrot.{0,80}(?:dégage|libér)",
-   "limite": 4,
-   "large": 500,
+   "mots": "PSE② Accouchement inopiné (?!_)[^_]{200}",
+   "limite": 2,
+   "large": 6500,
    "pages": 600
   },
   {
    "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
-   "mots": "pendaison|strangulation",
-   "limite": 4,
-   "large": 500,
+   "mots": "strangulation \\(ou étranglement\\)",
+   "limite": 1,
+   "large": 3000,
    "pages": 600
   },
   {
    "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
-   "mots": "plaie (?:du |au )?thorax",
+   "mots": "Compression de membre • évaluer",
+   "limite": 1,
+   "large": 1900,
+   "pages": 600
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
+   "mots": "Traumatisme du thorax (?!_)[^_]{100}",
+   "limite": 2,
+   "large": 2300,
+   "pages": 600
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "profondeur",
    "limite": 3,
-   "large": 400,
+   "large": 250,
    "pages": 600
   },
   {
-   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
-   "mots": "dialys|fistule",
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "DAE.{0,60}(?:adulte|pédiatrique|1 an|8 ans)|électrodes.{0,80}(?:enfant|nourrisson)",
    "limite": 3,
    "large": 300,
-   "pages": 600
-  },
-  {
-   "url": "https://www.georisques.gouv.fr/minformer-sur-un-risque/rupture-de-barrage",
-   "mots": "sirène|corne|hauteur|point|évacu|fin d.alerte|consigne",
-   "limite": 8,
-   "large": 220,
-   "pages": 600
-  },
-  {
-   "url": "https://www.securite-routiere.gouv.fr/reglementation-liee-la-route/intersections-et-priorites",
-   "mots": "feu|clignotant|panne|priorité à droite|agent",
-   "limite": 8,
-   "large": 220,
-   "pages": 600
-  },
-  {
-   "url": "https://www.inrs.fr/demarche/organisation-secours/materiel-premiers-secours.html",
-   "mots": "trousse|matériel|contenu|médecin du travail|médicament",
-   "limite": 6,
-   "large": 220,
-   "pages": 600
-  },
-  {
-   "url": "https://www.inrs.fr/risques/incendie-lieu-travail/evacuation-intervention-consignes-securite.html",
-   "mots": "handicap|mobilité|espace d.attente|guide|serre-file",
-   "limite": 6,
-   "large": 220,
-   "pages": 600
-  },
-  {
-   "url": "https://www.saint-barth-saint-martin.gouv.fr/grands-dossiers/risque-cyclonique",
-   "mots": "eau|kit|vigilance|radio|jours|abri",
-   "limite": 8,
-   "large": 220,
-   "pages": 600
-  },
-  {
-   "url": "https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/kit-durgence",
-   "mots": "téléphone|batterie|papiers|photocopie|double|jeux|argent|eau",
-   "limite": 8,
-   "large": 220,
-   "pages": 600
-  },
-  {
-   "url": "https://www.croix-rouge.fr/aide-en-situation-d-urgence/hebergement-temporaire-et-logement-adapte-2",
-   "mots": "115|héberge|urgence",
-   "limite": 5,
-   "large": 220,
-   "pages": 600
-  },
-  {
-   "url": "https://handicap.gouv.fr/le-114-le-numero-durgence-pour-les-personnes-sourdes-malentendantes-sourdaveugles-ou-aphasiques",
-   "mots": "114|SMS|aphas",
-   "limite": 4,
-   "large": 220,
-   "pages": 600
-  },
-  {
-   "url": "https://www.arcep.fr/mes-demarches-et-services/consommateurs/fiches-pratiques/je-cherche-la-liste-des-numeros-durgence.html",
-   "mots": "112|localis|114",
-   "limite": 6,
-   "large": 220,
-   "pages": 600
-  },
-  {
-   "url": "https://www.ecologie.gouv.fr/politiques-publiques/ouvrages-hydrauliques-barrages-digues",
-   "mots": "alerte|population|PPI|sirène|classe",
-   "limite": 5,
-   "large": 220,
-   "pages": 600
-  },
-  {
-   "url": "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/hemorragie",
-   "mots": "thorax|écras|garrot|allong",
-   "limite": 5,
-   "large": 220,
    "pages": 600
   }
  ]
