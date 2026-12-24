@@ -8137,7 +8137,7 @@ Par l’éditeur de Tous prêts · Mis à jour le 24 décembre 2026
 
 ### L'essentiel
 
-Ce qu’il faut savoir : Une cyberattaque peut viser votre compte, votre ordinateur, ou paralyser des services entiers (banque, santé, réseaux). Voici comment réagir et comment s'y préparer, simplement.
+Ce qu’il faut savoir : Gérer une cyberattaque se fait en trois temps. Avant : mises à jour, mots de passe uniques, double authentification et sauvegarde débranchée. Pendant : couper le réseau sans éteindre, ne pas payer, garder les preuves. Après : porter plainte avant de réinstaller. Le service public 17Cyber aide gratuitement, 24 h/24.
 
 ### Ce qu’il faut faire
 
@@ -8376,6 +8376,14 @@ Faites opposition auprès de votre banque sans attendre. Si votre carte est touj
 Qui aide gratuitement les victimes d’une cyberattaque ?
 
 Appelez le 116 006, le numéro d’aide aux victimes du ministère de la Justice. L’appel est gratuit, 7 jours sur 7, de 9 h à 20 h. Une association de France Victimes vous oriente et vous accompagne, par exemple pour porter plainte. Source : Justice.fr
+
+Comment gérer une cyberattaque quand on est un particulier ?
+
+Débranchez l’appareil d’internet en coupant le câble Ethernet ou le Wi-Fi. Ne payez pas la rançon et conservez les preuves. Déposez plainte avant de réinstaller l’appareil, puis lancez une analyse antivirus complète, après avoir mis l’antivirus à jour. Source : Cybermalveillance.gouv.fr
+
+Quelle solution contre une cyberattaque à la maison ?
+
+La meilleure solution est la prévention : mises à jour de sécurité régulières, antivirus à jour, pare-feu configuré, aucune application piratée et des sauvegardes régulières. Ne cliquez pas sur les liens ni les pièces jointes d’un message inhabituel. Source : Cybermalveillance.gouv.fr
 
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite

@@ -153,6 +153,18 @@
    "r": "Appelez le 116 006, le numéro d’aide aux victimes du ministère de la Justice. L’appel est gratuit, 7 jours sur 7, de 9 h à 20 h. Une association de France Victimes vous oriente et vous accompagne, par exemple pour porter plainte.",
    "org": "Justice.fr",
    "url": "https://www.justice.fr/je-suis-victime/116006"
+  },
+  {
+   "q": "Comment gérer une cyberattaque quand on est un particulier ?",
+   "r": "Débranchez l’appareil d’internet en coupant le câble Ethernet ou le Wi-Fi. Ne payez pas la rançon et conservez les preuves. Déposez plainte avant de réinstaller l’appareil, puis lancez une analyse antivirus complète, après avoir mis l’antivirus à jour.",
+   "org": "Cybermalveillance.gouv.fr",
+   "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/rancongiciel-ransomware-particuliers"
+  },
+  {
+   "q": "Quelle solution contre une cyberattaque à la maison ?",
+   "r": "La meilleure solution est la prévention : mises à jour de sécurité régulières, antivirus à jour, pare-feu configuré, aucune application piratée et des sauvegardes régulières. Ne cliquez pas sur les liens ni les pièces jointes d’un message inhabituel.",
+   "org": "Cybermalveillance.gouv.fr",
+   "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/rancongiciel-ransomware-particuliers"
   }
  ],
  "feu-de-foret-que-faire": [
