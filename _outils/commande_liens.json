@@ -1,50 +1,30 @@
 {
- "id": "2026-12-24-m",
+ "id": "2026-12-24-n",
  "tester": [
-  "https://suomenpankki.fi/en/money-and-payments/varautuminen/maksamisen-kotivara"
+  "https://www.fr.ch/dsjs/sscm/dangers-naturels/fortes-chutes-de-neige"
  ],
  "lire": [
   {
-   "url": "https://www.ardeche.gouv.fr/sites/default/files/contenu/telechargement/7244/90118/file/Incendies_Domestiques_-_Le_dossier_cle5cf5a1-1.pdf",
-   "mots": "huile|casserole|friteuse|couvercle|multiprise|cascade|surcharge"
+   "url": "https://www.cetu.developpement-durable.gouv.fr/adopter-les-bons-comportements-dans-les-tunnels-a1223.html",
+   "mots": "fumée|toxi|niche|mètres|secours|incendie"
   },
   {
-   "url": "https://www.oise.gouv.fr/sites/default/files/contenu/telechargement/69193/419709/file/Plaquette%20d'information%20sur%20le%20risque%20d'incendie%20domestique.pdf",
-   "mots": "huile|casserole|friteuse|couvercle|multiprise|cascade|surcharge"
+   "url": "https://www.cetu.developpement-durable.gouv.fr/l-auto-evacuation-des-usagers-dans-les-tunnels-a711.html",
+   "mots": "fumée|toxi|niche|mètres|secours|minutes"
   },
   {
-   "url": "https://www.bison-fute.gouv.fr/IMG/pdf/CONDUIRE_DANS_UN_TUNNEL.pdf",
-   "mots": "fumée|toxi|niche|issue|200 m|secours"
-  },
-  {
-   "url": "https://www.bas-rhin.gouv.fr/index.php/contenu/telechargement/52787/384271/file/t-l-charger-le-m-mento-pr-vention-hiver-2911.pdf",
-   "mots": "accident|casque|assur|balise|jalon"
-  },
-  {
-   "url": "https://www.sports.gouv.fr/pratiquer-un-sport-en-hiver",
-   "mots": "accident|secours|casque|112"
-  },
-  {
-   "url": "https://ssa.msa.fr/wp-content/uploads/2018/12/Toitures-fragiles-attention-danger.pdf",
-   "mots": "neige|dénei"
-  },
-  {
-   "url": "https://www.inrs.fr/risques/chutes-hauteur/ce-qu-il-faut-retenir.html",
-   "mots": "neige|dénei|toiture"
-  },
-  {
-   "url": "https://www.mcf.se/en/advice-for-individuals/the-brochure-in-case-of-crisis-or-war/",
-   "mots": "week|days|water|brochure"
-  },
-  {
-   "url": "https://www.gironde.gouv.fr/sites/default/files/contenu/telechargement/71244/531584/file/affiche%20d%C3%A9pannage%20%C3%A0%20domicile_print%20.pdf",
-   "mots": "devis|prospectus|double|pièces|assurance|facture|hôtel|urgence"
+   "url": "https://www.fr.ch/dsjs/sscm/dangers-naturels/fortes-chutes-de-neige",
+   "mots": "toit|accident|effondre"
   }
  ],
  "chercher": [
   {
+   "site": "https://www.babs.admin.ch",
+   "mots": "danger|catalogue|dossier|gefahr"
+  },
+  {
    "site": "https://www.cetu.developpement-durable.gouv.fr",
-   "mots": "note-d-information|usager|comportement"
+   "mots": "grand-public|conduire|securite-des-usagers|niche"
   }
  ]
 }
