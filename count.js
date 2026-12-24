@@ -27,7 +27,7 @@
 			e: !!(vars.event || goatcounter.event),
 			s: window.screen.width,
 			b: is_bot(),
-			q: location.search,
+			q: location.search.replace(/([?&])q=[^&#]*/g, '$1'),  // Tous prêts : les mots cherchés ne partent pas dans les statistiques
 		}
 
 		var rcb, pcb, tcb  // Save callbacks to apply later.
@@ -38,6 +38,8 @@
 		if (is_empty(data.r)) data.r = document.referrer
 		if (is_empty(data.t)) data.t = document.title
 		if (is_empty(data.p)) data.p = get_path()
+		if (typeof(data.r) === 'string') data.r = data.r.replace(/([?&])q=[^&#]*/g, '$1')
+		if (typeof(data.p) === 'string') data.p = data.p.replace(/([?&])q=[^&#]*/g, '$1')
 		if (vars.no_session) data.ns = (typeof(vars.no_session) === 'function' ? vars.no_session(false) : vars.no_session)
 
 		if (rcb) data.r = rcb(data.r)

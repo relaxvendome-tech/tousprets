@@ -299,6 +299,24 @@
    "r": "Oui. Écrivez au procureur de la République du tribunal judiciaire dont vous dépendez, avec toutes vos preuves. Vous pouvez aussi aller au commissariat ou à la gendarmerie. France Victimes vous aide gratuitement au 116 006.",
    "org": "Cybermalveillance.gouv.fr",
    "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/rancongiciel-ransomware-particuliers"
+  },
+  {
+   "q": "Quelle assistance en ligne pour un particulier victime d’une cyberattaque ?",
+   "r": "17Cyber, service gratuit ouvert 24 h/24 et 7 j/7. Vous répondez à quelques questions pour identifier la menace, puis recevez des conseils adaptés. Pour certaines menaces, vous pouvez échanger par tchat avec un policier ou un gendarme. Paiement en jeu ? Appelez votre banque. Portez plainte avant de réinstaller.",
+   "org": "Gendarmerie nationale",
+   "url": "https://www.gendarmerie.interieur.gouv.fr/gendinfo/actualites/2026/17cyber-le-reflexe-cyber-pour-tous"
+  },
+  {
+   "q": "Un virus a infecté mon ordinateur : que faire en urgence ?",
+   "r": "Arrêtez toute opération sensible, comme la banque en ligne. Déconnectez l’appareil d’Internet et du réseau, conservez les preuves, puis lancez une analyse complète avec un antivirus à jour. Changez ensuite vos mots de passe.",
+   "org": "Cybermalveillance.gouv.fr",
+   "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/virus-informatiques"
+  },
+  {
+   "q": "Je ne peux plus me connecter à mon compte piraté : que faire en urgence ?",
+   "r": "Signalez le piratage à la plateforme pour récupérer le compte. Changez le mot de passe partout où vous utilisiez le même, prévenez vos contacts et gardez des captures d’écran. Si vos données bancaires sont exposées, alertez votre banque.",
+   "org": "Service-Public.fr",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34927/0_0_0?idFicheParent=F34010"
   }
  ],
  "dates-peremption-dlc-ddm-stock-alimentaire": [
@@ -393,6 +411,24 @@
    "r": "Non. Il est souvent mal sécurisé, et un pirate peut l’imiter ou le contrôler. Utilisez plutôt la connexion de votre abonnement mobile. Évitez surtout d’y saisir un mot de passe ou un numéro de carte bancaire.",
    "org": "Cybermalveillance.gouv.fr",
    "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/10-mesures-essentielles-assurer-securite-numerique"
+  },
+  {
+   "q": "Comment créer un mot de passe solide contre le piratage ?",
+   "r": "La CNIL conseille au moins 12 caractères mêlant minuscules, majuscules, chiffres et caractères spéciaux. Chaque compte sensible, comme la banque ou la messagerie, doit avoir son propre mot de passe. Un gestionnaire de mots de passe évite d’avoir à tous les retenir.",
+   "org": "CNIL",
+   "url": "https://www.cnil.fr/fr/les-conseils-de-la-cnil-pour-un-bon-mot-de-passe"
+  },
+  {
+   "q": "Faut-il naviguer sur Internet avec un compte administrateur ?",
+   "r": "Non. Pour naviguer ou lire vos messages, évitez le compte administrateur de votre ordinateur. Cette précaution fait partie des réflexes contre les virus, avec l’antivirus à jour, les mises à jour régulières et les sauvegardes.",
+   "org": "Cybermalveillance.gouv.fr",
+   "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/virus-informatiques"
+  },
+  {
+   "q": "Où télécharger ses applications sans risquer d’installer un virus ?",
+   "r": "Uniquement sur les sites ou magasins officiels des éditeurs. Évitez les sites de téléchargement ou de streaming illégaux, qui peuvent installer des programmes malveillants sur vos appareils.",
+   "org": "Cybermalveillance.gouv.fr",
+   "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/10-mesures-essentielles-assurer-securite-numerique"
   }
  ],
  "soumission-chimique-que-faire": [
@@ -457,6 +493,26 @@
    "r": "À 1 mètre au moins, et seulement si l’extincteur porte une mention comme « utilisable sur tension inférieure à 1 000 volts ». Coupez d’abord le courant si vous le pouvez sans danger.",
    "org": "INRS",
    "url": "https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6054.pdf"
+  }
+ ],
+ "dangers-cyberattaques-consequences": [
+  {
+   "q": "Quelle est la cybermenace la plus fréquente en France ?",
+   "r": "L’hameçonnage. En 2025, il arrive au premier rang des menaces suivies par Cybermalveillance.gouv.fr, tous publics confondus, avec une hausse de 70 %. Il passe par des SMS, des courriels et des appels, de plus en plus personnalisés.",
+   "org": "Cybermalveillance.gouv.fr",
+   "url": "https://www.cybermalveillance.gouv.fr/medias/2026/03/CP-RA2026.pdf"
+  },
+  {
+   "q": "Quelles sont les conséquences d’une fuite de données personnelles ?",
+   "r": "Vos informations peuvent servir à un hameçonnage ciblé, à une escroquerie, à une usurpation d’identité ou au piratage de vos comptes. Changez vite le mot de passe concerné, partout où vous l’utilisiez, et activez la double authentification.",
+   "org": "Cybermalveillance.gouv.fr",
+   "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/que-faire-en-cas-de-fuite-de-donnees-personnelles"
+  },
+  {
+   "q": "Que risque-t-on en cas d’usurpation d’identité ?",
+   "r": "Un fraudeur peut ouvrir un compte bancaire, souscrire un crédit ou une ligne téléphonique à votre nom, ou escroquer vos proches. Vous pouvez être mis en cause et devoir prouver que vous n’êtes pas l’auteur. Déposez plainte avec vos preuves.",
+   "org": "Cybermalveillance.gouv.fr",
+   "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/usurpation-identite-que-faire"
   }
  ]
 }

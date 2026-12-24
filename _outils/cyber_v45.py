@@ -20,8 +20,8 @@ SEC = '''<!--v45--><section id="automatique" aria-labelledby="automatique-t"><h2
 </ul></div>
 <div class="card"><h3><span class="ic" aria-hidden="true">📣</span>Signaler en France</h3><ul>
 <li><strong>17Cyber</strong> (cybermalveillance.gouv.fr) : diagnostic et aide en cas de piratage ou d'arnaque.</li>
-<li><strong>Perceval</strong> (service-public.fr) : signaler un paiement frauduleux par carte bancaire.</li>
-<li><strong>33700</strong> : transférer gratuitement un SMS ou un appel indésirable.</li>
+<li><strong>Perceval</strong> (service-public.fr) : signaler un paiement frauduleux fait sur internet, si vous avez toujours la carte.</li>
+<li><strong>33700</strong> : transférer gratuitement un SMS frauduleux, ou signaler un appel en envoyant « spam vocal » suivi du numéro.</li>
 <li><strong>Pharos</strong> (internet-signalement.gouv.fr) : signaler un contenu illicite en ligne.</li>
 <li>Faites opposition à votre carte et prévenez votre banque immédiatement si vos données bancaires sont en jeu.</li>
 </ul></div></div></section><!--/v45-->'''
