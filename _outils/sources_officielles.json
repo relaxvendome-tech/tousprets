@@ -52,14 +52,14 @@
   {
    "org": "Croix-Rouge française",
    "titre": "L'hémorragie",
-   "url": "https://www.croix-rouge.fr/Je-me-forme/Particuliers/Les-6-gestes-de-base/Le-saignement"
+   "url": "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/hemorragie"
   }
  ],
  "appareil-apnee-sommeil-ppc-coupure-courant": [
   {
-   "org": "Ministère de la Santé",
-   "titre": "Malades à haut risque vital et coupure électrique",
-   "url": "https://sante.gouv.fr/ministere/formulaires/formulaires-sante-10497/certificats-medicaux/article/malades-a-haut-risque-vital"
+   "org": "ARS Auvergne-Rhône-Alpes",
+   "titre": "Patient à haut risque vital : être informé en cas de coupure d’électricité",
+   "url": "https://www.auvergne-rhone-alpes.ars.sante.fr/patient-haut-risque-vital-demarches-suivre-pour-etre-informe-en-cas-de-coupure-delectricite"
   }
  ],
  "apres-tempete-arbres-toiture-deblaiement": [
@@ -606,9 +606,9 @@
  ],
  "feu-casserole-debut-incendie": [
   {
-   "org": "Sapeurs-pompiers de France",
-   "titre": "Incendie domestique : bons réflexes",
-   "url": "https://www.pompiers.fr/sites/default/files/publications/file/sqv_incendiedom.pdf"
+   "org": "Préfecture de l’Oise",
+   "titre": "Risque d’incendie domestique : que faire face à un feu d’huile (PDF)",
+   "url": "https://www.oise.gouv.fr/sites/default/files/contenu/telechargement/69193/419709/file/Plaquette%20d%27information%20sur%20le%20risque%20d%27incendie%20domestique.pdf"
   }
  ],
  "feu-de-foret-que-faire": [
@@ -636,7 +636,7 @@
   {
    "org": "Service Public",
    "titre": "Habitat menaçant ruine : mise en sécurité",
-   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F301"
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16104"
   }
  ],
  "formation-premiers-secours-psc": [
@@ -692,7 +692,7 @@
   {
    "org": "Enedis",
    "titre": "Je fais des travaux en toute sécurité",
-   "url": "https://enedis.fr/utiliser-mon-installation-interieure-en-toute-securite"
+   "url": "https://www.enedis.fr/travaux-securite"
   }
  ],
  "georisques-risques-adresse-maison": [
@@ -727,7 +727,7 @@
   {
    "org": "Météo-France",
    "titre": "La grêle",
-   "url": "https://meteofrance.com/comprendre-la-meteo/orages/la-grele"
+   "url": "https://meteofrance.com/meteo-a-z/la-grele"
   }
  ],
  "grippe-aviaire-oiseaux-morts-basse-cour": [
@@ -844,9 +844,9 @@
  ],
  "interruption-oxygene-medical-respirateur": [
   {
-   "org": "Ministère de la Santé",
-   "titre": "Malades à haut risque vital et coupure électrique",
-   "url": "https://sante.gouv.fr/ministere/formulaires/formulaires-sante-10497/certificats-medicaux/article/malades-a-haut-risque-vital"
+   "org": "ARS Auvergne-Rhône-Alpes",
+   "titre": "Patient à haut risque vital : être informé en cas de coupure d’électricité",
+   "url": "https://www.auvergne-rhone-alpes.ars.sante.fr/patient-haut-risque-vital-demarches-suivre-pour-etre-informe-en-cas-de-coupure-delectricite"
   }
  ],
  "intoxication-alimentaire-rappel-produits": [
@@ -1096,7 +1096,7 @@
   {
    "org": "Ministère de la Santé",
    "titre": "Paludisme",
-   "url": "https://sante.gouv.fr/soins-et-maladies/maladies/maladies-vectorielles-et-zoonoses/article/paludisme"
+   "url": "https://sante.gouv.fr/paludisme"
   }
  ],
  "panne-numerique-cyberattaque-72h": [
@@ -1257,7 +1257,7 @@
   {
    "org": "Services de l’État dans l’Aude",
    "titre": "ADRASEC 11 : les radioamateurs au service de la sécurité civile",
-   "url": "https://www.aude.gouv.fr/Actions-de-l-Etat/Securite-et-protection-de-la-population/Securite-Civile/Les-acteurs-de-la-securite-civile-et-leurs-actions/L-A.D.R.A.S.E.C-11/A.D.R.A.S.E.C-11"
+   "url": "https://www.aude.gouv.fr/actions-de-letat/securite-et-protection-de-la-population/securite-civile/les-acteurs-de-la-securite-civile-et-leurs-actions/ladrasec-11/adrasec-11"
   }
  ],
  "radon-maison-risque": [
@@ -1271,7 +1271,7 @@
   {
    "org": "Santé publique France",
    "titre": "Monoxyde de carbone : bons gestes",
-   "url": "https://www.santepubliquefrance.fr/presse/2020/les-intoxications-au-monoxyde-de-carbone-peuvent-concerner-chacun-de-nous.-adoptez-les-bons-gestes-pour-reduire-les-risques"
+   "url": "https://www.santepubliquefrance.fr/presse/les-intoxications-au-monoxyde-de-carbone-peuvent-concerner-chacun-de-nous-adoptez-les-bons-0"
   }
  ],
  "reserve-communale-securite-civile": [
@@ -1446,14 +1446,14 @@
   {
    "org": "Météo-France",
    "titre": "Vagues-submersion : dangers et protection",
-   "url": "https://meteofrance.com/comprendre-la-meteo/oceans/les-vagues-submersion"
+   "url": "https://meteofrance.com/vigilance-et-securite/vagues-submersion-quels-dangers-et-comment-sen-proteger"
   }
  ],
  "submersion-marine-tempete-cotiere-xynthia": [
   {
    "org": "Météo-France",
    "titre": "Vagues-submersion : quels dangers et comment s'en protéger ?",
-   "url": "https://meteofrance.com/comprendre-la-meteo/oceans/les-vagues-submersion"
+   "url": "https://meteofrance.com/vigilance-et-securite/vagues-submersion-quels-dangers-et-comment-sen-proteger"
   }
  ],
  "surdose-medicaments-opioides": [
@@ -1509,14 +1509,14 @@
   {
    "org": "Croix-Rouge française",
    "titre": "Les tutos : traumatisme",
-   "url": "https://www.croix-rouge.fr/Actualite/L-Ete-qui-sauve/Les-tutos-Croix-Rouge-francaise-traumatisme"
+   "url": "https://www.croix-rouge.fr/actualite/les-tutos-croix-rouge-francaise-traumatisme"
   }
  ],
  "traumatisme-colonne-vertebrale": [
   {
    "org": "Croix-Rouge française",
    "titre": "Les tutos Croix-Rouge française : traumatisme",
-   "url": "https://www.croix-rouge.fr/Actualite/L-Ete-qui-sauve/Les-tutos-Croix-Rouge-francaise-traumatisme"
+   "url": "https://www.croix-rouge.fr/actualite/les-tutos-croix-rouge-francaise-traumatisme"
   }
  ],
  "traumatisme-cranien-chute": [

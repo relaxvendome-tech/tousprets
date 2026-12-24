@@ -1682,7 +1682,7 @@ Certains pays vont plus loin. La brochure suédoise « Om krisen eller kriget ko
 
 Trois niveaux à retenir : la France recommande un kit de 72 heures ; l'Union européenne vise une autonomie minimale de 72 heures et prépare des lignes directrices ; certains pays recommandent des réserves pour environ une semaine. Un kit de 7 jours reste une précaution personnelle, à constituer progressivement.
 
-Sources : Commission européenne, préparation ; ministère de la Transition écologique, kit d'urgence 72 h ; MSB (Suède). Informations vérifiées le 23 novembre 2026.
+Sources : Commission européenne, préparation ; ministère de la Transition écologique, kit d'urgence 72 h ; agence suédoise de défense civile (MCF, ex-MSB), brochure en anglais. Informations vérifiées le 23 novembre 2026.
 
 Informations pratiques, sources officielles (Commission européenne (stratégie de préparation, 26 mars 2025), guide « Tous responsables » (SGDSN, 2025)). Elles ne remplacent pas les consignes des autorités. En cas d'urgence, appelez le 112 et suivez les consignes de la préfecture, de la radio et de FR-Alert.
 
@@ -6036,7 +6036,7 @@ URL : https://tousprets.fr/isole-plusieurs-jours-apres-tempete.html · Rubrique 
 
 Si une tempête vous isole pendant plusieurs jours, restez dans un abri sûr, préservez vos réserves d'eau potable, protégez-vous du froid et organisez l'entraide avec vos voisins. Ne tentez pas de franchir une route détruite ou inondée. Économisez vos moyens de communication et préparez les informations permettant aux secours de vous localiser. Signalez rapidement toute urgence médicale ou menace pour votre sécurité.
 
-Mis à jour le 16 décembre 2026 Sources : Gouvernement français, Compte rendu du Conseil des ministres du 7 octobre 2020, communication relative aux conséquences de la tempête Alex dans les Alpes-Maritimes, https://www.info.gouv.fr/conseil-des-ministres/compte-rendu-du-conseil-des-ministres-du-07-10-2020 ; Préfecture des Alpes-Maritimes, Tempête Alex, consulté le 08/12/2026, https://www.alpes-maritimes.gouv.fr/layout/set/print/Actions-de-l-Etat/Environnement-risques-naturels-et-technologiques/Les-risques-naturels-et-technologiques/Tempete-Alex ; Ministère de la Transition écologique, Préparer son kit d'urgence 72 h, publié le 12/08/2024, actualisé le 25/09/2026 ; DGSCGC, Le plan individuel de mise en sûreté (PIMS), consulté le 08/12/2026 ; Ministère de la Santé, Intoxications au monoxyde de carbone, consulté le 08/12/2026, https://sante.gouv.fr/sante-et-environnement/batiments/article/intoxications-au-monoxyde-de-carbone ; Ministère de l'Intérieur, FR-Alert, foire aux questions, consultée le 08/12/2026, https://www.fr-alert.gouv.fr/foire-aux-questions ;
+Mis à jour le 16 décembre 2026 Sources : Gouvernement français, Compte rendu du Conseil des ministres du 7 octobre 2020, communication relative aux conséquences de la tempête Alex dans les Alpes-Maritimes, https://www.info.gouv.fr/conseil-des-ministres/compte-rendu-du-conseil-des-ministres-du-07-10-2020 ; Préfecture des Alpes-Maritimes, Tempête Alex, consulté le 08/12/2026, https://www.alpes-maritimes.gouv.fr/layout/set/print/Actions-de-l-Etat/Environnement-risques-naturels-et-technologiques/Les-risques-naturels-et-technologiques/Tempete-Alex ; Ministère de la Transition écologique, Préparer son kit d'urgence 72 h, publié le 12/08/2024, actualisé le 25/09/2026 ; DGSCGC, Le plan individuel de mise en sûreté (PIMS), consulté le 08/12/2026 ; Ministère de la Santé, Intoxications au monoxyde de carbone, consulté le 08/12/2026, https://sante.gouv.fr/intoxications-au-monoxyde-de-carbone ; Ministère de l'Intérieur, FR-Alert, foire aux questions, consultée le 08/12/2026, https://www.fr-alert.gouv.fr/foire-aux-questions ;
 
 ### L'essentiel
 
@@ -16031,7 +16031,7 @@ URL : https://tousprets.fr/black-out-tempetes-retour-experience-etats-unis.html 
 
 Les grandes coupures électriques survenues aux États-Unis entre 2021 et 2024 montrent que les dangers dépassent largement le manque de lumière. L'hypothermie, les fortes chaleurs, les intoxications au monoxyde de carbone, les interruptions de soins et les difficultés d'accès à l'eau peuvent mettre des vies en danger. La préparation doit donc couvrir les besoins essentiels du foyer et la continuité des soins médicaux.
 
-Mis à jour le 24 décembre 2026 Sources : FERC et NERC, Final Report on February 2021 Freeze Underscores Winterization Recommendations, 16 novembre 2021, https://ferc.gov/news-events/news/final-report-february-2021-freeze-underscores-winterization-recommendations ; Texas Comptroller of Public Accounts, Winter Storm Uri 2021, octobre 2021, https://comptroller.texas.gov/economy/fiscal-notes/archive/2021/oct/winter-storm-impact.php ; Entergy, Power Restored to More than 90% of Louisiana Customers Affected by Hurricane Ida, 14 septembre 2021, https://www.entergy.com/news/power-restored-more-than-90-louisiana-customers-affected-by-hurricane-ida ; Louisiana Department of Health, louisiana Department of Health shares generator safety reminders as carbon monoxide poisonings increase, 6 septembre 2021, https://ldh.la.gov/news/6305 ; Louisiana Department of Health, Hurricane Ida storm-related death toll rises to 26, 8 septembre 2021, https://ldh.la.gov/news/6308 ; ville de La Nouvelle-Orléans, NOLA Ready, Dialysis Updates, 31 août 2021, https://ready.nola.gov/incident/hurricane-ida/dialysis-updates/ ; Florida Power & Light, FPL restores power to 99% of customers affected by Hurricane Ian; remains on track to essentially complete restoration by end of today, 7 octobre 2022, https://newsroom.fpl.com/2022-10-07-FPL-restores-power-to-99-of-customers-affected-by-Hurricane-Ian-remains-on-track-to-essentially-complete-restoration-by-end-of-today ; CDC, Hurricanes Fiona and Ian: Clinical Guidance for Carbon Monoxide Poisoning, 1er octobre 2022, https://archive.cdc.gov/www_cdc_gov/han/2022/han00476.html ; Florida Division of Emergency Management, Updates on Recovery Efforts in Sarasota and DeSoto Counties Following Hurricane Ian, 3 octobre 2022, https://www.floridadisaster.org/news-media/news/20221003-updates-on-recovery-efforts-in-sarasota-and-desoto-counties-following-hurricane-ian/ ; CenterPoint Energy, Hurricane Beryl Restoration Updates, juillet 2024, https://www.centerpointenergy.com/en-us/corp/pages/hurricane-beryl-restoration-updates.aspx ; analysis of Emergency Department Use in Houston During Power Outages After Hurricane Beryl to Inform Targeted Interventions, 2025, PMID 40545799, https://pubmed.ncbi.nlm.nih.gov/40545799/ ; Duke Energy, Duke Energy restores 90% of Carolinas customers capable of receiving power following Helene, 5 octobre 2024, https://investors.duke-energy.com/news/news-details/2024/Duke-Energy-restores-90-of-Carolinas-customers-capable-of-receiving-power-following-Helene/default.aspx ; CDC, Disruptions in Availability of Peritoneal Dialysis and Intravenous Solutions, octobre 2024, https://www.cdc.gov/healthcare-associated-infections/bulletins/shortage-of-iv-and-peritoneal-dialysis-solutions.html ; EPA, City of Asheville lifts systemwide boil water notice issued after Hurricane Helene, novembre 2024, https://www.epa.gov/newsreleases/city-asheville-lifts-systemwide-boil-water-notice-issued-after-hurricane-helene ; North Carolina Health News, Dialysis patients face life-or-death challenges in Helene's wake, 4 octobre 2024, https://www.northcarolinahealthnews.org/2024/10/04/dialysis-challenges-after-helene/ ; Ministère français de la Santé, Intoxications au monoxyde de carbone, consulté le 8 décembre 2026, https://sante.gouv.fr/sante-et-environnement/batiments/article/intoxications-au-monoxyde-de-carbone ; Ministère français de la Santé, Malades à haut risque vital, consulté le 8 décembre 2026, https://sante.gouv.fr/ministere/formulaires/formulaires-sante-10497/certificats-medicaux/article/malades-a-haut-risque-vital ; Sécurité civile française, Kit d'urgence 72 h, consulté le 8 décembre 2026
+Mis à jour le 24 décembre 2026 Sources : FERC et NERC, Final Report on February 2021 Freeze Underscores Winterization Recommendations, 16 novembre 2021, https://ferc.gov/news-events/news/final-report-february-2021-freeze-underscores-winterization-recommendations ; Texas Comptroller of Public Accounts, Winter Storm Uri 2021, octobre 2021, https://comptroller.texas.gov/economy/fiscal-notes/archive/2021/oct/winter-storm-impact.php ; Entergy, Power Restored to More than 90% of Louisiana Customers Affected by Hurricane Ida, 14 septembre 2021, https://www.entergy.com/news/power-restored-more-than-90-louisiana-customers-affected-by-hurricane-ida ; Louisiana Department of Health, louisiana Department of Health shares generator safety reminders as carbon monoxide poisonings increase, 6 septembre 2021, https://ldh.la.gov/news/6305 ; Louisiana Department of Health, Hurricane Ida storm-related death toll rises to 26, 8 septembre 2021, https://ldh.la.gov/news/6308 ; ville de La Nouvelle-Orléans, NOLA Ready, Dialysis Updates, 31 août 2021, https://ready.nola.gov/incident/hurricane-ida/dialysis-updates/ ; Florida Power & Light, FPL restores power to 99% of customers affected by Hurricane Ian; remains on track to essentially complete restoration by end of today, 7 octobre 2022, https://newsroom.fpl.com/2022-10-07-FPL-restores-power-to-99-of-customers-affected-by-Hurricane-Ian-remains-on-track-to-essentially-complete-restoration-by-end-of-today ; CDC, Hurricanes Fiona and Ian: Clinical Guidance for Carbon Monoxide Poisoning, 1er octobre 2022, https://archive.cdc.gov/www_cdc_gov/han/2022/han00476.html ; Florida Division of Emergency Management, Updates on Recovery Efforts in Sarasota and DeSoto Counties Following Hurricane Ian, 3 octobre 2022, https://www.floridadisaster.org/news-media/news/20221003-updates-on-recovery-efforts-in-sarasota-and-desoto-counties-following-hurricane-ian/ ; CenterPoint Energy, Hurricane Beryl Restoration Updates, juillet 2024, https://www.centerpointenergy.com/en-us/corp/pages/hurricane-beryl-restoration-updates.aspx ; analysis of Emergency Department Use in Houston During Power Outages After Hurricane Beryl to Inform Targeted Interventions, 2025, PMID 40545799, https://pubmed.ncbi.nlm.nih.gov/40545799/ ; Duke Energy, Duke Energy restores 90% of Carolinas customers capable of receiving power following Helene, 5 octobre 2024, https://investors.duke-energy.com/news/news-details/2024/Duke-Energy-restores-90-of-Carolinas-customers-capable-of-receiving-power-following-Helene/default.aspx ; CDC, Disruptions in Availability of Peritoneal Dialysis and Intravenous Solutions, octobre 2024, https://www.cdc.gov/healthcare-associated-infections/bulletins/shortage-of-iv-and-peritoneal-dialysis-solutions.html ; EPA, City of Asheville lifts systemwide boil water notice issued after Hurricane Helene, novembre 2024, https://www.epa.gov/newsreleases/city-asheville-lifts-systemwide-boil-water-notice-issued-after-hurricane-helene ; North Carolina Health News, Dialysis patients face life-or-death challenges in Helene's wake, 4 octobre 2024, https://www.northcarolinahealthnews.org/2024/10/04/dialysis-challenges-after-helene/ ; Ministère français de la Santé, Intoxications au monoxyde de carbone, consulté le 8 décembre 2026, https://sante.gouv.fr/intoxications-au-monoxyde-de-carbone ; ARS Auvergne-Rhône-Alpes, Patient à haut risque vital, consulté le 24 décembre 2026, https://www.auvergne-rhone-alpes.ars.sante.fr/patient-haut-risque-vital-demarches-suivre-pour-etre-informe-en-cas-de-coupure-delectricite ; Sécurité civile française, Kit d'urgence 72 h, consulté le 8 décembre 2026
 
 ### L'essentiel
 
@@ -22345,11 +22345,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Que faire si ma voiture prend feu en roulant, y compris une voiture électrique ?
-URL : https://tousprets.fr/incendie-voiture-que-faire.html · Rubrique : Gestes de premiers secours · Mis à jour : 2026-12-18
+URL : https://tousprets.fr/incendie-voiture-que-faire.html · Rubrique : Gestes de premiers secours · Mis à jour : 2026-12-24
 
 Arrêtez-vous dès que possible, coupez le moteur et faites sortir tous les passagers. Éloignez-vous du véhicule et des fumées, toxiques, puis appelez le 112 ou le 18. Ne soulevez jamais le capot et ne jetez jamais d’eau sur le feu. Un feu qui couve peut devenir incontrôlable en quelques minutes.
 
-Mis à jour le 18 décembre 2026 Sources : Fédération nationale des sapeurs-pompiers de France ; Bison Futé ; Centre d’études des tunnels (CETU) ; Ineris ; Observatoire européen des carburants alternatifs
+Mis à jour le 24 décembre 2026 Sources : Fédération nationale des sapeurs-pompiers de France ; Bison Futé ; Centre d’études des tunnels (CETU) ; Ineris ; Observatoire européen des carburants alternatifs
 
 ### L'essentiel
 
@@ -22385,13 +22385,13 @@ Bon à savoir. Pour une voiture électrique, ne tentez pas d’éteindre la batt
 
 - Coupez le contact et quittez la voiture avec tous les passagers, par les portières les moins exposées (pompiers.fr). Dans un tunnel, laissez la clé en place (Bison Futé).
 
-- Éloignez-vous du véhicule et des fumées : elles deviennent vite opaques et toxiques (CETU).
+- Éloignez-vous du véhicule et des fumées : elles deviennent vite opaques et toxiques (CETU, note d’information).
 
 - Alertez le 112 ou le 18 (dans un tunnel, par les postes d’appel d’urgence : le téléphone portable ne vous localise pas (Bison Futé)).
 
-- Extincteur : seulement sur un tout début de feu, sans jamais soulever le capot ; visez sous le moteur et par la calandre, et n’utilisez jamais d’eau. Dès que le feu est déclaré, éloignez-vous au plus vite (pompiers.fr). Ne fondez pas votre sécurité sur cette tentative (CETU).
+- Extincteur : seulement sur un tout début de feu, sans jamais soulever le capot ; visez sous le moteur et par la calandre, et n’utilisez jamais d’eau. Dès que le feu est déclaré, éloignez-vous au plus vite (pompiers.fr). Ne fondez pas votre sécurité sur cette tentative (CETU, note d’information).
 
-- N’attendez pas : les secours mettent en général plus de temps à arriver que le feu à atteindre sa pleine puissance (CETU).
+- N’attendez pas : les secours mettent en général plus de temps à arriver que le feu à atteindre sa pleine puissance (CETU, note d’information).
 
 ### Et si la voiture est électrique ou hybride ?
 
@@ -22481,7 +22481,7 @@ Essayez si possible de sortir du tunnel avec le véhicule. Sinon, arrêtez-vous,
 
 - Bison Futé — Conduire dans un tunnel (PDF) (consulté le 17 décembre 2026)
 
-- CETU (ministère de la Transition écologique) — Note sur les incendies en tunnel (PDF) (consulté le 17 décembre 2026)
+- CETU (ministère de la Transition écologique) — Conduire en tunnel : les bons réflexes (consulté le 24 décembre 2026)
 
 - Ineris — Extinction des feux de batteries Li-ion de véhicules électriques (PDF) (consulté le 17 décembre 2026)
 
@@ -36757,7 +36757,7 @@ URL : https://tousprets.fr/mort-inattendue-nourrisson-coucher-bebe.html · Rubri
 
 Couchez toujours bébé sur le dos, à plat, dans son propre lit, sur un matelas ferme. Mettez-lui une turbulette, sans oreiller, couette, tour de lit ni peluche. Gardez la chambre entre 18 et 20 °C, sans tabac. S’il ne réagit plus ou respire mal, appelez tout de suite le 15.
 
-Mis à jour le 24 décembre 2026 Sources : Santé publique France ; Association française de pédiatrie ambulatoire ; CHU de Saint-Étienne ; URML Normandie
+Mis à jour le 24 décembre 2026 Sources : Santé publique France ; Association française de pédiatrie ambulatoire ; CHU de Saint-Étienne
 
 ### L'essentiel
 
@@ -36880,8 +36880,6 @@ Pas dans le même lit : le risque est cinq fois plus élevé avant trois mois. P
 - Santé.fr et Association française de pédiatrie ambulatoire : la chambre, le lit, le couchage
 
 - CHU de Saint-Étienne : je fais dodo sur le dos (PDF)
-
-- URML Normandie : bien coucher mon bébé (PDF, 2025)
 
 Informations pratiques, à jour à la date indiquée. Suivez en priorité les consignes des autorités et des secours.
 
@@ -39543,7 +39541,7 @@ Non. Le dispositif PHRV permet de bénéficier de mesures particulières d'infor
 
 ### Sources officielles
 
-- Ministère de la Santé — Malades à haut risque vital et coupure électrique
+- ARS Auvergne-Rhône-Alpes — Patient à haut risque vital : être informé en cas de coupure d’électricité
 
 Préparer mon kit dans l'appli gratuite
 
@@ -39695,7 +39693,7 @@ Une PPC nocturne ne donne généralement pas accès au dispositif réservé aux 
 
 ### Sources officielles
 
-- Ministère de la Santé — Malades à haut risque vital et coupure électrique
+- ARS Auvergne-Rhône-Alpes — Patient à haut risque vital : être informé en cas de coupure d’électricité
 
 Préparer mon kit dans l'appli gratuite
 
@@ -42532,7 +42530,7 @@ Le 18 pour les pompiers ou le 112, numéro d'urgence européen. Appelez une fois
 
 ### Sources officielles
 
-- Sapeurs-pompiers de France — Incendie domestique : bons réflexes
+- Préfecture de l’Oise — Risque d’incendie domestique : que faire face à un feu d’huile (PDF)
 
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
@@ -44941,11 +44939,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Quels sont les dangers des multiprises et des rallonges électriques ?
-URL : https://tousprets.fr/multiprise-rallonge-danger-incendie.html · Rubrique : Sécurité de la maison · Mis à jour : 2026-12-17
+URL : https://tousprets.fr/multiprise-rallonge-danger-incendie.html · Rubrique : Sécurité de la maison · Mis à jour : 2026-12-24
 
 Une multiprise ou une rallonge surchargée chauffe : l’isolant du câble peut se fissurer, provoquer un court-circuit et un feu qui couve, parfois la nuit. Ne branchez jamais de multiprises en cascade, respectez la puissance maximale indiquée, déroulez complètement un enrouleur et remplacez tout câble abîmé sans attendre.
 
-Mis à jour le 17 décembre 2026 Sources : sapeurs-pompiers de France (FNSPF) ; préfectures ; DGCCRF ; Promotelec (ONSE) ; Polynésie française (DCA) ; ESTI (Suisse)
+Mis à jour le 24 décembre 2026 Sources : sapeurs-pompiers de France (FNSPF) ; préfectures ; DGCCRF ; Promotelec (ONSE) ; Polynésie française (DCA) ; ESTI (Suisse)
 
 ### L'essentiel
 
@@ -44981,7 +44979,7 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
 - Feu qui couve : il peut démarrer sans flamme visible et enflammer tissus, papiers ou poussière, la nuit ou en votre absence (DCA).
 
-- Montage en cascade : les branchements en cascade provoquent une surcharge électrique, ce qui peut entraîner un départ d’incendie (Fédération nationale des sapeurs-pompiers de France). La puissance s’accumule sur la première multiprise, et l’effet de levier peut casser la prise murale et mettre des parties sous tension à nu (DCA).
+- Montage en cascade : une multiprise utilisée avec excès peut surchauffer et provoquer un court-circuit (préfecture de l’Ardèche). La puissance s’accumule sur la première multiprise, et l’effet de levier peut casser la prise murale et mettre des parties sous tension à nu (DCA).
 
 - Produits non conformes : lors d’un contrôle de la DGCCRF en 2021, 80 % d’une centaine d’appareils électriques prélevés étaient non conformes, dont plus d’un tiers dangereux (DGCCRF).
 
@@ -45084,8 +45082,6 @@ Coupez le courant au tableau avant de la toucher, débranchez-la et ne la réuti
 ### Sources officielles
 
 Sources consultées le 17 décembre 2026.
-
-- Fédération nationale des sapeurs-pompiers de France – Incendie domestique, les bons réflexes (septembre 2017)
 
 - Polynésie française (DCA) – Danger des multiprises
 
@@ -45539,7 +45535,7 @@ URL : https://tousprets.fr/porte-claquee-cle-perdue-que-faire.html · Rubrique :
 
 Ne vous précipitez pas : cherchez d’abord un double chez un proche, le gardien ou le propriétaire. N’appelez pas les numéros des prospectus. Exigez un devis écrit avant tout travail. La nuit, une chambre d’hôtel coûte parfois moins cher qu’un dépannage. En cas de danger à l’intérieur, appelez le 18 ou le 112.
 
-Mis à jour le 24 décembre 2026 Sources : Répression des fraudes (DGCCRF) ; Institut national de la consommation ; DREETS Provence-Alpes-Côte d’Azur
+Mis à jour le 24 décembre 2026 Sources : Répression des fraudes (DGCCRF) ; Institut national de la consommation
 
 ### L'essentiel
 
@@ -48790,11 +48786,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Légionelles : sécuriser l’eau chaude après une longue absence
-URL : https://tousprets.fr/legionelles-eau-chaude-apres-absence.html · Rubrique : Eau potable et hygiène · Mis à jour : 2026-12-16
+URL : https://tousprets.fr/legionelles-eau-chaude-apres-absence.html · Rubrique : Eau potable et hygiène · Mis à jour : 2026-12-24
 
 Après des vacances, une évacuation ou une longue période d’inoccupation du logement, faites couler l’eau froide et l’eau chaude à tous les points d’eau avant de les réutiliser, particulièrement les douches.
 
-Mis à jour le 16 décembre 2026 Lecture : 8 min Sources : Ministère de la Santé, Haut Conseil de la santé publique, Santé publique France, ANSES, Légifrance, Assurance Maladie
+Mis à jour le 24 décembre 2026 Lecture : 8 min Sources : Ministère de la Santé, Haut Conseil de la santé publique, Santé publique France, ANSES, Légifrance, Assurance Maladie
 
 ### L'essentiel
 
@@ -48957,8 +48953,6 @@ Si une contamination domestique est suspectée ou confirmée, les professionnels
 ### Sources
 
 - Ministère de la Santé — Légionellose : contamination, symptômes et conseils pratiques de prévention au domicile
-
-- Haut Conseil de la santé publique — Risque lié aux légionelles : guide d’investigation et d’aide à la gestion, recommandations relatives aux installations domestiques, page 78
 
 - Santé publique France — Légionellose : la maladie, les facteurs favorisants, les symptômes et le traitement
 
