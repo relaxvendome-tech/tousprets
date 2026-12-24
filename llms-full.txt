@@ -16373,11 +16373,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## De quoi a-t-on besoin heure par heure et jour par jour pendant un black-out ?
-URL : https://tousprets.fr/black-out-besoins-heure-par-heure-jour-par-jour.html · Rubrique : Pannes et coupures · Mis à jour : 2026-12-16
+URL : https://tousprets.fr/black-out-besoins-heure-par-heure-jour-par-jour.html · Rubrique : Pannes et coupures · Mis à jour : 2026-12-24
 
 Lors d'un black-out, les besoins évoluent avec la durée de la panne. Les premières heures exigent de sécuriser le logement, les soins et les communications. Ensuite, l'eau potable, la température intérieure, l'alimentation, l'hygiène et l'autonomie énergétique deviennent déterminantes. Au-delà de 72 heures, l'accès aux ravitaillements, aux soins et aux solutions d'hébergement prend une importance croissante, selon les conditions locales.
 
-Mis à jour le 16 décembre 2026 Sources : ENTSO-E (réseaux électriques européens) ; Reuters ; Sécurité civile ; Gouvernement et 3 autres
+Mis à jour le 24 décembre 2026 Sources : ENTSO-E (réseaux électriques européens) ; Reuters ; Sécurité civile ; Gouvernement et 3 autres
 
 ### L'essentiel
 
@@ -25567,11 +25567,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Que faire devant une plaie du thorax ou un traumatisme de la poitrine ?
-URL : https://tousprets.fr/plaie-thoracique-traumatisme-poitrine.html · Rubrique : Accidents et blessures · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/plaie-thoracique-traumatisme-poitrine.html · Rubrique : Accidents et blessures · Mis à jour : 2026-12-24
 
 Une plaie du thorax doit être considérée comme grave. Installez la victime consciente en position assise, laissez la plaie à l'air libre et ne retirez aucun objet pénétrant. Faites immédiatement alerter le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler). Surveillez continuellement sa respiration.
 
-Mis à jour le 8 décembre 2026 Sources : Sécurité civile
+Mis à jour le 24 décembre 2026 Sources : Sécurité civile
 
 ### L'essentiel
 
@@ -30014,11 +30014,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Que faire si un accouchement survient avant l'arrivée des secours ?
-URL : https://tousprets.fr/urgence-obstetricale-accouchement-imprevu.html · Rubrique : Urgences médicales · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/urgence-obstetricale-accouchement-imprevu.html · Rubrique : Urgences médicales · Mis à jour : 2026-12-24
 
 Si un accouchement semble imminent en dehors d'une maternité, faites immédiatement appeler le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler). Installez la mère dans un endroit propre et chaud. Accompagnez la naissance sans tirer sur le bébé ni sur le cordon ombilical.
 
-Mis à jour le 8 décembre 2026 Sources : Sécurité civile
+Mis à jour le 24 décembre 2026 Sources : Sécurité civile
 
 ### L'essentiel
 
@@ -35111,11 +35111,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Que faire si un enfant subit une strangulation accidentelle ?
-URL : https://tousprets.fr/enfant-pendu-strangulation-accidentelle.html · Rubrique : Bébés et enfants · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/enfant-pendu-strangulation-accidentelle.html · Rubrique : Bébés et enfants · Mis à jour : 2026-12-24
 
 En cas de compression accidentelle du cou, supprimez immédiatement la compression si vous pouvez intervenir sans danger. Soutenez l'enfant et vérifiez sa conscience ainsi que sa respiration. Faites immédiatement appeler le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler), même si l'enfant semble avoir récupéré.
 
-Mis à jour le 8 décembre 2026 Sources : Sécurité civile
+Mis à jour le 24 décembre 2026 Sources : Sécurité civile
 
 ### L'essentiel
 
@@ -35654,11 +35654,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Comment gérer la garde d'un enfant entre parents séparés pendant une situation de crise ?
-URL : https://tousprets.fr/garde-enfants-parents-separes-crise.html · Rubrique : Bébés et enfants · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/garde-enfants-parents-separes-crise.html · Rubrique : Bébés et enfants · Mis à jour : 2026-12-24
 
 En cas d'évacuation, de confinement ou de catastrophe, la sécurité de l'enfant prime. Prévenez l'autre parent sans délai par tout moyen (SMS, appel, message vocal). L'autorité parentale conjointe ne disparaît pas pendant une crise : les décisions urgentes (soins, mise à l'abri) sont prises dans l'intérêt de l'enfant puis documentées et transmises.
 
-Mis à jour le 8 décembre 2026 Sources : Service Public
+Mis à jour le 24 décembre 2026 Sources : Service Public
 
 ### L'essentiel
 
@@ -39920,11 +39920,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Comment gérer une stomie en situation de crise ?
-URL : https://tousprets.fr/stomie-materiel-soins-situation-crise.html · Rubrique : Personnes vulnérables · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/stomie-materiel-soins-situation-crise.html · Rubrique : Personnes vulnérables · Mis à jour : 2026-12-24
 
 Une personne porteuse d’une stomie doit anticiper les interruptions d’approvisionnement en matériel, les coupures d’eau et les difficultés d’accès aux soins. Constituez une réserve adaptée de poches et d’accessoires, conservez vos ordonnances et organisez les soins avec votre stomathérapeute. Une vigilance particulière concerne la déshydratation chez les personnes porteuses d’une iléostomie, notamment pendant les fortes chaleurs.
 
-Mis à jour le 8 décembre 2026 Sources : Santé.fr
+Mis à jour le 24 décembre 2026 Sources : Santé.fr
 
 ### L'essentiel
 
@@ -53696,11 +53696,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Comment se nourrir, s’abriter et protéger sa famille pendant une crise prolongée ?
-URL : https://tousprets.fr/crise-humanitaire-alimentation-abri-protection.html · Rubrique : Après une catastrophe · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/crise-humanitaire-alimentation-abri-protection.html · Rubrique : Après une catastrophe · Mis à jour : 2026-12-24
 
 En situation de crise durable, la protection du foyer repose sur une alimentation suffisante, un abri sûr, la prévention des violences et le maintien des liens familiaux. Le Manuel Sphère retient un repère alimentaire moyen de 2 100 kcal par personne et par jour. Les interventions humanitaires en Haïti, au Soudan et dans la bande de Gaza rappellent également l’importance du soutien psychologique.
 
-Mis à jour le 8 décembre 2026 Sources : Ministère de la Transition écologique
+Mis à jour le 24 décembre 2026 Sources : Ministère de la Transition écologique
 
 ### L'essentiel
 
@@ -57032,11 +57032,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Kit d'urgence à Saint-Martin et Saint-Barthélemy
-URL : https://tousprets.fr/kit-urgence-saint-martin-saint-barthelemy.html · Rubrique : Outre-mer · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/kit-urgence-saint-martin-saint-barthelemy.html · Rubrique : Outre-mer · Mis à jour : 2026-12-24
 
 À Saint-Martin et à Saint-Barthélemy, le kit 72 h doit couvrir des cyclones violents comme Irma en 2017, mais aussi le risque sismique et le tsunami. Sur ces deux petites îles, les approvisionnements extérieurs peuvent être retardés après un événement grave, d'où l'importance d'anticiper.
 
-Par l’éditeur de Tous prêts · Mis à jour le 8 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 24 décembre 2026
 
 - Catégorie : Préparation outre-mer
 
@@ -60837,11 +60837,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Comment préparer des documents et des cartes accessibles hors ligne en situation de crise ?
-URL : https://tousprets.fr/archives-urgence-cartes-documents-hors-ligne.html · Rubrique : Alerte et information · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/archives-urgence-cartes-documents-hors-ligne.html · Rubrique : Alerte et information · Mis à jour : 2026-12-24
 
 Constituez un dossier d'urgence réunissant vos documents administratifs, informations médicales, contacts essentiels et cartes locales. Conservez des copies papier protégées et des sauvegardes numériques chiffrées accessibles sans Internet. Cette organisation facilite les démarches, les déplacements et la continuité des soins lorsque les réseaux, les équipements informatiques ou votre logement deviennent temporairement indisponibles.
 
-Mis à jour le 8 décembre 2026 Sources : Ministère de la Transition écologique ; Cybermalveillance.gouv.fr
+Mis à jour le 24 décembre 2026 Sources : Ministère de la Transition écologique ; Cybermalveillance.gouv.fr
 
 ### L'essentiel
 
