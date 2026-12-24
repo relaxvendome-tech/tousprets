@@ -1,9 +1,9 @@
 {
  "_lisez": "Rubrique, type et titre court des pages. Compteurs calculés par catalogue.py. Type « guide » : compté et affiché dans tous-les-guides.html ; « service » : le reste.",
  "compteurs": {
-  "urls_publiques": 432,
-  "guides": 413,
-  "hors_ligne": 432
+  "urls_publiques": 445,
+  "guides": 426,
+  "hors_ligne": 445
  },
  "pages": {
   "abri-antiatomique-france-ou-s-abriter.html": {
@@ -74,6 +74,16 @@
    "type": "guide",
    "rubrique": "maison",
    "titre": "Quelles informations afficher dans le hall d’une résidence ?"
+  },
+  "agression-rue-victime-temoin-que-faire.html": {
+   "type": "guide",
+   "rubrique": "alerte",
+   "titre": "Agression dans la rue ou les transports : que faire, victime ou témoin ?"
+  },
+  "agression-sexuelle-viol-que-faire.html": {
+   "type": "guide",
+   "rubrique": "alerte",
+   "titre": "Viol ou agression sexuelle : que faire et qui peut vous aider ?"
   },
   "aidant-hospitalise-urgence-relais.html": {
    "type": "guide",
@@ -187,6 +197,16 @@
    "type": "guide",
    "rubrique": "alerte",
    "titre": "Arnaques au « kit gratuit »"
+  },
+  "arnaque-location-logement-vacances.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Fausse location de logement ou de vacances : comment réagir ?"
+  },
+  "arnaque-sentimentale-que-faire.html": {
+   "type": "guide",
+   "rubrique": "technologiques",
+   "titre": "Arnaque sentimentale : un amour en ligne vous demande de l’argent ?"
   },
   "arnaque-voix-clonee-ia-que-faire.html": {
    "type": "guide",
@@ -432,6 +452,11 @@
    "titre": "Chenilles processionnaires : après un contact",
    "publics": "reagir"
   },
+  "chien-chat-perdu-que-faire.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Chien ou chat perdu, trouvé ou volé : que faire ?"
+  },
   "chlordecone-antilles-prevention.html": {
    "type": "guide",
    "rubrique": "outremer",
@@ -479,6 +504,11 @@
   "comprendre-s-informer.html": {
    "type": "service",
    "titre": "Comprendre et s'informer : le guide officiel, les mots, nos sources"
+  },
+  "compte-pirate-mail-reseaux-sociaux-que-faire.html": {
+   "type": "guide",
+   "rubrique": "technologiques",
+   "titre": "Compte mail ou réseau social piraté : comment reprendre la main ?"
   },
   "confidentialite.html": {
    "type": "service"
@@ -944,6 +974,16 @@
    "titre": "Faux conseiller bancaire",
    "publics": "reagir"
   },
+  "faux-rib-virement-frauduleux-que-faire.html": {
+   "type": "guide",
+   "rubrique": "technologiques",
+   "titre": "Faux RIB ou virement frauduleux : que faire, et dans quel ordre ?"
+  },
+  "faux-support-technique-ecran-bloque.html": {
+   "type": "guide",
+   "rubrique": "technologiques",
+   "titre": "Faux support technique : votre écran est bloqué, que faire ?"
+  },
   "fermeture-cols-puy-de-dome-inforoute.html": {
    "type": "guide",
    "rubrique": "naturels",
@@ -1137,6 +1177,11 @@
    "rubrique": "pannes",
    "titre": "Hameçonnage : j’ai cliqué",
    "publics": "reagir"
+  },
+  "harcelement-scolaire-cyberharcelement-que-faire.html": {
+   "type": "guide",
+   "rubrique": "enfants",
+   "titre": "Harcèlement à l’école ou en ligne : que faire pour votre enfant ?"
   },
   "hebergement-urgence-sans-logement-apres-sinistre.html": {
    "type": "guide",
@@ -1692,6 +1737,11 @@
    "rubrique": "energie",
    "titre": "Panneaux solaires : fonctionnent-ils pendant une coupure ?"
   },
+  "papiers-identite-perdus-voles-que-faire.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Papiers d’identité perdus ou volés : que faire, dans quel ordre ?"
+  },
   "parking-souterrain-inondation.html": {
    "type": "guide",
    "rubrique": "naturels",
@@ -1885,6 +1935,11 @@
   "proteger-son-foyer.html": {
    "type": "service",
    "titre": "Protéger son foyer : adapter la préparation à chaque membre de la famille"
+  },
+  "punaises-de-lit-que-faire.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Punaises de lit : comment s’en débarrasser sans se mettre en danger ?"
   },
   "purifier-eau-pastilles-filtre.html": {
    "type": "guide",
@@ -2133,6 +2188,11 @@
    "titre": "Risques du sevrage",
    "publics": "reagir"
   },
+  "sextorsion-chantage-intime-que-faire.html": {
+   "type": "guide",
+   "rubrique": "technologiques",
+   "titre": "Sextorsion : on menace de diffuser des images intimes, que faire ?"
+  },
   "signal-alerte-sirene.html": {
    "type": "guide",
    "rubrique": "alerte",
@@ -2372,6 +2432,11 @@
    "rubrique": "pannes",
    "titre": "Panne en zone isolée",
    "publics": "reagir"
+  },
+  "voiture-volee-que-faire.html": {
+   "type": "guide",
+   "rubrique": "maison",
+   "titre": "Voiture, moto ou scooter volé : que faire, et dans quel délai ?"
   }
  }
 }
