@@ -113,12 +113,21 @@ def generer():
     S[HUB] = re.sub(r'<script type="application/ld\+json">(.*?)</script>', ld, hub, count=1, flags=re.S)
     # 2. recherche et hors ligne -------------------------------------------------------
     old = {x['u']: x for x in json.loads(rd('search-index.json'))}
+    # mots que les gens tapent vraiment (alias_recherche*.json) : seuls ceux qui manquent au titre, à la description et aux questions sont ajoutés
+    import unicodedata
+    plat = lambda s: re.findall(r'[a-z0-9]+', ''.join(c for c in unicodedata.normalize('NFD', s.lower()) if unicodedata.category(c) != 'Mn'))
+    VIDES = set('a au aux avec ce ces cette chez comment dans de des du elle en est et eux faire fait il ils je la le les leur lui ma mais me mes moi mon ne nos notre nous on ou par pas pour pres qu quand que quel quelle qui quoi sa se ses son sont suis sur ta te tes toi ton tu un une va vos votre vous y plus tout l d s n m c j t'.split())
+    ALIAS = {}
+    for f in ('alias_recherche.json', 'alias_recherche2.json'):
+        for s, x in json.loads(rd('_outils/' + f)).items(): ALIAS[s] = ALIAS.get(s, '') + ' ' + x
     ordre = [u for u in old if u in P] + [f for f in P if f not in old]
     ix = []
     for f in ordre:
         if f in ('index.html', HUB): continue
         e = pages[f]; o = old.get(f, {})
-        x = {'u': f, 'c': o.get('c') or RUB.get(e.get('rubrique'), 'Outils et repères'), 't': e.get('titre') or P[f]['h1'], 'd': P[f]['d'], 'k': ' '.join(P[f]['q'])[:1500] or o.get('k', '')}
+        x = {'u': f, 'c': o.get('c') or RUB.get(e.get('rubrique'), 'Outils et repères'), 't': e.get('titre') or P[f]['h1'], 'd': P[f]['d'], 'k': ' '.join(P[f]['q'])[:1500]}
+        connus = set(plat(x['t'] + ' ' + x['d'] + ' ' + x['k'])); plus = [w for w in dict.fromkeys(plat(ALIAS.get(f[:-5], ''))) if w not in connus and w not in VIDES and len(w) > 1]
+        x['k'] = (x['k'] or ('' if plus else o.get('k', ''))) + (' ' + ' '.join(plus) if plus else '')
         if e['type'] == 'guide': x['s'] = e['rubrique']
         ix.append(x)
     S['search-index.json'] = json.dumps(ix, ensure_ascii=False, separators=(',', ':'))

@@ -1712,7 +1712,7 @@ En crise majeure, les secours priorisent les urgences vitales. Au-delà de 72 he
 
 Où trouver le guide « Tous responsables » ?
 
-Il est disponible gratuitement sur info.gouv.fr et service-public.fr. Il détaille la constitution du kit 72 h et les bons réflexes.
+Il est disponible gratuitement sur info.gouv.fr et service-public.gouv.fr. Il détaille la constitution du kit 72 h et les bons réflexes.
 
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
@@ -2120,7 +2120,7 @@ Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
 - Vérifié le 23 novembre 2026
 
-Informations pratiques, sources officielles (guide « Tous responsables » (SGDSN, 2025), service-public.fr, Apple, constructeurs PMR446). Elles ne remplacent pas les consignes des autorités. En cas d'urgence, appelez le 112 et suivez les consignes de la préfecture, de la radio et de FR-Alert.
+Informations pratiques, sources officielles (guide « Tous responsables » (SGDSN, 2025), service-public.gouv.fr, Apple, constructeurs PMR446). Elles ne remplacent pas les consignes des autorités. En cas d'urgence, appelez le 112 et suivez les consignes de la préfecture, de la radio et de FR-Alert.
 
 Filtrer les 42 questions
 
@@ -2978,7 +2978,7 @@ URL : https://tousprets.fr/kit-urgence-nac-lapin-oiseau.html · Rubrique : Kit d
 
 Pour évacuer des NAC, préparez à l’avance une caisse de transport adaptée par animal, quelques jours de nourriture habituelle et d’eau, une copie des papiers et les coordonnées de votre vétérinaire. Habituez l’animal à sa caisse et repérez un hébergement d’accueil : les centres pour sinistrés ne peuvent pas toujours recevoir tous les animaux.
 
-Mis à jour le 17 décembre 2026 Sources : Ministère de l’Intérieur ; ministère de l’Agriculture ; service-public.fr
+Mis à jour le 17 décembre 2026 Sources : Ministère de l’Intérieur ; ministère de l’Agriculture ; service-public.gouv.fr
 
 ### L'essentiel
 
@@ -3038,7 +3038,7 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
 ### Espèces réglementées
 
-Certains NAC non domestiques relèvent d’une déclaration en préfecture ou d’une autorisation : emportez une copie de ces documents (service-public.fr). Pour la santé et le transport de vos animaux, demandez conseil à votre vétérinaire.
+Certains NAC non domestiques relèvent d’une déclaration en préfecture ou d’une autorisation : emportez une copie de ces documents (service-public.gouv.fr). Pour la santé et le transport de vos animaux, demandez conseil à votre vétérinaire.
 
 ### Accueil en centre d’hébergement
 
@@ -3066,7 +3066,7 @@ Prévoyez plusieurs jours de la nourriture habituelle de l’animal, en cohéren
 
 Faut-il identifier un lapin ou un oiseau ?
 
-Selon service-public.fr, l’identification est obligatoire pour le furet et pour les mammifères, oiseaux, reptiles et amphibiens d’espèces protégées. Pour les autres NAC, une étiquette sur la caisse et une photo récente aident à les retrouver.
+Selon service-public.gouv.fr, l’identification est obligatoire pour le furet et pour les mammifères, oiseaux, reptiles et amphibiens d’espèces protégées. Pour les autres NAC, une étiquette sur la caisse et une photo récente aident à les retrouver.
 
 Que faire si je dois évacuer sans mon animal ?
 
@@ -3080,7 +3080,7 @@ Laissez la caisse ouverte dans son environnement avec un peu de nourriture ou de
 
 - Assemblée nationale : réponse ministérielle sur les animaux lors des catastrophes
 
-- Service-public.fr : règles pour les nouveaux animaux de compagnie (NAC)
+- Service Public : règles pour les nouveaux animaux de compagnie (NAC)
 
 - Ministère de l’Agriculture : animaux de compagnie
 
@@ -3201,7 +3201,7 @@ Non. C'est une liste de Tous prêts, site citoyen indépendant, établie d'aprè
 
 - info.gouv.fr — feux de forêt, consignes
 
-- Service-public.fr
+- Service Public
 
 Ouvrir l'appli gratuite
 
@@ -7164,7 +7164,7 @@ URL : https://tousprets.fr/droit-de-retrait-catastrophe-intemperies.html · Rubr
 
 Oui, si vous avez un motif raisonnable de penser que votre situation de travail présente un danger grave et imminent pour votre vie ou votre santé : poste exposé à une tempête, une crue, un incendie. La météo seule ne suffit pas. Prévenez immédiatement votre employeur ; un retrait justifié n’entraîne ni sanction ni retenue de salaire.
 
-Mis à jour le 17 décembre 2026 Sources : Code du travail ; service-public.fr ; ministère du Travail ; Légifrance ; Météo-France
+Mis à jour le 17 décembre 2026 Sources : Code du travail ; service-public.gouv.fr ; ministère du Travail ; Légifrance ; Météo-France
 
 ### L'essentiel
 
@@ -7194,7 +7194,7 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
 ### Quand le droit de retrait s’applique-t-il ?
 
-L’article L4131-1 du Code du travail permet au salarié de se retirer d’une situation de travail dont il a un motif raisonnable de penser qu’elle présente un danger grave et imminent pour sa vie ou sa santé. Selon service-public.fr, il faut une menace sérieuse et une urgence à réagir ; le danger peut être individuel ou collectif.
+L’article L4131-1 du Code du travail permet au salarié de se retirer d’une situation de travail dont il a un motif raisonnable de penser qu’elle présente un danger grave et imminent pour sa vie ou sa santé. Selon service-public.gouv.fr, il faut une menace sérieuse et une urgence à réagir ; le danger peut être individuel ou collectif.
 
 Le retrait ne doit pas créer pour autrui une nouvelle situation de danger grave et imminent. L’appréciation se fait au cas par cas : c’est la situation concrète de votre poste qui compte, pas le niveau d’alerte en lui-même.
 
@@ -7228,7 +7228,7 @@ Impossibilité de se rendre au travail (routes coupées) | Le droit de retrait v
 
 - En cas de blessé ou de menace vitale, appelez le 112 (ou le 15, le 18).
 
-Vous n’avez pas besoin de l’accord de l’employeur pour quitter votre poste ou refuser de vous y installer (service-public.fr).
+Vous n’avez pas besoin de l’accord de l’employeur pour quitter votre poste ou refuser de vous y installer (service-public.gouv.fr).
 
 ### À éviter
 
@@ -7242,7 +7242,7 @@ Vous n’avez pas besoin de l’accord de l’employeur pour quitter votre poste
 
 ### Salaire, sanction : quels sont vos droits ?
 
-Aucune sanction ni retenue de salaire ne peut être prise contre un salarié qui s’est retiré d’une situation justifiée (article L4131-3). L’employeur ne peut pas exiger la reprise tant que le danger grave et imminent persiste. Si le retrait est jugé injustifié, une retenue sur salaire est possible ; le salarié peut saisir le conseil de prud’hommes (service-public.fr).
+Aucune sanction ni retenue de salaire ne peut être prise contre un salarié qui s’est retiré d’une situation justifiée (article L4131-3). L’employeur ne peut pas exiger la reprise tant que le danger grave et imminent persiste. Si le retrait est jugé injustifié, une retenue sur salaire est possible ; le salarié peut saisir le conseil de prud’hommes (service-public.gouv.fr).
 
 Si un accident survient alors que le risque avait été signalé à l’employeur, le bénéfice de la faute inexcusable est de droit (article L4131-4). Texte des articles sur Légifrance.
 
@@ -7286,7 +7286,7 @@ L’employeur doit prendre les mesures nécessaires pour assurer la sécurité e
 
 ### Sources officielles
 
-- Service-public.fr : refuser de travailler face à une situation dangereuse
+- Service Public : refuser de travailler face à une situation dangereuse
 
 - Code du travail, article L4131-1
 
@@ -8098,7 +8098,7 @@ Restez à l’abri, portes et fenêtres fermées, et couvrez-vous le nez et la b
 
 Le débroussaillement est-il obligatoire ?
 
-Dans les zones exposées, oui : les obligations légales de débroussaillement s’imposent aux propriétaires concernés. Selon Service-public.fr, 90 % des maisons détruites par les feux de forêt ne sont pas ou sont mal débroussaillées.
+Dans les zones exposées, oui : les obligations légales de débroussaillement s’imposent aux propriétaires concernés. Selon Service Public, 90 % des maisons détruites par les feux de forêt ne sont pas ou sont mal débroussaillées.
 
 Comment savoir si ma commune est exposée ?
 
@@ -8112,7 +8112,7 @@ Consultez Géorisques à votre adresse, la météo des forêts de Météo-France
 
 - Ministère de la Transition écologique — feux de forêt et de végétation
 
-- Service-public.fr — prévention incendie
+- Service Public — prévention incendie
 
 - Géorisques
 
@@ -8325,7 +8325,7 @@ Les escrocs utilisent désormais des outils automatiques et l'intelligence artif
 
 - 17Cyber (cybermalveillance.gouv.fr) : diagnostic et aide en cas de piratage ou d'arnaque.
 
-- Perceval (service-public.fr) : signaler un paiement frauduleux par carte bancaire.
+- Perceval (service-public.gouv.fr) : signaler un paiement frauduleux par carte bancaire.
 
 - 33700 : transférer gratuitement un SMS frauduleux, ou signaler un appel indésirable en envoyant « spam vocal » suivi du numéro appelant.
 
@@ -8371,7 +8371,7 @@ Gardez les messages suspects, l'adresse de l'expéditeur, les captures d'écran 
 
 Que faire si mes coordonnées bancaires ont été volées ?
 
-Faites opposition auprès de votre banque sans attendre. Si votre carte est toujours en votre possession, signalez la fraude sur la plateforme Perceval de service-public.fr.
+Faites opposition auprès de votre banque sans attendre. Si votre carte est toujours en votre possession, signalez la fraude sur la plateforme Perceval de service-public.gouv.fr.
 
 Qui aide gratuitement les victimes d’une cyberattaque ?
 
@@ -8413,7 +8413,7 @@ Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
 - Ne pas sortir ni utiliser son véhicule sans consigne officielle.
 
-Sources officielles : ASN / ASNR, IRSN, Ministère de la Santé, info.gouv.fr, SGDSN (Guide Tous responsables, 20/11/2025). Vérifié le 23 novembre 2026. Notre méthode
+Sources officielles : ASNR, Ministère de la Santé, info.gouv.fr, SGDSN (Guide Tous responsables, 20/11/2025). Vérifié le 23 novembre 2026. Notre méthode
 
 Les autorités conseillent à chaque foyer de préparer un kit d'urgence 72h, comme le recommande le gouvernement.
 
@@ -8449,7 +8449,7 @@ Au-delà de 20 km | Stocks départementaux gérés par l'État et déployés si 
 
 Pour vérifier si votre commune est située dans le périmètre d'un PPI nucléaire, consultez Géorisques ou le site de votre préfecture.
 
-Informations pratiques, sources officielles (ASN / ASNR, IRSN, Ministère de la Santé, info.gouv.fr, SGDSN (Guide Tous responsables, 20/11/2025)). Elles ne remplacent pas les consignes des autorités. En cas d'urgence, appelez le 112 et suivez les consignes de la préfecture, de la radio et de FR-Alert.
+Informations pratiques, sources officielles (ASNR, Ministère de la Santé, info.gouv.fr, SGDSN (Guide Tous responsables, 20/11/2025)). Elles ne remplacent pas les consignes des autorités. En cas d'urgence, appelez le 112 et suivez les consignes de la préfecture, de la radio et de FR-Alert.
 
 ### Questions fréquentes
 
@@ -11306,7 +11306,7 @@ Guide complet : que faire en cas de cyberattaque et, si vos fichiers sont bloqu�
 
 - 17Cyber (cybermalveillance.gouv.fr) : assistance aux victimes, diagnostic et mise en relation.
 
-- Perceval (service-public.fr) : signaler un paiement frauduleux par carte bancaire alors que vous avez toujours la carte.
+- Perceval (service-public.gouv.fr) : signaler un paiement frauduleux par carte bancaire alors que vous avez toujours la carte.
 
 - THESEE : plainte en ligne pour certaines escroqueries sur Internet.
 
@@ -11548,7 +11548,7 @@ Peut-on faire confiance à une vidéo d'un responsable officiel pendant une cris
 
 Pas sans vérification. Une vidéo peut être truquée par intelligence artificielle pour imiter un visage et une voix. Cherchez la publication d'origine sur un canal officiel, comparez avec la radio et le site de la préfecture, et ne partagez pas un extrait dont l'origine est inconnue.
 
-Autres sources : ANSSI et CERT-FR, Panorama de la cybermenace 2025 ; SGDSN (activités d’importance vitale, VIGINUM) ; DGSI ; Banque de France ; ministère de l’Agriculture ; ARS (patients à haut risque vital) ; Service-public.fr.
+Autres sources : ANSSI et CERT-FR, Panorama de la cybermenace 2025 ; SGDSN (activités d’importance vitale, VIGINUM) ; DGSI ; Banque de France ; ministère de l’Agriculture ; ARS (patients à haut risque vital) ; Service Public.
 
 Sources : 17Cyber ; Cybermalveillance.gouv.fr ; SGDSN, guide « Tous responsables » ; ministère de la Santé, monoxyde de carbone.
 
@@ -13827,7 +13827,7 @@ URL : https://tousprets.fr/cyberattaque-dangers-vie-sante.html · Rubrique : Pan
 
 Une cyberattaque massive tue rarement par elle-même : ce sont la panne, le froid et les gestes improvisés qui mettent en danger. Les trois urgences à reconnaître sont l’intoxication au monoxyde de carbone, l’arrêt d’un appareil médical et l’hypothermie. Dans ces trois cas, appelez le 15 ou le 112 sans attendre.
 
-Mis à jour le 23 décembre 2026 Sources : Ministère de la Santé et ARS (monoxyde de carbone, patients à haut risque vital) ; SGDSN ; Service-public.fr
+Mis à jour le 23 décembre 2026 Sources : Ministère de la Santé et ARS (monoxyde de carbone, patients à haut risque vital) ; SGDSN ; Service Public
 
 ### L'essentiel
 
@@ -16352,7 +16352,7 @@ Mairie | Hébergement, distribution
 
 Météo-France | Vigilance météo
 
-service-public.fr | Démarches
+service-public.gouv.fr | Démarches
 
 Géorisques | Risques
 
@@ -17938,7 +17938,7 @@ URL : https://tousprets.fr/commerce-tpe-coupure-prolongee-preparer.html · Rubri
 
 Identifiez les activités qui ne peuvent pas s’arrêter, puis prévoyez pour chacune une solution sans électricité ni internet : sauvegardes hors ligne, caisse et facturation papier, fond de caisse en espèces, procédure d’arrêt des machines et plan pour les produits frais. Rédigez ces consignes sur papier et testez-les avec l’équipe.
 
-Mis à jour le 17 décembre 2026 Sources : CCI Paris Île-de-France ; INRS ; ANSSI ; ministère de l’Économie ; DGCCRF ; Service-public.fr
+Mis à jour le 17 décembre 2026 Sources : CCI Paris Île-de-France ; INRS ; ANSSI ; ministère de l’Économie ; DGCCRF ; Service Public
 
 ### L'essentiel
 
@@ -17988,7 +17988,7 @@ Une coupure d’électricité arrête souvent aussi l’internet, le terminal de
 
 - Garder les sauvegardes uniquement en ligne : l’ANSSI demande des sauvegardes hors ligne, déconnectées du système d’information.
 
-- Refuser les espèces : selon Service-public.fr, un paiement en espèces ne peut en principe pas être refusé, sous peine d’une amende de 150 €.
+- Refuser les espèces : selon Service Public, un paiement en espèces ne peut en principe pas être refusé, sous peine d’une amende de 150 €.
 
 - Remettre en vente des produits frais douteux : la DGCCRF indique qu’en cas de rupture de la chaîne du froid, un produit à DLC est impropre à la consommation.
 
@@ -18086,7 +18086,7 @@ Mettez en place un plan de sauvegarde, gardez une copie hors ligne déconnectée
 
 - Ministère de l’Économie : règles de cybersécurité pour les dirigeants
 
-- Service-public.fr : paiement en espèces
+- Service Public : paiement en espèces
 
 - DGCCRF : DLC, DDM et chaîne du froid
 
@@ -19101,7 +19101,7 @@ La formation PSC1 (Prévention et secours civiques de niveau 1) est plus complè
 
 - Rangez la trousse dans un endroit accessible, connu de tous, à l’abri de l’humidité.
 
-Informations pratiques, sources officielles (Service-public.fr (gestes qui sauvent), guide « Tous responsables » (SGDSN, 2025)). Elles ne remplacent pas les consignes des autorités. En cas d'urgence, appelez le 112 et suivez les consignes de la préfecture, de la radio et de FR-Alert.
+Informations pratiques, sources officielles (Service Public (gestes qui sauvent), guide « Tous responsables » (SGDSN, 2025)). Elles ne remplacent pas les consignes des autorités. En cas d'urgence, appelez le 112 et suivez les consignes de la préfecture, de la radio et de FR-Alert.
 
 Le kit de survie recommandé par le gouvernement sert justement à tenir 72 heures en autonomie.
 
@@ -19778,7 +19778,7 @@ Certaines manifestations nécessitent une prise en charge vétérinaire immédia
 
 - Une impossibilité d'uriner, particulièrement chez un chat mâle.
 
-Une modification importante du comportement, une faiblesse inhabituelle ou un refus persistant de s'alimenter peut également nécessiter une consultation.
+Une modification importante du comportement, une faiblesse inhabituelle ou un refus persistant de s’alimenter peuvent également nécessiter une consultation.
 
 L'absence de blessure extérieure ne permet pas d'exclure une hémorragie interne ou une atteinte des organes. Après un traumatisme important, demandez rapidement une évaluation vétérinaire, même si l'animal semble capable de se déplacer.
 
@@ -34663,7 +34663,7 @@ URL : https://tousprets.fr/garde-enfants-parents-separes-crise.html · Rubrique 
 
 En cas d'évacuation, de confinement ou de catastrophe, la sécurité de l'enfant prime. Prévenez l'autre parent sans délai par tout moyen (SMS, appel, message vocal). L'autorité parentale conjointe ne disparaît pas pendant une crise : les décisions urgentes (soins, mise à l'abri) sont prises dans l'intérêt de l'enfant puis documentées et transmises.
 
-Mis à jour le 8 décembre 2026 Sources : Service-public.fr, Autorité parentale et résidence de l'enfant, 2024 ; Code civil, articles 371-1 et suivants ; service Public, Autorité parentale en cas de séparation des parents, https://www.service-public.gouv.fr/particuliers/vosdroits/F3133 ; Service Public, Non-représentation d'enfant, https://www.service-public.gouv.fr/particuliers/vosdroits/F39754 ; Code de la santé publique, article R. 4127-42 ;
+Mis à jour le 8 décembre 2026 Sources : Service Public, Autorité parentale et résidence de l'enfant, 2024 ; Code civil, articles 371-1 et suivants ; service Public, Autorité parentale en cas de séparation des parents, https://www.service-public.gouv.fr/particuliers/vosdroits/F3133 ; Service Public, Non-représentation d'enfant, https://www.service-public.gouv.fr/particuliers/vosdroits/F39754 ; Code de la santé publique, article R. 4127-42 ;
 
 ### L'essentiel
 
@@ -35721,7 +35721,7 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
 - Ramassez les écailles avec un chiffon humide et nettoyez les sols à la serpillière humide plutôt qu’au balai (Ameli).
 
-- Lavez les mains des enfants avant les repas et au retour de l’extérieur, coupez leurs ongles court, lavez régulièrement jouets et tétines.
+- Lavez les mains des enfants avant les repas et au retour de l’extérieur, coupez leurs ongles courts, lavez régulièrement jouets et tétines.
 
 - Parlez à votre médecin traitant ou à la PMI : le saturnisme ne provoque pas de signe clinique spécifique et passe souvent inaperçu. Le médecin recherche les facteurs d’exposition puis, le cas échéant, prescrit une plombémie (prise de sang), seul examen qui confirme l’intoxication.
 
@@ -37497,7 +37497,7 @@ Vérifiez régulièrement le contenu et remplacez les produits périmés. Pour u
 
 Ne stockez pas de médicaments périmés : rapportez-les en pharmacie, où ils seront collectés et éliminés de manière sûre.
 
-Informations pratiques, sources officielles (Guide « Tous responsables » du SGDSN, Santé publique France, ministère de la Santé, service-public.fr, ANSM, Ameli (Assurance Maladie)). Elles ne remplacent pas les consignes des autorités. En cas d'urgence, appelez le 112 et suivez les consignes de la préfecture, de la radio et de FR-Alert.
+Informations pratiques, sources officielles (Guide « Tous responsables » du SGDSN, Santé publique France, ministère de la Santé, service-public.gouv.fr, ANSM, Ameli (Assurance Maladie)). Elles ne remplacent pas les consignes des autorités. En cas d'urgence, appelez le 112 et suivez les consignes de la préfecture, de la radio et de FR-Alert.
 
 Le plus efficace reste d'avoir déjà chez soi la liste complète du kit de survie 72h, réunie dans un sac facile à attraper.
 
@@ -40032,7 +40032,7 @@ Ne faites jamais tourner un groupe électrogène ou un barbecue à l’intérieu
 
 Pensez au détecteur de monoxyde de carbone : il donne l’alerte en cas de concentration dangereuse, en complément de l’aération et de l’entretien des appareils. Symptômes, bons gestes et où placer un détecteur CO.
 
-Informations pratiques, sources officielles (Service-public.fr (détecteur de fumée), loi n° 2010-238 du 9 mars 2010). Elles ne remplacent pas les consignes des autorités. En cas d'urgence, appelez le 112 et suivez les consignes de la préfecture, de la radio et de FR-Alert.
+Informations pratiques, sources officielles (Service Public (détecteur de fumée), loi n° 2010-238 du 9 mars 2010). Elles ne remplacent pas les consignes des autorités. En cas d'urgence, appelez le 112 et suivez les consignes de la préfecture, de la radio et de FR-Alert.
 
 Les autorités conseillent à chaque foyer de préparer un kit d'urgence 72h, comme le recommande le gouvernement.
 
@@ -40236,7 +40236,7 @@ Voiture dans un garage | moteur qui tourne | ne jamais laisser tourner le moteur
 
 - Voiture bloquée dans la neige : si le moteur tourne pour chauffer, dégagez le pot d’échappement et entrouvrez une vitre. Voir notre kit urgence voiture.
 
-Informations pratiques, sources officielles (Santé publique France, ministère de la Santé, service-public.fr, INRS (fiche toxicologique n° 47), norme NF EN 50291, guide « Tous responsables » (SGDSN)). Elles ne remplacent pas les consignes des autorités. En cas d'urgence, appelez le 112 et suivez les consignes de la préfecture, de la radio et de FR-Alert.
+Informations pratiques, sources officielles (Santé publique France, ministère de la Santé, service-public.gouv.fr, INRS (fiche toxicologique n° 47), norme NF EN 50291, guide « Tous responsables » (SGDSN)). Elles ne remplacent pas les consignes des autorités. En cas d'urgence, appelez le 112 et suivez les consignes de la préfecture, de la radio et de FR-Alert.
 
 Pour ne pas être pris au dépourvu, préparez à l'avance votre kit de survie 72h : eau, nourriture, lampe, radio et papiers, de quoi tenir trois jours.
 
@@ -50421,7 +50421,7 @@ Sélectionnez la pièce : choisissez une pièce peu exposée aux vents froids et
 
 Si l'épisode se prolonge, surveillez les bulletins de Météo-France et les consignes des autorités locales via une radio à piles ou la chaîne radioamateur et ADRASEC. Pensez aussi à préserver vos denrées au frais dans le cadre de la gestion du réfrigérateur et du congélateur et à limiter les impacts d'une éventuelle panne numérique.
 
-Informations pratiques, sources officielles (Guide « Tous responsables » du SGDSN, Santé publique France, ministère de la Santé, service-public.fr, Météo-France, pompiers, Croix-Rouge française). Elles ne remplacent pas les consignes des autorités. En cas d'urgence, appelez le 112 et suivez les consignes de la préfecture, de la radio et de FR-Alert.
+Informations pratiques, sources officielles (Guide « Tous responsables » du SGDSN, Santé publique France, ministère de la Santé, service-public.gouv.fr, Météo-France, pompiers, Croix-Rouge française). Elles ne remplacent pas les consignes des autorités. En cas d'urgence, appelez le 112 et suivez les consignes de la préfecture, de la radio et de FR-Alert.
 
 Tout est plus simple avec un kit d'urgence 72h prêt à la maison : cochez la liste gratuite, même hors ligne.
 
@@ -58180,7 +58180,7 @@ Les services de secours n'assurent pas d'écoute permanente sur les talkies-walk
 
 Même le meilleur moyen de communication devient inutile sans énergie. Éteignez les écrans et appareils non indispensables et limitez l'usage de la lampe du téléphone. Voir aussi : recharger son téléphone pendant une coupure de courant.
 
-Informations pratiques, sources officielles (Guide « Tous responsables » (SGDSN), service-public.fr, ANFR, pompiers, Croix-Rouge française). Elles ne remplacent pas les consignes des autorités. En cas d'urgence, appelez le 112 et suivez les consignes de la préfecture, de la radio et de FR-Alert.
+Informations pratiques, sources officielles (Guide « Tous responsables » (SGDSN), service-public.gouv.fr, ANFR, pompiers, Croix-Rouge française). Elles ne remplacent pas les consignes des autorités. En cas d'urgence, appelez le 112 et suivez les consignes de la préfecture, de la radio et de FR-Alert.
 
 Tout est plus simple avec un kit d'urgence 72h prêt à la maison : cochez la liste gratuite, même hors ligne.
 
@@ -58601,7 +58601,7 @@ Quelques repères concrets aident à retrouver un sentiment de contrôle :
 
 - Bougez : une activité physique douce (marche, étirements) aide à évacuer la tension.
 
-- Informez-vous à heures fixes, uniquement auprès de sources officielles (service-public.fr, Santé publique France, préfecture).
+- Informez-vous à heures fixes, uniquement auprès de sources officielles (service-public.gouv.fr, Santé publique France, préfecture).
 
 - Limitez les écrans et les réseaux sociaux, surtout en continu.
 
@@ -58619,7 +58619,7 @@ En crise, les rumeurs circulent vite. Elles peuvent semer la confusion et nourri
 
 - Ne relayez pas une information que vous n’avez pas pu vérifier, même si elle vous semble urgente.
 
-- Consultez les canaux officiels : sites de la préfecture, de Santé publique France, de service-public.fr.
+- Consultez les canaux officiels : sites de la préfecture, de Santé publique France, de service-public.gouv.fr.
 
 Ne pas relayer une rumeur, c’est déjà protéger les autres.
 
@@ -58689,7 +58689,7 @@ Qui contacter ?
 
 Demander de l’aide n’est pas un signe de faiblesse : c’est un geste de protection pour soi et pour ses proches.
 
-Informations pratiques, sources officielles (SGDSN – guide « Tous responsables » ; Santé publique France ; ministère de la Santé ; service-public.fr ; Samu – CUMP ; 3114 ; Croix-Rouge française ; pompiers). Elles ne remplacent pas les consignes des autorités. En cas d'urgence, appelez le 112 et suivez les consignes de la préfecture, de la radio et de FR-Alert.
+Informations pratiques, sources officielles (SGDSN – guide « Tous responsables » ; Santé publique France ; ministère de la Santé ; service-public.gouv.fr ; Samu – CUMP ; 3114 ; Croix-Rouge française ; pompiers). Elles ne remplacent pas les consignes des autorités. En cas d'urgence, appelez le 112 et suivez les consignes de la préfecture, de la radio et de FR-Alert.
 
 Tout est plus simple avec un kit d'urgence 72h prêt à la maison : cochez la liste gratuite, même hors ligne.
 
@@ -59395,7 +59395,7 @@ Mis à jour le 8 décembre 2026 Sources : Fédération française de la randonn�
 
 - N'utilisez pas votre sifflet sans nécessité
 
-- Ne déclenchez pas de feu pour vous signaler en risque d'incendie
+- Ne déclenchez pas de feu pour vous signaler en cas de risque d’incendie
 
 - Ne vous approchez jamais d'un hélicoptère sans autorisation
 
@@ -60756,7 +60756,7 @@ URL : https://tousprets.fr/etat-des-risques-achat-location-logement.html · Rubr
 
 L’état des risques indique si le logement est situé dans une zone réglementée : plan de prévention des risques, sismicité 2 à 5, radon de niveau 3, recul du trait de côte, débroussaillement obligatoire. Vérifiez qu’il date de moins de six mois, lisez les zonages et la liste des catastrophes naturelles indemnisées, puis comparez avec Géorisques.
 
-Mis à jour le 17 décembre 2026 Sources : Géorisques ; service-public.fr ; Code de l’environnement ; Institut national de la consommation
+Mis à jour le 17 décembre 2026 Sources : Géorisques ; service-public.gouv.fr ; Code de l’environnement ; Institut national de la consommation
 
 ### L'essentiel
 
@@ -60786,7 +60786,7 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
 ### Qu’est-ce que l’état des risques ?
 
-Depuis le 1er janvier 2023, l’état des risques (ex-état des risques et pollutions) informe l’acquéreur ou le locataire des risques réglementés qui concernent le bien. Il est fourni par le vendeur ou le bailleur et annexé à la promesse, à l’acte de vente ou au bail (service-public.fr).
+Depuis le 1er janvier 2023, l’état des risques (ex-état des risques et pollutions) informe l’acquéreur ou le locataire des risques réglementés qui concernent le bien. Il est fourni par le vendeur ou le bailleur et annexé à la promesse, à l’acte de vente ou au bail (service-public.gouv.fr).
 
 Toute annonce de vente ou de location doit indiquer comment accéder aux informations sur les risques via Géorisques (Institut national de la consommation).
 
@@ -60832,7 +60832,7 @@ Sinistres indemnisés | Demandez la nature des dégâts et les travaux réalisé
 
 ### Quels recours si l’état des risques manque ?
 
-Si l’état des risques n’est pas fourni ou est erroné, l’acquéreur peut demander au tribunal judiciaire l’annulation de la vente ou une diminution du prix ; le locataire, l’annulation du bail ou une diminution du loyer, éventuellement avec des dommages et intérêts (service-public.fr).
+Si l’état des risques n’est pas fourni ou est erroné, l’acquéreur peut demander au tribunal judiciaire l’annulation de la vente ou une diminution du prix ; le locataire, l’annulation du bail ou une diminution du loyer, éventuellement avec des dommages et intérêts (service-public.gouv.fr).
 
 En cas de vente, si le vendeur a reçu un rapport d’expertise de son assureur après un sinistre, il doit joindre la liste des travaux non réalisés.
 
@@ -60874,7 +60874,7 @@ En cas de vente, si le vendeur a reçu un rapport d’expertise de son assureur 
 
 - Géorisques : risques à une adresse et état des risques
 
-- Service-public.fr : diagnostic état des risques
+- Service Public : diagnostic état des risques
 
 - Institut national de la consommation : réforme de 2023
 
@@ -61427,7 +61427,7 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
 ### Nos six règles
 
-- Une source officielle pour chaque conseil sensible : guide « Tous responsables », info.gouv.fr, georisques.gouv.fr, service-public.fr, ministères, Météo-France, Santé publique France, Vigicrues et intérieur.gouv.fr (alerte et FR-Alert). Les guides citent leurs sources. Toutes les sources de référence sont réunies sur la page Sources et méthode.
+- Une source officielle pour chaque conseil sensible : guide « Tous responsables », info.gouv.fr, georisques.gouv.fr, service-public.gouv.fr, ministères, Météo-France, Santé publique France, Vigicrues et intérieur.gouv.fr (alerte et FR-Alert). Les guides citent leurs sources. Toutes les sources de référence sont réunies sur la page Sources et méthode.
 
 - Une date de mise à jour visible sur chaque page.
 
@@ -61473,7 +61473,7 @@ Les chiffres et les consignes sont contrôlés sur le guide « Tous responsables
 
 ### Signaler une erreur
 
-Une information vous semble fausse ou dépassée ? Écrivez-nous en précisant la page et, si possible, la source officielle : relaxvendome@gmail.com. Nous répondons et contrôlons la source officielle ; une erreur touchant à la sécurité est traitée en priorité. Toute correction de fond est consignée dans le journal ci-dessous. Vous pouvez aussi signaler une erreur d'information sur un site public concerné (service-public.fr ou le site de la préfecture). Chaque page comporte aussi un lien « Signaler une erreur ».
+Une information vous semble fausse ou dépassée ? Écrivez-nous en précisant la page et, si possible, la source officielle : relaxvendome@gmail.com. Nous répondons et contrôlons la source officielle ; une erreur touchant à la sécurité est traitée en priorité. Toute correction de fond est consignée dans le journal ci-dessous. Vous pouvez aussi signaler une erreur d'information sur un site public concerné (service-public.gouv.fr ou le site de la préfecture). Chaque page comporte aussi un lien « Signaler une erreur ».
 
 ### Journal des corrections
 
@@ -61896,7 +61896,7 @@ Guadeloupe, Martinique, Guyane, La Réunion et Mayotte ont chacun un guide adapt
 
 - SGDSN — guide « Tous responsables »
 
-- Service-public.fr
+- Service Public
 
 Les liens vers les préfectures suivent l'adresse habituelle des services de l'État dans chaque département. Signalez-nous tout lien qui ne fonctionne plus.
 
@@ -61976,7 +61976,7 @@ Les textes, la mise en page, le code et les illustrations propres à l'applicati
 
 ### Sources publiques réutilisées
 
-Une partie des conseils s'appuie sur des informations publiques (SGDSN, info.gouv.fr, Géorisques, service-public.fr, Météo-France, Vigicrues), réutilisées conformément aux articles L321-1 et suivants du Code des relations entre le public et l'administration et, lorsqu'elle s'applique, à la Licence Ouverte / Open Licence 2.0 (Etalab), avec mention de la source et de la date. Conseils complémentaires inspirés de la Croix-Rouge française et du CICR (paraphrasés, non reproduits). Détail et attributions : Sources et méthode.
+Une partie des conseils s'appuie sur des informations publiques (SGDSN, info.gouv.fr, Géorisques, service-public.gouv.fr, Météo-France, Vigicrues), réutilisées conformément aux articles L321-1 et suivants du Code des relations entre le public et l'administration et, lorsqu'elle s'applique, à la Licence Ouverte / Open Licence 2.0 (Etalab), avec mention de la source et de la date. Conseils complémentaires inspirés de la Croix-Rouge française et du CICR (paraphrasés, non reproduits). Détail et attributions : Sources et méthode.
 
 ### Logiciels tiers
 
@@ -62407,7 +62407,7 @@ Dernière vérification des sources : 16 novembre 2026
 
 - Risques près de chez vous — georisques.gouv.fr
 
-- Démarches et droits — service-public.fr
+- Démarches et droits — service-public.gouv.fr
 
 - Vigilance météorologique — Météo-France : vigilance.meteofrance.fr
 
