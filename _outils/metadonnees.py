@@ -27,7 +27,16 @@ SANTE_PLUS = {'monoxyde-de-carbone-detecteur.html', 'accident-nucleaire-iode.htm
               'rupture-traitement-maladie-chronique.html', 'medicaments-traitement-crise.html', 'grossesse-preparation-kit-urgence.html',
               'botulisme-conserves-maison-prevention.html', 'cueillette-plantes-champignons-intoxication.html',
               'leptospirose-inondation-outre-mer.html', 'paludisme-guyane-prevention-urgence.html', 'dengue-chikungunya-outre-mer.html',
-              'ciguatera-intoxication-poisson-tropical.html', 'canicule-que-faire.html', 'cyberattaque-dangers-vie-sante.html'}
+              'ciguatera-intoxication-poisson-tropical.html', 'canicule-que-faire.html', 'cyberattaque-dangers-vie-sante.html'} | {x + '.html' for x in '''
+anticoagulants-blessure-saignement alzheimer-desorientation-crise-domicile autisme-troubles-cognitifs-evacuation-crise chute-personne-agee-que-faire
+escarres-prevention-personne-alitee medicaments-automedication-sans-medecin patient-haut-risque-vital-enedis-ars personne-agee-confusion-aigue-delirium
+pharmacie-fermee-ordonnance-renouvellement sevrage-medicaments-alcool-risques stomie-materiel-soins-situation-crise temperature-logement-froid-personne-agee
+aide-domicile-interruption-crise algues-vertes-danger-plage grippe-aviaire-oiseaux-morts-basse-cour fortes-chaleurs-travail
+intoxication-alimentaire-rappel-produits reserves-alimentaires-allergies-regimes-specifiques alimentation-equilibree-reserves-longue-duree radon-maison-risque
+amiante-debris-toiture-sinistre-que-faire rechaud-camping-barbecue-risques-interieur foule-mouvement-panique-ecrasement pollution-air-pic-pollution-que-faire
+chlordecone-antilles-prevention sargasses-risques-sante crise-humanitaire-eau-hygiene-cholera cyanobacteries-baignade-chien-danger
+eau-contamination-chimique-metaux legionelles-eau-chaude-apres-absence eau-puits-source-potabilite-risques protections-hygiene-menstruelle-crise
+sante-sans-internet-ordonnances-ameli soutien-psychologique-apres-catastrophe'''.split()}  # guides de santé rangés dans une autre rubrique
 LIMITE = ('<p class="limite-ed">Fiche d’information générale, rédigée à partir des sources citées et non relue par un professionnel de santé. '
           'Elle ne remplace ni un avis médical, ni une formation aux premiers secours. <a href="charte-editoriale.html#limites">Nos limites</a></p>')
 

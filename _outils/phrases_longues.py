@@ -63,7 +63,7 @@ def motif(phrase):
     return re.compile(r'\s+'.join(re.escape(w).replace("'", "(?:'|’|&#x27;|&#39;)").replace('&', '(?:&amp;|&)') for w in net(phrase).split(' ')))
 
 
-def poser(chemin):
+def poser(chemin, valider=valider):
     R = json.load(open(chemin, encoding='utf-8'))['phrases']; n = collections.Counter()
     for x in R:
         f = os.path.join(ROOT, x['slug'] + '.html'); t = o = open(f, encoding='utf-8').read(); neuf = re.sub(r"(?<=\w)'(?=\w)", '’', net(x['coupee'])); m = motif(x['phrase'])

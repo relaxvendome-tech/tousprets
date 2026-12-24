@@ -6,6 +6,7 @@ Commande : _outils/commande_atelier.json {"id": "2026-12-24-a", "guides": "tous"
 « rapide » : guides confiés d'abord au meilleur modèle (une vingtaine par jour), les autres vont au modèle léger.
 « chercher » : si aucune source du guide n'est lisible par ce robot, il cherche une page officielle proche dans les plans de site publics.
 « mission » : "langue" : relecture de correcteur, sans page officielle (fautes, phrases coupées, contradictions à l'intérieur du guide).
+« mission » : "clair" : Step réécrit en français simple les phrases administratives (phrases_lourdes.py), contrôlées puis relues.
 « reference » : [adresses de PDF officiels] : Step compare chaque guide aux extraits les plus proches de ces documents (premiers secours), puis confirme chaque contradiction dans une demande séparée.
 « mission » : "liens" : vérifie les pages officielles citées (liens_externes.py), sans IA.
 « mission » : "phrases" : Step 3.7 (StepFun, IA chinoise, démonstration publique) puis Gemini coupent les phrases trop longues ; phrases_longues.py refuse toute version qui change le sens, Gemini relit le reste.
@@ -13,7 +14,7 @@ Une remarque n'est gardée que si la phrase existe dans le guide ET si le passag
 import collections, gzip, html, io, json, math, os, re, sys, threading, time, unicodedata, urllib.error, urllib.parse, urllib.request, urllib.robotparser
 from concurrent.futures import ThreadPoolExecutor
 from sources_liens import ROOT, officiel
-import phrases_longues
+import phrases_longues, phrases_lourdes
 
 AGENT = 'tousprets-relecture/1.0 (+https://tousprets.fr/charte-editoriale.html)'
 MODELES = ['gemini-flash-latest', 'gemini-flash-lite-latest']  # le premier jusqu'à son quota gratuit, puis le second
@@ -280,8 +281,22 @@ def juger(q):
     return 'step', {int(x['numero']) for x in a['avis'] if x.get('fidele') is True}
 
 
+CLAIR = """Tu réécris des phrases d'un site grand public français dans une langue simple et directe, celle qu'on emploie pour expliquer à un voisin. Chaque phrase est précédée du titre de son guide, pour le contexte.
+Règles : garde exactement le sens. Mêmes personnes, mêmes conditions (si, sauf, sans, seulement), mêmes nuances (peut, risque de, parfois, souvent), mêmes négations, mêmes chiffres, même degré d'urgence. N'ajoute aucune information, n'en retire aucune.
+Remplace les mots administratifs par des mots courants. Exemples : « nécessite » devient « il faut » ou « demande », « manifestations » devient « signes », « constitue » devient « est », « effectuer » devient « faire », « susceptible de » devient « qui peut », « prise en charge » devient « soins », « solliciter » devient « demander », « identifier » devient « repérer », « à proximité » devient « près de », « notamment » devient « par exemple » ou « surtout », « afin de » devient « pour ».
+Phrases de 20 mots au plus, avec un sujet et un verbe, vouvoiement, sans point-virgule ni mot familier. Garde les mots médicaux et les noms propres. Si une phrase est déjà simple, recopie-la telle quelle. Ne recopie pas le titre du guide.
+Réponds seulement par un tableau JSON, sans autre texte : [{"n": 1, "texte": "…"}]
+
+%s"""
+
+
 def couper(C, out):
-    deja = set(C.get('sauf', [])); L = [x for x in phrases_longues.trouver() if x['slug'] not in deja][:C.get('max', 500)]
+    global COUPER
+    clair = C.get('mission') == 'clair'; M = phrases_lourdes if clair else phrases_longues
+    deja = set(C.get('sauf', [])); L = [x for x in (M.trouver(C.get('max', 400)) if clair else M.trouver()) if x['slug'] not in deja][:C.get('max', 500)]; T_ = {}
+    if clair:
+        COUPER = CLAIR
+        for x in L: x['titre'] = T_.setdefault(x['slug'], guide(x['slug'], 10)[0])
     R = {'id': C['id'], 'phrases': [], 'refus': []}; fin = time.time() + 60 * C.get('minutes', 100); panne = 0; motif = {}
     ecrire = lambda: json.dump(R, open(os.path.join(out, C['id'] + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(len(L), 'phrases', flush=True); reste = L
@@ -289,12 +304,12 @@ def couper(C, out):
         lots = [reste[i:i + taille] for i in range(0, len(reste), taille)]; reste = []
         for k, lot in enumerate(lots):
             if time.time() > fin or panne > 25: reste += lot; continue
-            q = COUPER % '\n'.join('%d. %s%s' % (n + 1, html.unescape(x['phrase']), ' [Version refusée avant : %s. Corrige ce défaut.]' % motif[x['phrase']] if x['phrase'] in motif else '') for n, x in enumerate(lot))
+            q = COUPER % '\n'.join('%d. %s%s' % (n + 1, ('« %s » : ' % x['titre'] if clair else '') + html.unescape(x['phrase']), ' [Version refusée avant : %s. Corrige ce défaut.]' % motif[x['phrase']] if x['phrase'] in motif else '') for n, x in enumerate(lot))
             try: r = step(q)
             except Exception as e: print('  ', type(e).__name__, str(e)[:160], flush=True); r = None; panne += 1; time.sleep(15)
             v = {int(x['n']): str(x['texte']) for x in r or [] if isinstance(x, dict) and 'n' in x and 'texte' in x}; bons = []
             for n, x in enumerate(lot):
-                c = v.get(n + 1, ''); e = phrases_longues.valider(x['phrase'], c) if c else 'sans réponse'
+                c = v.get(n + 1, ''); e = M.valider(x['phrase'], c) if c else 'sans réponse'
                 if e:
                     reste.append(x); motif[x['phrase']] = e if c else ''; motif = {a: b for a, b in motif.items() if b}
                     if tour == 2: R['refus'].append({'slug': x['slug'], 'raison': e, 'coupee': c[:600]})
@@ -361,7 +376,7 @@ MORCEAUX, FREQ = [], collections.Counter()
 def main():
     C = json.load(open(os.path.join(ROOT, '_outils/commande_atelier.json'), encoding='utf-8'))
     if C.get('mission') == 'liens': import liens_externes; os.makedirs(os.path.join(ROOT, 'resultats'), exist_ok=True); return liens_externes.main(C['id'], os.path.join(ROOT, 'resultats'))
-    if C.get('mission') == 'phrases': os.makedirs(os.path.join(ROOT, 'resultats'), exist_ok=True); return couper(C, os.path.join(ROOT, 'resultats'))
+    if C.get('mission') in ('phrases', 'clair'): os.makedirs(os.path.join(ROOT, 'resultats'), exist_ok=True); return couper(C, os.path.join(ROOT, 'resultats'))
     if C.get('reference'): LIMITE_PDF[0] = 600
     if C.get('rapide'): lister()
     if C.get('chercher'): indexer()

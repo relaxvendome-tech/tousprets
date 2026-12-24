@@ -37,6 +37,7 @@ def mots(t):
     t = t[i:j] if 0 <= i < j else t
     for r in RETIRER: t = re.sub(r, ' ', t, flags=re.S)
     t = html.unescape(re.sub(r'<[^>]+>', ' ', t)).lower().replace('’', "'")
+    t = re.sub(r'(?:cette fiche citoyenne indépendante|ce guide citoyen indépendant)[^.]*\.', ' ', t)  # avertissement répété : pas une mise à jour
     t = re.sub(r'(mis à jour|vérifié|dernière mise à jour|dernière vérification des sources|consultés?)[ :]*(le )?\d{1,2}(er)? \w+ \d{4}', ' ', t)
     return collections.Counter(re.findall(r'\w+', t))
 
