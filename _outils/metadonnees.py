@@ -3,7 +3,7 @@
 """metadonnees : aligne les métadonnées de chaque page sur ce que la page affiche réellement. Idempotent, relançable.
 
 - Article / CollectionPage : author et publisher = l'entité unique https://tousprets.fr/#org
-- Article.image, og:image, twitter:image = l'illustration principale affichée, avec sa vraie licence
+- Article.image, og:image, twitter:image = l'illustration principale affichée (en grand format si img/large existe), avec sa vraie licence
   (img/photos/credits.json) : une image générée n'est jamais créditée à un photographe, et inversement
 - mention visible sous l'illustration principale (« Illustration générée par IA » ou crédit photo)
 - isBasedOn « Tous responsables » retiré quand la page ne cite pas ce guide
@@ -81,6 +81,8 @@ def traiter(f, t, alertes):
             c = credit(slug, page)
             if c is None: alertes.append('%s : illustration sans crédit dans credits.json (%s)' % (f, src))
             else:
+                g = 'img/large/%s.jpg' % slug  # version 1280 × 720 pour Google Discover (grandes_images.py), si elle existe
+                if os.path.exists(os.path.join(ROOT, g)): src = g
                 w, hh = taille(src)
                 img = dict({"@type": "ImageObject", "url": B + src, "contentUrl": B + src, "width": w, "height": hh, "caption": alt}, **c[2])
                 fig = h.group(0)
@@ -90,6 +92,8 @@ def traiter(f, t, alertes):
                 t = t[:h.start()] + fig + t[h.end():]
                 t = meta(t, 'property', 'og:image', B + src); t = meta(t, 'name', 'twitter:image', B + src)
                 t = meta(t, 'property', 'og:image:alt', alt); t = meta(t, 'name', 'twitter:image:alt', alt)
+                if 'property="og:image:width"' not in t:
+                    t = re.sub(r'(<meta property="og:image" content="[^"]*">)', r'\1<meta property="og:image:width" content=""><meta property="og:image:height" content="">', t, count=1)
                 t = meta(t, 'property', 'og:image:width', str(w)); t = meta(t, 'property', 'og:image:height', str(hh))
     corps = texte(t); cite = 'Tous responsables' in corps or 'SGDSN' in corps
     def ld(m):

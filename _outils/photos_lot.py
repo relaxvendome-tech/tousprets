@@ -12,6 +12,6 @@ if fait:
     t = open('sw.js', encoding='utf-8').read()
     n = int(re.search(r'tous-prets-v(\d+)', t).group(1)) + 1
     open('sw.js', 'w', encoding='utf-8').write(re.sub(r'tous-prets-v\d+', 'tous-prets-v%d' % n, t))
-    for s in (['metadonnees.py'], ['dates_editoriales.py', '--ecrire'], ['catalogue.py']):
+    for s in (['grandes_images.py', dos], ['balises_images.py'], ['metadonnees.py'], ['dates_editoriales.py', '--ecrire'], ['catalogue.py']):
         subprocess.run([sys.executable, '_outils/' + s[0]] + s[1:], check=True, stdout=subprocess.DEVNULL)
 print(len(fait), 'photo(s) posée(s)', *fait)

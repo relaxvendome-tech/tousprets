@@ -54,7 +54,7 @@ def main():
         s = titre_guide(os.path.splitext(os.path.basename(p))[0])
         att[p] = {'XMP-dc:Title': s, 'XMP-dc:Description': 'Carte de partage du guide : ' + s, 'XMP-dc:Creator': 'Tous prêts', 'XMP-photoshop:Credit': 'Tous prêts',
                   'XMP-dc:Rights': '© Tous prêts. Tous droits réservés.', 'XMP-xmpRights:WebStatement': DROITS, 'XMP-plus:LicensorName': 'Tous prêts', 'XMP-plus:LicensorURL': DROITS}
-    for p in sorted(glob.glob('img/photos/*.jpg') + glob.glob('img/photos/*.webp')):
+    for p in sorted(glob.glob('img/photos/*.jpg') + glob.glob('img/photos/*.webp') + glob.glob('img/large/*.jpg')):
         c = credits.get(os.path.splitext(os.path.basename(p))[0])
         if not c: continue
         a = champs(c)
