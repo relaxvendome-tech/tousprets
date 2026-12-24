@@ -1,45 +1,33 @@
 {
- "id": "2026-12-24-g7",
- "chercher": [
-  {
-   "site": "https://www.safeonweb.be",
-   "mots": "voix|voice|deepfake|clon",
-   "limite": 10
-  },
-  {
-   "site": "https://safeonweb.be",
-   "mots": "voix|voice|deepfake|clon",
-   "limite": 10
-  },
-  {
-   "site": "https://www.skppsc.ch",
-   "mots": "choc|voix|deepfake|telephon",
-   "limite": 15
-  }
- ],
+ "id": "2026-12-24-g8",
  "lire": [
   {
-   "url": "https://www.fondsdegarantie.fr/victime-dun-accident-de-la-circulation-en-france-cause-par-un-vehicule-motorise",
-   "mots": "matériel|dégâts|biens",
-   "limite": 8,
-   "large": 700
+   "url": "https://www.skppsc.ch/fr/download/la-menace-des-deepfakes/",
+   "mots": "mot de|code|voix|proche|rappel",
+   "limite": 10,
+   "large": 500
   },
   {
-   "url": "https://www.cnil.fr/fr/la-videosurveillance-videoprotection-sur-la-voie-publique",
-   "mots": "mois|conserv",
-   "limite": 4,
+   "url": "https://www.skppsc.ch/fr/download/la-menace-des-deepfakes/",
+   "liens": "deepfake|pdf",
+   "limite": 10
+  },
+  {
+   "url": "https://www.skppsc.ch/fr/download/la-menace-des-deepfakes/menace_des_deepfakes-3/",
+   "mots": "mot|code|voix",
+   "limite": 5,
+   "large": 500
+  },
+  {
+   "url": "https://www.skppsc.ch/fr/arnaque-par-telephone-quand-le-faux-policier-prend-soin-de-votre-argent/",
+   "mots": "rappel|raccroch|police|mot de",
+   "limite": 6,
    "large": 400
   },
   {
-   "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/comment-porter-plainte",
-   "liens": "theses|thesee|plainte|rendez",
+   "url": "https://www.skppsc.ch/fr/sujets/fraude/",
+   "liens": "deepfake|telephone|choc|voix",
    "limite": 15
-  },
-  {
-   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/R46526",
-   "mots": "plainte",
-   "limite": 1,
-   "large": 300
   }
  ]
 }
