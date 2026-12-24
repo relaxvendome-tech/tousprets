@@ -1,103 +1,69 @@
 {
- "id": "2026-12-24-x",
- "lire": [
-  {
-   "url": "https://www.auvergne-rhone-alpes.ars.sante.fr/patient-haut-risque-vital-demarches-suivre-pour-etre-informe-en-cas-de-coupure-delectricite",
-   "mots": "dialys|respirateur|nutrition|autonomie|formulaire",
-   "limite": 6,
-   "large": 230,
-   "pages": 200
-  },
-  {
-   "url": "https://www.ecologie.gouv.fr/dossiers/comprendre-risques-naturels-sen-proteger/preparer-son-kit-durgence-72-h",
-   "mots": "eau|papiers|photocop|batterie|chargeur|argent|radio",
-   "limite": 7,
-   "large": 230,
-   "pages": 200
-  },
-  {
-   "url": "https://www.enedis.fr/reagir-coupure-de-courant",
-   "mots": "téléphone|batterie|lampe|débranch|groupe|réfrig",
-   "limite": 6,
-   "large": 230,
-   "pages": 200
-  },
-  {
-   "url": "https://www.inrs.fr/actualites/batterie-lithium-ion.html",
-   "mots": "charge|surchauff|choc|incendie|court-circuit",
-   "limite": 5,
-   "large": 230,
-   "pages": 200
-  },
-  {
-   "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/sauvegardes",
-   "mots": "chiffr|support|hors ligne|déconnect|test",
-   "limite": 5,
-   "large": 230,
-   "pages": 200
-  },
-  {
-   "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/114-service-urgence-personnes-sourdes-malentendantes",
-   "mots": "SMS|visio|aphas|application",
-   "limite": 4,
-   "large": 230,
-   "pages": 200
-  },
-  {
-   "url": "https://www.sante.fr/soin-dhygiene-des-stomies-urinaires-et-digestives",
-   "mots": "eau du robinet|savon|déchets|poche|découp|sécher",
-   "limite": 7,
-   "large": 230,
-   "pages": 200
-  },
-  {
-   "url": "https://www.sante.fr/la-stomie-digestive-0",
-   "mots": "trousse|matériel|vider|changer|déshydrat|ordures",
-   "limite": 6,
-   "large": 230,
-   "pages": 200
-  },
-  {
-   "url": "https://www.pompiers.fr/fuite-de-gaz/",
-   "mots": "odeur|interrupteur|fenêtre|sort|appel|coup",
-   "limite": 6,
-   "large": 230,
-   "pages": 200
-  },
-  {
-   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1294",
-   "mots": "115|hébergement|urgence",
-   "limite": 4,
-   "large": 230,
-   "pages": 200
-  },
-  {
-   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16104",
-   "mots": "reloge|hébergement|maire|évacu",
-   "limite": 6,
-   "large": 230,
-   "pages": 200
-  },
-  {
-   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954",
-   "mots": "112|115|114|196",
-   "limite": 5,
-   "large": 230,
-   "pages": 200
-  },
-  {
-   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F18786",
-   "mots": "enfant|visite|représent|motif",
-   "limite": 4,
-   "large": 230,
-   "pages": 200
-  },
-  {
-   "url": "https://www.info.gouv.fr/risques/se-preparer-a-une-situation-durgence",
-   "mots": "eau|papiers|radio",
-   "limite": 3,
-   "large": 230,
-   "pages": 200
-  }
+ "id": "2026-12-24-y",
+ "tester": [
+  "https://www.service-public.gouv.fr/particuliers/vosdroits/F288",
+  "https://sante.gouv.fr/sante-et-environnement/batiments/article/le-reperage-de-l-amiante-dans-les-batiments",
+  "https://www.carsat-auvergne.fr/home/entreprises/prevenir-risques-professionnels/par-type-risque/amiante.html",
+  "https://www.ecologie.gouv.fr/politiques-publiques/amiante-batiment",
+  "https://quefairedemesdechets.ademe.fr/dechet/amiante/",
+  "https://meteofrance.com/meteo-a-z/les-tempetes-remarquables-en-france",
+  "https://agriculture.gouv.fr/risques-rencontres-lors-des-travaux-en-foret",
+  "https://www.enedis.fr/aide-contact/depannage-et-urgences",
+  "https://www.inrs.fr/risques/chutes-hauteur/ce-qu-il-faut-retenir.html",
+  "https://www.entsoe.eu/publications/blackout/28-april-2025-iberian-blackout/",
+  "https://www.reuters.com/business/energy/post-blackout-spain-portugal-companies-count-cost-2025-04-29/",
+  "https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/kit-durgence",
+  "https://www.info.gouv.fr/risques/se-preparer-a-une-situation-durgence",
+  "https://www.anses.fr/fr/article/comment-bien-conserver-ses-aliments-ne-pas-interrompre-chaine-du-froid",
+  "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954",
+  "https://info.urgence114.fr/questions-reponses/",
+  "https://www.ree.es/es/sala-de-prensa/actualidad/nota-de-prensa/2025/04/proceso-de-recuperacion-de-la-tension-en-el-sistema-electrico-peninsular",
+  "https://www.ren.pt/en-gb/repository/noticias/news/national-grid-stabilised",
+  "https://www.ren.pt/en-gb/repository/noticias/news/power-supply-restored-in-northern-greater-porto-and-santarem-region",
+  "https://www.lamoncloa.gob.es/presidente/intervenciones/paginas/2025/20250428-declaracion-sanchez-consejo-seg-nacional.aspx",
+  "https://www.lamoncloa.gob.es/presidente/intervenciones/paginas/2025/20250507-sanchez-congreso-crisis-energetica.aspx",
+  "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/sanidad14/paginas/2025/210525-corte-suministros-esenciales.aspx",
+  "https://portugal.gov.pt/pt/gc24/comunicacao/noticias/estado-e-servicos-essenciais-mostraram-capacidade-de-resposta",
+  "https://www.reuters.com/world/europe/large-parts-spain-portugal-hit-by-power-outage-2025-04-28/",
+  "https://ferc.gov/news-events/news/final-report-february-2021-freeze-underscores-winterization-recommendations",
+  "https://comptroller.texas.gov/economy/fiscal-notes/archive/2021/oct/winter-storm-impact.php",
+  "https://www.entergy.com/news/power-restored-more-than-90-louisiana-customers-affected-by-hurricane-ida",
+  "https://ldh.la.gov/news/6305",
+  "https://ldh.la.gov/news/6308",
+  "https://ready.nola.gov/incident/hurricane-ida/dialysis-updates/",
+  "https://newsroom.fpl.com/2022-10-07-FPL-restores-power-to-99-of-customers-affected-by-Hurricane-Ian-remains-on-track-to-essentially-complete-restoration-by-end-of-today",
+  "https://archive.cdc.gov/www_cdc_gov/han/2022/han00476.html",
+  "https://www.floridadisaster.org/news-media/news/20221003-updates-on-recovery-efforts-in-sarasota-and-desoto-counties-following-hurricane-ian/",
+  "https://www.centerpointenergy.com/en-us/corp/pages/hurricane-beryl-restoration-updates.aspx",
+  "https://pubmed.ncbi.nlm.nih.gov/40545799/",
+  "https://investors.duke-energy.com/news/news-details/2024/Duke-Energy-restores-90-of-Carolinas-customers-capable-of-receiving-power-following-Helene/default.aspx",
+  "https://www.cdc.gov/healthcare-associated-infections/bulletins/shortage-of-iv-and-peritoneal-dialysis-solutions.html",
+  "https://www.epa.gov/newsreleases/city-asheville-lifts-systemwide-boil-water-notice-issued-after-hurricane-helene",
+  "https://www.northcarolinahealthnews.org/2024/10/04/dialysis-challenges-after-helene/",
+  "https://sante.gouv.fr/intoxications-au-monoxyde-de-carbone",
+  "https://www.auvergne-rhone-alpes.ars.sante.fr/patient-haut-risque-vital-demarches-suivre-pour-etre-informe-en-cas-de-coupure-delectricite",
+  "https://agriculture.gouv.fr/canicule-les-detenteurs-danimaux-invites-a-la-plus-grande-vigilance",
+  "https://envt.fr/actualites/periode-de-fortes-chaleurs-comment-proteger-son-animal-de-compagnie-2026/",
+  "https://agriculture.gouv.fr/foire-aux-questions-canicule-et-surmortalite-animale-en-elevage",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038800051",
+  "https://draaf.centre-val-de-loire.agriculture.gouv.fr/fortes-chaleurs-a2001.html",
+  "https://www.service-public.gouv.fr/particuliers/vosdroits/F3133",
+  "https://www.service-public.gouv.fr/particuliers/vosdroits/F39754",
+  "https://agriculture.gouv.fr/influenza-aviaire-la-situation-en-france",
+  "https://ofb.gouv.fr/ce-qu%27il-faut-savoir-sur-influenza-aviaire",
+  "https://agriculture.gouv.fr/influenza-aviaire-les-mesures-de-biosecurite-pour-les-operateurs-professionnels-et-les-particuliers",
+  "https://invs.santepubliquefrance.fr/grippe-aviaire/la-maladie",
+  "https://www.service-public.gouv.fr/particuliers/vosdroits/R44627",
+  "https://www.info.gouv.fr/conseil-des-ministres/compte-rendu-du-conseil-des-ministres-du-07-10-2020",
+  "https://www.alpes-maritimes.gouv.fr/layout/set/print/Actions-de-l-Etat/Environnement-risques-naturels-et-technologiques/Les-risques-naturels-et-technologiques/Tempete-Alex",
+  "https://www.fr-alert.gouv.fr/foire-aux-questions",
+  "https://www.sncf-reseau.com/fr/securite-ferroviaire/prevenir-les-prises-de-risque-aux-passages-niveau",
+  "https://www.info.gouv.fr/public/index.php/actualite/prix-des-carburants-500-controles-dans-les-stations-service",
+  "https://www.prix-carburants.gouv.fr/disponibilites-carburants",
+  "https://data.economie.gouv.fr/explore/assets/prix-carburants-quotidien/",
+  "https://www.anses.fr/fr/actualite/siphonnage-carburant-attention-risque-dintoxication",
+  "https://meteofrance.com/meteo-a-z/nuit-du-27-au-28-fevrier-2010-xynthia",
+  "https://vigilance.meteofrance.fr/fr/dangers-meteorologiques-vagues-submersion",
+  "https://vigilance.meteofrance.fr/fr/consequences-et-conseils-en-cas-de-vigilance-rouge"
  ]
 }
