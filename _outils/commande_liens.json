@@ -1,50 +1,35 @@
 {
- "id": "2026-12-24-f1",
+ "id": "2026-12-24-f2",
  "chercher": [
   {
+   "site": "https://www.masecurite.interieur.gouv.fr",
+   "mots": "fiches-pratiques/",
+   "limite": 400
+  },
+  {
    "site": "https://www.pompiers.fr",
-   "mots": "foule bousculade rassemblement festival concert"
+   "mots": "foule|bousculade|urgence|geste|risque",
+   "limite": 60
   },
   {
    "site": "https://www.croix-rouge.fr",
-   "mots": "foule bousculade rassemblement festival concert"
-  },
-  {
-   "site": "https://www.prefecturedepolice.interieur.gouv.fr",
-   "mots": "foule bousculade rassemblement festival concert"
-  },
-  {
-   "site": "https://www.protection-civile.org",
-   "mots": "foule bousculade rassemblement festival concert"
+   "mots": "foule|bousculade",
+   "limite": 10
   },
   {
    "site": "https://www.sante.fr",
-   "mots": "foule bousculade rassemblement festival concert"
+   "mots": "foule|dialys",
+   "limite": 10
   },
   {
-   "site": "https://www.masecurite.interieur.gouv.fr",
-   "mots": "foule bousculade rassemblement festival concert"
+   "site": "https://www.protection-civile.org",
+   "mots": "foule|bousculade|conseil",
+   "limite": 20
   },
   {
-   "site": "https://www.inrs.fr",
-   "mots": "foule bousculade rassemblement festival concert"
-  },
-  {
-   "site": "https://www.cnpp.com",
-   "mots": "foule bousculade rassemblement festival concert"
-  }
- ],
- "lire": [
-  {
-   "url": "https://www.sgdsn.gouv.fr/files/files/Publications/Guide_Tous%20responsables.pdf",
-   "mots": "foule",
-   "limite": 4,
-   "large": 300
-  },
-  {
-   "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques",
-   "liens": "foule|rassemblement|manifestation|concert|festival",
-   "limite": 8
+   "site": "https://www.sgdsn.gouv.fr",
+   "mots": "foule|crise|vigipirate|responsable",
+   "limite": 30
   }
  ]
 }

@@ -62,8 +62,9 @@ def main(ident, dossier):
     print(len(U), 'adresses :', R['bonnes'], 'bonnes,', len(R['deplacees']), 'déplacées,', len(R['mortes']), 'mortes,', len(R['bloquees']), 'non vérifiables')
 
 
-def plan(q, limite=60):
-    """Adresses du plan de site public dont l'adresse contient un des mots."""
+def plan(q):
+    """Adresses du plan de site public dont l'adresse contient un des mots (mots est une expression : « foule|bousculade » ; limite : nombre d'adresses, 60 par défaut)."""
+    limite = q.get('limite', 60)
     b, mots = q['site'].rstrip('/'), re.compile(q['mots'], re.I); rp = urllib.robotparser.RobotFileParser(); out, vus, n = [], set(), 0
     try:
         with urllib.request.urlopen(urllib.request.Request(b + '/robots.txt', headers={'User-Agent': AGENT}), timeout=20) as f: rp.parse(f.read().decode('utf-8', 'ignore').splitlines())
