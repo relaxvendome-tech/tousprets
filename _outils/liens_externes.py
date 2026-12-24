@@ -83,9 +83,9 @@ def plan(q, limite=60):
     return {'site': b, 'lues': n, 'trouvees': out[:limite]}
 
 
-def extraits(q, large=160, limite=14):
-    """Passages d'une page ou d'un PDF public autour des mots demandés."""
-    import io
+def extraits(q):
+    """Passages d'une page ou d'un PDF public autour des mots demandés (large : signes gardés de chaque côté ; limite : nombre de passages)."""
+    import io; large, limite = q.get('large', 160), q.get('limite', 14)
     b = urllib.parse.urlparse(q['url']); rp = urllib.robotparser.RobotFileParser()
     try:
         with urllib.request.urlopen(urllib.request.Request('%s://%s/robots.txt' % (b.scheme, b.netloc), headers={'User-Agent': AGENT}), timeout=20) as f: rp.parse(f.read().decode('utf-8', 'ignore').splitlines())
@@ -94,7 +94,7 @@ def extraits(q, large=160, limite=14):
     try:
         with urllib.request.urlopen(urllib.request.Request(urllib.parse.quote(q['url'], safe=":/?&=%#+,;@!$'()*~[]-._"), headers={'User-Agent': AGENT}), timeout=60) as f: x = f.read(40_000_000)
         if x[:4] == b'%PDF':
-            import pypdf; t = ' '.join(p.extract_text() or '' for p in pypdf.PdfReader(io.BytesIO(x)).pages[:80])
+            import pypdf; t = ' '.join(p.extract_text() or '' for p in pypdf.PdfReader(io.BytesIO(x)).pages[:q.get('pages', 80)])
         else: t = html.unescape(re.sub(r'<[^>]+>', ' ', re.sub(r'<(script|style|nav|footer|header).*?</\1>', ' ', x.decode('utf-8', 'ignore'), flags=re.S | re.I)))
     except Exception as e: return {'url': q['url'], 'erreur': str(e)[:120]}
     t = re.sub(r'\s+', ' ', t); L, fin = [], -1

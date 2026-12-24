@@ -1,101 +1,101 @@
 {
- "id": "2026-12-24-q",
+ "id": "2026-12-24-r",
+ "tester": [
+  "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-09/Logigrammes%20PSE.pdf",
+  "https://www.interieur.gouv.fr/content/download/111134/888083/file/recommandations%20Premiers%20secours%20en%20e%CC%81quipe%202021_V2.pdf"
+ ],
  "chercher": [
   {
-   "site": "https://www.info.gouv.fr",
-   "mots": "urgence|kit|tous-responsables|rupture|barrage|foule|catastrophe|evacuation|crise"
-  },
-  {
-   "site": "https://www.georisques.gouv.fr",
-   "mots": "barrage|evacu|handicap|kit|famil"
-  },
-  {
-   "site": "https://www.ameli.fr",
-   "mots": "dialyse|stomie|accouchement|plaie|ecrasement|strangulation|etranglement|pneumothorax|traumatisme-thor"
-  },
-  {
-   "site": "https://sante.gouv.fr",
-   "mots": "dialyse|stomie|accouchement|strangulation|pendaison|toilettes|dechets|canicule-coupure"
-  },
-  {
-   "site": "https://www.sante.fr",
-   "mots": "dialyse|stomie|accouch|strangul|pendais|ecrase|thora"
-  },
-  {
-   "site": "https://handicap.gouv.fr",
-   "mots": "evacu|crise|urgence|autis|falc|alerte"
-  },
-  {
-   "site": "https://www.securite-routiere.gouv.fr",
-   "mots": "feux|intersection|priorite|panne-de"
-  },
-  {
-   "site": "https://www.inrs.fr",
-   "mots": "evacuation|trousse|premiers-secours|ensevelis|ecrasement"
-  },
-  {
-   "site": "https://www.anses.fr",
-   "mots": "insecte|mite|denree|stock"
-  },
-  {
-   "site": "https://www.arcep.fr",
-   "mots": "112|localisation|coupure|electri|urgence"
-  },
-  {
-   "site": "https://www.santepubliquefrance.fr",
-   "mots": "strangul|pendaison|accidents-de-la-vie-courante|dialyse|stomie"
+   "site": "https://www.securite-civile.interieur.gouv.fr",
+   "mots": "psc|pse|secours|citoyen|recommand|barrage|foule|evacu|alerte|kit|resilience"
   },
   {
    "site": "https://www.croix-rouge.fr",
-   "mots": "plaie|accouch|ecras|foule|urgence|catastrophe|strangul|noyade"
+   "mots": "^/les-gestes-de-premiers-secours/"
   },
   {
-   "site": "https://www.vie-publique.fr",
-   "mots": "couvre-feu|emeute|violences-urbaines|barrage"
+   "site": "https://www.sante.fr",
+   "mots": "^/(?!etab|centre|hopital|clinique|maison|groupement|cabinet)[^/]*(dialys|stomie|accouch|strangul|pendai|plaie|asphyx)"
   },
   {
-   "site": "https://www.economie.gouv.fr",
-   "mots": "emeute|sinistre|insecte|gaz|vitre|degradation"
-  },
-  {
-   "site": "https://www.ecologie.gouv.fr",
-   "mots": "barrage|toilettes|gaz-delestage|coupure|delestage"
-  },
-  {
-   "site": "https://www.grdf.fr",
-   "mots": "coupure|interruption|urgence|odeur|retour-du-gaz|remise"
+   "site": "https://www.santepubliquefrance.fr",
+   "mots": "pendaison|strangul|asphyx|suffocation"
   },
   {
    "site": "https://www.pompiers.fr",
-   "mots": "accouch|plaie|ecras|strangul|pendais|foule|evacu|alerte"
+   "mots": "."
+  }
+ ],
+ "lire": [
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-09/Logigrammes%20PSE.pdf",
+   "mots": "accouchement",
+   "large": 420,
+   "limite": 6,
+   "pages": 600
   },
   {
-   "site": "https://www.1000-premiers-jours.fr",
-   "mots": "accouch|urgence"
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-09/Logigrammes%20PSE.pdf",
+   "mots": "ensevel|écrasement|compression prolongée|compression des muscles",
+   "large": 420,
+   "limite": 6,
+   "pages": 600
   },
   {
-   "site": "https://www.has-sante.fr",
-   "mots": "stomie|dialyse"
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-09/Logigrammes%20PSE.pdf",
+   "mots": "pendaison|strangulation|pendu",
+   "large": 420,
+   "limite": 6,
+   "pages": 600
   },
   {
-   "site": "https://agirpourlatransition.ademe.fr",
-   "mots": "dechet|laver|linge|lave-linge|insecte|mite|conserver"
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-09/Logigrammes%20PSE.pdf",
+   "mots": "plaie (?:du |au )?thora|plaie soufflante|thoracique ouvert",
+   "large": 420,
+   "limite": 6,
+   "pages": 600
   },
   {
-   "site": "https://www.saint-barth-saint-martin.gouv.fr",
-   "mots": "cyclon|urgence|kit|sisme|tsunami"
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-09/Logigrammes%20PSE.pdf",
+   "mots": "dialys|fistule|stomie",
+   "large": 420,
+   "limite": 4,
+   "pages": 600
   },
   {
-   "site": "https://www.interieur.gouv.fr",
-   "mots": "foule|secour|couvre-feu|barrage|evacu"
+   "url": "https://www.interieur.gouv.fr/content/download/111134/888083/file/recommandations%20Premiers%20secours%20en%20e%CC%81quipe%202021_V2.pdf",
+   "mots": "accouchement",
+   "large": 420,
+   "limite": 6,
+   "pages": 600
   },
   {
-   "site": "https://www.haute-garonne.gouv.fr",
-   "mots": "barrage|foule|evacu"
+   "url": "https://www.interieur.gouv.fr/content/download/111134/888083/file/recommandations%20Premiers%20secours%20en%20e%CC%81quipe%202021_V2.pdf",
+   "mots": "ensevel|écrasement|compression prolongée|compression des muscles",
+   "large": 420,
+   "limite": 6,
+   "pages": 600
   },
   {
-   "site": "https://www.agence-biomedecine.fr",
-   "mots": "dialyse|crise|urgence"
+   "url": "https://www.interieur.gouv.fr/content/download/111134/888083/file/recommandations%20Premiers%20secours%20en%20e%CC%81quipe%202021_V2.pdf",
+   "mots": "pendaison|strangulation|pendu",
+   "large": 420,
+   "limite": 6,
+   "pages": 600
+  },
+  {
+   "url": "https://www.interieur.gouv.fr/content/download/111134/888083/file/recommandations%20Premiers%20secours%20en%20e%CC%81quipe%202021_V2.pdf",
+   "mots": "plaie (?:du |au )?thora|plaie soufflante|thoracique ouvert",
+   "large": 420,
+   "limite": 6,
+   "pages": 600
+  },
+  {
+   "url": "https://www.interieur.gouv.fr/content/download/111134/888083/file/recommandations%20Premiers%20secours%20en%20e%CC%81quipe%202021_V2.pdf",
+   "mots": "dialys|fistule|stomie",
+   "large": 420,
+   "limite": 4,
+   "pages": 600
   }
  ]
 }
