@@ -1,72 +1,61 @@
 {
- "id": "2026-12-24-g12",
+ "id": "2026-12-24-g13",
  "lire": [
   {
-   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=animal+perdu+chien+chat",
-   "liens": "vosdroits/[FNR][0-9]",
-   "limite": 7
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/N19810",
+   "liens": "vosdroits/[FN][0-9]",
+   "limite": 60
   },
   {
-   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=voiture+vol%C3%A9e",
-   "liens": "vosdroits/[FNR][0-9]",
-   "limite": 7
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/N19812",
+   "liens": "vol |volé|accident|fourri|N[0-9]",
+   "limite": 40
   },
   {
-   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=carte+identit%C3%A9+perdue+vol%C3%A9e",
-   "liens": "vosdroits/[FNR][0-9]",
-   "limite": 7
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/N19809",
+   "liens": "anim|chien|chat|N[0-9]",
+   "limite": 40
   },
   {
-   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=harc%C3%A8lement+scolaire",
-   "liens": "vosdroits/[FNR][0-9]",
-   "limite": 7
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/N19803",
+   "liens": "perte|vol|perdu",
+   "limite": 20
   },
   {
-   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=cyberharc%C3%A8lement",
-   "liens": "vosdroits/[FNR][0-9]",
-   "limite": 7
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/N19806",
+   "liens": "accident|N[0-9]",
+   "limite": 40
   },
   {
-   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=accident+du+travail",
-   "liens": "vosdroits/[FNR][0-9]",
-   "limite": 7
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31985",
+   "mots": "3018",
+   "limite": 1,
+   "large": 200
   },
   {
-   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=agression+sexuelle+viol",
-   "liens": "vosdroits/[FNR][0-9]",
-   "limite": 7
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F32239",
+   "mots": "3018",
+   "limite": 1,
+   "large": 200
   },
   {
-   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=coupure+%C3%A9lectricit%C3%A9+impay%C3%A9",
-   "liens": "vosdroits/[FNR][0-9]",
-   "limite": 7
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34717",
+   "mots": "animal",
+   "limite": 1,
+   "large": 200
   },
   {
-   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=punaises+de+lit",
-   "liens": "vosdroits/[FNR][0-9]",
-   "limite": 7
-  },
-  {
-   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=chantage+webcam",
-   "liens": "vosdroits/[FNR][0-9]",
-   "limite": 7
-  },
-  {
-   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=achat+en+ligne+litige+arnaque",
-   "liens": "vosdroits/[FNR][0-9]",
-   "limite": 7
-  },
-  {
-   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=agression+coups",
-   "liens": "vosdroits/[FNR][0-9]",
-   "limite": 7
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21756",
+   "mots": "animal",
+   "limite": 1,
+   "large": 200
   }
  ],
  "chercher": [
   {
-   "site": "https://www.cybermalveillance.gouv.fr",
-   "mots": "fiches-reflexes|que-faire|piratage|support|chantage|achat|location|colis",
-   "limite": 70
+   "site": "https://www.i-cad.fr",
+   "mots": "perdu|trouve|vol",
+   "limite": 20
   }
  ]
 }
