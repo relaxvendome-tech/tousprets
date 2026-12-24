@@ -1,16 +1,24 @@
 {
- "id": "2026-12-24-l5",
+ "id": "2026-12-24-l6",
  "moteur": "qwen",
  "mission": "langue",
  "guides": [
-  "porter-plainte-comment-faire",
-  "logement-squatte-que-faire",
-  "arnaque-voix-clonee-ia-que-faire",
-  "delit-de-fuite-que-faire",
-  "demarchage-domicile-arnaques-que-faire",
-  "operation-tranquillite-vacances-absence",
+  "compte-pirate-mail-reseaux-sociaux-que-faire",
+  "sextorsion-chantage-intime-que-faire",
+  "faux-support-technique-ecran-bloque",
+  "faux-rib-virement-frauduleux-que-faire",
+  "arnaque-location-logement-vacances",
+  "arnaque-sentimentale-que-faire",
+  "harcelement-scolaire-cyberharcelement-que-faire",
+  "agression-sexuelle-viol-que-faire",
+  "agression-rue-victime-temoin-que-faire",
+  "papiers-identite-perdus-voles-que-faire",
+  "voiture-volee-que-faire",
+  "chien-chat-perdu-que-faire",
+  "punaises-de-lit-que-faire",
+  "arnaque-vol-agression-quelle-demarche",
   "fraude-carte-bancaire-que-faire",
   "violences-conjugales-preparer-depart"
  ],
- "minutes": 30
+ "minutes": 40
 }
