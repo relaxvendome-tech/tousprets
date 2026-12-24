@@ -1,0 +1,315 @@
+{
+ "id": "2026-12-24-l",
+ "tests": [
+  {
+   "url": "https://messervices.cyber.gouv.fr/guides/fondamentaux-sauvegarde-systemes-dinformation",
+   "code": 200,
+   "fin": "",
+   "titre": "Sauvegarde des systèmes d’information | MesServicesCyber"
+  },
+  {
+   "url": "https://messervices.cyber.gouv.fr/documents-guides/2023_les-essentiels_sauvegarde_vf.pdf",
+   "code": 404,
+   "fin": "",
+   "titre": ""
+  },
+  {
+   "url": "https://cyber.gouv.fr/publications/fondamentaux-sauvegarde-systemes-dinformation",
+   "code": 200,
+   "fin": "https://messervices.cyber.gouv.fr/guides/fondamentaux-sauvegarde-systemes-dinformation",
+   "titre": "Sauvegarde des systèmes d’information | MesServicesCyber"
+  },
+  {
+   "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/sauvegardes",
+   "code": 200,
+   "fin": "",
+   "titre": "Pourquoi et comment bien gérer ses sauvegardes ? - Assistance aux victimes de cybermalveillance"
+  },
+  {
+   "url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
+   "code": 200,
+   "fin": "https://www.data.gouv.fr/pages/legal/licences/etalab-2-0",
+   "titre": "Licence Ouverte 2.0"
+  },
+  {
+   "url": "https://alliance.numerique.gouv.fr/licence-ouverte-open-licence/",
+   "code": 200,
+   "fin": "https://ia.numerique.gouv.fr/licence-ouverte-open-licence/",
+   "titre": "Licence Ouverte / Open Licence (Etalab) — IA dans l'État"
+  },
+  {
+   "url": "https://www.suomenpankki.fi/en/money-and-payments/home-emergency-kit-for-payments",
+   "code": 404,
+   "fin": "",
+   "titre": ""
+  },
+  {
+   "url": "https://www.suomenpankki.fi/en/",
+   "code": 200,
+   "fin": "",
+   "titre": "Bank of Finland's web service"
+  },
+  {
+   "url": "https://www.msb.se/en/",
+   "code": 200,
+   "fin": "https://www.mcf.se/en/",
+   "titre": "Swedish Civil Defence and Resilience Agency"
+  },
+  {
+   "url": "https://www.msb.se/en/advice-for-individuals/the-brochure-in-case-of-crisis-or-war/",
+   "code": 200,
+   "fin": "https://www.mcf.se/en/advice-for-individuals/the-brochure-in-case-of-crisis-or-war/",
+   "titre": "The brochure In case of crisis or war"
+  },
+  {
+   "url": "https://www.mcf.se/en/",
+   "code": 200,
+   "fin": "",
+   "titre": "Swedish Civil Defence and Resilience Agency"
+  },
+  {
+   "url": "https://www.cote-dor.gouv.fr/",
+   "code": 200,
+   "fin": "",
+   "titre": "Accueil - Les services de l'État en Côte-d'Or"
+  },
+  {
+   "url": "https://www.cotes-darmor.gouv.fr/",
+   "code": 200,
+   "fin": "",
+   "titre": "Les services de l'État | Les services de l’État dans les Côtes-d’Armor"
+  },
+  {
+   "url": "https://www.val-doise.gouv.fr/",
+   "code": 200,
+   "fin": "",
+   "titre": "Les services de l'Etat | Les services de l’État du Val-d’Oise"
+  },
+  {
+   "url": "https://www.sports.gouv.fr/pratiquer-l-hiver-102",
+   "code": 200,
+   "fin": "https://www.sports.gouv.fr/pratiquer-un-sport-en-hiver",
+   "titre": "Pratiquer un sport en hiver | sports.gouv.fr"
+  },
+  {
+   "url": "https://www.bas-rhin.gouv.fr/index.php/contenu/telechargement/52787/384271/file/t-l-charger-le-m-mento-pr-vention-hiver-2911.pdf",
+   "code": 200,
+   "fin": "",
+   "titre": ""
+  },
+  {
+   "url": "https://www.pyrenees-atlantiques.gouv.fr/index.php/contenu/telechargement/46894/348023/file/Mémento Prévention Hiver.pdf",
+   "code": 200,
+   "fin": "https://www.pyrenees-atlantiques.gouv.fr/index.php/contenu/telechargement/46894/348023/file/M%C3%A9mento%20Pr%C3%A9vention%20Hiver.pdf",
+   "titre": ""
+  },
+  {
+   "url": "https://www.pompiers.fr/incendie/",
+   "code": 404,
+   "fin": "",
+   "titre": ""
+  },
+  {
+   "url": "https://www.pompiers.fr/incendie-domestique/",
+   "code": 404,
+   "fin": "",
+   "titre": ""
+  },
+  {
+   "url": "https://www.pompiers.fr/feu-domestique/",
+   "code": 404,
+   "fin": "",
+   "titre": ""
+  },
+  {
+   "url": "https://www.georisques.gouv.fr/mes-risques/connaitre-les-risques-pres-de-chez-moi",
+   "code": 200,
+   "fin": "https://www.georisques.gouv.fr/minformer-sur-un-risque",
+   "titre": "M'informer sur un risque | Géorisques"
+  },
+  {
+   "url": "https://www.georisques.gouv.fr/me-preparer-me-proteger",
+   "code": 200,
+   "fin": "",
+   "titre": "Me préparer, me protéger | Géorisques"
+  },
+  {
+   "url": "https://www.gironde.gouv.fr/contenu/telechargement/71244/531584/file/affiche dépannage à domicile_print .pdf",
+   "code": 200,
+   "fin": "https://www.gironde.gouv.fr/sites/default/files/contenu/telechargement/71244/531584/file/affiche%20d%C3%A9pannage%20%C3%A0%20domicile_print%20.pdf",
+   "titre": ""
+  },
+  {
+   "url": "https://www.babs.admin.ch/fr/neige",
+   "code": 404,
+   "fin": "",
+   "titre": ""
+  },
+  {
+   "url": "https://www.babs.admin.ch/fr/dangers-et-risques",
+   "code": 404,
+   "fin": "",
+   "titre": ""
+  }
+ ],
+ "plans": [
+  {
+   "site": "https://www.pompiers.fr",
+   "lues": 167,
+   "trouvees": [
+    "https://www.pompiers.fr/megafeux-cellule-soutien-psychologique-pompiers/",
+    "https://www.pompiers.fr/mondial-secours-et-protection-retex-feux-de-foret/",
+    "https://www.pompiers.fr/feux-foret-lexique-megafeu/",
+    "https://www.pompiers.fr/monoxyde-de-carbone/",
+    "https://www.pompiers.fr/feux-foret/"
+   ]
+  },
+  {
+   "site": "https://www.cetu.developpement-durable.gouv.fr",
+   "lues": 915,
+   "trouvees": [
+    "https://www.cetu.developpement-durable.gouv.fr/atelier-ita-cosuf-sur-la-securite-incendie-en-a1921.html",
+    "https://www.cetu.developpement-durable.gouv.fr/atelier-ita-cosuf-sur-la-securite-incendie-en-a1902.html",
+    "https://www.cetu.developpement-durable.gouv.fr/l-ecaillage-de-betons-sous-incendie-une-journee-a1827.html",
+    "https://www.cetu.developpement-durable.gouv.fr/equipements-comportement-au-feu-et-principes-d-a197.html",
+    "https://www.cetu.developpement-durable.gouv.fr/vehicules-automatises-en-tunnel-le-cetu-continue-a1780.html",
+    "https://www.cetu.developpement-durable.gouv.fr/enjeux-et-opportunites-des-vehicules-automatises-a1616.html",
+    "https://www.cetu.developpement-durable.gouv.fr/le-cetu-en-assistance-suite-a-un-incendie-en-a1411.html",
+    "https://www.cetu.developpement-durable.gouv.fr/vehicules-hors-gabarit-une-nouvelle-version-de-la-a1331.html",
+    "https://www.cetu.developpement-durable.gouv.fr/publication-de-la-synthese-de-l-etude-des-feux-de-a1285.html",
+    "https://www.cetu.developpement-durable.gouv.fr/retour-sur-les-essais-au-feu-dans-le-cadre-du-a1280.html",
+    "https://www.cetu.developpement-durable.gouv.fr/le-rapport-aipcr-emissions-des-vehicules-et-a1261.html",
+    "https://www.cetu.developpement-durable.gouv.fr/atelier-ita-cosuf-sur-les-vehicules-aux-nouveaux-a1250.html",
+    "https://www.cetu.developpement-durable.gouv.fr/bientot-des-feux-de-reference-pour-les-projets-de-a1244.html",
+    "https://www.cetu.developpement-durable.gouv.fr/securite-des-vehicules-a-hydrogene-le-cetu-au-a1232.html",
+    "https://www.cetu.developpement-durable.gouv.fr/a-noter-dans-vos-agendas-a1192.html",
+    "https://www.cetu.developpement-durable.gouv.fr/vehicule-automatise-participation-du-cetu-a-la-a1161.html",
+    "https://www.cetu.developpement-durable.gouv.fr/note-d-information-no-24-retransmission-des-a931.html",
+    "https://www.cetu.developpement-durable.gouv.fr/note-d-information-no-23-definition-des-fonctions-a930.html",
+    "https://www.cetu.developpement-durable.gouv.fr/note-d-information-no-25-a908.html",
+    "https://www.cetu.developpement-durable.gouv.fr/calcul-des-emissions-de-polluants-des-vehicules-a809.html",
+    "https://www.cetu.developpement-durable.gouv.fr/complements-au-guide-du-comportement-au-feu-a694.html",
+    "https://www.cetu.developpement-durable.gouv.fr/note-d-information-no-19-a689.html",
+    "https://www.cetu.developpement-durable.gouv.fr/chauffeur-poids-lourd-operateur-de-la-ci-a564.html",
+    "https://www.cetu.developpement-durable.gouv.fr/note-15-coque-beton-a447.html",
+    "illisible : https://www.cetu.developpement-durable.gouv.fr/sitemap_index.xml HTTP Error 403: Forbidden"
+   ]
+  },
+  {
+   "site": "https://www.suomenpankki.fi",
+   "lues": 5315,
+   "trouvees": [
+    "https://www.rahamuseo.fi/sv/nyheter/2026/rahamuseon-tieteiden-yon-ohjelmassa-21.1.-aiheina-tutkittu-tieto-ja-tekoaly-rahoitusmarkkinoilla",
+    "https://www.rahamuseo.fi/uutiset/2026/rahamuseon-tieteiden-yon-ohjelmassa-21.1.-aiheina-tutkittu-tieto-ja-tekoaly-rahoitusmarkkinoilla",
+    "https://www.rahamuseo.fi/tapahtumat/2027/tieteiden-yo-rahamuseossa-tutkittu-tieto-ja-tekoaly-rahoitusmarkkinoilla/"
+   ]
+  },
+  {
+   "site": "https://www.babs.admin.ch",
+   "lues": 955,
+   "trouvees": []
+  },
+  {
+   "site": "https://www.msb.se",
+   "lues": 2718,
+   "trouvees": [
+    "https://www.mcf.se/sv/publikationer/beredskap-for-foretag--om-krisen-eller-kriget-kommer/",
+    "https://www.mcf.se/sv/om-oss/teckensprak/om-krisen-eller-kriget-kommer---teckensprak/",
+    "https://www.mcf.se/sv/om-oss/lattlast/broschyren-om-krisen-eller-kriget-kommer/",
+    "https://www.mcf.se/sv/rad-till-privatpersoner/broschyren-om-krisen-eller-kriget-kommer/ladda-ner-broschyren-om-krisen-eller-kriget-kommer/",
+    "https://www.mcf.se/sv/rad-till-privatpersoner/broschyren-om-krisen-eller-kriget-kommer/ladda-ner-broschyren-om-krisen-eller-kriget-kommer/",
+    "https://www.mcf.se/sv/rad-till-privatpersoner/broschyren-om-krisen-eller-kriget-kommer/lyssna-pa-broschyren/",
+    "https://www.mcf.se/sv/rad-till-privatpersoner/broschyren-om-krisen-eller-kriget-kommer/lyssna-pa-broschyren/",
+    "https://www.mcf.se/sv/rad-till-privatpersoner/broschyren-om-krisen-eller-kriget-kommer/lattlast/",
+    "https://www.mcf.se/sv/rad-till-privatpersoner/broschyren-om-krisen-eller-kriget-kommer/punktskrift/",
+    "https://www.mcf.se/sv/rad-till-privatpersoner/broschyren-om-krisen-eller-kriget-kommer/teckensprak/",
+    "https://www.mcf.se/sv/rad-till-privatpersoner/broschyren-om-krisen-eller-kriget-kommer/pa-andra-sprak/",
+    "https://www.mcf.se/sv/rad-till-privatpersoner/broschyren-om-krisen-eller-kriget-kommer/",
+    "https://www.mcf.se/sv/rad-till-privatpersoner/broschyren-om-krisen-eller-kriget-kommer/",
+    "https://www.mcf.se/sv/publikationer/om-krisen-eller-kriget-kommer-pa-finska/",
+    "https://www.mcf.se/sv/publikationer/om-krisen-eller-kriget-kommer-pa-arabiska/",
+    "https://www.mcf.se/sv/publikationer/om-krisen-eller-kriget-kommer-pa-farsi/",
+    "https://www.mcf.se/sv/publikationer/om-krisen-eller-kriget-kommer-pa-polska/",
+    "https://www.mcf.se/sv/publikationer/om-krisen-eller-kriget-kommer-pa-ukrainska/",
+    "https://www.mcf.se/sv/publikationer/om-krisen-eller-kriget-kommer-pa-somaliska/",
+    "https://www.mcf.se/sv/publikationer/om-krisen-eller-kriget-kommer-pa-meankieli/",
+    "https://www.mcf.se/sv/publikationer/om-krisen-eller-kriget-kommer-pa-romani/",
+    "https://www.mcf.se/sv/publikationer/om-krisen-eller-kriget-kommer-pa-nordsamiska/",
+    "https://www.mcf.se/sv/publikationer/om-krisen-eller-kriget-kommer-pa-sydsamiska/",
+    "https://www.mcf.se/sv/publikationer/beredskap-for-foretag--om-krisen-eller-kriget-kommer/",
+    "https://www.mcf.se/sv/publikationer/preparedness-for-businesses--in-case-of-crisis-or-war/",
+    "https://www.mcf.se/sv/publikationer/privatpersoners-beredskap--utvardering-av-broschyren-om-krisen-eller-kriget-kommer/",
+    "https://www.mcf.se/sv/publikationer/om-krisen-eller-kriget-kommer-pa-franska/",
+    "https://www.mcf.se/sv/publikationer/om-krisen-eller-kriget-kommer-pa-tyska/",
+    "https://www.mcf.se/sv/publikationer/om-krisen-eller-kriget-kommer-pa-engelska/",
+    "https://www.mcf.se/sv/publikationer/om-krisen-eller-kriget-kommer-pa-latt-svenska/",
+    "https://www.mcf.se/sv/publikationer/om-krisen-eller-kriget-kommer/"
+   ]
+  },
+  {
+   "site": "https://www.mcf.se",
+   "lues": 2718,
+   "trouvees": [
+    "https://www.mcf.se/sv/publikationer/beredskap-for-foretag--om-krisen-eller-kriget-kommer/",
+    "https://www.mcf.se/sv/om-oss/teckensprak/om-krisen-eller-kriget-kommer---teckensprak/",
+    "https://www.mcf.se/sv/om-oss/lattlast/broschyren-om-krisen-eller-kriget-kommer/",
+    "https://www.mcf.se/sv/rad-till-privatpersoner/broschyren-om-krisen-eller-kriget-kommer/ladda-ner-broschyren-om-krisen-eller-kriget-kommer/",
+    "https://www.mcf.se/sv/rad-till-privatpersoner/broschyren-om-krisen-eller-kriget-kommer/ladda-ner-broschyren-om-krisen-eller-kriget-kommer/",
+    "https://www.mcf.se/sv/rad-till-privatpersoner/broschyren-om-krisen-eller-kriget-kommer/lyssna-pa-broschyren/",
+    "https://www.mcf.se/sv/rad-till-privatpersoner/broschyren-om-krisen-eller-kriget-kommer/lyssna-pa-broschyren/",
+    "https://www.mcf.se/sv/rad-till-privatpersoner/broschyren-om-krisen-eller-kriget-kommer/lattlast/",
+    "https://www.mcf.se/sv/rad-till-privatpersoner/broschyren-om-krisen-eller-kriget-kommer/punktskrift/",
+    "https://www.mcf.se/sv/rad-till-privatpersoner/broschyren-om-krisen-eller-kriget-kommer/teckensprak/",
+    "https://www.mcf.se/sv/rad-till-privatpersoner/broschyren-om-krisen-eller-kriget-kommer/pa-andra-sprak/",
+    "https://www.mcf.se/sv/rad-till-privatpersoner/broschyren-om-krisen-eller-kriget-kommer/",
+    "https://www.mcf.se/sv/rad-till-privatpersoner/broschyren-om-krisen-eller-kriget-kommer/",
+    "https://www.mcf.se/sv/publikationer/om-krisen-eller-kriget-kommer-pa-finska/",
+    "https://www.mcf.se/sv/publikationer/om-krisen-eller-kriget-kommer-pa-arabiska/",
+    "https://www.mcf.se/sv/publikationer/om-krisen-eller-kriget-kommer-pa-farsi/",
+    "https://www.mcf.se/sv/publikationer/om-krisen-eller-kriget-kommer-pa-polska/",
+    "https://www.mcf.se/sv/publikationer/om-krisen-eller-kriget-kommer-pa-ukrainska/",
+    "https://www.mcf.se/sv/publikationer/om-krisen-eller-kriget-kommer-pa-somaliska/",
+    "https://www.mcf.se/sv/publikationer/om-krisen-eller-kriget-kommer-pa-meankieli/",
+    "https://www.mcf.se/sv/publikationer/om-krisen-eller-kriget-kommer-pa-romani/",
+    "https://www.mcf.se/sv/publikationer/om-krisen-eller-kriget-kommer-pa-nordsamiska/",
+    "https://www.mcf.se/sv/publikationer/om-krisen-eller-kriget-kommer-pa-sydsamiska/",
+    "https://www.mcf.se/sv/publikationer/beredskap-for-foretag--om-krisen-eller-kriget-kommer/",
+    "https://www.mcf.se/sv/publikationer/preparedness-for-businesses--in-case-of-crisis-or-war/",
+    "https://www.mcf.se/sv/publikationer/privatpersoners-beredskap--utvardering-av-broschyren-om-krisen-eller-kriget-kommer/",
+    "https://www.mcf.se/sv/publikationer/om-krisen-eller-kriget-kommer-pa-franska/",
+    "https://www.mcf.se/sv/publikationer/om-krisen-eller-kriget-kommer-pa-tyska/",
+    "https://www.mcf.se/sv/publikationer/om-krisen-eller-kriget-kommer-pa-engelska/",
+    "https://www.mcf.se/sv/publikationer/om-krisen-eller-kriget-kommer-pa-latt-svenska/",
+    "https://www.mcf.se/sv/publikationer/om-krisen-eller-kriget-kommer/"
+   ]
+  },
+  {
+   "site": "https://cyber.gouv.fr",
+   "lues": 437,
+   "trouvees": []
+  },
+  {
+   "site": "https://messervices.cyber.gouv.fr",
+   "lues": 323,
+   "trouvees": [
+    "https://messervices.cyber.gouv.fr/guides/sauvegarde-des-systemes-dinformation",
+    "https://messervices.cyber.gouv.fr/guides/fondamentaux-sauvegarde-systemes-dinformation"
+   ]
+  },
+  {
+   "site": "https://www.sports.gouv.fr",
+   "lues": 0,
+   "trouvees": [
+    "illisible : https://www.sports.gouv.fr/sitemap.xml <urlopen error [Errno 111] Connection refused>",
+    "illisible : https://www.sports.gouv.fr/sitemap_index.xml <urlopen error [Errno 111] Connection refused>"
+   ]
+  },
+  {
+   "site": "https://sante.gouv.fr",
+   "lues": 3046,
+   "trouvees": [
+    "illisible : https://sante.gouv.fr/sitemap_index.xml HTTP Error 404: Not Found"
+   ]
+  }
+ ]
+}
