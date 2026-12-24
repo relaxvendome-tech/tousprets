@@ -1,0 +1,61 @@
+{
+ "id": "2026-12-24-g5",
+ "tests": [],
+ "plans": [
+  {
+   "site": "https://www.cnil.fr",
+   "lues": 1802,
+   "trouvees": [
+    "https://www.cnil.fr/fr/participez-levenement-proteger-la-voix-et-limage-des-personnes-lheure-de-lia-le-23-janvier-2025",
+    "https://www.cnil.fr/fr/hypertrucage-deepfake",
+    "https://www.cnil.fr/fr/ia-conversationnelle-la-voix-des-jeunesses",
+    "illisible : https://www.cnil.fr/sitemap_index.xml HTTP Error 404: Not Found"
+   ]
+  },
+  {
+   "site": "https://www.cybermalveillance.gouv.fr",
+   "lues": 475,
+   "trouvees": [
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/utiliser-ia-conseils-pour-les-particuliers-et-les-professionnels"
+   ]
+  },
+  {
+   "site": "https://www.amf-france.org",
+   "lues": 0,
+   "trouvees": [
+    "illisible : https://www.amf-france.org/sitemap.xml HTTP Error 503: Service Unavailable",
+    "illisible : https://www.amf-france.org/sitemap_index.xml HTTP Error 503: Service Unavailable"
+   ]
+  },
+  {
+   "site": "https://www.lesclesdelabanque.com",
+   "lues": 0,
+   "trouvees": []
+  },
+  {
+   "site": "https://www.inc-conso.fr",
+   "lues": 5002,
+   "trouvees": [
+    "https://www.inc-conso.fr/content/faire-entendre-sa-voix-dans-un-debat-public-cndp",
+    "https://www.inc-conso.fr/content/comment-lintelligence-artificielle-et-les-influenceurs-transforment-nos-manieres-de",
+    "https://www.inc-conso.fr/content/la-cndp-un-porte-voix-pour-les-citoyens-0",
+    "https://www.inc-conso.fr/content/locataires-faites-entendre-votre-voix-en-copropriete",
+    "https://www.inc-conso.fr/content/lintelligence-artificielle-est-elle-un-bon-conseiller-financier",
+    "https://www.inc-conso.fr/content/le-parlement-europeen-la-voix-des-citoyens-dans-lunion-europeenne"
+   ]
+  },
+  {
+   "site": "https://www.masecurite.interieur.gouv.fr",
+   "lues": 708,
+   "trouvees": [
+    "https://www.masecurite.interieur.gouv.fr/fr/demarches-en-ligne/operation-tranquillite-vacances",
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/disparitions/proche-disparu-accompagner-famille",
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/habitation/cambriolage-reagir-limiter-risques",
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/securite-routiere-et-transport/delit-de-fuite",
+    "https://www.masecurite.interieur.gouv.fr/fr/orientation-police/prevention-cambriolage",
+    "https://www.masecurite.interieur.gouv.fr/fr/orientation-police/victime-cambriolage"
+   ]
+  }
+ ],
+ "lectures": []
+}
