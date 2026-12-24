@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""espaces.py : met une espace entre deux éléments collés (« <strong>Repas froids</strong><span>partout</span> »).
+"""espaces.py : 1. met une espace entre deux éléments collés (« <strong>Repas froids</strong><span>partout</span> »).
 À l'écran rien ne change (blocs, flex ou grille), mais Google, les moteurs IA, les lecteurs d'écran et le copier-coller lisent sinon « Repas froidspartout ».
+2. Espace insécable avant « : ; ? ! » et les unités, dans les guillemets et les milliers : la ponctuation ne passe plus seule à la ligne.
 Idempotent. Appelé par metadonnees.py. Usage : python3 _outils/espaces.py [page.html …]"""
 import glob, os, re, sys
 
@@ -13,6 +14,15 @@ R3 = re.compile(r'(' + FIN + r'</a>)(?=<a\b[^>]*class="(?:btn|gcard|head-cta|v78
 R4 = re.compile(r'(<b>[^<]*[\wÀ-ÿ]</b>)(?=(?:d|l|s)[’\'][a-zà-ÿ]|(?:sans|avec|par|pour)\b)')      # <b>12 litres</b>d’eau
 GARDER = re.compile(r'<(script|style|svg|template|textarea|pre|code)\b.*?</\1>', re.S)
 
+UNITE = r'(?:%|€|°C|km/h|km|cm|mm|m²|m³|m|kg|mg|g|ml|cl|L|l|litres?|h|min|minutes?|heures?|jours?|ans?|V|W|kW|kWh|Wh|A|mAh|MHz|GHz)(?!\w)'
+TYPO = [(re.compile(r'(?:(?<=\S)|^) (?=[:;!?»](?:\W|$))'), '\xa0'), (re.compile(r'(?<=«) '), '\xa0'), (re.compile(r'(?<=\d) (?=' + UNITE + ')'), '\xa0'), (re.compile(r'(?<=\d) (?=\d{3}(?!\d))'), '\xa0')]
+
+
+def typo(m):
+    x = m[1]
+    for r, n in TYPO: x = r.sub(n, x)
+    return '>' + x + '<'
+
 
 def corriger(t):
     i = t.find('<body')
@@ -20,6 +30,7 @@ def corriger(t):
     tete, corps, coffre = t[:i], t[i:], []
     corps = GARDER.sub(lambda m: coffre.append(m[0]) or '\x00%d\x00' % (len(coffre) - 1), corps)
     for r in (R1, R2, R3, R4): corps = r.sub(r'\1 ', corps)
+    corps = re.sub(r'>([^<]+)<', typo, corps)
     return tete + re.sub('\x00(\\d+)\x00', lambda m: coffre[int(m[1])], corps)
 
 
