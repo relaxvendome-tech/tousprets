@@ -1,6 +1,6 @@
-# Second atelier, en parallèle du premier : Hy3 (Tencent), par l'API annoncée de sa démonstration publique. Se lance seulement quand la commande change.
+# Second atelier, en parallèle du premier : Qwen 3.5 Omni (Alibaba), par l'API ouverte de sa démonstration officielle. Se lance seulement quand la commande change.
 # Rien n'est publié : les remarques vont dans la branche « atelier », puis elles sont relues avant toute correction.
-name: Atelier 2 (Hy3)
+name: Atelier 2 (Qwen)
 on:
   push:
     branches: [main]
@@ -18,7 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install -q pypdf gradio_client
-      - name: Faire travailler Hy3
+      - name: Faire travailler Qwen
         run: python3 _outils/atelier_gemini.py
         env:
           COMMANDE: _outils/commande_atelier2.json

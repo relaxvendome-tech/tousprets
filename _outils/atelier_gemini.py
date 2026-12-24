@@ -272,14 +272,15 @@ def step(q, objet=False, effort='low'):
     return json.loads(c[c.index(d):c.rindex(f) + 1])
 
 
-HY = []
-def hy3(q, objet=False, effort='low'):
-    """Hy3 (Tencent) par l'API annoncée de sa démonstration publique, sans compte : une demande à la fois, avec notre nom."""
-    if not HY:
+CLIENT = []
+def qwen(q, objet=False, effort='low'):
+    """Qwen 3.5 Omni (Alibaba) par l'API ouverte de sa démonstration officielle, sans compte : une demande à la fois, avec notre nom."""
+    if not CLIENT:
         from gradio_client import Client
-        HY.append(Client('tencent/Hy3', headers={'User-Agent': AGENT}, verbose=False))
-    o = HY[0].submit(message=q, think_level='low' if effort == 'low' else 'high', temperature=0.2, max_tokens=12000, api_name='/chat').result(timeout=420)
-    c = re.sub(r'<think>.*?</think>', '', o[0] or '', flags=re.S); d, f = ('{', '}') if objet else ('[', ']')
+        CLIENT.append(Client('Qwen/Qwen3.5-Omni-Offline-Demo', headers={'User-Agent': AGENT}, verbose=False))
+    r = CLIENT[0].submit(q, None, None, None, [], 'Tu es un relecteur français exigeant. Tu réponds seulement par le JSON demandé.', 0.2, 0.8, 20, api_name='/chat_predict').result(timeout=300)
+    h = next(x for x in r if isinstance(x, list) and x)[-1]['content']
+    c = h if isinstance(h, str) else ''.join(x.get('text', '') for x in h); d, f = ('{', '}') if objet else ('[', ']')
     if d not in c: raise ValueError('réponse sans JSON : ' + repr(c[:120]))
     return json.loads(c[c.index(d):c.rindex(f) + 1])
 
@@ -389,7 +390,7 @@ MORCEAUX, FREQ, NOM = [], collections.Counter(), ['step-3.7-flash']
 def main():
     global step
     C = json.load(open(os.path.join(ROOT, os.environ.get('COMMANDE') or '_outils/commande_atelier.json'), encoding='utf-8'))
-    if C.get('moteur') == 'hy3': step, NOM[0] = hy3, 'hy3'
+    if C.get('moteur') == 'qwen': step, NOM[0] = qwen, 'qwen3.5-omni'
     if C.get('mission') == 'liens': import liens_externes; os.makedirs(os.path.join(ROOT, 'resultats'), exist_ok=True); return liens_externes.main(C['id'], os.path.join(ROOT, 'resultats'))
     if C.get('mission') in ('phrases', 'clair'): os.makedirs(os.path.join(ROOT, 'resultats'), exist_ok=True); return couper(C, os.path.join(ROOT, 'resultats'))
     if C.get('reference'): LIMITE_PDF[0] = 600
