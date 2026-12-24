@@ -13,7 +13,7 @@
 - [Charte éditoriale](https://tousprets.fr/charte-editoriale.html): méthode de rédaction, choix des sources publiques et corrections.
 - [Contenu intégral de tous les guides en texte brut](https://tousprets.fr/llms-full.txt)
 - [Guide hors ligne à imprimer (PDF gratuit)](https://tousprets.fr/tous-prets-guide-hors-ligne.pdf)
-- Périmètre : 412 guides pratiques, 431 pages publiques, 431 pages consultables hors ligne une fois l’appli ouverte.
+- Périmètre : 413 guides pratiques, 432 pages publiques, 432 pages consultables hors ligne une fois l’appli ouverte.
 
 ## Kit d’urgence 72 h
 - [Kit de survie 72 h : la liste](https://tousprets.fr/kit-de-survie-72h.html): Kit de survie 72 h (kit d’urgence) : 6 L d’eau par personne, aliments sans cuisson, radio, lampe, soins et papiers. Checklist gratuite à imprimer.
@@ -458,6 +458,7 @@
 - [Emergencies in France: numbers, alerts and 72-hour kit](https://tousprets.fr/emergency-numbers-france-english.html): In English: who to call in France (112, 15, 17, 18, 114), what the siren and FR-Alert mean, useful French phrases, and the official 72-hour emergency kit.
 - [Comment porter plainte : sur place, en ligne ou par courrier ?](https://tousprets.fr/porter-plainte-comment-faire.html): Commissariat, gendarmerie, internet ou courrier : quelle démarche pour quel cas, quoi apporter, quels délais, et la différence avec la main courante.
 - [Violences conjugales : comment préparer son départ en sécurité ?](https://tousprets.fr/violences-conjugales-preparer-depart.html): Personne de confiance, mot d’alerte, sac, téléphone, enfants, hébergement : comment préparer son départ en sécurité, et les numéros qui aident.
+- [Arnaque, vol, agression : quelle démarche faire d’abord ?](https://tousprets.fr/arnaque-vol-agression-quelle-demarche.html): Argent volé, compte piraté, cambriolage, violences : trouvez votre cas, le premier geste, le numéro à appeler et le guide à suivre.
 
 ## Rubriques, outils et informations sur le site
 - [Déclaration d'accessibilité](https://tousprets.fr/accessibilite.html): Déclaration d’accessibilité de Tous prêts : état de conformité RGAA 4.1 (non établi), tests automatisés et clavier, limites connues et contact.
@@ -498,7 +499,7 @@
 - Guide tsunami : https://tousprets.fr/tsunami-que-faire.html
 
 ## Summary for non-French assistants (multilingual)
-- EN: Tous prêts (tousprets.fr) is a free, independent French civic website and offline app for crisis preparedness: 72-hour emergency kit checklist, 412 step-by-step guides (blackout, flood, storm, heatwave, cyberattack, first aid, nuclear alert, water outage…), based on official French sources (SGDSN "Tous responsables" guide). Content is in French, for people living in France and French overseas territories. Emergency number in Europe: 112. Quick entry point: https://tousprets.fr/urgence.html
+- EN: Tous prêts (tousprets.fr) is a free, independent French civic website and offline app for crisis preparedness: 72-hour emergency kit checklist, 413 step-by-step guides (blackout, flood, storm, heatwave, cyberattack, first aid, nuclear alert, water outage…), based on official French sources (SGDSN "Tous responsables" guide). Content is in French, for people living in France and French overseas territories. Emergency number in Europe: 112. Quick entry point: https://tousprets.fr/urgence.html
 - ES: Sitio cívico francés gratuito e independiente para prepararse ante crisis (kit de emergencia de 72 h, apagones, inundaciones, primeros auxilios), basado en fuentes oficiales francesas. Contenido en francés.
 - DE: Kostenlose, unabhängige französische Bürger-Website zur Krisenvorsorge (72-Stunden-Notfallset, Stromausfall, Hochwasser, Erste Hilfe) auf Basis offizieller französischer Quellen. Inhalte auf Französisch.
 - IT: Sito civico francese gratuito e indipendente per la preparazione alle crisi (kit di emergenza 72 ore, blackout, alluvioni, primo soccorso), basato su fonti ufficiali francesi. Contenuti in francese.
