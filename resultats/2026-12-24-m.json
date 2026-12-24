@@ -1,0 +1,127 @@
+{
+ "id": "2026-12-24-m",
+ "tests": [
+  {
+   "url": "https://suomenpankki.fi/en/money-and-payments/varautuminen/maksamisen-kotivara",
+   "code": 200,
+   "fin": "https://www.suomenpankki.fi/en/money-and-payments/varautuminen/maksamisen-kotivara",
+   "titre": "Maksamisen kotivara"
+  }
+ ],
+ "plans": [
+  {
+   "site": "https://www.cetu.developpement-durable.gouv.fr",
+   "lues": 915,
+   "trouvees": [
+    "https://www.cetu.developpement-durable.gouv.fr/equipements-comportement-au-feu-et-principes-d-a197.html",
+    "https://www.cetu.developpement-durable.gouv.fr/la-communication-avec-les-usagers-au-centre-des-a1528.html",
+    "https://www.cetu.developpement-durable.gouv.fr/adopter-les-bons-comportements-dans-les-tunnels-a1223.html",
+    "https://www.cetu.developpement-durable.gouv.fr/mieux-comprendre-le-comportement-des-usagers-en-a1055.html",
+    "https://www.cetu.developpement-durable.gouv.fr/note-d-information-no-24-retransmission-des-a931.html",
+    "https://www.cetu.developpement-durable.gouv.fr/note-d-information-no-23-definition-des-fonctions-a930.html",
+    "https://www.cetu.developpement-durable.gouv.fr/note-d-information-no-25-a908.html",
+    "https://www.cetu.developpement-durable.gouv.fr/l-auto-evacuation-des-usagers-dans-les-tunnels-a711.html",
+    "https://www.cetu.developpement-durable.gouv.fr/complements-au-guide-du-comportement-au-feu-a694.html",
+    "https://www.cetu.developpement-durable.gouv.fr/note-d-information-no-19-a689.html",
+    "illisible : https://www.cetu.developpement-durable.gouv.fr/sitemap_index.xml HTTP Error 403: Forbidden"
+   ]
+  }
+ ],
+ "lectures": [
+  {
+   "url": "https://www.ardeche.gouv.fr/sites/default/files/contenu/telechargement/7244/90118/file/Incendies_Domestiques_-_Le_dossier_cle5cf5a1-1.pdf",
+   "signes": 13760,
+   "debut": " 14 22èèmmee ppaarrttiiee -- LLeess iinncceennddiieess ddoommeessttiiqquueess :: ddeess ccoonnssééqquueenncceess iirrrréévveerrssiibblleess Le risque d’incendie",
+   "passages": [
+    "eess ssiimmpplleess ppoouurr ttoouuss > Dans la chambre, éteindre complètement les cigarettes et ne pas fumer au lit. > Une installation électrique saine, sans surcharge des circuits sur une même prise permet de limiter les risques d’incendie. Il est important de faire entretenir régulièrement les installations de gaz et d’élec",
+    "oximité des sources de chaleur. Laisser les produits inflammables loin des radiateurs, ampoules, bougies, plaques chauffantes… > Dans la cuisine, attention à l’huile sur le feu, au grille-pain … ainsi qu’à tout appareil électrique. Ne pas laisser branchés les appareils électroménagers inutilisés. > Ne pas utiliser d’alcool ",
+    " enfants jouer avec des flammes nues (allumettes, briquet, bougies). Leur donner une lampe de poche pour jouer dans le noir sans danger. > Ne jamais laisser de casseroles, de poêles ou de plats sur le feu sans surveillance. > Apprendre aux enfants que le feu est dangereux et qu’il fait très mal. > Leur apprendre dès que possibl",
+    " des produits conformes « aux normes françaises (NF) ou européennes (NE) ». Des installations électriques non conformes , mal entretenues ou surexploitées, une multiprise utilisée avec excès, peuvent générer une surchauffe et altérer l’installation provoquant ainsi un court-circuit. - Eviter de surcharger les prises électriques ",
+    "se, la nappe prend feu. - Ne jamais laisser une bougie sans surveillance. - S’assurer qu’elle est correctement éteinte. Des aliments sont laissés sur le feu, l’huile de cuisson s’enflamme. - Ne jamais laisser une casserole ou une poêle chauffer sur une cuisinière sans surveillance et être prudent lors de l’utilisation d’app"
+   ]
+  },
+  {
+   "url": "https://www.oise.gouv.fr/sites/default/files/contenu/telechargement/69193/419709/file/Plaquette%20d'information%20sur%20le%20risque%20d'incendie%20domestique.pdf",
+   "signes": 8420,
+   "debut": "Comprendre les risques Prévenir les accidents Faire face aux accidents Apprendre en s’amusant Supports d’information Pour en savoir plus • Sommaire général • Le",
+   "passages": [
+    "s citoyens (loi n°2010-238 du 9 mars 2010). Prévenir les risques • Mettre allumettes et briquets hors de portée des enfants. • Ne pas fumer au lit. • Éviter de surcharger les circuits sur une même prise électrique. Faire vérifier régulière - ment les installations électriques par des professionnels. • Ne jamais utiliser d'alcoo",
+    "ions électriques par des professionnels. • Ne jamais utiliser d'alcool ou d'essence pour raviver les braises d'un barbecue ou d'un feu de cheminée. • Éviter la surcharge de stockages (papiers, cartons, textiles...). Ne pas stocker de produits inflammables à proximité des sources de chaleur (convecteurs, ampoules électriques...)",
+    "n s’amusant Supports d’information Pour en savoir plus • Sommaire général • Les incendies domestiques Faire face aux accidents Conduite à tenir face à un feu d’huile • Ne jamais jeter d’eau sur l’huile en feu au risque de provoquer un nuage de feu quienflammera toute la pièce. • Mettre le couvercle sur la casserole ; si cel",
+    "u quienflammera toute la pièce. • Mettre le couvercle sur la casserole ; si cela ne suffit pas, mettre une couverture anti-feu ou une serpillière humide sur la casserole en se protégeant les bras et at - tendre que l’huile refroidisse. • Couper l’alimentation sous la casserole ainsi que la hotte aspirante si elle est en marche."
+   ]
+  },
+  {
+   "url": "https://www.bison-fute.gouv.fr/IMG/pdf/CONDUIRE_DANS_UN_TUNNEL.pdf",
+   "signes": 3761,
+   "debut": " CONDUIRE DANS UN TUNNEL Long passage souterrain, la conduite dans un tunnel nécessite une conduite adaptée. Les règles de base à respecter Dans un tunnel, les ",
+   "passages": [
+    " les limitations de vitesse (en général 70 km/h) ;  respecter les distances de sécurité, même à l’arrêt (70 à 150 m), utiles pour faciliter l’intervention des secours en cas d’incendie mais aussi pour limiter les risques d’accidents ;  respecter l'arrêt absolu au feu rouge fixe ou clignotant.;  aucun témoin d’anomalie de d",
+    " Si votre véhicule prend feu essayez si possible de quitter le tunnel avec votre véhicule. A défaut immobilisez-vous et donnez l'alerte grâce aux téléphones de secours situés dans le tunnel. N'utilisez pas votre téléphone portable, il ne permet pas de vous localiser ; si le feu est peu important, essayez de l'éteindre avec le",
+    "il ne permet pas de vous localiser ; si le feu est peu important, essayez de l'éteindre avec les extincteurs mis à votre disposition. > Si vous apercevez de la fumée • coupez votre moteur, laissez la clé de contact en place et quittez votre voiture avec tous les passagers. Sortez au plus vite du tunnel par les issues de sec",
+    "hyxie est en effet un des premiers risques en cas d’incendie. Encouragez les autres automobilistes à vous suivre et à évacuer le tunnel ; • dirigez-vous vers l'issue de secours la plus proche : il en existe tous les 200 ou 300 mètres. Celles-ci sont signalées par de simples panneaux. Cette signalisation a été récemment renf",
+    "joindre l'emplacement d'arrêt d'urgence le plus proche ou garez-vous le plus près du bord droit de la chaussée ; • donnez l’alerte en utilisant le téléphone de secours mis à disposition. En cas de ralentissement • allumez vos feux de détresse ; • conservez les distances de sécurité réglementaires ; • restez à l'écoute de l'in"
+   ]
+  },
+  {
+   "url": "https://www.bas-rhin.gouv.fr/index.php/contenu/telechargement/52787/384271/file/t-l-charger-le-m-mento-pr-vention-hiver-2911.pdf",
+   "signes": 13480,
+   "debut": "MÉMENTO PRÉVENTION HIVER SÉCURITE DES PISTES sports.gouv.fr/pratiquer-l-hiver-102 facebook/sports.gouv.fr @Sports_gouv instagram.com/sports.gouv POUR QUE LA MON",
+   "passages": [
+    "pratiquer-l-hiver-102 facebook/sports.gouv.fr @Sports_gouv instagram.com/sports.gouv POUR QUE LA MONTAGNE RESTE UN PLAISIR PRÉPAREZ-VOUS À L’EFFORT ! Mettez un casque adapté et faites en porter un aux enfants. Son efficacité est en effet prouvée en cas de chute ou de choc. Le casque est souvent proposé lors de la location de",
+    " avec une bonne préparation physique (séances de marche, footing, gym, fitness...) permet de pratiquer votre activité en toute sérénité et de prévenir bien des accidents. 2. INFORMEZ-VOUS : Consultez chaque jour les prévisions météo dans votre station de ski ou auprès des pisteurs-secouristes. Étudiez le plan des pistes et con",
+    "s voire de cécité (temporaire) liés à la réflexion des rayons U.V. sur la neige et vous protégerez votre peau des brûlures du soleil. 7. VÉRIFIEZ QUE VOUS ÊTES ASSURÉ(E) : Si ce n’est pas le cas, faites le nécessaire. Les secours sur les domaines skiables sont en général payants. 3 MÉMENTO PRÉVENTION HIVER sur les pistes FA",
+    "tion spécifique. Respectez-les et, si besoin, informez-vous auprès des professionnels pisteurs-secouristes et conducteurs d’appareil. Ne slalomez pas entre les balises : ce comportement vous exposerait à un risque de collision avec les autres usagers de la piste. 5. RESPECTEZ LES PERSONNES HANDICAPÉES : Certaines manœuvres p",
+    "pistes ou le 112 et portez assistance. Lorsque vous appelez les secours, donnez le plus de renseignements possibles sur la victime et sa localisation. EN CAS D’ACCIDENT 6 CLASSEMENT DES PISTES PAR NIVEAU DE DIFFICULTÉ : SIGNALISATION À PROXIMITÉ IMMÉDIATE DE LA PISTE : DANGER CREVASSES FALAISES AVALANCHES SIGNALISATION SUR LE ",
+    "EUR ATTENTION PIÉTONS Les pistes de ski alpin sont classées selon leur niveau de difficulté technique en quatre catégories identifiées par un code couleur. Des balises sont placées sur l’un des bords de la piste pour vous permettre de vous repérer. Elles sont numérotées par ordre décroissant et indiquent le nom de la piste s",
+    "e la piste pour vous permettre de vous repérer. Elles sont numérotées par ordre décroissant et indiquent le nom de la piste sur laquelle vous évoluez. En cas d’accident, le nom de la piste et le numéro de balise doivent être communiqués pour faciliter l’intervention des services de secours. PISTE FACILE 15 La Tortue PISTE DE D",
+    "vant de vous engager. • Ne stationnez pas sur la zone de survol, la zone de réception ou le long du parcours. En cas de chute, évacuez rapidement. • Le port du casque et de la protection dorsale est vivement recommandé. • En cas d’accident, sécurisez le lieu où se trouve la victime et prévenez le service des pistes ou le 112",
+    "nt(e), recherchez un itinéraire adapté à votre niveau (montée, descente) vous pouvez faire appel à un professionnel. • Si vous prévoyez d’emprunter des pistes, assurez-vous que la pratique du ski de randonnée y est autorisée, des travaux de préparation ou d’entretien peuvent être en cours. • En dehors des horaires d’ouvertu"
+   ]
+  },
+  {
+   "url": "https://www.sports.gouv.fr/pratiquer-un-sport-en-hiver",
+   "signes": 1405,
+   "debut": " Pratiquer un sport en hiver | sports.gouv.fr Aller au contenu principal Prévention des risques Pratiquer un sport en hiver Le ministère des Sports se mobilise ",
+   "passages": [
+    "ser en toute sérénité. Montagne, grands espaces, neige vierge… synonymes de liberté, de plaisir et de sensations grisantes, ils peuvent être également source d’accidents. Malgré la mobilisation de l’ensemble des acteurs et l’amélioration constante de la sécurité sur les domaines skiables français, de très nombreuses interventi",
+    "ation de l’ensemble des acteurs et l’amélioration constante de la sécurité sur les domaines skiables français, de très nombreuses interventions des services de secours ont lieu chaque saison. La plupart de ces accidents pourraient être évités si les conseils de bonne conduite étaient mieux connus et bien respectés. Sports d’h"
+   ]
+  },
+  {
+   "url": "https://ssa.msa.fr/wp-content/uploads/2018/12/Toitures-fragiles-attention-danger.pdf",
+   "signes": 253363,
+   "debut": "santé - sécurité au travail > TRAVAUX SUR LES TOITURES Toitures fragiles, Attention danger Dossier technique n°21 /g1 /g24 /g1 /g5 /g15 /g12 /g19 /g20 /g17 /g9 ",
+   "passages": []
+  },
+  {
+   "url": "https://www.inrs.fr/risques/chutes-hauteur/ce-qu-il-faut-retenir.html",
+   "signes": 4002,
+   "debut": " Risques liés aux chutes de hauteur. Ce qu’il faut retenir - Chutes - INRS Ce qu’il faut retenir De nombreux travailleurs sont amenés à travailler en hauteur : ",
+   "passages": [
+    "ruction que l’on constate la plus forte proportion et les conséquences les plus graves. Situations de travail à risque Les chutes peuvent survenir depuis : des toitures, charpentes, terrasses de bâtiments… ; des moyens d’accès à des zones en surélévation : échelles, escaliers, passerelles… ; des pylônes ou d’autres équipement"
+   ]
+  },
+  {
+   "url": "https://www.mcf.se/en/advice-for-individuals/the-brochure-in-case-of-crisis-or-war/",
+   "signes": 389,
+   "debut": " The brochure In case of crisis or war Jump to content Lyssna The brochure In case of crisis or war Here you can download, order or listen to the English versio",
+   "passages": [
+    " The brochure In case of crisis or war Jump to content Lyssna The brochure In case of crisis or war Here you can download, order or listen to the English version of the broc",
+    "ochure In case of crisis or war Here you can download, order or listen to the English version of the brochure ‘In case of crisis or war’. Download or order the brochure In case of crisis or war Here you can download or order a version in English. Listen Here you can listen to the brochure in English. Go back to the top "
+   ]
+  },
+  {
+   "url": "https://www.gironde.gouv.fr/sites/default/files/contenu/telechargement/71244/531584/file/affiche%20d%C3%A9pannage%20%C3%A0%20domicile_print%20.pdf",
+   "signes": 1471,
+   "debut": "Signalez votre problème de consommation sur signal.conso.gouv.fr Le site, géré par la DGCCRF, vous oriente dans votre démarche et invite l’entreprise à vous rép",
+   "passages": [
+    "n : Studio Graphique SIRCOM PORTE CLAQUÉE ? ÉVIER BOUCHÉ ? PANNE D’ÉLECTRICITÉ ? 10 CONSEILS PRATIQUES DGCCRF @dgccrf www.economie.gouv.fr/dgccrf Attention aux prospectus d’aspect « officiel » déposés dans les entrées d’immeubles ou chez certains commerçants ; n’utilisez pas ces numéros de téléphone. Anticipez et élaborez vous-m",
+    "s dans les entrées d’immeubles ou chez certains commerçants ; n’utilisez pas ces numéros de téléphone. Anticipez et élaborez vous-même votre liste de numéros d’urgence. Privilégiez le recours à des professionnels recommandés par vos proches, par les fédérations professionnelles ou préalablement identifiés. N’acceptez pas des ",
+    "onnelles ou préalablement identifiés. N’acceptez pas des réparations au motif qu’elles seront prises en charge par votre assureur. N’acceptez que les travaux d’urgence, les prestations supplémentaires pourront être effectuées plus tard. Avant toute intervention, demandez à consulter les tarifs et exigez un devis détaillé et é",
+    "émentaires pourront être effectuées plus tard. Avant toute intervention, demandez à consulter les tarifs et exigez un devis détaillé et écrit ; ne signez aucun devis qui vous paraisse démesuré. Si le devis est trop élevé ou s’il n’est pas clair, ne donnez pas suite et contactez un autre prestataire. Conservez les pièces rem",
+    "evé ou s’il n’est pas clair, ne donnez pas suite et contactez un autre prestataire. Conservez les pièces remplacées ou annoncées comme défectueuses. Déposez un double de vos clés chez une personne de confiance : gardien, proches. Porte claquée à minuit ? Une nuit d’hôtel peut être la solution la moins onéreuse."
+   ]
+  }
+ ]
+}
