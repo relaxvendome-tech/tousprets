@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-24-n",
+ "tests": [
+  {
+   "url": "https://www.fr.ch/dsjs/sscm/dangers-naturels/fortes-chutes-de-neige",
+   "code": 200,
+   "fin": "",
+   "titre": "Fortes chutes de neige | Etat de Fribourg"
+  }
+ ],
+ "plans": [
+  {
+   "site": "https://www.babs.admin.ch",
+   "lues": 955,
+   "trouvees": [
+    "https://www.babs.admin.ch/fr/dangers-pour-la-suisse-",
+    "https://www.babs.admin.ch/fr/matrice-des-risques-et-dossiers-sur-les-dangers",
+    "https://www.babs.admin.ch/fr/documents-concernant-la-gestion-des-dangers-et-des-risques",
+    "https://www.babs.admin.ch/fr/gestion-des-dangers-et-des-risques-dans-la-protection-de-la-population",
+    "https://www.babs.admin.ch/fr/la-liste-des-dangers-possibles-une-base-pour-les-analyses-des-dangers-et-des-risques",
+    "https://www.babs.admin.ch/fr/pbc-plan-durgence-analyse-des-dangers",
+    "https://www.babs.admin.ch/fr/rapport-analyse-cantonale-des-dangers-et-preparation-aux-situations-durgence-troisieme-enquete-sur-letat-davancement-des-travaux-dans-les-cantons-et-dans-la-principaute-de-liechtenstein",
+    "https://www.babs.admin.ch/fr/symposium-dangers-naturels-2025",
+    "https://www.babs.admin.ch/fr/overview/webdossiers",
+    "https://www.babs.admin.ch/de/gefahrdung-fur-die-schweiz",
+    "https://www.babs.admin.ch/de/risikomatrix-und-gefaehrdungsdossiers",
+    "https://www.babs.admin.ch/de/unterlagen-gefahrdungen-und-risiken",
+    "https://www.babs.admin.ch/de/gefahrdungskatalog-grundlage-fur-gefahrdungs-und-risikoanalysen",
+    "https://www.babs.admin.ch/de/naturgefahrensymposium-2025",
+    "https://www.babs.admin.ch/de/overview/webdossiers",
+    "https://www.babs.admin.ch/it/matrice-dei-rischi-e-dossier-sui-pericoli",
+    "https://www.babs.admin.ch/it/overview/webdossiers",
+    "https://www.babs.admin.ch/en/dangers-in-switzerland",
+    "https://www.babs.admin.ch/en/hazard-catalogue-a-basis-for-hazard-and-risk-analyses",
+    "https://www.babs.admin.ch/en/issuing-natural-danger-warnings-to-the-public",
+    "https://www.babs.admin.ch/en/overview/webdossiers"
+   ]
+  },
+  {
+   "site": "https://www.cetu.developpement-durable.gouv.fr",
+   "lues": 915,
+   "trouvees": [
+    "https://www.cetu.developpement-durable.gouv.fr/conduire-en-tunnel-r381.html",
+    "https://www.cetu.developpement-durable.gouv.fr/conduire-en-tunnel-a1597.html",
+    "https://www.cetu.developpement-durable.gouv.fr/une-video-grand-public-sur-le-respect-des-a1625.html",
+    "https://www.cetu.developpement-durable.gouv.fr/tunnel-mode-d-emploi-conduire-en-tunnel-les-bons-a1217.html",
+    "illisible : https://www.cetu.developpement-durable.gouv.fr/sitemap_index.xml HTTP Error 403: Forbidden"
+   ]
+  }
+ ],
+ "lectures": [
+  {
+   "url": "https://www.cetu.developpement-durable.gouv.fr/adopter-les-bons-comportements-dans-les-tunnels-a1223.html",
+   "signes": 2548,
+   "debut": " Adopter les bons comportements dans les tunnels routiers : le communiqué de presse interministériel est en ligne | Centre d'Études des Tunnels Adopter les bons",
+   "passages": []
+  },
+  {
+   "url": "https://www.cetu.developpement-durable.gouv.fr/l-auto-evacuation-des-usagers-dans-les-tunnels-a711.html",
+   "signes": 1562,
+   "debut": " L'auto-évacuation des usagers dans les tunnels routiers | Centre d'Études des Tunnels L’auto-évacuation des usagers dans les tunnels routiers migre_actu_accuei",
+   "passages": []
+  },
+  {
+   "url": "https://www.fr.ch/dsjs/sscm/dangers-naturels/fortes-chutes-de-neige",
+   "signes": 4248,
+   "debut": " Fortes chutes de neige | Etat de Fribourg Page d'accueil Navigation Contenu Contact Recherche Fortes chutes de neige Chapeau Dangers naturels: Fortes chutes de",
+   "passages": [
+    "acements impératifs, privilégier les transports en commun Limiter ses appels téléphoniques (coupure du réseau téléphonique) Eviter de se trouver en dessous des toits avec accumulation de neige Déneiger les toits Ne pas toucher aux fils électriques tombés au sol. Situation actuelle Présentation La neige est un ensemble de p",
+    "tes de neiges (2 à 15 cm), les principaux problèmes rencontrés sont dus aux chaussées glissantes ou recouvertes de neige. Les conséquences sont des chutes, des accidents et la perturbation des transports. De plus grande quantité de neige comme (15 cm en 24h) entraine des risques: d’avalanches, d'isolement de communautés montag",
+    "ge comme (15 cm en 24h) entraine des risques: d’avalanches, d'isolement de communautés montagnardes, de dommages aux bâtiments dus aux charges de neige sur les toits bâtiments ainsi que des glissements d'amas de neige sur les toits. Dangers subséquents: Panne de réseau électrique Crues Définitions Blizzard Tempête de neige"
+   ]
+  }
+ ]
+}
