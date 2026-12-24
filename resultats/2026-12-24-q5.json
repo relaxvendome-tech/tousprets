@@ -1,0 +1,248 @@
+{
+ "id": "2026-12-24-q5",
+ "guides": {
+  "arnaque-voix-clonee-ia-que-faire": {
+   "modele": "qwen3.5-omni",
+   "sources": [
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/numerique/arnaques-utilisant-intelligence-artificielle-ia",
+    "https://www.cnil.fr/fr/hypertrucage-deepfake",
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/numerique/arnaques-escroquerie-en-ligne-identifier-et-agir"
+   ],
+   "titres": [
+    "Les arnaques utilisant l’intelligence artificielle (IA)",
+    "Hypertrucage (deepfake) : comment se protéger et signaler les contenus illicites ?",
+    "Arnaques et escroqueries en ligne : comment les identifier et agir ?"
+   ],
+   "trouvees": false,
+   "ecartees": 1,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": [
+    {
+     "question": "Une plainte à la CNIL remplace-t-elle la police ?",
+     "reponse": "Non, une plainte à la CNIL ne remplace pas un dépôt de plainte auprès de la police ou de la gendarmerie pour sanctionner les auteurs.",
+     "passage_officiel": "une plainte auprès de la CNIL ne remplace pas une plainte auprès de la police ou gendarmerie",
+     "interet": 3,
+     "url": "https://www.cnil.fr/fr/hypertrucage-deepfake",
+     "contexte": "ticité. Agir rapidement en cas de problème Utilisez d’abord les outils de signalement des plateformes pour contenus trompeurs ou abusifs. Si vous estimez que l’hypertrucage a été utilisé dans le but de commettre un délit ou de porter atteinte à votre réputation , conservez des preuves (captures d’écran des images truquées, liens) et, si nécessaire, déposez une plainte auprès de la police nationale ou d’une brigade de gendarmerie . Pour signaler des contenus illicites et graves sur Internet (harcèlement, menaces, images sexuelles de mineurs, escroqueries) : PHAROS En cas d’ arnaque ou de cyberharcèlement , plusieurs guichets sont disponibles pour vous aider (signalement, dépôt de plainte, aide aux victimes, etc.). Vous trouverez des informations à ce sujet, notamment dans l’application de la CNIL FantomApp . Si vos données personnelles (y compris votre visage, votre voix, votre nom et pré"
+    }
+   ]
+  },
+  "logement-squatte-que-faire": {
+   "modele": "qwen3.5-omni",
+   "sources": [
+    "https://www.service-public.gouv.fr/particuliers/vosdroits/F35254",
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/habitation/comment-faire-logement-est-squatte"
+   ],
+   "titres": [
+    "Que faire quand des squatteurs occupent un logement ?",
+    "Comment faire si mon logement est squatté ?"
+   ],
+   "trouvees": false,
+   "ecartees": 2,
+   "meme_sujet": true,
+   "contradictions": [
+    {
+     "phrase_guide": "Le préfet fait évacuer le logement par la force publique, sans attendre.",
+     "passage_officiel": "Si les squatteurs ne libèrent pas les lieux dans le délai prévu, le préfet de département doit faire évacuer le logement sans délai par la force publique, sauf si le demandeur s'y est opposé.",
+     "phrase_corrigee": "Le préfet fait évacuer le logement sauf si vous vous y opposez expressément.",
+     "gravite": 2,
+     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35254",
+     "contexte": "ndique le délai dans lequel les squatteurs ont l’obligation de quitter le logement. Dans le cas d’un domicile squatté, le délai est d’au moins 24 heures, mais dans les autres cas, le délai est de 7 jours minimum. La mise en demeure est : notifiée : titleContent aux squatteurs, affichée en mairie et sur l'immeuble concerné, notifiée au demandeur (facultatif). Si les squatteurs ne libèrent pas les lieux dans le délai prévu , le préfet de département doit faire évacuer le logement sans délai par la force publique, sauf si le demandeur s'y est opposé. Rappel Dans le cas de squatteurs, la trêve hivernale : titleContent ne s'applique pas. Leur évacuation forcée peut avoir lieu tout au long de l'année. Devant le juge Le propriétaire peut demander l'expulsion des squatteurs. Pour cela, il doit d’abord : Porter plainte pour violation de domicile au commissariat de police ou à la gendarmerie Prend",
+     "confirmee": false
+    }
+   ],
+   "manques": [],
+   "questions": []
+  },
+  "porter-plainte-comment-faire": {
+   "modele": "qwen3.5-omni",
+   "sources": [
+    "https://www.service-public.gouv.fr/particuliers/vosdroits/F1435",
+    "https://www.masecurite.interieur.gouv.fr/fr/demarches-en-ligne/plainte-en-ligne",
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/comment-porter-plainte"
+   ],
+   "titres": [
+    "Porter plainte",
+    "La plainte en ligne",
+    "Comment porter plainte ?"
+   ],
+   "trouvees": false,
+   "ecartees": 1,
+   "meme_sujet": true,
+   "contradictions": [
+    {
+     "phrase_guide": "Pour une arnaque sur internet, le service THESEE est conseillé. Mais il n’est pas obligatoire : la police et la gendarmerie ne peuvent pas vous l’imposer.",
+     "passage_officiel": "Si vous n'êtes pas dans un cas prévu par le service en ligne THESEE, vous ne pouvez pas porter plainte en ligne.",
+     "phrase_corrigee": "Le service THESEE est obligatoire pour les arnaques sur internet si vous souhaitez déposer plainte en ligne.",
+     "gravite": 2,
+     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1435",
+     "contexte": "ime de chantage ou de menaces lors d'une relation amoureuse ou amicale sur internet . L'utilisation du service en ligne THESEE est recommandée, mais n'est pas une obligation . La police ou la gendarmerie ne peut pas vous imposer l'utilisation de cet outil. La déclaration effectuée sur THESEE est par la suite transmise à la police nationale. Attention Si vous n'êtes pas dans un cas prévu par le service en ligne THESEE, vous ne pouvez pas porter plainte en ligne . Vous pouvez utiliser le service de plainte en ligne si vous ne connaissez pas l'auteur des faits ou bien déposer plainte sur place ou par courrier ou éventuellement par visioplainte. Vous êtes victime d'une autre infraction Vous ne pouvez pas porter plainte en ligne . Vous devez déposer plainte sur place ou par courrier . Par courrier Vous pouvez déposer plainte auprès du procureur de la République. Pour cela, vous devez envoyer ",
+     "confirmee": false
+    }
+   ],
+   "manques": [],
+   "questions": [
+    {
+     "question": "Peut-on retirer une plainte déposée en ligne ?",
+     "reponse": "Non, vous ne pouvez pas retirer une plainte en ligne directement sur internet. Vous devez vous déplacer ou téléphoner.",
+     "passage_officiel": "Vous ne pouvez pas retirer une plainte en ligne sur internet. Pour l’annuler, il faut vous déplacer au commissariat.",
+     "interet": 2,
+     "url": "https://www.masecurite.interieur.gouv.fr/fr/demarches-en-ligne/plainte-en-ligne",
+     "contexte": "aussi créer un compte et se faire certifier pour ensuite pouvoir porter plainte en ligne. Suivez le tutoriel de notre fiche pratique : Le dépôt de plainte par une personne morale Oui, si vous avez été victime d'un vol en France, vous pouvez utiliser ce téléservice. La démarche existe aussi en anglais : consultez la démarche : The online complaint Vous ne pouvez pas retirer une plainte en ligne sur internet. Pour l’annuler, il faut vous déplacer au commissariat ou à la brigade de gendarmerie qui a reçu votre déclaration, ou leur téléphoner pour leur demander de la rejeter. Consultez la fiche pratique : Comment retirer une plainte Retrouvez votre plainte en ligne Consultez l'état d'avancement de votre plainte en ligne. Retrouver ma plainte en ligne Besoin d’aide pour utiliser Plainte en ligne ? Retrouvez les réponses aux questions fréquentes et contactez l’équipe support en cas de difficul"
+    },
+    {
+     "question": "Une entreprise peut-elle porter plainte en ligne ?",
+     "reponse": "Oui, une personne physique avec FranceConnect peut représenter une entreprise, ou celle-ci peut créer un compte certifié.",
+     "passage_officiel": "Une personne morale peut aussi créer un compte et se faire certifier pour ensuite pouvoir porter plainte.",
+     "interet": 2,
+     "url": "https://www.masecurite.interieur.gouv.fr/fr/demarches-en-ligne/plainte-en-ligne",
+     "contexte": " en ligne est proposée pour les faits d 'atteinte aux biens , comme les vols ou les dégradations, dont l' auteur est inconnu . Qui est concerné ? Tout particulier, entreprise, administration, association . Pour les entreprises, bailleurs... : une personne physique, qui possède un compte FranceConnect, peut représenter une personne morale . De plus, une personne morale peut aussi créer un compte et se faire certifier pour ensuite pouvoir porter plainte. Suivez le tutoriel de notre fiche pratique : Le dépôt de plainte par une personne morale . Les visiteurs étrangers victimes d'un vol en France. Quelles sont les infractions ? Toute atteinte contre vos biens commise en France par une personne dont vous ignorez l'identité : Vol (portable, voiture, carte bancaire…), Cambriolage, Dégradation d'un bien (rayure de voiture, graffitis...), Escroquerie (hors Internet). Comment faire ma démarche ? J"
+    }
+   ]
+  },
+  "delit-de-fuite-que-faire": {
+   "modele": "qwen3.5-omni",
+   "sources": [
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/securite-routiere-et-transport/delit-de-fuite",
+    "https://www.service-public.gouv.fr/particuliers/vosdroits/F1435",
+    "https://www.cnil.fr/fr/la-videosurveillance-videoprotection-sur-la-voie-publique"
+   ],
+   "titres": [
+    "Le délit de fuite",
+    "Porter plainte",
+    "La vidéoprotection"
+   ],
+   "trouvees": false,
+   "ecartees": 2,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "demarchage-domicile-arnaques-que-faire": {
+   "modele": "qwen3.5-omni",
+   "sources": [
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/habitation/demarchage-a-domicile-comment-reperer-arnaques",
+    "https://www.inc-conso.fr/content/quelle-reglementation-pour-le-demarchage-domicile-ou-vente-hors-etablissement-avec-la",
+    "https://www.service-public.gouv.fr/particuliers/vosdroits/F10485"
+   ],
+   "titres": [
+    "Démarchage à domicile : comment repérer les arnaques ?",
+    "Quelle réglementation pour le démarchage à domicile ou vente hors établissement ? avec la Fédération de la Vente Directe",
+    "Achat à distance : droit de rétractation du consommateur"
+   ],
+   "trouvees": false,
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": [
+    {
+     "question": "Quel est le site officiel du recensement ?",
+     "reponse": "Le seul site officiel pour le recensement est www.le-recensement-et-moi.fr. Méfiez-vous des autres adresses.",
+     "passage_officiel": "le seul site officiel est www.le-recensement-et-moi.fr",
+     "interet": 3,
+     "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/habitation/demarchage-a-domicile-comment-reperer-arnaques",
+     "contexte": "e faux agents de recensement peuvent se présenter à votre domicile dans le but de vous voler de l’argent ou des informations personnelles. Nous vous rappelons que : le recensement est 100 % gratuit ; l'agent doit vous montrer sa carte officielle avec le cachet de la mairie ; l’agent ne doit pas rentrer chez vous et vous donner le questionnaire ; le seul site officiel est www.le-recensement-et-moi.fr En cas de doute ou de comportement suspect, refusez et signalez les faits à votre mairie, à la police ou la gendarmerie via notre page tchat Démarchage : distinguer le vrai du faux Les « vrais » démarcheurs sont des travailleurs indépendants ou rattachés à une entreprise (des VRP : voyageur, représentant et placier), qui doivent pouvoir justifier de leur identité et de leur profession. Le contrat signé doit aussi respecter plusieurs dispositions encadrées par la loi (délai de rétractation, de"
+    },
+    {
+     "question": "Que faire si le délai de rétractation expire un dimanche ?",
+     "reponse": "Si le délai expire un samedi, un dimanche ou un jour férié, il est prolongé jusqu'au premier jour ouvrable suivant.",
+     "passage_officiel": "Si ce délai expire un samedi, un dimanche ou un jour férié ou chômé, il est prorogé",
+     "interet": 2,
+     "url": "https://www.inc-conso.fr/content/quelle-reglementation-pour-le-demarchage-domicile-ou-vente-hors-etablissement-avec-la",
+     "contexte": "rtante concerne le droit de rétractation pour le client . En effet, le Code de la consommation octroie au consommateur un délai de 14 jours . Il commence à courir à compter du lendemain du jour de la conclusion du contrat pour les prestations de service . Pour les biens , le consommateur peut se rétracter à compter du lendemain de la réception du bien. Si ce délai expire un samedi, un dimanche ou un jour férié ou chômé, il est prorogé jusqu'au premier jour ouvrable suivant. Enfin, si en tant que consommateur, vous rencontrez un litige avec une société qui pratique la vente directe ou vente hors établissement, vous pouvez saisir la Commission Paritaire de Médiation de la Vente Directe, si l’entreprise est adhérente à la Fédération de la vente directe et après avoir effectué une démarche préalable par écrit : www.mediation-vente-directe.fr > Pour en savoir plus, consultez le site de la Féd"
+    }
+   ]
+  },
+  "operation-tranquillite-vacances-absence": {
+   "modele": "qwen3.5-omni",
+   "sources": [
+    "https://www.masecurite.interieur.gouv.fr/fr/demarches-en-ligne/operation-tranquillite-vacances",
+    "https://www.service-public.gouv.fr/particuliers/vosdroits/F34634",
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/habitation/partir-en-vacances-en-toute-securite-otv"
+   ],
+   "titres": [
+    "L'Opération Tranquillité Vacances (OTV)",
+    "Comment s'inscrire à l'opération tranquillité vacances (OTV) ?",
+    "Pour partir en vacances en toute sécurité (OTV)"
+   ],
+   "trouvees": false,
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [
+    {
+     "phrase_guide": "Inscrivez-vous en ligne avec FranceConnect, ou sur place : au plus tard 3 jours avant le départ en zone police, la veille en zone gendarmerie.",
+     "passage_officiel": "Remplissez le formulaire en ligne au moins deux jours avant votre départ. Votre demande est transmise au commissariat.",
+     "phrase_corrigee": "En ligne, inscrivez-vous au plus tard 3 jours avant (police) ou la veille (gendarmerie).",
+     "gravite": 2,
+     "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/habitation/partir-en-vacances-en-toute-securite-otv",
+     "contexte": " et fermer les fenêtres. N’indiquez pas vos dates de vacances sur les réseaux sociaux. Transcription Opération Tranquillité Vacances Le bon réflexe contre les cambriolages Vous prenez la route des vacances ? Partez sereinement en demandant la surveillance de votre domicile pendant votre absence. Pour accéder au service S'inscrire en ligne Chargement… Remplissez le formulaire en ligne au moins deux jours avant votre départ. Votre demande est transmise au commissariat ou à la brigade de gendarmerie de votre domicile. https://www.service-public.gouv.fr/particuliers/vosdroits/R43241 À lire aussi DÉMARCHE EN LIGNE L'Opération Tranquillité Vacances (OTV) FICHE PRATIQUE Cambriolage : comment réagir et limiter les risques ? btopofpage#resetFocus\">Haut de page J'ai besoin d'aide",
+     "confirmee": true
+    }
+   ],
+   "manques": [],
+   "questions": []
+  },
+  "violences-conjugales-preparer-depart": {
+   "modele": "qwen3.5-omni",
+   "sources": [
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/violences-conjugales-guide-preparer-son-depart-en-toute-securite",
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/numeros-utiles-lutte-violences-conjugales",
+    "https://arretonslesviolences.gouv.fr/associations-de-lutte-contre-les-violences-sexistes-et-sexuelles"
+   ],
+   "titres": [
+    "Violences conjugales : le guide pour préparer son départ en toute sécurité",
+    "Les contacts utiles dans la lutte contre les violences conjugales ou sexuelles",
+    "Les associations de prévention et de lutte contre les violences sexistes et sexuelles"
+   ],
+   "trouvees": false,
+   "ecartees": 2,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": [
+    {
+     "question": "Peut-on demander une ordonnance sans plainte ?",
+     "reponse": "Oui, vous pouvez demander une ordonnance de protection au juge aux affaires familiales même sans avoir porté plainte.",
+     "passage_officiel": "L’ordonnance peut être demandée au juge aux affaires familiales, même sans dépôt de plainte.",
+     "interet": 3,
+     "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/violences-conjugales-guide-preparer-son-depart-en-toute-securite",
+     "contexte": "intrafamiliales en cours. 1. Rendez-vous au commissariat ou en brigade de gendarmerie pour porter plainte (vous avez la possibilité de vous faire accompagner par la personne de votre choix). 2. Il existe des dispositifs de protection • Téléphone grave danger ; • Bracelet anti-rapprochement ; • Ordonnance de protection même sans dépôt de plainte. À savoir L’ordonnance peut être demandée au juge aux affaires familiales, même sans dépôt de plainte, et elle permet une protection rapide dans un délai de 24 heures à 6 jours. Pour plus de détails sur ces dispositifs, consultez notre fiche pratique sur Comment accompagner les victimes de violences conjugales ? 3. Anonymisez votre adresse Ne communiquez pas votre nouvelle adresse, ni votre numéro de téléphone lors du dépôt de plainte. Contactez la direction générale des Finances publiques (DGFiP), auprès du service des impôts ou par téléphone au "
+    }
+   ]
+  },
+  "fraude-carte-bancaire-que-faire": {
+   "modele": "qwen3.5-omni",
+   "sources": [
+    "https://www.service-public.gouv.fr/particuliers/vosdroits/F31324",
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/aide-support-perceval",
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/vol-coordonnees-bancaires"
+   ],
+   "titres": [
+    "Fraude à la carte bancaire",
+    "Besoin d’aide avec Perceval ?",
+    "Que faire en cas de vol de coordonnées bancaires ?"
+   ],
+   "trouvees": false,
+   "ecartees": 3,
+   "meme_sujet": true,
+   "contradictions": [
+    {
+     "phrase_guide": "La carte est perdue ou volée : Opposition, puis plainte.",
+     "passage_officiel": "Si vous êtes victime d'une fraude alors que vous n'avez plus votre carte bancaire, vous devez signaler le vol ou la perte de votre carte puis porter plainte.",
+     "phrase_corrigee": "Si la carte est perdue ou volée, déclarez d'abord le vol ou la perte, puis portez plainte.",
+     "gravite": 2,
+     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31324",
+     "contexte": " d'une fraude à la carte bancaire si vous réunissez toutes les conditions suivantes : Les coordonnées de votre carte bancaire ont été utilisées pour faire des achats en ligne Vous n'avez pas effectué l'achat (et il ne s'agit pas non plus de l'achat d'un autre utilisateur habituel de la carte) La carte bancaire est toujours en votre possession. Attention Si vous êtes victime d'une fraude alors que vous n'avez plus votre carte bancaire, vous devez signaler le vol ou la perte de votre carte, puis porter plainte contre les agissements. Généralement, vous êtes averti de la fraude dans les cas suivants : Vous remarquez sur votre relevé bancaire des achats en ligne dont vous n'êtes pas à l'origine Vous avez reçu un code de confirmation sur votre téléphone pour un achat que vous n'avez pas fait Vous avez été averti par votre banque d'une tentative d'utilisation frauduleuse de votre carte bancair",
+     "confirmee": false
+    }
+   ],
+   "manques": [],
+   "questions": []
+  }
+ },
+ "echecs": {}
+}
