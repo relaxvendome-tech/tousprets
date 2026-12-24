@@ -286,7 +286,7 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px soli
 .tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 var(--s6);border:1px solid var(--border);border-radius:var(--r);background:var(--surface);box-shadow:var(--sh-1)}
 .tscroll:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .tscroll>table{margin:0;border:0;border-radius:0;box-shadow:none}
-main table{width:100%;border-collapse:collapse;font-size:.9375rem;line-height:1.45;font-variant-numeric:tabular-nums}
+main table{width:100%;border-collapse:collapse;font-size:.9375rem;line-height:1.45}
 main th,main td{padding:var(--s3) var(--s4);text-align:left;vertical-align:top;border-bottom:1px solid var(--border)}
 main thead th{background:var(--alt);color:var(--text);font-weight:700;font-size:.8125rem;letter-spacing:.02em;white-space:nowrap}
 main tbody tr:last-child>*{border-bottom:0}
@@ -314,7 +314,7 @@ main tbody tr:nth-child(even){background:color-mix(in srgb,var(--alt) 45%,transp
  background:var(--primary);color:#fff;font-weight:800;font-size:.9375rem;font-variant-numeric:tabular-nums}
 @media (prefers-color-scheme:dark){.essentiel li::before{color:#0B1322}}
 /* Partage */
-.share{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s3);margin:var(--s10) 0 0;padding:var(--s5) 0 0;border-top:1px solid var(--border)}
+.share{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s3);margin:var(--s10) 0 var(--s6);padding:var(--s5) 0 0;border-top:1px solid var(--border)}
 .share-t{margin:0!important;font-weight:700;font-size:.9375rem;color:var(--text)}
 .share-btn{display:inline-flex;align-items:center;gap:var(--s2);min-height:44px;padding:var(--s2) var(--s5);border-radius:var(--r-pill);
  border:1px solid var(--border);background:var(--surface);color:var(--primary);font:600 .9375rem/1.2 var(--sans);cursor:pointer;
@@ -671,7 +671,7 @@ a:hover{text-decoration-thickness:2px}
 .gcompl h2,#voir-aussi h2,.faq>h2{margin-top:0}
 .gcompl h2{font-size:var(--fs-h4)}
 .gcompl li{font-size:var(--fs-small)}
-#voir-aussi{border-top:1px solid var(--border);padding-top:var(--s6)}
+
 #voir-aussi h2{font-size:var(--fs-h3)}
 .gcards{gap:var(--s4)}
 .gcard,.gcard:hover{box-shadow:none;transform:none}
