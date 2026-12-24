@@ -1,0 +1,44 @@
+{
+ "id": "2026-12-24-g10",
+ "tests": [],
+ "plans": [],
+ "lectures": [
+  {
+   "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/habitation/cambriolage-reagir-limiter-risques",
+   "passages": [
+    "consultez notre démarche : Plainte en ligne → https://www.masecurite.interieur.gouv.fr/fr/demarches-en-ligne/plainte-en-ligne",
+    "dispositif Opération Tranquillité Vacances (OTV) → https://www.masecurite.interieur.gouv.fr/fr/demarches-en-ligne/operation-tranquillite-vacances",
+    "Porter plainte en ligne → https://plainte-en-ligne.masecurite.interieur.gouv.fr",
+    "démarche : L'Opération Tranquillité Vacances → https://www.masecurite.interieur.gouv.fr/fr/demarches-en-ligne/operation-tranquillite-vacances",
+    "La plainte en ligne → https://www.masecurite.interieur.gouv.fr/fr/demarches-en-ligne/plainte-en-ligne",
+    "L'Opération Tranquillité Vacances (OTV) → https://www.masecurite.interieur.gouv.fr/fr/demarches-en-ligne/operation-tranquillite-vacances"
+   ]
+  },
+  {
+   "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/securite-routiere-et-transport/delit-de-fuite",
+   "passages": [
+    "Accueil → https://www.masecurite.interieur.gouv.fr/fr",
+    "Trouver mon point d'accueil → https://www.masecurite.interieur.gouv.fr/fr/trouver-un-commissariat-une-gendarmerie",
+    "La plainte en ligne → https://www.masecurite.interieur.gouv.fr/fr/demarches-en-ligne/plainte-en-ligne"
+   ]
+  },
+  {
+   "url": "https://www.masecurite.interieur.gouv.fr/fr/demarches-en-ligne/plainte-en-ligne",
+   "signes": 7535,
+   "debut": " Plainte en ligne | Ma Sécurité EN CAS D’URGENCE , appelez le 17 ou le 112 . En cas de difficulté à parler ou entendre, accédez au site 114 banner-closing#close",
+   "passages": [
+    " Plainte en ligne | Ma Sécurité EN CAS D’URGENCE , appelez le 17 ou le 112 . En cas de difficulté à parler ou entendre, accédez au site 114 banner-closing#close\" title=\"Masquer le message\"> Masquer le message La plainte en ligne Ce dispositif permet aux victimes de porter plainte à distance via internet, à ",
+    "anner-closing#close\" title=\"Masquer le message\"> Masquer le message La plainte en ligne Ce dispositif permet aux victimes de porter plainte à distance via internet, à la suite d’une infraction contre des biens , dont l’auteur est inconnu . Ce service gratuit a pour objectif de faciliter le dépôt de plainte. Informations mises à jour le 23/12/2026 Partager la page Partager sur Twitter Partager sur LinkedIn Partager sur Facebook Partager par mail Copier dans le presse-papier Il s’agit de... Cette démarche gratuite permet de porter plainte directement en ligne, sans se déplacer au commissariat ou en bri"
+   ]
+  },
+  {
+   "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/habitation/demarchage-a-domicile-comment-reperer-arnaques",
+   "passages": [
+    "notre page tchat → https://www.masecurite.interieur.gouv.fr/fr/tchat-portuaire-police",
+    "Porter plainte en ligne → https://plainte-en-ligne.masecurite.interieur.gouv.fr",
+    "L'abus de faiblesse → https://www.service-public.gouv.fr/particuliers/vosdroits/F35140",
+    "Un modèle de document de rétractation pour un achat à distance → https://www.inc-conso.fr/content/le-vetement-commande-distance-ne-vous-convient-pas-vous-exercez-votre-droit-de-retractation"
+   ]
+  }
+ ]
+}
