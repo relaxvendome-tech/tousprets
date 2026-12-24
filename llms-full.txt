@@ -1362,7 +1362,7 @@ Préparer mon kit dans l'appli gratuite
 ## Sac d'urgence de la Croix-Rouge (Catakit) : contenu, avis et ce qu'il faut ajouter
 URL : https://tousprets.fr/sac-urgence-croix-rouge-catakit.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-24
 
-Le Catakit est un sac d'urgence lancé le 16 avril 2026 par la Croix-Rouge française et commercialisé par son partenaire GFAP France (Genuine First Aid) : 79,90 € en version solo, 149,90 € en version famille. Il contient de quoi se soigner, se protéger, se signaler et traiter l'eau, mais ni eau à boire, ni nourriture, ni vos papiers : ils sont à ajouter.
+Le Catakit est un sac d’urgence lancé le 16 avril 2026 par la Croix-Rouge française. Il est commercialisé par son partenaire GFAP France (Genuine First Aid). Il coûte 79,90 € en version solo et 149,90 € en version famille. Il contient de quoi se soigner, se protéger, se signaler et traiter l'eau, mais ni eau à boire, ni nourriture, ni vos papiers : ils sont à ajouter.
 
 Par l’éditeur de Tous prêts · Mis à jour le 24 décembre 2026
 
@@ -3736,7 +3736,7 @@ Conseils de l’UNICEF aux familles (en anglais)
 
 - Couper électricité et gaz si c'est sans danger
 
-- Garder papiers, médicaments et kit avec soi. Si les autorités demandent l'évacuation du logement, partez avec eux : si l'eau monte et menace votre sécurité sans chemin sûr pour partir, réfugiez-vous en hauteur et signalez-vous aux secours ; on ne revient pas chez soi sans autorisation.
+- Garder papiers, médicaments et kit avec soi. Si les autorités demandent l’évacuation du logement, partez avec eux. Si l’eau monte et menace votre sécurité sans chemin sûr pour partir, réfugiez-vous en hauteur. Signalez-vous aux secours. On ne revient pas chez soi sans autorisation.
 
 ### 🚫Ne jamais
 
@@ -3909,7 +3909,7 @@ Les Antilles (Guadeloupe et Martinique) présentent l'aléa sismique le plus él
 
 Que faire aux Antilles ou sur la côte après une forte secousse ?
 
-Si vous ressentez une secousse importante près du littoral, gagnez immédiatement un point haut à pied à l'intérieur des terres par précaution face au risque de tsunami. Ne prenez pas votre voiture : les routes côtières seront saturées et une voiture peut être emportée par le tsunami, alors que la marche vers les hauteurs est le moyen le plus fiable et le plus rapide.
+Si vous ressentez une secousse importante près du littoral, gagnez immédiatement un point haut à pied à l'intérieur des terres par précaution face au risque de tsunami. Ne prenez pas votre voiture. Les routes côtières seront saturées. Une voiture peut être emportée par le tsunami. La marche vers les hauteurs est le moyen le plus rapide et le plus fiable.
 
 ### Sources officielles
 
@@ -3953,7 +3953,7 @@ Par l’éditeur de Tous prêts · Mis à jour le 24 décembre 2026
 
 - Ne pas faire d'efforts aux heures les plus chaudes.
 
-- Ne jamais laisser un enfant, une personne âgée ou un animal dans une voiture. Dans un véhicule stationné au soleil, la température de l'habitacle peut devenir dangereuse en quelques minutes, même avec une vitre entrouverte : si vous voyez un enfant seul dans une voiture par forte chaleur, appelez immédiatement le 112 et suivez les instructions des secours pour le sortir au plus vite.
+- Ne jamais laisser un enfant, une personne âgée ou un animal dans une voiture. Dans un véhicule stationné au soleil, la température de l’habitacle peut devenir dangereuse. Ceci arrive en quelques minutes, même avec une vitre entrouverte. Si vous voyez un enfant seul dans une voiture par forte chaleur, appelez immédiatement le 112. Suivez les instructions des secours pour le sortir au plus vite.
 
 Sources officielles : Météo-France, ministère de la Santé, info.gouv.fr/risques. Vérifié le 23 novembre 2026. Notre méthode
 
@@ -4236,7 +4236,7 @@ Dans les départements exposés aux incendies de forêt et de végétation, le C
 
 ### Réflexes immédiats si un feu de forêt approche
 
-En cas de départ de feu ou d'alerte locale, agissez sans panique et ne prenez pas la route sans consigne d'évacuation des autorités : une voiture n'offre pas une protection suffisante face aux flammes et aux fumées.
+En cas de départ de feu ou d’alerte locale, agissez sans panique. Ne prenez pas la route sans consigne d’évacuation des autorités. Une voiture n’offre pas de protection suffisante face aux flammes et aux fumées.
 
 - Alertez et informez-vous : appelez le 18 ou le 112 (ou le 114 par SMS/visio si besoin) si le feu n'est pas encore signalé, puis suivez les consignes de la préfecture et la radio.
 
@@ -4836,7 +4836,7 @@ Si vous disposez de l'équipement nécessaire et maîtrisez son utilisation, com
 
 Repérez les objets visibles appartenant aux victimes et transmettez ces informations aux secours.
 
-Après le dégagement d'une personne ensevelie, vérifiez son état et sa respiration. Si elle est inconsciente et ne respire pas normalement, commencez immédiatement la réanimation cardio-pulmonaire et appliquez les instructions des secours. Le froid intense ne suffit pas à conclure au décès. Une victime d'avalanche peut être en hypothermie profonde avec une respiration et un pouls très difficiles à percevoir : poursuivez la réanimation jusqu'à l'arrivée des secours, en limitant les interruptions des compressions au strict nécessaire, et protégez la victime du froid. Appliquez les gestes de premiers secours nécessaires, protégez-la du froid et suivez les instructions du service d'urgence.
+Après le dégagement d'une personne ensevelie, vérifiez son état et sa respiration. Si elle est inconsciente et ne respire pas normalement, commencez immédiatement la réanimation cardio-pulmonaire et appliquez les instructions des secours. Le froid intense ne suffit pas à conclure au décès. Une victime d’avalanche peut être en hypothermie profonde. Sa respiration et son pouls sont très difficiles à percevoir. Poursuivez la réanimation jusqu’à l’arrivée des secours. Limitez les interruptions des compressions au strict nécessaire. Protégez la victime du froid. Appliquez les gestes de premiers secours nécessaires, protégez-la du froid et suivez les instructions du service d'urgence.
 
 La recherche et la prise en charge d'une victime d'avalanche nécessitent des compétences spécifiques. Aucun guide écrit ne remplace un entraînement pratique régulier.
 
@@ -5383,7 +5383,7 @@ Tapez votre adresse sur le site public Géorisques : il indique les risques conn
 
 - Se protéger sous un meuble solide ou près d'un mur porteur pendant la secousse, en s'éloignant des fenêtres et des objets qui peuvent tomber.
 
-- Après : sortir avec prudence, couper gaz et électricité. Ne coupez le gaz et l'électricité que si vous pouvez le faire sans danger, et ne rallumez rien avant un contrôle professionnel : après un séisme, une fuite de gaz peut provoquer une explosion au premier interrupteur actionné.
+- Après : sortir avec prudence, couper gaz et électricité. Ne coupez le gaz et l’électricité que si vous pouvez le faire sans danger. Ne rallumez rien avant un contrôle professionnel. Après un séisme, une fuite de gaz peut provoquer une explosion. Cela arrive au premier interrupteur actionné.
 
 - Ne pas prendre l'ascenseur
 
@@ -9251,7 +9251,7 @@ Surpression | onde de choc d'une explosion | lésions des tympans et des poumons
 
 Toxique | nuage de gaz ou de fumées | par inhalation, contact avec la peau ou les yeux, ou ingestion
 
-Selon Géorisques, les effets peuvent porter jusqu'à plusieurs dizaines de kilomètres. La France compte environ 1 300 établissements Seveso, dont près de 700 « seuil haut » et environ 600 « seuil bas », classés selon les quantités de substances dangereuses qu’ils stockent ; la liste officielle est consultable sur Georisques. Deux repères : l'explosion de l'usine AZF à Toulouse en 2001 (31 morts) et les incendies de Lubrizol et Normandie Logistique à Rouen en 2019. Source : Géorisques.
+Selon Géorisques, les effets peuvent porter jusqu'à plusieurs dizaines de kilomètres. La France compte environ 1 300 établissements Seveso. Près de 700 sont « seuil haut » et environ 600 sont « seuil bas ». Ils sont classés selon les quantités de substances dangereuses qu’ils stockent. La liste officielle est consultable sur Georisques. Deux repères : l'explosion de l'usine AZF à Toulouse en 2001 (31 morts) et les incendies de Lubrizol et Normandie Logistique à Rouen en 2019. Source : Géorisques.
 
 ### Comment êtes-vous alerté ?
 
@@ -9369,11 +9369,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Que faire en cas de pic de pollution de l'air ?
-URL : https://tousprets.fr/pollution-air-pic-pollution-que-faire.html · Rubrique : Risques technologiques et menaces · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/pollution-air-pic-pollution-que-faire.html · Rubrique : Risques technologiques et menaces · Mis à jour : 2026-12-24
 
 Lors d'un épisode de pollution atmosphérique, adaptez vos activités physiques et vos déplacements aux recommandations sanitaires locales. Les personnes vulnérables doivent être particulièrement attentives aux symptômes respiratoires ou cardiaques. Continuez à aérer votre logement, évitez les sources de pollution intérieure et consultez les informations diffusées par les autorités compétentes.
 
-Mis à jour le 8 décembre 2026 Sources : Ministère chargé de la Santé ; Ministère chargé de la Transition écologique ; Santé publique France ; Associations agréées de surveillance de la qualité de l'air
+Mis à jour le 24 décembre 2026 Sources : Ministère chargé de la Santé ; Ministère chargé de la Transition écologique ; Santé publique France ; Associations agréées de surveillance de la qualité de l'air
 
 ### L'essentiel
 
@@ -9439,7 +9439,7 @@ Les recommandations varient selon le polluant, le niveau de pollution et votre �
 
 - Reportez les activités physiques intenses lorsqu'un niveau d'alerte le justifie.
 
-- En cas de pollution à l'ozone, tenez compte des périodes de la journée où les concentrations sont les plus élevées. L'ozone se forme sous l'effet du soleil à partir des polluants émis par le trafic et l'industrie : les concentrations maximales surviennent l'après-midi et en début de soirée, entre 14 h et 20 h en été, et il est préférable de pratiquer une activité physique le matin.
+- En cas de pollution à l'ozone, tenez compte des périodes de la journée où les concentrations sont les plus élevées. L’ozone se forme sous l’effet du soleil. Il provient des polluants émis par le trafic et l’industrie. Les concentrations maximales d’ozone surviennent l’après-midi et en début de soirée, entre 14 h et 20 h en été. Il est préférable de pratiquer une activité physique le matin.
 
 Les personnes présentant des difficultés respiratoires ou cardiaques doivent suivre les recommandations spécifiques aux populations vulnérables et demander conseil à leur médecin en cas de doute.
 
@@ -9473,7 +9473,7 @@ Lors d'un épisode ordinaire de pollution atmosphérique, les autorités sanitai
 
 - Entretenez les équipements de chauffage et de ventilation.
 
-Il faut distinguer un pic de pollution atmosphérique d'une alerte provoquée par un accident industriel ou un incendie proche. Un nuage toxique lié à un accident industriel impose la mise à l'abri (fermeture des portes et fenêtres, arrêt de la ventilation), alors que la pollution atmosphérique ordinaire ne nécessite pas de confiner : appliquer l'une à la place de l'autre peut aggraver l'exposition. Dans ces situations particulières, les autorités peuvent demander de fermer les ouvertures et d'interrompre la ventilation.
+Il faut distinguer un pic de pollution atmosphérique d'une alerte provoquée par un accident industriel ou un incendie proche. Un nuage toxique lié à un accident industriel impose la mise à l’abri. Il faut fermer les portes et fenêtres, arrêter la ventilation. La pollution atmosphérique ordinaire ne nécessite pas de confiner. Appliquer l’une à la place de l’autre peut aggraver l’exposition. Dans ces situations particulières, les autorités peuvent demander de fermer les ouvertures et d'interrompre la ventilation.
 
 Les consignes spécifiques de mise à l'abri priment alors sur les recommandations générales concernant l'aération quotidienne.
 
@@ -9710,7 +9710,7 @@ Le kit d'urgence recommandé par les pouvoirs publics peut être utile lors de d
 
 Si des violences se produisent à proximité de votre logement, éloignez-vous des ouvertures exposées et évitez de sortir pour observer les événements.
 
-En cas d'incendie menaçant votre habitation, appliquez les consignes de sécurité incendie. Si le feu est à l'extérieur et que les fumées envahissent votre logement, fermez portes et fenêtres, calfeutrez les bas de porte avec des linges humides et signalez votre présence aux secours par la fenêtre ou par téléphone ; ne descendez pas dans un hall envahi par les fumées. Le maintien à domicile ne doit jamais vous conduire à rester dans un bâtiment dangereux.
+En cas d'incendie menaçant votre habitation, appliquez les consignes de sécurité incendie. Si le feu est à l’extérieur et que les fumées envahissent votre logement, fermez portes et fenêtres. Calfeutrez les bas de porte avec des linges humides. Signalez votre présence aux secours par la fenêtre ou par téléphone. Ne descendez pas dans un hall envahi par les fumées. Le maintien à domicile ne doit jamais vous conduire à rester dans un bâtiment dangereux.
 
 Ne cherchez pas à intervenir directement dans un affrontement. Signalez les dangers immédiats aux services compétents depuis un emplacement sûr.
 
@@ -12499,7 +12499,7 @@ Certains bateaux de plaisance, surtout ceux de grande croisière, sont équipés
 
 ### Quand l'eau revient
 
-- Laissez couler l'eau froide quelques minutes, jusqu'à ce qu'elle soit claire. Si un avis « eau à ne pas consommer » a été émis, l'eau du robinet reste impropre même après avoir coulé : ne la buvez pas et ne l'utilisez pas pour les biberons avant la levée officielle de l'avis par l'ARS ou la mairie.
+- Laissez couler l'eau froide quelques minutes, jusqu'à ce qu'elle soit claire. Si un avis "eau à ne pas consommer" a été émis, l’eau du robinet reste impropre. Cela reste vrai même après avoir coulé. Ne la buvez pas. Ne l’utilisez pas pour les biberons avant la levée officielle de l’avis par l’ARS ou la mairie.
 
 - Une eau un peu trouble ou blanchâtre au retour est fréquente. Si elle reste colorée ou a un goût inhabituel, appelez le service des eaux.
 
@@ -14990,7 +14990,7 @@ Une coupure électrique continue de quatorze jours serait une hypothèse extrêm
 
 ### J+30 – un mois : un retour incomplet à la normale
 
-Une grande partie des services peut avoir retrouvé un fonctionnement habituel, avec des perturbations résiduelles ; les retards de soins peuvent durer des mois, les dossiers administratifs et les sinistres s'accumulent, et certaines personnes gardent troubles du sommeil, anxiété et difficultés financières. Le retour du courant n'est qu'une étape de la sortie de crise.
+Une grande partie des services peut avoir retrouvé un fonctionnement habituel. Des perturbations résiduelles subsistent. Les retards de soins peuvent durer des mois. Les dossiers administratifs et les sinistres s’accumulent. Certaines personnes gardent troubles du sommeil, anxiété et difficultés financières. Le retour du courant n'est qu'une étape de la sortie de crise.
 
 ### Quels services tiennent, et combien de temps ?
 
@@ -15128,7 +15128,7 @@ Le guide public « Tous responsables » recommande de pouvoir tenir 72 heures, a
 
 Une cyberattaque a-t-elle déjà coupé le courant ?
 
-Oui. En décembre 2015, une attaque contre des distributeurs d’électricité d’Europe de l’Est a privé environ 225 000 clients de courant pendant une à six heures, puis le réseau a fonctionné en mode dégradé pendant des semaines.
+Oui. En décembre 2015, une attaque a visé des distributeurs d’électricité d’Europe de l’Est. Elle a privé environ 225 000 clients de courant pendant une à six heures. Ensuite, le réseau a fonctionné en mode dégradé pendant des semaines.
 
 Préparer mon kit dans l'appli gratuite
 
@@ -15197,7 +15197,7 @@ Consultez les informations diffusées par votre établissement financier et les 
 
 Lorsqu'un terminal refuse une transaction, demandez au commerçant si un autre moyen de paiement peut être utilisé.
 
-- Utilisez des espèces lorsque vous en disposez. Si un terminal est en panne, demandez au commerçant de vous délivrer un reçu manuscrit daté et signé : un reçu reste votre meilleure preuve en cas de contestation ultérieure d'un paiement en espèces, et un commerçant peut exiger l'appoint pour limiter la monnaie à rendre.
+- Utilisez des espèces lorsque vous en disposez. Si un terminal est en panne, demandez au commerçant de vous délivrer un reçu manuscrit daté et signé. Un reçu reste votre meilleure preuve en cas de contestation ultérieure d’un paiement en espèces. Un commerçant peut exiger l’appoint pour limiter la monnaie à rendre.
 
 - Essayez une autre carte si le problème semble limité à votre établissement bancaire.
 
@@ -15229,7 +15229,7 @@ Selon Service Public et la Banque de France :
 
 - Des restrictions particulières peuvent s'appliquer pour des raisons légales ou de sécurité.
 
-- Le paiement en espèces à un professionnel est généralement plafonné à 1 000 euros pour une personne fiscalement domiciliée en France. Ce plafond est fixé par les articles L112-6 et D112-3 du Code monétaire et financier ; il ne limite pas la détention d'espèces, seulement leur usage pour régler un professionnel ; au guichet des finances publiques, le paiement en espèces est plafonné à 300 €.
+- Le paiement en espèces à un professionnel est généralement plafonné à 1 000 euros pour une personne fiscalement domiciliée en France. Ce plafond est fixé par les articles L112-6 et D112-3 du Code monétaire et financier. Il ne limite pas la détention d’espèces, seulement leur usage pour régler un professionnel. Au guichet des finances publiques, le paiement en espèces est plafonné à 300 €.
 
 Des exceptions au plafond existent notamment pour certaines personnes ne disposant pas d'un autre moyen de paiement.
 
@@ -20519,7 +20519,7 @@ Les chiens présentant certaines particularités anatomiques, les animaux âgés
 
 Les recommandations de la chaire bien-être animal de VetAgro Sup insistent notamment sur l'intérêt du refroidissement et de l'évaporation pendant la prise en charge.
 
-Ne recouvrez pas durablement l'animal de serviettes mouillées susceptibles de limiter la dissipation de chaleur. Mouillez plutôt l'animal à l'eau fraîche (jamais glacée) en insistant sur le ventre, les pattes et la tête, et placez-le devant un ventilateur : l'évaporation est le mécanisme de refroidissement le plus efficace, alors qu'une serviette mouillée posée sur le dos isole et empêche la chaleur de s'échapper.
+Ne recouvrez pas durablement l'animal de serviettes mouillées susceptibles de limiter la dissipation de chaleur. Mouillez plutôt l’animal à l’eau fraîche, jamais glacée. Insistez sur le ventre, les pattes et la tête. Placez-le devant un ventilateur. L’évaporation est le mécanisme de refroidissement le plus efficace, contrairement à une serviette mouillée posée sur le dos qui isole et empêche la chaleur de s’échapper.
 
 Une amélioration apparente après le refroidissement ne dispense pas d'un examen vétérinaire. Des complications peuvent persister ou apparaître secondairement.
 
@@ -20624,7 +20624,7 @@ Plusieurs circonstances peuvent justifier cette intervention :
 
 - Une menace immédiate liée à la circulation routière.
 
-- Une montée rapide des eaux atteignant une victime accessible depuis un emplacement sûr. En cas de crue, ne vous engagez jamais à pied dans une zone inondée, même si la hauteur d'eau paraît faible : un adulte peut être emporté, et l'eau peut masquer des obstacles ou une chaussée effondrée.
+- Une montée rapide des eaux atteignant une victime accessible depuis un emplacement sûr. En cas de crue, ne vous engagez jamais à pied dans une zone inondée. Même si la hauteur d’eau paraît faible, un adulte peut être emporté. L’eau peut aussi masquer des obstacles ou une chaussée effondrée.
 
 - Un autre danger grave ne permettant pas d'attendre l'arrivée des secours.
 
@@ -20853,7 +20853,7 @@ Une compression menaçant directement la respiration peut nécessiter une interv
 
 - Ne tirez pas brutalement sur un membre coincé.
 
-- Ne posez pas préventivement un garrot dans le seul objectif d'éviter les complications d'un écrasement : le garrot n'a pas sa place dans la prévention du syndrome d'écrasement et peut aggraver l'ischémie ; réservez-le à une hémorragie de membre incontrôlable par compression directe.
+- Ne posez pas préventivement un garrot dans le seul objectif d’éviter les complications d’un écrasement. Le garrot n’a pas sa place dans la prévention du syndrome d’écrasement. Il peut aggraver l’ischémie. Réservez-le à une hémorragie de membre incontrôlable par compression directe.
 
 - Ne retardez pas un geste vital réalisable en sécurité.
 
@@ -20877,7 +20877,7 @@ Lorsque la victime peut être atteinte sans danger, recherchez en priorité les 
 
 - Surveillez en permanence sa conscience et sa respiration. Rappelez immédiatement les secours en cas d'aggravation.
 
-Si la victime perd connaissance, vérifiez immédiatement sa respiration. Si elle respire normalement après un traumatisme, laissez-la sur le dos, maintenez ses voies aériennes dégagées et surveillez en permanence ; si elle ne respire pas normalement et qu'elle est accessible en sécurité, commencez immédiatement une RCP et faites apporter un défibrillateur. Si elle vomit ou régurgite, tournez-la sur le côté en préservant autant que possible l'alignement tête-cou-tronc. Suivez les instructions des secours.
+Si la victime perd connaissance, vérifiez immédiatement sa respiration. Si elle respire normalement après un traumatisme, laissez-la sur le dos. Maintenez ses voies aériennes dégagées et surveillez-la en permanence. Si elle ne respire pas normalement et qu’elle est accessible en sécurité, commencez immédiatement une RCP. Faites apporter un défibrillateur. Si elle vomit ou régurgite, tournez-la sur le côté en préservant autant que possible l'alignement tête-cou-tronc. Suivez les instructions des secours.
 
 Ne donnez ni nourriture ni boisson sans instruction médicale lorsqu'une blessure grave est suspectée.
 
@@ -20932,11 +20932,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Que faire lorsqu'une personne se trouve dans une eau potentiellement électrifiée ?
-URL : https://tousprets.fr/accident-baignade-electrique-eau-inondee.html · Rubrique : Gestes de premiers secours · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/accident-baignade-electrique-eau-inondee.html · Rubrique : Gestes de premiers secours · Mis à jour : 2026-12-24
 
 Si une personne se trouve dans une eau potentiellement électrifiée, ne la touchez pas et n'entrez pas dans l'eau. Coupez l'alimentation uniquement depuis un emplacement sûr et sec, et faites immédiatement appeler le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler). Attendez la sécurisation électrique avant d'intervenir.
 
-Mis à jour le 8 décembre 2026 Sources : Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises ; Institut national de recherche et de sécurité ; Enedis
+Mis à jour le 24 décembre 2026 Sources : Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises ; Institut national de recherche et de sécurité ; Enedis
 
 ### L'essentiel
 
@@ -21032,7 +21032,7 @@ N'intervenez auprès de la victime que lorsque le danger électrique a été sup
 
 Si une noyade est associée à l'accident électrique, signalez-le immédiatement aux secours. Les insufflations revêtent une importance particulière dans la réanimation d'une victime de noyade.
 
-Une victime consciente peut présenter des brûlures électriques ou des complications cardiaques sans lésion extérieure importante : après une électrisation avérée ou suspectée, appelez le 15 ou le 112 pour une évaluation médicale, même si la victime semble aller bien, et surveillez toute douleur thoracique ou trouble de conscience.
+Une victime consciente peut avoir des brûlures électriques ou des complications cardiaques sans lésion extérieure importante. Après une électrisation avérée ou suspectée, appelez le 15 ou le 112 pour une évaluation médicale. Appelez même si la victime semble aller bien. Surveillez toute douleur thoracique ou trouble de conscience.
 
 Maintenez la personne au repos, protégez-la du refroidissement et surveillez l'apparition de douleurs thoraciques, de difficultés respiratoires ou de troubles de la conscience.
 
@@ -23071,7 +23071,7 @@ Toute morsure de serpent nécessite un avis médical urgent, même lorsque la vi
 
 - Installez la personne allongée, rassurez-la et limitez ses mouvements.
 
-- Immobilisez le membre atteint sans appliquer de compression. Placez le membre mordu au repos et au-dessous du niveau du cœur si possible, et ne posez ni garrot, ni glace, ni ventouse : un garrot concentre le venin dans le membre et peut provoquer une nécrose, tandis que la glace aggrave les lésions tissulaires.
+- Immobilisez le membre atteint sans appliquer de compression. Placez le membre mordu au repos et au-dessous du niveau du cœur si possible. Ne posez ni garrot, ni glace, ni ventouse. Un garrot concentre le venin dans le membre. Il peut provoquer une nécrose. La glace aggrave les lésions tissulaires.
 
 - Retirez les bijoux, chaussures ou accessoires susceptibles de serrer la zone lorsqu’elle gonflera.
 
@@ -23270,7 +23270,7 @@ Interrompez la compression si des fourmillements, une coloration anormale, une d
 
 Ces mesures destinées à une entorse ne doivent pas être appliquées indistinctement à une fracture déplacée ou à une luxation manifeste.
 
-En cas de doute sur la nature de la blessure, privilégiez l'immobilité et demandez un avis médical. Chez l'enfant, une douleur articulaire après un traumatisme même minime peut correspondre à une fracture du cartilage de croissance, qui ne se voit pas toujours sur une radiographie standard : un avis médical est nécessaire, et l'immobilisation doit être maintenue jusqu'à l'examen.
+En cas de doute sur la nature de la blessure, privilégiez l'immobilité et demandez un avis médical. Chez l’enfant, une douleur articulaire après un traumatisme même minime est suspecte. Elle peut correspondre à une fracture du cartilage de croissance. Cette fracture ne se voit pas toujours sur une radiographie standard. Un avis médical est nécessaire, l’immobilisation doit être maintenue jusqu’à l’examen.
 
 Les médicaments antalgiques peuvent nécessiter des précautions en fonction de l'âge, des traitements habituels et des maladies associées. Demandez conseil au pharmacien et respectez les indications de la notice.
 
@@ -23664,7 +23664,7 @@ Une infection peut se développer secondairement, même après un nettoyage init
 
 Une plaie présentant des signes d'infection doit être examinée rapidement par un professionnel de santé.
 
-Les personnes diabétiques, immunodéprimées ou atteintes de troubles circulatoires nécessitent une vigilance particulière. Une petite blessure du pied chez une personne diabétique peut notamment nécessiter des soins spécifiques. Le pied diabétique est exposé à une perte de sensibilité et à une mauvaise circulation : une plaie même minime peut s'infecter, s'étendre et évoluer vers une amputation, et doit être examinée dans la journée par un professionnel de santé.
+Les personnes diabétiques, immunodéprimées ou atteintes de troubles circulatoires nécessitent une vigilance particulière. Une petite blessure du pied chez une personne diabétique peut notamment nécessiter des soins spécifiques. Le pied diabétique est exposé à une perte de sensibilité et à une mauvaise circulation. Une plaie même minime peut s’infecter, s’étendre et évoluer vers une amputation. Cette plaie doit être examinée dans la journée par un professionnel de santé.
 
 Une infection accompagnée d'une confusion, d'une difficulté respiratoire, de marbrures ou d'un malaise important peut révéler une complication générale grave, notamment un sepsis.
 
@@ -24543,7 +24543,7 @@ Après une blessure, le professionnel de santé évalue simultanément les carac
 
 Lorsqu'une protection vaccinale est insuffisante ou inconnue, une injection de vaccin peut être nécessaire. Pour une plaie majeure ou susceptible d'avoir été contaminée par des germes d'origine tellurique, des immunoglobulines humaines antitétaniques sont indiquées en complément du vaccin lorsque la vaccination n'est pas à jour.
 
-Ces immunoglobulines apportent une protection immédiate temporaire. Elles sont indiquées pour les plaies majeures ou tetanigènes chez une personne non ou mal vaccinée, en association avec une dose de vaccin : l'immunité passive dure environ 3 à 4 semaines, le temps que la vaccination produise ses propres anticorps. Elles ne remplacent pas la vaccination nécessaire à une protection durable.
+Ces immunoglobulines apportent une protection immédiate temporaire. Elles sont indiquées pour les plaies majeures ou tétanigènes. Cela concerne une personne non ou mal vaccinée, en association avec une dose de vaccin. L’immunité passive dure environ 3 à 4 semaines. C’est le temps que la vaccination produise ses propres anticorps. Elles ne remplacent pas la vaccination nécessaire à une protection durable.
 
 N'attendez pas l'apparition de symptômes pour faire évaluer une plaie à risque. La prévention doit être organisée rapidement après la blessure. Ne supposez pas que votre vaccination est à jour sans vérifier vos documents médicaux.
 
@@ -25090,7 +25090,7 @@ Les symptômes d'une inhalation de fumées peuvent varier selon la durée de l'e
 
 - Convulsions ou perte de connaissance.
 
-Un gonflement des voies respiratoires peut apparaître progressivement après l'exposition. Une voix rauque, une toux, un stridor ou une difficulté à avaler dans les heures qui suivent l'incendie signale une atteinte des voies aériennes supérieures : c'est une urgence qui peut évoluer vers une obstruction complète, et tout patient ayant inhalé des fumées doit être surveillé au moins 24 heures. Une personne initialement capable de parler et de respirer peut donc présenter une aggravation ultérieure.
+Un gonflement des voies respiratoires peut apparaître progressivement après l'exposition. Une voix rauque, une toux, un stridor ou une difficulté à avaler dans les heures suivant l’incendie signale une atteinte des voies aériennes supérieures. C’est une urgence qui peut évoluer vers une obstruction complète. Tout patient ayant inhalé des fumées doit être surveillé au moins 24 heures. Une personne initialement capable de parler et de respirer peut donc présenter une aggravation ultérieure.
 
 Lorsque plusieurs occupants d'un même lieu présentent des maux de tête, des nausées ou des malaises, une intoxication au monoxyde de carbone doit notamment être suspectée.
 
@@ -27339,11 +27339,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Comment réagir devant une fièvre chez l'adulte ou l'enfant ?
-URL : https://tousprets.fr/fievre-adulte-enfant-mesures-surveillance.html · Rubrique : Urgences médicales · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/fievre-adulte-enfant-mesures-surveillance.html · Rubrique : Urgences médicales · Mis à jour : 2026-12-24
 
 En cas de fièvre, surveillez l'état général, favorisez une hydratation adaptée et évitez de couvrir excessivement la personne. Une fièvre avant trois mois nécessite une consultation urgente. En présence de troubles de la conscience, de difficultés respiratoires ou de taches violacées, appelez le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
-Mis à jour le 8 décembre 2026 Sources : Assurance Maladie – Fièvre de l'enfant et mesure de la température ; Haute Autorité de santé ; Agence nationale de sécurité du médicament et des produits de santé
+Mis à jour le 24 décembre 2026 Sources : Assurance Maladie – Fièvre de l'enfant et mesure de la température ; Haute Autorité de santé ; Agence nationale de sécurité du médicament et des produits de santé
 
 ### L'essentiel
 
@@ -27413,7 +27413,7 @@ Lorsqu'aucun signe grave n'est présent, les mesures de confort permettent gén�
 
 Chez le nourrisson, privilégiez son alimentation lactée habituelle et poursuivez l'allaitement lorsqu'il est possible.
 
-Ne cherchez pas à faire diminuer brutalement la température avec des bains froids, des applications de glace ou de l'alcool sur la peau. Ces méthodes provoquent une vasoconstriction réflexe qui empêche la déperdition de chaleur et peuvent déclencher des frissons, qui augmentent la température centrale : privilégiez le retrait des couvertures excessives, une pièce à température modérée et une hydratation régulière. Ces méthodes peuvent provoquer un inconfort important et des effets indésirables.
+Ne cherchez pas à faire diminuer brutalement la température avec des bains froids, des applications de glace ou de l'alcool sur la peau. Ces méthodes provoquent une vasoconstriction réflexe qui empêche la déperdition de chaleur. Elles peuvent aussi déclencher des frissons qui augmentent la température centrale. Privilégiez alors le retrait des couvertures excessives. Privilégiez aussi une pièce à température modérée et une hydratation régulière. Ces méthodes peuvent provoquer un inconfort important et des effets indésirables.
 
 La prise en charge d'une fièvre infectieuse vise principalement à améliorer le confort de la personne. Il n'est pas nécessaire de normaliser systématiquement sa température.
 
@@ -27443,7 +27443,7 @@ Les anti-inflammatoires non stéroïdiens, notamment l'ibuprofène et le kétopr
 
 Ne donnez pas d'aspirine à un enfant sans prescription médicale. N'alternez pas systématiquement plusieurs médicaments contre la fièvre.
 
-Une baisse de la température après un médicament ne permet pas d'exclure une infection grave. Le paracétamol masque la fièvre sans traiter l'infection sous-jacente : si l'état général reste altéré (somnolence, refus de boire, gêne respiratoire) malgré la baisse de température, la consultation reste urgente, et ne retardez jamais l'appel aux secours pour attendre l'effet du médicament. Ne retardez jamais une consultation nécessaire pour attendre son effet. Une consultation est notamment nécessaire si la fièvre persiste plus de deux jours chez un enfant de moins de deux ans, plus de trois jours chez un enfant plus âgé, ou réapparaît après avoir disparu depuis plus de 24 heures.
+Une baisse de la température après un médicament ne permet pas d'exclure une infection grave. Le paracétamol masque la fièvre sans traiter l’infection sous-jacente. Si l’état général reste altéré (somnolence, refus de boire, gêne respiratoire) malgré la baisse de température, la consultation est urgente. Ne retardez jamais l’appel aux secours pour attendre l’effet du médicament. Ne retardez jamais une consultation nécessaire pour attendre son effet. Une consultation est notamment nécessaire si la fièvre persiste plus de deux jours chez un enfant de moins de deux ans, plus de trois jours chez un enfant plus âgé, ou réapparaît après avoir disparu depuis plus de 24 heures.
 
 ### Reconnaître les signes d'alerte chez l'adulte et l'enfant
 
@@ -27787,7 +27787,7 @@ Faites appeler le 15, le 18 ou le 112, notamment dans les situations suivantes :
 
 - Il s'agit d'une première crise connue ou les circonstances sont inconnues.
 
-- Les convulsions atteignent cinq minutes sans s'interrompre. Au-delà de cinq minutes, on parle d'état de mal épileptique : c'est une urgence médicale qui expose à des séquelles neurologiques et à une détresse respiratoire, et qui nécessite un traitement médicamenteux pour interrompre la crise.
+- Les convulsions atteignent cinq minutes sans s'interrompre. Au-delà de cinq minutes, on parle d’état de mal épileptique. C’est une urgence médicale. Elle expose à des séquelles neurologiques et à une détresse respiratoire. Elle nécessite un traitement médicamenteux pour interrompre la crise.
 
 - Plusieurs crises surviennent successivement sans récupération entre elles.
 
@@ -28427,11 +28427,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Comment reconnaître un sepsis et réagir devant une infection qui s'aggrave ?
-URL : https://tousprets.fr/sepsis-infection-grave-signes-alerte.html · Rubrique : Urgences médicales · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/sepsis-infection-grave-signes-alerte.html · Rubrique : Urgences médicales · Mis à jour : 2026-12-24
 
 Une infection accompagnée d'une confusion, d'une respiration anormalement rapide, de marbrures ou d'une dégradation importante de l'état général peut révéler un sepsis. Cette urgence nécessite une prise en charge médicale rapide. Faites immédiatement appeler le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
-Mis à jour le 8 décembre 2026 Sources : Haute Autorité de santé ; Société de réanimation de langue française ; Société française de médecine d'urgence ; Société française de pédiatrie
+Mis à jour le 24 décembre 2026 Sources : Haute Autorité de santé ; Société de réanimation de langue française ; Société française de médecine d'urgence ; Société française de pédiatrie
 
 ### L'essentiel
 
@@ -28533,7 +28533,7 @@ Chez les jeunes enfants, une infection grave peut se manifester de manière diff
 
 Ces taches peuvent correspondre à un purpura. Lorsqu'elles apparaissent dans un contexte fébrile ou de dégradation de l'état général, appelez immédiatement les secours.
 
-Selon les recommandations françaises de janvier 2025, toute fièvre chez un nouveau-né de moins d'un mois nécessite une évaluation hospitalière sans délai. Une fièvre est définie par une température rectale supérieure ou égale à 38 °C : n'attendez pas l'apparition d'autres signes, car une infection bactérienne grave peut se manifester uniquement par une fièvre chez le nouveau-né. Chez un nourrisson âgé d'un à trois mois, un avis médical doit être obtenu dans les six heures, plus rapidement si des signes préoccupants sont présents. Une fièvre isolée chez un nourrisson de 1 à 3 mois nécessite une évaluation médicale en urgence, avec des examens complémentaires (prise de sang, analyse d'urines) : ne vous contentez pas d'un antipyrétique qui ferait baisser la température sans traiter l'infection.
+Selon les recommandations françaises de janvier 2025, toute fièvre chez un nouveau-né de moins d'un mois nécessite une évaluation hospitalière sans délai. Une fièvre est définie par une température rectale supérieure ou égale à 38 °C : n'attendez pas l'apparition d'autres signes, car une infection bactérienne grave peut se manifester uniquement par une fièvre chez le nouveau-né. Chez un nourrisson âgé d'un à trois mois, un avis médical doit être obtenu dans les six heures, plus rapidement si des signes préoccupants sont présents. Une fièvre isolée chez un nourrisson de 1 à 3 mois nécessite une évaluation médicale en urgence. Des examens complémentaires sont requis : prise de sang, analyse d’urines. Ne vous contentez pas d’un antipyrétique. Il ferait baisser la température sans traiter l’infection.
 
 En cas d'indisponibilité d'un médecin, contactez le 15 afin d'organiser une orientation adaptée. N'attendez pas l'apparition de tous les symptômes pour demander une aide médicale.
 
@@ -28557,7 +28557,7 @@ Un sepsis suspecté nécessite une évaluation médicale urgente. Les traitement
 
 Ne commencez pas une antibiothérapie à partir de médicaments restant d'une ancienne prescription. Une exception peut concerner les personnes disposant d'un protocole médical anticipé spécifique à leur situation : celui-ci doit être respecté précisément, parallèlement à l'alerte.
 
-N'utilisez pas d'aspirine ou d'anti-inflammatoires pour tenter de prévenir un sepsis. Les anti-inflammatoires peuvent masquer les signes d'infection et favoriser une aggravation, et l'aspirine augmente le risque hémorragique en cas de choc septique : seul le paracétamol peut être utilisé contre la fièvre, et il ne remplace jamais l'évaluation médicale. Ne retardez pas non plus l'évaluation médicale pour faire diminuer la fièvre.
+N'utilisez pas d'aspirine ou d'anti-inflammatoires pour tenter de prévenir un sepsis. Les anti-inflammatoires peuvent masquer les signes d'infection. Ils peuvent aussi favoriser une aggravation. L'aspirine augmente le risque hémorragique en cas de choc septique. Seul le paracétamol peut être utilisé contre la fièvre. Il ne remplace jamais l'évaluation médicale. Ne retardez pas non plus l'évaluation médicale pour faire diminuer la fièvre.
 
 Si la victime perd connaissance, vérifiez immédiatement sa respiration. En l'absence de respiration normale, commencez une réanimation cardio-pulmonaire et faites apporter un défibrillateur.
 
@@ -29517,7 +29517,7 @@ Les gestes barrières limitent la transmission des virus respiratoires. Ils sont
 
 - Saluez sans serrer la main ni embrasser, et limitez les rassemblements.
 
-- Portez un masque lorsque les autorités le recommandent, en particulier si vous avez des symptômes ou si vous êtes en contact avec des personnes fragiles. Un masque chirurgical suffit pour se protéger et protéger les autres dans la vie courante ; les masques FFP2 sont réservés aux situations d'exposition prolongée ou aux soignants, et un masque humide ou souillé doit être remplacé immédiatement.
+- Portez un masque lorsque les autorités le recommandent, en particulier si vous avez des symptômes ou si vous êtes en contact avec des personnes fragiles. Un masque chirurgical suffit pour se protéger et protéger les autres dans la vie courante. Les masques FFP2 sont réservés aux situations d’exposition prolongée ou aux soignants. Un masque humide ou souillé doit être remplacé immédiatement.
 
 Un masque doit couvrir le nez et la bouche et être manipulé avec des mains propres. Un masque jetable ne se lave pas et ne se réutilise pas.
 
@@ -29533,7 +29533,7 @@ Dès l'apparition de symptômes évocateurs, même légers, limitez vos contacts
 
 - Surveillez votre température et l'évolution de vos symptômes.
 
-- Ne prenez pas d'antibiotiques de votre propre initiative : ils n'agissent pas sur les virus. Ils détruisent la flore intestinale protectrice et favorisent l'émergence de bactéries résistantes, ce qui peut rendre une infection ultérieure plus difficile à traiter ; seul un médecin peut juger si une surinfection bactérienne justifie une prescription.
+- Ne prenez pas d'antibiotiques de votre propre initiative : ils n'agissent pas sur les virus. Ils détruisent la flore intestinale protectrice. Ils favorisent l’émergence de bactéries résistantes. Cela peut rendre une infection ultérieure plus difficile à traiter. Seul un médecin peut juger si une surinfection bactérienne justifie une prescription.
 
 Si vous avez été en contact avec une personne malade, appliquez rigoureusement les gestes barrières et demandez conseil à votre médecin traitant en cas de doute. Pendant une épidémie importante, les autorités peuvent préciser des règles d'isolement : respectez-les.
 
@@ -33600,11 +33600,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Que faire lorsqu'un nourrisson de moins de trois mois a de la fièvre ?
-URL : https://tousprets.fr/fievre-nourrisson-moins-trois-mois.html · Rubrique : Bébés et enfants · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/fievre-nourrisson-moins-trois-mois.html · Rubrique : Bébés et enfants · Mis à jour : 2026-12-24
 
 Une température corporelle de 38 °C ou plus chez un nourrisson de moins de trois mois nécessite une consultation médicale urgente, même si le bébé semble aller bien. En présence de signes graves ou d'un accès impossible aux soins, appelez le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
-Mis à jour le 8 décembre 2026 Sources : Assurance Maladie ; Haute Autorité de santé ; Collège national des pédiatres universitaires
+Mis à jour le 24 décembre 2026 Sources : Assurance Maladie ; Haute Autorité de santé ; Collège national des pédiatres universitaires
 
 ### L'essentiel
 
@@ -33652,7 +33652,7 @@ Chez un bébé de moins de trois mois, n'attendez pas que la température atteig
 
 ### Comment mesurer correctement la température du nourrisson ?
 
-Disposez si possible d'un thermomètre électronique adapté à l'âge de l'enfant. Une mesure fiable permet de communiquer des informations utiles au professionnel de santé. Ne donnez aucun médicament à un nouveau-né sans avis médical et ne retardez pas son évaluation pour tenter de faire baisser sa température. La fièvre chez un nourrisson de moins de 3 mois est une urgence médicale en raison du risque de méningite ou d'infection urinaire sévère : l'examen et les examens complémentaires (prise de sang, analyse d'urines, ponction lombaire selon les cas) doivent être réalisés sans délai, et un antipyrétique ne remplace jamais cette évaluation.
+Disposez si possible d'un thermomètre électronique adapté à l'âge de l'enfant. Une mesure fiable permet de communiquer des informations utiles au professionnel de santé. Ne donnez aucun médicament à un nouveau-né sans avis médical et ne retardez pas son évaluation pour tenter de faire baisser sa température. La fièvre chez un nourrisson de moins de 3 mois est une urgence médicale. Le risque de méningite ou d’infection urinaire sévère explique cette urgence. L’examen et les examens complémentaires (prise de sang, analyse d’urines, ponction lombaire selon les cas) doivent être réalisés sans délai. Un antipyrétique ne remplace jamais cette évaluation.
 
 La mesure rectale constitue la méthode de référence chez le jeune enfant selon l'Assurance Maladie. Elle doit être effectuée délicatement, sans jamais forcer, afin d'éviter une blessure.
 
@@ -35187,7 +35187,7 @@ Les manifestations particulièrement préoccupantes comprennent :
 
 - Une respiration difficile ou bruyante.
 
-- Une modification inhabituelle de la voix ou des pleurs. Une voix rauque, éteinte ou un pleur modifié après une strangulation peut signaler un œdème laryngé en constitution, qui peut s'aggraver rapidement et obstruer les voies aériennes : c'est un signe qui impose un appel immédiat au 15, même si l'enfant respire normalement au moment où vous l'observez.
+- Une modification inhabituelle de la voix ou des pleurs. Une voix rauque, éteinte ou un pleur modifié après une strangulation peut signaler un œdème laryngé en constitution. Cet œdème peut s’aggraver rapidement et obstruer les voies aériennes. C’est un signe qui impose un appel immédiat au 15. Appelez même si l’enfant respire normalement au moment où vous l’observez.
 
 - Une difficulté à avaler.
 
@@ -35955,7 +35955,7 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
 Les chutes accidentelles depuis une fenêtre ou un balcon, également appelées défenestrations accidentelles, peuvent entraîner des blessures graves, des séquelles durables ou le décès. Elles constituent un risque domestique qui nécessite des mesures de prévention associant l’aménagement du logement et la surveillance des enfants.
 
-Une enquête conduite en 2013 dans trois régions françaises, dont les résultats ont été présentés par Santé publique France en 2017, indique que 62 % des enfants victimes de ces chutes avaient moins de 6 ans. Ces données correspondent à une enquête ancienne et géographiquement limitée, et non à une estimation nationale actuelle.
+Une enquête a été conduite en 2013 dans trois régions françaises. Ses résultats ont été présentés par Santé publique France en 2017. 62 % des enfants victimes de ces chutes avaient moins de 6 ans. Ces données correspondent à une enquête ancienne et géographiquement limitée, et non à une estimation nationale actuelle.
 
 Dans cette même enquête, un adulte était présent dans le logement dans 82 % des situations étudiées. La présence d’un adulte dans l’habitation ne garantit donc pas que l’enfant bénéficie d’une surveillance effective au moment où il s’approche d’une ouverture.
 
@@ -36732,7 +36732,7 @@ Le constat de risque d’exposition au plomb est un diagnostic obligatoire lors 
 
 Comment nettoyer un logement contenant des peintures au plomb ?
 
-Ramassez les écailles avec un chiffon humide, lavez les sols et rebords à la serpillière humide et n’utilisez ni balai ni aspirateur ordinaire, qui dispersent les microparticules ; seul un aspirateur équipé d’un filtre Très Haute Efficacité (THE) est adapté.
+Ramassez les écailles avec un chiffon humide. Lavez les sols et rebords à la serpillière humide. N’utilisez ni balai ni aspirateur ordinaire, qui dispersent les microparticules. Seul un aspirateur équipé d’un filtre Très Haute Efficacité (THE) est adapté.
 
 Qui prévenir si mon logement est dégradé ?
 
@@ -37165,7 +37165,7 @@ Un contenant isotherme peut contribuer à limiter les variations de température
 
 - Installez le contenant dans un endroit frais et ombragé.
 
-Une glacière mal utilisée peut provoquer une congélation locale, même lorsque la température extérieure est élevée. Ne placez jamais l'insuline directement au contact des pains de glace : interposez une serviette ou la boîte d'origine, et vérifiez avec un thermomètre que les réserves non entamées restent entre 2 et 8 °C (les stylos en cours d'utilisation se conservent selon leur notice, souvent hors du réfrigérateur). Une insuline qui a gelé, même partiellement, doit être jetée. Une insuline ayant gelé ne doit pas être utilisée, conformément aux notices des médicaments concernés.
+Une glacière mal utilisée peut provoquer une congélation locale, même lorsque la température extérieure est élevée. Ne placez jamais l’insuline au contact direct des pains de glace. Interposez une serviette ou la boîte d’origine entre eux. Vérifiez avec un thermomètre que les réserves non entamées restent entre 2 et 8 °C. Les stylos en cours d’utilisation se conservent selon leur notice, souvent hors du réfrigérateur. Une insuline qui a gelé, même partiellement, doit être jetée. Une insuline ayant gelé ne doit pas être utilisée, conformément aux notices des médicaments concernés.
 
 En hiver, n'entreposez pas votre traitement directement à l'extérieur ou dans un véhicule exposé au gel.
 
@@ -37794,7 +37794,7 @@ La préparation d'une situation de crise doit inclure la continuité des soins d
 
 - Ne modifiez pas seul un traitement pour économiser les réserves disponibles.
 
-Les centres de soins, d'accompagnement et de prévention en addictologie, appelés CSAPA, peuvent proposer une prise en charge médicale, psychologique et sociale adaptée. Ces centres sont gratuits et confidentiels, répartis sur tout le territoire ; on peut les contacter soi-même ou pour un proche, et le 0 800 23 13 13 (Drogues Info Service) ou le 0 980 980 930 (Alcool Info Service) permettent une première orientation anonyme.
+Les centres de soins, d'accompagnement et de prévention en addictologie, appelés CSAPA, peuvent proposer une prise en charge médicale, psychologique et sociale adaptée. Ces centres sont gratuits et confidentiels. Ils sont répartis sur tout le territoire. On peut les contacter soi-même ou pour un proche. Le 0 800 23 13 13 est Drogues Info Service. Le 0 980 980 930 est Alcool Info Service. Ces numéros permettent une première orientation anonyme.
 
 Alcool Info Service et Drogues Info Service permettent également d'obtenir une écoute et une orientation. Ces dispositifs ne remplacent pas les secours lorsqu'une complication grave apparaît.
 
@@ -38198,7 +38198,7 @@ Un plan clair entre la personne concernée, les aidants familiaux ou professionn
 
 - Voir entraide entre voisins en crise
 
-- S'inscrire au registre communal des personnes vulnérables via le CCAS de la mairie si vous êtes concerné (personnes âgées, handicapées ou isolées, afin de faciliter l'intervention des services en cas d'alerte ou de canicule). L'inscription est gratuite et peut être demandée par la personne ou par un tiers (proche, médecin, service d'aide) ; certains bénéficiaires d'aides à l'autonomie ou au handicap peuvent aussi y être inscrits sauf opposition de leur part. Le registre communal est tenu par le CCAS et permet à la mairie de contacter les inscrits lors d'une alerte canicule, grand froid ou d'une évacuation : vérifiez chaque année que vos coordonnées sont à jour, car un numéro obsolète rend le dispositif inopérant. En cas de déclenchement d'un plan d'alerte, les services municipaux ou le CCAS peuvent alors organiser un suivi ou une prise de contact.
+- S'inscrire au registre communal des personnes vulnérables via le CCAS de la mairie si vous êtes concerné (personnes âgées, handicapées ou isolées, afin de faciliter l'intervention des services en cas d'alerte ou de canicule). L'inscription est gratuite et peut être demandée par la personne ou par un tiers (proche, médecin, service d'aide) ; certains bénéficiaires d'aides à l'autonomie ou au handicap peuvent aussi y être inscrits sauf opposition de leur part. Le registre communal est tenu par le CCAS. Il permet à la mairie de contacter les inscrits. Cela sert lors d’une alerte canicule, d’un grand froid ou d’une évacuation. Vérifiez chaque année que vos coordonnées sont à jour. Un numéro obsolète rend le dispositif inopérant. En cas de déclenchement d'un plan d'alerte, les services municipaux ou le CCAS peuvent alors organiser un suivi ou une prise de contact.
 
 Informations pratiques, sources officielles (SGDSN (Guide Tous responsables, 20/11/2025), Ministère de l'Intérieur / Urgence 114, handicap.gouv.fr, service-public.gouv.fr). Elles ne remplacent pas les consignes des autorités. En cas d'urgence, appelez le 112 et suivez les consignes de la préfecture, de la radio et de FR-Alert.
 
@@ -39971,7 +39971,7 @@ Mis à jour le 14 décembre 2026 Guide citoyen · Sources françaises
 
 ### Qui peut en faire la demande ?
 
-Parmi les personnes résidant à domicile, le dispositif vise les personnes de 65 ans ou plus, celles de plus de 60 ans reconnues inaptes au travail et certains adultes en situation de handicap bénéficiant des prestations ou pensions prévues par les textes. En cas de doute, demandez au service municipal de vérifier votre situation.
+Parmi les personnes résidant à domicile, le dispositif vise les personnes de 65 ans ou plus. Il vise aussi celles de plus de 60 ans reconnues inaptes au travail. Il cible enfin certains adultes en situation de handicap, bénéficiant des prestations ou pensions prévues par les textes. En cas de doute, demandez au service municipal de vérifier votre situation.
 
 ### Comment s’adresser à la mairie ?
 
@@ -41226,7 +41226,7 @@ Bon à savoir. Un détecteur de monoxyde de carbone est une protection utile, qu
 
 Vos sens ne vous préviendront pas. Le CO n’a ni odeur, ni couleur, ni goût. Les premiers symptômes ressemblent à une grippe ou à une indigestion, et le CO endort : la nuit, on ne se réveille pas. Un détecteur conforme donne l’alerte, même la nuit ; mais si des maux de tête, des nausées ou des vertiges apparaissent, sortez et appelez les secours sans attendre son alarme.
 
-- Pas obligatoire, mais fortement recommandé : en France, seul le détecteur de fumée est obligatoire dans les logements (depuis 2015). Le détecteur de CO reste volontaire, mais il est vivement conseillé dès que le logement compte un appareil à combustion : chaudière gaz ou fioul, chauffe-eau gaz, poêle, cheminée, insert, cuisinière à gaz, chauffage d’appoint, garage attenant.
+- Pas obligatoire, mais fortement recommandé : en France, seul le détecteur de fumée est obligatoire dans les logements (depuis 2015). Le détecteur de CO reste volontaire. Il est vivement conseillé dès que le logement compte un appareil à combustion. Les appareils concernés sont : chaudière gaz ou fioul, chauffe-eau gaz, poêle, cheminée, insert, cuisinière à gaz, chauffage d’appoint, garage attenant.
 
 - Un détecteur de fumée ne détecte pas le CO. Celui de fumée est obligatoire dans les logements, celui de CO est facultatif. Si vous vous équipez, choisissez deux appareils distincts : un pour la fumée (norme NF EN 14604), un pour le CO (norme NF EN 50291-1). Ils ne se placent pas au même endroit : lors d'une enquête publiée en mars 2025, la DGCCRF signale le retrait du marché d'un modèle à double fonction. Voir aussi notre guide détecteur de fumée.
 
@@ -41531,11 +41531,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Comment détecter le radon dans sa maison et réduire son exposition ?
-URL : https://tousprets.fr/radon-maison-risque.html · Rubrique : Sécurité de la maison · Mis à jour : 2026-12-16
+URL : https://tousprets.fr/radon-maison-risque.html · Rubrique : Sécurité de la maison · Mis à jour : 2026-12-24
 
 Le radon est un gaz radioactif naturel, invisible et inodore, susceptible de s’accumuler dans les logements. Une exposition prolongée augmente le risque de cancer du poumon. Pour connaître votre exposition, consultez le potentiel radon de votre commune, mesurez sa concentration dans votre habitation et améliorez, si nécessaire, son renouvellement d’air.
 
-Mis à jour le 16 décembre 2026 Sources : Autorité de sûreté nucléaire et de radioprotection (ASNR) ; Santé publique France ; Ministère de la Transition écologique ; Géorisques
+Mis à jour le 24 décembre 2026 Sources : Autorité de sûreté nucléaire et de radioprotection (ASNR) ; Santé publique France ; Ministère de la Transition écologique ; Géorisques
 
 ### L'essentiel
 
@@ -41615,7 +41615,7 @@ En France, le niveau de référence pour le radon dans l’air intérieur est fi
 
 La réduction du radon repose sur deux objectifs complémentaires : limiter son passage depuis le terrain vers les espaces occupés et améliorer son évacuation vers l’extérieur. Les solutions doivent être adaptées à la construction et aux concentrations mesurées.
 
-- Ouvrez quotidiennement les fenêtres de chaque pièce pendant au moins dix minutes. L'aération réduit ponctuellement la concentration de radon mais ne suffit pas si le gaz pénètre en continu depuis le sol : elle doit être complétée par le traitement des voies d'entrée (fissures, passages de canalisations, vide sanitaire) et par une ventilation mécanique adaptée, notamment en zone 3.
+- Ouvrez quotidiennement les fenêtres de chaque pièce pendant au moins dix minutes. L’aération réduit ponctuellement la concentration de radon. Elle ne suffit pas si le gaz pénètre en continu depuis le sol. Elle doit être complétée par le traitement des voies d’entrée. Ces voies sont les fissures, les passages de canalisations et le vide sanitaire. Une ventilation mécanique adaptée est aussi nécessaire, notamment en zone 3.
 
 - Maintenez les entrées et sorties d’air dégagées.
 
@@ -41752,7 +41752,7 @@ Les fumées d'incendie peuvent contenir du monoxyde de carbone et d'autres subst
 
 Lorsqu'un passage comporte de la fumée et qu'aucune autre solution sûre n'est possible, l'air est généralement moins enfumé près du sol. Déplacez-vous le plus bas possible pour rejoindre une sortie proche et praticable. Cette technique ne rend pas sûre la traversée d'un espace fortement enfumé.
 
-Un tissu placé devant le nez ou la bouche ne protège pas efficacement contre les gaz toxiques. Le monoxyde de carbone et le cyanure d'hydrogène traversent le tissu : un linge humide peut limiter les particules et l'irritation, mais ne protège pas contre l'asphyxie, et ne justifie jamais de traverser un espace enfumé. Ne considérez pas cette protection improvisée comme un moyen de pénétrer dans un espace dangereux.
+Un tissu placé devant le nez ou la bouche ne protège pas efficacement contre les gaz toxiques. Le monoxyde de carbone et le cyanure d’hydrogène traversent le tissu. Un linge humide peut limiter les particules et l’irritation. Il ne protège pas contre l’asphyxie. Un linge humide ne justifie jamais de traverser un espace enfumé. Ne considérez pas cette protection improvisée comme un moyen de pénétrer dans un espace dangereux.
 
 En cas d'exposition aux fumées, notamment si vous présentez des maux de tête, une gêne respiratoire, des vertiges ou un malaise, demandez rapidement un avis médical. Une difficulté respiratoire importante nécessite une prise en charge urgente.
 
@@ -42458,7 +42458,7 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
 - Si le feu vient d’un appareil électrique, coupez le courant au disjoncteur uniquement si celui-ci est accessible sans danger. Utilisez exclusivement un extincteur adapté à la situation, si vous savez vous en servir. Ne vous exposez jamais aux flammes ou aux fumées pour atteindre le tableau électrique. Ne jetez jamais d'eau sur un appareil encore branché.
 
-- Un extincteur ne sert que si vous savez l'utiliser et que la sortie reste dans votre dos. Pour un feu de cuisine, utilisez un extincteur de classe F (huiles et graisses) ou, à défaut, un extincteur à CO2 : un extincteur à eau pulvérisée ou à poudre ABC projeté sur de l'huile en feu peut provoquer une projection de liquide enflammé.
+- Un extincteur ne sert que si vous savez l'utiliser et que la sortie reste dans votre dos. Pour un feu de cuisine, utilisez un extincteur de classe F (huiles et graisses). À défaut, utilisez un extincteur à CO2. Un extincteur à eau pulvérisée ou à poudre ABC projeté sur de l’huile en feu peut provoquer une projection de liquide enflammé.
 
 Les pompiers résument ainsi la vitesse d'un incendie : il faut un verre d'eau la première minute, un seau la deuxième, une citerne la troisième. Passé les premières secondes, ne luttez pas.
 
@@ -43231,7 +43231,7 @@ En cas de suspicion de fuite de gaz combustible, n'actionnez aucun interrupteur 
 
 Une fois la victime placée en sécurité, surveillez sa conscience et sa respiration. Si elle devient inconsciente et ne respire plus normalement, commencez immédiatement une réanimation cardio-pulmonaire.
 
-Ne tentez jamais de rechercher une personne dans une atmosphère potentiellement toxique sans équipement professionnel approprié. Une personne inconsciente dans une pièce envahie par le CO ne peut pas être secourue sans masque respiratoire isolant : appelez les sapeurs-pompiers au 18 ou le 112, qui disposent des appareils de protection, et ne devenez pas la deuxième victime.
+Ne tentez jamais de rechercher une personne dans une atmosphère potentiellement toxique sans équipement professionnel approprié. Une personne inconsciente dans une pièce envahie par le CO ne peut pas être secourue sans masque respiratoire isolant. Appelez les sapeurs-pompiers au 18 ou le 112. Ils disposent des appareils de protection. Ne devenez pas la deuxième victime.
 
 ### Préparer des solutions sûres pour cuisiner sans électricité
 
@@ -44540,7 +44540,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire si un incendie se déclare dans un hôtel ?
 URL : https://tousprets.fr/incendie-hotel-que-faire.html · Rubrique : Sécurité de la maison · Mis à jour : 2026-12-18
 
-Si l'alarme sonne et que le couloir et l'escalier sont sans fumée, évacuez par l'escalier, sans jamais prendre l'ascenseur. En présence de fumée dans le couloir ou dans l'escalier, ne les empruntez pas : restez dans la chambre : fermez la porte, calfeutrez-la avec des linges mouillés, signalez-vous à la fenêtre et appelez le 18 ou le 112.
+Si l'alarme sonne et que le couloir et l'escalier sont sans fumée, évacuez par l'escalier, sans jamais prendre l'ascenseur. En cas de fumée dans le couloir ou l’escalier, ne les empruntez pas. Restez dans la chambre. Fermez la porte et calfeutrez-la avec des linges mouillés. Signalez-vous à la fenêtre et appelez le 18 ou le 112.
 
 Mis à jour le 18 décembre 2026 Sources : Sécurité civile (ministère de l'Intérieur) ; Ville de Paris ; Préfecture de l'Oise ; Ministère de la Transition écologique
 
@@ -46630,7 +46630,7 @@ Une eau consommée depuis longtemps sans symptôme apparent ne doit pas non plus
 
 Une analyse réalisée par un laboratoire agréé permet d'évaluer différents paramètres microbiologiques et physico-chimiques. Le choix des paramètres doit tenir compte de l'origine de l'eau et des risques environnementaux locaux.
 
-Dans le cadre d'un puits ou d'un forage domestique destiné à la consommation humaine, la réglementation française prévoit une analyse réglementaire de type P1, hors chlore, lors de la déclaration correspondante. Cette analyse P1 est réalisée par un laboratoire agréé par le ministère de la Santé et porte notamment sur les paramètres microbiologiques et les nitrates ; les pesticides et certains métaux nécessitent des analyses complémentaires ; son coût est de l'ordre de 100 à 200 € selon les laboratoires.
+Dans le cadre d'un puits ou d'un forage domestique destiné à la consommation humaine, la réglementation française prévoit une analyse réglementaire de type P1, hors chlore, lors de la déclaration correspondante. Cette analyse P1 est réalisée par un laboratoire agréé par le ministère de la Santé. Elle porte notamment sur les paramètres microbiologiques et les nitrates. Les pesticides et certains métaux nécessitent des analyses complémentaires. Son coût est de l’ordre de 100 à 200 € selon les laboratoires.
 
 - Contactez un laboratoire agréé pour le contrôle sanitaire des eaux.
 
@@ -46857,7 +46857,7 @@ Les matériaux poreux fortement contaminés, notamment certains matelas, tapis, 
 
 Évitez les procédés de nettoyage produisant des projections ou des aérosols contaminés.
 
-Ne mélangez jamais de l'eau de Javel avec un détartrant, du vinaigre, de l'ammoniaque ou un autre produit ménager. Ces mélanges libèrent du chlore gazeux ou de la chloramine, gaz irritants pour les poumons qui peuvent provoquer une détresse respiratoire dans un espace confiné : aérez avant et pendant le nettoyage, et rincez les surfaces à l'eau claire entre deux produits différents. Ces mélanges peuvent libérer des gaz dangereux.
+Ne mélangez jamais de l'eau de Javel avec un détartrant, du vinaigre, de l'ammoniaque ou un autre produit ménager. Ces mélanges libèrent du chlore gazeux ou de la chloramine. Ce sont des gaz irritants pour les poumons. Ils peuvent provoquer une détresse respiratoire en espace confiné. Aérez avant et pendant le nettoyage. Rincez les surfaces à l’eau claire entre deux produits différents. Ces mélanges peuvent libérer des gaz dangereux.
 
 Après les travaux, retirez les protections sans toucher leurs parties souillées et lavez-vous soigneusement les mains.
 
@@ -47434,7 +47434,7 @@ Lorsqu'une restriction de consommation est annoncée, utilisez de préférence d
 
 L'eau provenant d'un puits privé, d'une source naturelle ou d'une citerne d'eau de pluie ne constitue pas automatiquement une solution de remplacement potable. Ces ressources peuvent également être touchées par la pollution.
 
-En cas de panne d'Internet, recherchez les informations diffusées par la mairie, le distributeur d'eau, les autorités sanitaires ou les médias locaux. Une restriction d'usage de l'eau est prise par arrêté préfectoral et affichée en mairie : ne vous fiez pas aux rumeurs sur les réseaux sociaux, et vérifiez la levée officielle de la restriction avant de reprendre la consommation.
+En cas de panne d'Internet, recherchez les informations diffusées par la mairie, le distributeur d'eau, les autorités sanitaires ou les médias locaux. Une restriction d’usage de l’eau est prise par arrêté préfectoral. Elle est affichée en mairie. Ne vous fiez pas aux rumeurs sur les réseaux sociaux. Vérifiez la levée officielle de la restriction avant de reprendre la consommation.
 
 Ne reprenez pas la consommation de l'eau concernée sur la seule base de son aspect redevenu normal. Attendez la levée officielle des restrictions et respectez les éventuelles instructions relatives au rinçage des canalisations.
 
@@ -47945,7 +47945,7 @@ Dans un hébergement collectif, demandez aux responsables du dispositif d'accuei
 
 ### Maintenir une hygiène adaptée sans eau courante
 
-Lorsque les installations sanitaires habituelles sont indisponibles, organisez un espace propre et suffisamment intime pour permettre le changement des protections et les gestes d'hygiène. Dans un hébergement collectif ou un centre d'accueil, demandez aux responsables un accès prioritaire aux sanitaires et un point de distribution de protections : la promiscuité et le manque d'intimité sont des obstacles majeurs à une hygiène menstruelle correcte en situation de crise.
+Lorsque les installations sanitaires habituelles sont indisponibles, organisez un espace propre et suffisamment intime pour permettre le changement des protections et les gestes d'hygiène. Dans un hébergement collectif ou un centre d’accueil, demandez aux responsables un accès prioritaire aux sanitaires. Demandez aussi un point de distribution de protections. La promiscuité et le manque d’intimité sont des obstacles majeurs. Ils empêchent une hygiène menstruelle correcte en situation de crise.
 
 - Lavez-vous les mains avant et après chaque changement de protection.
 
@@ -50341,7 +50341,7 @@ Les signes possibles comprennent :
 
 - Des difficultés respiratoires.
 
-En cas de consommation suspecte, contactez immédiatement un centre antipoison, même si les symptômes ne sont pas encore apparus. Les signes d'une intoxication grave peuvent apparaître après un délai de 6 à 24 heures pour l'amanite phalloïde, et l'absence de symptôme immédiat ne signifie pas que le champignon était comestible : conservez les restes et photographiez la récolte pour l'identification.
+En cas de consommation suspecte, contactez immédiatement un centre antipoison, même si les symptômes ne sont pas encore apparus. Les signes d’une intoxication grave peuvent apparaître après un délai de 6 à 24 heures pour l’amanite phalloïde. L’absence de symptôme immédiat ne signifie pas que le champignon était comestible. Conservez les restes et photographiez la récolte pour l’identification.
 
 Devant une détresse respiratoire, des convulsions, un malaise grave ou une perte de connaissance, appelez directement le 15, le 18 ou le 112. Les personnes sourdes ou malentendantes peuvent joindre le 114.
 
@@ -51618,11 +51618,11 @@ Sans électricité, les chaudières modernes, pompes à chaleur et radiateurs s'
 
 ### Ce qu'il ne faut jamais faire à l'intérieur
 
-Danger mortel : le monoxyde de carbone est invisible, inodore et peut tuer en moins d'une heure sans alerte. N'utilisez jamais un groupe électrogène à l'intérieur, ni dans un garage ou une cave attenante. N'utilisez pas de réchaud de camping, brasero, barbecue ou four à gaz pour chauffer une pièce. Ces appareils produisent du monoxyde de carbone, un gaz invisible et inodore qui peut tuer en moins d'une heure dans une pièce fermée : même une fenêtre entrouverte ne suffit pas à évacuer le CO, et les intoxications mortelles surviennent souvent dans un garage ou une pièce avec une fenêtre ouverte. Évitez le chauffage à la bougie sous pot en terre cuite : il chauffe très peu, crée un risque d'incendie et peut dégager des fumées toxiques. Consultez nos recommandations dédiées sur les risques du monoxyde de carbone et le détecteur.
+Danger mortel : le monoxyde de carbone est invisible, inodore et peut tuer en moins d'une heure sans alerte. N'utilisez jamais un groupe électrogène à l'intérieur, ni dans un garage ou une cave attenante. N'utilisez pas de réchaud de camping, brasero, barbecue ou four à gaz pour chauffer une pièce. Ces appareils produisent du monoxyde de carbone. C’est un gaz invisible et inodore. Il peut tuer en moins d’une heure dans une pièce fermée. Même une fenêtre entrouverte ne suffit pas à évacuer le CO. Les intoxications mortelles surviennent souvent dans un garage. Elles surviennent aussi dans une pièce avec une fenêtre ouverte. Évitez le chauffage à la bougie sous pot en terre cuite : il chauffe très peu, crée un risque d'incendie et peut dégager des fumées toxiques. Consultez nos recommandations dédiées sur les risques du monoxyde de carbone et le détecteur.
 
 ### Regrouper la vie dans une seule pièce refuge
 
-Chauffer tout un logement sans énergie est souvent impossible. Concentrez votre présence dans une pièce petite, bien orientée et facile à protéger du froid. Choisissez une pièce compacte : un salon ou une chambre de taille réduite retient mieux la chaleur qu'un grand volume. Limitez les courants d'air : fermez portes et fenêtres, et placez des boudins ou du tissu au bas des ouvrants. Gardez une aération minimale sûre : n'obstruez jamais les grilles de ventilation prévues pour le renouvellement de l'air. La ventilation évacue l'humidité et le CO₂ et prévient la condensation et les moisissures : si vous devez calfeutrer les bas de porte, faites-le avec un linge que vous retirez régulièrement pour laisser passer un filet d'air, et n'utilisez jamais de ruban adhésif sur les grilles.
+Chauffer tout un logement sans énergie est souvent impossible. Concentrez votre présence dans une pièce petite, bien orientée et facile à protéger du froid. Choisissez une pièce compacte : un salon ou une chambre de taille réduite retient mieux la chaleur qu'un grand volume. Limitez les courants d'air : fermez portes et fenêtres, et placez des boudins ou du tissu au bas des ouvrants. Gardez une aération minimale sûre : n'obstruez jamais les grilles de ventilation prévues pour le renouvellement de l'air. La ventilation évacue l’humidité et le CO₂. Elle prévient la condensation et les moisissures. Si vous devez calfeutrer les bas de porte, utilisez un linge. Retirez-le régulièrement pour laisser passer un filet d’air. N’utilisez jamais de ruban adhésif sur les grilles.
 
 ### Les méthodes passives les plus efficaces
 
@@ -51746,7 +51746,7 @@ Les batteries lithium-ion peuvent, en cas de défaut ou de mauvaise utilisation,
 
 ### Quelle capacité pour un kit 72 h ?
 
-Pour recharger un téléphone deux à trois fois, une batterie de 10 000 mAh (environ 37 Wh) suffit souvent. En avion, la DGAC et les compagnies limitent généralement les batteries externes au lithium à 100 Wh en cabine, et interdisent leur transport en soute ; vérifiez la capacité en Wh gravée sur l'appareil avant l'embarquement. Une station électrique portable de 200 à 300 Wh peut alimenter un petit appareil médical ou recharger plusieurs appareils, mais elle est plus lourde et plus chère.
+Pour recharger un téléphone deux à trois fois, une batterie de 10 000 mAh (environ 37 Wh) suffit souvent. En avion, la DGAC et les compagnies limitent généralement les batteries externes au lithium à 100 Wh en cabine. Elles interdisent leur transport en soute. Vérifiez la capacité en Wh gravée sur l’appareil avant l’embarquement. Une station électrique portable de 200 à 300 Wh peut alimenter un petit appareil médical ou recharger plusieurs appareils, mais elle est plus lourde et plus chère.
 
 Pour le transport aérien, les batteries externes au lithium sont soumises à des restrictions spécifiques et doivent généralement être transportées en cabine, protégées contre les courts-circuits. Vérifiez les limites de capacité et de quantité auprès de la DGAC et de votre compagnie avant chaque voyage. Cette limite est un repère utile pour la taille et le poids. Cette limite aérienne ne constitue pas un seuil de sécurité pour le stockage domestique. Respectez les instructions du fabricant, éloignez la batterie des sources de chaleur et des matériaux combustibles, et cessez d'utiliser tout appareil endommagé, gonflé ou présentant un échauffement anormal.
 
@@ -52174,11 +52174,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Comment recharger son téléphone pendant une coupure de courant ?
-URL : https://tousprets.fr/recharger-telephone-coupure-courant.html · Rubrique : Énergie et chauffage · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/recharger-telephone-coupure-courant.html · Rubrique : Énergie et chauffage · Mis à jour : 2026-12-24
 
 Le guide « Tous responsables » met un chargeur de téléphone dans le kit d'urgence. Mais sans électricité, encore faut-il une source d'énergie. Voici les solutions, de la plus simple à la plus autonome, et les réglages qui font durer la batterie.
 
-Par l’éditeur de Tous prêts · Mis à jour le 8 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 24 décembre 2026
 
 - Catégorie : S'équiper intelligemment
 
@@ -52216,7 +52216,7 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
 - La solution la plus simple : rechargez-la tous les 3 mois
 
-- 10 000 mAh donnent en général 2 recharges d'un smartphone. Cette estimation suppose un rendement de conversion d'environ 60 à 70 % : une batterie externe perd de l'énergie en chaleur lors de la conversion de tension, et le froid réduit encore sa capacité, d'où l'importance de la conserver au chaud en hiver.
+- 10 000 mAh donnent en général 2 recharges d'un smartphone. Cette estimation suppose un rendement de conversion d’environ 60 à 70 %. Une batterie externe perd de l’énergie en chaleur lors de la conversion de tension. Le froid réduit encore sa capacité. Il est donc important de la conserver au chaud en hiver.
 
 ### 🚗La voiture
 
@@ -52234,7 +52234,7 @@ Un groupe électrogène s'utilise toujours dehors, loin des fenêtres : il produ
 
 ### Faire durer la batterie
 
-- Activez le mode économie d’énergie et baissez la luminosité. Réduisez aussi la durée de veille de l’écran à 30 secondes et désactivez les mises à jour automatiques des applications : ces réglages peuvent doubler l’autonomie restante d’un smartphone, qui est le premier moyen d’alerte en cas de danger.
+- Activez le mode économie d’énergie et baissez la luminosité. Réduisez aussi la durée de veille de l’écran à 30 secondes. Désactivez les mises à jour automatiques des applications. Ces réglages peuvent doubler l’autonomie restante d’un smartphone. Ce dernier est le premier moyen d’alerte en cas de danger.
 
 - Désactivez le Wi-Fi, le Bluetooth et la localisation si vous ne vous en servez pas.
 
@@ -54108,7 +54108,7 @@ Une fois les démarches relatives à votre identité engagées, identifiez les a
 
 - Pour les documents bancaires, contactez votre établissement financier.
 
-Lorsque vous ne disposez plus de justificatif de domicile, expliquez votre situation à l'administration. Une attestation d'hébergement signée par l'hébergeur, accompagnée de sa pièce d'identité et d'un justificatif de son domicile, peut être acceptée en mairie pour une demande de titre ; en cas de sinistre, une attestation de la mairie ou de l'assureur peut aussi être recevable. Des documents relatifs à un hébergement temporaire peuvent être acceptés sous certaines conditions.
+Lorsque vous ne disposez plus de justificatif de domicile, expliquez votre situation à l'administration. Une attestation d’hébergement est signée par l’hébergeur. Elle est accompagnée de sa pièce d’identité. Elle comporte aussi un justificatif de son domicile. Elle peut être acceptée en mairie pour une demande de titre. En cas de sinistre, une attestation de la mairie est recevable. Celle de l’assureur peut aussi l’être. Des documents relatifs à un hébergement temporaire peuvent être acceptés sous certaines conditions.
 
 Les personnes étrangères titulaires d'un document de séjour doivent suivre les procédures spécifiques applicables à leur titre. La préfecture et les services compétents peuvent les orienter.
 
@@ -54846,7 +54846,7 @@ En cas de danger immédiat pour la vie d'une personne, appelez le 15 ou le 112. 
 
 ### Quel est le rôle des cellules d'urgence médico-psychologique ?
 
-Les cellules d'urgence médico-psychologique, appelées CUMP, constituent un dispositif spécialisé pouvant être mobilisé lors de catastrophes, d'accidents collectifs ou d'événements susceptibles d'avoir des conséquences psychologiques importantes. Elles sont activées par le SAMU (15) ou par le préfet, et interviennent dans les heures qui suivent l'événement, sur les lieux ou dans un centre d'accueil : demandez au 15 si une CUMP est activée pour l'événement qui vous concerne.
+Les cellules d'urgence médico-psychologique, appelées CUMP, constituent un dispositif spécialisé pouvant être mobilisé lors de catastrophes, d'accidents collectifs ou d'événements susceptibles d'avoir des conséquences psychologiques importantes. Elles sont activées par le SAMU (15) ou par le préfet. Elles interviennent dans les heures qui suivent l’événement. Elles interviennent sur les lieux ou dans un centre d’accueil. Demandez au 15 si une CUMP est activée pour l’événement qui vous concerne.
 
 Leur intervention s'inscrit dans l'organisation des secours et des soins. Elles peuvent proposer une prise en charge immédiate ou post-immédiate, évaluer les besoins des personnes concernées et les orienter vers un suivi adapté.
 
@@ -56011,7 +56011,7 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
 La dengue et le chikungunya sont des infections virales transmises principalement par des moustiques du genre Aedes. Un moustique peut acquérir le virus en piquant une personne infectée, puis le transmettre à une autre personne lors d'une piqûre ultérieure.
 
-Les territoires ultramarins disposent d'une surveillance sanitaire adaptée à leur situation. La Réunion a notamment connu une épidémie de chikungunya en 2025. Selon Santé publique France, l'épisode a débuté en mars 2025 et a touché plusieurs dizaines de milliers de personnes ; la surveillance renforcée a été maintenue jusqu'à la fin de la saison des pluies, et Mayotte a également connu une circulation active de la dengue. Les risques de circulation des virus évoluent selon les territoires et les périodes.
+Les territoires ultramarins disposent d'une surveillance sanitaire adaptée à leur situation. La Réunion a notamment connu une épidémie de chikungunya en 2025. Selon Santé publique France, l’épisode a débuté en mars 2025. Il a touché plusieurs dizaines de milliers de personnes. La surveillance renforcée a été maintenue jusqu’à la fin de la saison des pluies. Mayotte a également connu une circulation active de la dengue. Les risques de circulation des virus évoluent selon les territoires et les périodes.
 
 En Guadeloupe, en Martinique, en Guyane, à Saint-Martin, à Saint-Barthélemy, à Mayotte et à La Réunion, consultez les informations sanitaires locales. Une situation épidémique dans un territoire ne signifie pas automatiquement que les autres connaissent la même situation.
 
@@ -56315,7 +56315,7 @@ Le socle reste identique : au moins 6 litres d'eau par personne pour 72 heures, 
 
 - En vigilance cyclonique : rentrer tout ce qui peut voler, faire le plein, charger les téléphones.
 
-- En alerte rouge cyclone : confinement strict et aucun déplacement, y compris lors d'une accalmie ou du passage de l'œil du cyclone. Le préfet de La Réunion déclenche l'alerte rouge avec un préavis minimum de 3 heures, et l'alerte violette peut suivre sans préavis si les vents dépassent les seuils : la phase de sauvegarde (grise) n'est annoncée qu'après reconnaissance des équipes et ne signifie pas la fin de tout danger.
+- En alerte rouge cyclone : confinement strict et aucun déplacement, y compris lors d'une accalmie ou du passage de l'œil du cyclone. Le préfet de La Réunion déclenche l’alerte rouge. Le préavis minimum est de 3 heures. L’alerte violette peut suivre sans préavis. Cela arrive si les vents dépassent les seuils. La phase de sauvegarde grise n’est annoncée qu’après reconnaissance des équipes. Elle ne signifie pas la fin de tout danger.
 
 - Éruption ou crue : respectez strictement les périmètres de sécurité et les fermetures de routes décidés par la préfecture, et ne traversez jamais un radier ou une zone inondée, à pied ou en voiture.
 
@@ -56341,7 +56341,7 @@ Au moins 6 litres par personne pour 72 heures, mais l'expérience montre qu'un r
 
 Le Piton de la Fournaise représente-t-il un risque important pour les habitants ?
 
-Les zones habitées sont surtout exposées aux retombées de cendres et aux restrictions de circulation, tandis que les coulées de lave restent généralement dans l'enclos, mais peuvent exceptionnellement en sortir et atteindre des secteurs habités ; suivez l'observatoire et la préfecture. Les éruptions du Piton de la Fournaise se produisent le plus souvent dans l'Enclos Fouqué, et les coulées atteignent rarement les zones habitées, mais les gaz volcaniques et les cendres peuvent affecter la santé et la circulation aérienne.
+Les zones habitées sont surtout exposées aux retombées de cendres. Elles subissent aussi des restrictions de circulation. Les coulées de lave restent généralement dans l’enclos. Elles peuvent exceptionnellement en sortir. Elles atteignent alors des secteurs habités. Suivez l’observatoire et la préfecture. Les éruptions du Piton de la Fournaise se produisent le plus souvent dans l’Enclos Fouqué. Les coulées atteignent rarement les zones habitées. Les gaz volcaniques et les cendres peuvent affecter la santé et la circulation aérienne.
 
 Comment se préparer aux inondations ?
 
@@ -56565,7 +56565,7 @@ Chaque année en mai, avant l'ouverture de la saison cyclonique le 1er juin, vé
 
 - Écrire les contacts à joindre hors zone touchée sur papier.
 
-- Montrez aux enfants où se trouve le kit, comment couper l'eau, le gaz et l'électricité, et entraînez-les à se mettre à l'abri lors d'un séisme puis à gagner les hauteurs si la mer se retire ou si un séisme est fort sur le littoral.
+- Montrez aux enfants où se trouve le kit. Apprenez-leur comment couper l’eau, le gaz et l’électricité. Entraînez-les à se mettre à l’abri lors d’un séisme. Entraînez-les à gagner les hauteurs si la mer se retire ou si un séisme est fort sur le littoral.
 
 - Prévoir le kit spécifique bébé et animaux si besoin, voir kit urgence bébé et kit urgence animaux.
 
@@ -56779,7 +56779,7 @@ Les mesures ne sont pas identiques dans tous les territoires ultramarins. Elles 
 
 - Consultez les arrêtés publiés par votre préfecture et les communications de votre commune.
 
-- Utilisez VigiEau lorsque les données de votre territoire y sont disponibles. VigiEau est le service public d'information sur les restrictions d'eau, accessible sur vigieau.gouv.fr : saisissez votre adresse pour connaître le niveau de restriction (vigilance, alerte, alerte renforcée, crise) et les usages interdits ou limités dans votre commune.
+- Utilisez VigiEau lorsque les données de votre territoire y sont disponibles. VigiEau est le service public d’information sur les restrictions d’eau. Il est accessible sur vigieau.gouv.fr. Saisissez votre adresse pour connaître le niveau de restriction : vigilance, alerte, alerte renforcée ou crise. Vous saurez les usages interdits ou limités dans votre commune.
 
 - Vérifiez les horaires de distribution communiqués par votre gestionnaire du réseau.
 
@@ -56934,7 +56934,7 @@ Le socle reste : au moins 6 litres d'eau par personne pour 72 heures, aliments s
 
 - En vigilance forte pluie : surélever le matériel électrique, ne pas circuler en zone inondable, les 30 cm d'eau suffisent à emporter un véhicule.
 
-- Après la crue : ne remettez pas le courant avant vérification de l'installation électrique par un professionnel qualifié, nettoyez et désinfectez les surfaces souillées, et n'utilisez l'eau du robinet ou de puits pour la boisson qu'après accord des autorités sanitaires. En Guyane, la leptospirose est endémique et se transmet par contact avec de l'eau ou de la boue contaminée par l'urine de rongeurs : portez bottes et gants lors du nettoyage, et consultez en cas de fièvre après une exposition.
+- Après la crue : ne remettez pas le courant avant vérification de l'installation électrique par un professionnel qualifié, nettoyez et désinfectez les surfaces souillées, et n'utilisez l'eau du robinet ou de puits pour la boisson qu'après accord des autorités sanitaires. En Guyane, la leptospirose est endémique. Elle se transmet par contact avec de l’eau ou de la boue contaminée. Cette contamination vient de l’urine de rongeurs. Portez bottes et gants lors du nettoyage. Consultez en cas de fièvre après exposition.
 
 - En cas de coupure longue : suivre la batterie du téléphone, la radio à piles, et le plan familial.
 
@@ -57050,7 +57050,7 @@ Le socle reste le même : au moins 6 litres d'eau par personne pour 3 jours, ali
 
 - En vigilance orange cyclone : tout immobiliser, charger téléphones, refaire le plein d'eau.
 
-- En vigilance rouge cyclonique, confinez-vous dans une pièce sans ouverture ou abri sûr, tenez-vous à l'écart des fenêtres et n'entreprenez aucun déplacement, même lors d'une accalmie liée au passage de l'œil du cyclone. La préfecture de Saint-Barthélemy et de Saint-Martin distingue les phases de vigilance cyclonique (jaune, orange, rouge, violette, phase de sauvegarde) : en phase violette, les vents peuvent dépasser 150 km/h et les secours ne peuvent plus intervenir.
+- En vigilance rouge cyclonique, confinez-vous dans une pièce sans ouverture ou abri sûr, tenez-vous à l'écart des fenêtres et n'entreprenez aucun déplacement, même lors d'une accalmie liée au passage de l'œil du cyclone. La préfecture de Saint-Barthélemy et de Saint-Martin distingue des phases de vigilance cyclonique. Ces phases sont : jaune, orange, rouge, violette, phase de sauvegarde. En phase violette, les vents peuvent dépasser 150 km/h. Les secours ne peuvent plus intervenir en phase violette.
 
 - Séisme ressenti en zone littorale : dès que la secousse est forte ou longue, ou si vous observez un retrait inhabituel de la mer, gagnez immédiatement les hauteurs ou éloignez-vous du rivage sans attendre d'autres informations.
 
@@ -58727,7 +58727,7 @@ Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
 - Mettez-vous à l'abri dans le bâtiment en dur le plus proche.
 
-- Fermez portes et fenêtres, coupez la ventilation et la climatisation, puis calfeutrez si possible les fentes. Le calfeutrage n'est nécessaire que pour un danger de type nuage toxique ou radioactif : pour un risque d'inondation ou de tempête, il faut au contraire se protéger des ouvertures et ne pas s'enfermer dans une pièce exposée.
+- Fermez portes et fenêtres, coupez la ventilation et la climatisation, puis calfeutrez si possible les fentes. Le calfeutrage n’est nécessaire que pour un danger de type nuage toxique ou radioactif. Pour un risque d’inondation ou de tempête, il faut au contraire se protéger des ouvertures. Ne vous enfermez pas dans une pièce exposée.
 
 - Écoutez la radio pour connaître la nature du danger.
 
@@ -59301,7 +59301,7 @@ Signaler une tentative de fraude aide à bloquer les numéros et à faire fermer
 
 ### 💳Préjudice ou banque
 
-- Faites opposition immédiatement si vos données bancaires ont été saisies. Si vous avez communiqué un mot de passe, modifiez-le depuis un appareil sûr, ainsi que sur les autres comptes utilisant le même mot de passe. Activez la double authentification lorsque cela est possible. Conservez le SMS ou l'e-mail frauduleux (capture d'écran, numéro expéditeur, adresse du site, date et heure) : ces éléments sont demandés par la banque pour contester les débits et par les enquêteurs en cas de plainte. Obtenez une assistance personnalisée auprès de 17Cyber.
+- Faites opposition immédiatement si vos données bancaires ont été saisies. Si vous avez communiqué un mot de passe, modifiez-le depuis un appareil sûr, ainsi que sur les autres comptes utilisant le même mot de passe. Activez la double authentification lorsque cela est possible. Conservez le SMS ou l’e-mail frauduleux (capture d’écran, numéro expéditeur, adresse du site, date et heure). Ces éléments sont demandés par la banque pour contester les débits. Ils sont aussi demandés par les enquêteurs en cas de plainte. Obtenez une assistance personnalisée auprès de 17Cyber.
 
 - Retrouvez les démarches sur service-public.gouv.fr
 
@@ -59443,11 +59443,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Comment s'orienter avec une carte et une boussole lorsque le GPS est indisponible ?
-URL : https://tousprets.fr/orientation-carte-boussole-sans-gps.html · Rubrique : Alerte et information · Mis à jour : 2026-12-16
+URL : https://tousprets.fr/orientation-carte-boussole-sans-gps.html · Rubrique : Alerte et information · Mis à jour : 2026-12-24
 
 En l'absence de GPS, utilisez une carte topographique récente et une boussole pour identifier votre position et suivre un itinéraire sûr. Repérez régulièrement les éléments caractéristiques du terrain. Si vous êtes désorienté, interrompez votre progression avant de vous engager dans une zone inconnue ou dangereuse et recherchez une solution de mise en sécurité.
 
-Mis à jour le 16 décembre 2026 Sources : Institut national de l'information géographique et forestière ; Fédération française de la randonnée pédestre ; Fédération française des clubs alpins et de montagne ; Ministère de l'Intérieur – Sécurité civile
+Mis à jour le 24 décembre 2026 Sources : Institut national de l'information géographique et forestière ; Fédération française de la randonnée pédestre ; Fédération française des clubs alpins et de montagne ; Ministère de l'Intérieur – Sécurité civile
 
 ### L'essentiel
 
@@ -59515,7 +59515,7 @@ Pour orienter une carte :
 
 - Identifiez le nord représenté sur la carte.
 
-- Éloignez la boussole des objets métalliques et des équipements susceptibles de perturber son fonctionnement. Téléphone, montre connectée, clés, couteau, boucle de ceinture et appareil photo peuvent fausser l'aiguille : tenez la boussole à au moins 50 cm de tout objet métallique et de tout appareil électronique, et vérifiez la cohérence de la direction en la comparant avec le soleil ou un repère connu.
+- Éloignez la boussole des objets métalliques et des équipements susceptibles de perturber son fonctionnement. Téléphone, montre connectée, clés, couteau, boucle de ceinture et appareil photo peuvent fausser l’aiguille. Tenez la boussole à au moins 50 cm de tout objet métallique. Tenez-la aussi loin de tout appareil électronique. Vérifiez la cohérence de la direction avec le soleil ou un repère connu.
 
 - Faites pivoter la carte pour aligner sa direction nord avec celle indiquée par la boussole, en tenant compte de la déclinaison magnétique lorsque la précision nécessaire l'exige. En France métropolitaine, la déclinaison magnétique est actuellement de l'ordre de 1 à 3° vers l'est selon la région, et elle augmente légèrement chaque année (valeurs actualisées sur les cartes IGN) : pour une randonnée, l'écart est négligeable, mais pour une navigation précise, reportez-vous à la valeur indiquée dans la légende de votre carte IGN.
 
@@ -59742,7 +59742,7 @@ Notez le 15 (Samu), le 17 (police/gendarmerie), le 18 (pompiers) et le 112 (num�
 
 Que mettre dans un kit d'urgence 72 h ?
 
-Le kit doit permettre de tenir les 72 premières heures : eau potable (6 litres par personne), denrées sans cuisson, radio à piles, lampe, trousse de premiers secours, médicaments, chargeur, argent liquide et copies de documents. Vérifiez-le chaque année (dates de péremption, piles).
+Le kit doit permettre de tenir les 72 premières heures. Il contient : eau potable (6 litres par personne), denrées sans cuisson, radio à piles, lampe, trousse de premiers secours, médicaments, chargeur, argent liquide et copies de documents. Vérifiez-le chaque année (dates de péremption, piles).
 
 Comment suivre les consignes pendant une crise ?
 
@@ -59758,11 +59758,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Rester lucide en crise : gérer le stress et les rumeurs
-URL : https://tousprets.fr/gerer-stress-crise.html · Rubrique : Alerte et information · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/gerer-stress-crise.html · Rubrique : Alerte et information · Mis à jour : 2026-12-24
 
 Une crise bouscule nos repères. La peur, l'anxiété ou la colère sont des réactions normales. Des gestes simples et une information maîtrisée vous aident à traverser cette période.
 
-Par l’éditeur de Tous prêts · Mis à jour le 8 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 24 décembre 2026
 
 - Catégorie : Réagir en cas de crise
 
@@ -59884,7 +59884,7 @@ Pour aller plus loin, consultez notre page Entraide entre voisins en crise.
 
 ### Après un événement grave : les CUMP
 
-Lors d’un événement collectif potentiellement traumatisant (attentat, catastrophe naturelle, accident grave), des cellules d’urgence médico-psychologique (CUMP) peuvent être activées par le Samu (Centre 15). Les CUMP interviennent dans les heures qui suivent l’événement, sur les lieux ou dans un centre d’accueil, et peuvent être mobilisées par le préfet ou par le Samu ; un suivi post-immédiat est organisé dans les semaines qui suivent.
+Lors d’un événement collectif potentiellement traumatisant (attentat, catastrophe naturelle, accident grave), des cellules d’urgence médico-psychologique (CUMP) peuvent être activées par le Samu (Centre 15). Les CUMP interviennent dans les heures qui suivent l’événement. Elles interviennent sur les lieux ou dans un centre d’accueil. Elles peuvent être mobilisées par le préfet ou par le Samu. Un suivi post-immédiat est organisé dans les semaines qui suivent.
 
 Ces équipes pluridisciplinaires (psychiatres, psychologues, infirmiers) interviennent précocement pour prendre en charge la souffrance psychique des personnes exposées. Elles peuvent organiser des cellules d’écoute, une permanence téléphonique ou orienter vers des soins adaptés.
 
@@ -60046,7 +60046,7 @@ Les dispositifs communaux ne remplacent pas les interventions des sapeurs-pompie
 
 Le document d'information communal sur les risques majeurs, appelé DICRIM, présente les risques auxquels une commune est exposée et les mesures de prévention, de protection et de sauvegarde concernant les habitants.
 
-Il est élaboré par le maire dans les communes concernées par les obligations réglementaires d'information préventive. Le DICRIM est obligatoire dans les communes exposées à un risque majeur et doit être mis à jour au moins tous les 5 ans ; il est mis à disposition du public en mairie et, lorsque la commune dispose d'un site internet, publié sur celui-ci. Il s'appuie notamment sur les informations transmises par les services de l'État.
+Il est élaboré par le maire dans les communes concernées par les obligations réglementaires d'information préventive. Le DICRIM est obligatoire dans les communes exposées à un risque majeur. Il doit être mis à jour au moins tous les 5 ans. Il est mis à disposition du public en mairie. Lorsque la commune dispose d’un site internet, il est publié sur celui-ci. Il s'appuie notamment sur les informations transmises par les services de l'État.
 
 Les informations susceptibles d'y figurer comprennent les risques naturels ou technologiques, les moyens d'alerte disponibles et les consignes de sécurité applicables localement.
 
@@ -60478,7 +60478,7 @@ Préparer mon kit dans l'appli gratuite
 ## Entraide entre voisins : s'organiser avant la crise
 URL : https://tousprets.fr/entraide-voisins-crise.html · Rubrique : Alerte et information · Mis à jour : 2026-12-24
 
-Pour préparer une crise avec ses voisins : échangez dès maintenant vos coordonnées avec quelques voisins, repérez les personnes isolées de votre immeuble ou quartier, notez qui dispose d’une radio, d’une lampe ou de compétences utiles, et convenez d’un point de rendez-vous. Pendant la crise, prenez des nouvelles sans vous exposer.
+Pour préparer une crise avec vos voisins, échangez vos coordonnées dès maintenant. Repérez les personnes isolées de votre immeuble ou quartier. Notez qui dispose d’une radio, d’une lampe ou de compétences utiles. Convenez d’un point de rendez-vous. Pendant la crise, prenez des nouvelles sans vous exposer.
 
 Par l’éditeur de Tous prêts · Mis à jour le 24 décembre 2026
 
@@ -60564,7 +60564,7 @@ Le guide « Tous responsables » du gouvernement (SGDSN) affirme que la solidari
 
 Comment repérer les personnes isolées ou vulnérables près de chez soi ?
 
-Le guide recommande de repérer, dans son immeuble ou son quartier, les personnes isolées. Les communes tiennent aussi un registre communal des personnes vulnérables, gratuit et confidentiel. Ce registre, prévu par l'article L121-6-1 du Code de l'action sociale et des familles, permet à la mairie de contacter les inscrits lors de la vigilance canicule ou grand froid ; l'inscription se fait en mairie ou via le CCAS, sur demande de la personne ou d'un tiers.
+Le guide recommande de repérer, dans son immeuble ou son quartier, les personnes isolées. Les communes tiennent aussi un registre communal des personnes vulnérables, gratuit et confidentiel. Ce registre est prévu par l’article L121-6-1 du Code de l’action sociale et des familles. Il permet à la mairie de contacter les inscrits lors de la vigilance canicule ou grand froid. L’inscription se fait en mairie ou via le CCAS. Elle se fait sur demande de la personne ou d’un tiers.
 
 Qui peut être inscrit au registre communal des personnes vulnérables ?
 
@@ -61064,7 +61064,7 @@ Gaz toxique incolore, inodore et non irritant produit par une mauvaise combustio
 
 OLD (obligations légales de débroussaillement)
 
-Obligations légales de débroussaillement (OLD) prévues par le Code forestier : mesures de réduction des combustibles végétaux imposées dans les zones exposées aux feux de forêt et de végétation pour limiter leur propagation et faciliter l'action des secours. Voir feu de forêt : que faire.
+Les obligations légales de débroussaillement (OLD) sont prévues par le Code forestier. Ce sont des mesures de réduction des combustibles végétaux. Elles sont imposées dans les zones exposées aux feux de forêt et de végétation. Elles visent à limiter leur propagation. Elles facilitent aussi l’action des secours. Voir feu de forêt : que faire.
 
 ORSEC (organisation de la réponse de sécurité civile)
 
@@ -63216,11 +63216,11 @@ Aucune donnée n'est collectée : voir la politique de confidentialité.
 ---
 
 ## Tous prêts : qui l’édite, et pourquoi ce site existe
-URL : https://tousprets.fr/pourquoi.html · Rubrique : Rubriques, outils et informations sur le site · Mis à jour : 2026-12-23
+URL : https://tousprets.fr/pourquoi.html · Rubrique : Rubriques, outils et informations sur le site · Mis à jour : 2026-12-24
 
 Tous prêts (tousprets.fr) est un site et une application de préparation aux crises, gratuits, édités à titre bénévole par une personne physique anonyme. Ce n’est pas un service de l’État. Les guides citent des sources officielles et ne sont pas relus par un professionnel de santé ou de sécurité civile.
 
-Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 24 décembre 2026
 
 - Catégorie : Comprendre et s'informer
 
@@ -63246,7 +63246,7 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
 ### Qui est derrière Tous prêts
 
-Tous prêts est un projet citoyen indépendant, sans lien officiel avec l’État, créé et édité par une personne physique, à titre bénévole, pour rendre les repères publics de préparation aux crises utilisables chez soi. L'éditeur a choisi de rester anonyme, comme la loi le permet ; son identité est connue de l'hébergeur (mentions légales). Les guides ne sont pas relus par un professionnel de santé ou de sécurité civile. Les consignes publiées viennent de sources officielles françaises, citées sur chaque guide ; elles ne constituent pas un avis médical. Pour les gestes de premiers secours, formez-vous auprès d'un organisme habilité ou d'une association agréée (formation PSC, ancien PSC1). En cas d’urgence, appelez le 15, le 18 ou le 112 ; utilisez le 114 par l'application ou le site Urgence 114 si vous êtes sourd, sourdaveugle, malentendant, aphasique ou non oralisant, et par SMS en dernier recours ou si parler vous expose à un danger immédiat.
+Tous prêts est un projet citoyen indépendant, sans lien officiel avec l’État, créé et édité par une personne physique, à titre bénévole, pour rendre les repères publics de préparation aux crises utilisables chez soi. L'éditeur a choisi de rester anonyme, comme la loi le permet ; son identité est connue de l'hébergeur (mentions légales). Les guides ne sont pas relus par un professionnel de santé ou de sécurité civile. Les consignes publiées viennent de sources officielles françaises, citées sur chaque guide ; elles ne constituent pas un avis médical. Pour les gestes de premiers secours, formez-vous auprès d'un organisme habilité ou d'une association agréée (formation PSC, ancien PSC1). En cas d’urgence, appelez le 15, le 18 ou le 112. Utilisez le 114 par l’application ou le site Urgence 114 si vous êtes sourd, sourdaveugle, malentendant, aphasique ou non oralisant. Vous pouvez l’utiliser par SMS en dernier recours. Utilisez-le aussi si parler vous expose à un danger immédiat.
 
 ### Fiabilité, contenu, prix, avis : les réponses
 
@@ -63256,7 +63256,7 @@ Tous prêts cite des sources officielles sur ses guides, notamment le guide « T
 
 ### Que trouve-t-on sur tousprets.fr, et combien de guides ?
 
-Le site rassemble plus de 370 guides pratiques sur le kit d’urgence 72 h, les coupures d’électricité, l’eau, les inondations, les alertes ou la cybersécurité, ainsi qu’une checklist qui calcule les quantités selon la composition du foyer. L’application reprend la checklist et les guides, utilisables hors ligne après le premier téléchargement. Parcourir tous les guides.
+Le site rassemble plus de 400 guides pratiques. Ils concernent : le kit d’urgence 72 h, les coupures d’électricité, l’eau, les inondations, les alertes, la cybersécurité. Une checklist calcule les quantités selon la composition du foyer. L’application reprend la checklist et les guides, utilisables hors ligne après le premier téléchargement. Parcourir tous les guides.
 
 ### Quel est le prix de Tous prêts ?
 
@@ -63362,7 +63362,7 @@ Journalistes, collectivités, associations : cette page réunit tout ce qu’il 
 
 - Modèle : gratuit, sans publicité, sans compte obligatoire, sans revente de données.
 
-- Contenu : plus de 370 guides pratiques.
+- Contenu : plus de 400 guides pratiques.
 
 - Limites : guides non relus par un professionnel de santé ou de sécurité civile ; méthode de vérification.
 
@@ -63430,7 +63430,7 @@ Par le plan familial de mise en sûreté : qui fait quoi, où se retrouver, qui 
 
 Que prévoir pour une personne âgée ou dépendante ?
 
-Prévoyez une réserve adaptée de médicaments prescrits avec l'ordonnance correspondante, les aides techniques indispensables (lunettes, appareils, matériel médical), les documents utiles et des personnes référentes. L'inscription sur le registre nominatif communal (géré par la mairie ou le CCAS) permet aux services municipaux de proposer un accompagnement lors d'épisodes de canicule, de grand froid ou d'autres alertes déclenchées par le préfet. Ce registre est prévu par l'article L121-6-1 du Code de l'action sociale et des familles ; l'inscription est gratuite et confidentielle ; elle peut être demandée par la personne ou par un tiers, et certains bénéficiaires d'aides à l'autonomie ou au handicap peuvent y être inscrits sauf opposition.
+Prévoyez une réserve adaptée de médicaments prescrits avec l'ordonnance correspondante, les aides techniques indispensables (lunettes, appareils, matériel médical), les documents utiles et des personnes référentes. L'inscription sur le registre nominatif communal (géré par la mairie ou le CCAS) permet aux services municipaux de proposer un accompagnement lors d'épisodes de canicule, de grand froid ou d'autres alertes déclenchées par le préfet. Ce registre est prévu par l’article L121-6-1 du Code de l’action sociale et des familles. L’inscription est gratuite et confidentielle. Elle peut être demandée par la personne ou par un tiers. Certains bénéficiaires d’aides à l’autonomie ou au handicap peuvent y être inscrits. Cette inscription est possible sauf opposition.
 
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
@@ -63508,7 +63508,7 @@ Usine chimique, dépôt ou transport de matières dangereuses : en cas de fuite 
 
 - Attendre le son continu de 30 s ou l’annonce officielle avant de sortir.
 
-- Aérer la pièce où l’on s’est abrité. À la fin de l'alerte, aérez en grand pendant au moins 10 minutes pour évacuer les gaz résiduels, nettoyez les surfaces avec un linge humide si un dépôt est visible, et jetez les aliments restés exposés à l'air extérieur pendant la mise à l'abri.
+- Aérer la pièce où l’on s’est abrité. À la fin de l’alerte, aérez en grand pendant au moins 10 minutes. Cela évacue les gaz résiduels. Nettoyez les surfaces avec un linge humide si un dépôt est visible. Jetez les aliments restés exposés à l’air extérieur pendant la mise à l’abri.
 
 - Suivre les consignes des autorités sur l’eau du robinet, les légumes du jardin et les œufs avant d’en consommer.
 
