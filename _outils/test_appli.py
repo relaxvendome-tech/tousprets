@@ -1,0 +1,32 @@
+#!/usr/bin/env python3
+"""Parcours au téléphone que les contrôles statiques ne voient pas (Playwright).
+Lancer un serveur à la racine (python3 -m http.server 8754), puis : python3 _outils/test_appli.py [url]"""
+import sys
+from playwright.sync_api import sync_playwright
+B = sys.argv[1] if len(sys.argv) > 1 else 'http://localhost:8754/'
+KO = []
+def ok(nom, cond, vu=''):
+    print('OK ' if cond else 'ÉCHEC', nom, '' if cond else vu)
+    if not cond: KO.append(nom)
+
+def recherche(nav):
+    c = nav.new_context(viewport={'width': 360, 'height': 740}, service_workers='block'); g = c.new_page()
+    g.goto(B + 'urgence.html'); g.wait_for_function('window.TPSearch')
+    for q, attendu in [('innondation', 'inondation-que-faire'), ('malaize', 'malaise'), ('carte bleu volé', 'fraude-carte-bancaire'),
+                       ('CB volée', 'fraude-carte-bancaire'), ('incendi', 'incendie-habitation')]:
+        g.fill('#q', ''); g.fill('#q', q); g.wait_for_timeout(250)
+        u = g.evaluate("(document.querySelector('.search-res a')||{}).getAttribute?.('href')") or ''
+        ok('recherche « %s » : bon guide en tête' % q, attendu in u, u)
+    ok('nombre de résultats annoncé', 'résultat' in (g.evaluate("(document.querySelector('form.search [role=status]')||{}).textContent") or ''))
+    g.focus('#q'); g.keyboard.press('Tab'); g.keyboard.press('Tab'); g.keyboard.press('Escape')
+    ok('Échap depuis un résultat : liste fermée, focus dans le champ',
+       g.evaluate("document.querySelector('.search-res').hidden && document.activeElement.id==='q'"))
+    c.close()
+
+TESTS = [recherche]
+if __name__ == '__main__':
+    with sync_playwright() as p:
+        nav = p.chromium.launch()
+        for t in TESTS: t(nav)
+        nav.close()
+    print('ÉCHECS', len(KO)); sys.exit(1 if KO else 0)

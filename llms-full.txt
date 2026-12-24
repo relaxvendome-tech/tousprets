@@ -46706,7 +46706,7 @@ Départ des occupants de votre domicile | Au moins 24 heures après la mise en d
 
 Départ des occupants d’un autre logement | Au moins 7 jours après la mise en demeure.
 
-Ils ne partent pas | Le préfet fait évacuer le logement par la force publique, sans attendre.
+Ils ne partent pas | Le préfet fait évacuer le logement par la force publique, sans attendre, sauf si vous vous y opposez.
 
 ### Le préfet refuse : que faire ?
 

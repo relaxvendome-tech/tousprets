@@ -40,8 +40,19 @@
     return sc - miss;
   }
   /* Fiches classées, la meilleure d'abord. p.m = recherches courantes dont ce guide est la réponse principale (« feu », « eau »…) */
+  /* Faute de frappe : un mot inconnu est remplacé par le mot le plus proche (une lettre d'écart) des titres et recherches phares */
+  function corrige(liste, w) {
+    if (w.length < 5 || SYN[w]) return w;
+    var v = liste._v;
+    if (!v) { v = liste._v = Object.create(null); liste.forEach(function (p) {
+      [[p.t, 3], [p.m, 10], [p.d + ' ' + p.k, 0]].forEach(function (s) { norm(s[0]).trim().split(' ').forEach(function (m) { v[m] = (v[m] || 0) + s[1]; }); }); }); }
+    if (w in v) return w;
+    var best = w, poids = 0;
+    for (var m in v) if (v[m] > poids && lev1(w, m)) { best = m; poids = v[m]; }
+    return best;
+  }
   function cherche(liste, q) {
-    var ws = words(q), cle = ';' + ws.join(' ') + ';';
+    var ws = words(q).map(function (w) { return corrige(liste, w); }), cle = ';' + ws.join(' ') + ';';
     if (!ws.length) return [];
     return liste.map(function (p) {
       if (!p._t) { p._t = norm(p.t); p._a = texte(p); }
@@ -54,19 +65,22 @@
   window.TPSearch = { norm: norm, words: words, score: score, cherche: cherche };
   if (!form || !input || !list) return;
   function find(q) { return cherche(data, q).slice(0, 7); }
+  var dit = document.createElement('p');
+  dit.className = 'sr'; dit.setAttribute('role', 'status'); form.appendChild(dit);
   function esc(s) { return s.replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function render() {
     results = find(input.value);
-    if (!input.value.trim()) { list.hidden = true; list.innerHTML = ''; return; }
+    if (!input.value.trim()) { list.hidden = true; list.innerHTML = ''; dit.textContent = ''; return; }
     list.innerHTML = results.length ? results.map(function (p) {
       var u = /^[a-z0-9-]+\.html(#[\w-]*)?$/i.test(p.u || '') ? p.u : 'tous-les-guides.html';
       return '<li><a href="' + esc(u) + '"><em class="sr-cat">' + esc(p.c || '') + '</em><strong>' + esc(p.t) + '</strong><span>' + esc(p.d) + '</span></a></li>';
     }).join('') : '<li class="none">Aucun guide trouvé pour cette recherche. Essayez un mot plus simple (« eau », « radio », « coupure ») ou parcourez <a href="tous-les-guides.html">tous les guides</a>.</li>';
     list.hidden = false;
+    dit.textContent = results.length > 1 ? results.length + ' résultats. Touche Tabulation pour les parcourir.' : results.length ? '1 résultat.' : 'Aucun guide trouvé.';
   }
   input.addEventListener('input', function () { load(render); });
   input.addEventListener('focus', function () { if (input.value) load(render); });
-  input.addEventListener('keydown', function (e) { if (e.key === 'Escape') { list.hidden = true; input.blur(); } });
+  form.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !list.hidden) { e.preventDefault(); input.focus(); list.hidden = true; dit.textContent = ''; } });
   document.addEventListener('click', function (e) { if (!form.contains(e.target)) list.hidden = true; });
   form.addEventListener('submit', function (e) {
     e.preventDefault();
