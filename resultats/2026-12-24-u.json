@@ -1,0 +1,578 @@
+{
+ "id": "2026-12-24-u",
+ "guides": {
+  "plaie-thoracique-traumatisme-poitrine": {
+   "modele": "step-3.7-flash",
+   "extraits": [
+    77500,
+    77500,
+    77500,
+    91250,
+    91250,
+    91250,
+    437500,
+    438750,
+    440000
+   ],
+   "ecartees": 1,
+   "questions": [],
+   "contradictions": [],
+   "manques": [
+    {
+     "passage_officiel": "vérifier la présence de lésions dans le dos de la victime, particulièrement au cours de sa mobilisation",
+     "ajout": "Vérifiez également le dos de la victime pour détecter d'éventuelles plaies ou lésions thoraciques associées.",
+     "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
+     "contexte": "pénétrant dans le thorax, sauf s’il empêche la réalisation d’une RCP ; En l’absence de détresse vitale apparente • appliquer la conduite à tenir face à une plaie grave ; • adapter la conduite à tenir avec : o mettre la victime dans une position1 assise ou demi-assise dès lors qu’il existe une gêne respiratoire ; o dénuder2 le thorax de la victime : § vérifier la présence de lésions dans le dos de la victime, § particulièrement au cours de sa mobilisation3 ; o protéger la plaie par : § un dispositif médical non occlusif spécifique à cette utilisation s’il est à disposition, § en son absence, laisser la plaie à l’air libre4 ; o administrer de l’oxygène en inhalation, si nécessaire ; 1 Cette position sera maintenue lors de son relevage et de son transport. 2 Dans la mesure du possible cela doit se faire en préservant son intimité et si possible sans l’exposer au froid. 3 Installation en : p"
+    }
+   ]
+  },
+  "urgence-obstetricale-accouchement-imprevu": {
+   "modele": "step-3.7-flash",
+   "extraits": [
+    557500,
+    557500,
+    557500,
+    558750,
+    558750,
+    558750,
+    563750,
+    563750,
+    563750
+   ],
+   "ecartees": 1,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "accident-ecrasement-ensevelissement": {
+   "modele": "step-3.7-flash",
+   "extraits": [
+    18750,
+    416250,
+    416250,
+    627500,
+    627500,
+    631250,
+    631250,
+    753750,
+    753750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "(114 par SMS si vous ne pouvez pas parler)",
+     "passage_officiel": "accessible en visio, tchat, images et SMS, en lien direct avec le service d’urgence de proximité.",
+     "phrase_corrigee": "Le 114 est accessible par visio, tchat, images et SMS si vous ne pouvez pas parler.",
+     "gravite": 3,
+     "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+     "contexte": "uméro d’appel des SAMU, en charge de la réponse médicale, des problèmes urgents de santé et du conseil médical ; • le 112, numéro de téléphone réservé aux appels d’urgence et valide dans l’ensemble de l’Union Européenne ; • le 114, numéro d’urgence unique, national et gratuit, accessible en visio, tchat, images et SMS, en lien direct avec le service d’urgence de proximité. Ce service est réservé aux personne sourdes, sourdaveugles, malentendantes et aphasiques. Il peut aussi être utilisé pour les personnes qui souhaitent alerter les secours dans le cadre de violences intrafamiliales et qui ne peuvent pas parler à voix haute. Les secours peuvent conserver l’appelant au téléphone pour le conseiller ou le guider dans l’exécution de gestes, jusqu’à leur arrivée. Conduite à tenir Contacter un service d’urgence à l’aide",
+     "confirmee": false
+    }
+   ],
+   "manques": [
+    {
+     "passage_officiel": "Chez l’hypothermie, la rigidité n’est pas un critère de mort certaine.",
+     "ajout": "Si la victime est rigide, elle peut être en hypothermie : ne la considérez pas comme morte et vérifiez sa respiration.",
+     "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
+     "contexte": " avec présence d’obstacles (arbres, rochers, barres rocheuses, etc.) ; • de la collision avec tout ce qui est emporté par l’avalanche. Hypothermie La victime ensevelie perd 3 degrés environ par heure. En cas d’ensevelissement prolongé, l’hypothermie peut être responsable de troubles de la conscience, d’une bradycardie, voire d’un arrêt cardiaque. Chez l’hypothermie, la rigidité n’est pas un critère de mort certaine. Information Identifier l’existence d’une poche d’air lors du dégagement de la tête de la victime est une information impor"
+    }
+   ]
+  },
+  "enfant-pendu-strangulation-accidentelle": {
+   "modele": "step-3.7-flash",
+   "extraits": [
+    18750,
+    18750,
+    18750,
+    618750,
+    618750,
+    618750,
+    620000,
+    620000,
+    620000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "Si l'enfant est conscient, maintenez-le au repos dans une position adaptée à son état.",
+     "passage_officiel": "installer la victime en position allongée horizontale ; desserrer le harnais",
+     "phrase_corrigee": "Si l'enfant est conscient, installez-le en position allongée horizontale.",
+     "gravite": 2,
+     "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
+     "contexte": " décrochée La victime a perdu connaissance • allonger la victime au sol ; • appliquer immédiatement, en fonction de la présence ou pas d’une respiration efficace, la conduite à tenir devant une victime qui a perdu connaissance : o et qui respire, o et qui ne respire pas ou qui présente une respiration agonique (gasps). La victime est consciente • installer la victime en position allongée horizontale ; • desserrer le harnais ; Il pourra ensuite être retiré si nécessaire avant l’évacuation de la victime. • prendre en charge les lésions associées, particulièrement si la victime a présenté une chute ou une électrisation ; • administrer de l’oxygène en complément si nécessaire ; • lutter contre une hypothermie ; • demander un avis médical et suivre les consignes du médecin ; • surveiller les fonctions vitales de la victime à intervalles réguliers. 312 [08AC11 / 09-2021] PSE② Pendaison, strang",
+     "confirmee": false
+    }
+   ],
+   "manques": [
+    {
+     "passage_officiel": "le 114, numéro d’urgence unique, national et gratuit, accessible en visio, tchat, images et SMS, en lien direct avec le service d’urgence de proximité.",
+     "ajout": "Vous pouvez aussi joindre le 114 par visio, tchat ou envoi d'images, pas seulement par SMS.",
+     "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+     "contexte": "uméro d’appel des SAMU, en charge de la réponse médicale, des problèmes urgents de santé et du conseil médical ; • le 112, numéro de téléphone réservé aux appels d’urgence et valide dans l’ensemble de l’Union Européenne ; • le 114, numéro d’urgence unique, national et gratuit, accessible en visio, tchat, images et SMS, en lien direct avec le service d’urgence de proximité. Ce service est réservé aux personne sourdes, sourdaveugles, malentendantes et aphasiques. Il peut aussi être utilisé pour les personnes qui souhaitent alerter les secours dans le cadre de violences intrafamiliales et qui ne peuvent pas parler à voix haute. Les secours peuvent conserver l’appelant au téléphone pour le conseiller ou le guider dans l’exécution de gestes, jusqu’à leur arrivée. Co"
+    }
+   ]
+  },
+  "hemorragie-grossesse-post-partum": {
+   "modele": "step-3.7-flash",
+   "extraits": [
+    242500,
+    242500,
+    242500,
+    560000,
+    560000,
+    560000,
+    571250,
+    571250,
+    571250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "brulure-chimique-peau-yeux": {
+   "modele": "step-3.7-flash",
+   "extraits": [
+    83750,
+    83750,
+    83750,
+    86250,
+    86250,
+    86250,
+    411250,
+    411250,
+    411250
+   ],
+   "ecartees": 1,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "traumatisme-colonne-vertebrale": {
+   "modele": "step-3.7-flash",
+   "extraits": [
+    473750,
+    473750,
+    473750,
+    476250,
+    476250,
+    476250,
+    478750,
+    478750,
+    478750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "crise-asthme-difficulte-respiratoire": {
+   "modele": "step-3.7-flash",
+   "extraits": [
+    145000,
+    145000,
+    145000,
+    390000,
+    390000,
+    390000,
+    391250,
+    391250,
+    391250
+   ],
+   "ecartees": 1,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "bronchiolite-detresse-respiratoire-bebe": {
+   "modele": "step-3.7-flash",
+   "extraits": [
+    356250,
+    356250,
+    356250,
+    612500,
+    612500,
+    612500,
+    753750,
+    753750,
+    753750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "hypothermie-rechauffement-secours": {
+   "modele": "step-3.7-flash",
+   "extraits": [
+    255000,
+    255000,
+    255000,
+    590000,
+    590000,
+    590000,
+    591250,
+    591250,
+    591250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "Si elle ne respire pas normalement, commencez une réanimation cardio-pulmonaire et faites apporter un défibrillateur.",
+     "passage_officiel": "une RCP ne sera débutée que si l’équipe de secours se trouve dans des conditions de sécurité satisfaisante.",
+     "phrase_corrigee": "Ne commencez la réanimation que si vous pouvez le faire sans danger, selon les consignes des secours.",
+     "gravite": 3,
+     "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
+     "contexte": "t pas réchauffée. § une RCP ne sera débutée que si l’équipe de secours se trouve dans des conditions de sécurité satisfaisante. La victime a perdu connaissance et respire, même très lentement • appliquer la conduite à tenir devant une victime qui a perdu connaissance, même si elle respire lentement, • réchauffer la victime (voir ci-dessous). La victime présente une hypothermie sévère ou modérée • allonger la victime et la mobiliser avec précaution ; • administrer de l’oxygène ; • transmettre le bilan pour avis et assurer une évacuation rapide de la victime. Appli",
+     "confirmee": true
+    }
+   ],
+   "manques": [
+    {
+     "passage_officiel": "Les victimes qui présentent une hypothermie modérée ou sévère sont très instables et peuvent faire facilement un arrêt cardiaque.",
+     "ajout": "Déplacez la victime très prudemment et sans à-coups, un mouvement brusque peut causer un arrêt cardiaque.",
+     "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
+     "contexte": "obiliser avec précaution ; • administrer de l’oxygène ; • transmettre le bilan pour avis et assurer une évacuation rapide de la victime. Appliquer les consignes reçues ; • réchauffer la victime (voir ci-dessous) ; • surveiller attentivement la victime dans tous les cas ; • réaliser toute mobilisation de la victime très prudemment et sans à-coups. • Les victimes qui présentent une hypothermie modérée ou sévère sont très instables et peuvent faire 297 facilement un arrêt cardiaque. La victime présente une hypothermie légère • transmettre le bilan et respecter les consignes ; • réchauffer la victime (voir ci-dessous) ; • mobiliser la victime si vous n’avez pas de moyen de réchauffement et dans l’attente de secours complémentaires. Réchauffement1 de la victime Devant une victime consciente qui présente une hypothermie : • légère (avec des frissons intenses), réaliser un réchauffement passif "
+    }
+   ]
+  },
+  "gelures-extremites-premiers-secours": {
+   "modele": "step-3.7-flash",
+   "extraits": [
+    591250,
+    591250,
+    591250,
+    592500,
+    592500,
+    592500,
+    595000,
+    595000,
+    595000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "noyade-prevention-premiers-secours": {
+   "modele": "step-3.7-flash",
+   "extraits": [
+    537500,
+    537500,
+    537500,
+    540000,
+    540000,
+    540000,
+    541250,
+    541250,
+    541250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": [
+    {
+     "passage_officiel": "l’hypothermie chez la victime de noyade est fréquente et se constitue toujours rapidement. Ce phénomène est amplifié chez le nourrisson et l’enfant ;",
+     "ajout": "Séchez immédiatement la victime avec un linge sec et couvrez-la pour éviter l'hypothermie.",
+     "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
+     "contexte": "ac sont réalisées comme les compressions abdominales ; • l’hypothermie chez la victime de noyade est fréquente et se constitue toujours rapidement. Ce phénomène est amplifié chez le nourrisson et l’enfant ; • l’arrêt cardiaque est le plus souvent d’origine respiratoire, secondaire à la noyade, plus rarement d’origine cardiaque, précédant la noyade. La noyade constitue un problème majeur de santé publique. En France, les noyades accidentelles sont responsables de plus de 500 décès chaque année et parfois de graves séquelles. Chez les enfants d’un à quatorze ans, elles représentent la deuxième cause d"
+    }
+   ]
+  },
+  "accident-plongee-decompression-que-faire": {
+   "modele": "step-3.7-flash",
+   "extraits": [
+    546250,
+    546250,
+    546250,
+    547500,
+    547500,
+    547500,
+    553750,
+    553750,
+    553750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "intoxication-produits-menagers-centre-antipoison": {
+   "modele": "step-3.7-flash",
+   "extraits": [
+    223750,
+    223750,
+    223750,
+    600000,
+    600000,
+    600000,
+    613750,
+    613750,
+    613750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "frelon-asiatique-nid-piqure-que-faire": {
+   "modele": "step-3.7-flash",
+   "extraits": [
+    606250,
+    606250,
+    606250,
+    608750,
+    608750,
+    608750,
+    610000,
+    610000,
+    610000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "avalanche-prevention-alerte-secours": {
+   "modele": "step-3.7-flash",
+   "extraits": [
+    23750,
+    23750,
+    23750,
+    631250,
+    631250,
+    631250,
+    742500,
+    742500,
+    742500
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "accident-randonnee-montagne-secours": {
+   "modele": "step-3.7-flash",
+   "extraits": [
+    18750,
+    18750,
+    18750,
+    753750,
+    753750,
+    753750,
+    755000,
+    755000,
+    755000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "doigt-coince-porte-ongle-ecrase": {
+   "modele": "step-3.7-flash",
+   "extraits": [
+    106250,
+    106250,
+    106250,
+    123750,
+    123750,
+    123750,
+    171250,
+    171250,
+    171250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "douleur-abdominale-aigue-signes-graves": {
+   "modele": "step-3.7-flash",
+   "extraits": [
+    71250,
+    71250,
+    71250,
+    356250,
+    356250,
+    356250,
+    373750,
+    373750,
+    373750
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "petards-feux-artifice-accident-que-faire": {
+   "modele": "step-3.7-flash",
+   "extraits": [
+    88750,
+    88750,
+    88750,
+    90000,
+    90000,
+    90000,
+    91250,
+    91250,
+    91250
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  },
+  "urgence-dentaire-dent-cassee-expulsee": {
+   "modele": "step-3.7-flash",
+   "extraits": [
+    420000,
+    420000,
+    420000,
+    421250,
+    421250,
+    421250,
+    432500,
+    432500,
+    432500
+   ],
+   "ecartees": 1,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "Récupérez-la par la couronne et conservez-la dans du lait ou du sérum physiologique si elle ne peut être repositionnée.",
+     "passage_officiel": "Il ne faut pas la conserver dans de l’eau du robinet ni dans du sérum physiologique.",
+     "phrase_corrigee": "Conservez la dent expulsée dans du lait ou de la salive de la victime, jamais dans du sérum physiologique.",
+     "gravite": 2,
+     "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
+     "contexte": "vec la victime ; • indiquer à la victime de consulter immédiatement un chirurgien-dentiste. 1 Délogement d’une dent suite à un choc. 2 Ne pas le faire si la victime risque d’avaler la compresse (par exemple, un petit enfant, une personne agitée ou qui présente des troubles de la conscience). 3 Avec du sérum physiologique ou sous l’eau courante. 4 Il ne faut pas la conserver dans de l’eau du robinet ni dans du sérum physiologique. 209 [07FT01 / 12-2022] PSE① Pansement Indication Cette technique est indiquée pour protéger une plaie, après son nettoyage et éventuellement sa désinfection. Justification En protégeant la plaie des souillures, le pansement limite le risque d’infection secondaire. Matériel Il existe différents types de pansements. Le pansement adhésif Le pansement adhésif est prédécoupé, stérile et sous emballage individuel. Il se compose : • D’une compresse ; • D’une fixation a",
+     "confirmee": true
+    },
+    {
+     "phrase_guide": "Conserver les fragments de dent dans du lait ou du sérum physiologique.",
+     "passage_officiel": "Il ne faut pas la conserver dans de l’eau du robinet ni dans du sérum physiologique.",
+     "phrase_corrigee": "Conservez les fragments de dent dans du lait ou de la salive de la victime, pas dans du sérum physiologique.",
+     "gravite": 2,
+     "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
+     "contexte": "vec la victime ; • indiquer à la victime de consulter immédiatement un chirurgien-dentiste. 1 Délogement d’une dent suite à un choc. 2 Ne pas le faire si la victime risque d’avaler la compresse (par exemple, un petit enfant, une personne agitée ou qui présente des troubles de la conscience). 3 Avec du sérum physiologique ou sous l’eau courante. 4 Il ne faut pas la conserver dans de l’eau du robinet ni dans du sérum physiologique. 209 [07FT01 / 12-2022] PSE① Pansement Indication Cette technique est indiquée pour protéger une plaie, après son nettoyage et éventuellement sa désinfection. Justification En protégeant la plaie des souillures, le pansement limite le risque d’infection secondaire. Matériel Il existe différents types de pansements. Le pansement adhésif Le pansement adhésif est prédécoupé, stérile et sous emballage individuel. Il se compose : • D’une compresse ; • D’une fixation a",
+     "confirmee": true
+    }
+   ],
+   "manques": []
+  },
+  "foule-mouvement-panique-ecrasement": {
+   "modele": "step-3.7-flash",
+   "extraits": [
+    91250,
+    91250,
+    91250,
+    680000,
+    680000,
+    680000,
+    742500,
+    742500,
+    742500
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": [
+    {
+     "passage_officiel": "En présence d’une victime dont les vêtements sont en feu : allonger la victime sur le sol le plus rapidement possible ; éteindre les flammes ou à défaut les étouffer.",
+     "ajout": "Si les vêtements d'une personne sont en feu, allongez-la au sol et éteignez les flammes avec une couverture ou de l'eau.",
+     "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
+     "contexte": " contraire, en informer immédiatement les sapeurs-pompiers. En cas de fuite de gaz, avérée ou suspectée, dans un local • ne pas pénétrer dans le local ; • rester à distance et empêcher l’accès ; • ne pas provoquer d’étincelles (interrupteurs, sonnerie, lampe de poche, téléphone portable…). En présence d’une victime dont les vêtements sont en feu • allonger la victime sur le sol le plus rapidement possible ; • éteindre les flammes ou à défaut les étouffer2. Protection contre les substances dangereuses Pour faire face à ce risque3, il convient de : • rester à distance de la fuite ou de la matière dangereuse ; • écarter les témoins de la scène ; • interdire de fumer ; • rester en amont de l’accident par rapport au vent pour se protéger des émanations qui peuvent agir à distance de l’accident ; • alerter immédiatement les sapeurs-p"
+    }
+   ]
+  },
+  "deshydratation-severe-adulte-enfant": {
+   "modele": "step-3.7-flash",
+   "extraits": [
+    578750,
+    578750,
+    578750,
+    580000,
+    580000,
+    580000,
+    586250,
+    586250,
+    586250
+   ],
+   "ecartees": 2,
+   "questions": [],
+   "contradictions": [
+    {
+     "phrase_guide": "Ne remplacez pas une SRO par du soda ou du jus de fruits.",
+     "passage_officiel": "réhydrater la victime avec de l’eau ou mieux un liquide contenant des glucides et des sels minéraux tels que jus de fruits (sauf si la victime présente des vomissements).",
+     "phrase_corrigee": "Le jus de fruits est un liquide de réhydratation recommandé pour les victimes de coup de chaleur sans vomissements.",
+     "gravite": 2,
+     "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
+     "contexte": "e de manière fiable, elle dépasse 40°C. 291 [08PR06 / 07-2026] PSE② Affections liées à la chaleur Dans tous les cas • réaliser un refroidissement passif de la victime La victime présente une détresse vitale • appliquer la conduite à tenir adaptée. La victime ne présente pas de détresse vitale • installer la victime dans une position d’attente ; • réhydrater la victime avec de l’eau ou mieux un liquide contenant des glucides et des sels minéraux tels que jus de fruits (sauf si la victime présente des vomissements). Crampe • refroidir éventuellement avec l’application de glace ; • compléter l’action de secours par : o des étirements doux, o des massages muscu",
+     "confirmee": false
+    }
+   ],
+   "manques": []
+  },
+  "voiture-dans-eau-comment-sortir": {
+   "modele": "step-3.7-flash",
+   "extraits": [
+    220000,
+    220000,
+    220000,
+    428750,
+    428750,
+    428750,
+    575000,
+    575000,
+    575000
+   ],
+   "ecartees": 0,
+   "questions": [],
+   "contradictions": [],
+   "manques": []
+  }
+ },
+ "echecs": {
+  "hemorragie-compression-garrot": "ValueError statut success None contenu vide",
+  "etouffement-adulte-enfant": "ValueError statut success None contenu vide",
+  "etouffement-bebe-nourrisson": "ValueError statut success None contenu vide",
+  "arret-cardiaque-massage-defibrillateur": "ValueError statut success None contenu vide",
+  "personne-inconsciente-position-laterale-securite": "ValueError statut success None contenu vide",
+  "gestes-premiers-secours-urgence": "ValueError statut success None contenu vide",
+  "defibrillateur-trouver-proximite": "ValueError statut success None contenu vide",
+  "malaise-cardiaque-avc-reconnaitre": "ValueError statut success None contenu vide",
+  "malaise-vagal-que-faire": "ValueError statut success None contenu vide",
+  "brulure-thermique-que-faire": "ValueError statut success None contenu vide",
+  "electrocution-accident-electrique": "ValueError statut success None contenu vide",
+  "amputation-accidentelle-premiers-secours": "ValueError statut success None contenu vide",
+  "blessure-oeil-corps-etranger": "ValueError statut success None contenu vide",
+  "gaz-lacrymogene-yeux-que-faire": "ValueError statut success None contenu vide",
+  "traumatisme-cranien-chute": "ValueError statut success None contenu vide",
+  "traumatisme-abdominal-hemorragie-interne": "ValueError statut success None contenu vide",
+  "entorse-luxation-traumatisme-articulaire": "ValueError statut success None contenu vide",
+  "plaie-desinfection-pansement-infection": "ValueError statut success None contenu vide",
+  "fracture-ouverte-fermee-immobilisation": "ValueError statut success None contenu vide",
+  "tetanos-plaie-souillee-vaccination": "ValueError statut success None contenu vide",
+  "saignement-nez-epistaxis": "ValueError statut success None contenu vide",
+  "anticoagulants-blessure-saignement": "ValueError statut success None contenu vide",
+  "crise-epilepsie-convulsions": "ValueError statut success None contenu vide",
+  "convulsions-febriles-enfant": "ValueError statut success None contenu vide",
+  "hypoglycemie-diabete-urgence": "ValueError statut success None contenu vide",
+  "coup-de-chaleur-insolation": "ValueError statut success None contenu vide",
+  "inhalation-fumees-incendie": "ValueError statut success None contenu vide",
+  "monoxyde-de-carbone-detecteur": "ValueError statut success None contenu vide",
+  "morsures-piqures-que-faire": "ValueError statut success None contenu vide",
+  "accident-ski-piste-que-faire": "ValueError statut success None contenu vide",
+  "accident-route-que-faire": "ValueError statut success None contenu vide",
+  "accident-baignade-electrique-eau-inondee": "ValueError statut success None contenu vide",
+  "orage-violent-foudre-tornade": "ValueError statut success None contenu vide",
+  "accidents-fetes-fin-annee-que-faire": "ValueError statut success None contenu vide",
+  "piscine-securite-enfant-prevention-noyade": "ValueError statut success None contenu vide",
+  "cable-electrique-tombe-sol-danger": "JSONDecodeError Expecting ',' delimiter: line 1 column 318 (char 317)",
+  "trousse-de-secours-kit-urgence": "ValueError statut success None contenu vide",
+  "sac-de-secours": "ValueError statut success None contenu vide"
+ }
+}
