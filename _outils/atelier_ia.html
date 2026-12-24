@@ -29,19 +29,15 @@ const texteDe = c => typeof c === 'string' ? c : Array.isArray(c) ? c.map(texteD
 const net = s => s.replace(/<think>[\s\S]*?<\/think>/g, '').replace(/<details[\s\S]*?<\/details>/g, '').replace(/<[^>]+>/g, '').trim();
 
 const IA = {
-  step: async (p, max = 1500) => { // Step 3.7 Flash (StepFun)
-    const o = JSON.parse((await appel('https://stepfun-ai-step-3-7-flash-dev.hf.space', 'chat_with_step', [JSON.stringify([{ role: 'user', content: p }]), 'low', max, 0.3]))[0]);
+  step: async (p, effort = 'low') => { // Step 3.7 Flash (StepFun)
+    const o = JSON.parse((await appel('https://stepfun-ai-step-3-7-flash-dev.hf.space', 'chat_with_step', [JSON.stringify([{ role: 'user', content: p }]), effort, effort === 'low' ? 2500 : 6000, 0.3]))[0]);
     if (o.status !== 'success' || !o.content) throw new Error(o.message || 'réponse vide'); return net(o.content);
-  },
-  glm: async p => { // GLM-4.5 (Z.ai)
-    const c = (await appel('https://zai-org-glm-4-5-space.hf.space', 'chat_wrapper', [p, 'Tu réponds en français, avec rigueur, sans introduction ni conclusion.', false, 0.3]))[0];
-    const d = c[c.length - 1]; return net(texteDe(Array.isArray(d) ? d[1] : d.content));
   },
   minicpm: async p => net(texteDe((await appel('https://openbmb-minicpm5-15b-a2-5b-demo.hf.space', 'predict', [p, [], false, 0.3, 0.9]))[0])) // MiniCPM5 (OpenBMB)
 };
-async function demande(noms, p, max) { // première IA disponible
+async function demande(noms, p, effort) { // première IA disponible
   let err = '';
-  for (const n of noms) for (let k = 0; k < 2; k++) { try { return [n, await IA[n](p, max)]; } catch (x) { err = n + ' : ' + x.message; await pause(1500); } }
+  for (const n of noms) for (let k = 0; k < 2; k++) { try { return [n, await IA[n](p, effort)]; } catch (x) { err = n + ' : ' + x.message; await pause(1500); } }
   throw new Error(err);
 }
 async function guide(slug) {
@@ -71,9 +67,9 @@ if (q.has('test')) {
     for (let s; (s = file.shift());) {
       const p = bloc(s, '…');
       try {
-        const g = await guide(s), [n1, r1] = await demande(['step', 'glm', 'minicpm'], t.a(g));
+        const g = await guide(s), [n1, r1] = await demande(['step', 'minicpm'], t.a(g));
         if (/^RIEN\W*$/i.test(r1)) p.textContent = 'RIEN (' + n1 + ')';
-        else { const [n2, r2] = await demande(['glm', 'minicpm', 'step'].filter(x => x !== n1), t.b(g, r1)); p.textContent = r2 + '\n(' + n1 + ' puis ' + n2 + ')'; }
+        else { const [n2, r2] = await demande(['step'], t.b(g, r1), 'medium'); p.textContent = r2 + '\n(' + n1 + ' puis ' + n2 + ')'; }
       } catch (x) { p.textContent = 'ERREUR ' + x.message; }
       e.textContent = ++fait + ' / ' + L.length;
     }
