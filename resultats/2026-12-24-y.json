@@ -1,0 +1,391 @@
+{
+ "id": "2026-12-24-y",
+ "tests": [
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F288",
+   "code": 200,
+   "fin": "",
+   "titre": "Habitat contenant de l'amiante | Service Public"
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954",
+   "code": 200,
+   "fin": "",
+   "titre": "Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ? | Service Public"
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3133",
+   "code": 200,
+   "fin": "",
+   "titre": "Autorité parentale en cas de séparation des parents | Service Public"
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F39754",
+   "code": 200,
+   "fin": "",
+   "titre": "Non-représentation d’enfant | Service Public"
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/R44627",
+   "code": 200,
+   "fin": "",
+   "titre": "Déclaration en ligne de détention d'oiseaux dans le cadre d'un foyer de maladie aviaire | Service Public"
+  },
+  {
+   "url": "https://sante.gouv.fr/sante-et-environnement/batiments/article/le-reperage-de-l-amiante-dans-les-batiments",
+   "code": 200,
+   "fin": "https://sante.gouv.fr/le-reperage-de-lamiante-dans-les-batiments",
+   "titre": "Le repérage de l'amiante dans les bâtiments | sante.gouv.fr | Ministère de la santé, des familles, de l'autonomie et des personnes handicapé"
+  },
+  {
+   "url": "https://sante.gouv.fr/intoxications-au-monoxyde-de-carbone",
+   "code": 200,
+   "fin": "",
+   "titre": "Intoxications au monoxyde de carbone | sante.gouv.fr | Ministère de la santé, des familles, de l'autonomie et des personnes handicapées"
+  },
+  {
+   "url": "https://www.carsat-auvergne.fr/home/entreprises/prevenir-risques-professionnels/par-type-risque/amiante.html",
+   "code": 200,
+   "fin": "",
+   "titre": "Amiante - Carsat Auvergne"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/amiante-batiment",
+   "code": 200,
+   "fin": "",
+   "titre": "Amiante dans le bâtiment | Ministères Transition écologique, Aménagement du Territoire, Transports, Ville et Logement"
+  },
+  {
+   "url": "https://quefairedemesdechets.ademe.fr/dechet/amiante/",
+   "code": 200,
+   "fin": "",
+   "titre": "Que faire de mon Amiante"
+  },
+  {
+   "url": "https://meteofrance.com/meteo-a-z/les-tempetes-remarquables-en-france",
+   "code": 200,
+   "fin": "",
+   "titre": "Les tempêtes remarquables en France | Météo-France"
+  },
+  {
+   "url": "https://meteofrance.com/meteo-a-z/nuit-du-27-au-28-fevrier-2010-xynthia",
+   "code": 200,
+   "fin": "",
+   "titre": "Nuit du 27 au 28 février 2010 : Xynthia | Météo-France"
+  },
+  {
+   "url": "https://agriculture.gouv.fr/risques-rencontres-lors-des-travaux-en-foret",
+   "code": 200,
+   "fin": "",
+   "titre": "Risques rencontrés lors des travaux en forêt | Ministère de l’Agriculture, de l’Agro-alimentaire et de la Souveraineté alimentaire"
+  },
+  {
+   "url": "https://agriculture.gouv.fr/canicule-les-detenteurs-danimaux-invites-a-la-plus-grande-vigilance",
+   "code": 200,
+   "fin": "",
+   "titre": "Canicule : les détenteurs d’animaux invités à la plus grande vigilance | Ministère de l’Agriculture, de l’Agro-alimentaire et de la Souverai"
+  },
+  {
+   "url": "https://agriculture.gouv.fr/foire-aux-questions-canicule-et-surmortalite-animale-en-elevage",
+   "code": 200,
+   "fin": "",
+   "titre": "Foire aux questions : canicule et surmortalité animale en élevage | Ministère de l’Agriculture, de l’Agro-alimentaire et de la Souveraineté "
+  },
+  {
+   "url": "https://agriculture.gouv.fr/influenza-aviaire-la-situation-en-france",
+   "code": 200,
+   "fin": "",
+   "titre": "Influenza aviaire : la situation en France | Ministère de l’Agriculture, de l’Agro-alimentaire et de la Souveraineté alimentaire"
+  },
+  {
+   "url": "https://agriculture.gouv.fr/influenza-aviaire-les-mesures-de-biosecurite-pour-les-operateurs-professionnels-et-les-particuliers",
+   "code": 200,
+   "fin": "",
+   "titre": "Influenza aviaire : les mesures de biosécurité pour les opérateurs professionnels et les particuliers | Ministère de l’Agriculture, de l’Agr"
+  },
+  {
+   "url": "https://www.enedis.fr/aide-contact/depannage-et-urgences",
+   "code": 200,
+   "fin": "",
+   "titre": "Dépannage et urgences | Enedis"
+  },
+  {
+   "url": "https://www.inrs.fr/risques/chutes-hauteur/ce-qu-il-faut-retenir.html",
+   "code": 200,
+   "fin": "",
+   "titre": "Risques liés aux chutes de hauteur. Ce qu’il faut retenir - Chutes - INRS"
+  },
+  {
+   "url": "https://www.entsoe.eu/publications/blackout/28-april-2025-iberian-blackout/",
+   "code": 200,
+   "fin": "",
+   "titre": "28 April 2025 Blackout"
+  },
+  {
+   "url": "https://www.reuters.com/business/energy/post-blackout-spain-portugal-companies-count-cost-2025-04-29/",
+   "code": -1,
+   "fin": "",
+   "titre": "fermé par robots.txt"
+  },
+  {
+   "url": "https://www.reuters.com/world/europe/large-parts-spain-portugal-hit-by-power-outage-2025-04-28/",
+   "code": -1,
+   "fin": "",
+   "titre": "fermé par robots.txt"
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/kit-durgence",
+   "code": 403,
+   "fin": "",
+   "titre": ""
+  },
+  {
+   "url": "https://www.info.gouv.fr/risques/se-preparer-a-une-situation-durgence",
+   "code": 403,
+   "fin": "",
+   "titre": ""
+  },
+  {
+   "url": "https://www.info.gouv.fr/conseil-des-ministres/compte-rendu-du-conseil-des-ministres-du-07-10-2020",
+   "code": 403,
+   "fin": "",
+   "titre": ""
+  },
+  {
+   "url": "https://www.info.gouv.fr/public/index.php/actualite/prix-des-carburants-500-controles-dans-les-stations-service",
+   "code": 403,
+   "fin": "",
+   "titre": ""
+  },
+  {
+   "url": "https://www.anses.fr/fr/article/comment-bien-conserver-ses-aliments-ne-pas-interrompre-chaine-du-froid",
+   "code": 200,
+   "fin": "",
+   "titre": "CrowdSec Challenge"
+  },
+  {
+   "url": "https://www.anses.fr/fr/actualite/siphonnage-carburant-attention-risque-dintoxication",
+   "code": 200,
+   "fin": "",
+   "titre": "CrowdSec Challenge"
+  },
+  {
+   "url": "https://info.urgence114.fr/questions-reponses/",
+   "code": 200,
+   "fin": "",
+   "titre": "Questions Réponses | Urgence114"
+  },
+  {
+   "url": "https://www.ree.es/es/sala-de-prensa/actualidad/nota-de-prensa/2025/04/proceso-de-recuperacion-de-la-tension-en-el-sistema-electrico-peninsular",
+   "code": 200,
+   "fin": "",
+   "titre": "Actuación de Red Eléctrica ante el incidente del 28 de abril | Red Eléctrica"
+  },
+  {
+   "url": "https://www.ren.pt/en-gb/repository/noticias/news/national-grid-stabilised",
+   "code": 200,
+   "fin": "",
+   "titre": "National grid stabilised"
+  },
+  {
+   "url": "https://www.ren.pt/en-gb/repository/noticias/news/power-supply-restored-in-northern-greater-porto-and-santarem-region",
+   "code": 200,
+   "fin": "",
+   "titre": "Power supply restored in northern Greater Porto and Santarém region"
+  },
+  {
+   "url": "https://www.lamoncloa.gob.es/presidente/intervenciones/paginas/2025/20250428-declaracion-sanchez-consejo-seg-nacional.aspx",
+   "code": 200,
+   "fin": "",
+   "titre": "La Moncloa. Declaración del presidente del Gobierno tras la segunda reunión del Consejo de Seguridad Nacional | 28/04/2025 [Presidente/Inter"
+  },
+  {
+   "url": "https://www.lamoncloa.gob.es/presidente/intervenciones/paginas/2025/20250507-sanchez-congreso-crisis-energetica.aspx",
+   "code": 200,
+   "fin": "",
+   "titre": "La Moncloa. Intervención del presidente del Gobierno ante el Congreso para informar sobre las nuevas necesidades de seguridad y defensa y so"
+  },
+  {
+   "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/sanidad14/paginas/2025/210525-corte-suministros-esenciales.aspx",
+   "code": 200,
+   "fin": "",
+   "titre": "La Moncloa. Sanidad elaborará un plan ante cortes masivos de suministros esenciales | 21/05/2025 [Prensa/Actualidad/Sanidad]"
+  },
+  {
+   "url": "https://portugal.gov.pt/pt/gc24/comunicacao/noticias/estado-e-servicos-essenciais-mostraram-capacidade-de-resposta",
+   "code": 200,
+   "fin": "",
+   "titre": "Estado e serviços essenciais mostraram capacidade de resposta - XXIV Governo Constitucional"
+  },
+  {
+   "url": "https://ferc.gov/news-events/news/final-report-february-2021-freeze-underscores-winterization-recommendations",
+   "code": 403,
+   "fin": "",
+   "titre": ""
+  },
+  {
+   "url": "https://comptroller.texas.gov/economy/fiscal-notes/archive/2021/oct/winter-storm-impact.php",
+   "code": 200,
+   "fin": "",
+   "titre": "Winter Storm Uri 2021"
+  },
+  {
+   "url": "https://www.entergy.com/news/power-restored-more-than-90-louisiana-customers-affected-by-hurricane-ida",
+   "code": 200,
+   "fin": "",
+   "titre": "Power Restored to More than 90% of Louisiana Customers Affected by Hurricane Ida - Entergy"
+  },
+  {
+   "url": "https://ldh.la.gov/news/6305",
+   "code": 403,
+   "fin": "",
+   "titre": ""
+  },
+  {
+   "url": "https://ldh.la.gov/news/6308",
+   "code": 403,
+   "fin": "",
+   "titre": ""
+  },
+  {
+   "url": "https://ready.nola.gov/incident/hurricane-ida/dialysis-updates/",
+   "code": 200,
+   "fin": "",
+   "titre": "Dialysis Updates - NOLA Ready"
+  },
+  {
+   "url": "https://newsroom.fpl.com/2022-10-07-FPL-restores-power-to-99-of-customers-affected-by-Hurricane-Ian-remains-on-track-to-essentially-complete-restoration-by-end-of-today",
+   "code": 403,
+   "fin": "",
+   "titre": ""
+  },
+  {
+   "url": "https://archive.cdc.gov/www_cdc_gov/han/2022/han00476.html",
+   "code": 200,
+   "fin": "",
+   "titre": "HAN Archive - 00476 | Health Alert Network (HAN)"
+  },
+  {
+   "url": "https://www.floridadisaster.org/news-media/news/20221003-updates-on-recovery-efforts-in-sarasota-and-desoto-counties-following-hurricane-ian/",
+   "code": 200,
+   "fin": "",
+   "titre": "20221003 Updates on Recovery Efforts in Sarasota and DeSoto Counties Following Hurricane Ian | Florida Disaster"
+  },
+  {
+   "url": "https://www.centerpointenergy.com/en-us/corp/pages/hurricane-beryl-restoration-updates.aspx",
+   "code": 404,
+   "fin": "",
+   "titre": ""
+  },
+  {
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40545799/",
+   "code": 203,
+   "fin": "",
+   "titre": "Checking your browser..."
+  },
+  {
+   "url": "https://investors.duke-energy.com/news/news-details/2024/Duke-Energy-restores-90-of-Carolinas-customers-capable-of-receiving-power-following-Helene/default.aspx",
+   "code": 200,
+   "fin": "",
+   "titre": "Duke Energy Corporation - Duke Energy restores 90% of Carolinas customers capable of receiving power following Helene"
+  },
+  {
+   "url": "https://www.cdc.gov/healthcare-associated-infections/bulletins/shortage-of-iv-and-peritoneal-dialysis-solutions.html",
+   "code": 200,
+   "fin": "",
+   "titre": "Disruptions in Availability of Peritoneal Dialysis and Intravenous Solutions from Baxter International Facility in North Carolina | HAIs | C"
+  },
+  {
+   "url": "https://www.epa.gov/newsreleases/city-asheville-lifts-systemwide-boil-water-notice-issued-after-hurricane-helene",
+   "code": 200,
+   "fin": "",
+   "titre": "City of Asheville lifts systemwide boil water notice issued after Hurricane Helene | US EPA"
+  },
+  {
+   "url": "https://www.northcarolinahealthnews.org/2024/10/04/dialysis-challenges-after-helene/",
+   "code": 200,
+   "fin": "",
+   "titre": "Dialysis patients face life-or-death challenges in Helene’s wake - North Carolina Health News"
+  },
+  {
+   "url": "https://www.auvergne-rhone-alpes.ars.sante.fr/patient-haut-risque-vital-demarches-suivre-pour-etre-informe-en-cas-de-coupure-delectricite",
+   "code": 200,
+   "fin": "",
+   "titre": "Patient à haut risque vital : démarches à suivre pour être informé en cas de coupure d'électricité | Agence régionale de santé Auvergne-Rhôn"
+  },
+  {
+   "url": "https://envt.fr/actualites/periode-de-fortes-chaleurs-comment-proteger-son-animal-de-compagnie-2026/",
+   "code": 200,
+   "fin": "",
+   "titre": "Période de fortes chaleurs : comment protéger son animal de compagnie ? - Actualité, Bien-être animal, Campus, CHUVAC, Clinique faune sauvag"
+  },
+  {
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038800051",
+   "code": 403,
+   "fin": "",
+   "titre": ""
+  },
+  {
+   "url": "https://draaf.centre-val-de-loire.agriculture.gouv.fr/fortes-chaleurs-a2001.html",
+   "code": 200,
+   "fin": "",
+   "titre": "Fortes chaleurs | DRAAF Centre-Val de Loire"
+  },
+  {
+   "url": "https://ofb.gouv.fr/ce-qu%27il-faut-savoir-sur-influenza-aviaire",
+   "code": 200,
+   "fin": "",
+   "titre": "Ce qu'il faut savoir sur l'influenza aviaire | Office français de la biodiversité"
+  },
+  {
+   "url": "https://invs.santepubliquefrance.fr/grippe-aviaire/la-maladie",
+   "code": 200,
+   "fin": "",
+   "titre": "La maladie | Santé publique France"
+  },
+  {
+   "url": "https://www.alpes-maritimes.gouv.fr/layout/set/print/Actions-de-l-Etat/Environnement-risques-naturels-et-technologiques/Les-risques-naturels-et-technologiques/Tempete-Alex",
+   "code": 200,
+   "fin": "",
+   "titre": "Tempête Alex - Les risques naturels et technologiques - Environnement, risques naturels et technologiques - Actions de l'État - Les services"
+  },
+  {
+   "url": "https://www.fr-alert.gouv.fr/foire-aux-questions",
+   "code": 0,
+   "fin": "",
+   "titre": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)"
+  },
+  {
+   "url": "https://www.sncf-reseau.com/fr/securite-ferroviaire/prevenir-les-prises-de-risque-aux-passages-niveau",
+   "code": 403,
+   "fin": "",
+   "titre": ""
+  },
+  {
+   "url": "https://www.prix-carburants.gouv.fr/disponibilites-carburants",
+   "code": 200,
+   "fin": "",
+   "titre": "Disponibilités carburants - Prix des carburants en France, site gouvernemental"
+  },
+  {
+   "url": "https://data.economie.gouv.fr/explore/assets/prix-carburants-quotidien/",
+   "code": 200,
+   "fin": "",
+   "titre": "Prix des carburants en France - Flux quotidien — Ministère de l'Économie, des Finances et de la Souveraineté industrielle, énergétique et nu"
+  },
+  {
+   "url": "https://vigilance.meteofrance.fr/fr/dangers-meteorologiques-vagues-submersion",
+   "code": 200,
+   "fin": "",
+   "titre": "Dangers Météorologiques Vagues Submersion | VIGILANCE METEO FRANCE"
+  },
+  {
+   "url": "https://vigilance.meteofrance.fr/fr/consequences-et-conseils-en-cas-de-vigilance-rouge",
+   "code": 200,
+   "fin": "",
+   "titre": "Conseils en cas de vigilance rouge par Météo-France"
+  }
+ ],
+ "plans": [],
+ "lectures": []
+}
