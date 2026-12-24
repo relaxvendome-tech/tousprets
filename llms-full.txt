@@ -7,7 +7,7 @@
 ## Kit de survie 72h : la liste complète
 URL : https://tousprets.fr/kit-de-survie-72h.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-24
 
-La liste du kit de survie 72 h (« kit d'urgence » du guide public « Tous responsables »). Par personne : 6 litres d'eau, des repas sans cuisson, des vêtements chauds, ses médicaments et ses papiers. Pour le foyer : une lampe et des piles, une radio à piles, une trousse de secours et un peu d'argent liquide. De quoi tenir trois jours, même pendant un black-out.
+Un kit de survie 72 h contient, par personne, 6 litres d’eau, des repas sans cuisson, des vêtements chauds, ses médicaments et ses papiers. Pour le foyer, ajoutez une lampe et des piles, une radio à piles, une trousse de secours et un peu d’argent liquide. C’est la liste du guide public « Tous responsables » pour tenir trois jours.
 
 Par l’éditeur de Tous prêts · Mis à jour le 24 décembre 2026
 
@@ -141,6 +141,10 @@ Informations pratiques, sources officielles (guide « Tous responsables » (SGDS
 In English: emergency numbers, alerts and 72-hour kit in France
 
 ### Questions fréquentes
+
+Que mettre dans un kit de survie 72 h ?
+
+Par personne : 6 litres d’eau, des repas sans cuisson, des vêtements chauds, ses médicaments et ses papiers. Pour le foyer : une lampe et des piles, une radio à piles, une trousse de secours et un peu d’argent liquide.
 
 Combien d'eau prévoir dans un kit de survie 72h ?
 
@@ -12648,7 +12652,7 @@ Préparer mon kit dans l'appli gratuite
 ## Coupure d’électricité chez vous ou dans le quartier : que faire ?
 URL : https://tousprets.fr/coupure-electricite-que-faire.html · Rubrique : Pannes et coupures · Mis à jour : 2026-12-24
 
-En cas de coupure d'électricité : vérifiez le disjoncteur et vos voisins, éclairez-vous à la lampe à piles (pas de bougie), gardez frigo et congélateur fermés, écoutez une radio à piles, débranchez les appareils sensibles et n'utilisez jamais de groupe électrogène ni de barbecue à l'intérieur, ni de chauffage d'appoint à combustion en continu. Visez 72 heures d'autonomie ; danger immédiat : 112.
+Vérifiez le disjoncteur et demandez à vos voisins. Panne de quartier sur le réseau Enedis : appelez le 09 72 67 50 suivi du numéro de votre département. Gardez frigo et congélateur fermés, éclairez-vous à la lampe à piles et ne faites jamais tourner un groupe électrogène ou un barbecue à l’intérieur. Danger immédiat : 112.
 
 Voici les réflexes à avoir, dans l'ordre. Si la coupure touche toute une région ou le pays, c'est un black-out : voyez aussi ce qui s'arrête et comment tenir 72 heures.
 
@@ -12756,6 +12760,10 @@ Calculez les quantités exactes pour votre foyer (adultes, enfants, bébés, ani
 Informations pratiques, sources officielles (guide « Tous responsables », info.gouv.fr/risques). Elles ne remplacent pas les consignes des autorités. En cas d'urgence, appelez le 112 et suivez les consignes de la préfecture, de la radio et de FR-Alert.
 
 ### Questions fréquentes
+
+Qui appeler en cas de coupure de courant ?
+
+Sur le réseau Enedis, appelez le dépannage au 09 72 67 50 suivi du numéro de votre département, 24 h/24 ; ailleurs, le numéro de dépannage figure sur votre facture.
 
 Que faire en cas de coupure d'électricité longue ?
 
@@ -12975,7 +12983,7 @@ Préparer mon kit dans l'appli gratuite
 ## Black-out : que faire en cas de coupure de courant généralisée ?
 URL : https://tousprets.fr/black-out-que-faire.html · Rubrique : Pannes et coupures · Mis à jour : 2026-12-23
 
-Un black-out est une coupure de courant généralisée : le réseau électrique s'effondre sur une région, un pays entier ou au-delà. La durée du rétablissement dépend de l'ampleur de l'incident. Il diffère d'une coupure d'électricité ordinaire, limitée à un logement ou à un quartier, et d'un délestage, coupure organisée à tour de rôle.
+Un black-out est une coupure de courant généralisée, sur une région ou un pays. Vérifiez si vos voisins sont aussi dans le noir, allumez une lampe plutôt qu’une bougie, débranchez les appareils sensibles et écoutez la radio à piles. Gardez le réfrigérateur fermé. Appelez le 112 seulement en cas d’urgence.
 
 Lors d'un black-out, coupez immédiatement les appareils sensibles (ordinateur, télévision) et le chauffage électrique au disjoncteur : la remise sous tension peut provoquer des surtensions et des pics de consommation qui prolongent ou aggravent la panne. Restez chez vous, éclairez-vous à la lampe, gardez le réfrigérateur fermé, écoutez la radio à piles et vivez sur votre kit d'urgence 72 h (6 litres d'eau par personne, selon le guide officiel).
 
@@ -19592,7 +19600,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire face à un arrêt cardiaque chez un adulte, un enfant ou un nourrisson ?
 URL : https://tousprets.fr/arret-cardiaque-massage-defibrillateur.html · Rubrique : Gestes de premiers secours · Mis à jour : 2026-12-24
 
-Une personne qui ne réagit plus et ne respire pas normalement doit être considérée en arrêt cardiaque. Faites immédiatement alerter les secours au 15, au 18 ou au 112 (114 par SMS si vous ne pouvez pas parler). Commencez la réanimation cardio-pulmonaire et utilisez un défibrillateur dès que possible.
+Une personne qui ne réagit plus et ne respire pas normalement est en arrêt cardiaque. Faites appeler le 15, le 18 ou le 112 (114 par SMS). Massez la poitrine : 100 à 120 compressions par minute, en l’enfonçant d’environ 5 cm chez l’adulte. Utilisez un défibrillateur dès que possible.
 
 Mis à jour le 24 décembre 2026 Sources : Sécurité civile ; Sapeurs-pompiers de France
 
@@ -20081,7 +20089,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire lorsqu'un adulte ou un enfant s'étouffe ?
 URL : https://tousprets.fr/etouffement-adulte-enfant.html · Rubrique : Gestes de premiers secours · Mis à jour : 2026-12-24
 
-Si une personne ne peut plus parler, respirer ou tousser efficacement, pratiquez immédiatement des claques dans le dos, puis des compressions adaptées si nécessaire. Faites alerter les secours au 15, au 18 ou au 112 (114 par SMS si vous ne pouvez pas parler). Si la victime tousse efficacement, encouragez-la à tousser.
+Si une personne ne peut plus parler, respirer ni tousser, donnez jusqu’à cinq claques entre les omoplates. Si cela ne suffit pas, faites jusqu’à cinq compressions abdominales, puis alternez. Faites appeler le 15, le 18 ou le 112 (114 par SMS). Si elle tousse bien, encouragez-la à tousser.
 
 Mis à jour le 24 décembre 2026 Sources : Sécurité civile ; Sapeurs-pompiers de France
 
@@ -23098,7 +23106,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire immédiatement en cas de brûlure thermique ?
 URL : https://tousprets.fr/brulure-thermique-que-faire.html · Rubrique : Accidents et blessures · Mis à jour : 2026-12-24
 
-Éloignez la victime de la source de chaleur et refroidissez immédiatement la brûlure sous une eau courante tempérée, à faible pression. En cas de brûlure grave, faites alerter dès le début du refroidissement le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler). N'appliquez aucun produit sans avis médical.
+Éloignez la victime de la chaleur et refroidissez la brûlure sous l’eau courante tempérée, à faible pression, au moins 10 minutes, idéalement 20. Si la brûlure est grave, faites appeler le 15, le 18 ou le 112 dès le début (114 par SMS si vous ne pouvez pas parler). N’appliquez aucun produit sans avis médical.
 
 Mis à jour le 24 décembre 2026 Sources : Sécurité civile ; Sapeurs-pompiers de France
 
@@ -27712,6 +27720,10 @@ L’arrêt cardiaque se distingue du simple malaise par une absence de réaction
 Si vous êtes seul, utilisez le haut-parleur de votre téléphone pour recevoir les instructions tout en intervenant. Même sans formation préalable, ne restez pas inactif devant un arrêt cardiaque. Rien ne remplace toutefois une formation pratique aux premiers secours pour apprendre et entretenir les gestes de réanimation.
 
 ### Questions fréquentes
+
+Comment reconnaître un AVC ?
+
+Un visage qui se déforme, une faiblesse d’un bras ou une difficulté à parler, apparus soudainement, font penser à un AVC : appelez immédiatement le 15 ou le 112, même si les signes disparaissent.
 
 Un infarctus peut-il survenir sans douleur dans la poitrine ?
 
@@ -42231,7 +42243,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire si vous sentez une odeur de gaz dans votre logement ?
 URL : https://tousprets.fr/fuite-gaz-odeur-gaz-que-faire.html · Rubrique : Sécurité de la maison · Mis à jour : 2026-12-24
 
-Si vous suspectez une fuite de gaz, ouvrez les fenêtres et fermez l'arrivée de gaz si vous pouvez le faire sans danger. N'actionnez aucun appareil électrique et ne produisez aucune flamme. Sortez du logement, puis contactez les services compétents depuis l'extérieur. Ne rentrez pas avant d'y être autorisé.
+Odeur de gaz : n’allumez rien, ni flamme ni appareil électrique. Ouvrez les fenêtres et fermez l’arrivée de gaz si c’est sans danger. Sortez, puis appelez depuis l’extérieur : sur le réseau GRDF, le 0 800 47 33 33, gratuit, jour et nuit. En cas de danger immédiat, le 18 ou le 112.
 
 Mis à jour le 24 décembre 2026 Sources : Sapeurs-pompiers de France
 
