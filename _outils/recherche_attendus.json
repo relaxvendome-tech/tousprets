@@ -185,5 +185,26 @@
  ],
  "regle des trois": [
   "regle-des-trois-survie"
+ ],
+ "voiture brulee": [
+  "emeutes-violences-urbaines-couvre-feu"
+ ],
+ "voiture incendiee": [
+  "emeutes-violences-urbaines-couvre-feu"
+ ],
+ "pillage": [
+  "emeutes-violences-urbaines-couvre-feu"
+ ],
+ "casseurs": [
+  "emeutes-violences-urbaines-couvre-feu"
+ ],
+ "tomber dans les pommes": [
+  "malaise-vagal-que-faire"
+ ],
+ "dent tombee": [
+  "urgence-dentaire-dent-cassee-expulsee"
+ ],
+ "indemnisation emeute": [
+  "emeutes-violences-urbaines-couvre-feu"
  ]
 }

@@ -1,10 +1,11 @@
 {
- "id": "2026-12-24-s4",
- "tester": ["https://travail-emploi.gouv.fr/faq-mesures-de-soutien-aux-employeurs-et-salaries-des-commerces-et-entreprises-impactes-par-les-violences-urbaines-et-degradations-des-17-et-18-octobre-2026", "https://www.info.gouv.fr/victimes-des-violences-degradations-pillages/la-declaration-de-sinistre-et-d-indemnisation", "https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/entretenir/entretien-linge-conseils-sante-environnement"],
+ "id": "2026-12-24-n1",
  "lire": [
-  {"url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf", "mots": "comme pour essayer de séparer", "limite": 2, "large": 900, "pages": 300},
-  {"url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf", "mots": "carte à plus de 5", "limite": 2, "large": 1800, "pages": 600},
-  {"url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf", "mots": "porter un casque de protection", "limite": 2, "large": 1500, "pages": 600},
-  {"url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf", "mots": "Convulsions? hyperthermi|crise convulsive chez l.enfant|convulsions.{0,60}nourrisson", "limite": 3, "large": 900, "pages": 600}
+  {"url": "https://www.service-public.gouv.fr/particuliers/actualites", "mots": "décembre 2026|novembre 2026", "limite": 30, "large": 160},
+  {"url": "https://www.service-public.gouv.fr/abonnements/rss/actu-actu-part.rss", "mots": "<title>|title", "limite": 40, "large": 160},
+  {"url": "https://www.georisques.gouv.fr/actualites", "mots": "2026", "limite": 12, "large": 160},
+  {"url": "https://sante.gouv.fr/actualites/", "mots": "2026", "limite": 12, "large": 160},
+  {"url": "https://www.ecologie.gouv.fr/actualites", "mots": "2026", "limite": 12, "large": 160},
+  {"url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites", "mots": "2026|décembre|novembre", "limite": 12, "large": 160}
  ]
 }
