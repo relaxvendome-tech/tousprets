@@ -136,9 +136,24 @@ function putInCache(event, request, response) {
   return response;
 }
 
+// Page jamais enregistrée : le dire, au lieu d'afficher l'accueil sous une autre adresse.
+const PAGE_ABSENTE = '<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page non disponible sans internet</title>' +
+  '<style>body{font:1.125rem/1.5 system-ui,sans-serif;max-width:34rem;margin:0 auto;padding:1rem;color-scheme:light dark}a{display:block;padding:.7rem 0}</style>' +
+  '<main><h1>Cette page n’est pas disponible sans internet</h1><p>Elle n’est pas encore enregistrée sur votre téléphone. Réessayez quand la connexion revient.</p>' +
+  '<p><strong>Danger immédiat ? Appelez le <a href="tel:112" style="display:inline">112</a>.</strong></p>' +
+  '<a href="urgence.html">Que faire maintenant ?</a><a href="tous-les-guides.html">Les guides enregistrés</a><a href="index.html">Accueil</a></main></html>';
+
+// Réseau très lent : sans réponse après 4 s, la copie enregistrée s'affiche. Le téléchargement continue et la met à jour.
+function sansAttendre(event, net, key) {
+  let t;
+  const copie = new Promise((res) => { t = setTimeout(() => caches.match(key, { ignoreSearch: true }).then((c) => c && res(c)), 4000); });
+  event.waitUntil(net.catch(() => {}).then(() => clearTimeout(t)));
+  return Promise.race([net, copie]);
+}
+
 function offlinePage(req) {
   return caches.match(req, { ignoreSearch: true })
-    .then((c) => c || caches.match('./index.html'))
+    .then((c) => c || (req === './index.html' ? caches.match('./index.html') : new Response(PAGE_ABSENTE, { status: 503, headers: { 'Content-Type': 'text/html; charset=utf-8' } })))
     .then((c) => c || new Response('<!doctype html><meta charset="utf-8"><title>Hors ligne</title><p>Hors ligne.</p>',
       { status: 503, headers: { 'Content-Type': 'text/html; charset=utf-8' } }));
 }
@@ -162,26 +177,22 @@ self.addEventListener('fetch', (event) => {
     if (guidesFilling) event.waitUntil(guidesFilling);
     const key = pageKey(req);
     // Réseau d'abord, repli cache
-    event.respondWith(
-      fetch(req)
-        .then((res) => {
-          if (res.ok) return putInCache(event, key, res);
-          if (res.status < 500) return res;
-          return caches.match(key).then((c) => c || res);
-        })
-
-        .then((res) => cleanResponse(res))
-        .catch(() => offlinePage(key))
-    );
+    const net = fetch(req)
+      .then((res) => {
+        if (res.ok) return putInCache(event, key, res);
+        if (res.status < 500) return res;
+        return caches.match(key).then((c) => c || res);
+      })
+      .then((res) => cleanResponse(res));
+    event.respondWith(sansAttendre(event, net, key).catch(() => offlinePage(key)));
     return;
   }
 
   // CSS / JS / JSON : réseau d'abord (évite une page neuve avec un style périmé), repli cache hors ligne
   if (/\.(css|js|json)$/.test(url.pathname)) {
-    event.respondWith(
-      fetch(req).then((res) => (res.ok ? putInCache(event, req, res) : res))
-        .catch(() => caches.match(req, { ignoreSearch: true }).then((c) => c || Response.error()))
-    );
+    const net = fetch(req).then((res) => (res.ok ? putInCache(event, req, res) : res));
+    event.respondWith(sansAttendre(event, net, req)
+      .catch(() => caches.match(req, { ignoreSearch: true }).then((c) => c || Response.error())));
     return;
   }
 

@@ -53,7 +53,16 @@ def recherche_reseau(nav):
     ok('une seule demande de la liste pendant la frappe', len(n) == 2, len(n) - 1)
     c.close()
 
-TESTS = [recherche, lien_preparation, ecouter_tableau, recherche_reseau]
+def hors_ligne(nav):
+    c = nav.new_context(viewport={'width': 360, 'height': 740}); g = c.new_page()
+    g.goto(B); g.evaluate('navigator.serviceWorker.ready'); g.wait_for_timeout(1000)
+    g.goto(B + 'tempete-que-faire.html'); g.wait_for_timeout(500)
+    c.set_offline(True)
+    g.goto(B + 'tempete-que-faire.html'); ok('hors ligne : un guide enregistré s’ouvre', 'Tempête' in g.inner_text('h1'))
+    g.goto(B + 'page-jamais-vue.html'); ok('hors ligne : page absente annoncée clairement', 'pas disponible sans internet' in g.inner_text('h1'), g.inner_text('h1'))
+    c.close()
+
+TESTS = [recherche, lien_preparation, ecouter_tableau, recherche_reseau, hors_ligne]
 if __name__ == '__main__':
     with sync_playwright() as p:
         nav = p.chromium.launch()
