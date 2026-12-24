@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """atelier_gemini : Gemini (clé gratuite du dépôt) compare chaque guide à la page officielle qu'il cite, dans GitHub Actions.
 Rien n'est publié : les remarques, contrôlées mot à mot par ce programme, vont dans la branche « atelier » (resultats/ID.json) pour relecture.
-Commande : _outils/commande_atelier.json {"id": "2026-12-24-a", "guides": "tous" ou ["slug", …], "max": 150, "minutes": 110, "sources": {"slug": ["https://page officielle en plus"]}, "chercher": true}
+Commande : _outils/commande_atelier.json {"id": "2026-12-24-a", "guides": "tous" ou ["slug", …], "max": 150, "minutes": 110, "sources": {"slug": ["https://page officielle en plus"]}, "chercher": true, "rapide": ["slug"], "chercher_pour": ["slug"]}
+« chercher_pour » : guides pour lesquels il cherche une page plus précise même s'il lit déjà leur source.
+« rapide » : guides confiés d'abord au meilleur modèle (une vingtaine par jour), les autres vont au modèle léger.
 « chercher » : si aucune source du guide n'est lisible par ce robot, il cherche une page officielle proche dans les plans de site publics.
 Une remarque n'est gardée que si la phrase existe dans le guide ET si le passage existe dans la page officielle. Respecte robots.txt."""
 import collections, gzip, html, io, json, math, os, re, sys, threading, time, unicodedata, urllib.error, urllib.parse, urllib.request, urllib.robotparser
@@ -31,6 +33,14 @@ SCHEMA = {'type': 'OBJECT', 'properties': {
     'contradictions': {'type': 'ARRAY', 'items': T('phrase_guide', 'passage_officiel', 'phrase_corrigee', 'gravite')},
     'manques': {'type': 'ARRAY', 'items': T('passage_officiel', 'ajout')},
     'questions': {'type': 'ARRAY', 'items': T('question', 'reponse', 'passage_officiel', 'interet')}}, 'required': ['meme_sujet', 'contradictions', 'manques', 'questions']}
+CHOIX = """Guide « %s »
+Début du guide : « %s … »
+
+Adresses de pages officielles :
+%s
+
+Donne les numéros des pages (3 au plus) qui traitent précisément le même sujet que ce guide, la plus précise d'abord. Liste vide si aucune ne convient."""
+NUMEROS = {'type': 'OBJECT', 'properties': {'numeros': {'type': 'ARRAY', 'items': {'type': 'INTEGER'}}}, 'required': ['numeros']}
 AVIS = {'type': 'OBJECT', 'properties': {'avis': {'type': 'ARRAY', 'items': {'type': 'OBJECT', 'properties': {'numero': {'type': 'INTEGER'}, 'fidele': {'type': 'BOOLEAN'}}, 'required': ['numero', 'fidele']}}}, 'required': ['avis']}
 
 
@@ -52,7 +62,7 @@ def texte(t):
     t = re.sub(r'</(p|li|h\d|tr|div|summary)>', '\n', t); return re.sub(r'\s*\n\s*', '\n', re.sub(r'[ \t\xa0]+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', t)))).strip()
 
 
-ROBOTS, PAGES = {}, {}
+ROBOTS, PAGES, TITRES = {}, {}, {}
 def page(u):
     """Texte d'une page officielle, ou raison de l'échec (« ! … »)."""
     if u in PAGES: return PAGES[u]
@@ -71,7 +81,9 @@ def page(u):
         if 'pdf' in ct or b[:4] == b'%PDF':
             from pypdf import PdfReader
             x = '\n'.join((p.extract_text() or '') for p in PdfReader(io.BytesIO(b)).pages[:40])
-        else: x = texte(b.decode('utf-8', 'ignore'))
+        else:
+            h = b.decode('utf-8', 'ignore'); x = texte(h); m = re.search(r'<h1[^>]*>(.*?)</h1>', h, re.S | re.I) or re.search(r'<title[^>]*>(.*?)</title>', h, re.S | re.I)
+            if m: TITRES[u] = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', m.group(1)))).strip()[:140]
         PAGES[u] = x if len(x) > 600 else '! page vide (%d caractères)' % len(x)
     except Exception as e: PAGES[u] = '! %s' % str(e)[:90]
     return PAGES[u]
@@ -106,7 +118,7 @@ def indexer():
         print('   %s : %d pages' % (b, n), flush=True)
 
 
-def chercher(slug, titre, n=3):
+def chercher(slug, titre, n=14, seuil=.2):
     """Pages officielles dont l'adresse ressemble le plus au sujet du guide."""
     g = sac(slug.replace('-', ' ')) | sac(titre); D = collections.Counter(w for _, s in INDEX for w in s); idf = lambda w: math.log((len(INDEX) + 1) / (D[w] + 1)) + .1
     S = []
@@ -114,7 +126,7 @@ def chercher(slug, titre, n=3):
         c = g & s
         if not c or (len(c) < 2 and len(s) > 1): continue
         S.append((sum(map(idf, c)) / (sum(map(idf, s)) + .4 * sum(map(idf, sac(slug.replace('-', ' ')) - s))), u))
-    return [u for k, u in sorted(S, reverse=True)[:n] if k > .33]
+    return [u for k, u in sorted(S, reverse=True)[:n] if k > seuil]
 
 
 def guide(slug):
@@ -161,12 +173,17 @@ def situer(passage, X):
     return None, ''
 
 
-def traiter(s, plus):
+def traiter(s, plus, rapide=False, force=False):
+    ordre = MODELES if rapide else MODELES[::-1]
     titre, g, L = guide(s); mg = nu(g); L = list(dict.fromkeys(plus + L))
-    X = [(u, x) for u in L[:7] for x in [page(u)] if not x.startswith('! ')][:2]; trouvees = []
-    if not X and INDEX: trouvees = chercher(s, titre); X = [(u, x) for u in trouvees for x in [page(u)] if not x.startswith('! ')][:2]
+    X = [(u, x) for u in L[:7] for x in [page(u)] if not x.startswith('! ')][:3]; trouvees = []
+    if (not X or force) and INDEX:
+        cand = chercher(s, titre)
+        c = cand and gemini(CHOIX % (titre, g[:500].replace('\n', ' '), '\n'.join('%d. %s' % (n + 1, u) for n, u in enumerate(cand))), NUMEROS, MODELES[::-1])[0]
+        trouvees = [cand[n - 1] for n in (c or {}).get('numeros', [])[:3] if 0 < n <= len(cand)] if cand else []
+        X = [(u, x) for u in trouvees for x in [page(u)] if not x.startswith('! ')][:2] + X[:1]
     if not X: return None, {u: page(u) for u in L[:7] + trouvees}
-    r, m = gemini(DEMANDE % (titre, g, '\n\n'.join('PAGE OFFICIELLE %s\n%s' % (u, x[:18000]) for u, x in X)))
+    r, m = gemini(DEMANDE % (titre, g, '\n\n'.join('PAGE OFFICIELLE %s\n%s' % (u, x[:14000 if len(X) > 2 else 18000]) for u, x in X)), SCHEMA, ordre)
     if r is None: return None, 'Gemini sans réponse'
     n0 = sum(len(r[k]) for k in ('contradictions', 'manques', 'questions')); C = []
     for x in r['contradictions']:
@@ -181,7 +198,7 @@ def traiter(s, plus):
     a = J and gemini(JUGE % '\n\n'.join('%d. Question : « %s »\nRéponse : « %s »\nPassage officiel : « %s »\nContexte : « … %s … »' % (n + 1, x.get('question', titre), x[c], x['passage_officiel'], x['contexte']) for n, (k, c, x) in enumerate(J)), AVIS, MODELES[::-1])[0]
     bons = {x['numero'] for x in a['avis'] if x['fidele']} if a else set()
     for k in ('manques', 'questions'): r[k] = [x for n, (kk, c, x) in enumerate(J) if kk == k and n + 1 in bons]
-    return dict(modele=m, sources=[u for u, _ in X], ecartees=n0 - sum(len(r[k]) for k in ('contradictions', 'manques', 'questions')), **r), None
+    return dict(modele=m, sources=[u for u, _ in X], titres=[TITRES.get(u, '') for u, _ in X], trouvees=bool(trouvees), ecartees=n0 - sum(len(r[k]) for k in ('contradictions', 'manques', 'questions')), **r), None
 
 
 def main():
@@ -194,7 +211,7 @@ def main():
     def un(s):
         if time.time() > fin: e, r = 'temps écoulé', None
         else:
-            try: r, e = traiter(s, C.get('sources', {}).get(s, []))
+            try: r, e = traiter(s, C.get('sources', {}).get(s, []), s in C.get('rapide', []), s in C.get('chercher_pour', []))
             except SystemExit as x: r, e = None, str(x)
             except Exception as x: r, e = None, '%s %s' % (type(x).__name__, str(x)[:120])
         with verrou:
