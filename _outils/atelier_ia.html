@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<title>Atelier IA</title>
+<!-- Outil interne : fait relire les guides publics par des IA ouvertes, via leurs démonstrations publiques Hugging Face. Aucune donnée personnelle, aucun compte.
+     ?test : vérifie quelles IA répondent.   ?t=relecture&g=slug1,slug2 : une IA relit, une autre arbitre. ?t=questions : questions sans réponse dans le guide.
+     Leurs réponses sont des pistes : chaque fait est contrôlé sur une source officielle avant d'entrer dans un guide. -->
+<style>body{font:15px/1.5 system-ui,sans-serif;max-width:980px;margin:20px auto;padding:0 16px}h2{font-size:16px;margin:18px 0 4px}pre{white-space:pre-wrap;margin:0;background:#f3f6fb;padding:10px;border-radius:8px}</style>
+</head>
+<body>
+<p id="e">Préparation…</p>
+<main id="m"></main>
+<script type="module">
+const q = new URLSearchParams(location.search), e = document.getElementById('e'), M = document.getElementById('m');
+const pause = ms => new Promise(r => setTimeout(r, ms));
+
+async function appel(hote, fonction, donnees) {
+  const u = hote + '/gradio_api/call/' + fonction;
+  const r = await fetch(u, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ data: donnees }) });
+  if (!r.ok) throw new Error('réponse ' + r.status + ' ' + (await r.text()).slice(0, 160));
+  const flux = await (await fetch(u + '/' + (await r.json()).event_id)).text();
+  const fin = flux.match(/event: complete\s*\ndata: (.*)/);
+  if (!fin) throw new Error(flux.slice(-220));
+  return JSON.parse(fin[1]);
+}
+const texteDe = c => typeof c === 'string' ? c : Array.isArray(c) ? c.map(texteDe).join('') : c && (c.text ?? c.content ?? c.value) ? texteDe(c.text ?? c.content ?? c.value) : '';
+const net = s => s.replace(/<think>[\s\S]*?<\/think>/g, '').replace(/<details[\s\S]*?<\/details>/g, '').replace(/<[^>]+>/g, '').trim();
+
+const IA = {
+  step: async (p, max = 1500) => { // Step 3.7 Flash (StepFun)
+    const o = JSON.parse((await appel('https://stepfun-ai-step-3-7-flash-dev.hf.space', 'chat_with_step', [JSON.stringify([{ role: 'user', content: p }]), 'low', max, 0.3]))[0]);
+    if (o.status !== 'success' || !o.content) throw new Error(o.message || 'réponse vide'); return net(o.content);
+  },
+  glm: async p => { // GLM-4.5 (Z.ai)
+    const c = (await appel('https://zai-org-glm-4-5-space.hf.space', 'chat_wrapper', [p, 'Tu réponds en français, avec rigueur, sans introduction ni conclusion.', false, 0.3]))[0];
+    const d = c[c.length - 1]; return net(texteDe(Array.isArray(d) ? d[1] : d.content));
+  },
+  minicpm: async p => net(texteDe((await appel('https://openbmb-minicpm5-15b-a2-5b-demo.hf.space', 'predict', [p, [], false, 0.3, 0.9]))[0])) // MiniCPM5 (OpenBMB)
+};
+async function demande(noms, p, max) { // première IA disponible
+  let err = '';
+  for (const n of noms) for (let k = 0; k < 2; k++) { try { return [n, await IA[n](p, max)]; } catch (x) { err = n + ' : ' + x.message; await pause(1500); } }
+  throw new Error(err);
+}
+async function guide(slug) {
+  const d = new DOMParser().parseFromString(await (await fetch('https://tousprets.fr/' + slug + '.html', { cache: 'no-store' })).text(), 'text/html');
+  const m = d.querySelector('main'); m.querySelectorAll('script,style,nav,aside,.share,.cta-box,#voir-aussi,.photo-credit,.im4').forEach(x => x.remove());
+  m.querySelectorAll('p,li,h1,h2,h3,tr,summary').forEach(x => x.append('\n')); return m.textContent.replace(/[ \t\u00a0\u202f]+/g, ' ').replace(/\s*\n\s*/g, '\n').slice(0, 11000);
+}
+const CADRE = 'Contexte : site français gratuit de préparation aux crises, pour le grand public. Règles : consignes françaises (112, 15, 17, 18, 114, Assurance Maladie, Sécurité civile), pas de source américaine, rien d’inventé.\n\n';
+const T = {
+  relecture: {
+    a: t => CADRE + 'Tu es relecteur expert (secourisme, santé, droit français, énergie). Voici un guide. Cherche les ERREURS DE FAIT, les CONSIGNES DANGEREUSES et les CONTRADICTIONS internes. Ignore le style. Au plus 5 lignes, format strict :\nPHRASE EXACTE DU GUIDE => PROBLÈME => PHRASE CORRIGÉE\nSi tout est juste, réponds seulement : RIEN\n\nGUIDE\n' + t,
+    b: (t, r) => CADRE + 'Un relecteur a fait ces remarques sur le guide ci-dessous. Tu es l’arbitre. Garde seulement celles qui sont vraies, importantes et vérifiables. Écarte les nuances de style, ce que le guide dit déjà ailleurs, et ce dont tu doutes. Au plus 3 lignes, même format. S’il ne reste rien, réponds seulement : RIEN\n\nREMARQUES\n' + r + '\n\nGUIDE\n' + t
+  },
+  questions: {
+    a: t => CADRE + 'Voici un guide. Donne les 6 questions que des Français posent réellement à Google ou à une IA sur ce sujet et auxquelles ce guide NE répond PAS. Une question par ligne, sans numéro, en français simple.\n\nGUIDE\n' + t,
+    b: (t, r) => CADRE + 'Voici un guide et des questions qu’il ne traiterait pas. Garde les 2 questions les plus utiles et les plus recherchées, vraiment absentes du guide, et réponds à chacune en 45 mots au plus, avec des faits sûrs. Indique l’organisme officiel français qui permettrait de vérifier. Format strict, deux lignes :\nQUESTION => RÉPONSE => ORGANISME\nSi aucune n’est utile, réponds : RIEN\n\nQUESTIONS\n' + r + '\n\nGUIDE\n' + t
+  }
+};
+const bloc = (titre, texte) => { const h = document.createElement('h2'), p = document.createElement('pre'); h.textContent = titre; p.textContent = texte; M.append(h, p); return p; };
+
+if (q.has('test')) {
+  for (const n of Object.keys(IA)) { const t0 = Date.now(); let r; try { r = await IA[n]('En une phrase de 15 mots au plus : quel numéro appeler en France quand on ne peut pas parler ?'); } catch (x) { r = 'ERREUR ' + x.message; } bloc(n + ' (' + Math.round((Date.now() - t0) / 1000) + ' s)', r); }
+  e.textContent = 'TERMINÉ'; document.title = 'TERMINE';
+} else {
+  const L = (q.get('g') || '').split(',').filter(Boolean), t = T[q.get('t')] || T.relecture; let fait = 0; const file = [...L];
+  const ouvrier = async () => {
+    for (let s; (s = file.shift());) {
+      const p = bloc(s, '…');
+      try {
+        const g = await guide(s), [n1, r1] = await demande(['step', 'glm', 'minicpm'], t.a(g));
+        if (/^RIEN\W*$/i.test(r1)) p.textContent = 'RIEN (' + n1 + ')';
+        else { const [n2, r2] = await demande(['glm', 'minicpm', 'step'].filter(x => x !== n1), t.b(g, r1)); p.textContent = r2 + '\n(' + n1 + ' puis ' + n2 + ')'; }
+      } catch (x) { p.textContent = 'ERREUR ' + x.message; }
+      e.textContent = ++fait + ' / ' + L.length;
+    }
+  };
+  await Promise.all([ouvrier(), ouvrier(), ouvrier()]); e.textContent = 'TERMINÉ : ' + L.length; document.title = 'TERMINE';
+}
+</script>
+</body>
+</html>
