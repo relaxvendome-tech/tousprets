@@ -1,0 +1,190 @@
+{
+ "id": "2026-12-24-l6",
+ "guides": {
+  "compte-pirate-mail-reseaux-sociaux-que-faire": {
+   "modele": "qwen3.5-omni",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Des copies de vos papiers d'identité s'y trouvaient ? Surveillez tout signe d' usurpation d'identité , comme un crédit ouvert à votre nom.",
+     "corrigee": "Des copies de vos papiers d'identité s'y trouvaient ? Surveillez tout signe d'usurpation d'identité, comme un crédit ouvert à votre nom.",
+     "raison": "Espaces incorrects autour des virgules et apostrophes."
+    },
+    {
+     "phrase": "Méfiez-vous des messages qui réclament vos identifiants : c'est l' hameçonnage , un faux message qui imite un service connu.",
+     "corrigee": "Méfiez-vous des messages qui réclament vos identifiants : c'est l'hameçonnage, un faux message qui imite un service connu.",
+     "raison": "Espaces incorrects autour de l'apostrophe et de la virgule."
+    },
+    {
+     "phrase": "17Cyber propose en ligne un diagnostic et une assistance gratuits. Info Escroqueries conseille gratuitement au 0 805 805 817 . La ligne ouvre du lundi au vendredi, de 9 h à 18 h 30.",
+     "corrigee": "17Cyber propose en ligne un diagnostic et une assistance gratuits. Info Escroqueries conseille gratuitement au 0 805 805 817. La ligne ouvre du lundi au vendredi, de 9 h à 18 h 30.",
+     "raison": "Espace superflu avant le point après le numéro de téléphone."
+    },
+    {
+     "phrase": "France Victimes vous accompagne gratuitement au 116 006 , 7 jours sur 7, de 9 h à 20 h.",
+     "corrigee": "France Victimes vous accompagne gratuitement au 116 006, 7 jours sur 7, de 9 h à 20 h.",
+     "raison": "Espace superflu avant la virgule après le numéro de téléphone."
+    }
+   ],
+   "contradictions": []
+  },
+  "sextorsion-chantage-intime-que-faire": {
+   "modele": "qwen3.5-omni",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Résumé de cette fiche ; en danger immédiat, appelez le 112 .",
+     "corrigee": "Résumé de cette fiche : en danger immédiat, appelez le 112.",
+     "raison": "Mauvaise ponctuation et espace avant le point."
+    },
+    {
+     "phrase": "Selon Cybermalveillance.gouv.fr, aucune mise à exécution de ces menaces n’a été démontrée.",
+     "corrigee": "Selon Cybermalveillance.gouv.fr, aucune mise à exécution de ces menaces n'a été constatée.",
+     "raison": "Impropriété du terme 'démontrée' dans ce contexte."
+    },
+    {
+     "phrase": "Un policier ou un gendarme peut aussi conseiller par tchat , 24 heures sur 24.",
+     "corrigee": "Un policier ou un gendarme peut aussi conseiller par tchat, 24 heures sur 24.",
+     "raison": "Espace incorrect avant la virgule."
+    },
+    {
+     "phrase": "Il répond aussi par tchat sur 3018.fr .",
+     "corrigee": "Il répond aussi par tchat sur 3018.fr.",
+     "raison": "Espace incorrect avant le point final."
+    },
+    {
+     "phrase": "France Victimes vous accompagne gratuitement au 116 006 , 7 jours sur 7, de 9 h à 20 h.",
+     "corrigee": "France Victimes vous accompagne gratuitement au 116 006, 7 jours sur 7, de 9 h à 20 h.",
+     "raison": "Espace incorrect avant la virgule."
+    },
+    {
+     "phrase": "Info Escroqueries conseille gratuitement au 0 805 805 817 .",
+     "corrigee": "Info Escroqueries conseille gratuitement au 0 805 805 817.",
+     "raison": "Espace incorrect avant le point final."
+    }
+   ],
+   "contradictions": []
+  },
+  "faux-support-technique-ecran-bloque": {
+   "modele": "qwen3.5-omni",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Notre guide compte piraté détaille la suite.",
+     "corrigee": "Notre guide « compte piraté » détaille la suite.",
+     "raison": "Titre de guide manquant de guillemets ou de mise en forme."
+    }
+   ],
+   "contradictions": []
+  },
+  "agression-rue-victime-temoin-que-faire": {
+   "modele": "qwen3.5-omni",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "papiers-identite-perdus-voles-que-faire": {
+   "modele": "qwen3.5-omni",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Ouvrez les courriers d'organismes que vous ne connaissez pas.",
+     "corrigee": "N'ouvrez pas les courriers d'organismes que vous ne connaissez pas.",
+     "raison": "Sens contraire à la logique de sécurité."
+    }
+   ],
+   "contradictions": []
+  },
+  "voiture-volee-que-faire": {
+   "modele": "qwen3.5-omni",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "chien-chat-perdu-que-faire": {
+   "modele": "qwen3.5-omni",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Sans tatouage, un vétérinaire, un refuge ou la fourrière peut lire la puce.",
+     "corrigee": "Sans tatouage, un vétérinaire, un refuge ou la fourrière peuvent lire la puce.",
+     "raison": "Accord du verbe avec un sujet pluriel."
+    }
+   ],
+   "contradictions": []
+  },
+  "punaises-de-lit-que-faire": {
+   "modele": "qwen3.5-omni",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Selon l'objet Objet Traitement",
+     "corrigee": "Selon l'objet : Traitement",
+     "raison": "Répétition du mot objet et syntaxe brisée."
+    }
+   ],
+   "contradictions": []
+  },
+  "arnaque-vol-agression-quelle-demarche": {
+   "modele": "qwen3.5-omni",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "fraude-carte-bancaire-que-faire": {
+   "modele": "qwen3.5-omni",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "violences-conjugales-preparer-depart": {
+   "modele": "qwen3.5-omni",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Résumé de cette fiche ; en danger immédiat, appelez le 112 . Notre méthode",
+     "corrigee": "Résumé de cette fiche : en danger immédiat, appelez le 112. Notre méthode",
+     "raison": "Point-virgule incorrect et espace avant le point."
+    },
+    {
+     "phrase": "Si vous le pouvez, ouvrez un compte bancaire que l’auteur des violences ne connaît pas et gardez un peu d’argent liquide.",
+     "corrigee": "Si vous le pouvez, ouvrez un compte bancaire que l’auteur des violences ne connaît pas et mettez-y un peu d’argent liquide.",
+     "raison": "Garder de l'argent dans un compte est contradictoire avec 'liquide'."
+    },
+    {
+     "phrase": "Vous cherchez qui appeler ou comment aider un proche ? Voyez les numéros et protections contre les violences familiales .",
+     "corrigee": "Vous cherchez qui appeler ou comment aider un proche ? Voyez les numéros et protections contre les violences familiales.",
+     "raison": "Espace superflu avant le point final."
+    },
+    {
+     "phrase": "Danger immédiat Le 17 ou le 112 . Par SMS : le 114 .",
+     "corrigee": "Danger immédiat Le 17 ou le 112. Par SMS : le 114.",
+     "raison": "Espaces superflus avant les points finaux."
+    },
+    {
+     "phrase": "Parler à un policier ou un gendarme sans téléphoner Le tchat réservé aux victimes , jour et nuit.",
+     "corrigee": "Parler à un policier ou un gendarme sans téléphoner Le tchat réservé aux victimes, jour et nuit.",
+     "raison": "Espace superflu avant la virgule."
+    },
+    {
+     "phrase": "Être écouté et orienté Le 3919 , gratuit et anonyme, jour et nuit.",
+     "corrigee": "Être écouté et orienté Le 3919, gratuit et anonyme, jour et nuit.",
+     "raison": "Espace superflu avant la virgule."
+    },
+    {
+     "phrase": "Un hébergement ce soir Le 115 , une association spécialisée, ou un proche que l’auteur ne soupçonne pas.",
+     "corrigee": "Un hébergement ce soir Le 115, une association spécialisée, ou un proche que l’auteur ne soupçonne pas.",
+     "raison": "Espace superflu avant la virgule."
+    }
+   ],
+   "contradictions": []
+  }
+ },
+ "echecs": {
+  "faux-rib-virement-frauduleux-que-faire": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "arnaque-location-logement-vacances": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "arnaque-sentimentale-que-faire": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "harcelement-scolaire-cyberharcelement-que-faire": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "agression-sexuelle-viol-que-faire": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T"
+ }
+}
