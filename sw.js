@@ -143,10 +143,11 @@ const PAGE_ABSENTE = '<!doctype html><html lang="fr"><meta charset="utf-8"><meta
   '<p><strong>Danger immédiat ? Appelez le <a href="tel:112" style="display:inline">112</a>.</strong></p>' +
   '<a href="urgence.html">Que faire maintenant ?</a><a href="tous-les-guides.html">Les guides enregistrés</a><a href="index.html">Accueil</a></main></html>';
 
-// Réseau très lent : sans réponse après 4 s, la copie enregistrée s'affiche. Le téléchargement continue et la met à jour.
-function sansAttendre(event, net, key) {
+// Réseau très lent : sans réponse après le délai (page 4 s, style et scripts 1,5 s), la copie enregistrée sert.
+// Le téléchargement continue et la met à jour.
+function sansAttendre(event, net, key, delai) {
   let t;
-  const copie = new Promise((res) => { t = setTimeout(() => caches.match(key, { ignoreSearch: true }).then((c) => c && res(c)), 4000); });
+  const copie = new Promise((res) => { t = setTimeout(() => caches.match(key, { ignoreSearch: true }).then((c) => c && res(c)), delai); });
   event.waitUntil(net.catch(() => {}).then(() => clearTimeout(t)));
   return Promise.race([net, copie]);
 }
@@ -184,14 +185,14 @@ self.addEventListener('fetch', (event) => {
         return caches.match(key).then((c) => c || res);
       })
       .then((res) => cleanResponse(res));
-    event.respondWith(sansAttendre(event, net, key).catch(() => offlinePage(key)));
+    event.respondWith(sansAttendre(event, net, key, 4000).catch(() => offlinePage(key)));
     return;
   }
 
   // CSS / JS / JSON : réseau d'abord (évite une page neuve avec un style périmé), repli cache hors ligne
   if (/\.(css|js|json)$/.test(url.pathname)) {
     const net = fetch(req).then((res) => (res.ok ? putInCache(event, req, res) : res));
-    event.respondWith(sansAttendre(event, net, req)
+    event.respondWith(sansAttendre(event, net, req, 1500)
       .catch(() => caches.match(req, { ignoreSearch: true }).then((c) => c || Response.error())));
     return;
   }
