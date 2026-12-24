@@ -1,35 +1,29 @@
 {
- "id": "2026-12-24-g5",
- "chercher": [
+ "id": "2026-12-24-g6",
+ "lire": [
   {
-   "site": "https://www.cnil.fr",
-   "mots": "hypertrucage|deepfake|clonage|voix",
-   "limite": 15
+   "url": "https://www.cnil.fr/fr/hypertrucage-deepfake",
+   "mots": "voix|proche|argent|plainte|Pharos|signal|détecter|repérer",
+   "limite": 8,
+   "large": 600
   },
   {
-   "site": "https://www.cybermalveillance.gouv.fr",
-   "mots": "deepfake|hypertrucage|voix|intelligence-artificielle|-ia",
-   "limite": 15
+   "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/utiliser-ia-conseils-pour-les-particuliers-et-les-professionnels",
+   "mots": "voix|hypertrucage|deepfake|proche|usurp",
+   "limite": 6,
+   "large": 600
   },
   {
-   "site": "https://www.amf-france.org",
-   "mots": "deepfake|hypertrucage|voix|intelligence-artificielle",
-   "limite": 10
+   "url": "https://www.masecurite.interieur.gouv.fr/fr/demarches-en-ligne/operation-tranquillite-vacances",
+   "mots": "jours|inscri|demande",
+   "limite": 5,
+   "large": 600
   },
   {
-   "site": "https://www.lesclesdelabanque.com",
-   "mots": "deepfake|voix|proche|intelligence-artificielle",
-   "limite": 15
-  },
-  {
-   "site": "https://www.inc-conso.fr",
-   "mots": "deepfake|hypertrucage|clonage|voix|allo-maman|intelligence-artificielle",
-   "limite": 15
-  },
-  {
-   "site": "https://www.masecurite.interieur.gouv.fr",
-   "mots": "proche|voix|deepfake|delit-de-fuite|cambriolage|tranquillite",
-   "limite": 15
+   "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/habitation/cambriolage-reagir-limiter-risques",
+   "mots": "absence|voisin|clé|vacances|courrier",
+   "limite": 6,
+   "large": 500
   }
  ]
 }
