@@ -1,0 +1,261 @@
+{
+ "id": "2026-12-24-r",
+ "tests": [
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-09/Logigrammes%20PSE.pdf",
+   "code": 200,
+   "fin": "",
+   "titre": ""
+  },
+  {
+   "url": "https://www.interieur.gouv.fr/content/download/111134/888083/file/recommandations%20Premiers%20secours%20en%20e%CC%81quipe%202021_V2.pdf",
+   "code": 404,
+   "fin": "",
+   "titre": ""
+  }
+ ],
+ "plans": [
+  {
+   "site": "https://www.securite-civile.interieur.gouv.fr",
+   "lues": 0,
+   "trouvees": [
+    "illisible : https://www.securite-civile.interieur.gouv.fr/sitemap.xml HTTP Error 403: Forbidden",
+    "illisible : https://www.securite-civile.interieur.gouv.fr/sitemap_index.xml HTTP Error 403: Forbidden"
+   ]
+  },
+  {
+   "site": "https://www.croix-rouge.fr",
+   "lues": 6649,
+   "trouvees": [
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/comment-reagir-en-cas-daccident-vasculaire-cerebral-avc",
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/comment-reconnaitre-un-malaise-vagal-et-y-reagir",
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/comment-soigner-une-plaie-a-la-maison",
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/crise-cardiaque-chez-la-femme-symptomes-atypiques-et-gestes-qui-sauvent",
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/deshydratation-symptomes-et-bons-reflexes",
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/intoxication-alimentaire-quels-symptomes-que-faire-et-comment-prevenir",
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/intoxication-symptomes-premiers-secours-et-prevention",
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/oedeme-de-quincke-symptomes-dangers-et-gestes-durgence",
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/piqure-de-guepe-symptomes-gestes-et-traitements-efficaces",
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/piqure-de-tique-reconnaitre-retirer-et-surveiller-les-symptomes",
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/position-laterale-de-securite-comment-mettre-en-pls",
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/que-faire-en-cas-de-brulure",
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/que-faire-lors-dun-saignement-de-nez-epistaxis",
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/4-etapes-pour-porter-secours",
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/arret-cardiaque",
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/coup-de-chaleur",
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/defibrillateur",
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/etouffement",
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/hemorragie",
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/inconscience",
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/les-accidents-de-lete",
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/les-piqures-dinsectes-danimaux-marins-ou-morsures",
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/malaise-cardiaque",
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/noyade"
+   ]
+  },
+  {
+   "site": "https://www.sante.fr",
+   "lues": 25175,
+   "trouvees": [
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/belleville-sur-loire/arauco-belleville/unite-autodialyse-belleville",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/tours/arauco-pole-sante-leonard-vinci/unite-de-dialyse-medicalisee-pslv",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/chateau-renault/arauco-chateau-renault/unite-autodialyse-chateau-renault",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/notre-dame-doe/arauco-notre-dame-doe/unite-autodialyse-notre-dame-d-oe",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/saint-amand-montrond/arauco-st-amand-montrond/arauco-saint-amand-montrond",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/vierzon/arauco-vierzon/unite-autodialyse-vierzon",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/tours/arauco-chru-bretonneau/unite-autodialyse-b2a",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/bourges/arauco-bourges/unite-de-dialyse-medicalisee-bourges",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/saint-benoit-la-foret/arauco-chinon/unite-autodialyse-chinon",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/loches/arauco-loches/unite-de-dialyse-medicalisee-loches",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/mougins/autodialyse-atzanck-saint-basile-mougins/autodialyse-atzanck-saint-basile-mougins",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/toulon/adiva-ctre-de-dialyse-st-jean-toulon/dialyse-udm",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/nevers/dialyse-aura-nevers/dialyse-aura-nevers",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/saint-remy/unite-de-dialyse-de-chalon-saint-remy/unite-de-dialyse-de-chalon-saint-remy",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/macon/unite-de-dialyse-de-macon-chanaux/unite-de-dialyse-de-macon-chanaux",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/macon/unite-de-dialyse-de-macon-murgerets/unite-de-dialyse-de-macon-murgerets",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/chatillon-sur-seine/unite-de-dialyse-de-chatillon/unite-de-dialyse-de-chatillon",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/dijon/unite-de-dialyse-dijon-breuchilliere/unite-de-dialyse-dijon-breuchilliere",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/montceau-les-mines/unite-de-dialyse-de-montceau/unite-de-dialyse-de-montceau",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/sens/unite-de-dialyse-de-sens/unite-de-dialyse-de-sens",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/auxerre/unite-de-dialyse-dauxerre/unite-de-dialyse-dauxerre",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/vesoul/unite-dialyse-santelys-vesoul/unite-de-dialyse-de-vesoul",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/besancon/unite-de-dialyse-besancon/unite-de-dialyse-de-besancon-dialyse-medicalisee",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/belfort/unite-de-dialyse-de-belfort/unite-de-dialyse-de-belfort",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/dole/unite-de-dialyse-de-dole/unite-de-dialyse-de-dole",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/montbeliard/unite-de-dialyse-de-montbeliard/unite-de-dialyse-de-montbeliard",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/pontarlier/unite-de-dialyse-de-pontarlier/unite-de-dialyse-de-pontarlier",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/dijon/dialyse-dijon-gaffarel/antenne-dialyse-de-dijon",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/macon/antenne-dialyse-de-macon/antenne-dialyse-de-macon",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/chalon-sur-saone/antenne-dialyse-de-chalon-sur-saone/antenne-dialyse-de-chalon-sur-saone",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/auxerre/antenne-dialyse-dauxerre/antenne-dialyse-dauxerre",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/sens/antenne-dialyse-de-sens/antenne-dialyse-de-sens",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/loudeac/aub-sante-unite-dialyse-loudeac-aub-sante/unite-dautodialyse",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/montgermont/aub-sante-unite-dialyse-montgermont-aub/centre-dentrainement-la-dialyse-et-de-repli",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/muzillac/echo-hemodialyse-uad-muzillac/unite-dauto-dialyse-assistee",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/pace/aub-sante-dialyse-domicile/dialyse-domicile",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/plourin-les-morlaix/aub-sante-unite-dialyse-plourin-st-fiacre/unite-de-dialyse-medicalisee",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/loudeac/aub-sante-unite-dialyse-loudeac-aub-sante/centre-dentrainement-la-dialyse-et-de-repli",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/saint-malo/aub-sante-unite-dialyse-les-mauriers-saint-malo/unite-de-dialyse-medicalisee",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/landivisiau/aub-sante-unite-dialyse-landivisiau/unite-dautodialyse",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/paimpol/aub-sante-unite-dialyse-paimpol-aub-sante/unite-dautodialyse",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/rennes/centre-de-sante-de-rennes-aub-sante/consultations-transplantation",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/landerneau/aub-sante-unite-dialyse-landerneau/unite-dautodialyse",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/morlaix/centre-de-sante-de-plourin-les-morlaix-aub-sante/consultations-transplantation",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/concarneau/aub-sante-unite-dialyse-concarneau-aub-sante/unite-dautodialyse",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/brest/aub-sante-unite-dialyse-brest-loscoat/unite-dautodialyse-assistee",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/quimper/aub-sante-unite-dialyse-quimper-kerradennec-aub/unite-dautodialyse",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/pace/aub-sante-dialyse-domicile/dialyse-peritoneale",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/plourin-les-morlaix/aub-sante-unite-dialyse-plourin-st-fiacre/unite-dautodialyse",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/guingamp/aub-sante-unite-dialyse-guingamp/unite-dautodialyse",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/dinan/aub-sante-unite-dialyse-dinan/unite-de-dialyse-medicalisee",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/saint-brieuc/aub-sante-unit-dialyse-la-beauchee-st-brieuc/unite-de-dialyse-medicalisee",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/saint-brieuc/aub-sante-unit-dialyse-la-beauchee-st-brieuc/centre-dentrainement-la-dialyse-et-de-repli",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/quimper/aub-sante-unite-dialyse-quimper-kerradennec-aub/unite-de-dialyse-medicalisee",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/auray/echo-hemodialyse-uad-udm-auray/unite-dauto-dialyse-assistee",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/le-palais/echo-hemodialyse-uad-udm-belle-ile/unite-dauto-dialyse-assistee",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/morlaix/centre-de-sante-de-plourin-les-morlaix-aub-sante/consultations-nephrologie",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/dinard/aub-sante-unite-dialyse-dinard/unite-dautodialyse",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/douarnenez/aub-sante-unite-dialyse-douarnenez/centre-dentrainement-la-dialyse-et-de-repli",
+    "https://www.sante.fr/structure-dalternative-la-dialyse-en-centre/crozon/aub-sante-unite-dialyse-crozon/unite-dautodialyse"
+   ]
+  },
+  {
+   "site": "https://www.santepubliquefrance.fr",
+   "lues": 37493,
+   "trouvees": [
+    "https://www.santepubliquefrance.fr/docs/rapportsynthese/enquete-permanente-sur-les-accidents-de-la-vie-courante-epac-suffocations-chez-les-enfants-de-moins",
+    "https://www.santepubliquefrance.fr/docs/rapportsynthese/enquete-permanente-sur-les-accidents-de-la-vie-courante-epac-suffocations-0",
+    "https://www.santepubliquefrance.fr/docs/rapportsynthese/accidental-suffocation-related-deaths-enlarged-european-union",
+    "illisible : https://www.santepubliquefrance.fr/sitemap_index.xml HTTP Error 404: Not Found"
+   ]
+  },
+  {
+   "site": "https://www.pompiers.fr",
+   "lues": 82,
+   "trouvees": [
+    "https://www.pompiers.fr/pyrenees-orientales-plus-de-37-000-euros-pour-les-pupilles-des-sapeurs-pompiers/",
+    "https://www.pompiers.fr/journee-speciale-solidarite-maisons-laffitte/",
+    "https://www.pompiers.fr/7656-2/",
+    "https://www.pompiers.fr/le-droit-a-la-pause-optimiser-votre-sommeil-pour-effacer-les-sequelles-des-rythmes-24-48/",
+    "https://www.pompiers.fr/nutrition-garde-assiette-operationnelle-sapeur-pompier/",
+    "https://www.pompiers.fr/sante-mentale-pompiers/",
+    "https://www.pompiers.fr/don-du-sang-pompiers/",
+    "https://www.pompiers.fr/comprendre-prevenir-roubles-musculo-squelettiques-tms-sapeurs-pompiers/",
+    "https://www.pompiers.fr/risques-routiers-comment-fatigue-stress-affectent-conduite-apres-garde/",
+    "https://www.pompiers.fr/megafeux-cellule-soutien-psychologique-pompiers/",
+    "https://www.pompiers.fr/sante-feminine-depistage-cancer-du-sein-femmes-pompiers/",
+    "https://www.pompiers.fr/arret-tabac-gerer-stress/",
+    "https://www.pompiers.fr/movember/",
+    "https://www.pompiers.fr/mutuelle-sapeur-pompier-nouvel-engagement-mnspf/",
+    "https://www.pompiers.fr/telethon-2026/",
+    "https://www.pompiers.fr/carabalade-2026/",
+    "https://www.pompiers.fr/flash-info-n5-la-fnspf-et-la-cnsis-rejettent-le-projet-de-loi-de-modernisation-de-la-securite-civile/",
+    "https://www.pompiers.fr/commune-qui-sauve/",
+    "https://www.pompiers.fr/pensez-avec-nous-la-caserne-du-futur/",
+    "https://www.pompiers.fr/podcasts-centenaire-odp/",
+    "https://www.pompiers.fr/grand-oral-des-candidats-face-aux-sapeurs-pompiers-de-france/",
+    "https://www.pompiers.fr/garde-du-pere-noel-ecusson/",
+    "https://www.pompiers.fr/rejoignez-le-tour-de-france-des-sapeurs-pompiers/",
+    "https://www.pompiers.fr/octobre-rose/",
+    "https://www.pompiers.fr/championnat-calendriers-sapeurs-pompiers-france/",
+    "https://www.pompiers.fr/mondial-secours-et-protection-retex-feux-de-foret/",
+    "https://www.pompiers.fr/8178-2/",
+    "https://www.pompiers.fr/moderniser-vraiment-protection-populations-la-france-doit-changer-echelle/",
+    "https://www.pompiers.fr/moderniser-vraiment-quelle-prochaine-organisation-pour-assurer-les-secours/",
+    "https://www.pompiers.fr/5696-2/",
+    "https://www.pompiers.fr/mondial-secours-protection-2026-programme/",
+    "https://www.pompiers.fr/moderniser-vraiment-renforcer-communaute-sapeurs-pompiers/",
+    "https://www.pompiers.fr/financement-sis-modernisation-securite-civile/",
+    "https://www.pompiers.fr/feux-foret-lexique-megafeu/",
+    "https://www.pompiers.fr/mondial-secours-protection-telecharger-application/",
+    "https://www.pompiers.fr/un-mois-decisif-pour-construire-la-securite-civile-de-demain/",
+    "https://www.pompiers.fr/communique-poser-bases-nouvelle-loi-securite-civile/",
+    "https://www.pompiers.fr/tee-shirt-pompier/",
+    "https://www.pompiers.fr/etape-legende-sapeurs-pompiers-inscription/",
+    "https://www.pompiers.fr/detecteurs-fumee-daaf/",
+    "https://www.pompiers.fr/elections-senatoriales-fnspf-interpelle-candidats-enjeux-securite-civile/",
+    "https://www.pompiers.fr/elections-catsis-ccdspv-udsp/",
+    "https://www.pompiers.fr/catsis-ccdspv-comprendre/",
+    "https://www.pompiers.fr/augmentation-noyades-prevention-vigilance-collective/",
+    "https://www.pompiers.fr/centenaire-odp-programme/",
+    "https://www.pompiers.fr/congres-secours-sante-2026/",
+    "https://www.pompiers.fr/centenaire-odp-histoire/",
+    "https://www.pompiers.fr/oeuvre-des-pupilles-100-ans-de-solidarite-des-sapeurs-pompiers/",
+    "https://www.pompiers.fr/festival-odp-talence-2026/",
+    "https://www.pompiers.fr/bonification-retraite-spv-npfr-document-explicatif/",
+    "https://www.pompiers.fr/concert-symphonique-centenaire-odp/",
+    "https://www.pompiers.fr/femmes-sapeurs-pompiers-histoire/",
+    "https://www.pompiers.fr/sapeurs-pompiers-salon-agriculture-2026/",
+    "https://www.pompiers.fr/inscriptions-ouvertes-pour-le-10e-challenge-national-de-secours-routier-et-de-secours-et-soins-durgence-aux-personnes/",
+    "https://www.pompiers.fr/contrat-territorial-du-secours-durgence-pour-une-coordination-renforcee-au-service-de-la-population/",
+    "https://www.pompiers.fr/4eme-championnat-des-calendriers/",
+    "https://www.pompiers.fr/bonification-de-trimestres-de-retraite-une-avancee-majeure-pour-la-reconnaissance-de-lengagement-de-tous-les-sapeurs-pompiers-volontaires/",
+    "https://www.pompiers.fr/bonification-de-retraite-des-sapeurs-pompiers-volontaires-une-etape-decisive/",
+    "https://www.pompiers.fr/bonification-de-retraite-des-sapeurs-pompiers-volontaires-stop-au-mepris/",
+    "https://www.pompiers.fr/7578-2/"
+   ]
+  }
+ ],
+ "lectures": [
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-09/Logigrammes%20PSE.pdf",
+   "signes": 35584,
+   "debut": " Préface Le présent document a pour objectif d’apporter une aide à la compréhension des références techniques nationales. Il est complémentaire, mais ne peut se",
+   "passages": [
+    "min, procéder à une seconde injection (AIA) PSE2 PSE2 En complément de la procédure 15 [LOGI / 13 / 07-2026]PSE①PSE② Prendre en charge une atteinte circonstancielle Syndrome de suspensionOPT Victimes d’explosion • Regrouper toutes les victimes • Primaire : onde de choc • Secondaire : projection de matériaux • Tertiaire : projection de la victime • Quaternaire : brûlures externes et internes (fumées ou produits) PSE2 Accouchement inopiné • Questionner sur la grossesse Si l’accouchement est imminent : • Procéder à l’accouchement • Préparer les zones « maman » et « nouveau né » • Dégager le cordon en présence d’un circulaire (cordon autour du cou) Après la délivrance : • Procéder ou faire procéder à un massage utérin après la délivrance PSE1 • Dégager si possible rapidement et en sécurité • Essayer de maintenir l’horizontalité si la victime es",
+    "u importe la saturation • Faire boire de 0,5 à 1 litre d’eau plate • Aider à prendre de l’aspirine si le médecin le demande dans les 30 premières minutes • Recueillir les paramètres de la plongée, tables, symptômes, etc Noyade PSE2 • Pratiquer une RCP si nécessaire en commençant par les compressions • Sécher en frictionnant • Pratiquer une RCP si nécessaire en commençant par les compressions • Sécher en frictionnant Accouchement inopiné • Clamper le cordon après 1 minute de vie sauf urgence vitale • Protéger spécifiquement le nouveau né contre le froid (éviter les courants d’air, bonnet, etc.) • Adapter la réanimation PSE1 Soin au cordon ombilical • Changer de gants • Essuyer la zone de clampage • Poser le 1er clamp (10-15 cm ) • Pincer et vider le cordon • Poser le 2nd clamp • Couper le cordon • Protéger l'extrémité du cordon PSE1 Intoxica"
+   ]
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-09/Logigrammes%20PSE.pdf",
+   "signes": 35584,
+   "debut": " Préface Le présent document a pour objectif d’apporter une aide à la compréhension des références techniques nationales. Il est complémentaire, mais ne peut se",
+   "passages": [
+    "r contre l'hypothermie, si la victime est consciente après le décrochage • Dégager si possible rapidement et en sécurité • Essayer de maintenir l’horizontalité si la victime est suspendue • Desserrer le harnais + Lutter contre l'hypothermie, si la victime est consciente après le décrochage Victime d’avalanche OPT • Appliquer les conduites à tenir de l’asphixie + du traumatisme + de l’hypothermie • Noter les heures d’ensevelissement et de dégagement • Appliquer les conduites à tenir de l’asphixie + du traumatisme + de l’hypothermie • Noter les heures d’ensevelissement et de dégagement Accidents liés à la foudreOPT • Analyser le mécanisme - Direct : tombée sur la victime ou propagation par contact - Indirect : point de contact ou tension de pas • Se protéger (casque, petit pas, s’éloigner, 3 mètres, éviter les clairières) • Prévenir les "
+   ]
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-09/Logigrammes%20PSE.pdf",
+   "signes": 35584,
+   "debut": " Préface Le présent document a pour objectif d’apporter une aide à la compréhension des références techniques nationales. Il est complémentaire, mais ne peut se",
+   "passages": [
+    "iné • Questionner sur la grossesse Si l’accouchement est imminent : • Procéder à l’accouchement • Préparer les zones « maman » et « nouveau né » • Dégager le cordon en présence d’un circulaire (cordon autour du cou) Après la délivrance : • Procéder ou faire procéder à un massage utérin après la délivrance PSE1 • Dégager si possible rapidement et en sécurité • Essayer de maintenir l’horizontalité si la victime est suspendue • Desserrer le harnais + Lutter contre l'hypothermie, si la victime est consciente après le décrochage • Dégager si possible rapidement et en sécurité • Essayer de maintenir l’horizontalité si la victime est suspendue • Desserrer le harnais + Lutter contre l'hypothermie, si la victime est consciente après le décrochage Victime d’avalanche OPT • Appliquer les conduites à tenir de l’asphixie + du traumatisme + de l’h",
+    "névitable • Gelures mineures : sécher sans frictionner, réchauffer 10 min les extrémités au contact de la peau du sauveteur • Gelures sévères et graves < 24h : immerger 20 à 30 min les atteintes dans l’eau (37 à 39°) – Pas de chaleur sèche ou supérieure à 39° Compression de membres • Evaluer la durée de compression • Placer un garrot et dégager, si avis médical impossible et durée de compression supérieure à 4h PSE2 Pendaison, StrangulationOPT • Soutenir la victime • Desserrer le lien • Allonger en limitant les mouvements du rachis • Immobiliser si nécessaire • Soutenir la victime • Desserrer le lien • Allonger en limitant les mouvements du rachis • Immobiliser si nécessaire Accident électrique • Sécuriser la zone • Ne pas sortir d’un véhicule exposé • Rechercher des lésions par contraction musculaire ou traumatique (projections) PSE2 Ac"
+   ]
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-09/Logigrammes%20PSE.pdf",
+   "signes": 35584,
+   "debut": " Préface Le présent document a pour objectif d’apporter une aide à la compréhension des références techniques nationales. Il est complémentaire, mais ne peut se",
+   "passages": [
+    "resse vitale et mesure SpO² impossible - Saturation <94% - Saturation <89% (IRC) même avec 1à2 l/min de plus que son débit habituel - Intoxication CO - Accident de plongée Saturation <89% (IRC) : + 1à2 l/min de son débit initial l/min Oeil [LOGI / 08 / 07-2026]PSE①PSE② Mettre en position d’attente Difficultés respiratoires Demi-assis ou assis Protéger (froid, chaud, intempéries) Allongé sur le dos Douleur abdominale Plaie au thorax oui Traumatisme à l’abdomen Plaie de l’abdomen Allongé jambes fléchies oui Vomissements Femme enceinte* Sur le coté, horizontalementoui Supporte la position Position où elle se sent le mieux non oui AVC Autres situations oui Fracture de la face 11 En fonction du bilan Recouvrir les 2 yeux fermésoui Poursuivre l’interventionPoursuivre l’intervention [LOGI / 09 / 07-2026]PSE①PSE② Prendre en charge une plaie Gravité d"
+   ]
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-09/Logigrammes%20PSE.pdf",
+   "signes": 35584,
+   "debut": " Préface Le présent document a pour objectif d’apporter une aide à la compréhension des références techniques nationales. Il est complémentaire, mais ne peut se",
+   "passages": []
+  },
+  {
+   "url": "https://www.interieur.gouv.fr/content/download/111134/888083/file/recommandations%20Premiers%20secours%20en%20e%CC%81quipe%202021_V2.pdf",
+   "erreur": "HTTP Error 404: Not Found"
+  },
+  {
+   "url": "https://www.interieur.gouv.fr/content/download/111134/888083/file/recommandations%20Premiers%20secours%20en%20e%CC%81quipe%202021_V2.pdf",
+   "erreur": "HTTP Error 404: Not Found"
+  },
+  {
+   "url": "https://www.interieur.gouv.fr/content/download/111134/888083/file/recommandations%20Premiers%20secours%20en%20e%CC%81quipe%202021_V2.pdf",
+   "erreur": "HTTP Error 404: Not Found"
+  },
+  {
+   "url": "https://www.interieur.gouv.fr/content/download/111134/888083/file/recommandations%20Premiers%20secours%20en%20e%CC%81quipe%202021_V2.pdf",
+   "erreur": "HTTP Error 404: Not Found"
+  },
+  {
+   "url": "https://www.interieur.gouv.fr/content/download/111134/888083/file/recommandations%20Premiers%20secours%20en%20e%CC%81quipe%202021_V2.pdf",
+   "erreur": "HTTP Error 404: Not Found"
+  }
+ ]
+}
