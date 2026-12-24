@@ -76,6 +76,11 @@
  ],
  "amputation-accidentelle-premiers-secours": [
   {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Premiers secours citoyen, références nationales de juillet 2026 : plaies et amputation (PDF, p. 43)",
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf"
+  },
+  {
    "org": "Sapeurs-pompiers de France",
    "titre": "Hémorragie : que faire",
    "url": "https://www.pompiers.fr/hemorragie/"
@@ -142,6 +147,11 @@
   }
  ],
  "arret-cardiaque-massage-defibrillateur": [
+  {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Premiers secours citoyen, références nationales de juillet 2026 : arrêt cardiaque (PDF, p. 26)",
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf"
+  },
   {
    "org": "Sapeurs-pompiers de France",
    "titre": "Arrêt cardiaque",
@@ -455,12 +465,22 @@
  ],
  "brulure-chimique-peau-yeux": [
   {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Premiers secours citoyen, références nationales de juillet 2026 : brûlures (PDF, p. 45)",
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf"
+  },
+  {
    "org": "Croix-Rouge française",
    "titre": "Que faire en cas de brûlure ?",
    "url": "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/que-faire-en-cas-de-brulure"
   }
  ],
  "brulure-thermique-que-faire": [
+  {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Premiers secours citoyen, références nationales de juillet 2026 : brûlures (PDF, p. 45)",
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf"
+  },
   {
    "org": "Sapeurs-pompiers de France",
    "titre": "Brûlure",
@@ -874,6 +894,11 @@
  ],
  "entorse-luxation-traumatisme-articulaire": [
   {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Premiers secours citoyen, références nationales de juillet 2026 : traumatismes (PDF, p. 47)",
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf"
+  },
+  {
    "org": "Santé.fr",
    "titre": "Entorse",
    "url": "https://www.sante.fr/entorse"
@@ -909,12 +934,22 @@
  ],
  "etouffement-adulte-enfant": [
   {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Premiers secours citoyen, références nationales de juillet 2026 : étouffement (PDF, p. 20)",
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf"
+  },
+  {
    "org": "Sapeurs-pompiers de France",
    "titre": "Étouffement / suffocation",
    "url": "https://www.pompiers.fr/etouffement-suffocation/"
   }
  ],
  "etouffement-bebe-nourrisson": [
+  {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Premiers secours citoyen, références nationales de juillet 2026 : étouffement (PDF, p. 20)",
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf"
+  },
   {
    "org": "Croix-Rouge française",
    "titre": "Que faire si mon bébé s’étouffe ?",
@@ -985,6 +1020,11 @@
   }
  ],
  "fracture-ouverte-fermee-immobilisation": [
+  {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Premiers secours citoyen, références nationales de juillet 2026 : traumatismes (PDF, p. 47)",
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf"
+  },
   {
    "org": "Assurance Maladie",
    "titre": "Symptômes, diagnostic et évolution d'une fracture de la jambe",
@@ -1155,6 +1195,11 @@
   }
  ],
  "hemorragie-compression-garrot": [
+  {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Premiers secours citoyen, références nationales de juillet 2026 : hémorragies et garrot (PDF, p. 15)",
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf"
+  },
   {
    "org": "Sapeurs-pompiers de France",
    "titre": "Hémorragie",
@@ -1634,6 +1679,11 @@
  ],
  "personne-inconsciente-position-laterale-securite": [
   {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Premiers secours citoyen, références nationales de juillet 2026 : perte de connaissance (PDF, p. 36)",
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf"
+  },
+  {
    "org": "Assurance Maladie",
    "titre": "Perte de connaissance",
    "url": "https://www.ameli.fr/assure/sante/urgence/pathologies/perte-connaissance"
@@ -1661,6 +1711,11 @@
   }
  ],
  "plaie-desinfection-pansement-infection": [
+  {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Premiers secours citoyen, références nationales de juillet 2026 : plaies (PDF, p. 43)",
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf"
+  },
   {
    "org": "Assurance Maladie",
    "titre": "Comment bien soigner une plaie ?",
@@ -1842,6 +1897,11 @@
  ],
  "saignement-nez-epistaxis": [
   {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Premiers secours citoyen, références nationales de juillet 2026 : saignement de nez (PDF, p. 16)",
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf"
+  },
+  {
    "org": "Assurance Maladie",
    "titre": "Saignement de nez ou épistaxis",
    "url": "https://www.ameli.fr/assure/sante/urgence/pathologies/epistaxis-saignement-de-nez"
@@ -1894,6 +1954,18 @@
    "org": "Ministère de la Mer",
    "titre": "Comment alerter les secours en mer ?",
    "url": "https://www.mer.gouv.fr/comment-alerter-les-secours-en-mer"
+  }
+ ],
+ "securiser-portes-fenetres-vitres-brisees": [
+  {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Premiers secours citoyen, références nationales de juillet 2026 : plaies (PDF, p. 43)",
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf"
+  },
+  {
+   "org": "Assurance Maladie",
+   "titre": "Comment bien soigner une plaie ?",
+   "url": "https://www.ameli.fr/assure/sante/bons-gestes/soins/soigner-plaie"
   }
  ],
  "seisme-que-faire": [
@@ -2054,12 +2126,22 @@
  ],
  "traumatisme-colonne-vertebrale": [
   {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Premiers secours citoyen, références nationales de juillet 2026 : traumatismes (PDF, p. 47)",
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf"
+  },
+  {
    "org": "Croix-Rouge française",
    "titre": "Les tutos Croix-Rouge française : traumatisme",
    "url": "https://www.croix-rouge.fr/actualite/les-tutos-croix-rouge-francaise-traumatisme"
   }
  ],
  "traumatisme-cranien-chute": [
+  {
+   "org": "Sécurité civile (ministère de l’Intérieur)",
+   "titre": "Premiers secours citoyen, références nationales de juillet 2026 : traumatismes (PDF, p. 47)",
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf"
+  },
   {
    "org": "Assurance Maladie",
    "titre": "Réagir en cas de chute",

@@ -19196,7 +19196,7 @@ URL : https://tousprets.fr/arret-cardiaque-massage-defibrillateur.html · Rubriq
 
 Une personne qui ne réagit plus et ne respire pas normalement doit être considérée en arrêt cardiaque. Faites immédiatement alerter les secours au 15, au 18 ou au 112 (114 par SMS si vous ne pouvez pas parler). Commencez la réanimation cardio-pulmonaire et utilisez un défibrillateur dès que possible.
 
-Mis à jour le 23 décembre 2026 Sources : Sapeurs-pompiers de France
+Mis à jour le 23 décembre 2026 Sources : Sécurité civile ; Sapeurs-pompiers de France
 
 ### L'essentiel
 
@@ -19331,6 +19331,8 @@ Combien de compressions faut-il faire chez un bébé ?
 Le référentiel PSC français de juillet 2026 prévoit des cycles de 15 compressions suivies de 2 insufflations chez le nourrisson. La cadence est de 100 à 120 compressions par minute. Les gestes doivent être adaptés à la taille du thorax.
 
 ### Sources officielles
+
+- Sécurité civile (ministère de l’Intérieur) — Premiers secours citoyen, références nationales de juillet 2026 : arrêt cardiaque (PDF, p. 26)
 
 - Sapeurs-pompiers de France — Arrêt cardiaque
 
@@ -19528,7 +19530,7 @@ URL : https://tousprets.fr/personne-inconsciente-position-laterale-securite.html
 
 Vérifiez immédiatement si la personne inconsciente respire normalement. Après un événement non traumatique, placez-la sur le côté. Après un traumatisme ou lorsque la cause est inconnue, laissez-la sur le dos selon le référentiel PSC 2026. Faites alerter le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
-Mis à jour le 23 décembre 2026 Sources : Assurance Maladie
+Mis à jour le 23 décembre 2026 Sources : Sécurité civile ; Assurance Maladie
 
 ### L'essentiel
 
@@ -19670,6 +19672,8 @@ Non. Même lorsqu'une hypoglycémie est suspectée, il ne faut rien introduire d
 
 ### Sources officielles
 
+- Sécurité civile (ministère de l’Intérieur) — Premiers secours citoyen, références nationales de juillet 2026 : perte de connaissance (PDF, p. 36)
+
 - Assurance Maladie — Perte de connaissance
 
 Préparer mon kit dans l'appli gratuite
@@ -19681,7 +19685,7 @@ URL : https://tousprets.fr/etouffement-adulte-enfant.html · Rubrique : Gestes d
 
 Si une personne ne peut plus parler, respirer ou tousser efficacement, pratiquez immédiatement des claques dans le dos, puis des compressions adaptées si nécessaire. Faites alerter les secours au 15, au 18 ou au 112 (114 par SMS si vous ne pouvez pas parler). Si la victime tousse efficacement, encouragez-la à tousser.
 
-Mis à jour le 24 décembre 2026 Sources : Sapeurs-pompiers de France
+Mis à jour le 24 décembre 2026 Sources : Sécurité civile ; Sapeurs-pompiers de France
 
 ### L'essentiel
 
@@ -19834,6 +19838,8 @@ Faut-il consulter après avoir expulsé l'aliment coincé ?
 Oui. Même lorsque la respiration redevient normale, un avis médical est nécessaire. Des fragments peuvent avoir pénétré dans les voies respiratoires et les manœuvres de désobstruction peuvent provoquer des lésions internes. Signalez toute douleur ou difficulté respiratoire persistante.
 
 ### Sources officielles
+
+- Sécurité civile (ministère de l’Intérieur) — Premiers secours citoyen, références nationales de juillet 2026 : étouffement (PDF, p. 20)
 
 - Sapeurs-pompiers de France — Étouffement / suffocation
 
@@ -20153,7 +20159,7 @@ URL : https://tousprets.fr/hemorragie-compression-garrot.html · Rubrique : Gest
 
 Face à un saignement abondant qui ne s'arrête pas spontanément, comprimez immédiatement la plaie et faites alerter le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler). Le garrot est réservé aux hémorragies d'un bras ou d'une jambe lorsque la compression directe est inefficace ou impossible.
 
-Mis à jour le 24 décembre 2026 Sources : Sapeurs-pompiers de France
+Mis à jour le 24 décembre 2026 Sources : Sécurité civile ; Sapeurs-pompiers de France
 
 ### L'essentiel
 
@@ -20298,6 +20304,8 @@ Comment reconnaître une hémorragie interne ?
 Une hémorragie interne peut provoquer une pâleur, des sueurs, une faiblesse importante, une douleur ou une perte de connaissance, notamment après un traumatisme. Elle peut exister sans saignement visible. Appelez immédiatement le 15 et maintenez la victime au repos.
 
 ### Sources officielles
+
+- Sécurité civile (ministère de l’Intérieur) — Premiers secours citoyen, références nationales de juillet 2026 : hémorragies et garrot (PDF, p. 15)
 
 - Sapeurs-pompiers de France — Hémorragie
 
@@ -22670,7 +22678,7 @@ URL : https://tousprets.fr/brulure-thermique-que-faire.html · Rubrique : Accide
 
 Éloignez la victime de la source de chaleur et refroidissez immédiatement la brûlure sous une eau courante tempérée, à faible pression. En cas de brûlure grave, faites alerter dès le début du refroidissement le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler). N'appliquez aucun produit sans avis médical.
 
-Mis à jour le 24 décembre 2026 Sources : Sapeurs-pompiers de France
+Mis à jour le 24 décembre 2026 Sources : Sécurité civile ; Sapeurs-pompiers de France
 
 ### L'essentiel
 
@@ -22829,6 +22837,8 @@ Que faire lorsqu'un vêtement reste collé à la brûlure ?
 Ne tentez pas de décoller le tissu, car cela pourrait arracher des parties de peau et aggraver la blessure. Refroidissez la zone, retirez uniquement les vêtements non adhérents et les bijoux accessibles, puis appliquez les instructions des secours.
 
 ### Sources officielles
+
+- Sécurité civile (ministère de l’Intérieur) — Premiers secours citoyen, références nationales de juillet 2026 : brûlures (PDF, p. 45)
 
 - Sapeurs-pompiers de France — Brûlure
 
@@ -22998,7 +23008,7 @@ URL : https://tousprets.fr/saignement-nez-epistaxis.html · Rubrique : Accidents
 
 En cas de saignement de nez sans traumatisme facial grave, asseyez-vous, penchez la tête vers l'avant et pincez les deux narines pendant dix minutes sans relâcher. Si le saignement est abondant ou accompagné d'un malaise, appelez immédiatement le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
-Mis à jour le 24 décembre 2026 Sources : Assurance Maladie
+Mis à jour le 24 décembre 2026 Sources : Sécurité civile ; Assurance Maladie
 
 ### L'essentiel
 
@@ -23180,6 +23190,8 @@ L'air sec des logements chauffés peut fragiliser la muqueuse nasale et favorise
 
 ### Sources officielles
 
+- Sécurité civile (ministère de l’Intérieur) — Premiers secours citoyen, références nationales de juillet 2026 : saignement de nez (PDF, p. 16)
+
 - Assurance Maladie — Saignement de nez ou épistaxis
 
 Préparer mon kit dans l'appli gratuite
@@ -23344,7 +23356,7 @@ URL : https://tousprets.fr/entorse-luxation-traumatisme-articulaire.html · Rubr
 
 Après un traumatisme articulaire, interrompez l'activité et évitez de mobiliser la partie blessée. Ne tentez jamais de remettre une articulation déboîtée en place. En présence d'une déformation importante, d'une perte de sensibilité ou d'un accident grave, appelez le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
-Mis à jour le 8 décembre 2026 Sources : Santé.fr
+Mis à jour le 8 décembre 2026 Sources : Sécurité civile ; Santé.fr
 
 ### L'essentiel
 
@@ -23528,6 +23540,8 @@ Oui. Une extrémité devenue froide, pâle, bleutée ou insensible peut signaler
 
 ### Sources officielles
 
+- Sécurité civile (ministère de l’Intérieur) — Premiers secours citoyen, références nationales de juillet 2026 : traumatismes (PDF, p. 47)
+
 - Santé.fr — Entorse
 
 Préparer mon kit dans l'appli gratuite
@@ -23539,7 +23553,7 @@ URL : https://tousprets.fr/traumatisme-cranien-chute.html · Rubrique : Accident
 
 Après un choc à la tête, maintenez la victime au repos et évitez toute mobilisation inutile. Une perte de connaissance, des vomissements répétés, une confusion ou des maux de tête persistants doivent vous alerter. Faites appeler le 15, le 18 ou le 112 en cas de gravité (114 par SMS si vous ne pouvez pas parler).
 
-Mis à jour le 8 décembre 2026 Sources : Assurance Maladie
+Mis à jour le 8 décembre 2026 Sources : Sécurité civile ; Assurance Maladie
 
 ### L'essentiel
 
@@ -23705,6 +23719,8 @@ Ne retirez pas inutilement le casque d'une victime consciente qui respire normal
 
 ### Sources officielles
 
+- Sécurité civile (ministère de l’Intérieur) — Premiers secours citoyen, références nationales de juillet 2026 : traumatismes (PDF, p. 47)
+
 - Assurance Maladie — Réagir en cas de chute
 
 Préparer mon kit dans l'appli gratuite
@@ -23716,7 +23732,7 @@ URL : https://tousprets.fr/plaie-desinfection-pansement-infection.html · Rubriq
 
 Pour une petite plaie superficielle, lavez-vous les mains, nettoyez la blessure avec de l'eau potable et du savon, puis protégez-la avec un pansement propre. Vérifiez votre vaccination antitétanique. En présence d'une hémorragie ou d'une plaie grave, appelez le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
-Mis à jour le 8 décembre 2026 Sources : Assurance Maladie
+Mis à jour le 8 décembre 2026 Sources : Sécurité civile ; Assurance Maladie
 
 ### L'essentiel
 
@@ -23897,6 +23913,8 @@ Une petite plaie peut-elle transmettre le tétanos ?
 Oui. Une blessure de petite taille peut permettre une contamination, notamment lorsqu'elle est souillée ou pénétrante. La vaccination constitue la protection essentielle contre le tétanos. Faites vérifier votre statut vaccinal par un professionnel après une blessure présentant un risque.
 
 ### Sources officielles
+
+- Sécurité civile (ministère de l’Intérieur) — Premiers secours citoyen, références nationales de juillet 2026 : plaies (PDF, p. 43)
 
 - Assurance Maladie — Comment bien soigner une plaie ?
 
@@ -24092,7 +24110,7 @@ URL : https://tousprets.fr/fracture-ouverte-fermee-immobilisation.html · Rubriq
 
 En cas de fracture suspectée, demandez à la victime de ne pas mobiliser la partie blessée. Ne tentez jamais de réaligner un membre déformé. Faites alerter le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler). En présence d'une hémorragie, appliquez les gestes de secours adaptés.
 
-Mis à jour le 24 décembre 2026 Sources : Assurance Maladie
+Mis à jour le 24 décembre 2026 Sources : Sécurité civile ; Assurance Maladie
 
 ### L'essentiel
 
@@ -24259,6 +24277,8 @@ Une fracture fermée peut-elle provoquer une hémorragie interne ?
 Oui. Certaines fractures, notamment celles du fémur ou du bassin, peuvent entraîner une perte sanguine importante sans plaie extérieure. Une pâleur, des sueurs, une faiblesse extrême ou des troubles de la conscience imposent une intervention médicale urgente.
 
 ### Sources officielles
+
+- Sécurité civile (ministère de l’Intérieur) — Premiers secours citoyen, références nationales de juillet 2026 : traumatismes (PDF, p. 47)
 
 - Assurance Maladie — Symptômes, diagnostic et évolution d'une fracture de la jambe
 
@@ -24806,7 +24826,7 @@ URL : https://tousprets.fr/brulure-chimique-peau-yeux.html · Rubrique : Acciden
 
 En cas de projection d'un produit chimique corrosif, protégez-vous et commencez immédiatement un rinçage abondant à l'eau courante tempérée. Retirez les vêtements contaminés sous l'eau ou les lentilles pendant le rinçage oculaire. Faites alerter le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
-Mis à jour le 24 décembre 2026 Sources : Croix-Rouge française
+Mis à jour le 24 décembre 2026 Sources : Sécurité civile ; Croix-Rouge française
 
 ### L'essentiel
 
@@ -24971,6 +24991,8 @@ Une brûlure chimique peut-elle être grave sans douleur immédiate ?
 Oui. Certaines substances provoquent des lésions profondes ou retardées malgré une douleur initialement limitée. Ne vous fiez pas uniquement aux sensations ressenties. Commencez rapidement la décontamination adaptée, identifiez le produit et demandez une évaluation médicale.
 
 ### Sources officielles
+
+- Sécurité civile (ministère de l’Intérieur) — Premiers secours citoyen, références nationales de juillet 2026 : brûlures (PDF, p. 45)
 
 - Croix-Rouge française — Que faire en cas de brûlure ?
 
@@ -25351,7 +25373,7 @@ URL : https://tousprets.fr/traumatisme-colonne-vertebrale.html · Rubrique : Acc
 
 Après un accident susceptible d'avoir atteint la colonne vertébrale, demandez à la victime consciente de rester immobile, notamment de ne pas bouger la tête si son cou est douloureux. Faites immédiatement alerter le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler). Surveillez sa conscience et sa respiration.
 
-Mis à jour le 23 décembre 2026 Sources : Croix-Rouge française
+Mis à jour le 23 décembre 2026 Sources : Sécurité civile ; Croix-Rouge française
 
 ### L'essentiel
 
@@ -25518,6 +25540,8 @@ Une suspicion de fracture cervicale interdit-elle le massage cardiaque ?
 Non. Si la victime est inconsciente et ne respire pas normalement, la réanimation cardio-pulmonaire est indispensable. Faites alerter les secours et apporter un défibrillateur. La préservation des fonctions vitales est prioritaire sur le risque de mobilisation vertébrale.
 
 ### Sources officielles
+
+- Sécurité civile (ministère de l’Intérieur) — Premiers secours citoyen, références nationales de juillet 2026 : traumatismes (PDF, p. 47)
 
 - Croix-Rouge française — Les tutos Croix-Rouge française : traumatisme
 
@@ -25900,7 +25924,7 @@ URL : https://tousprets.fr/amputation-accidentelle-premiers-secours.html · Rubr
 
 En cas d'amputation accidentelle, protégez la victime et arrêtez immédiatement toute hémorragie. Faites appeler le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler). Conservez la partie sectionnée dans un contenant étanche, refroidi indirectement, sans contact avec la glace ni immersion dans l'eau.
 
-Mis à jour le 24 décembre 2026 Sources : Sapeurs-pompiers de France
+Mis à jour le 24 décembre 2026 Sources : Sécurité civile ; Sapeurs-pompiers de France
 
 ### L'essentiel
 
@@ -26059,6 +26083,8 @@ Combien de temps peut-on conserver un doigt amputé ?
 La durée de viabilité dépend de nombreux facteurs, notamment du niveau de l'amputation, du type de blessure et des conditions de refroidissement. Il n'existe pas de délai unique garantissant une réimplantation. Contactez immédiatement les secours et évitez tout retard.
 
 ### Sources officielles
+
+- Sécurité civile (ministère de l’Intérieur) — Premiers secours citoyen, références nationales de juillet 2026 : plaies et amputation (PDF, p. 43)
 
 - Sapeurs-pompiers de France — Hémorragie : que faire
 
@@ -34339,7 +34365,7 @@ URL : https://tousprets.fr/etouffement-bebe-nourrisson.html · Rubrique : Bébé
 
 Si votre bébé ne peut plus respirer, tousser efficacement ou pleurer, pratiquez immédiatement des claques dans le dos, puis des compressions thoraciques si nécessaire. Faites alerter le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler). Ne réalisez jamais de compressions abdominales chez un nourrisson.
 
-Mis à jour le 23 décembre 2026 Sources : Croix-Rouge française
+Mis à jour le 23 décembre 2026 Sources : Sécurité civile ; Croix-Rouge française
 
 ### L'essentiel
 
@@ -34492,6 +34518,8 @@ Peut-on utiliser un appareil d'aspiration anti-étouffement ?
 Ces dispositifs ne font pas partie de la conduite à tenir de référence enseignée dans le PSC français de juillet 2026. Ne retardez jamais les claques dorsales, les compressions thoraciques adaptées ou l'alerte pour rechercher ou utiliser un appareil.
 
 ### Sources officielles
+
+- Sécurité civile (ministère de l’Intérieur) — Premiers secours citoyen, références nationales de juillet 2026 : étouffement (PDF, p. 20)
 
 - Croix-Rouge française — Que faire si mon bébé s’étouffe ?
 
@@ -43504,7 +43532,7 @@ URL : https://tousprets.fr/securiser-portes-fenetres-vitres-brisees.html · Rubr
 
 Après un bris de vitre, interdisez l'accès à la zone dangereuse et éloignez les enfants et les animaux. Ne manipulez pas les fragments encore suspendus. Faites réaliser une fermeture provisoire adaptée par un professionnel. En présence de blessés graves ou d'un danger immédiat, appelez le 15, le 18 ou le 112.
 
-Mis à jour le 8 décembre 2026 Sources : Union des miroitiers ; Institut national de recherche et de sécurité ; Assurance Maladie – Coupure cutanée ; Service Public ; Sécurité civile – Références techniques nationales PSC de juillet 2026
+Mis à jour le 8 décembre 2026 Sources : Sécurité civile ; Assurance Maladie
 
 ### L'essentiel
 
@@ -43673,6 +43701,12 @@ La prise en charge dépend des garanties souscrites et de l'origine du dommage, 
 Que faire si une vitre cassée menace de tomber dans la rue ?
 
 Éloignez les personnes de la zone exposée sans vous placer sous le vitrage. Prévenez le gestionnaire du bâtiment et les services compétents. Si la chute paraît imminente et menace directement les passants, appelez immédiatement les sapeurs-pompiers depuis un emplacement sûr.
+
+### Sources officielles
+
+- Sécurité civile (ministère de l’Intérieur) — Premiers secours citoyen, références nationales de juillet 2026 : plaies (PDF, p. 43)
+
+- Assurance Maladie — Comment bien soigner une plaie ?
 
 Préparer mon kit dans l'appli gratuite
 

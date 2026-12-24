@@ -47,4 +47,4 @@ site web https://tousprets.fr ; sujets kit-urgence, preparation-aux-crises, secu
 Photos posées, guides sautés, relectures enregistrées, IA utilisées, quotas atteints.
 
 ## Guides sans source officielle (D1), au 24 décembre 2026
-autisme-troubles-cognitifs-evacuation-crise, dialyse-interruption-soins-urgence, emeutes-violences-urbaines-couvre-feu, foule-mouvement-panique-ecrasement, laver-linge-sans-electricite, securiser-portes-fenetres-vitres-brisees
+dialyse-interruption-soins-urgence, emeutes-violences-urbaines-couvre-feu, foule-mouvement-panique-ecrasement, laver-linge-sans-electricite
