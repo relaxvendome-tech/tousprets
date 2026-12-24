@@ -1,0 +1,660 @@
+{
+ "id": "2026-12-24-g",
+ "phrases": [
+  {
+   "slug": "accident-route-que-faire",
+   "phrase": "Si une victime inconsciente respire après un traumatisme, laissez-la sur le dos, surveillez continuellement sa respiration et appliquez les consignes des secours ; en cas de vomissement, tournez-la sur le côté en limitant les mouvements de la colonne vertébrale, et si elle ne respire pas normalement, commencez la RCP et faites chercher un défibrillateur.",
+   "coupee": "Si une victime inconsciente respire après un traumatisme, laissez-la sur le dos. Surveillez continuellement sa respiration et appliquez les consignes des secours. En cas de vomissement, tournez-la sur le côté en limitant les mouvements de la colonne vertébrale. Si elle ne respire pas normalement, commencez la RCP et faites chercher un défibrillateur.",
+   "ia": "step",
+   "relue": true
+  },
+  {
+   "slug": "allaitement-lait-infantile-situation-urgence",
+   "phrase": "Ne fabriquez pas de lait infantile maison, ne remplacez pas une préparation infantile par une boisson végétale ordinaire et n'utilisez pas de lait de vache ou de chèvre ordinaire comme substitut improvisé chez un jeune nourrisson : sollicitez rapidement un pharmacien, un pédiatre ou une sage-femme.",
+   "coupee": "Ne fabriquez pas de lait infantile maison. Ne remplacez pas une préparation infantile par une boisson végétale ordinaire. N’utilisez pas de lait de vache ou de chèvre ordinaire comme substitut chez un jeune nourrisson. Sollicitez rapidement un pharmacien, un pédiatre ou une sage-femme.",
+   "ia": "step",
+   "relue": false
+  },
+  {
+   "slug": "amputation-accidentelle-premiers-secours",
+   "phrase": "Une fois les gestes prioritaires réalisés, recherchez la partie amputée uniquement si cela ne présente aucun danger : placez-la dans un premier sac plastique propre et étanche, puis dans un second contenant rempli de glace ou d'eau glacée, en maintenant une séparation étanche avec le liquide de refroidissement.",
+   "coupee": "Une fois les gestes prioritaires réalisés, recherchez la partie amputée uniquement si cela ne présente aucun danger. Placez-la dans un premier sac plastique propre et étanche. Mettez ensuite ce sac dans un second contenant rempli de glace ou d’eau glacée. Maintenez une séparation étanche avec le liquide de refroidissement.",
+   "ia": "step",
+   "relue": false
+  },
+  {
+   "slug": "anticiper-s-entraider",
+   "phrase": "Les personnes âgées ou handicapées isolées peuvent demander leur inscription au registre communal des personnes vulnérables afin de faciliter leur accompagnement lors de certaines crises ; contactez votre mairie ou votre CCAS pour connaître les modalités locales.",
+   "coupee": "Les personnes âgées ou handicapées isolées peuvent demander leur inscription au registre communal des personnes vulnérables. Cette inscription facilite leur accompagnement lors de certaines crises. Contactez votre mairie ou votre CCAS pour les modalités locales.",
+   "ia": "step",
+   "relue": true
+  },
+  {
+   "slug": "argent-liquide-kit-urgence",
+   "phrase": "Ajoutez un mot dans la pochette étanche indiquant le montant total et la date de la dernière vérification, pour que le contrôle soit traçable et que la somme soit reconstituée sans hésitation après une période de stress.",
+   "coupee": "Ajoutez un mot dans la pochette étanche. Il indique le montant total et la date de la dernière vérification. Le contrôle reste traçable. La somme se reconstitue sans hésitation après une période de stress.",
+   "ia": "step",
+   "relue": true
+  },
+  {
+   "slug": "argent-liquide-kit-urgence",
+   "phrase": "Une étude de la Banque centrale européenne cite un repère d'environ 70 à 100 € par personne, ou de quoi couvrir les besoins essentiels pendant 72 heures, suggéré par les autorités des Pays-Bas, d'Autriche et de Finlande.",
+   "coupee": "Une étude de la Banque centrale européenne cite un repère. Il est d'environ 70 à 100 € par personne. Il couvre les besoins essentiels pendant 72 heures, suggéré par les autorités des Pays-Bas, d'Autriche et de Finlande.",
+   "ia": "step",
+   "relue": false
+  },
+  {
+   "slug": "arret-cardiaque-massage-defibrillateur",
+   "phrase": "Si la victime ne réagit pas et ne respire pas normalement, faites alerter le 15, le 18 ou le 112 et commencez immédiatement les compressions thoraciques : chaque minute de retard réduit fortement les chances de survie.",
+   "coupee": "Si la victime ne réagit pas et ne respire pas normalement, faites alerter le 15, le 18 ou le 112. Commencez immédiatement les compressions thoraciques. Chaque minute de retard réduit fortement les chances de survie.",
+   "ia": "step",
+   "relue": true
+  },
+  {
+   "slug": "autisme-troubles-cognitifs-evacuation-crise",
+   "phrase": "La contention physique improvisée est également à proscrire : elle peut déclencher ou aggraver une crise et expose à un risque de suffocation positionnelle, en particulier si la personne présente une faiblesse du haut du corps.",
+   "coupee": "La contention physique improvisée est également à proscrire. Elle peut déclencher ou aggraver une crise. Elle expose à un risque de suffocation positionnelle. Cela est particulièrement vrai si la personne présente une faiblesse du haut du corps.",
+   "ia": "step",
+   "relue": true
+  },
+  {
+   "slug": "avalanche-prevention-alerte-secours",
+   "phrase": "Une victime d&#x27;avalanche peut être en hypothermie profonde avec une respiration et un pouls très difficiles à percevoir : poursuivez la réanimation jusqu&#x27;à l&#x27;arrivée des secours, en limitant les interruptions des compressions au strict nécessaire, et protégez la victime du froid.",
+   "coupee": "Une victime d'avalanche peut être en hypothermie profonde. Sa respiration et son pouls sont très difficiles à percevoir. Poursuivez la réanimation jusqu'à l'arrivée des secours. Limitez les interruptions des compressions au strict nécessaire. Protégez la victime du froid.",
+   "ia": "step",
+   "relue": true
+  },
+  {
+   "slug": "batterie-externe-station-electrique",
+   "phrase": "En avion, la DGAC et les compagnies limitent généralement les batteries externes au lithium à 100 Wh en cabine, et interdisent leur transport en soute ; vérifiez la capacité en Wh gravée sur l&#x27;appareil avant l&#x27;embarquement.",
+   "coupee": "En avion, la DGAC et les compagnies limitent les batteries externes au lithium à 100 Wh en cabine. Elles interdisent leur transport en soute. Vérifiez la capacité en Wh gravée sur l'appareil avant l'embarquement.",
+   "ia": "step",
+   "relue": false
+  },
+  {
+   "slug": "black-out-immeuble-appartement-que-faire",
+   "phrase": "En revanche, recherchez une solution d’accueil lorsque le logement ne permet plus de satisfaire les besoins vitaux : absence durable d’eau potable, température dangereuse, interruption d’un traitement indispensable ou impossibilité de prendre soin d’une personne dépendante.",
+   "coupee": "En revanche, recherchez une solution d’accueil quand le logement ne permet plus de satisfaire les besoins vitaux. Cela inclut l’absence durable d’eau potable. Ou une température dangereuse. Ou l’interruption d’un traitement indispensable. Ou l’impossibilité de prendre soin d’une personne dépendante.",
+   "ia": "step",
+   "relue": true
+  },
+  {
+   "slug": "black-out-que-faire",
+   "phrase": "Selon le rapport final du panel d'experts européens (20 mars 2026), présenté par RTE, le black-out ibérique n'a pas eu une cause unique, mais plusieurs facteurs combinés : un réglage de la tension insuffisamment efficace, des protections mal paramétrées qui ont déconnecté des moyens de production, et une mauvaise coordination entre les acteurs du système électrique.",
+   "coupee": "Selon le rapport final du panel d'experts européens du 20 mars 2026, présenté par RTE, le black-out ibérique n’a pas eu une cause unique. Plusieurs facteurs combinés en sont à l’origine. Un réglage de la tension insuffisamment efficace. Des protections mal paramétrées qui ont déconnecté des moyens de production. Une mauvaise coordination entre les acteurs du système électrique.",
+   "ia": "step",
+   "relue": true
+  },
+  {
+   "slug": "bloque-ascenseur-que-faire",
+   "phrase": "Si la cabine est immobilisée entre deux niveaux, restez à l&#x27;intérieur et attendez l&#x27;ascensoriste ou les pompiers : le vide sous la cabine donne directement sur la cage et une chute dans ce espace est mortelle.",
+   "coupee": "Si la cabine est immobilisée entre deux niveaux, restez à l'intérieur. Attendez l'ascensoriste ou les pompiers. Le vide sous la cabine donne directement sur la cage. Une chute dans cet espace est mortelle.",
+   "ia": "step",
+   "relue": true
+  },
+  {
+   "slug": "bloque-ascenseur-que-faire",
+   "phrase": "Vérifiez auprès du syndic ou du bailleur que le dispositif d'appel de secours a été adapté et testé : la Fédération des ascenseurs a prévenu qu'à l'arrêt de ce réseau, une personne bloquée qui appuie sur le bouton risque de n'avoir aucune réponse.",
+   "coupee": "Vérifiez auprès du syndic ou du bailleur que le dispositif d'appel de secours a été adapté et testé. La Fédération des ascenseurs a prévenu un risque. À l'arrêt du réseau, une personne bloquée qui appuie sur le bouton n'aura aucune réponse.",
+   "ia": "step",
+   "relue": false
+  },
+  {
+   "slug": "bouteille-gaz-butane-propane-stockage",
+   "phrase": "En pratique, une bouteille de butane de 13 kg non branchée est déjà concernée par cette limite : ne constituez pas de réserve de plusieurs bouteilles de butane dans une cave ou un cellier, et vérifiez auprès de votre bailleur ou syndic les clauses du règlement de copropriété.",
+   "coupee": "En pratique, une bouteille de butane de 13 kg non branchée est déjà concernée par cette limite. Ne constituez pas de réserve de plusieurs bouteilles de butane dans une cave ou un cellier. Vérifiez auprès de votre bailleur ou syndic les clauses du règlement de copropriété.",
+   "ia": "step",
+   "relue": true
+  },
+  {
+   "slug": "brulure-chimique-peau-yeux",
+   "phrase": "Ne tentez pas de rincer la bouche avec un grand volume d&#x27;eau : en cas d&#x27;ingestion de produit moussant ou de solvant, cela peut provoquer une fausse route ; contentez-vous de faire cracher la salive et alertez le centre antipoison.",
+   "coupee": "Ne tentez pas de rincer la bouche avec un grand volume d'eau. En cas d'ingestion de produit moussant ou de solvant, cela peut provoquer une fausse route. Contentez-vous de faire cracher la salive. Alertez ensuite le centre antipoison.",
+   "ia": "step",
+   "relue": false
+  },
+  {
+   "slug": "checklist-kit-urgence-72h",
+   "phrase": "Ajoutez une liste écrite des traitements en cours (nom, dose, fréquence, prescripteur) et, pour les traitements à conservation froide, une pochette isotherme avec pain de glace : une coupure de courant de plus de 24 heures peut rendre un médicament inutilisable.",
+   "coupee": "Ajoutez une liste écrite des traitements en cours. Elle indique le nom, la dose, la fréquence et le prescripteur. Pour les traitements à conservation froide, ajoutez une pochette isotherme avec pain de glace. Une coupure de courant de plus de 24 heures peut rendre un médicament inutilisable.",
+   "ia": "step",
+   "relue": false
+  },
+  {
+   "slug": "chlordecone-antilles-prevention",
+   "phrase": "Pour limiter son exposition à la chlordécone, ne consommez aucun poisson ni crustacé de rivière, respectez les zones d’interdiction de pêche en mer, achetez auprès de vendeurs déclarés et contrôlés, épluchez généreusement les légumes racines en cas de doute et faites analyser gratuitement le sol de votre jardin.",
+   "coupee": "Pour limiter votre exposition à la chlordécone, ne consommez aucun poisson ni crustacé de rivière. Respectez les zones d'interdiction de pêche en mer. Achetez vos produits auprès de vendeurs déclarés et contrôlés. Épluchez généreusement les légumes racines en cas de doute. Faites analyser gratuitement le sol de votre jardin.",
+   "ia": "step",
+   "relue": false
+  },
+  {
+   "slug": "communiquer-sans-reseau",
+   "phrase": "En France, l'iPhone 14 et les modèles suivants ainsi que les Google Pixel depuis le Pixel 9 (sauf 9a) proposent cette fonction, mais il faut être dehors avec une vue dégagée du ciel, et le service est gratuit pour une durée limitée avant facturation.",
+   "coupee": "En France, l'iPhone 14 et les modèles suivants proposent cette fonction. Les Google Pixel depuis le Pixel 9, sauf le 9a, la proposent aussi. Il faut être dehors avec une vue dégagée du ciel. Le service est gratuit pour une durée limitée avant facturation.",
+   "ia": "step",
+   "relue": false
+  },
+  {
+   "slug": "communiquer-sans-reseau",
+   "phrase": "En cas de black-out prolongé, les radioamateurs de l'ADRASEC peuvent établir des liaisons pour le préfet : renseignez-vous sur les fréquences locales avant la crise, car ces réseaux ne sont pas accessibles au public en permanence.",
+   "coupee": "En cas de black-out prolongé, les radioamateurs de l'ADRASEC peuvent établir des liaisons pour le préfet. Renseignez-vous sur les fréquences locales avant la crise. Ces réseaux ne sont pas accessibles au public en permanence.",
+   "ia": "step",
+   "relue": false
+  },
+  {
+   "slug": "confinement-que-faire",
+   "phrase": "Les établissements scolaires mettent en œuvre un plan particulier de mise en sûreté (PPMS) qui prévoit la mise à l'abri des élèves et leur prise en charge jusqu'à la fin de l'alerte : vous exposer à l'extérieur pour les rejoindre les mettrait en danger et encombrerait les accès pour les secours.",
+   "coupee": "Les établissements scolaires mettent en œuvre un PPMS. Ce plan prévoit la mise à l'abri des élèves et leur prise en charge jusqu'à la fin de l'alerte. Vous exposer à l'extérieur pour les rejoindre les mettrait en danger. Cela encombrerait les accès pour les secours.",
+   "ia": "step",
+   "relue": false
+  },
+  {
+   "slug": "confinement-que-faire",
+   "phrase": "Ne sortez pas avant ce signal ou avant une consigne explicite des autorités : un silence après la sirène ne signifie pas que le danger est écarté, et les consignes de fin d'alerte peuvent être diffusées par la radio ou FR-Alert.",
+   "coupee": "Ne sortez pas avant ce signal ou avant une consigne explicite des autorités. Un silence après la sirène ne signifie pas que le danger est écarté. Les consignes de fin d'alerte peuvent être diffusées par la radio ou FR-Alert.",
+   "ia": "step",
+   "relue": false
+  },
+  {
+   "slug": "convulsions-febriles-enfant",
+   "phrase": "Appelez également immédiatement le 15 ou le 112 en cas de première crise dont la nature est incertaine, de difficulté respiratoire, de coloration bleutée, de maladie neurologique connue, de convulsions sans fièvre ou de paralysie après la crise.",
+   "coupee": "Appelez immédiatement le 15 ou le 112 dans ces cas. Appelez en cas de première crise dont la nature est incertaine. Appelez en cas de difficulté respiratoire ou de coloration bleutée. Appelez aussi en cas de maladie neurologique connue, de convulsions sans fièvre ou de paralysie après la crise.",
+   "ia": "step",
+   "relue": false
+  },
+  {
+   "slug": "coup-de-chaleur-insolation",
+   "phrase": "Ne cherchez pas à mesurer la température rectale sur le terrain : le diagnostic de coup de chaleur est clinique, et des troubles neurologiques (confusion, convulsions, coma) associés à une exposition à la chaleur suffisent à déclencher l&#x27;alerte et le refroidissement immédiat.",
+   "coupee": "Ne cherchez pas à mesurer la température rectale sur le terrain. Le diagnostic de coup de chaleur est clinique. Des troubles neurologiques, comme confusion, convulsions ou coma, associés à une exposition à la chaleur suffisent à déclencher l'alerte. Ils déclenchent aussi le refroidissement immédiat.",
+   "ia": "step",
+   "relue": false
+  },
+  {
+   "slug": "couper-gaz-eau-electricite",
+   "phrase": "Même si le disjoncteur se réenclenche, l'eau peut avoir pénétré dans les gaines, les prises ou le tableau : une remise sous tension sans contrôle expose à un risque d'électrocution et d'incendie, et l'assureur peut refuser l'indemnisation si cette vérification n'a pas été faite.",
+   "coupee": "Même si le disjoncteur se réenclenche, l'eau peut avoir pénétré dans les gaines, les prises ou le tableau. Une remise sous tension sans contrôle expose à un risque d'électrocution. Elle expose aussi à un risque d'incendie. L'assureur peut refuser l'indemnisation si cette vérification n'a pas été faite.",
+   "ia": "step",
+   "relue": false
+  },
+  {
+   "slug": "cyberattaque-dangers-vie-sante",
+   "phrase": "Organisez rapidement une solution chez un proche ou dans un lieu d'accueil chauffé si une personne dépendante n'a plus assez d'autonomie électrique, si le logement ne permet plus de garder les occupants au chaud, si l'eau potable manque sans réapprovisionnement possible, ou si un traitement indispensable ne peut plus être pris.",
+   "coupee": "Organisez rapidement une solution chez un proche ou dans un lieu d'accueil chauffé. Cela s'applique si une personne dépendante n'a plus assez d'autonomie électrique. C'est aussi si le logement ne permet plus de garder les occupants au chaud. Ou si l'eau potable manque sans réapprovisionnement possible, ou si un traitement indispensable ne peut plus être pris.",
+   "ia": "step",
+   "relue": false
+  },
+  {
+   "slug": "cyberattaque-massive-scenario-heure-par-heure",
+   "phrase": "Les différences entre foyers deviennent nettes : un appartement bien isolé entouré de voisins tient mieux qu'une maison mal isolée tout électrique ; une maison avec un poêle à bois sûr tient mieux qu'un immeuble dépendant du chauffage collectif.",
+   "coupee": "Les différences entre foyers deviennent nettes. Un appartement bien isolé entouré de voisins tient mieux qu'une maison mal isolée tout électrique. Une maison avec un poêle à bois sûr tient mieux qu'un immeuble dépendant du chauffage collectif.",
+   "ia": "step",
+   "relue": false
+  },
+  {
+   "slug": "cyberattaque-massive-scenario-heure-par-heure",
+   "phrase": "En décembre 2015, une attaque contre des distributeurs d’électricité d’Europe de l’Est a privé environ 225 000 clients de courant pendant une à six heures, puis le réseau a fonctionné en mode dégradé pendant des semaines.",
+   "coupee": "En décembre 2015, une attaque contre des distributeurs d'électricité d'Europe de l'Est a privé environ 225 000 clients de courant. Cela a duré pendant une à six heures. Puis le réseau a fonctionné en mode dégradé pendant des semaines.",
+   "ia": "step",
+   "relue": false
+  },
+  {
+   "slug": "cyberattaque-que-faire",
+   "phrase": "Pour certaines arnaques sur internet, la plainte se dépose en ligne avec le service THESEE du ministère de l’Intérieur ; sinon, au commissariat ou à la gendarmerie, qui doivent la recevoir ; conservez tous les éléments (messages de rançon, captures d&#x27;écran, identifiants de transaction) pour appuyer la procédure.",
+   "coupee": "Pour certaines arnaques sur internet, la plainte se dépose en ligne avec le service THESEE. Ce service appartient au ministère de l'Intérieur. Sinon, déposez plainte au commissariat ou à la gendarmerie, qui doivent la recevoir. Conservez tous les éléments pour appuyer la procédure : messages de rançon, captures d'écran, identifiants de transaction.",
+   "ia": "step",
+   "relue": false
+  }
+ ],
+ "refus": [
+  {
+   "ia": "step",
+   "slug": "accident-baignade-electrique-eau-inondee",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "ia": "step",
+   "slug": "accident-ecrasement-ensevelissement",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "ia": "step",
+   "slug": "accident-ecrasement-ensevelissement",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "ia": "step",
+   "slug": "accident-ecrasement-ensevelissement",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "ia": "step",
+   "slug": "accident-industriel-nuage-toxique",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "ia": "step",
+   "slug": "accident-nucleaire-iode",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "ia": "step",
+   "slug": "accident-nucleaire-iode",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "ia": "step",
+   "slug": "accident-nucleaire-iode",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "ia": "step",
+   "slug": "accident-route-que-faire",
+   "raison": "mot clé changé (si) s'il,sauf / sauf,si",
+   "coupee": "En cas d’accident de voiture, protégez les lieux. Utilisez feux de détresse, gilet et abri pour personnes valides. Alertez le 112 ou le 18 si des blessés sont présents. Secourez les victimes sans les déplacer, sauf danger immédiat."
+  },
+  {
+   "ia": "step",
+   "slug": "accident-route-que-faire",
+   "raison": "mot clé changé (ne) ne,pas,sans / aucun,ne,ne,pas",
+   "coupee": "Placez le triangle de présignalisation à au moins 30 mètres en amont du véhicule immobilisé. Faites-le seulement si l’opération ne présente aucun danger. Sur autoroute, ne vous exposez pas au trafic pour l’installer."
+  },
+  {
+   "ia": "step",
+   "slug": "aides-financieres-sociales-apres-catastrophe",
+   "raison": "mot clé changé (si) si / si,si",
+   "coupee": "En cas de catastrophe naturelle reconnue par arrêté interministériel, déclarez le sinistre à l’assurance. Faites-le dès que vous connaissez le sinistre. Le délai maximum est de trente jours après publication de l’arrêté. Ce délai a été porté à 30 jours par la loi n° 2021-1837 du 28 décembre 2021, applicable depuis le 1er janvier 2023."
+  },
+  {
+   "ia": "step",
+   "slug": "alimentation-equilibree-reserves-longue-duree",
+   "raison": "mots ajoutés : suive, consi",
+   "coupee": "Pour les réserves de longue durée, privilégiez les protéines végétales. Limitez la charcuterie à 150 g par semaine chez l’adulte. Limitez les viandes hors volaille à 500 g par semaine chez l’adulte. Ces consignes suivent les repères du PNNS 4."
+  },
+  {
+   "ia": "step",
+   "slug": "amputation-accidentelle-premiers-secours",
+   "raison": "mot clé changé (ne) jamais,ne,pas / jamais,ne,ne,pas",
+   "coupee": "Lorsque l’amputation concerne un membre, un garrot peut être nécessaire. C’est le cas si l’hémorragie grave ne peut pas être maîtrisée par compression directe. Placez le garrot entre la plaie et le cœur, à distance de la blessure. Ne le placez jamais sur une articulation, serrez jusqu’à l’arrêt du saignement et notez l’heure de pose."
+  },
+  {
+   "ia": "step",
+   "slug": "archives-urgence-cartes-documents-hors-ligne",
+   "raison": "chiffres changés",
+   "coupee": "Ajoutez une fiche réflexe en tête du dossier. Elle liste les numéros utiles, la mutuelle, le médecin et la pharmacie. Tout membre du foyer ou un voisin peut agir sans fouiller les archives."
+  },
+  {
+   "ia": "step",
+   "slug": "argent-liquide-kit-urgence",
+   "raison": "mots perdus : fisca, princ, domic, franc",
+   "coupee": "Il n'existe pas de plafond légal pour conserver des espèces chez soi. Les articles L. 112-6 et D. 112-3 du Code monétaire et financier s'appliquent. Ils limitent à 1 000 € les paiements en espèces d'un particulier à un professionnel."
+  },
+  {
+   "ia": "step",
+   "slug": "arnaque-kit-urgence-gratuit",
+   "raison": "mots ajoutés : garde, requi",
+   "coupee": "Conservez le SMS ou l'e-mail frauduleux. Gardez la capture d'écran, le numéro expéditeur, l'adresse du site, la date et l'heure. Ces éléments sont demandés par la banque pour contester les débits. Ils sont aussi requis par les enquêteurs en cas de plainte."
+  },
+  {
+   "ia": "step",
+   "slug": "arnaques-depannage-apres-sinistre",
+   "raison": "mots perdus : sous, princ, reser",
+   "coupee": "Pour un contrat de prestation de services non urgente conclu à distance ou hors établissement, le consommateur bénéficie d’un délai de rétractation. Ce délai est de 14 jours calendaires à compter de la conclusion du contrat. Des exceptions sont prévues par le Code de la consommation."
+  },
+  {
+   "ia": "step",
+   "slug": "black-out-que-faire",
+   "raison": "mots ajoutés : inclu, cause",
+   "coupee": "Lors d'un black-out, coupez immédiatement les appareils sensibles au disjoncteur. Cela inclut l’ordinateur, la télévision et le chauffage électrique. La remise sous tension peut provoquer des surtensions. Elle peut aussi causer des pics de consommation. Ces pics prolongent ou aggravent la panne."
+  },
+  {
+   "ia": "step",
+   "slug": "black-out-que-faire",
+   "raison": "mot clé changé (ne) ne,ni,ni / ne,ne,pas,pas",
+   "coupee": "Le dispositif « Patient à haut risque vital » de l’ARS ne garantit pas d’alimentation électrique permanente. Il ne garantit pas non plus d’intervention immédiate. Toute personne sous oxygène ou ventilation à domicile doit organiser une solution de secours à l’avance. Elle doit le faire avec son médecin et son prestataire. Cette solution doit être adaptée à son traitement et à son matériel."
+  },
+  {
+   "ia": "step",
+   "slug": "black-out-tempetes-retour-experience-etats-unis",
+   "raison": "mot clé changé (si) si / si,si",
+   "coupee": "Le 6 septembre 2021, le ministère de la Santé de Louisiane signale 141 passages aux urgences. Ces passages sont pour intoxication au monoxyde de carbone en une semaine. Ils concernent quatre régions sanitaires. Le ministère signale aussi quatre décès liés à ce gaz. Ces décès sont survenus depuis le passage d’Ida."
+  },
+  {
+   "ia": "step",
+   "slug": "black-out-tempetes-retour-experience-etats-unis",
+   "raison": "mots ajoutés : inclu, trait, etudi",
+   "coupee": "Une étude publiée en 2025 analyse les recours aux urgences de Houston pendant cette crise. Elle étudie notamment les pathologies liées à la chaleur. Elle traite aussi des intoxications au monoxyde de carbone. Elle inclut les besoins de dialyse et le renouvellement des médicaments."
+  },
+  {
+   "ia": "step",
+   "slug": "black-out-tempetes-retour-experience-etats-unis",
+   "raison": "mot clé changé (si) seulement,si / seulement,si,si",
+   "coupee": "Si vous avez des maux de tête, nausées, vertiges ou malaises, une intoxication au monoxyde de carbone est possible. Sortez immédiatement à l'air libre. Aérez et arrêtez les appareils seulement si cela ne retarde pas l'évacuation. Cela ne doit présenter aucun danger. Alertez les secours depuis l'extérieur."
+  },
+  {
+   "ia": "step",
+   "slug": "blessure-oeil-corps-etranger",
+   "raison": "chiffres changés",
+   "coupee": "Une blessure pénétrante, une baisse soudaine de la vision ou une projection corrosive nécessite une prise en charge urgente. Composez le 15, le 18 ou le 112. Vous pouvez envoyer un SMS au 114 si vous êtes sourd ou malentendant. Utilisez aussi le 114 si parler vous mettrait en danger."
+  },
+  {
+   "ia": "step",
+   "slug": "blessure-oeil-corps-etranger",
+   "raison": "mot clé changé (ne) sans / ne,pas",
+   "coupee": "Une projection chimique nécessite une conduite différente. En l'absence de blessure pénétrante, commencez immédiatement un rinçage abondant. Ce rinçage doit durer au moins quinze minutes. Ne attendez pas l'avis médical pour le faire. Obtenez ensuite une prise en charge ophtalmologique urgente. Alertez les secours en même temps."
+  },
+  {
+   "ia": "step",
+   "slug": "bloque-ascenseur-que-faire",
+   "raison": "mots ajoutés : pouve, faire",
+   "coupee": "En l’absence de réseau de votre opérateur, le 112 peut toutefois être composé. Vous pouvez le faire depuis un téléphone verrouillé équipé d’une carte SIM. Il ne fonctionnera que si au moins un réseau mobile est capté dans la cabine."
+  },
+  {
+   "ia": "step",
+   "slug": "bloque-ascenseur-que-faire",
+   "raison": "mot clé changé (ne) pas / ne,pas",
+   "coupee": "En cas d'incendie, de séisme, d'orage violent ou de coupure de courant annoncée, prenez l'escalier. Ne l'utilisez pas s'il est enfumé. En cas de séisme, attendez la fin des secousses pour prendre l'escalier. Une cabine peut s'arrêter entre deux étages ou à l'étage du feu."
+  },
+  {
+   "ia": "step",
+   "slug": "bombe-lacrymogene-loi-legitime-defense",
+   "raison": "mots ajoutés : secon, premi",
+   "coupee": "La loi présume la légitime défense dans deux cas. Le premier cas est de repousser la nuit une personne entrée par effraction, violence ou ruse dans un lieu habité. Le second cas est de se défendre contre un vol ou un pillage commis avec violence."
+  },
+  {
+   "ia": "step",
+   "slug": "botulisme-conserves-maison-prevention",
+   "raison": "mots ajoutés : urgen, utili",
+   "coupee": "Une vision double, une difficulté à avaler ou une faiblesse musculaire après un repas impose d'appeler immédiatement les urgences. Appelez le 15, le 18 ou le 112. Si vous êtes sourd, malentendant ou si parler vous mettrait en danger, utilisez le 114 par SMS."
+  },
+  {
+   "ia": "step",
+   "slug": "botulisme-conserves-maison-prevention",
+   "raison": "mot clé changé (temps) apres,pendant / apres,apres,pendant",
+   "coupee": "Les symptômes apparaissent généralement 12 à 72 heures après l'ingestion. Ils peuvent se manifester jusqu'à 10 jours après l'ingestion. Surveillez toute personne ayant consommé l'aliment suspect pendant cette période. Signalez cette consommation lors de toute consultation."
+  },
+  {
+   "ia": "step",
+   "slug": "bouteille-gaz-butane-propane-stockage",
+   "raison": "mot clé changé (ne) ne,pas,pas,sans / ne,pas,pas,pas,sans",
+   "coupee": "Si la fuite est importante, n'entrez pas. Si vous ne pouvez pas atteindre le robinet sans vous exposer, n'entrez pas. Faites évacuer l'immeuble dans ces cas. Le gaz, plus lourd que l'air, s'accumule dans les parties basses. Une étincelle peut suffire."
+  },
+  {
+   "ia": "step",
+   "slug": "cable-electrique-tombe-sol-danger",
+   "raison": "chiffres changés",
+   "coupee": "Si le câble représente une menace immédiate pour des personnes, contactez les sapeurs-pompiers. C'est notamment le cas s'il se trouve sur une chaussée fréquentée. C'est aussi le cas si un véhicule est en contact avec lui. C'est aussi le cas si une personne est blessée. Vous pouvez aussi appeler le numéro d'urgence européen au 112."
+  },
+  {
+   "ia": "step",
+   "slug": "camping-inondation-tempete-evacuation",
+   "raison": "mots perdus : notam, prevu",
+   "coupee": "Les terrains soumis aux prescriptions particulières de sécurité du Code de l'environnement ont des obligations. Ils doivent remettre aux occupants des consignes de sécurité dès leur arrivée. Ils doivent afficher les informations adaptées aux risques. Ils doivent tenir leur cahier des prescriptions de sécurité à disposition du public."
+  },
+  {
+   "ia": "step",
+   "slug": "canicule-que-faire",
+   "raison": "mots ajoutés : obser, surve",
+   "coupee": "Le coup de chaleur se reconnaît à une température corporelle élevée. On observe aussi une peau chaude, sèche ou non, des maux de tête. Une confusion ou perte de connaissance peut survenir. Refroidissez immédiatement la victime avec des linges humides. Ventilez-la et appelez le 15 sans attendre."
+  },
+  {
+   "ia": "step",
+   "slug": "canicule-que-faire",
+   "raison": "mots ajoutés : chauf, vrai, devie",
+   "coupee": "Dans un véhicule stationné au soleil, l'habitacle chauffe très vite. La température devient dangereuse en quelques minutes. Ceci est vrai même avec une vitre entrouverte. Si vous voyez un enfant seul dans une voiture par forte chaleur, appelez immédiatement le 112. Suivez les instructions des secours pour le sortir au plus vite."
+  },
+  {
+   "ia": "step",
+   "slug": "catastrophe-etranger-francais-ariane",
+   "raison": "mot clé changé (temps) apres / apres,d'abord",
+   "coupee": "Lorsqu’un proche resté en France ne parvient plus à contacter un voyageur après une catastrophe, il peut agir. Il vérifie d'abord les informations disponibles sur France Diplomatie. Il tente ensuite de joindre l'établissement où la personne devait séjourner."
+  },
+  {
+   "ia": "step",
+   "slug": "catastrophe-naturelle-assurance-indemnisation",
+   "raison": "mot clé changé (si) s'il,si / si",
+   "coupee": "Ce délai est fixé par l'article L. 125-2 du Code des assurances. Passé ce délai, l'assureur ne peut opposer une déchéance. Cela n'est possible que si le contrat la prévoit. L'assureur doit aussi prouver que le retard lui a causé un préjudice. La déchéance est exclue en cas fortuit ou de force majeure."
+  },
+  {
+   "ia": "step",
+   "slug": "catastrophe-naturelle-assurance-indemnisation",
+   "raison": "mot clé changé (si) si / s'il,si",
+   "coupee": "L'assureur dispose d'un mois pour agir. Ce délai commence à compter de la réception de la déclaration. Il commence aussi à compter de la publication de l'arrêté si celle-ci est postérieure. L'assureur informe alors l'assuré des modalités de mobilisation des garanties. Il peut ordonner une expertise s'il l'estime nécessaire."
+  },
+  {
+   "ia": "step",
+   "slug": "catastrophe-naturelle-assurance-indemnisation",
+   "raison": "mots ajoutés : appli, monta, attei",
+   "coupee": "Pour la garantie CatNat, la franchise légale est fixée par les clauses types du Code des assurances. Ces clauses sont dans l'annexe I à l'article A. 125-1. Elle est de 380 € pour les biens à usage d'habitation. Elle atteint 1 520 € pour les dommages liés à la sécheresse-réhydratation des sols. Pour les biens professionnels, la franchise est de 10 % des dommages. Elle a un minimum de 1 140 €. Ce montant s'applique sauf franchise contractuelle plus élevée."
+  },
+  {
+   "ia": "step",
+   "slug": "checklist-kit-urgence-72h",
+   "raison": "mot clé changé (ne) ni,pas / ne,ni,pas",
+   "coupee": "Ce volume couvre la boisson, soit 2 L par jour. Il ne prend pas en compte l'hygiène ni la préparation des repas. Pour une autonomie réelle, prévoyez 2 litres supplémentaires par personne et par jour. Ce supplément est nécessaire si vous devez vous laver ou cuisiner. Cela représente 12 litres par personne pour 72 heures dans ce cas."
+  },
+  {
+   "ia": "step",
+   "slug": "checklist-kit-urgence-72h",
+   "raison": "longueur",
+   "coupee": "Prévoyez de l'eau potable, soit 6 litres par personne. Ajoutez de la nourriture qui ne nécessite pas de cuisson. Emportez une radio à piles, une lampe et des piles de rechange. N'oubliez pas une trousse de premiers secours et vos médicaments. Prenez un chargeur de téléphone, de l'argent liquide. Ajoutez des photocopies de vos papiers et un double des clés. Prévoyez également des vêtements chauds."
+  },
+  {
+   "ia": "step",
+   "slug": "checklist-sac-evacuation",
+   "raison": "mots ajoutés : ajout, prevo, range",
+   "coupee": "Dans votre sac d'évacuation, rangez vos médicaments et ordonnances. Ajoutez les copies de vos papiers et de l'argent liquide. Mettez une lampe, une radio, votre téléphone et son chargeur. Prévoyez de l'eau pour la route, au moins 1,5 L par personne. Ajoutez des aliments sans cuisson et des vêtements chauds."
+  },
+  {
+   "ia": "step",
+   "slug": "cheminee-poele-tirage-feu-conduit",
+   "raison": "mots ajoutés : avoir, lieu",
+   "coupee": "L'article R1331-71 impose ce ramonage annuel. Certains arrêtés préfectoraux ou règlements sanitaires départementaux imposent deux passages par an. L'un de ces passages doit avoir lieu pendant la période de chauffe. Vérifiez l'arrêté applicable à votre commune. En cas de défaut d'entretien, l'assureur peut refuser l'indemnisation."
+  },
+  {
+   "ia": "step",
+   "slug": "choc-anaphylactique-adrenaline",
+   "raison": "mot clé changé (ne)  / ne,pas",
+   "coupee": "Vérifiez que les deux stylos sont présents dans la trousse. Assurez-vous qu'ils ne sont pas périmés. Un seul stylo en réserve est insuffisant. La seconde dose peut être nécessaire avant l'arrivée des secours. Un stylo périmé peut être moins efficace."
+  },
+  {
+   "ia": "step",
+   "slug": "commerce-tpe-coupure-prolongee-preparer",
+   "raison": "mot clé changé (temps)  / d'abord",
+   "coupee": "Identifiez d'abord les activités qui ne peuvent pas s'arrêter. Prévoyez pour chacune une solution sans électricité ni internet. Prévoyez des sauvegardes hors ligne et une caisse papier. Prévoyez un fond de caisse en espèces. Établissez une procédure d'arrêt des machines. Prévoyez un plan pour les produits frais."
+  },
+  {
+   "ia": "step",
+   "slug": "commerce-tpe-coupure-prolongee-preparer",
+   "raison": "mot clé changé (ne) ne,pas / ne,pas,pas",
+   "coupee": "En principe, un paiement en espèces ne peut pas être refusé. Le refus est passible d'une amende de 150 €. Des exceptions existent cependant. C'est le cas si vous n'avez pas de monnaie quand l'appoint est exigé. C'est aussi le cas pour un paiement de plus de 50 pièces."
+  },
+  {
+   "ia": "step",
+   "slug": "communiquer-sans-reseau",
+   "raison": "mots ajoutés : appli, cepen, frequ",
+   "coupee": "L'Arcep fixe la bande autorisée à 446,0-446,2 MHz. La puissance est limitée à 0,5 W. L'antenne doit être fixe et non démontable. Un appareil dépassant ces limites n'est pas autorisé sur cette bande. Cela s'applique même aux radioamateurs. Leur licence ouvre cependant d'autres bandes de fréquence."
+  },
+  {
+   "ia": "step",
+   "slug": "convulsions-febriles-enfant",
+   "raison": "mot clé changé (si) a moins,si,si / a moins,si,si,si",
+   "coupee": "L’Assurance maladie recommande un appel immédiat dans certains cas. Appelez si l’enfant a moins de 1 an ou plus de 5 ans. Appelez si les convulsions durent au moins 15 minutes. Appelez si elles se répètent dans les 24 heures ou touchent un seul côté du corps."
+  },
+  {
+   "ia": "step",
+   "slug": "coupure-eau-que-faire",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "ia": "step",
+   "slug": "coupure-eau-que-faire",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "ia": "step",
+   "slug": "coupure-electricite-que-faire",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "ia": "step",
+   "slug": "coupure-electricite-que-faire",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "ia": "step",
+   "slug": "coupure-electricite-que-faire",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "ia": "step",
+   "slug": "crise-asthme-difficulte-respiratoire",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "ia": "step",
+   "slug": "crise-asthme-difficulte-respiratoire",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "ia": "step",
+   "slug": "crise-asthme-difficulte-respiratoire",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "ia": "step",
+   "slug": "crise-asthme-difficulte-respiratoire",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "ia": "step",
+   "slug": "crise-epilepsie-convulsions",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "ia": "step",
+   "slug": "crise-epilepsie-convulsions",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "ia": "step",
+   "slug": "crise-humanitaire-eau-hygiene-cholera",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "ia": "step",
+   "slug": "cueillette-plantes-champignons-intoxication",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "ia": "step",
+   "slug": "cueillette-plantes-champignons-intoxication",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "ia": "step",
+   "slug": "cuisson-economie-eau-combustible",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "ia": "step",
+   "slug": "cyberattaque-banque-que-faire-se-preparer",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "ia": "step",
+   "slug": "cyberattaque-dangers-vie-sante",
+   "raison": "mot clé changé (si) a condition,si / si",
+   "coupee": "Pour un traitement chronique, si votre ordonnance renouvelable a expiré, le pharmacien peut délivrer le traitement à titre exceptionnel. Il le fait par périodes d'un mois, dans la limite de trois mois maximum. L'ordonnance devait couvrir au moins trois mois. La première délivrance doit avoir lieu dans le mois après expiration."
+  },
+  {
+   "ia": "step",
+   "slug": "cyberattaque-dangers-vie-sante",
+   "raison": "mots ajoutés : inclu, pouve",
+   "coupee": "Évitez les activités à risque tant que la situation n'est pas revenue à la normale. Ces activités incluent le bricolage dangereux, les travaux en hauteur ou la randonnée isolée. Repérez à l'avance la caserne de pompiers, la gendarmerie ou la mairie les plus proches. Vous pouvez vous y rendre pour donner l'alerte."
+  },
+  {
+   "ia": "step",
+   "slug": "cyberattaque-distributeurs-supermarches-essence",
+   "raison": "mots ajoutés : pouve, faire",
+   "coupee": "Si un appel d'urgence ne passe pas, essayez le 112. Il peut utiliser un autre réseau mobile disponible, sans garantie si aucun réseau ne fonctionne. Vous pouvez aussi utiliser un autre téléphone, un autre opérateur ou un endroit mieux couvert. Vous pouvez aussi faire passer l'alerte par un voisin."
+  },
+  {
+   "ia": "step",
+   "slug": "cyberattaque-massive-scenario-heure-par-heure",
+   "raison": "mots ajoutés : subsi, cepen",
+   "coupee": "Une grande partie des services peut avoir retrouvé un fonctionnement habituel. Des perturbations résiduelles subsistent cependant. Les retards de soins peuvent durer des mois. Les dossiers administratifs et les sinistres s'accumulent. Certaines personnes gardent des troubles du sommeil, de l'anxiété et des difficultés financières."
+  },
+  {
+   "ia": "step",
+   "slug": "cyberattaque-que-faire",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "ia": "step",
+   "slug": "cyclone-que-faire",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "ia": "step",
+   "slug": "dangers-cyberattaques-consequences",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "ia": "step",
+   "slug": "dates-peremption-dlc-ddm-stock-alimentaire",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "ia": "step",
+   "slug": "dates-peremption-dlc-ddm-stock-alimentaire",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "ia": "step",
+   "slug": "dechets-menagers-interruption-collecte",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "ia": "step",
+   "slug": "dechets-menagers-interruption-collecte",
+   "raison": "sans réponse",
+   "coupee": ""
+  },
+  {
+   "ia": "step",
+   "slug": "dechets-menagers-interruption-collecte",
+   "raison": "sans réponse",
+   "coupee": ""
+  }
+ ]
+}
