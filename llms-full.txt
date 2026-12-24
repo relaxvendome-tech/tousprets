@@ -6554,7 +6554,7 @@ Préparer mon kit dans l'appli gratuite
 ## Inondation ou tempête au camping : comment réagir ?
 URL : https://tousprets.fr/camping-inondation-tempete-evacuation.html · Rubrique : Catastrophes naturelles · Mis à jour : 2026-12-16
 
-En cas d’inondation au camping, rejoignez immédiatement un point haut accessible sans traverser l’eau ; face à une tempête ou à un orage violent, gagnez un bâtiment en dur situé hors de la zone inondable. Suivez les consignes du gestionnaire et des autorités, abandonnez votre matériel si nécessaire et ne prenez pas votre véhicule pendant le phénomène. Si vous êtes bloqué ou directement menacé, appelez le 18 ou le 112.
+En cas d’inondation au camping, rejoignez immédiatement un point haut accessible sans traverser l’eau ; face à une tempête ou à un orage violent, gagnez un bâtiment en dur situé hors de la zone inondable. Si vous êtes bloqué ou directement menacé, appelez le 18 ou le 112.
 
 Mis à jour le 16 décembre 2026 Lecture : 8 min Sources : Ministère de la Transition écologique, Sécurité civile, DREAL Provence-Alpes-Côte d’Azur, Géorisques, Météo-France, Service Public, Légifrance
 
@@ -6583,6 +6583,8 @@ Mis à jour le 16 décembre 2026 Lecture : 8 min Sources : Ministère de la Tran
 - Ne retournez pas chercher vos affaires pendant l’évacuation.
 
 Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+Bon à savoir. Suivez les consignes du gestionnaire et des autorités, abandonnez votre matériel si nécessaire et ne prenez pas votre véhicule pendant le phénomène.
 
 ### Pourquoi les campeurs sont-ils particulièrement exposés aux intempéries ?
 
@@ -7724,7 +7726,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire si le poids de la neige menace la toiture de ma maison ?
 URL : https://tousprets.fr/poids-neige-toiture-danger.html · Rubrique : Catastrophes naturelles · Mis à jour : 2026-12-17
 
-La neige humide ou mouillée est très lourde et peut faire céder une toiture. Ne montez jamais sur le toit : les chutes de hauteur sont la deuxième cause d’accidents mortels liés au travail, après le risque routier. Devant tout changement inhabituel sous la toiture, quittez les pièces concernées et faites vérifier par un professionnel ; en cas de danger d’effondrement, appelez le 18 ou le 112. Faites déneiger par un professionnel équipé.
+La neige humide ou mouillée est très lourde et peut faire céder une toiture. Devant tout changement inhabituel sous la toiture, quittez les pièces concernées et faites vérifier par un professionnel ; en cas de danger d’effondrement, appelez le 18 ou le 112.
 
 Mis à jour le 17 décembre 2026 Sources : Météo-France ; Géorisques ; INRS ; MSA ; service-public.gouv.fr ; Eurocode 1 (NF EN 1991-1-3) ; protection de la population suisse (source étrangère)
 
@@ -9093,7 +9095,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire en cas de pic de pollution de l'air ?
 URL : https://tousprets.fr/pollution-air-pic-pollution-que-faire.html · Rubrique : Risques technologiques et menaces · Mis à jour : 2026-12-08
 
-Lors d'un épisode de pollution atmosphérique, adaptez vos activités physiques et vos déplacements aux recommandations sanitaires locales. Les personnes vulnérables doivent être particulièrement attentives aux symptômes respiratoires ou cardiaques. Continuez à aérer votre logement, évitez les sources de pollution intérieure et consultez les informations diffusées par les autorités compétentes. Aérez tôt le matin ou tard le soir, lorsque les concentrations de polluants sont les plus basses : l'aération reste recommandée pour évacuer les polluants intérieurs (COV, humidité), même pendant un pic extérieur.
+Lors d'un épisode de pollution atmosphérique, adaptez vos activités physiques et vos déplacements aux recommandations sanitaires locales. Les personnes vulnérables doivent être particulièrement attentives aux symptômes respiratoires ou cardiaques. Continuez à aérer votre logement, évitez les sources de pollution intérieure et consultez les informations diffusées par les autorités compétentes.
 
 Mis à jour le 8 décembre 2026 Sources : Ministère chargé de la Santé ; Ministère chargé de la Transition écologique ; Santé publique France ; Associations agréées de surveillance de la qualité de l'air
 
@@ -9120,6 +9122,8 @@ Mis à jour le 8 décembre 2026 Sources : Ministère chargé de la Santé ; Mini
 - Ne supprimez pas systématiquement l'aération du logement
 
 Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+Bon à savoir. Aérez tôt le matin ou tard le soir, lorsque les concentrations de polluants sont les plus basses : l'aération reste recommandée pour évacuer les polluants intérieurs (COV, humidité), même pendant un pic extérieur.
 
 ### Qu'est-ce qu'un épisode de pollution atmosphérique ?
 
@@ -9769,7 +9773,7 @@ Préparer mon kit dans l'appli gratuite
 ## Comment se protéger lors d'un mouvement de foule ou d'une compression dangereuse ?
 URL : https://tousprets.fr/foule-mouvement-panique-ecrasement.html · Rubrique : Risques technologiques et menaces · Mis à jour : 2026-12-08
 
-Dans une foule devenue dangereusement dense, évitez de pousser, protégez votre espace respiratoire et recherchez progressivement une zone moins encombrée lorsque cela est possible. Respectez les instructions des agents de sécurité. En présence de victimes ou d'un danger immédiat, appelez le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+Dans une foule devenue dangereusement dense, évitez de pousser, protégez votre espace respiratoire et recherchez progressivement une zone moins encombrée lorsque cela est possible. Respectez les instructions des agents de sécurité. En présence de victimes ou d'un danger immédiat, appelez le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 8 décembre 2026 Sources : Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises ; Préfecture de police ; Société française de médecine d'urgence ; recommandations générales PSC
 
@@ -11704,7 +11708,7 @@ Préparer mon kit dans l'appli gratuite
 ## Coupure d'eau : que faire ?
 URL : https://tousprets.fr/coupure-eau-que-faire.html · Rubrique : Pannes et coupures · Mis à jour : 2026-12-23
 
-Vérifiez d'abord si vos voisins sont aussi privés d'eau, puis consultez le site ou le numéro d'urgence de votre service des eaux, indiqué sur la facture. Gardez votre réserve pour boire et cuisiner : au moins 6 litres par personne pour 3 jours. Si la coupure se prolonge, renseignez-vous auprès de la mairie ou du service des eaux : une distribution en bouteilles ou par citernes peut être organisée.
+Vérifiez d'abord si vos voisins sont aussi privés d'eau, puis consultez le site ou le numéro d'urgence de votre service des eaux, indiqué sur la facture. Gardez votre réserve pour boire et cuisiner : au moins 6 litres par personne pour 3 jours.
 
 Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
@@ -11739,6 +11743,8 @@ Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 - Ne pas reprendre l'eau du robinet avant la levée officielle de l'avis.
 
 Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+Bon à savoir. Si la coupure se prolonge, renseignez-vous auprès de la mairie ou du service des eaux : une distribution en bouteilles ou par citernes peut être organisée.
 
 ### Coupure annoncée : remplissez vos réserves
 
@@ -12927,7 +12933,7 @@ Préparer mon kit dans l'appli gratuite
 ## Bloqué dans un ascenseur : que faire ?
 URL : https://tousprets.fr/bloque-ascenseur-que-faire.html · Rubrique : Pannes et coupures · Mis à jour : 2026-12-16
 
-Appuyez quelques secondes sur le bouton d'alarme marqué d'une cloche jaune : il relie la cabine à un centre d'assistance. Ne forcez jamais les portes et ne sortez pas seul si la cabine est entre deux étages. Si la cabine est immobilisée entre deux niveaux, restez à l'intérieur et attendez l'ascensoriste ou les pompiers : le vide sous la cabine donne directement sur la cage et une chute dans cet espace est mortelle. Restez calme, l'air se renouvelle. Si personne ne répond après quelques minutes, ou en cas de malaise, appelez le 112.
+Appuyez quelques secondes sur le bouton d'alarme marqué d'une cloche jaune : il relie la cabine à un centre d'assistance. Ne forcez jamais les portes et ne sortez pas seul si la cabine est entre deux étages. Si personne ne répond après quelques minutes, ou en cas de malaise, appelez le 112.
 
 Par l’éditeur de Tous prêts · Mis à jour le 16 décembre 2026
 
@@ -12962,6 +12968,8 @@ Par l’éditeur de Tous prêts · Mis à jour le 16 décembre 2026
 - Ne pas sauter ou secouer la cabine pour la relancer.
 
 Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+Bon à savoir. Si la cabine est immobilisée entre deux niveaux, restez à l'intérieur et attendez l'ascensoriste ou les pompiers : le vide sous la cabine donne directement sur la cage et une chute dans cet espace est mortelle. Restez calme, l'air se renouvelle.
 
 ### Les 6 bons réflexes
 
@@ -13554,7 +13562,7 @@ Préparer mon kit dans l'appli gratuite
 ## Cyberattaque de votre banque : que faire et comment s’y préparer ?
 URL : https://tousprets.fr/cyberattaque-banque-que-faire-se-preparer.html · Rubrique : Pannes et coupures · Mis à jour : 2026-12-23
 
-Une cyberattaque contre une banque bloque le plus souvent l’accès à vos comptes pendant quelques heures ou quelques jours ; elle ne fait pas disparaître votre argent. Vérifiez l’information par un canal officiel, essayez votre carte physique, payez en espèces si besoin et ne validez rien à la demande d’un appelant. Pour vous préparer : un peu de liquide, un second moyen de paiement et vos numéros utiles sur papier.
+Une cyberattaque contre une banque bloque le plus souvent l’accès à vos comptes pendant quelques heures ou quelques jours ; elle ne fait pas disparaître votre argent. Vérifiez l’information par un canal officiel, essayez votre carte physique, payez en espèces si besoin et ne validez rien à la demande d’un appelant.
 
 Mis à jour le 23 décembre 2026 Sources : Banque centrale européenne ; Banque de France ; ministère de l’Économie (garantie des dépôts, opposition, vérification du bénéficiaire) ; DGFiP ; Service Public ; Code monétaire et financier (articles L133-18 à L133-24) ; communiqués de La Poste et du Crédit Mutuel Arkéa
 
@@ -13583,6 +13591,8 @@ Mis à jour le 23 décembre 2026 Sources : Banque centrale européenne ; Banque 
 - Ne vous précipitez pas au distributeur pour vider votre compte
 
 Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+Bon à savoir. Pour vous préparer : un peu de liquide, un second moyen de paiement et vos numéros utiles sur papier.
 
 ### Votre argent est-il en danger ?
 
@@ -14645,7 +14655,7 @@ Préparer mon kit dans l'appli gratuite
 ## Couper le gaz, l'eau et l'électricité : où, quand et comment
 URL : https://tousprets.fr/couper-gaz-eau-electricite.html · Rubrique : Pannes et coupures · Mis à jour : 2026-12-24
 
-Savoir couper l'eau, l'électricité et le gaz fait partie des réflexes de sécurité du logement cités par le guide « Tous responsables ». Repérez dès aujourd'hui le disjoncteur général, le robinet de gaz et la vanne d'arrêt d'eau. En cas d'odeur de gaz, ne touchez à aucun interrupteur, sortez, puis appelez le 0 800 47 33 33 ou le 18. Ne composez pas ces numéros depuis l'intérieur du logement : un téléphone mobile peut produire une étincelle, et l'appel doit être passé depuis l'extérieur, à distance de l'habitation.
+Savoir couper l'eau, l'électricité et le gaz fait partie des réflexes de sécurité du logement cités par le guide « Tous responsables ». En cas d'odeur de gaz, ne touchez à aucun interrupteur, sortez, puis appelez le 0 800 47 33 33 ou le 18.
 
 Par l’éditeur de Tous prêts · Mis à jour le 24 décembre 2026
 
@@ -14680,6 +14690,8 @@ Par l’éditeur de Tous prêts · Mis à jour le 24 décembre 2026
 - Ne pas rouvrir le gaz en présence d'une odeur.
 
 Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+Bon à savoir. Repérez dès aujourd'hui le disjoncteur général, le robinet de gaz et la vanne d'arrêt d'eau. Ne composez pas ces numéros depuis l'intérieur du logement : un téléphone mobile peut produire une étincelle, et l'appel doit être passé depuis l'extérieur, à distance de l'habitation.
 
 ### Repérer les trois commandes, avant la crise
 
@@ -16030,7 +16042,7 @@ Préparer mon kit dans l'appli gratuite
 ## Comment accéder aux soins et à ses ordonnances pendant une coupure internet prolongée ?
 URL : https://tousprets.fr/sante-sans-internet-ordonnances-ameli.html · Rubrique : Pannes et coupures · Mis à jour : 2026-12-08
 
-Pendant une coupure internet, conservez vos ordonnances en cours en version papier, notez les coordonnées de votre médecin et de votre pharmacie, et gardez vos cartes Vitale et de mutuelle sur vous. Les services de prise de rendez-vous en ligne, dont Doctolib, et les téléconsultations par internet peuvent devenir inaccessibles. Contactez votre médecin par téléphone si possible. Pour une urgence médicale ou un besoin de soins rapides sans solution disponible, appelez le 15. Le 114 par SMS est destiné aux personnes sourdes, sourdaveugles, malentendantes, aphasiques et aux personnes en danger ne pouvant pas parler.
+Pendant une coupure internet, conservez vos ordonnances en cours en version papier, notez les coordonnées de votre médecin et de votre pharmacie, et gardez vos cartes Vitale et de mutuelle sur vous. Pour une urgence médicale ou un besoin de soins rapides sans solution disponible, appelez le 15.
 
 Mis à jour le 8 décembre 2026 Sources : Assurance Maladie, Ordonnance numérique : un service qui facilite les échanges et le suivi des patients ; service Public, Télésanté : télémédecine (téléconsultation, télésurveillance...), vérifié le 27 juin 2026 ; Assurance Maladie, Délivrance exceptionnelle sur la base d'une ordonnance expirée ; Santé publique France ; assurance Maladie, Mon espace santé ; Service Public, Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ?, vérifié le 3 décembre 2026.
 
@@ -16057,6 +16069,8 @@ Mis à jour le 8 décembre 2026 Sources : Assurance Maladie, Ordonnance numériq
 - Ne comptez pas sur une ordonnance numérique seule sans internet
 
 Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+Bon à savoir. Les services de prise de rendez-vous en ligne, dont Doctolib, et les téléconsultations par internet peuvent devenir inaccessibles.
 
 ### Garder ses ordonnances en papier
 
@@ -18381,7 +18395,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire face à un arrêt cardiaque chez un adulte, un enfant ou un nourrisson ?
 URL : https://tousprets.fr/arret-cardiaque-massage-defibrillateur.html · Rubrique : Gestes de premiers secours · Mis à jour : 2026-12-23
 
-Une personne qui ne réagit plus et ne respire pas normalement doit être considérée en arrêt cardiaque. Faites immédiatement alerter les secours au 15, au 18 ou au 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger). Commencez la réanimation cardio-pulmonaire et utilisez un défibrillateur dès que possible.
+Une personne qui ne réagit plus et ne respire pas normalement doit être considérée en arrêt cardiaque. Faites immédiatement alerter les secours au 15, au 18 ou au 112 (114 par SMS si vous ne pouvez pas parler). Commencez la réanimation cardio-pulmonaire et utilisez un défibrillateur dès que possible.
 
 Mis à jour le 23 décembre 2026 Sources : Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises ; Croix-Rouge française
 
@@ -18677,7 +18691,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire devant une personne inconsciente et quand utiliser la position latérale de sécurité ?
 URL : https://tousprets.fr/personne-inconsciente-position-laterale-securite.html · Rubrique : Gestes de premiers secours · Mis à jour : 2026-12-23
 
-Vérifiez immédiatement si la personne inconsciente respire normalement. Après un événement non traumatique, placez-la sur le côté. Après un traumatisme ou lorsque la cause est inconnue, laissez-la sur le dos selon le référentiel PSC 2026. Faites alerter le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+Vérifiez immédiatement si la personne inconsciente respire normalement. Après un événement non traumatique, placez-la sur le côté. Après un traumatisme ou lorsque la cause est inconnue, laissez-la sur le dos selon le référentiel PSC 2026. Faites alerter le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 23 décembre 2026 Sources : Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises ; Références techniques nationales PSC de juillet 2026
 
@@ -18830,7 +18844,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire lorsqu'un adulte ou un enfant s'étouffe ?
 URL : https://tousprets.fr/etouffement-adulte-enfant.html · Rubrique : Gestes de premiers secours · Mis à jour : 2026-12-24
 
-Si une personne ne peut plus parler, respirer ou tousser efficacement, pratiquez immédiatement des claques dans le dos, puis des compressions adaptées si nécessaire. Faites alerter les secours au 15, au 18 ou au 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger). Si la victime tousse efficacement, encouragez-la à tousser.
+Si une personne ne peut plus parler, respirer ou tousser efficacement, pratiquez immédiatement des claques dans le dos, puis des compressions adaptées si nécessaire. Faites alerter les secours au 15, au 18 ou au 112 (114 par SMS si vous ne pouvez pas parler). Si la victime tousse efficacement, encouragez-la à tousser.
 
 Mis à jour le 24 décembre 2026 Sources : Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises ; Références techniques nationales PSC de juillet 2026
 
@@ -19129,7 +19143,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire face à un choc anaphylactique et comment utiliser l'adrénaline ?
 URL : https://tousprets.fr/choc-anaphylactique-adrenaline.html · Rubrique : Gestes de premiers secours · Mis à jour : 2026-12-23
 
-Une réaction allergique grave peut rapidement compromettre la respiration et la circulation sanguine. Utilisez sans attendre l'auto-injecteur d'adrénaline prescrit à la victime, si disponible. Faites simultanément alerter le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger). Maintenez la victime au repos et surveillez sa respiration.
+Une réaction allergique grave peut rapidement compromettre la respiration et la circulation sanguine. Utilisez sans attendre l'auto-injecteur d'adrénaline prescrit à la victime, si disponible. Faites simultanément alerter le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler). Maintenez la victime au repos et surveillez sa respiration.
 
 Mis à jour le 23 décembre 2026 Sources : Assurance Maladie ; Agence nationale de sécurité du médicament et des produits de santé ; Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises
 
@@ -19302,7 +19316,7 @@ Préparer mon kit dans l'appli gratuite
 ## Comment arrêter une hémorragie et dans quels cas poser un garrot ?
 URL : https://tousprets.fr/hemorragie-compression-garrot.html · Rubrique : Gestes de premiers secours · Mis à jour : 2026-12-24
 
-Face à un saignement abondant qui ne s'arrête pas spontanément, comprimez immédiatement la plaie et faites alerter le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger). Le garrot est réservé aux hémorragies d'un bras ou d'une jambe lorsque la compression directe est inefficace ou impossible.
+Face à un saignement abondant qui ne s'arrête pas spontanément, comprimez immédiatement la plaie et faites alerter le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler). Le garrot est réservé aux hémorragies d'un bras ou d'une jambe lorsque la compression directe est inefficace ou impossible.
 
 Mis à jour le 24 décembre 2026 Sources : Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises ; Croix-Rouge française
 
@@ -19901,7 +19915,7 @@ Préparer mon kit dans l'appli gratuite
 ## Quand et comment réaliser un dégagement d'urgence d'une victime ?
 URL : https://tousprets.fr/degagement-urgence-victime-danger-immediat.html · Rubrique : Gestes de premiers secours · Mis à jour : 2026-12-16
 
-Ne déplacez une victime blessée que si un danger immédiat, réel et impossible à supprimer menace sa vie, ou si un geste vital exige son déplacement. N'intervenez jamais au prix de votre propre sécurité. Faites appeler le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+Ne déplacez une victime blessée que si un danger immédiat, réel et impossible à supprimer menace sa vie, ou si un geste vital exige son déplacement. N'intervenez jamais au prix de votre propre sécurité. Faites appeler le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 16 décembre 2026 Sources : Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises ; Références techniques nationales PSC de juillet 2026 ; Ministère de l'Intérieur – Sensibilisation aux Gestes qui Sauvent
 
@@ -20082,7 +20096,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire lorsqu'une personne est écrasée ou ensevelie sous des débris ?
 URL : https://tousprets.fr/accident-ecrasement-ensevelissement.html · Rubrique : Gestes de premiers secours · Mis à jour : 2026-12-24
 
-Face à une personne écrasée ou ensevelie, protégez-vous contre tout nouvel effondrement et faites immédiatement appeler le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger). Ne soulevez pas une charge instable et n'entreprenez pas de dégagement dangereux. Surveillez la victime lorsqu'elle est accessible sans risque.
+Face à une personne écrasée ou ensevelie, protégez-vous contre tout nouvel effondrement et faites immédiatement appeler le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler). Ne soulevez pas une charge instable et n'entreprenez pas de dégagement dangereux. Surveillez la victime lorsqu'elle est accessible sans risque.
 
 Mis à jour le 24 décembre 2026 Sources : Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises ; Référentiels nationaux PSC et PSE ; Institut national de recherche et de sécurité ; Société française de médecine d'urgence
 
@@ -20255,7 +20269,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire lorsqu'une personne se trouve dans une eau potentiellement électrifiée ?
 URL : https://tousprets.fr/accident-baignade-electrique-eau-inondee.html · Rubrique : Gestes de premiers secours · Mis à jour : 2026-12-08
 
-Si une personne se trouve dans une eau potentiellement électrifiée, ne la touchez pas et n'entrez pas dans l'eau. Coupez l'alimentation uniquement depuis un emplacement sûr et sec, et faites immédiatement appeler le 15, le 18 ou le 112 (SMS 114 si vous ne pouvez pas parler). Attendez la sécurisation électrique avant d'intervenir.
+Si une personne se trouve dans une eau potentiellement électrifiée, ne la touchez pas et n'entrez pas dans l'eau. Coupez l'alimentation uniquement depuis un emplacement sûr et sec, et faites immédiatement appeler le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler). Attendez la sécurisation électrique avant d'intervenir.
 
 Mis à jour le 8 décembre 2026 Sources : Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises ; Institut national de recherche et de sécurité ; Enedis
 
@@ -21144,7 +21158,7 @@ Préparer mon kit dans l'appli gratuite
 ## Sortie en mer : quel matériel de sécurité prévoir ?
 URL : https://tousprets.fr/securite-plaisance-materiel-urgence-mer.html · Rubrique : Gestes de premiers secours · Mis à jour : 2026-12-16
 
-Le matériel de sécurité obligatoire à bord d’un bateau de plaisance dépend de la distance d’éloignement d’un abri, conformément à la division 240. Avant de partir, vérifiez vos équipements, consultez la météo marine et faites porter un gilet adapté à chaque passager. En cas de détresse en mer, privilégiez le canal 16 de la VHF ou, à défaut, le 196 par téléphone lorsque ce service est accessible.
+Le matériel de sécurité obligatoire à bord d’un bateau de plaisance dépend de la distance d’éloignement d’un abri (division 240). Avant de partir, vérifiez-le, consultez la météo marine et faites porter un gilet adapté à chaque passager. En cas de détresse en mer, utilisez le canal 16 de la VHF ou, à défaut, le 196 par téléphone.
 
 Mis à jour le 16 décembre 2026 Lecture : 8 min Sources : Ministère chargé de la Mer, Légifrance
 
@@ -21668,7 +21682,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire si ma voiture prend feu en roulant, y compris une voiture électrique ?
 URL : https://tousprets.fr/incendie-voiture-que-faire.html · Rubrique : Gestes de premiers secours · Mis à jour : 2026-12-18
 
-Arrêtez-vous dès que possible, coupez le moteur et faites sortir tous les passagers. Éloignez-vous du véhicule et des fumées, toxiques, puis appelez le 112 ou le 18. Ne soulevez jamais le capot et ne jetez jamais d’eau sur le feu. Un feu qui couve peut devenir incontrôlable en quelques minutes. Pour une voiture électrique, ne tentez pas d’éteindre la batterie : son feu est difficile à maîtriser et peut repartir.
+Arrêtez-vous dès que possible, coupez le moteur et faites sortir tous les passagers. Éloignez-vous du véhicule et des fumées, toxiques, puis appelez le 112 ou le 18. Ne soulevez jamais le capot et ne jetez jamais d’eau sur le feu. Un feu qui couve peut devenir incontrôlable en quelques minutes.
 
 Mis à jour le 18 décembre 2026 Sources : Fédération nationale des sapeurs-pompiers de France ; Bison Futé ; Centre d’études des tunnels (CETU) ; Ineris ; Observatoire européen des carburants alternatifs
 
@@ -21697,6 +21711,8 @@ Mis à jour le 18 décembre 2026 Sources : Fédération nationale des sapeurs-po
 - Ne pas tenter d’éteindre une batterie de voiture électrique
 
 Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+Bon à savoir. Pour une voiture électrique, ne tentez pas d’éteindre la batterie : son feu est difficile à maîtriser et peut repartir.
 
 ### Que faire immédiatement ?
 
@@ -21813,7 +21829,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire immédiatement en cas de brûlure thermique ?
 URL : https://tousprets.fr/brulure-thermique-que-faire.html · Rubrique : Accidents et blessures · Mis à jour : 2026-12-23
 
-Éloignez la victime de la source de chaleur et refroidissez immédiatement la brûlure sous une eau courante tempérée, à faible pression. En cas de brûlure grave, faites alerter dès le début du refroidissement le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger). N'appliquez aucun produit sans avis médical.
+Éloignez la victime de la source de chaleur et refroidissez immédiatement la brûlure sous une eau courante tempérée, à faible pression. En cas de brûlure grave, faites alerter dès le début du refroidissement le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler). N'appliquez aucun produit sans avis médical.
 
 Mis à jour le 23 décembre 2026 Sources : Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises ; Références techniques nationales PSC de juillet 2026 ; Assurance Maladie
 
@@ -22141,7 +22157,7 @@ Préparer mon kit dans l'appli gratuite
 ## Comment arrêter un saignement de nez et quand faut-il appeler les secours ?
 URL : https://tousprets.fr/saignement-nez-epistaxis.html · Rubrique : Accidents et blessures · Mis à jour : 2026-12-08
 
-En cas de saignement de nez sans traumatisme facial grave, asseyez-vous, penchez la tête vers l'avant et pincez les deux narines pendant dix minutes sans relâcher. Si le saignement est abondant ou accompagné d'un malaise, appelez immédiatement le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+En cas de saignement de nez sans traumatisme facial grave, asseyez-vous, penchez la tête vers l'avant et pincez les deux narines pendant dix minutes sans relâcher. Si le saignement est abondant ou accompagné d'un malaise, appelez immédiatement le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 8 décembre 2026 Sources : Ministère de l'Intérieur – Références techniques nationales PSC de juillet 2026, fiche Hémorragies 02PR01 ; Assurance Maladie – Saignement de nez ou épistaxis
 
@@ -22487,7 +22503,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire en cas d'entorse, de luxation ou de traumatisme articulaire ?
 URL : https://tousprets.fr/entorse-luxation-traumatisme-articulaire.html · Rubrique : Accidents et blessures · Mis à jour : 2026-12-08
 
-Après un traumatisme articulaire, interrompez l'activité et évitez de mobiliser la partie blessée. Ne tentez jamais de remettre une articulation déboîtée en place. En présence d'une déformation importante, d'une perte de sensibilité ou d'un accident grave, appelez le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+Après un traumatisme articulaire, interrompez l'activité et évitez de mobiliser la partie blessée. Ne tentez jamais de remettre une articulation déboîtée en place. En présence d'une déformation importante, d'une perte de sensibilité ou d'un accident grave, appelez le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 8 décembre 2026 Sources : Ministère de l'Intérieur – Références techniques nationales PSC de juillet 2026, fiche Traumatismes 02PR08 ; Assurance Maladie – Entorse de la cheville et entorse du genou
 
@@ -22682,7 +22698,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire après un choc à la tête ou un traumatisme crânien ?
 URL : https://tousprets.fr/traumatisme-cranien-chute.html · Rubrique : Accidents et blessures · Mis à jour : 2026-12-08
 
-Après un choc à la tête, maintenez la victime au repos et évitez toute mobilisation inutile. Une perte de connaissance, des vomissements répétés, une confusion ou des maux de tête persistants doivent vous alerter. Faites appeler le 15, le 18 ou le 112 en cas de gravité (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+Après un choc à la tête, maintenez la victime au repos et évitez toute mobilisation inutile. Une perte de connaissance, des vomissements répétés, une confusion ou des maux de tête persistants doivent vous alerter. Faites appeler le 15, le 18 ou le 112 en cas de gravité (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 8 décembre 2026 Sources : Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises ; Références techniques nationales PSC de juillet 2026 ; Assurance Maladie
 
@@ -22859,7 +22875,7 @@ Préparer mon kit dans l'appli gratuite
 ## Comment nettoyer, désinfecter et protéger une plaie sans favoriser une infection ?
 URL : https://tousprets.fr/plaie-desinfection-pansement-infection.html · Rubrique : Accidents et blessures · Mis à jour : 2026-12-08
 
-Pour une petite plaie superficielle, lavez-vous les mains, nettoyez la blessure avec de l'eau potable et du savon, puis protégez-la avec un pansement propre. Vérifiez votre vaccination antitétanique. En présence d'une hémorragie ou d'une plaie grave, appelez le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+Pour une petite plaie superficielle, lavez-vous les mains, nettoyez la blessure avec de l'eau potable et du savon, puis protégez-la avec un pansement propre. Vérifiez votre vaccination antitétanique. En présence d'une hémorragie ou d'une plaie grave, appelez le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 8 décembre 2026 Sources : Ministère de l'Intérieur – Références techniques nationales PSC de juillet 2026, fiche Plaies 02PR06 ; Assurance Maladie – Comment bien soigner une plaie ; Agence nationale de sécurité du médicament et des produits de santé
 
@@ -23052,7 +23068,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire lorsqu'une dent est cassée, déplacée ou expulsée après un accident ?
 URL : https://tousprets.fr/urgence-dentaire-dent-cassee-expulsee.html · Rubrique : Accidents et blessures · Mis à jour : 2026-12-23
 
-Une dent définitive expulsée nécessite une intervention dentaire immédiate. Récupérez-la par la couronne et conservez-la dans du lait ou du sérum physiologique si elle ne peut être repositionnée. Ne réimplantez jamais une dent de lait. En cas de traumatisme grave, appelez le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+Une dent définitive expulsée nécessite une intervention dentaire immédiate. Récupérez-la par la couronne et conservez-la dans du lait ou du sérum physiologique si elle ne peut être repositionnée. Ne réimplantez jamais une dent de lait. En cas de traumatisme grave, appelez le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 23 décembre 2026 Sources : Assurance Maladie – Traumatisme dentaire et douleurs de la bouche ; Union française pour la santé bucco-dentaire ; CHU de Nantes ; Ordre national des chirurgiens-dentistes
 
@@ -23235,7 +23251,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire devant une fracture ouverte ou fermée en attendant les secours ?
 URL : https://tousprets.fr/fracture-ouverte-fermee-immobilisation.html · Rubrique : Accidents et blessures · Mis à jour : 2026-12-08
 
-En cas de fracture suspectée, demandez à la victime de ne pas mobiliser la partie blessée. Ne tentez jamais de réaligner un membre déformé. Faites alerter le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger). En présence d'une hémorragie, appliquez les gestes de secours adaptés.
+En cas de fracture suspectée, demandez à la victime de ne pas mobiliser la partie blessée. Ne tentez jamais de réaligner un membre déformé. Faites alerter le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler). En présence d'une hémorragie, appliquez les gestes de secours adaptés.
 
 Mis à jour le 8 décembre 2026 Sources : Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises ; Références techniques nationales PSC de juillet 2026 ; Assurance Maladie
 
@@ -23569,7 +23585,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire en cas de blessure à l'œil ou de présence d'un corps étranger ?
 URL : https://tousprets.fr/blessure-oeil-corps-etranger.html · Rubrique : Accidents et blessures · Mis à jour : 2026-12-08
 
-En présence d'une poussière superficielle, rincez doucement l'œil avec du sérum physiologique. Ne frottez jamais l'œil et ne retirez pas un objet planté. Une blessure pénétrante, une baisse soudaine de la vision ou une projection corrosive nécessite une prise en charge urgente : 15, 18 ou 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+En présence d'une poussière superficielle, rincez doucement l'œil avec du sérum physiologique. Ne frottez jamais l'œil et ne retirez pas un objet planté. Une blessure pénétrante, une baisse soudaine de la vision ou une projection corrosive nécessite une prise en charge urgente : 15, 18 ou 112 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 8 décembre 2026 Sources : Assurance Maladie ; Société française d'ophtalmologie ; Institut national de recherche et de sécurité ; Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises
 
@@ -23760,7 +23776,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire après une plaie souillée pour prévenir le tétanos ?
 URL : https://tousprets.fr/tetanos-plaie-souillee-vaccination.html · Rubrique : Accidents et blessures · Mis à jour : 2026-12-23
 
-Après une blessure souillée, nettoyez la plaie lorsqu'elle est superficielle et faites rapidement vérifier votre vaccination antitétanique. Une plaie profonde peut nécessiter des soins et une prévention spécifiques. En présence d'une blessure grave ou de difficultés respiratoires, appelez le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+Après une blessure souillée, nettoyez la plaie lorsqu'elle est superficielle et faites rapidement vérifier votre vaccination antitétanique. Une plaie profonde peut nécessiter des soins et une prévention spécifiques. En présence d'une blessure grave ou de difficultés respiratoires, appelez le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 23 décembre 2026 Sources : Assurance Maladie ; Santé publique France – Vaccination Info Service ; Ministère de la Santé – Calendrier des vaccinations ; Institut Pasteur ; Ministère de l'Intérieur – Références techniques nationales PSC
 
@@ -23949,7 +23965,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire en cas de brûlure chimique de la peau ou de projection dans les yeux ?
 URL : https://tousprets.fr/brulure-chimique-peau-yeux.html · Rubrique : Accidents et blessures · Mis à jour : 2026-12-23
 
-En cas de projection d'un produit chimique corrosif, protégez-vous et commencez immédiatement un rinçage abondant à l'eau courante tempérée. Retirez les vêtements contaminés sous l'eau ou les lentilles pendant le rinçage oculaire. Faites alerter le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+En cas de projection d'un produit chimique corrosif, protégez-vous et commencez immédiatement un rinçage abondant à l'eau courante tempérée. Retirez les vêtements contaminés sous l'eau ou les lentilles pendant le rinçage oculaire. Faites alerter le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 23 décembre 2026 Sources : Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises ; Références techniques nationales PSC de juillet 2026 ; Assurance Maladie ; Institut national de recherche et de sécurité
 
@@ -24126,7 +24142,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire en cas de gelures des mains, des pieds ou du visage ?
 URL : https://tousprets.fr/gelures-extremites-premiers-secours.html · Rubrique : Accidents et blessures · Mis à jour : 2026-12-08
 
-Une gelure peut endommager durablement les tissus exposés au froid. Mettez la victime à l'abri, protégez les zones atteintes et évitez tout frottement ou réchauffement brutal. En cas de gelure grave, faites immédiatement appeler le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+Une gelure peut endommager durablement les tissus exposés au froid. Mettez la victime à l'abri, protégez les zones atteintes et évitez tout frottement ou réchauffement brutal. En cas de gelure grave, faites immédiatement appeler le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 8 décembre 2026 Sources : Assurance Maladie ; Ministère de la Santé ; Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises
 
@@ -24311,7 +24327,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire après avoir respiré des fumées lors d'un incendie ?
 URL : https://tousprets.fr/inhalation-fumees-incendie.html · Rubrique : Accidents et blessures · Mis à jour : 2026-12-08
 
-Après une inhalation de fumées d'incendie, rejoignez un endroit où l'air est sain sans traverser une zone dangereuse. Faites immédiatement alerter le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger). Installez la victime consciente en position assise si elle présente une difficulté respiratoire.
+Après une inhalation de fumées d'incendie, rejoignez un endroit où l'air est sain sans traverser une zone dangereuse. Faites immédiatement alerter le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler). Installez la victime consciente en position assise si elle présente une difficulté respiratoire.
 
 Mis à jour le 8 décembre 2026 Sources : Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises ; Références techniques nationales PSC de juillet 2026 ; Santé publique France ; Ministère de la Santé ; Institut national de recherche et de sécurité
 
@@ -24494,7 +24510,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire en cas de traumatisme du dos, du cou ou de la colonne vertébrale ?
 URL : https://tousprets.fr/traumatisme-colonne-vertebrale.html · Rubrique : Accidents et blessures · Mis à jour : 2026-12-23
 
-Après un accident susceptible d'avoir atteint la colonne vertébrale, demandez à la victime consciente de rester immobile, notamment de ne pas bouger la tête si son cou est douloureux. Faites immédiatement alerter le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger). Surveillez sa conscience et sa respiration.
+Après un accident susceptible d'avoir atteint la colonne vertébrale, demandez à la victime consciente de rester immobile, notamment de ne pas bouger la tête si son cou est douloureux. Faites immédiatement alerter le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler). Surveillez sa conscience et sa respiration.
 
 Mis à jour le 23 décembre 2026 Sources : Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises ; Références techniques nationales PSC de juillet 2026 ; Assurance Maladie
 
@@ -24673,7 +24689,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire après un traumatisme abdominal ou en cas de suspicion d'hémorragie interne ?
 URL : https://tousprets.fr/traumatisme-abdominal-hemorragie-interne.html · Rubrique : Accidents et blessures · Mis à jour : 2026-12-08
 
-Après un choc important au ventre, une douleur croissante, une pâleur, des sueurs ou un malaise peuvent révéler une hémorragie interne. Faites immédiatement alerter le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger). Maintenez la victime au repos et ne manipulez pas une éventuelle plaie.
+Après un choc important au ventre, une douleur croissante, une pâleur, des sueurs ou un malaise peuvent révéler une hémorragie interne. Faites immédiatement alerter le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler). Maintenez la victime au repos et ne manipulez pas une éventuelle plaie.
 
 Mis à jour le 8 décembre 2026 Sources : Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises ; Références techniques nationales PSC de juillet 2026 ; Assurance Maladie
 
@@ -24860,7 +24876,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire devant une plaie du thorax ou un traumatisme de la poitrine ?
 URL : https://tousprets.fr/plaie-thoracique-traumatisme-poitrine.html · Rubrique : Accidents et blessures · Mis à jour : 2026-12-08
 
-Une plaie du thorax doit être considérée comme grave. Installez la victime consciente en position assise, laissez la plaie à l'air libre et ne retirez aucun objet pénétrant. Faites immédiatement alerter le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger). Surveillez continuellement sa respiration.
+Une plaie du thorax doit être considérée comme grave. Installez la victime consciente en position assise, laissez la plaie à l'air libre et ne retirez aucun objet pénétrant. Faites immédiatement alerter le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler). Surveillez continuellement sa respiration.
 
 Mis à jour le 8 décembre 2026 Sources : Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises ; Références techniques nationales PSC de juillet 2026 ; Assurance Maladie
 
@@ -25039,7 +25055,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire en cas d'amputation accidentelle d'un doigt, d'une main ou d'un membre ?
 URL : https://tousprets.fr/amputation-accidentelle-premiers-secours.html · Rubrique : Accidents et blessures · Mis à jour : 2026-12-24
 
-En cas d'amputation accidentelle, protégez la victime et arrêtez immédiatement toute hémorragie. Faites appeler le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger). Conservez la partie sectionnée dans un contenant étanche, refroidi indirectement, sans contact avec la glace ni immersion dans l'eau.
+En cas d'amputation accidentelle, protégez la victime et arrêtez immédiatement toute hémorragie. Faites appeler le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler). Conservez la partie sectionnée dans un contenant étanche, refroidi indirectement, sans contact avec la glace ni immersion dans l'eau.
 
 Mis à jour le 24 décembre 2026 Sources : Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises ; Références techniques nationales PSC de juillet 2026 ; Hospices civils de Lyon ; CHU de Montpellier
 
@@ -25877,7 +25893,7 @@ Préparer mon kit dans l'appli gratuite
 ## Comment reconnaître une méningite et quand appeler les secours ?
 URL : https://tousprets.fr/meningite-symptomes-urgence.html · Rubrique : Urgences médicales · Mis à jour : 2026-12-23
 
-Une fièvre associée à des maux de tête intenses, une raideur de la nuque, des vomissements ou des taches violacées peut révéler une méningite. N'attendez pas l'apparition de tous les symptômes. Faites immédiatement appeler le 15, le 18 ou le 112 en cas de suspicion (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+Une fièvre associée à des maux de tête intenses, une raideur de la nuque, des vomissements ou des taches violacées peut révéler une méningite. N'attendez pas l'apparition de tous les symptômes. Faites immédiatement appeler le 15, le 18 ou le 112 en cas de suspicion (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 23 décembre 2026 Sources : Assurance Maladie ; Ministère de la Santé ; Santé publique France ; Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises
 
@@ -26058,7 +26074,7 @@ Préparer mon kit dans l'appli gratuite
 ## Comment reconnaître une infection urinaire qui atteint les reins et quand appeler les secours ?
 URL : https://tousprets.fr/infection-urinaire-pyelonephrite-urgence.html · Rubrique : Urgences médicales · Mis à jour : 2026-12-08
 
-Une infection urinaire accompagnée de fièvre, de frissons ou d'une douleur lombaire peut révéler une pyélonéphrite nécessitant une consultation médicale dans la journée. En présence de confusion, de difficultés respiratoires, de marbrures ou d'un malaise important, appelez immédiatement le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+Une infection urinaire accompagnée de fièvre, de frissons ou d'une douleur lombaire peut révéler une pyélonéphrite nécessitant une consultation médicale dans la journée. En présence de confusion, de difficultés respiratoires, de marbrures ou d'un malaise important, appelez immédiatement le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 8 décembre 2026 Sources : Assurance Maladie – Cystite et pyélonéphrite aiguë ; Haute Autorité de santé – Choix et durées d'antibiothérapies ; Association française d'urologie ; Société de pathologie infectieuse de langue française
 
@@ -26247,7 +26263,7 @@ Préparer mon kit dans l'appli gratuite
 ## Comment réagir devant une fièvre chez l'adulte ou l'enfant ?
 URL : https://tousprets.fr/fievre-adulte-enfant-mesures-surveillance.html · Rubrique : Urgences médicales · Mis à jour : 2026-12-08
 
-En cas de fièvre, surveillez l'état général, favorisez une hydratation adaptée et évitez de couvrir excessivement la personne. Une fièvre avant trois mois nécessite une consultation urgente. En présence de troubles de la conscience, de difficultés respiratoires ou de taches violacées, appelez le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+En cas de fièvre, surveillez l'état général, favorisez une hydratation adaptée et évitez de couvrir excessivement la personne. Une fièvre avant trois mois nécessite une consultation urgente. En présence de troubles de la conscience, de difficultés respiratoires ou de taches violacées, appelez le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 8 décembre 2026 Sources : Assurance Maladie – Fièvre de l'enfant et mesure de la température ; Haute Autorité de santé ; Agence nationale de sécurité du médicament et des produits de santé
 
@@ -26434,7 +26450,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire en cas de crise d'asthme ou de difficulté respiratoire importante ?
 URL : https://tousprets.fr/crise-asthme-difficulte-respiratoire.html · Rubrique : Urgences médicales · Mis à jour : 2026-12-23
 
-Installez la personne dans une position confortable, généralement assise, et aidez-la à prendre son traitement de secours prescrit. Si la respiration devient très difficile, si le traitement reste inefficace ou si son état s'aggrave, faites immédiatement appeler le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+Installez la personne dans une position confortable, généralement assise, et aidez-la à prendre son traitement de secours prescrit. Si la respiration devient très difficile, si le traitement reste inefficace ou si son état s'aggrave, faites immédiatement appeler le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 23 décembre 2026 Sources : Assurance Maladie ; Haute Autorité de santé ; Société de pneumologie de langue française ; Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises
 
@@ -26609,7 +26625,7 @@ Préparer mon kit dans l'appli gratuite
 ## Comment réagir devant une crise d'épilepsie ou des convulsions ?
 URL : https://tousprets.fr/crise-epilepsie-convulsions.html · Rubrique : Urgences médicales · Mis à jour : 2026-12-23
 
-Protégez la personne qui convulse contre les blessures, éloignez les objets dangereux et notez l'heure de début de la crise. Ne retenez pas ses mouvements et ne placez rien dans sa bouche. Il est impossible d'avaler sa langue, et tenter d'introduire un objet ou les doigts provoque des fractures dentaires, une obstruction des voies aériennes ou une morsure grave du secouriste. Faites alerter le 15, le 18 ou le 112 en cas d'urgence (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+Protégez la personne qui convulse contre les blessures, éloignez les objets dangereux et notez l'heure de début de la crise. Ne retenez pas ses mouvements et ne placez rien dans sa bouche. Faites alerter le 15, le 18 ou le 112 en cas d'urgence (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 23 décembre 2026 Sources : Assurance Maladie ; Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises ; Haute Autorité de santé
 
@@ -26636,6 +26652,8 @@ Mis à jour le 23 décembre 2026 Sources : Assurance Maladie ; Ministère de l'I
 - Ne donnez ni nourriture ni boisson avant le retour de la vigilance
 
 Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+Bon à savoir. Il est impossible d'avaler sa langue, et tenter d'introduire un objet ou les doigts provoque des fractures dentaires, une obstruction des voies aériennes ou une morsure grave du secouriste.
 
 ### Reconnaître une crise convulsive
 
@@ -26782,7 +26800,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire en cas d'hypoglycémie chez une personne diabétique ?
 URL : https://tousprets.fr/hypoglycemie-diabete-urgence.html · Rubrique : Urgences médicales · Mis à jour : 2026-12-23
 
-Chez un adulte diabétique conscient et capable d'avaler, une hypoglycémie nécessite généralement un apport rapide de 15 g de sucre, suivi d'un contrôle après 15 minutes. En cas de troubles importants de la conscience, faites immédiatement appeler le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+Chez un adulte diabétique conscient et capable d'avaler, une hypoglycémie nécessite généralement un apport rapide de 15 g de sucre, suivi d'un contrôle après 15 minutes. En cas de troubles importants de la conscience, faites immédiatement appeler le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 23 décembre 2026 Sources : Assurance Maladie ; Agence nationale de sécurité du médicament et des produits de santé ; Fédération française des diabétiques ; Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises
 
@@ -26965,7 +26983,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire devant une douleur abdominale soudaine ou particulièrement intense ?
 URL : https://tousprets.fr/douleur-abdominale-aigue-signes-graves.html · Rubrique : Urgences médicales · Mis à jour : 2026-12-08
 
-Une douleur abdominale brutale et intense, un ventre dur, un malaise ou des vomissements sanglants peuvent révéler une urgence médicale. Faites immédiatement appeler le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger). Maintenez la personne au repos et évitez toute automédication inadaptée susceptible d'aggraver son état.
+Une douleur abdominale brutale et intense, un ventre dur, un malaise ou des vomissements sanglants peuvent révéler une urgence médicale. Faites immédiatement appeler le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler). Maintenez la personne au repos et évitez toute automédication inadaptée susceptible d'aggraver son état.
 
 Mis à jour le 8 décembre 2026 Sources : Assurance Maladie ; Société nationale française de gastro-entérologie ; Société française de médecine d'urgence
 
@@ -27154,7 +27172,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire face à un coup de chaleur ou à une insolation ?
 URL : https://tousprets.fr/coup-de-chaleur-insolation.html · Rubrique : Urgences médicales · Mis à jour : 2026-12-24
 
-Un coup de chaleur est une urgence médicale pouvant engager le pronostic vital. Placez la victime dans un endroit frais, retirez les vêtements superflus et refroidissez son corps avec de l'eau fraîche. Faites immédiatement alerter le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+Un coup de chaleur est une urgence médicale pouvant engager le pronostic vital. Placez la victime dans un endroit frais, retirez les vêtements superflus et refroidissez son corps avec de l'eau fraîche. Faites immédiatement alerter le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 24 décembre 2026 Sources : Assurance Maladie ; Santé publique France ; Ministère de la Santé ; Ministère de l'Intérieur – Références techniques nationales PSC de juillet 2026
 
@@ -27333,7 +27351,7 @@ Préparer mon kit dans l'appli gratuite
 ## Comment reconnaître un sepsis et réagir devant une infection qui s'aggrave ?
 URL : https://tousprets.fr/sepsis-infection-grave-signes-alerte.html · Rubrique : Urgences médicales · Mis à jour : 2026-12-08
 
-Une infection accompagnée d'une confusion, d'une respiration anormalement rapide, de marbrures ou d'une dégradation importante de l'état général peut révéler un sepsis. Cette urgence nécessite une prise en charge médicale rapide. Faites immédiatement appeler le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+Une infection accompagnée d'une confusion, d'une respiration anormalement rapide, de marbrures ou d'une dégradation importante de l'état général peut révéler un sepsis. Cette urgence nécessite une prise en charge médicale rapide. Faites immédiatement appeler le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 8 décembre 2026 Sources : Haute Autorité de santé ; Société de réanimation de langue française ; Société française de médecine d'urgence ; Société française de pédiatrie
 
@@ -27522,7 +27540,7 @@ Préparer mon kit dans l'appli gratuite
 ## Comment reconnaître et prendre en charge une déshydratation sévère ?
 URL : https://tousprets.fr/deshydratation-severe-adulte-enfant.html · Rubrique : Urgences médicales · Mis à jour : 2026-12-08
 
-Une déshydratation grave peut provoquer une diminution des urines, une faiblesse extrême, une somnolence ou des troubles de la conscience. Faites immédiatement appeler le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger). Commencez une réhydratation orale uniquement si la personne est consciente et peut avaler normalement.
+Une déshydratation grave peut provoquer une diminution des urines, une faiblesse extrême, une somnolence ou des troubles de la conscience. Faites immédiatement appeler le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler). Commencez une réhydratation orale uniquement si la personne est consciente et peut avaler normalement.
 
 Mis à jour le 8 décembre 2026 Sources : Assurance Maladie ; Santé publique France ; Ministère de la Santé
 
@@ -27705,7 +27723,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire face à une personne en hypothermie ?
 URL : https://tousprets.fr/hypothermie-rechauffement-secours.html · Rubrique : Urgences médicales · Mis à jour : 2026-12-24
 
-L'hypothermie survient lorsque la température corporelle descend sous 35 °C. Mettez la victime à l'abri, isolez-la du froid et manipulez-la délicatement. Dès les premiers symptômes d'hypothermie, même légers, appelez le 15 pour être guidé ; en présence de signes graves, faites alerter les secours immédiatement (utilisez le 114 par l'application ou le site Urgence 114 si vous êtes sourd, sourdaveugle, malentendant, aphasique ou non oralisant, et par SMS en dernier recours ou si parler vous expose à un danger immédiat). Évitez tout réchauffement brutal.
+Mettez la victime à l’abri, isolez-la du froid et manipulez-la délicatement. Appelez le 15 dès les premiers signes, même légers. Si les signes sont graves, faites alerter les secours tout de suite (114 par SMS si vous ne pouvez pas parler). On parle d’hypothermie quand la température du corps descend sous 35 °C. Évitez tout réchauffement brutal.
 
 Mis à jour le 24 décembre 2026 Sources : Assurance Maladie ; Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises ; Santé publique France
 
@@ -28021,7 +28039,7 @@ Préparer mon kit dans l'appli gratuite
 ## Comment aider un proche qui présente des pensées suicidaires ?
 URL : https://tousprets.fr/risque-suicidaire-aider-proche.html · Rubrique : Urgences médicales · Mis à jour : 2026-12-24
 
-Prenez toute expression d'idées suicidaires au sérieux. Écoutez la personne avec bienveillance, proposez-lui une aide professionnelle et contactez le 3114, gratuitement, à toute heure. En cas de danger imminent, ne la laissez pas seule et faites immédiatement appeler le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+Prenez toute expression d'idées suicidaires au sérieux. Écoutez la personne avec bienveillance, proposez-lui une aide professionnelle et contactez le 3114, gratuitement, à toute heure. En cas de danger imminent, ne la laissez pas seule et faites immédiatement appeler le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 24 décembre 2026 Sources : 3114 – Numéro national de prévention du suicide ; Ministère de la Santé ; Santé publique France
 
@@ -28200,7 +28218,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire en cas d'hyperglycémie ou de suspicion d'acidocétose diabétique ?
 URL : https://tousprets.fr/hyperglycemie-acidocetose-diabetique.html · Rubrique : Urgences médicales · Mis à jour : 2026-12-08
 
-Une hyperglycémie accompagnée de vomissements, de douleurs abdominales, d'une respiration anormalement profonde ou de troubles de la conscience peut révéler une acidocétose diabétique. Faites immédiatement alerter le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger). N'interrompez pas l'insuline basale et respectez le protocole médical prescrit.
+Une hyperglycémie accompagnée de vomissements, de douleurs abdominales, d'une respiration anormalement profonde ou de troubles de la conscience peut révéler une acidocétose diabétique. Faites immédiatement alerter le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler). N'interrompez pas l'insuline basale et respectez le protocole médical prescrit.
 
 Mis à jour le 8 décembre 2026 Sources : Assurance Maladie ; Fédération française des diabétiques ; Société francophone du diabète
 
@@ -28520,7 +28538,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire en cas de surdose médicamenteuse ou de surdose d'opioïdes ?
 URL : https://tousprets.fr/surdose-medicaments-opioides.html · Rubrique : Urgences médicales · Mis à jour : 2026-12-23
 
-Une surdose médicamenteuse peut entraîner une intoxication grave. Si la victime est difficile à réveiller ou respire anormalement, faites immédiatement appeler le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger). En cas de suspicion de surdose d'opioïdes, administrez rapidement la naloxone disponible et pratiquez les gestes de secours.
+Une surdose médicamenteuse peut entraîner une intoxication grave. Si la victime est difficile à réveiller ou respire anormalement, faites immédiatement appeler le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler). En cas de suspicion de surdose d'opioïdes, administrez rapidement la naloxone disponible et pratiquez les gestes de secours.
 
 Mis à jour le 23 décembre 2026 Sources : Ministère de la Santé ; Agence nationale de sécurité du médicament et des produits de santé ; Association des centres antipoison et de toxicovigilance ; Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises
 
@@ -28695,7 +28713,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire en cas de saignements pendant la grossesse ou après l'accouchement ?
 URL : https://tousprets.fr/hemorragie-grossesse-post-partum.html · Rubrique : Urgences médicales · Mis à jour : 2026-12-23
 
-Des saignements abondants pendant la grossesse ou après l'accouchement peuvent constituer une urgence vitale. Faites immédiatement appeler le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger). Maintenez la femme au repos, surveillez sa conscience et sa respiration, et n'introduisez aucun dispositif dans le vagin.
+Des saignements abondants pendant la grossesse ou après l'accouchement peuvent constituer une urgence vitale. Faites immédiatement appeler le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler). Maintenez la femme au repos, surveillez sa conscience et sa respiration, et n'introduisez aucun dispositif dans le vagin.
 
 Mis à jour le 23 décembre 2026 Sources : Assurance Maladie ; Santé publique France ; Collège national des gynécologues et obstétriciens français ; Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises
 
@@ -28888,7 +28906,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire si un accouchement survient avant l'arrivée des secours ?
 URL : https://tousprets.fr/urgence-obstetricale-accouchement-imprevu.html · Rubrique : Urgences médicales · Mis à jour : 2026-12-08
 
-Si un accouchement semble imminent en dehors d'une maternité, faites immédiatement appeler le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger). Installez la mère dans un endroit propre et chaud. Accompagnez la naissance sans tirer sur le bébé ni sur le cordon ombilical.
+Si un accouchement semble imminent en dehors d'une maternité, faites immédiatement appeler le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler). Installez la mère dans un endroit propre et chaud. Accompagnez la naissance sans tirer sur le bébé ni sur le cordon ombilical.
 
 Mis à jour le 8 décembre 2026 Sources : Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises ; Références techniques nationales PSE de juillet 2026 ; Assurance Maladie
 
@@ -32244,7 +32262,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire lorsqu'un nourrisson de moins de trois mois a de la fièvre ?
 URL : https://tousprets.fr/fievre-nourrisson-moins-trois-mois.html · Rubrique : Bébés et enfants · Mis à jour : 2026-12-08
 
-Une température corporelle de 38 °C ou plus chez un nourrisson de moins de trois mois nécessite une consultation médicale urgente, même si le bébé semble aller bien. En présence de signes graves ou d'un accès impossible aux soins, appelez le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+Une température corporelle de 38 °C ou plus chez un nourrisson de moins de trois mois nécessite une consultation médicale urgente, même si le bébé semble aller bien. En présence de signes graves ou d'un accès impossible aux soins, appelez le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 8 décembre 2026 Sources : Assurance Maladie ; Haute Autorité de santé ; Collège national des pédiatres universitaires
 
@@ -32421,7 +32439,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire lorsqu'un bébé atteint de bronchiolite présente des difficultés respiratoires ?
 URL : https://tousprets.fr/bronchiolite-detresse-respiratoire-bebe.html · Rubrique : Bébés et enfants · Mis à jour : 2026-12-24
 
-Une bronchiolite nécessite une surveillance attentive de la respiration et de l'alimentation du nourrisson. Des pauses respiratoires, des lèvres bleutées, un épuisement ou une difficulté importante à respirer imposent une intervention immédiate. Faites appeler le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger) et suivez leurs instructions.
+Une bronchiolite nécessite une surveillance attentive de la respiration et de l'alimentation du nourrisson. Des pauses respiratoires, des lèvres bleutées, un épuisement ou une difficulté importante à respirer imposent une intervention immédiate. Faites appeler le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler) et suivez leurs instructions.
 
 Mis à jour le 24 décembre 2026 Sources : Assurance Maladie ; Haute Autorité de santé ; Conseil national professionnel de pédiatrie ; Ministère de la Santé ; Santé publique France
 
@@ -32610,7 +32628,7 @@ Préparer mon kit dans l'appli gratuite
 ## Comment se réhydrater en cas de diarrhée ou de vomissements ?
 URL : https://tousprets.fr/diarrhee-vomissements-rehydratation-orale.html · Rubrique : Bébés et enfants · Mis à jour : 2026-12-16
 
-En cas de diarrhée ou de vomissements, compensez rapidement les pertes hydriques et surveillez l'état général. Chez le nourrisson, utilisez une solution de réhydratation orale adaptée. Si une déshydratation grave ou des troubles de la conscience apparaissent, faites appeler le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+En cas de diarrhée ou de vomissements, compensez rapidement les pertes hydriques et surveillez l'état général. Chez le nourrisson, utilisez une solution de réhydratation orale adaptée. Si une déshydratation grave ou des troubles de la conscience apparaissent, faites appeler le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 16 décembre 2026 Sources : Assurance Maladie ; Groupe francophone d'hépatologie-gastroentérologie et nutrition pédiatriques ; Société nationale française de gastro-entérologie ; Santé publique France
 
@@ -32797,7 +32815,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire lorsqu'un bébé ou un nourrisson s'étouffe ?
 URL : https://tousprets.fr/etouffement-bebe-nourrisson.html · Rubrique : Bébés et enfants · Mis à jour : 2026-12-23
 
-Si votre bébé ne peut plus respirer, tousser efficacement ou pleurer, pratiquez immédiatement des claques dans le dos, puis des compressions thoraciques si nécessaire. Faites alerter le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger). Ne réalisez jamais de compressions abdominales chez un nourrisson.
+Si votre bébé ne peut plus respirer, tousser efficacement ou pleurer, pratiquez immédiatement des claques dans le dos, puis des compressions thoraciques si nécessaire. Faites alerter le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler). Ne réalisez jamais de compressions abdominales chez un nourrisson.
 
 Mis à jour le 23 décembre 2026 Sources : Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises ; Croix-Rouge française
 
@@ -32962,7 +32980,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire si un enfant a avalé une pile bouton ou un aimant ?
 URL : https://tousprets.fr/ingestion-pile-bouton-aimant-enfant.html · Rubrique : Bébés et enfants · Mis à jour : 2026-12-08
 
-L'ingestion certaine ou suspectée d'une pile bouton constitue une urgence, même sans symptôme. Ne faites pas boire ni manger l'enfant et ne provoquez pas de vomissement : un vomissement peut bloquer la pile dans l'œsophage et aggraver les brûlures. Rendez-vous immédiatement aux urgences pédiatriques avec la pile ou l'appareil d'origine pour identification. Appelez immédiatement le 15 ou un centre antipoison. En cas d'ingestion d'aimants, contactez également sans délai un centre antipoison. Laissez l'enfant à jeun et ne le faites pas vomir. En cas de détresse vitale, appelez le 15 ou le 112.
+L'ingestion certaine ou suspectée d'une pile bouton constitue une urgence, même sans symptôme. Ne faites pas boire ni manger l'enfant et ne provoquez pas de vomissement : un vomissement peut bloquer la pile dans l'œsophage et aggraver les brûlures. Appelez immédiatement le 15 ou un centre antipoison.
 
 Mis à jour le 8 décembre 2026 Sources : Haute Autorité de santé ; Société de toxicologie clinique ; Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail ; Direction générale de la concurrence, de la consommation et de la répression des fraudes ; Association des centres antipoison et de toxicovigilance
 
@@ -32991,6 +33009,8 @@ Mis à jour le 8 décembre 2026 Sources : Haute Autorité de santé ; Société 
 - Ne fouillez pas sa gorge à l'aveugle avec vos doigts
 
 Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+Bon à savoir. Rendez-vous immédiatement aux urgences pédiatriques avec la pile ou l'appareil d'origine pour identification. En cas d'ingestion d'aimants, contactez également sans délai un centre antipoison. Laissez l'enfant à jeun et ne le faites pas vomir. En cas de détresse vitale, appelez le 15 ou le 112.
 
 ### Pourquoi une pile bouton avalée constitue-t-elle une urgence ?
 
@@ -33139,7 +33159,7 @@ Préparer mon kit dans l'appli gratuite
 ## Comment nourrir un nourrisson pendant une coupure d'eau, une panne électrique ou une évacuation ?
 URL : https://tousprets.fr/allaitement-lait-infantile-situation-urgence.html · Rubrique : Bébés et enfants · Mis à jour : 2026-12-08
 
-En situation de crise, poursuivez l'allaitement lorsqu'il est possible ou utilisez une préparation infantile adaptée à l'âge du bébé. Respectez les proportions de dilution et utilisez une eau potable sûre. En présence de signes graves de déshydratation ou de détresse respiratoire, appelez le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+En situation de crise, poursuivez l'allaitement lorsqu'il est possible ou utilisez une préparation infantile adaptée à l'âge du bébé. Respectez les proportions de dilution et utilisez une eau potable sûre. En présence de signes graves de déshydratation ou de détresse respiratoire, appelez le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 8 décembre 2026 Sources : Assurance Maladie ; Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail – Biberon : préparation et conservation ; Santé publique France – 1000 premiers jours ; Ministère de l'Intérieur – Références techniques nationales PSC de juillet 2026
 
@@ -33432,7 +33452,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire lorsqu'un enfant est enfermé dans une voiture exposée à la chaleur ?
 URL : https://tousprets.fr/enfant-enferme-voiture-chaleur.html · Rubrique : Bébés et enfants · Mis à jour : 2026-12-23
 
-Un enfant enfermé dans un véhicule exposé à la chaleur peut rapidement développer un coup de chaleur grave. Faites immédiatement appeler le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger). Demandez également l'assistance des forces de l'ordre si nécessaire et commencez le refroidissement dès sa mise en sécurité.
+Un enfant enfermé dans un véhicule exposé à la chaleur peut rapidement développer un coup de chaleur grave. Faites immédiatement appeler le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler). Demandez également l'assistance des forces de l'ordre si nécessaire et commencez le refroidissement dès sa mise en sécurité.
 
 Mis à jour le 23 décembre 2026 Sources : Assurance Maladie ; Santé publique France ; Ministère de la Santé ; Ministère de l'Intérieur – Références techniques nationales PSC de juillet 2026
 
@@ -33717,7 +33737,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire si un enfant subit une strangulation accidentelle ?
 URL : https://tousprets.fr/enfant-pendu-strangulation-accidentelle.html · Rubrique : Bébés et enfants · Mis à jour : 2026-12-08
 
-En cas de compression accidentelle du cou, supprimez immédiatement la compression si vous pouvez intervenir sans danger. Soutenez l'enfant et vérifiez sa conscience ainsi que sa respiration. Faites immédiatement appeler le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger), même si l'enfant semble avoir récupéré.
+En cas de compression accidentelle du cou, supprimez immédiatement la compression si vous pouvez intervenir sans danger. Soutenez l'enfant et vérifiez sa conscience ainsi que sa respiration. Faites immédiatement appeler le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler), même si l'enfant semble avoir récupéré.
 
 Mis à jour le 8 décembre 2026 Sources : Ministère de l'Intérieur – Références techniques nationales PSC de juillet 2026 ; Assurance Maladie ; Société française de médecine d'urgence ; Guide d'aide à la régulation médicale du SAMU
 
@@ -35395,7 +35415,7 @@ Préparer mon kit dans l'appli gratuite
 ## Comment obtenir ses médicaments si la pharmacie est fermée ou si son ordonnance a expiré ?
 URL : https://tousprets.fr/pharmacie-fermee-ordonnance-renouvellement.html · Rubrique : Personnes vulnérables · Mis à jour : 2026-12-23
 
-Si votre pharmacie est fermée, recherchez une officine ouverte ou une pharmacie de garde. Certains traitements chroniques peuvent bénéficier d'une délivrance exceptionnelle sur ordonnance expirée, sous conditions. Si l'interruption menace votre santé, sollicitez rapidement un médecin. En cas d'urgence vitale, appelez le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+Si votre pharmacie est fermée, recherchez une officine ouverte ou une pharmacie de garde. Certains traitements chroniques peuvent bénéficier d'une délivrance exceptionnelle sur ordonnance expirée, sous conditions. Si l'interruption menace votre santé, sollicitez rapidement un médecin. En cas d'urgence vitale, appelez le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 23 décembre 2026 Sources : Assurance Maladie – Délivrance exceptionnelle sur la base d'une ordonnance expirée, 9 février 2026 ; Légifrance – Articles L5125-23-1 et R5123-2-1 du Code de la santé publique ; Service Public ; Ordre national des pharmaciens ; Ministère de l'Intérieur
 
@@ -35574,7 +35594,7 @@ Préparer mon kit dans l'appli gratuite
 ## Comment conserver son insuline lorsque le réfrigérateur ne fonctionne plus ?
 URL : https://tousprets.fr/insuline-conservation-sans-refrigerateur.html · Rubrique : Personnes vulnérables · Mis à jour : 2026-12-24
 
-En cas de panne électrique, gardez votre insuline à l'abri de la chaleur, du soleil et du gel. Respectez les températures et durées indiquées dans sa notice. N'interrompez pas l'insuline indispensable à votre traitement. En cas de complication grave, appelez le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+En cas de panne électrique, gardez votre insuline à l'abri de la chaleur, du soleil et du gel. Respectez les températures et durées indiquées dans sa notice. N'interrompez pas l'insuline indispensable à votre traitement. En cas de complication grave, appelez le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 24 décembre 2026 Sources : Agence nationale de sécurité du médicament et des produits de santé ; Assurance Maladie ; Base de données publique des médicaments ; OMéDIT Centre-Val de Loire
 
@@ -35759,7 +35779,7 @@ Préparer mon kit dans l'appli gratuite
 ## Comment prévenir les escarres chez une personne alitée ou à mobilité réduite ?
 URL : https://tousprets.fr/escarres-prevention-personne-alitee.html · Rubrique : Personnes vulnérables · Mis à jour : 2026-12-08
 
-Pour prévenir les escarres, réduisez les pressions prolongées, organisez des changements de position adaptés et surveillez quotidiennement la peau. Ne massez jamais une rougeur persistante. Sollicitez rapidement un professionnel en cas de lésion. Devant des signes d'infection grave, appelez le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+Pour prévenir les escarres, réduisez les pressions prolongées, organisez des changements de position adaptés et surveillez quotidiennement la peau. Ne massez jamais une rougeur persistante. Sollicitez rapidement un professionnel en cas de lésion. Devant des signes d'infection grave, appelez le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 8 décembre 2026 Sources : Haute Autorité de santé – Prévention et traitement des escarres de l'adulte et du sujet âgé ; Assurance Maladie ; Société française et francophone des plaies et cicatrisations
 
@@ -35944,7 +35964,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire lorsqu'une personne âgée devient soudainement confuse ou désorientée ?
 URL : https://tousprets.fr/personne-agee-confusion-aigue-delirium.html · Rubrique : Personnes vulnérables · Mis à jour : 2026-12-24
 
-Une confusion soudaine chez une personne âgée constitue une urgence médicale. Elle peut révéler une infection, une déshydratation, un accident vasculaire cérébral ou un problème médicamenteux. Maintenez la personne en sécurité et contactez immédiatement le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+Une confusion soudaine chez une personne âgée constitue une urgence médicale. Elle peut révéler une infection, une déshydratation, un accident vasculaire cérébral ou un problème médicamenteux. Maintenez la personne en sécurité et contactez immédiatement le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 24 décembre 2026 Sources : Haute Autorité de santé – Confusion aiguë chez la personne âgée ; Assurance Maladie ; Ministère de l'Intérieur – Références techniques nationales PSC de juillet 2026
 
@@ -36147,7 +36167,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire lorsqu'une situation de crise provoque un sevrage brutal de médicaments ou d'alcool ?
 URL : https://tousprets.fr/sevrage-medicaments-alcool-risques.html · Rubrique : Personnes vulnérables · Mis à jour : 2026-12-23
 
-L'arrêt brutal de certains médicaments ou de l'alcool chez une personne dépendante peut provoquer des complications graves. Demandez rapidement une assistance médicale pour organiser un sevrage sécurisé. En présence de convulsions, d'hallucinations ou de troubles de la conscience, appelez le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+L'arrêt brutal de certains médicaments ou de l'alcool chez une personne dépendante peut provoquer des complications graves. Demandez rapidement une assistance médicale pour organiser un sevrage sécurisé. En présence de convulsions, d'hallucinations ou de troubles de la conscience, appelez le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 23 décembre 2026 Sources : Haute Autorité de santé – Arrêt des benzodiazépines et médicaments apparentés ; Ministère de la Santé ; Assurance Maladie ; Santé publique France – Alcool Info Service
 
@@ -36338,7 +36358,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire en cas de blessure ou de saignement sous traitement anticoagulant ?
 URL : https://tousprets.fr/anticoagulants-blessure-saignement.html · Rubrique : Personnes vulnérables · Mis à jour : 2026-12-08
 
-Un traitement anticoagulant augmente le risque de saignement. En cas de blessure, comprimez la zone qui saigne lorsque cela est possible. N'interrompez pas seul votre traitement. Une hémorragie abondante, un malaise ou des troubles neurologiques imposent d'appeler immédiatement le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+Un traitement anticoagulant augmente le risque de saignement. En cas de blessure, comprimez la zone qui saigne lorsque cela est possible. N'interrompez pas seul votre traitement. Une hémorragie abondante, un malaise ou des troubles neurologiques imposent d'appeler immédiatement le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 8 décembre 2026 Sources : Assurance Maladie – Anticoagulants et coupure cutanée ; Agence nationale de sécurité du médicament et des produits de santé ; Ministère de l'Intérieur – Références techniques nationales PSC de juillet 2026
 
@@ -36737,7 +36757,7 @@ Préparer mon kit dans l'appli gratuite
 ## Comment utiliser les médicaments sans ordonnance lorsque l'accès aux soins est perturbé ?
 URL : https://tousprets.fr/medicaments-automedication-sans-medecin.html · Rubrique : Personnes vulnérables · Mis à jour : 2026-12-16
 
-L'automédication doit rester limitée aux symptômes bénins et aux médicaments adaptés à votre situation. Respectez les notices, vérifiez les interactions et demandez conseil au pharmacien. En cas d'intoxication, sollicitez un centre antipoison. En présence de signes graves, appelez le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+L'automédication doit rester limitée aux symptômes bénins et aux médicaments adaptés à votre situation. Respectez les notices, vérifiez les interactions et demandez conseil au pharmacien. En cas d'intoxication, sollicitez un centre antipoison. En présence de signes graves, appelez le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 16 décembre 2026 Sources : Assurance Maladie – Se soigner seul avec l'automédication ; Agence nationale de sécurité du médicament et des produits de santé ; Base de données publique des médicaments ; Ordre national des pharmaciens
 
@@ -37138,7 +37158,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire lorsqu'une situation de crise empêche de poursuivre son traitement médical ?
 URL : https://tousprets.fr/rupture-traitement-maladie-chronique.html · Rubrique : Personnes vulnérables · Mis à jour : 2026-12-08
 
-Si votre traitement chronique risque d'être interrompu, contactez rapidement votre pharmacien ou votre médecin pour organiser sa continuité. Ne modifiez pas les doses et ne remplacez pas vous-même un médicament. En présence de signes graves, faites appeler le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+Si votre traitement chronique risque d'être interrompu, contactez rapidement votre pharmacien ou votre médecin pour organiser sa continuité. Ne modifiez pas les doses et ne remplacez pas vous-même un médicament. En présence de signes graves, faites appeler le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 8 décembre 2026 Sources : Assurance Maladie ; Agence nationale de sécurité du médicament et des produits de santé ; Ordre national des pharmaciens ; Ministère de la Santé
 
@@ -37327,7 +37347,7 @@ Préparer mon kit dans l'appli gratuite
 ## Comment évacuer une personne à mobilité réduite pendant une situation d'urgence ?
 URL : https://tousprets.fr/evacuation-personne-mobilite-reduite.html · Rubrique : Personnes vulnérables · Mis à jour : 2026-12-08
 
-Préparez une évacuation adaptée aux capacités et aux besoins médicaux de la personne. En cas de danger, privilégiez les itinéraires accessibles et sécurisés, sans improviser de portage dangereux. Si l'évacuation est impossible ou qu'une vie est menacée, appelez le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+Préparez une évacuation adaptée aux capacités et aux besoins médicaux de la personne. En cas de danger, privilégiez les itinéraires accessibles et sécurisés, sans improviser de portage dangereux. Si l'évacuation est impossible ou qu'une vie est menacée, appelez le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 8 décembre 2026 Sources : Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises ; Ministère chargé de l'Autonomie et du Handicap ; Service Public
 
@@ -37689,7 +37709,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire lorsqu'une situation de crise empêche de poursuivre une dialyse ?
 URL : https://tousprets.fr/dialyse-interruption-soins-urgence.html · Rubrique : Personnes vulnérables · Mis à jour : 2026-12-08
 
-Si une séance de dialyse ne peut pas être réalisée, contactez immédiatement votre centre ou votre néphrologue pour organiser sa continuité. N'attendez pas l'apparition de complications. En cas d'essoufflement important, de palpitations ou de malaise, faites appeler le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+Si une séance de dialyse ne peut pas être réalisée, contactez immédiatement votre centre ou votre néphrologue pour organiser sa continuité. N'attendez pas l'apparition de complications. En cas d'essoufflement important, de palpitations ou de malaise, faites appeler le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 8 décembre 2026 Sources : Assurance Maladie ; Société francophone de néphrologie, dialyse et transplantation ; France Rein ; Hospices civils de Lyon ; Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises
 
@@ -37874,7 +37894,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire si une coupure électrique interrompt l'oxygène médical ou l'assistance respiratoire ?
 URL : https://tousprets.fr/interruption-oxygene-medical-respirateur.html · Rubrique : Personnes vulnérables · Mis à jour : 2026-12-23
 
-En cas de panne d'un appareil d'assistance respiratoire, utilisez immédiatement la solution de secours prévue par votre équipe médicale et contactez votre prestataire. Si la continuité d'un traitement vital ne peut être assurée, faites appeler le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger), sans attendre l'apparition de symptômes.
+En cas de panne d'un appareil d'assistance respiratoire, utilisez immédiatement la solution de secours prévue par votre équipe médicale et contactez votre prestataire. Si la continuité d'un traitement vital ne peut être assurée, faites appeler le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler), sans attendre l'apparition de symptômes.
 
 Mis à jour le 23 décembre 2026 Sources : Haute Autorité de santé ; Ministère de la Santé ; Agences régionales de santé ; Enedis ; Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises
 
@@ -38207,7 +38227,7 @@ Préparer mon kit dans l'appli gratuite
 ## Comment se préparer à une catastrophe pendant la grossesse ?
 URL : https://tousprets.fr/grossesse-preparation-kit-urgence.html · Rubrique : Personnes vulnérables · Mis à jour : 2026-12-08
 
-Pendant la grossesse, la préparation aux situations d’urgence doit intégrer la continuité du suivi médical, l’accès à une maternité et les besoins spécifiques en eau, alimentation et hygiène. Conservez vos documents médicaux dans votre kit d’urgence et identifiez une solution de transport. En cas de saignement vaginal, de douleur abdominale intense, de perte de liquide ou de diminution inhabituelle des mouvements du bébé, contactez immédiatement votre maternité. En cas de saignement abondant, de malaise grave, de convulsions ou d’impossibilité de déplacement sûr, appelez le 15 ou le 112.
+Pendant la grossesse, la préparation aux situations d’urgence doit intégrer la continuité du suivi médical, l’accès à une maternité et les besoins spécifiques en eau, alimentation et hygiène. En cas de saignement abondant, de malaise grave, de convulsions ou d’impossibilité de déplacement sûr, appelez le 15 ou le 112.
 
 Mis à jour le 8 décembre 2026 Sources : Assurance maladie ; Ministère de la Santé ; OMS ; Géorisques
 
@@ -38236,6 +38256,8 @@ Mis à jour le 8 décembre 2026 Sources : Assurance maladie ; Ministère de la S
 - Ne pas interrompre brutalement un traitement indispensable sans avis médical.
 
 Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+Bon à savoir. Conservez vos documents médicaux dans votre kit d’urgence et identifiez une solution de transport. En cas de saignement vaginal, de douleur abdominale intense, de perte de liquide ou de diminution inhabituelle des mouvements du bébé, contactez immédiatement votre maternité.
 
 ### Que prévoir dans son kit d’urgence pendant la grossesse ?
 
@@ -39543,7 +39565,7 @@ Préparer mon kit dans l'appli gratuite
 ## Détecteur de fumée : l’obligation et les bons gestes
 URL : https://tousprets.fr/detecteur-de-fumee.html · Rubrique : Sécurité de la maison · Mis à jour : 2026-12-24
 
-Depuis le 8 mars 2015, chaque logement doit être équipé d’au moins un détecteur avertisseur autonome de fumée (DAAF). L’obligation découle de la loi n° 2010-238 du 9 mars 2010. Le propriétaire installe le détecteur ; l’occupant l’entretient et le remplace si besoin. En cas de manquement, la responsabilité peut être engagée en cas d’incendie. Il se fixe de préférence dans le couloir qui dessert les chambres, loin de la cuisine et de la salle de bain. Testez-le régulièrement.
+Depuis le 8 mars 2015, chaque logement doit être équipé d’au moins un détecteur avertisseur autonome de fumée (DAAF). L’obligation découle de la loi n° 2010-238 du 9 mars 2010. Le propriétaire installe le détecteur ; l’occupant l’entretient et le remplace si besoin. En cas de manquement, la responsabilité peut être engagée en cas d’incendie.
 
 Par l’éditeur de Tous prêts · Mis à jour le 24 décembre 2026
 
@@ -39576,6 +39598,8 @@ Par l’éditeur de Tous prêts · Mis à jour le 24 décembre 2026
 - Ne placez pas le détecteur près de la cuisine ou de la salle de bain
 
 Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+Bon à savoir. Il se fixe de préférence dans le couloir qui dessert les chambres, loin de la cuisine et de la salle de bain. Testez-le régulièrement.
 
 ### Ce que dit la loi
 
@@ -39673,7 +39697,7 @@ Préparer mon kit dans l'appli gratuite
 ## Monoxyde de carbone : reconnaître le danger et s’équiper d’un détecteur
 URL : https://tousprets.fr/monoxyde-de-carbone-detecteur.html · Rubrique : Sécurité de la maison · Mis à jour : 2026-12-24
 
-Le monoxyde de carbone (CO) ne se voit pas, ne se sent pas et n’irrite pas : on peut s’intoxiquer en dormant sans jamais s’en rendre compte. Le risque augmente en hiver et lors des coupures d'électricité, quand des appareils à combustion sont mal utilisés. Un détecteur de monoxyde de carbone est une protection utile, qui complète sans les remplacer l'entretien des appareils et l'aération. En cas de symptômes, sortez sans attendre l'alarme.
+Le monoxyde de carbone (CO) ne se voit pas, ne se sent pas et n’irrite pas : on peut s’intoxiquer en dormant. En cas de maux de tête, de nausées ou de vertiges, sortez sans attendre l’alarme et appelez les secours. Le risque augmente en hiver et lors des coupures d’électricité, quand des appareils à combustion sont mal utilisés.
 
 Par l’éditeur de Tous prêts · Mis à jour le 24 décembre 2026
 
@@ -39706,6 +39730,8 @@ Par l’éditeur de Tous prêts · Mis à jour le 24 décembre 2026
 - Ne comptez pas sur le détecteur de fumée pour détecter le CO
 
 Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+Bon à savoir. Un détecteur de monoxyde de carbone est une protection utile, qui complète sans les remplacer l’entretien des appareils et l’aération.
 
 ### Un gaz invisible qui tue chaque année
 
@@ -41236,7 +41262,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire lorsqu'une batterie au lithium surchauffe, fume ou prend feu ?
 URL : https://tousprets.fr/incendie-batterie-lithium-trottinette.html · Rubrique : Sécurité de la maison · Mis à jour : 2026-12-08
 
-Une batterie au lithium qui fume, crépite ou prend feu présente un risque important d'incendie, de projections et d'émission de gaz toxiques. Évacuez immédiatement les lieux, fermez les portes derrière vous et appelez le 18 ou le 112. En présence de blessés, sollicitez également le 15 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+Une batterie au lithium qui fume, crépite ou prend feu présente un risque important d'incendie, de projections et d'émission de gaz toxiques. Évacuez immédiatement les lieux, fermez les portes derrière vous et appelez le 18 ou le 112. En présence de blessés, sollicitez également le 15 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 8 décembre 2026 Sources : Direction générale de la concurrence, de la consommation et de la répression des fraudes ; Institut national de recherche et de sécurité ; Service départemental d'incendie et de secours de la Haute-Garonne ; Service d'incendie et de secours du Bas-Rhin ; Ministère de l'Intérieur
 
@@ -41612,7 +41638,7 @@ Préparer mon kit dans l'appli gratuite
 ## Peut-on utiliser un réchaud de camping ou un barbecue à l'intérieur pendant une coupure électrique ?
 URL : https://tousprets.fr/rechaud-camping-barbecue-risques-interieur.html · Rubrique : Sécurité de la maison · Mis à jour : 2026-12-23
 
-N'utilisez jamais à l'intérieur un barbecue, un brasero ou un réchaud conçu exclusivement pour l'extérieur. Ces appareils peuvent provoquer une intoxication mortelle au monoxyde de carbone. En cas de symptômes ou de suspicion d'intoxication, évacuez les lieux et appelez le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+N'utilisez jamais à l'intérieur un barbecue, un brasero ou un réchaud conçu exclusivement pour l'extérieur. Ces appareils peuvent provoquer une intoxication mortelle au monoxyde de carbone. En cas de symptômes ou de suspicion d'intoxication, évacuez les lieux et appelez le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 23 décembre 2026 Sources : Ministère de la Santé ; Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail ; Santé publique France ; Direction générale de la concurrence, de la consommation et de la répression des fraudes
 
@@ -44691,7 +44717,7 @@ Préparer mon kit dans l'appli gratuite
 ## Toilettes sèches d'urgence et hygiène sans eau
 URL : https://tousprets.fr/toilettes-seches-hygiene-sans-eau.html · Rubrique : Eau potable et hygiène · Mis à jour : 2026-12-23
 
-Quand l'eau est coupée, gardez votre réserve pour boire et cuisiner, pas pour la chasse d'eau. Un seau de 15 à 20 litres, deux sacs poubelle solides et de la sciure ou de la litière suffisent pour faire des toilettes sèches. Lavez-vous les mains au gel hydroalcoolique après chaque passage pour éviter les maladies. Le gel hydroalcoolique est efficace sur des mains non visiblement souillées : si vos mains sont visiblement sales, lavez-les à l'eau et au savon dès que possible, car les matières fécales peuvent transmettre des germes responsables de gastro-entérites, d'hépatite A ou de typhoïde.
+Quand l'eau est coupée, gardez votre réserve pour boire et cuisiner, pas pour la chasse d'eau. Un seau de 15 à 20 litres, deux sacs poubelle solides et de la sciure ou de la litière suffisent pour faire des toilettes sèches. Lavez-vous les mains au gel hydroalcoolique après chaque passage pour éviter les maladies.
 
 Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
@@ -44726,6 +44752,8 @@ Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 - Ne gardez pas les sacs à portée des enfants et des animaux
 
 Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+Bon à savoir. Le gel hydroalcoolique est efficace sur des mains non visiblement souillées : si vos mains sont visiblement sales, lavez-les à l'eau et au savon dès que possible, car les matières fécales peuvent transmettre des germes responsables de gastro-entérites, d'hépatite A ou de typhoïde.
 
 ### Fabriquer des toilettes sèches en 5 minutes
 
@@ -44994,7 +45022,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire lorsque les eaux usées remontent dans les toilettes ou le logement ?
 URL : https://tousprets.fr/eaux-usees-refoulement-egouts.html · Rubrique : Eau potable et hygiène · Mis à jour : 2026-12-16
 
-En cas de refoulement des égouts, cessez d'utiliser les équipements sanitaires, éloignez les occupants des zones contaminées et contactez le service d'assainissement. Ne manipulez pas une installation électrique exposée à l'eau. En présence d'un danger vital, appelez le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+En cas de refoulement des égouts, cessez d'utiliser les équipements sanitaires, éloignez les occupants des zones contaminées et contactez le service d'assainissement. Ne manipulez pas une installation électrique exposée à l'eau. En présence d'un danger vital, appelez le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 16 décembre 2026 Sources : Ministère de la Santé ; Ministère de la Transition écologique ; Légifrance – Règlement sanitaire relatif à l'usage des locaux d'habitation ; Agences régionales de santé ; Ministère de l'Intérieur
 
@@ -45551,7 +45579,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire lorsque l'eau du robinet ou une réserve d'eau est contaminée chimiquement ?
 URL : https://tousprets.fr/eau-contamination-chimique-metaux.html · Rubrique : Eau potable et hygiène · Mis à jour : 2026-12-08
 
-En cas de contamination chimique suspectée, cessez d'utiliser l'eau concernée pour boire, cuisiner et préparer les biberons. Utilisez une source d'eau potable sûre et respectez les restrictions des autorités sanitaires. L'ébullition ne permet pas d'éliminer la plupart des contaminants chimiques et peut augmenter la concentration de certaines substances. Les pastilles de chlore, les filtres à charbon et les lampes UV ne retiennent pas les métaux lourds dissous (plomb, arsenic) ni les nitrates : seule une source d'eau de remplacement déclarée potable ou une analyse par un laboratoire agréé permet de confirmer la sécurité.
+En cas de contamination chimique suspectée, cessez d'utiliser l'eau concernée pour boire, cuisiner et préparer les biberons. Utilisez une source d'eau potable sûre et respectez les restrictions des autorités sanitaires. L'ébullition ne permet pas d'éliminer la plupart des contaminants chimiques et peut augmenter la concentration de certaines substances.
 
 Mis à jour le 8 décembre 2026 Sources : Ministère de la Santé ; Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail ; Agences régionales de santé ; Association des centres antipoison et de toxicovigilance
 
@@ -45580,6 +45608,8 @@ Mis à jour le 8 décembre 2026 Sources : Ministère de la Santé ; Agence natio
 - Ne généralisez pas les consignes d'un précédent incident sanitaire
 
 Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+Bon à savoir. Les pastilles de chlore, les filtres à charbon et les lampes UV ne retiennent pas les métaux lourds dissous (plomb, arsenic) ni les nitrates : seule une source d'eau de remplacement déclarée potable ou une analyse par un laboratoire agréé permet de confirmer la sécurité.
 
 ### Comprendre les différentes contaminations chimiques de l'eau
 
@@ -46426,7 +46456,7 @@ Préparer mon kit dans l'appli gratuite
 ## Comment se laver sans eau courante ?
 URL : https://tousprets.fr/hygiene-corporelle-sans-douche.html · Rubrique : Eau potable et hygiène · Mis à jour : 2026-12-23
 
-Pendant une coupure d’eau prolongée, une toilette au gant avec une bassine d’eau propre permet de maintenir une hygiène corporelle satisfaisante. Privilégiez le visage, les aisselles, les pieds et les parties intimes externes. Pour la toilette intime, servez-vous de votre main propre plutôt que du gant, qui garde les microbes. Utilisez du savon doux et du linge propre, puis séchez soigneusement la peau. Préservez suffisamment d’eau potable pour boire, préparer les repas et assurer les soins indispensables.
+Pendant une coupure d’eau prolongée, une toilette au gant avec une bassine d’eau propre permet de maintenir une hygiène corporelle satisfaisante. Privilégiez le visage, les aisselles, les pieds et les parties intimes externes. Pour la toilette intime, servez-vous de votre main propre plutôt que du gant, qui garde les microbes.
 
 Mis à jour le 23 décembre 2026 Sources : OMS ; Assurance maladie ; ANSES ; Solidarités International
 
@@ -46453,6 +46483,8 @@ Mis à jour le 23 décembre 2026 Sources : OMS ; Assurance maladie ; ANSES ; Sol
 - N'utilisez pas de produits parfumés agressifs ou désinfectants ménagers sur la peau
 
 Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+Bon à savoir. Utilisez du savon doux et du linge propre, puis séchez soigneusement la peau. Préservez suffisamment d’eau potable pour boire, préparer les repas et assurer les soins indispensables.
 
 ### Quel matériel prévoir pour une toilette sans douche ?
 
@@ -47029,7 +47061,7 @@ Préparer mon kit dans l'appli gratuite
 ## Légionelles : sécuriser l’eau chaude après une longue absence
 URL : https://tousprets.fr/legionelles-eau-chaude-apres-absence.html · Rubrique : Eau potable et hygiène · Mis à jour : 2026-12-16
 
-Après des vacances, une évacuation ou une longue période d’inoccupation du logement, faites couler l’eau froide et l’eau chaude à tous les points d’eau avant de les réutiliser, particulièrement les douches. La stagnation de l’eau et certaines températures favorisent la multiplication des légionelles, des bactéries susceptibles de provoquer une infection pulmonaire grave lorsqu’elles sont inhalées sous forme de fines gouttelettes. Entretenez régulièrement votre installation et consultez rapidement un médecin en cas de symptômes évocateurs.
+Après des vacances, une évacuation ou une longue période d’inoccupation du logement, faites couler l’eau froide et l’eau chaude à tous les points d’eau avant de les réutiliser, particulièrement les douches.
 
 Mis à jour le 16 décembre 2026 Lecture : 8 min Sources : Ministère de la Santé, Haut Conseil de la santé publique, Santé publique France, ANSES, Légifrance, Assurance Maladie
 
@@ -47058,6 +47090,8 @@ Mis à jour le 16 décembre 2026 Lecture : 8 min Sources : Ministère de la Sant
 - Ne mélangez jamais les produits de détartrage et de désinfection.
 
 Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+Bon à savoir. La stagnation de l’eau et certaines températures favorisent la multiplication des légionelles, des bactéries susceptibles de provoquer une infection pulmonaire grave lorsqu’elles sont inhalées sous forme de fines gouttelettes. Entretenez régulièrement votre installation et consultez rapidement un médecin en cas de symptômes évocateurs.
 
 ### Pourquoi les légionelles peuvent-elles se développer dans l’eau chaude de la maison ?
 
@@ -48452,7 +48486,7 @@ Préparer mon kit dans l'appli gratuite
 ## Comment éviter une intoxication liée à la consommation de plantes ou de champignons sauvages ?
 URL : https://tousprets.fr/cueillette-plantes-champignons-intoxication.html · Rubrique : Stock alimentaire · Mis à jour : 2026-12-24
 
-Ne consommez jamais une plante ou un champignon sauvage dont l'identification reste incertaine. Faites contrôler votre cueillette par un spécialiste compétent. En cas d'ingestion suspecte, contactez immédiatement un centre antipoison. En présence de signes graves, appelez le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+Ne consommez jamais une plante ou un champignon sauvage dont l'identification reste incertaine. Faites contrôler votre cueillette par un spécialiste compétent. En cas d'ingestion suspecte, contactez immédiatement un centre antipoison. En présence de signes graves, appelez le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 24 décembre 2026 Sources : Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail – Cueillette et consommation des champignons, édition 2026 ; Anses – Confusion entre colchique et ail des ours ; Centres antipoison français ; Ministère de l'Intérieur – Références techniques nationales PSC de juillet 2026
 
@@ -48786,7 +48820,7 @@ Préparer mon kit dans l'appli gratuite
 ## Comment prévenir le botulisme lié aux conserves maison et reconnaître une intoxication ?
 URL : https://tousprets.fr/botulisme-conserves-maison-prevention.html · Rubrique : Stock alimentaire · Mis à jour : 2026-12-08
 
-Le botulisme alimentaire est une intoxication rare mais potentiellement mortelle, notamment associée à certaines conserves maison insuffisamment maîtrisées. Ne goûtez jamais un aliment suspect. Une vision double, une difficulté à avaler ou une faiblesse musculaire après un repas impose d'appeler immédiatement le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
+Le botulisme alimentaire est une intoxication rare mais potentiellement mortelle, notamment associée à certaines conserves maison insuffisamment maîtrisées. Ne goûtez jamais un aliment suspect. Une vision double, une difficulté à avaler ou une faiblesse musculaire après un repas impose d'appeler immédiatement le 15, le 18 ou le 112 (114 par SMS si vous ne pouvez pas parler).
 
 Mis à jour le 8 décembre 2026 Sources : Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail – Le botulisme, une maladie potentiellement mortelle pour les humains et les animaux ; Santé publique France – Botulisme ; Institut Pasteur ; Ministère de l'Agriculture et de la Souveraineté alimentaire
 
@@ -49807,7 +49841,7 @@ Préparer mon kit dans l'appli gratuite
 ## Se chauffer sans électricité : les méthodes sûres
 URL : https://tousprets.fr/se-chauffer-sans-electricite.html · Rubrique : Énergie et chauffage · Mis à jour : 2026-12-23
 
-Pour se chauffer sans électricité, regroupez-vous dans une petite pièce, superposez les vêtements et, pour les adultes et les grands enfants, couvrez la tête et dormez sous plusieurs couvertures. Un nourrisson dort sur le dos dans son propre lit, dans une gigoteuse adaptée, sans couette, couverture ni oreiller. Une cheminée ou un poêle ne convient que s'il est conçu pour cet usage et entretenu. N'utilisez jamais barbecue, brasero, réchaud ou groupe électrogène à l'intérieur : le monoxyde de carbone tue.
+Pour se chauffer sans électricité, regroupez-vous dans une petite pièce et superposez les vêtements. Adultes et grands enfants peuvent dormir la tête couverte, sous plusieurs couvertures. Jamais un nourrisson : il dort sur le dos, en gigoteuse. N’utilisez jamais barbecue, brasero, réchaud ou groupe électrogène à l’intérieur : le monoxyde de carbone tue.
 
 Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 
@@ -49844,6 +49878,8 @@ Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
 - Ne chauffez pas avec une bougie sous pot en terre cuite
 
 Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+Bon à savoir. Un nourrisson dort dans son propre lit, dans une gigoteuse adaptée, sans couette, couverture ni oreiller. Une cheminée ou un poêle ne convient que s’il est conçu pour cet usage et entretenu.
 
 ### Pourquoi la perte de chauffage est critique
 
@@ -50117,7 +50153,7 @@ Préparer mon kit dans l'appli gratuite
 ## Générateur électrique et panneau solaire : que choisir pour une coupure de courant ?
 URL : https://tousprets.fr/generateur-electrique-panneau-solaire.html · Rubrique : Énergie et chauffage · Mis à jour : 2026-12-24
 
-Pour la plupart des foyers, une batterie externe, une lampe et une radio suffisent pour 72 heures. Un générateur ne devient utile que pour un congélateur, une pompe ou un appareil médical. Pour un appareil médical vital (concentrateur d'oxygène, ventilateur), un groupe électrogène ou une station électrique n'est pas une solution de secours suffisante sans validation du prestataire de santé : une bouteille d'oxygène de secours ou une batterie spécifique à l'appareil doit être prévue avec le médecin. Deux solutions existent : le groupe électrogène à carburant, puissant mais toujours dehors, et la station électrique rechargée par un panneau solaire, silencieuse et utilisable à l'intérieur.
+Pour la plupart des foyers, une batterie externe, une lampe et une radio suffisent pour 72 heures. Un générateur ne devient utile que pour un congélateur, une pompe ou un appareil médical.
 
 Par l’éditeur de Tous prêts · Mis à jour le 24 décembre 2026
 
@@ -50152,6 +50188,8 @@ Par l’éditeur de Tous prêts · Mis à jour le 24 décembre 2026
 - Ne pas laisser une station électrique en charge sans surveillance.
 
 Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+Bon à savoir. Pour un appareil médical vital (concentrateur d'oxygène, ventilateur), un groupe électrogène ou une station électrique n'est pas une solution de secours suffisante sans validation du prestataire de santé : une bouteille d'oxygène de secours ou une batterie spécifique à l'appareil doit être prévue avec le médecin. Deux solutions existent : le groupe électrogène à carburant, puissant mais toujours dehors, et la station électrique rechargée par un panneau solaire, silencieuse et utilisable à l'intérieur.
 
 ### En avez-vous vraiment besoin ?
 
@@ -53607,7 +53645,7 @@ Préparer mon kit dans l'appli gratuite
 ## Arnaques au dépannage après un sinistre : comment les éviter ?
 URL : https://tousprets.fr/arnaques-depannage-apres-sinistre.html · Rubrique : Après une catastrophe · Mis à jour : 2026-12-16
 
-Après une tempête, une inondation ou un incendie, contactez votre assurance avant de commander des réparations et privilégiez les professionnels dont vous avez vérifié l’identité. Exigez un devis détaillé avant toute intervention, même urgente, et limitez les travaux immédiats à ceux nécessaires pour protéger les personnes et empêcher l’aggravation des dommages. En cas de pratique abusive, conservez les preuves et utilisez SignalConso ou déposez plainte si vous êtes victime d’une escroquerie.
+Après une tempête, une inondation ou un incendie, contactez votre assurance avant de commander des réparations et privilégiez les professionnels dont vous avez vérifié l’identité. Exigez un devis détaillé avant toute intervention, même urgente, et limitez les travaux immédiats à ceux nécessaires pour protéger les personnes et empêcher l’aggravation des dommages.
 
 Mis à jour le 16 décembre 2026 Lecture : 8 min Sources : DGCCRF, ministère de l’Économie, Service Public, Direction interministérielle du numérique
 
@@ -53636,6 +53674,8 @@ Mis à jour le 16 décembre 2026 Lecture : 8 min Sources : DGCCRF, ministère de
 - Ne commandez pas de travaux non urgents sous la pression.
 
 Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+Bon à savoir. En cas de pratique abusive, conservez les preuves et utilisez SignalConso ou déposez plainte si vous êtes victime d’une escroquerie.
 
 ### Pourquoi faut-il distinguer la mise en sécurité des réparations définitives ?
 
@@ -54337,7 +54377,7 @@ Préparer mon kit dans l'appli gratuite
 ## Comment se protéger d'une submersion marine ou d'une houle cyclonique en outre-mer ?
 URL : https://tousprets.fr/submersion-marine-houle-cyclonique.html · Rubrique : Outre-mer · Mis à jour : 2026-12-08
 
-En cas de vigilance vagues-submersion, éloignez-vous du littoral exposé, évitez les activités nautiques et respectez les interdictions de circulation. Si votre logement se trouve dans une zone menacée, préparez votre mise en sécurité selon les instructions des autorités. Une houle dangereuse peut atteindre les côtes même sans cyclone directement présent. Une houle cyclonique peut se propager à plusieurs centaines de kilomètres du système tropical : consultez la vigilance vagues-submersion même si le ciel est dégagé et que la mer paraît calme près de chez vous.
+En cas de vigilance vagues-submersion, éloignez-vous du littoral exposé, évitez les activités nautiques et respectez les interdictions de circulation. Si votre logement se trouve dans une zone menacée, préparez votre mise en sécurité selon les instructions des autorités. Une houle dangereuse peut atteindre les côtes même sans cyclone directement présent.
 
 Mis à jour le 8 décembre 2026 Sources : Géorisques (risques littoraux) ; ministère de l'Intérieur (vigilance vagues-submersion) ; ministère de la Transition écologique ; préfecture et DEAL de La Réunion
 
@@ -54366,6 +54406,8 @@ Mis à jour le 8 décembre 2026 Sources : Géorisques (risques littoraux) ; mini
 - Ne retournez pas dans une zone interdite simplement parce que la mer semble calme
 
 Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+Bon à savoir. Une houle cyclonique peut se propager à plusieurs centaines de kilomètres du système tropical : consultez la vigilance vagues-submersion même si le ciel est dégagé et que la mer paraît calme près de chez vous.
 
 ### Qu'est-ce qu'une submersion marine ou une houle cyclonique ?
 
@@ -55093,7 +55135,7 @@ Préparer mon kit dans l'appli gratuite
 ## Kit d'urgence en Guyane : inondations et coupures en première ligne
 URL : https://tousprets.fr/kit-urgence-guyane.html · Rubrique : Outre-mer · Mis à jour : 2026-12-16
 
-En Guyane, le kit 72 h répond d'abord aux inondations, aux orages violents et aux coupures prolongées d'électricité et d'eau, en particulier en saison des pluies. Pas de cyclone, mais des intempéries capables de couper les routes. La Guyane connaît deux saisons des pluies (de décembre à février et d'avril à juillet) et les crues du Maroni et de l'Oyapock peuvent isoler des communes pendant plusieurs jours : prévoyez une autonomie supérieure à 72 heures pour les zones intérieures.
+En Guyane, le kit 72 h répond d'abord aux inondations, aux orages violents et aux coupures prolongées d'électricité et d'eau, en particulier en saison des pluies. Pas de cyclone, mais des intempéries capables de couper les routes.
 
 Par l’éditeur de Tous prêts · Mis à jour le 16 décembre 2026
 
@@ -55126,6 +55168,8 @@ Par l’éditeur de Tous prêts · Mis à jour le 16 décembre 2026
 - N'utilisez pas l'eau du robinet ou de puits sans accord des autorités
 
 Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+Bon à savoir. La Guyane connaît deux saisons des pluies (de décembre à février et d'avril à juillet) et les crues du Maroni et de l'Oyapock peuvent isoler des communes pendant plusieurs jours : prévoyez une autonomie supérieure à 72 heures pour les zones intérieures.
 
 ### Les risques majeurs en Guyane
 
@@ -55574,7 +55618,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire en cas de suspicion de paludisme en Guyane ?
 URL : https://tousprets.fr/paludisme-guyane-prevention-urgence.html · Rubrique : Outre-mer · Mis à jour : 2026-12-08
 
-Le paludisme est une maladie parasitaire due à des parasites du genre Plasmodium, transmis par la piqûre de moustiques anophèles femelles infectés, principalement actifs entre le crépuscule et l’aube. En Guyane, le risque varie selon les secteurs géographiques et les activités pratiquées. Toute fièvre pendant ou après un séjour dans une zone exposée nécessite une consultation médicale urgente. La prévention repose notamment sur la protection contre les piqûres.
+Toute fièvre pendant ou après un séjour dans une zone exposée nécessite une consultation médicale urgente. Le paludisme est transmis par la piqûre de moustiques actifs surtout entre le crépuscule et l’aube. En Guyane, le risque varie selon les secteurs et les activités. La prévention repose notamment sur la protection contre les piqûres.
 
 Mis à jour le 8 décembre 2026 Sources : Institut Pasteur ; Santé publique France ; OMS ; ARS Guyane
 
@@ -55601,6 +55645,8 @@ Mis à jour le 8 décembre 2026 Sources : Institut Pasteur ; Santé publique Fra
 - N'attendez pas une nouvelle poussée de fièvre pour consulter
 
 Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+Bon à savoir. Le paludisme est dû à des parasites du genre Plasmodium. Ce sont les moustiques anophèles femelles infectés qui les transmettent.
 
 ### Dans quelles zones de Guyane existe-t-il un risque ?
 
@@ -55665,7 +55711,7 @@ Préparer mon kit dans l'appli gratuite
 ## Kit d’urgence en Nouvelle-Calédonie : comment se préparer ?
 URL : https://tousprets.fr/kit-urgence-nouvelle-caledonie.html · Rubrique : Outre-mer · Mis à jour : 2026-12-16
 
-En Nouvelle-Calédonie, préparez un kit d’urgence permettant à votre foyer de rester autonome pendant au moins 72 heures en cas de cyclone, de séisme, de tsunami ou d’interruption des réseaux essentiels. Constituez des réserves adaptées au climat tropical et apprenez à reconnaître les niveaux d’alerte cyclonique locaux. En cas d’urgence, contactez le 15 pour le SAMU, le 18 pour les pompiers, le 17 pour la police ou la gendarmerie et le 16 pour les secours en mer.
+En Nouvelle-Calédonie, préparez un kit d’urgence permettant à votre foyer de rester autonome pendant au moins 72 heures en cas de cyclone, de séisme, de tsunami ou d’interruption des réseaux essentiels. En cas d’urgence, contactez le 15 pour le SAMU, le 18 pour les pompiers, le 17 pour la police ou la gendarmerie et le 16 pour les secours en mer.
 
 Mis à jour le 16 décembre 2026 Lecture : 8 min Sources : Sécurité civile de la Nouvelle-Calédonie, Gouvernement de la Nouvelle-Calédonie, Ministère de l’Intérieur, Centre opérationnel de surveillance et de sauvetage de Nouvelle-Calédonie
 
@@ -55694,6 +55740,8 @@ Mis à jour le 16 décembre 2026 Lecture : 8 min Sources : Sécurité civile de 
 - Ne consommez pas une eau dont la potabilité est incertaine.
 
 Résumé de cette fiche ; en danger immédiat, appelez le 15, le 17 ou le 18. Notre méthode
+
+Bon à savoir. Constituez des réserves adaptées au climat tropical et apprenez à reconnaître les niveaux d’alerte cyclonique locaux.
 
 ### Quels risques faut-il anticiper en Nouvelle-Calédonie ?
 
@@ -57855,7 +57903,7 @@ Préparer mon kit dans l'appli gratuite
 ## Plan familial de mise en sûreté (PFMS) : organiser son foyer
 URL : https://tousprets.fr/plan-familial-mise-en-surete.html · Rubrique : Alerte et information · Mis à jour : 2026-12-08
 
-Un plan familial de mise en sûreté (PFMS) est un document écrit qui prépare chaque membre du foyer à une crise : rôles de chacun, point de rendez-vous, contacts et numéros d'urgence (15, 17, 18, 112), kit d'urgence 72 h avec 6 litres d'eau par personne. Gardez-le sur papier et vérifiez le kit chaque année. En pratique, fixez deux dates fixes dans l'année (par exemple au changement d'heure, en mars et en octobre) pour vérifier les dates de péremption, les piles et la mise à jour des contacts, et glissez une copie du PFMS dans le kit d'urgence.
+Un plan familial de mise en sûreté (PFMS) est un document écrit qui prépare chaque membre du foyer à une crise : rôles de chacun, point de rendez-vous, contacts et numéros d'urgence (15, 17, 18, 112), kit d'urgence 72 h avec 6 litres d'eau par personne. Gardez-le sur papier et vérifiez le kit chaque année.
 
 Par l’éditeur de Tous prêts · Mis à jour le 8 décembre 2026
 
@@ -57888,6 +57936,8 @@ Par l’éditeur de Tous prêts · Mis à jour le 8 décembre 2026
 - Ne gardez pas uniquement un répertoire numérique
 
 Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+Bon à savoir. En pratique, fixez deux dates fixes dans l'année (par exemple au changement d'heure, en mars et en octobre) pour vérifier les dates de péremption, les piles et la mise à jour des contacts, et glissez une copie du PFMS dans le kit d'urgence.
 
 ### Qui fait quoi en cas d'alerte ou de crise
 
