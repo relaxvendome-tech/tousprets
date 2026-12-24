@@ -5752,7 +5752,7 @@ URL : https://tousprets.fr/apres-tempete-arbres-toiture-deblaiement.html · Rubr
 
 Après une tempête, les dangers persistent malgré le retour du calme. Des arbres fragilisés, des câbles électriques endommagés et des éléments de toiture instables peuvent provoquer des accidents graves. Inspectez votre propriété uniquement depuis un endroit sûr, éloignez les occupants des zones dangereuses et contactez les professionnels compétents. Ne montez pas sur votre toit et ne découpez pas vous-même les arbres instables.
 
-Mis à jour le 24 décembre 2026 Sources : Sécurité civile ; Sapeurs-pompiers de France
+Mis à jour le 24 décembre 2026 Sources : Sécurité civile ; Météo-France ; ministère de l’Agriculture ; Enedis et 2 autres
 
 ### L'essentiel
 
@@ -5894,16 +5894,24 @@ Attendez que le réseau soit désinfecté, conseillent les sapeurs-pompiers. Dem
 
 - Sécurité civile (ministère de l’Intérieur) — Tempête et cyclone : conseils
 
+- Météo-France — Les tempêtes remarquables en France, 03/09/2025
+
+- Ministère de l'Agriculture — Recommandations de sécurité lors de l'exploitation des chablis, 09/03/2009
+
+- Enedis — Dépannage et urgences
+
+- INRS — Risques liés aux chutes de hauteur
+
 Préparer mon kit dans l'appli gratuite
 
 ---
 
 ## Que faire en cas de submersion marine ou de tempête sur le littoral ?
-URL : https://tousprets.fr/submersion-marine-tempete-cotiere-xynthia.html · Rubrique : Catastrophes naturelles · Mis à jour : 2026-12-23
+URL : https://tousprets.fr/submersion-marine-tempete-cotiere-xynthia.html · Rubrique : Catastrophes naturelles · Mis à jour : 2026-12-24
 
 En cas de menace de submersion marine, éloignez-vous du littoral, des digues et des zones basses. Préparez une évacuation anticipée selon les consignes des autorités, particulièrement si votre logement ne possède pas d'étage. Si l'eau envahit votre habitation, rejoignez un niveau supérieur sans traverser les eaux. La tempête Xynthia a montré combien une montée nocturne de la mer peut être brutale.
 
-Mis à jour le 23 décembre 2026 Sources : Météo-France
+Mis à jour le 24 décembre 2026 Sources : Météo-France
 
 ### L'essentiel
 
@@ -6031,16 +6039,22 @@ Oui. Malgré des marées généralement moins importantes que sur la façade atl
 
 - Météo-France — Vagues-submersion : quels dangers et comment s'en protéger ?
 
+- Météo-France — Nuit du 27 au 28 février 2010 : Xynthia, 27/02/2020
+
+- Météo-France — Dangers météorologiques : vagues-submersion
+
+- Météo-France — Conseils en cas de vigilance rouge
+
 Préparer mon kit dans l'appli gratuite
 
 ---
 
 ## Comment survivre plusieurs jours lorsqu'on est isolé après une tempête ?
-URL : https://tousprets.fr/isole-plusieurs-jours-apres-tempete.html · Rubrique : Catastrophes naturelles · Mis à jour : 2026-12-16
+URL : https://tousprets.fr/isole-plusieurs-jours-apres-tempete.html · Rubrique : Catastrophes naturelles · Mis à jour : 2026-12-24
 
 Si une tempête vous isole pendant plusieurs jours, restez dans un abri sûr, préservez vos réserves d'eau potable, protégez-vous du froid et organisez l'entraide avec vos voisins. Ne tentez pas de franchir une route détruite ou inondée. Économisez vos moyens de communication et préparez les informations permettant aux secours de vous localiser. Signalez rapidement toute urgence médicale ou menace pour votre sécurité.
 
-Mis à jour le 16 décembre 2026 Sources : Sécurité civile
+Mis à jour le 24 décembre 2026 Sources : Sécurité civile ; ministère de la Santé ; Gouvernement ; préfecture des Alpes-Maritimes
 
 ### L'essentiel
 
@@ -6178,16 +6192,24 @@ Ne vous engagez pas sur un itinéraire dangereux pour obtenir de l'eau. Utilisez
 
 - Sécurité civile (ministère de l'Intérieur) — Kit d'urgence
 
+- Ministère de la Santé — Intoxications au monoxyde de carbone
+
+- Gouvernement français — Compte rendu du Conseil des ministres du 7 octobre 2020, communication relative aux conséquences de la tempête Alex dans les Alpes-Maritimes
+
+- Préfecture des Alpes-Maritimes — Tempête Alex
+
+- Ministère de l’Intérieur — FR-Alert
+
 Préparer mon kit dans l'appli gratuite
 
 ---
 
 ## Que faire si vous trouvez un oiseau mort ou suspectez la grippe aviaire dans votre basse-cour ?
-URL : https://tousprets.fr/grippe-aviaire-oiseaux-morts-basse-cour.html · Rubrique : Catastrophes naturelles · Mis à jour : 2026-12-23
+URL : https://tousprets.fr/grippe-aviaire-oiseaux-morts-basse-cour.html · Rubrique : Catastrophes naturelles · Mis à jour : 2026-12-24
 
 Si vous découvrez un oiseau sauvage mort ou présentant un comportement anormal, ne le touchez pas et éloignez les enfants ainsi que les animaux domestiques. Signalez la découverte aux services compétents. Si vos propres volailles présentent une mortalité inhabituelle, contactez votre vétérinaire sans déplacer les animaux. Après une exposition suspecte, surveillez votre état de santé pendant dix jours.
 
-Mis à jour le 23 décembre 2026 Sources : Ministère de l’Agriculture
+Mis à jour le 24 décembre 2026 Sources : Ministère de l’Agriculture ; Office français de la biodiversité ; Santé publique France ; Service Public
 
 ### L'essentiel
 
@@ -6329,16 +6351,26 @@ Santé publique France recommande une surveillance pendant dix jours après la d
 
 - Ministère de l'Agriculture — Infographie - Influenza aviaire : les informations essentielles
 
+- Ministère de l'Agriculture — Influenza aviaire : la situation en France, 4 décembre 2026
+
+- Office français de la biodiversité — Ce qu'il faut savoir sur l'influenza aviaire
+
+- Ministère de l'Agriculture — Influenza aviaire : les mesures de biosécurité pour les opérateurs professionnels et les particuliers
+
+- Santé publique France — Grippe aviaire : la maladie
+
+- Service Public — Déclaration en ligne de détention d'oiseaux dans le cadre d'un foyer de maladie aviaire
+
 Préparer mon kit dans l'appli gratuite
 
 ---
 
 ## Comment protéger les animaux domestiques et d'élevage pendant une canicule ?
-URL : https://tousprets.fr/canicule-animaux-elevage-compagnie-protection.html · Rubrique : Catastrophes naturelles · Mis à jour : 2026-12-23
+URL : https://tousprets.fr/canicule-animaux-elevage-compagnie-protection.html · Rubrique : Catastrophes naturelles · Mis à jour : 2026-12-24
 
 Pendant une canicule, assurez aux animaux un accès permanent à une eau propre, à des zones ombragées et à une ventilation adaptée. Réduisez les efforts et les transports non indispensables. Dans les élevages, anticipez les pannes électriques et les interruptions d'abreuvement. Si un animal présente une respiration anormale, une faiblesse importante ou un effondrement, contactez immédiatement un vétérinaire.
 
-Mis à jour le 23 décembre 2026 Sources : Ministère de l’Agriculture
+Mis à jour le 24 décembre 2026 Sources : Ministère de l’Agriculture ; Légifrance ; DRAAF Centre-Val de Loire ; École nationale vétérinaire de Toulouse
 
 ### L'essentiel
 
@@ -6479,6 +6511,16 @@ Contactez rapidement votre vétérinaire afin d'évaluer les causes et de préve
 ### Sources officielles
 
 - Ministère de l'Agriculture — Professionnels, consommateurs : les précautions à prendre en cas de canicule
+
+- Ministère de l'Agriculture — Canicule : les détenteurs d'animaux invités à la plus grande vigilance, 2026
+
+- Ministère de l'Agriculture — Foire aux questions : canicule et surmortalité animale en élevage, 2026
+
+- Légifrance — Arrêté du 22 juillet 2019 restreignant le transport routier d'animaux vertébrés terrestres vivants durant les épisodes caniculaires
+
+- DRAAF Centre-Val de Loire — Fortes chaleurs
+
+- École nationale vétérinaire de Toulouse — Période de fortes chaleurs : comment protéger son animal de compagnie ?, 2026
 
 Préparer mon kit dans l'appli gratuite
 
@@ -10603,11 +10645,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Que faire si votre voiture est bloquée sur un passage à niveau ?
-URL : https://tousprets.fr/passage-niveau-voiture-bloquee-urgence.html · Rubrique : Risques technologiques et menaces · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/passage-niveau-voiture-bloquee-urgence.html · Rubrique : Risques technologiques et menaces · Mis à jour : 2026-12-24
 
 Si votre véhicule est immobilisé sur un passage à niveau, dégagez-le immédiatement s'il peut encore rouler, même en brisant une barrière prévue à cet effet. Sinon, faites sortir tous les occupants et éloignez-vous des voies. Utilisez ensuite le téléphone d'urgence du passage à niveau ou le numéro affiché pour prévenir les agents ferroviaires et permettre l'arrêt des circulations.
 
-Mis à jour le 8 décembre 2026 Sources : Gendarmerie nationale
+Mis à jour le 24 décembre 2026 Sources : Gendarmerie nationale ; SNCF Réseau
 
 ### L'essentiel
 
@@ -10730,6 +10772,8 @@ Non. Le clignotement rouge impose l'arrêt. Attendez que les barrières soient c
 ### Sources officielles
 
 - Gendarmerie nationale — Risques ferroviaires
+
+- SNCF Réseau — Prévenir les prises de risque aux passages à niveau, statistiques 2025
 
 Préparer mon kit dans l'appli gratuite
 
@@ -16039,7 +16083,7 @@ URL : https://tousprets.fr/black-out-tempetes-retour-experience-etats-unis.html 
 
 Les grandes coupures électriques survenues aux États-Unis entre 2021 et 2024 montrent que les dangers dépassent largement le manque de lumière. L'hypothermie, les fortes chaleurs, les intoxications au monoxyde de carbone, les interruptions de soins et les difficultés d'accès à l'eau peuvent mettre des vies en danger. La préparation doit donc couvrir les besoins essentiels du foyer et la continuité des soins médicaux.
 
-Mis à jour le 24 décembre 2026 Sources : Enedis ; RTE
+Mis à jour le 24 décembre 2026 Sources : Enedis ; RTE ; ministère de la Santé ; ARS Auvergne-Rhône-Alpes et 11 autres
 
 ### L'essentiel
 
@@ -16199,6 +16243,38 @@ Le kit de 72 heures constitue un premier niveau de préparation. Les catastrophe
 
 - RTE — L'héritage de la tempête
 
+- Ministère français de la Santé — Intoxications au monoxyde de carbone
+
+- ARS Auvergne-Rhône-Alpes — Patient à haut risque vital
+
+- FERC et NERC — Final Report on February 2021 Freeze Underscores Winterization Recommendations, 16 novembre 2021
+
+- Texas Comptroller of Public Accounts — Winter Storm Uri 2021, octobre 2021
+
+- Entergy — Power Restored to More than 90% of Louisiana Customers Affected by Hurricane Ida, 14 septembre 2021
+
+- Louisiana Department of Health — Louisiana Department of Health shares generator safety reminders as carbon monoxide poisonings increase, 6 septembre 2021
+
+- Louisiana Department of Health — Hurricane Ida storm-related death toll rises to 26, 8 septembre 2021
+
+- Ville de La Nouvelle-Orléans — NOLA Ready, Dialysis Updates, 31 août 2021
+
+- Florida Power & Light — FPL restores power to 99% of customers affected by Hurricane Ian; remains on track to essentially complete restoration by end of today, 7 octobre 2022
+
+- CDC — Hurricanes Fiona and Ian: Clinical Guidance for Carbon Monoxide Poisoning, 1er octobre 2022
+
+- Florida Division of Emergency Management — Updates on Recovery Efforts in Sarasota and DeSoto Counties Following Hurricane Ian, 3 octobre 2022
+
+- Étude (PubMed) — Analysis of Emergency Department Use in Houston During Power Outages After Hurricane Beryl to Inform Targeted Interventions, 2025, PMID 40545799
+
+- Duke Energy — Duke Energy restores 90% of Carolinas customers capable of receiving power following Helene, 5 octobre 2024
+
+- CDC — Disruptions in Availability of Peritoneal Dialysis and Intravenous Solutions, octobre 2024
+
+- EPA — City of Asheville lifts systemwide boil water notice issued after Hurricane Helene, novembre 2024
+
+- North Carolina Health News — Dialysis patients face life-or-death challenges in Helene's wake, 4 octobre 2024
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -16208,7 +16284,7 @@ URL : https://tousprets.fr/black-out-espagne-portugal-28-avril-2025.html · Rubr
 
 Le 28 avril 2025, une panne électrique majeure a paralysé l'Espagne continentale et le Portugal continental pendant plusieurs heures. Transports interrompus, paiements électroniques perturbés, communications dégradées et difficultés d'approvisionnement ont révélé la dépendance de la population à l'électricité. Cette crise européenne confirme l'intérêt de disposer chez soi d'eau potable, d'aliments sans cuisson, d'argent liquide, d'une radio autonome et d'un éclairage de secours.
 
-Mis à jour le 24 décembre 2026 Sources : RTE
+Mis à jour le 24 décembre 2026 Sources : RTE ; Sécurité civile ; Service Public ; ENTSO-E (réseaux électriques européens) et 5 autres
 
 ### L'essentiel
 
@@ -16367,6 +16443,30 @@ De nombreux hôpitaux ont maintenu leurs activités essentielles grâce à leurs
 ### Sources officielles
 
 - RTE — Foire aux questions : black-out du 28 avril 2025 sur la péninsule Ibérique
+
+- Sécurité civile française — Kit d'urgence 72 h
+
+- Service Public — Numéros d'urgence
+
+- ENTSO-E — Factual Report on the Grid Incident in Spain and Portugal on 28 April 2025, 3 octobre 2025
+
+- Reuters — Post-blackout in Spain and Portugal, companies count the cost, 29 avril 2025
+
+- Red Eléctrica — Actuación de Red Eléctrica ante el incidente del 28 de abril, publié le 28 avril 2025, complété ultérieurement
+
+- REN — National grid stabilised, 29 avril 2025
+
+- REN — Power supply restored in northern Greater Porto and Santarém region, 28 avril 2025
+
+- Gouvernement espagnol — Declaración del presidente del Gobierno tras la segunda reunión del Consejo de Seguridad Nacional, 28 avril 2025
+
+- Gouvernement espagnol — Intervención del presidente del Gobierno ante el Congreso para informar sobre las nuevas necesidades de seguridad y defensa y sobre la crisis energética del 28 de abril, 7 mai 2025
+
+- Ministère espagnol de la Santé — Sanidad elaborará un plan ante cortes masivos de suministros esenciales, 21 mai 2025
+
+- Gouvernement portugais — Estado e serviços essenciais mostraram capacidade de resposta, 28 avril 2025
+
+- Reuters — Power begins to return after huge outage hits Spain and Portugal, 28 avril 2025
 
 Préparer mon kit dans l'appli gratuite
 
@@ -35776,6 +35876,10 @@ Non. Le droit de garde ne disparaît pas, mais son exercice s'adapte à l'urgenc
 
 - Service Public — Droit de visite et d’hébergement en cas de séparation des parents
 
+- Service Public — Autorité parentale en cas de séparation des parents
+
+- Service Public — Non-représentation d'enfant
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -43899,7 +44003,7 @@ URL : https://tousprets.fr/amiante-debris-toiture-sinistre-que-faire.html · Rub
 
 Après une tempête, un incendie ou un effondrement, des matériaux anciens contenant de l'amiante peuvent libérer des fibres dangereuses. Éloignez les occupants, empêchez l'accès aux débris et ne tentez pas de nettoyer vous-même les surfaces contaminées. Contactez votre assurance et un professionnel compétent en amiante. En présence d'un danger immédiat pour les personnes, appelez les sapeurs-pompiers.
 
-Mis à jour le 24 décembre 2026 Sources : ARS Auvergne-Rhône-Alpes
+Mis à jour le 24 décembre 2026 Sources : ARS Auvergne-Rhône-Alpes ; Service Public ; ministère de la Santé ; ministère de la Transition écologique et 2 autres
 
 ### L'essentiel
 
@@ -44026,6 +44130,16 @@ Non. Le risque dépend notamment de l'intensité et de la durée de l'exposition
 ### Sources officielles
 
 - DREETS et ARS Auvergne-Rhône-Alpes — Intempéries et toitures endommagées : alerte sur les risques d’amiante
+
+- Service Public — Habitat contenant de l'amiante
+
+- Ministère de la Santé — Le repérage de l’amiante dans les bâtiments
+
+- Ministère de la Transition écologique — Amiante dans le bâtiment
+
+- ADEME — Que faire de mon amiante ?
+
+- Carsat Auvergne — Amiante
 
 Préparer mon kit dans l'appli gratuite
 
@@ -52798,11 +52912,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Que faire en cas de pénurie d'essence ou de gazole en France ?
-URL : https://tousprets.fr/penurie-carburant-essence-gazole-que-faire.html · Rubrique : Énergie et chauffage · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/penurie-carburant-essence-gazole-que-faire.html · Rubrique : Énergie et chauffage · Mis à jour : 2026-12-24
 
 En cas de pénurie de carburant, consultez le site gouvernemental prix-carburants.gouv.fr pour identifier les stations approvisionnées. Limitez les déplacements non essentiels, regroupez vos trajets et privilégiez le covoiturage ou les transports collectifs. Anticipez les rendez-vous médicaux et les besoins des personnes dépendantes. Respectez les éventuelles restrictions préfectorales et évitez de constituer des stocks domestiques dangereux.
 
-Mis à jour le 8 décembre 2026 Sources : Gouvernement
+Mis à jour le 24 décembre 2026 Sources : Gouvernement ; ministère de l’Économie ; ANSES
 
 ### L'essentiel
 
@@ -52935,6 +53049,14 @@ Des dispositifs locaux de distribution prioritaire peuvent être instaurés en p
 ### Sources officielles
 
 - Gouvernement — Carburant : des mesures pour partir en vacances
+
+- Gouvernement français — Carburant : quelles sont les stations en rupture de stock ?, publié le 9 mars 2026, modifié le 23 septembre 2026
+
+- Ministère de l'Économie — Disponibilités carburants
+
+- Ministère de l'Économie — Prix des carburants en France - Flux quotidien
+
+- ANSES — Siphonnage de carburant : attention au risque d'intoxication
 
 Préparer mon kit dans l'appli gratuite
 

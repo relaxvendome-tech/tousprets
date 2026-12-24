@@ -32,7 +32,7 @@ def main():
     S = json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}
     for b, L in S.items():
         for s in L:
-            assert officiel(s['url']) and s['url'].startswith('https://'), (b, s['url'])
+            assert (officiel(s['url']) or s.get('reconnue')) and s['url'].startswith('https://'), (b, s['url'])  # reconnue : organisme étranger ou privé cité à la main
     ajout = cites = 0
     for f in sorted(glob.glob(os.path.join(ROOT, '*.html'))):
         b = os.path.basename(f)[:-5]; t = t0 = open(f, encoding='utf-8').read()

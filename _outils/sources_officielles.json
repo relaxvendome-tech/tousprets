@@ -46,6 +46,32 @@
    "org": "DREETS et ARS Auvergne-Rhône-Alpes",
    "titre": "Intempéries et toitures endommagées : alerte sur les risques d’amiante",
    "url": "https://www.auvergne-rhone-alpes.ars.sante.fr/media/111358/download"
+  },
+  {
+   "org": "Service Public",
+   "titre": "Habitat contenant de l'amiante",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F288"
+  },
+  {
+   "org": "Ministère de la Santé",
+   "titre": "Le repérage de l’amiante dans les bâtiments",
+   "url": "https://sante.gouv.fr/le-reperage-de-lamiante-dans-les-batiments"
+  },
+  {
+   "org": "Ministère de la Transition écologique",
+   "titre": "Amiante dans le bâtiment",
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/amiante-batiment"
+  },
+  {
+   "org": "ADEME",
+   "titre": "Que faire de mon amiante ?",
+   "url": "https://quefairedemesdechets.ademe.fr/dechet/amiante/"
+  },
+  {
+   "org": "Carsat Auvergne",
+   "titre": "Amiante",
+   "url": "https://www.carsat-auvergne.fr/home/entreprises/prevenir-risques-professionnels/par-type-risque/amiante.html",
+   "reconnue": true
   }
  ],
  "amputation-accidentelle-premiers-secours": [
@@ -74,6 +100,26 @@
    "org": "Sécurité civile (ministère de l’Intérieur)",
    "titre": "Tempête et cyclone : conseils",
    "url": "https://www.securite-civile.interieur.gouv.fr/reagir/risques-majeurs/tempete-et-cyclone"
+  },
+  {
+   "org": "Météo-France",
+   "titre": "Les tempêtes remarquables en France, 03/09/2025",
+   "url": "https://meteofrance.com/meteo-a-z/les-tempetes-remarquables-en-france"
+  },
+  {
+   "org": "Ministère de l'Agriculture",
+   "titre": "Recommandations de sécurité lors de l'exploitation des chablis, 09/03/2009",
+   "url": "https://agriculture.gouv.fr/risques-rencontres-lors-des-travaux-en-foret"
+  },
+  {
+   "org": "Enedis",
+   "titre": "Dépannage et urgences",
+   "url": "https://www.enedis.fr/aide-contact/depannage-et-urgences"
+  },
+  {
+   "org": "INRS",
+   "titre": "Risques liés aux chutes de hauteur",
+   "url": "https://www.inrs.fr/risques/chutes-hauteur/ce-qu-il-faut-retenir.html"
   }
  ],
  "archives-urgence-cartes-documents-hors-ligne": [
@@ -149,6 +195,76 @@
    "org": "RTE",
    "titre": "Foire aux questions : black-out du 28 avril 2025 sur la péninsule Ibérique",
    "url": "https://www.rte-france.com/actualites/mise-jour-25-mars-2026-foire-questions-black-out-28-avril-2025-sur-peninsule-iberique"
+  },
+  {
+   "org": "Sécurité civile française",
+   "titre": "Kit d'urgence 72 h",
+   "url": "https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/kit-durgence"
+  },
+  {
+   "org": "Service Public",
+   "titre": "Numéros d'urgence",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954"
+  },
+  {
+   "org": "ENTSO-E",
+   "titre": "Factual Report on the Grid Incident in Spain and Portugal on 28 April 2025, 3 octobre 2025",
+   "url": "https://www.entsoe.eu/publications/blackout/28-april-2025-iberian-blackout/",
+   "reconnue": true
+  },
+  {
+   "org": "Reuters",
+   "titre": "Post-blackout in Spain and Portugal, companies count the cost, 29 avril 2025",
+   "url": "https://www.reuters.com/business/energy/post-blackout-spain-portugal-companies-count-cost-2025-04-29/",
+   "reconnue": true
+  },
+  {
+   "org": "Red Eléctrica",
+   "titre": "Actuación de Red Eléctrica ante el incidente del 28 de abril, publié le 28 avril 2025, complété ultérieurement",
+   "url": "https://www.ree.es/es/sala-de-prensa/actualidad/nota-de-prensa/2025/04/proceso-de-recuperacion-de-la-tension-en-el-sistema-electrico-peninsular",
+   "reconnue": true
+  },
+  {
+   "org": "REN",
+   "titre": "National grid stabilised, 29 avril 2025",
+   "url": "https://www.ren.pt/en-gb/repository/noticias/news/national-grid-stabilised",
+   "reconnue": true
+  },
+  {
+   "org": "REN",
+   "titre": "Power supply restored in northern Greater Porto and Santarém region, 28 avril 2025",
+   "url": "https://www.ren.pt/en-gb/repository/noticias/news/power-supply-restored-in-northern-greater-porto-and-santarem-region",
+   "reconnue": true
+  },
+  {
+   "org": "Gouvernement espagnol",
+   "titre": "Declaración del presidente del Gobierno tras la segunda reunión del Consejo de Seguridad Nacional, 28 avril 2025",
+   "url": "https://www.lamoncloa.gob.es/presidente/intervenciones/paginas/2025/20250428-declaracion-sanchez-consejo-seg-nacional.aspx",
+   "reconnue": true
+  },
+  {
+   "org": "Gouvernement espagnol",
+   "titre": "Intervención del presidente del Gobierno ante el Congreso para informar sobre las nuevas necesidades de seguridad y defensa y sobre la crisis energética del 28 de abril, 7 mai 2025",
+   "url": "https://www.lamoncloa.gob.es/presidente/intervenciones/paginas/2025/20250507-sanchez-congreso-crisis-energetica.aspx",
+   "reconnue": true
+  },
+  {
+   "org": "Ministère espagnol de la Santé",
+   "titre": "Sanidad elaborará un plan ante cortes masivos de suministros esenciales, 21 mai 2025",
+   "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/sanidad14/paginas/2025/210525-corte-suministros-esenciales.aspx",
+   "reconnue": true
+  },
+  {
+   "org": "Gouvernement portugais",
+   "titre": "Estado e serviços essenciais mostraram capacidade de resposta, 28 avril 2025",
+   "url": "https://portugal.gov.pt/pt/gc24/comunicacao/noticias/estado-e-servicos-essenciais-mostraram-capacidade-de-resposta",
+   "reconnue": true
+  },
+  {
+   "org": "Reuters",
+   "titre": "Power begins to return after huge outage hits Spain and Portugal, 28 avril 2025",
+   "url": "https://www.reuters.com/world/europe/large-parts-spain-portugal-hit-by-power-outage-2025-04-28/",
+   "reconnue": true
   }
  ],
  "black-out-immeuble-appartement-que-faire": [
@@ -175,6 +291,100 @@
    "org": "RTE",
    "titre": "L'héritage de la tempête",
    "url": "https://www.rte-france.com/l-heritage-de-la-tempete/"
+  },
+  {
+   "org": "Ministère français de la Santé",
+   "titre": "Intoxications au monoxyde de carbone",
+   "url": "https://sante.gouv.fr/intoxications-au-monoxyde-de-carbone"
+  },
+  {
+   "org": "ARS Auvergne-Rhône-Alpes",
+   "titre": "Patient à haut risque vital",
+   "url": "https://www.auvergne-rhone-alpes.ars.sante.fr/patient-haut-risque-vital-demarches-suivre-pour-etre-informe-en-cas-de-coupure-delectricite"
+  },
+  {
+   "org": "FERC et NERC",
+   "titre": "Final Report on February 2021 Freeze Underscores Winterization Recommendations, 16 novembre 2021",
+   "url": "https://ferc.gov/news-events/news/final-report-february-2021-freeze-underscores-winterization-recommendations",
+   "reconnue": true
+  },
+  {
+   "org": "Texas Comptroller of Public Accounts",
+   "titre": "Winter Storm Uri 2021, octobre 2021",
+   "url": "https://comptroller.texas.gov/economy/fiscal-notes/archive/2021/oct/winter-storm-impact.php",
+   "reconnue": true
+  },
+  {
+   "org": "Entergy",
+   "titre": "Power Restored to More than 90% of Louisiana Customers Affected by Hurricane Ida, 14 septembre 2021",
+   "url": "https://www.entergy.com/news/power-restored-more-than-90-louisiana-customers-affected-by-hurricane-ida",
+   "reconnue": true
+  },
+  {
+   "org": "Louisiana Department of Health",
+   "titre": "Louisiana Department of Health shares generator safety reminders as carbon monoxide poisonings increase, 6 septembre 2021",
+   "url": "https://ldh.la.gov/news/6305",
+   "reconnue": true
+  },
+  {
+   "org": "Louisiana Department of Health",
+   "titre": "Hurricane Ida storm-related death toll rises to 26, 8 septembre 2021",
+   "url": "https://ldh.la.gov/news/6308",
+   "reconnue": true
+  },
+  {
+   "org": "Ville de La Nouvelle-Orléans",
+   "titre": "NOLA Ready, Dialysis Updates, 31 août 2021",
+   "url": "https://ready.nola.gov/incident/hurricane-ida/dialysis-updates/",
+   "reconnue": true
+  },
+  {
+   "org": "Florida Power & Light",
+   "titre": "FPL restores power to 99% of customers affected by Hurricane Ian; remains on track to essentially complete restoration by end of today, 7 octobre 2022",
+   "url": "https://newsroom.fpl.com/2022-10-07-FPL-restores-power-to-99-of-customers-affected-by-Hurricane-Ian-remains-on-track-to-essentially-complete-restoration-by-end-of-today",
+   "reconnue": true
+  },
+  {
+   "org": "CDC",
+   "titre": "Hurricanes Fiona and Ian: Clinical Guidance for Carbon Monoxide Poisoning, 1er octobre 2022",
+   "url": "https://archive.cdc.gov/www_cdc_gov/han/2022/han00476.html",
+   "reconnue": true
+  },
+  {
+   "org": "Florida Division of Emergency Management",
+   "titre": "Updates on Recovery Efforts in Sarasota and DeSoto Counties Following Hurricane Ian, 3 octobre 2022",
+   "url": "https://www.floridadisaster.org/news-media/news/20221003-updates-on-recovery-efforts-in-sarasota-and-desoto-counties-following-hurricane-ian/",
+   "reconnue": true
+  },
+  {
+   "org": "Étude (PubMed)",
+   "titre": "Analysis of Emergency Department Use in Houston During Power Outages After Hurricane Beryl to Inform Targeted Interventions, 2025, PMID 40545799",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40545799/",
+   "reconnue": true
+  },
+  {
+   "org": "Duke Energy",
+   "titre": "Duke Energy restores 90% of Carolinas customers capable of receiving power following Helene, 5 octobre 2024",
+   "url": "https://investors.duke-energy.com/news/news-details/2024/Duke-Energy-restores-90-of-Carolinas-customers-capable-of-receiving-power-following-Helene/default.aspx",
+   "reconnue": true
+  },
+  {
+   "org": "CDC",
+   "titre": "Disruptions in Availability of Peritoneal Dialysis and Intravenous Solutions, octobre 2024",
+   "url": "https://www.cdc.gov/healthcare-associated-infections/bulletins/shortage-of-iv-and-peritoneal-dialysis-solutions.html",
+   "reconnue": true
+  },
+  {
+   "org": "EPA",
+   "titre": "City of Asheville lifts systemwide boil water notice issued after Hurricane Helene, novembre 2024",
+   "url": "https://www.epa.gov/newsreleases/city-asheville-lifts-systemwide-boil-water-notice-issued-after-hurricane-helene",
+   "reconnue": true
+  },
+  {
+   "org": "North Carolina Health News",
+   "titre": "Dialysis patients face life-or-death challenges in Helene's wake, 4 octobre 2024",
+   "url": "https://www.northcarolinahealthnews.org/2024/10/04/dialysis-challenges-after-helene/",
+   "reconnue": true
   }
  ],
  "black-out-total-premieres-24-heures": [
@@ -245,6 +455,32 @@
    "org": "Ministère de l'Agriculture",
    "titre": "Professionnels, consommateurs : les précautions à prendre en cas de canicule",
    "url": "https://agriculture.gouv.fr/professionnels-particuliers-les-precautions-prendre-en-cas-de-vague-de-chaleur"
+  },
+  {
+   "org": "Ministère de l'Agriculture",
+   "titre": "Canicule : les détenteurs d'animaux invités à la plus grande vigilance, 2026",
+   "url": "https://agriculture.gouv.fr/canicule-les-detenteurs-danimaux-invites-a-la-plus-grande-vigilance"
+  },
+  {
+   "org": "Ministère de l'Agriculture",
+   "titre": "Foire aux questions : canicule et surmortalité animale en élevage, 2026",
+   "url": "https://agriculture.gouv.fr/foire-aux-questions-canicule-et-surmortalite-animale-en-elevage"
+  },
+  {
+   "org": "Légifrance",
+   "titre": "Arrêté du 22 juillet 2019 restreignant le transport routier d'animaux vertébrés terrestres vivants durant les épisodes caniculaires",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038800051"
+  },
+  {
+   "org": "DRAAF Centre-Val de Loire",
+   "titre": "Fortes chaleurs",
+   "url": "https://draaf.centre-val-de-loire.agriculture.gouv.fr/fortes-chaleurs-a2001.html"
+  },
+  {
+   "org": "École nationale vétérinaire de Toulouse",
+   "titre": "Période de fortes chaleurs : comment protéger son animal de compagnie ?, 2026",
+   "url": "https://envt.fr/actualites/periode-de-fortes-chaleurs-comment-proteger-son-animal-de-compagnie-2026/",
+   "reconnue": true
   }
  ],
  "canicule-que-faire": [
@@ -719,6 +955,16 @@
    "org": "Service Public",
    "titre": "Droit de visite et d’hébergement en cas de séparation des parents",
    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F18786"
+  },
+  {
+   "org": "Service Public",
+   "titre": "Autorité parentale en cas de séparation des parents",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3133"
+  },
+  {
+   "org": "Service Public",
+   "titre": "Non-représentation d'enfant",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F39754"
   }
  ],
  "gel-canalisations-degel-fuite-eau": [
@@ -782,6 +1028,31 @@
    "org": "Ministère de l'Agriculture",
    "titre": "Infographie - Influenza aviaire : les informations essentielles",
    "url": "https://agriculture.gouv.fr/infographie-influenza-aviaire-les-informations-essentielles"
+  },
+  {
+   "org": "Ministère de l'Agriculture",
+   "titre": "Influenza aviaire : la situation en France, 4 décembre 2026",
+   "url": "https://agriculture.gouv.fr/influenza-aviaire-la-situation-en-france"
+  },
+  {
+   "org": "Office français de la biodiversité",
+   "titre": "Ce qu'il faut savoir sur l'influenza aviaire",
+   "url": "https://ofb.gouv.fr/ce-qu%27il-faut-savoir-sur-influenza-aviaire"
+  },
+  {
+   "org": "Ministère de l'Agriculture",
+   "titre": "Influenza aviaire : les mesures de biosécurité pour les opérateurs professionnels et les particuliers",
+   "url": "https://agriculture.gouv.fr/influenza-aviaire-les-mesures-de-biosecurite-pour-les-operateurs-professionnels-et-les-particuliers"
+  },
+  {
+   "org": "Santé publique France",
+   "titre": "Grippe aviaire : la maladie",
+   "url": "https://invs.santepubliquefrance.fr/grippe-aviaire/la-maladie"
+  },
+  {
+   "org": "Service Public",
+   "titre": "Déclaration en ligne de détention d'oiseaux dans le cadre d'un foyer de maladie aviaire",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/R44627"
   }
  ],
  "grossesse-preparation-kit-urgence": [
@@ -915,6 +1186,26 @@
    "org": "Sécurité civile (ministère de l'Intérieur)",
    "titre": "Kit d'urgence",
    "url": "https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/kit-durgence"
+  },
+  {
+   "org": "Ministère de la Santé",
+   "titre": "Intoxications au monoxyde de carbone",
+   "url": "https://sante.gouv.fr/intoxications-au-monoxyde-de-carbone"
+  },
+  {
+   "org": "Gouvernement français",
+   "titre": "Compte rendu du Conseil des ministres du 7 octobre 2020, communication relative aux conséquences de la tempête Alex dans les Alpes-Maritimes",
+   "url": "https://www.info.gouv.fr/conseil-des-ministres/compte-rendu-du-conseil-des-ministres-du-07-10-2020"
+  },
+  {
+   "org": "Préfecture des Alpes-Maritimes",
+   "titre": "Tempête Alex",
+   "url": "https://www.alpes-maritimes.gouv.fr/layout/set/print/Actions-de-l-Etat/Environnement-risques-naturels-et-technologiques/Les-risques-naturels-et-technologiques/Tempete-Alex"
+  },
+  {
+   "org": "Ministère de l’Intérieur",
+   "titre": "FR-Alert",
+   "url": "https://fr-alert.gouv.fr/"
   }
  ],
  "jerricans-nettoyage-desinfection-eau": [
@@ -1193,6 +1484,12 @@
    "org": "Gendarmerie nationale",
    "titre": "Risques ferroviaires",
    "url": "https://www.gendarmerie.interieur.gouv.fr/conseils/mobilites-et-transports/les-risques-ferroviaires"
+  },
+  {
+   "org": "SNCF Réseau",
+   "titre": "Prévenir les prises de risque aux passages à niveau, statistiques 2025",
+   "url": "https://www.sncf-reseau.com/fr/securite-ferroviaire/prevenir-les-prises-de-risque-aux-passages-niveau",
+   "reconnue": true
   }
  ],
  "patient-haut-risque-vital-enedis-ars": [
@@ -1214,6 +1511,26 @@
    "org": "Gouvernement",
    "titre": "Carburant : des mesures pour partir en vacances",
    "url": "https://www.info.gouv.fr/actualite/carburant-des-mesures-pour-permettre-aux-francais-de-partir-en-vacances-sereinement"
+  },
+  {
+   "org": "Gouvernement français",
+   "titre": "Carburant : quelles sont les stations en rupture de stock ?, publié le 9 mars 2026, modifié le 23 septembre 2026",
+   "url": "https://www.info.gouv.fr/public/index.php/actualite/prix-des-carburants-500-controles-dans-les-stations-service"
+  },
+  {
+   "org": "Ministère de l'Économie",
+   "titre": "Disponibilités carburants",
+   "url": "https://www.prix-carburants.gouv.fr/disponibilites-carburants"
+  },
+  {
+   "org": "Ministère de l'Économie",
+   "titre": "Prix des carburants en France - Flux quotidien",
+   "url": "https://data.economie.gouv.fr/explore/assets/prix-carburants-quotidien/"
+  },
+  {
+   "org": "ANSES",
+   "titre": "Siphonnage de carburant : attention au risque d'intoxication",
+   "url": "https://www.anses.fr/fr/actualite/siphonnage-carburant-attention-risque-dintoxication"
   }
  ],
  "personne-agee-confusion-aigue-delirium": [
@@ -1553,6 +1870,21 @@
    "org": "Météo-France",
    "titre": "Vagues-submersion : quels dangers et comment s'en protéger ?",
    "url": "https://meteofrance.com/vigilance-et-securite/vagues-submersion-quels-dangers-et-comment-sen-proteger"
+  },
+  {
+   "org": "Météo-France",
+   "titre": "Nuit du 27 au 28 février 2010 : Xynthia, 27/02/2020",
+   "url": "https://meteofrance.com/meteo-a-z/nuit-du-27-au-28-fevrier-2010-xynthia"
+  },
+  {
+   "org": "Météo-France",
+   "titre": "Dangers météorologiques : vagues-submersion",
+   "url": "https://vigilance.meteofrance.fr/fr/dangers-meteorologiques-vagues-submersion"
+  },
+  {
+   "org": "Météo-France",
+   "titre": "Conseils en cas de vigilance rouge",
+   "url": "https://vigilance.meteofrance.fr/fr/consequences-et-conseils-en-cas-de-vigilance-rouge"
   }
  ],
  "surdose-medicaments-opioides": [
