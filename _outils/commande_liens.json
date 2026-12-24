@@ -1,33 +1,22 @@
 {
- "id": "2026-12-24-g1",
+ "id": "2026-12-24-g2",
  "chercher": [
   {
-   "site": "https://www.fondsdegarantie.fr",
-   "mots": "accident|fuite|circulation|inconnu",
-   "limite": 15
+   "site": "https://www.inc-conso.fr",
+   "mots": "demarchage|domicile|porte-a-porte",
+   "limite": 25
   }
  ],
  "lire": [
   {
-   "url": "https://www.fondsdegarantie.fr/",
-   "liens": "accident|circulation|fuite|route",
-   "limite": 10
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33703",
+   "mots": "démarchage|domicile",
+   "limite": 3,
+   "large": 500
   },
   {
-   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2693",
-   "mots": "non identifié|inconnu|fuite|Fonds de garantie",
-   "limite": 4,
-   "large": 700
-  },
-  {
-   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19460",
-   "mots": "fuite|Fonds de garantie",
-   "limite": 4,
-   "large": 700
-  },
-  {
-   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/N19129",
-   "liens": "fuite|garantie|accident",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/N31127",
+   "liens": "démarchage|domicile|rétractation",
    "limite": 10
   }
  ]
