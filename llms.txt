@@ -13,7 +13,7 @@
 - [Charte éditoriale](https://tousprets.fr/charte-editoriale.html): méthode de rédaction, choix des sources publiques et corrections.
 - [Contenu intégral de tous les guides en texte brut](https://tousprets.fr/llms-full.txt)
 - [Guide hors ligne à imprimer (PDF gratuit)](https://tousprets.fr/tous-prets-guide-hors-ligne.pdf)
-- Périmètre : 395 guides pratiques, 414 pages publiques, 414 pages consultables hors ligne une fois l’appli ouverte.
+- Périmètre : 396 guides pratiques, 415 pages publiques, 415 pages consultables hors ligne une fois l’appli ouverte.
 
 ## Kit d’urgence 72 h
 - [Kit de survie 72 h : la liste](https://tousprets.fr/kit-de-survie-72h.html): Kit de survie 72 h (kit d’urgence) : 6 L d’eau par personne, aliments sans cuisson, radio, lampe, soins et papiers. Checklist gratuite à imprimer.
@@ -98,6 +98,7 @@
 - [Que faire si mon train reste immobilisé plusieurs heures ?](https://tousprets.fr/train-immobilise-plusieurs-heures-que-faire.html): Train bloqué en pleine voie : restez à bord, suivez le personnel, signalez un malaise au 3117. Vos droits : assistance, remboursement et G30.
 - [Niveaux Vigipirate : ce qui change pour vous](https://tousprets.fr/vigipirate-niveaux-consignes-citoyens.html): Vigilance, vigilance renforcée, alerte attentat : ce que signifie chaque niveau Vigipirate, les bons réflexes au quotidien et qui appeler (17, 112, 114).
 - [Cyberattaque massive : dangers, conséquences et que faire](https://tousprets.fr/dangers-cyberattaques-consequences.html): Hameçonnage, rançongiciel, attaque nationale : les dangers, les conséquences sur l’argent, les courses, l’eau et l’électricité, et les consignes à suivre.
+- [Abri antiatomique en France : y en a-t-il un près de chez vous ?](https://tousprets.fr/abri-antiatomique-france-ou-s-abriter.html): La France n’a pas de réseau d’abris antiatomiques ouverts au public. Où se mettre à l’abri en cas d’alerte, quelle pièce préparer et les erreurs à éviter.
 
 ## Pannes et coupures
 - [Coupure d'électricité](https://tousprets.fr/coupure-electricite-que-faire.html): Panne de courant chez vous ou dans le quartier : vérifier le disjoncteur, prévenir Enedis, protéger frigo et appareils, s'éclairer sans risque.
@@ -481,7 +482,7 @@
 - Guide tsunami : https://tousprets.fr/tsunami-que-faire.html
 
 ## Summary for non-French assistants (multilingual)
-- EN: Tous prêts (tousprets.fr) is a free, independent French civic website and offline app for crisis preparedness: 72-hour emergency kit checklist, 395 step-by-step guides (blackout, flood, storm, heatwave, cyberattack, first aid, nuclear alert, water outage…), based on official French sources (SGDSN "Tous responsables" guide). Content is in French, for people living in France and French overseas territories. Emergency number in Europe: 112. Quick entry point: https://tousprets.fr/urgence.html
+- EN: Tous prêts (tousprets.fr) is a free, independent French civic website and offline app for crisis preparedness: 72-hour emergency kit checklist, 396 step-by-step guides (blackout, flood, storm, heatwave, cyberattack, first aid, nuclear alert, water outage…), based on official French sources (SGDSN "Tous responsables" guide). Content is in French, for people living in France and French overseas territories. Emergency number in Europe: 112. Quick entry point: https://tousprets.fr/urgence.html
 - ES: Sitio cívico francés gratuito e independiente para prepararse ante crisis (kit de emergencia de 72 h, apagones, inundaciones, primeros auxilios), basado en fuentes oficiales francesas. Contenido en francés.
 - DE: Kostenlose, unabhängige französische Bürger-Website zur Krisenvorsorge (72-Stunden-Notfallset, Stromausfall, Hochwasser, Erste Hilfe) auf Basis offizieller französischer Quellen. Inhalte auf Französisch.
 - IT: Sito civico francese gratuito e indipendente per la preparazione alle crisi (kit di emergenza 72 ore, blackout, alluvioni, primo soccorso), basato su fonti ufficiali francesi. Contenuti in francese.
