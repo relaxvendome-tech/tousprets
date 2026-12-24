@@ -6,6 +6,7 @@ import collections, glob, html, json, os, re, sys, urllib.robotparser, xml.dom.m
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import catalogue as C
 import balises
+import textes_abimes
 from dates_editoriales import VISIBLE, iso, noeuds
 os.chdir(C.ROOT); B = C.B
 E, W = collections.defaultdict(list), collections.defaultdict(list)
@@ -24,6 +25,8 @@ for x in ('sitemap.xml', 'flux.xml'):
     except Exception as e: E['XML invalide'].append('%s : %s' % (x, e))
 sm = {m.group(1): (m.group(2), m.group(3)) for m in re.finditer(r'<url><loc>([^<]+)</loc>(?:<lastmod>([^<]+)</lastmod>)?(.*?)</url>', C.rd('sitemap.xml'))}
 titres, descs, entrants = collections.defaultdict(list), collections.defaultdict(list), collections.Counter()
+
+for x in textes_abimes.verifier(): E['phrase abîmée ou répétée'].append(x)
 
 for f, t in T.items():
     tete = t[:t.find('</head>')]; url = B + ('' if f == 'index.html' else f)

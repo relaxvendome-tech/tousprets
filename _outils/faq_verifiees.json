@@ -132,5 +132,73 @@
    "org": "Croix-Rouge française",
    "url": "https://www.croix-rouge.fr/dossiers/incendies"
   }
+ ],
+ "coupure-electricite-que-faire": [
+  {
+   "q": "Que faire si un appareil est abîmé par la coupure ?",
+   "r": "Faites une réclamation en ligne auprès d’Enedis. Indiquez la date et l’heure de la panne, les dégâts et la liste des appareils. Joignez les factures d’achat, les certificats d’entretien et les devis de réparation. Prévenez aussi votre assureur.",
+   "org": "Enedis",
+   "url": "https://www.enedis.fr/reagir-coupure-de-courant"
+  },
+  {
+   "q": "Comment savoir quand le courant va revenir ?",
+   "r": "Donnez votre numéro de portable à Enedis. Si la panne vient du réseau public, Enedis vous prévient par SMS et vous indique le délai de rétablissement.",
+   "org": "Enedis",
+   "url": "https://www.enedis.fr/reagir-coupure-de-courant"
+  }
+ ],
+ "cyberattaque-que-faire": [
+  {
+   "q": "Qui aide gratuitement les victimes d’une cyberattaque ?",
+   "r": "Appelez le 116 006, le numéro d’aide aux victimes du ministère de la Justice. L’appel est gratuit, 7 jours sur 7, de 9 h à 20 h. Une association de France Victimes vous oriente et vous accompagne, par exemple pour porter plainte.",
+   "org": "Justice.fr",
+   "url": "https://www.justice.fr/je-suis-victime/116006"
+  }
+ ],
+ "feu-de-foret-que-faire": [
+  {
+   "q": "Que faire si le logement a été cambriolé pendant l’évacuation ?",
+   "r": "Appelez le 17 et ne touchez à rien. Photographiez les lieux et les dégâts, portez plainte, puis déclarez vite le vol à votre assurance.",
+   "org": "Ma Sécurité, ministère de l’Intérieur",
+   "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/feu-foret-france-comment-s-informer-se-proteger-et-agir"
+  },
+  {
+   "q": "Comment aider après un incendie de forêt ?",
+   "r": "N’allez pas sur place de vous-même : vous gêneriez les secours. Consultez les demandes sur JeVeuxAider.gouv.fr ou contactez votre mairie. Donnez votre sang si l’Établissement français du sang lance un appel.",
+   "org": "Ma Sécurité, ministère de l’Intérieur",
+   "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/feu-foret-france-comment-s-informer-se-proteger-et-agir"
+  }
+ ],
+ "fr-alert-que-faire": [
+  {
+   "q": "Comment savoir que l’alerte est terminée ?",
+   "r": "Vous recevez une nouvelle notification sur votre téléphone. La préfecture l’annonce aussi sur son site et sur ses réseaux sociaux.",
+   "org": "Préfecture d’Ille-et-Vilaine",
+   "url": "https://www.ille-et-vilaine.gouv.fr/Actions-de-l-Etat/Risques-naturels-et-technologiques/Risques-tous-resilients/La-culture-du-risque/Le-dispositif-FR-Alert/Resilience-Le-dispositif-FR-Alert"
+  }
+ ],
+ "numeros-urgence-france": [
+  {
+   "q": "Comment joindre la police quand ce n’est pas urgent ?",
+   "r": "Appelez directement votre commissariat ou votre brigade de gendarmerie. Gardez le 17 pour les urgences.",
+   "org": "Service Public",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954"
+  }
+ ],
+ "tempete-que-faire": [
+  {
+   "q": "À partir de quelle vitesse de vent parle-t-on de tempête ?",
+   "r": "On parle de tempête quand les vents dépassent 89 km/h, soit 48 nœuds ou le degré 10 de l’échelle de Beaufort.",
+   "org": "Géorisques",
+   "url": "https://www.georisques.gouv.fr/glossaire/tempete"
+  }
+ ],
+ "vague-de-froid-que-faire": [
+  {
+   "q": "Peut-on sortir un bébé par grand froid ?",
+   "r": "Mieux vaut éviter. Pendant une vague de froid, ne sortez pas les nourrissons et les jeunes enfants, même bien couverts.",
+   "org": "Santé publique France",
+   "url": "https://www.santepubliquefrance.fr/les-actualites/vague-de-froid-en-france-quels-sont-les-comportements-a-adopter"
+  }
  ]
 }

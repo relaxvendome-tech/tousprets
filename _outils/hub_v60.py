@@ -38,7 +38,7 @@ def main():
             c = cards.get(g)
             if not c and g in IDX:
                 e = IDX[g]; c = '<a class="gcard" href="%s.html" data-u="%s" data-p=""><span class="gcard-b"><strong>%s</strong><span>%s</span></span></a>' % (
-                    g, rid, esc(e['t'] if len(e['t']) < 70 else e['t'][:67] + '…'), esc(e['d'][:110] + '…'))
+                    g, rid, esc(e['t'] if len(e['t']) < 70 else e['t'][:67].rsplit(' ', 1)[0] + '…'), esc(e['d'][:110] + '…'))
             if not c:
                 print('carte absente :', g); continue
             c = re.sub(r'data-u="[^"]*"', 'data-u="%s"' % rid, c, count=1)
