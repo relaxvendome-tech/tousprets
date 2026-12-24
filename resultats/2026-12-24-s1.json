@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-24-s1",
+ "tests": [],
+ "plans": [
+  {
+   "site": "https://www.lareunion.ars.sante.fr",
+   "lues": 106,
+   "trouvees": [
+    "illisible : https://www.lareunion.ars.sante.fr/sitemap_index.xml HTTP Error 404: Not Found"
+   ]
+  },
+  {
+   "site": "https://www.guadeloupe.ars.sante.fr",
+   "lues": 110,
+   "trouvees": [
+    "illisible : https://www.guadeloupe.ars.sante.fr/sitemap_index.xml HTTP Error 404: Not Found"
+   ]
+  },
+  {
+   "site": "https://www.martinique.ars.sante.fr",
+   "lues": 68,
+   "trouvees": [
+    "illisible : https://www.martinique.ars.sante.fr/sitemap_index.xml HTTP Error 404: Not Found"
+   ]
+  },
+  {
+   "site": "https://www.mayotte.ars.sante.fr",
+   "lues": 81,
+   "trouvees": [
+    "illisible : https://www.mayotte.ars.sante.fr/sitemap_index.xml HTTP Error 404: Not Found"
+   ]
+  },
+  {
+   "site": "https://www.has-sante.fr",
+   "lues": 0,
+   "trouvees": [
+    "illisible : https://www.has-sante.fr/sitemap.xml HTTP Error 404: Not Found",
+    "illisible : https://www.has-sante.fr/sitemap_index.xml HTTP Error 404: Not Found"
+   ]
+  },
+  {
+   "site": "https://www.service-public.gouv.fr",
+   "lues": 6323,
+   "trouvees": [
+    "illisible : https://www.service-public.gouv.fr/sitemap_index.xml HTTP Error 404: Not Found"
+   ]
+  },
+  {
+   "site": "https://www.vie-publique.fr",
+   "lues": 0,
+   "trouvees": []
+  },
+  {
+   "site": "https://www.sports.gouv.fr",
+   "lues": 0,
+   "trouvees": [
+    "illisible : https://www.sports.gouv.fr/sitemap.xml HTTP Error 404: Not Found"
+   ]
+  },
+  {
+   "site": "https://www.culture.gouv.fr",
+   "lues": 1,
+   "trouvees": [
+    "illisible : /sitemap.xml unknown url type: '/sitemap.xml'",
+    "illisible : https://www.culture.gouv.fr/wemap-sitemap-418292-xml?contentId=372539 HTTP Error 500: Internal Server Error"
+   ]
+  },
+  {
+   "site": "https://www.risques.gouv.fr",
+   "lues": 0,
+   "trouvees": [
+    "illisible : https://www.risques.gouv.fr/sitemap.xml HTTP Error 403: Forbidden",
+    "illisible : https://www.risques.gouv.fr/sitemap_index.xml HTTP Error 403: Forbidden"
+   ]
+  }
+ ],
+ "lectures": []
+}
