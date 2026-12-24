@@ -6,7 +6,7 @@ shutil.rmtree(dst, ignore_errors=True)
 def ignore(d, noms):
     r = os.path.relpath(d, src); out = {n for n in noms if n.startswith('.') or n.startswith('_')}
     if r == '.': out |= {n for n in noms if n.endswith(('.txt', '.md', '.xml')) or n in ('CNAME', 'favicon.ico')}
-    if r == 'img': out.add('og') if 'og' in noms else None
+    if r == 'img': out |= {'og', 'large'} & set(noms)  # cartes et grandes images de partage : inutiles dans l'appli
     if r.startswith(os.path.join('img', 'photos')): out |= {n for n in noms if n.endswith('.jpg') and n[:-4] + '.webp' in noms}
     return out
 shutil.copytree(src, dst, ignore=ignore)

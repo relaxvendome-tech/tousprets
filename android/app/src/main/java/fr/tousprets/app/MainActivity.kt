@@ -237,7 +237,9 @@ class MainActivity : ComponentActivity() {
             allowContentAccess = false
             mediaPlaybackRequiresUserGesture = false // flux caméra du scan QR
             setSupportMultipleWindows(false)
-            setSupportZoom(false)
+            setSupportZoom(true)              // agrandir avec deux doigts, sans les boutons + et -
+            builtInZoomControls = true
+            displayZoomControls = false
         }
         webView.addJavascriptInterface(Bridge(), "TPAndroid")
         // Pont posé avant les scripts de la page ; sinon, à la fin du chargement (onPageFinished)
