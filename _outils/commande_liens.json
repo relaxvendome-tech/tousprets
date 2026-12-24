@@ -1,29 +1,28 @@
 {
- "id": "2026-12-24-n3",
+ "id": "2026-12-24-n4",
  "lire": [
   {
-   "url": "https://www.ecologie.gouv.fr/actualites/vrai-du-faux-circulation-cas-neige-verglas",
-   "mots": "Le vrai du faux",
-   "large": 7000,
-   "limite": 1
-  },
-  {
-   "url": "https://sante.gouv.fr/bons-reflexes-sante-pour-des-fetes-de-fin-dannee-en-toute-securite",
-   "mots": "Bons réflexes santé",
-   "large": 7000,
-   "limite": 2
+   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19194",
+   "liens": "portail|impacts|climat",
+   "limite": 8
   },
   {
    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19194",
-   "mots": "plateforme",
-   "large": 1800,
+   "mots": "parcours guidé",
+   "large": 1500,
+   "limite": 1
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19183",
+   "mots": "11 décembre 2026",
+   "large": 2600,
    "limite": 2
   },
   {
-   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18706",
-   "mots": "urgence|sécurité|risque|santé|assurance|alerte|vaccin|chauffage",
+   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17882",
+   "mots": "alerte|urgence|risque|vaccin|détecteur|secours",
    "large": 260,
-   "limite": 12
+   "limite": 6
   }
  ]
 }
