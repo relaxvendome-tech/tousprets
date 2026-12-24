@@ -666,7 +666,7 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
 ### Reconnaître le vrai PDF officiel
 
-Le PDF officiel est gratuit et se télécharge sur sgdsn.gouv.fr ou info.gouv.fr. Un SMS ou un site qui le fait payer, ou qui vend un « kit officiel », est une arnaque. Un doute sur l'annonce elle-même ? Voir le kit d'urgence du gouvernement, vrai ou fake. Tous prêts est un site citoyen indépendant, sans lien avec l'État.
+Le PDF officiel est gratuit et se télécharge sur sgdsn.gouv.fr ou info.gouv.fr. Un SMS ou un site qui le fait payer, ou qui vend un « kit officiel », est une arnaque. Un doute sur l'annonce elle-même ? Voir le kit d'urgence du gouvernement, vrai ou faux. Tous prêts est un site citoyen indépendant, sans lien avec l'État.
 
 ### Télécharger le PDF officiel « Tous responsables »
 
@@ -5013,7 +5013,7 @@ Préparer mon kit dans l'appli gratuite
 ## Comment protéger les travailleurs lors d’un épisode de fortes chaleurs ?
 URL : https://tousprets.fr/fortes-chaleurs-travail.html · Rubrique : Catastrophes naturelles · Mis à jour : 2026-12-16
 
-Lors de fortes chaleurs, l’employeur doit évaluer les risques, adapter l’organisation du travail et mettre en place des protections appropriées, notamment un accès suffisant à l’eau potable fraîche. Les travailleurs doivent surveiller leur état et celui de leurs collègues. Un coup de chaleur constitue une urgence médicale nécessitant un refroidissement immédiat.
+Lors de fortes chaleurs, l’employeur doit évaluer les risques, adapter l’organisation du travail et mettre en place des protections appropriées, notamment un accès suffisant à l’eau potable fraîche. Les travailleurs doivent surveiller leur état et celui de leurs collègues. Un coup de chaleur est une urgence médicale qui demande un refroidissement immédiat.
 
 Mis à jour le 16 décembre 2026 Sources : INRS
 
@@ -5190,7 +5190,7 @@ Mis à jour le 8 décembre 2026 Sources : Sécurité civile
 
 ### Ce qu’il faut faire
 
-- Éloigner rapidement du secteur instable.
+- S’éloigner rapidement du secteur instable.
 
 - Quitter latéralement la trajectoire des matériaux lorsque c'est possible.
 
@@ -8701,7 +8701,7 @@ Gardez de l'argent liquide, vos documents importants sur papier, une radio à pi
 
 Que faire en cas de cyberattaque avec demande de rançon ?
 
-Isolez immédiatement l'appareil touché en désactivant sa connexion Wi-Fi ou en retirant son câble réseau. Refusez de verser la somme réclamée. Préservez les messages frauduleux et les fichiers concernés comme éléments de preuve. Déposez plainte avant de procéder à une éventuelle réinstallation de votre appareil.
+Isolez immédiatement l'appareil touché en désactivant sa connexion Wi-Fi ou en retirant son câble réseau. Refusez de verser la somme réclamée. Préservez les messages frauduleux et les fichiers concernés comme éléments de preuve. Déposez plainte avant de faire réinstaller votre appareil.
 
 Comment se protéger contre les cyberattaques ?
 
@@ -9919,7 +9919,7 @@ Les conséquences dépendent notamment du volume d'eau retenu, des caractéristi
 
 Les ouvrages font l'objet de dispositifs de surveillance, d'entretien et de contrôle réglementaire adaptés à leurs caractéristiques. Ces mesures visent à prévenir les accidents et à organiser la réponse des services compétents lorsqu'une situation anormale est détectée.
 
-La rupture d'un barrage doit être distinguée d'une inondation ordinaire. Une onde de submersion peut nécessiter une évacuation particulièrement rapide des secteurs exposés.
+La rupture d'un barrage doit être distinguée d'une inondation ordinaire. Une onde de submersion peut demander une évacuation très rapide des secteurs exposés.
 
 ### Comment savoir si votre habitation est exposée ?
 
@@ -10350,7 +10350,7 @@ Préparer mon kit dans l'appli gratuite
 ## Que faire si l’on découvre un objet suspect ou une ancienne munition ?
 URL : https://tousprets.fr/objet-suspect-munition-decouverte.html · Rubrique : Risques technologiques et menaces · Mis à jour : 2026-12-24
 
-La découverte d’une ancienne munition ou d’un objet potentiellement dangereux nécessite des précautions immédiates. Ne touchez pas l’objet, ne le déplacez pas et éloignez-vous. Prévenez les personnes présentes sans vous exposer davantage, puis contactez la police ou la gendarmerie depuis un emplacement sûr. Seuls les services spécialisés peuvent déterminer la nature de l’objet et procéder à sa neutralisation.
+La découverte d’une ancienne munition ou d’un objet potentiellement dangereux demande des précautions immédiates. Ne touchez pas l’objet, ne le déplacez pas et éloignez-vous. Prévenez les personnes présentes sans vous exposer davantage, puis contactez la police ou la gendarmerie depuis un emplacement sûr. Seuls les services spécialisés peuvent déterminer la nature de l’objet et procéder à sa neutralisation.
 
 Mis à jour le 24 décembre 2026 Sources : Préfecture de police
 
@@ -12450,7 +12450,7 @@ Si seul votre logement est privé de courant, voyez que faire quand le disjoncte
 
 - Générateur dans un garage, une véranda, une cave ou devant une aération
 
-- Brancher un générateur sur le tableau électrique. Cette pratique, appelée « raccordement en inversé », peut électrocuter un technicien intervenant sur le réseau et endommager vos appareils : elle est formellement interdite et doit être réalisée par un professionnel avec un inverseur de source homologué.
+- Brancher un générateur sur le tableau électrique. Cette pratique, appelée « raccordement en inversé », peut électrocuter un technicien intervenant sur le réseau et endommager vos appareils : elle est formellement interdite. Seul un professionnel peut raccorder un groupe à votre installation, avec un inverseur de source homologué.
 
 - Bougie sans surveillance
 
@@ -13707,7 +13707,7 @@ La préparation consiste à conserver plusieurs moyens complémentaires plutôt 
 
 - Les informations essentielles relatives aux traitements médicaux du foyer.
 
-Pendant la panne, réduisez la luminosité de votre écran et limitez les applications énergivores. Lorsque le service revient, transmettez les informations essentielles à vos proches et vérifiez que les dispositifs de téléassistance fonctionnent de nouveau. Signalez une panne persistante à votre opérateur dès que vous disposez d’un moyen de communication approprié.
+Pendant la panne, réduisez la luminosité de votre écran et limitez les applications énergivores. Lorsque le service revient, transmettez les informations essentielles à vos proches et vérifiez que les dispositifs de téléassistance fonctionnent de nouveau. Signalez une panne qui dure à votre opérateur dès que vous avez un moyen de communication adapté.
 
 ### Questions fréquentes
 
@@ -16392,7 +16392,7 @@ Mis à jour le 24 décembre 2026 Sources : RTE ; Sécurité civile ; Service Pub
 
 ### Ce qu’il faut faire
 
-- Disposez chez soi d'eau potable et d'aliments sans cuisson
+- Gardez chez vous de l’eau potable et des aliments sans cuisson
 
 - Prévoyez de l'argent liquide en cas de coupure
 
@@ -18116,7 +18116,7 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
 Le Gouvernement recommande d’intégrer au kit d’urgence 72 heures des copies des documents essentiels, notamment des papiers d’identité et des ordonnances, protégées de l’humidité. Cette préparation facilite l’identification des membres du foyer et permet de retrouver des informations importantes lorsque les services numériques ne sont plus accessibles.
 
-Réalisez des photocopies lisibles des documents d’identité de chaque membre du foyer. Pour les enfants, prévoyez également les documents permettant de justifier les liens familiaux et, lorsque la situation le nécessite, les modalités d’exercice de l’autorité parentale.
+Réalisez des photocopies lisibles des documents d’identité de chaque membre du foyer. Pour les enfants, prévoyez aussi les documents qui prouvent les liens familiaux et, quand la situation le demande, les modalités d’exercice de l’autorité parentale.
 
 Les personnes étrangères résidant en France peuvent ajouter une copie de leur titre de séjour et des justificatifs relatifs à leurs démarches en cours. Sélectionnez les documents correspondant réellement à votre situation.
 
@@ -19416,7 +19416,7 @@ Rien ne remplace une formation pratique aux premiers secours citoyen (PSC). Les 
 
 Peut-on faire un massage cardiaque sans formation ?
 
-Oui. Une personne inconsciente qui ne respire pas normalement nécessite une intervention immédiate. Appelez les secours et suivez leur guidage. Si vous ne maîtrisez pas les insufflations, réalisez des compressions thoraciques continues plutôt que de rester sans agir.
+Oui. Une personne inconsciente qui ne respire pas normalement demande une intervention immédiate. Appelez les secours et suivez leur guidage. Si vous ne maîtrisez pas les insufflations, réalisez des compressions thoraciques continues plutôt que de rester sans agir.
 
 Une personne qui halète est-elle en arrêt cardiaque ?
 
@@ -21881,7 +21881,7 @@ Non. Les réserves recherchent des compétences variées correspondant aux missi
 
 Un réserviste communal reçoit-il un salaire ?
 
-La réserve communale repose sur le bénévolat et ne constitue pas un emploi salarié. Certains dispositifs légaux peuvent toutefois prévoir des garanties ou des modalités d’indemnisation particulières. Renseignez-vous auprès de votre mairie.
+La réserve communale repose sur le bénévolat et ne constitue pas un emploi salarié. Certains systèmes légaux peuvent toutefois prévoir des garanties ou des modalités d’indemnisation particulières. Renseignez-vous auprès de votre mairie.
 
 Quelle différence existe-t-il entre un réserviste communal et un pompier volontaire ?
 
@@ -21932,7 +21932,7 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
 La préparation d’une randonnée commence par le choix d’un itinéraire compatible avec les capacités physiques, l’expérience et l’équipement des participants. Le ministère chargé des Sports recommande d’adapter le parcours au niveau de la personne la moins expérimentée ou la moins entraînée du groupe.
 
-Examinez la distance, le dénivelé, la nature du terrain, les difficultés techniques et les possibilités de retour anticipé. Une randonnée relativement courte peut présenter des passages difficiles, notamment sur des sentiers escarpés, humides, enneigés ou exposés aux chutes.
+Examinez la distance, le dénivelé, la nature du terrain, les difficultés techniques et les possibilités de retour anticipé. Une randonnée assez courte peut avoir des passages difficiles, notamment sur des sentiers escarpés, humides, enneigés ou exposés aux chutes.
 
 Renseignez-vous auprès des offices de tourisme, des accompagnateurs en montagne ou des professionnels locaux sur les conditions de pratique. Respectez les fermetures de sentiers et les restrictions d’accès. Un itinéraire décrit dans un ancien guide ou sur une application peut avoir changé depuis sa publication.
 
@@ -23312,7 +23312,7 @@ Maintenez une compression continue des deux narines pendant dix minutes. En l'ab
 
 Faut-il arrêter ses anticoagulants lorsqu'on saigne du nez ?
 
-Non, pas de votre propre initiative. L'arrêt d'un traitement anticoagulant peut exposer à des complications thrombotiques. Demandez un avis médical en cas de saignement. Une hémorragie abondante sous anticoagulants nécessite une intervention urgente des services de secours.
+Non, pas de votre propre initiative. L'arrêt d'un traitement anticoagulant peut exposer à des complications thrombotiques. Demandez un avis médical en cas de saignement. Une hémorragie abondante sous anticoagulants demande une intervention urgente des services de secours.
 
 Que faire si le saignement de nez survient après un choc violent ?
 
@@ -23658,7 +23658,7 @@ Une douleur, un gonflement ou une difficulté à marcher peuvent accompagner une
 
 Peut-on remettre soi-même une épaule déboîtée en place ?
 
-Non. Une luxation peut être associée à une fracture ou à une lésion nerveuse et vasculaire. Une réduction improvisée risque d'aggraver ces atteintes. Maintenez le bras dans sa position actuelle et sollicitez rapidement une prise en charge médicale.
+Non. Une luxation peut être associée à une fracture ou à une lésion nerveuse et vasculaire. Une réduction improvisée risque d'aggraver ces atteintes. Gardez le bras dans sa position actuelle et demandez rapidement une prise en charge médicale.
 
 Peut-on mettre des glaçons directement sur une entorse ?
 
@@ -27260,7 +27260,7 @@ N’attendez pas de pouvoir joindre votre médecin traitant avant d’appeler le
 
 ### Que faire et que faut-il éviter avant l’arrivée des secours ?
 
-Installez la personne consciente dans une position confortable, adaptée à son état. Évitez les efforts physiques, les déplacements inutiles et toute intervention susceptible de retarder les soins. Votre présence permet de rassurer la victime et de détecter une éventuelle aggravation.
+Installez la personne consciente dans une position confortable, adaptée à son état. Évitez les efforts physiques, les déplacements inutiles et toute intervention qui peut retarder les soins. Votre présence permet de rassurer la victime et de détecter une éventuelle aggravation.
 
 - Maintenez la personne au repos et parlez-lui calmement.
 
@@ -27298,7 +27298,7 @@ Si vous êtes seul, utilisez le haut-parleur de votre téléphone pour recevoir 
 
 Un infarctus peut-il survenir sans douleur dans la poitrine ?
 
-Oui. Un infarctus peut se manifester principalement par un essoufflement, un malaise, des nausées ou une fatigue inhabituelle. Ces manifestations peuvent notamment concerner les femmes, les personnes âgées et les personnes diabétiques. En cas de suspicion, appelez immédiatement le 15.
+Oui. Un infarctus peut se manifester principalement par un essoufflement, un malaise, des nausées ou une fatigue inhabituelle. Ces signes peuvent notamment concerner les femmes, les personnes âgées et les personnes diabétiques. En cas de suspicion, appelez immédiatement le 15.
 
 Faut-il appeler les secours si les symptômes d’un AVC disparaissent ?
 
@@ -27934,7 +27934,7 @@ Les manifestations habituelles comprennent :
 
 Les symptômes peuvent apparaître brutalement ou s'intensifier progressivement. Chez certaines personnes, une augmentation inhabituelle du recours au traitement de secours annonce une aggravation de la maladie.
 
-Toute difficulté respiratoire n'est pas nécessairement liée à l'asthme. Une réaction allergique grave, une infection pulmonaire ou un problème cardiaque peut présenter des manifestations similaires. En l'absence de diagnostic connu, demandez rapidement un avis médical plutôt que d'administrer un médicament inadapté.
+Toute difficulté respiratoire n'est pas nécessairement liée à l'asthme. Une réaction allergique grave, une infection pulmonaire ou un problème cardiaque peut avoir des signes similaires. En l'absence de diagnostic connu, demandez rapidement un avis médical plutôt que d'administrer un médicament inadapté.
 
 ### Les premiers gestes devant une crise d'asthme
 
@@ -28961,7 +28961,7 @@ Non. Un sepsis nécessite une évaluation médicale urgente et des traitements a
 
 Pourquoi une infection grave provoque-t-elle parfois une confusion ?
 
-Une infection grave peut perturber le fonctionnement du cerveau et d'autres organes. Une confusion soudaine, notamment chez une personne âgée, peut donc constituer un signe d'alerte important. Lorsqu'elle accompagne une infection suspectée, contactez immédiatement le SAMU pour obtenir une évaluation.
+Une infection grave peut perturber le fonctionnement du cerveau et d'autres organes. Une confusion soudaine, notamment chez une personne âgée, peut donc être un signe d’alerte important. Lorsqu'elle accompagne une infection suspectée, contactez immédiatement le SAMU pour obtenir une évaluation.
 
 ### Sources officielles
 
@@ -31155,7 +31155,7 @@ Ouvrez la page du ministère de la Santé consacrée à la carte des lieux de so
 
 La carte recense plusieurs types de structures. Vous pouvez y trouver des cabinets qui consultent le soir ou le week-end, des centres de soins non programmés, des centres de santé et des maisons de santé pluriprofessionnelles. Les maisons médicales de garde y figurent également. Une recherche limitée au seul intitulé « médecin de garde » risque donc de laisser de côté une possibilité proche.
 
-Avant de partir, vérifiez l’horaire, l’adresse de consultation et les modalités d’accueil. Si vous appelez pour un enfant, précisez son âge et demandez si la structure peut le recevoir. Si un appel préalable est indiqué, effectuez cette démarche avant de prendre la route. Une adresse sur la carte ne constitue pas à elle seule une réservation.
+Avant de partir, vérifiez l’horaire, l’adresse de consultation et les modalités d’accueil. Si vous appelez pour un enfant, précisez son âge et demandez si la structure peut le recevoir. Si un appel préalable est indiqué, faites cette démarche avant de prendre la route. Une adresse sur la carte ne constitue pas à elle seule une réservation.
 
 ### Quand utiliser le 116 117 et quand appeler le 15 ?
 
@@ -32091,7 +32091,7 @@ Cette adaptation préventive ne doit pas être confondue avec le traitement d’
 
 Les parents d’un enfant insuffisant surrénalien doivent connaître les consignes correspondant à son âge, à sa croissance et à son traitement actuel. Une ancienne ordonnance ne doit pas servir de référence si le protocole a été modifié.
 
-Avant une intervention chirurgicale, une anesthésie ou un examen nécessitant un jeûne, signalez systématiquement la maladie aux professionnels concernés. Une organisation spécifique du traitement peut être nécessaire.
+Avant une opération, une anesthésie ou un examen qui demande un jeûne, signalez systématiquement la maladie aux professionnels concernés. Une organisation spécifique du traitement peut être nécessaire.
 
 En dehors des situations prévues par le protocole individuel, contactez l’équipe médicale avant toute modification thérapeutique. Les médicaments hormonaux ne doivent pas être remplacés par des produits de composition différente sans avis professionnel.
 
@@ -32115,7 +32115,7 @@ Lorsque vous contactez le SAMU, indiquez dès le début de l’appel la nature d
 
 Signalez les médicaments déjà administrés, leur quantité et leur horaire. Si une injection d’urgence a été réalisée, cette information doit être communiquée sans ambiguïté aux professionnels.
 
-En France, le 15 permet de joindre le SAMU et le 112 constitue également un numéro d’urgence. Les personnes sourdes, sourdaveugles, malentendantes ou aphasiques peuvent utiliser le dispositif 114.
+En France, le 15 permet de joindre le SAMU et le 112 est aussi un numéro d’urgence. Les personnes sourdes, sourdaveugles, malentendantes ou aphasiques peuvent utiliser le dispositif 114.
 
 Ne retardez jamais l’appel pour rechercher une ordonnance manquante. Les documents disponibles seront transmis aux secours lorsqu’ils pourront être retrouvés sans compromettre la sécurité de la personne.
 
@@ -32703,7 +32703,7 @@ Pendant une catastrophe, les fermetures de routes ou les interruptions des commu
 
 Conservez les résultats des analyses, les comptes rendus d’échographie et les coordonnées de l’établissement assurant le suivi dans un format utilisable sans connexion Internet.
 
-Identifiez un proche susceptible de vous accompagner en cas de consultation urgente. Si les déplacements sont dangereux, signalez ces difficultés au SAMU plutôt que de traverser une zone exposée.
+Repérez un proche qui peut vous accompagner en cas de consultation urgente. Si les déplacements sont dangereux, signalez ces difficultés au SAMU plutôt que de traverser une zone exposée.
 
 Le guide Préparer son kit d’urgence pendant la grossesse permet de compléter cette organisation. Aucun stock domestique ni dispositif d’autosurveillance ne remplace les examens médicaux nécessaires.
 
@@ -32872,7 +32872,7 @@ L’entourage doit transmettre aux professionnels les observations concrètes do
 
 ### Quels signes peuvent évoquer une péritonite ou une complication grave ?
 
-Une péritonite est une inflammation du péritoine pouvant résulter de la propagation d’une infection abdominale. Elle peut nécessiter une intervention chirurgicale urgente et un traitement antibiotique.
+Une péritonite est une inflammation du péritoine pouvant résulter de la propagation d’une infection abdominale. Elle peut demander une intervention chirurgicale urgente et un traitement antibiotique.
 
 Une douleur abdominale intense, étendue ou accompagnée d’une rigidité inhabituelle du ventre constitue un signal d’alerte. La personne peut éprouver des difficultés importantes à se déplacer.
 
@@ -33014,7 +33014,7 @@ Dans certaines situations particulières, une appendicite non compliquée peut f
 
 Quelle différence existe-t-il entre une appendicite et une péritonite ?
 
-L’appendicite correspond à une inflammation de l’appendice. La péritonite concerne la membrane tapissant la cavité abdominale et peut résulter d’une complication de l’appendicite. Une péritonite suspectée nécessite une prise en charge médicale urgente.
+L’appendicite correspond à une inflammation de l’appendice. La péritonite concerne la membrane tapissant la cavité abdominale et peut résulter d’une complication de l’appendicite. Une péritonite suspectée demande des soins médicaux urgents.
 
 Préparer mon kit dans l'appli gratuite
 
@@ -33195,7 +33195,7 @@ Lorsque les tissus ont subi des lésions irréversibles, leur conservation n’e
 
 Après le traitement, une surveillance hospitalière peut être nécessaire pour contrôler le rétablissement de la circulation et rechercher d’éventuelles complications.
 
-Le suivi ultérieur vise notamment à identifier la cause de l’accident, prévenir les récidives et adapter les traitements. Toute réapparition brutale de symptômes similaires nécessite un nouvel appel aux secours.
+Le suivi ultérieur vise notamment à repérer la cause de l’accident, prévenir les récidives et adapter les traitements. Toute réapparition brutale de symptômes similaires nécessite un nouvel appel aux secours.
 
 - Évaluation vasculaire spécialisée.
 
@@ -34315,7 +34315,7 @@ Non. Pour dormir, le nourrisson doit rester couché sur le dos, à plat, sur un 
 
 Combien de fois faut-il laver le nez d'un bébé malade ?
 
-Effectuez les lavages aussi souvent que nécessaire lorsque le nez est encombré, notamment avant les repas. Utilisez du sérum physiologique adapté et respectez les conseils du professionnel de santé. Une gêne respiratoire importante nécessite une évaluation médicale.
+Faites les lavages aussi souvent que nécessaire quand le nez est encombré, notamment avant les repas. Utilisez du sérum physiologique adapté et respectez les conseils du professionnel de santé. Une gêne respiratoire importante nécessite une évaluation médicale.
 
 Les antibiotiques permettent-ils de traiter la bronchiolite ?
 
@@ -34408,7 +34408,7 @@ Une solution de réhydratation orale, appelée SRO, contient du glucose et des s
 
 Lorsque l'enfant vomit, proposez de petites quantités de solution fraîche toutes les cinq à dix minutes. Augmentez progressivement les apports selon sa tolérance et ses besoins.
 
-Ne modifiez pas les proportions d'eau et de poudre. Une solution trop concentrée ou trop diluée peut présenter des risques, particulièrement chez le nourrisson.
+Ne modifiez pas les proportions d'eau et de poudre. Une solution trop concentrée ou trop diluée peut présenter des risques, surtout chez le nourrisson.
 
 En l'absence de sachet de SRO, demandez rapidement conseil à un professionnel de santé pour déterminer une solution adaptée à l'âge de l'enfant. Ne préparez pas un mélange approximatif de sel et de sucre pour un bébé.
 
@@ -35230,7 +35230,7 @@ Lorsque vous découvrez un enfant seul dans un véhicule exposé à la chaleur, 
 
 - Demandez à un témoin de rechercher le responsable du véhicule sans retarder l'intervention.
 
-Le 17 peut également permettre de solliciter l'intervention des forces de l'ordre. Si l'enfant présente une détresse médicale, le 15, le 18 ou le 112 doivent être contactés immédiatement.
+Le 17 peut aussi permettre de demander l’intervention des forces de l’ordre. Si l'enfant présente une détresse médicale, le 15, le 18 ou le 112 doivent être contactés immédiatement.
 
 Lorsque les portes sont verrouillées et que l'enfant semble en danger imminent, signalez-le clairement à l'opérateur. En France, la loi protège la personne qui brise une vitre pour extraire un enfant en danger imminent : l'article 122-7 du Code pénal exclut la responsabilité pénale en cas de nécessité, sous réserve que les moyens employés soient proportionnés au danger. Suivez ses instructions concernant les modalités d'accès au véhicule.
 
@@ -35479,9 +35479,9 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
 ### Pourquoi une compression accidentelle du cou est-elle grave ?
 
-Une compression accidentelle du cou peut compromettre la circulation de l'air vers les poumons et l'apport de sang oxygéné au cerveau. Elle constitue une situation potentiellement grave, particulièrement chez les jeunes enfants.
+Une compression accidentelle du cou peut compromettre la circulation de l'air vers les poumons et l'apport de sang oxygéné au cerveau. C’est une situation qui peut être grave, surtout chez les jeunes enfants.
 
-Les structures anatomiques du cou sont fragiles. Une compression peut entraîner des lésions respiratoires, vasculaires ou neurologiques nécessitant une évaluation médicale spécialisée.
+Les structures anatomiques du cou sont fragiles. Une compression peut causer des lésions respiratoires, vasculaires ou neurologiques qui demandent une évaluation médicale spécialisée.
 
 Plusieurs complications peuvent apparaître :
 
@@ -36347,7 +36347,7 @@ La prévention doit commencer dès que le logement accueille un jeune enfant, y 
 
 ### Comment aménager son logement pour empêcher un enfant d’accéder aux fenêtres ?
 
-Commencez par examiner chaque fenêtre et porte-fenêtre depuis l’intérieur du logement. Identifiez les meubles et les objets susceptibles de servir de marchepied. Cette vérification doit concerner toutes les pièces accessibles à l’enfant, même lorsqu’elles ne sont pas habituellement destinées au jeu.
+Commencez par examiner chaque fenêtre et porte-fenêtre depuis l’intérieur du logement. Repérez les meubles et les objets qui peuvent servir de marchepied. Cette vérification doit concerner toutes les pièces accessibles à l’enfant, même lorsqu’elles ne sont pas habituellement destinées au jeu.
 
 La brochure de prévention des accidents domestiques diffusée par le ministère de l’Économie recommande de supprimer les possibilités d’escalade à proximité des ouvertures. Déplacez les lits, les fauteuils, les tabourets, les chaises et les coffres de rangement qui permettraient d’atteindre une fenêtre.
 
@@ -36811,7 +36811,7 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
 ### Qu’est-ce que le syndrome du bébé secoué et pourquoi est-il dangereux ?
 
-Le syndrome du bébé secoué appartient aux traumatismes crâniens non accidentels. Il correspond à des lésions provoquées par des secousses violentes infligées à un nourrisson ou à un jeune enfant. Il constitue une forme de maltraitance physique nécessitant des soins et des mesures de protection.
+Le syndrome du bébé secoué appartient aux traumatismes crâniens non accidentels. Il correspond à des lésions provoquées par des secousses violentes infligées à un nourrisson ou à un jeune enfant. C’est une forme de maltraitance physique qui demande des soins et des mesures de protection.
 
 Chez le nourrisson, les structures anatomiques sont particulièrement vulnérables aux mouvements violents. Les secousses peuvent provoquer des saignements intracrâniens, des lésions cérébrales et des atteintes oculaires. La moelle épinière peut également être touchée.
 
@@ -37863,7 +37863,7 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
 ### Reconnaître une confusion aiguë chez une personne âgée
 
-La confusion aiguë, également appelée delirium ou syndrome confusionnel, correspond à une modification rapide du fonctionnement mental. Elle se distingue notamment des troubles cognitifs chroniques par son apparition relativement soudaine et ses fluctuations.
+La confusion aiguë, également appelée delirium ou syndrome confusionnel, correspond à une modification rapide du fonctionnement mental. Elle se distingue notamment des troubles cognitifs chroniques par son apparition assez soudaine et ses fluctuations.
 
 Une personne habituellement autonome peut devenir désorientée en quelques heures. Une personne atteinte de la maladie d'Alzheimer peut également présenter une confusion aiguë qui s'ajoute à ses difficultés habituelles.
 
@@ -38385,7 +38385,7 @@ Non. Une petite coupure peut généralement être maîtrisée par une compressio
 
 Faut-il consulter après un choc à la tête sous anticoagulants ?
 
-Oui. Un traumatisme crânien peut provoquer une hémorragie intracrânienne sans manifestation immédiate. Contactez rapidement le 15 pour organiser une évaluation adaptée. Des vomissements, une confusion, des maux de tête importants ou une somnolence nécessitent une intervention urgente.
+Oui. Un traumatisme crânien peut provoquer une hémorragie intracrânienne sans manifestation immédiate. Contactez rapidement le 15 pour organiser une évaluation adaptée. Des vomissements, une confusion, des maux de tête importants ou une somnolence demandent une intervention urgente.
 
 Peut-on arrêter un anticoagulant lorsqu'une blessure saigne ?
 
@@ -39813,7 +39813,7 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
 ### Identifier les appareils respiratoires dépendant de l'électricité
 
-Plusieurs dispositifs médicaux utilisés à domicile nécessitent une alimentation électrique. Leur interruption peut avoir des conséquences très différentes selon la maladie du patient, sa dépendance au traitement et les modalités de prescription.
+Plusieurs dispositifs médicaux utilisés à domicile demandent une alimentation électrique. Leur interruption peut avoir des conséquences très différentes selon la maladie du patient, sa dépendance au traitement et les modalités de prescription.
 
 - Le concentrateur d'oxygène extrait l'oxygène de l'air ambiant et nécessite généralement une alimentation électrique.
 
@@ -39823,7 +39823,7 @@ Plusieurs dispositifs médicaux utilisés à domicile nécessitent une alimentat
 
 - La ventilation invasive peut être utilisée notamment chez certaines personnes trachéotomisées.
 
-- La pression positive continue, ou PPC, constitue notamment un traitement de l'apnée du sommeil.
+- La pression positive continue, ou PPC, est un traitement de l’apnée du sommeil.
 
 - Certains aspirateurs de sécrétions et autres dispositifs complémentaires nécessitent également une source électrique.
 
@@ -41814,7 +41814,7 @@ Mis à jour le 24 décembre 2026 Sources : Sapeurs-pompiers de France
 
 ### Ce qu’il faut faire
 
-- Ouvrez les fenêtres pour favoriser l'aération si sans danger
+- Ouvrez les fenêtres pour aérer, si c’est sans danger
 
 - Fermez l'arrivée de gaz lorsqu'elle est immédiatement accessible
 
@@ -42057,7 +42057,7 @@ La réduction du radon repose sur deux objectifs complémentaires : limiter son 
 
 Lorsque la concentration demeure élevée malgré les premières actions, un diagnostic technique du bâtiment peut être nécessaire. Ne condamnez pas les ouvertures de ventilation pour améliorer l’isolation thermique sans examiner les conséquences sur la qualité de l’air intérieur.
 
-Effectuez une nouvelle mesure après les corrections afin de vérifier leur efficacité réelle.
+Faites une nouvelle mesure après les corrections pour vérifier leur efficacité réelle.
 
 ### Comment prendre en compte le radon lors d’un achat ou d’une rénovation ?
 
@@ -42083,7 +42083,7 @@ Non. Les constructions récentes peuvent également présenter une concentration
 
 Un détecteur de monoxyde de carbone peut-il détecter le radon ?
 
-Non. Le radon et le monoxyde de carbone sont des gaz différents nécessitant des dispositifs de détection distincts. Un détecteur de monoxyde de carbone ou un détecteur de fumée ne permet pas de mesurer la concentration de radon dans votre habitation.
+Non. Le radon et le monoxyde de carbone sont des gaz différents qui demandent des dispositifs de détection distincts. Un détecteur de monoxyde de carbone ou un détecteur de fumée ne permet pas de mesurer la concentration de radon dans votre habitation.
 
 Faut-il quitter sa maison si le taux de radon dépasse 300 Bq/m³ ?
 
@@ -42182,7 +42182,7 @@ Lorsqu'un passage comporte de la fumée et qu'aucune autre solution sûre n'est 
 
 Un tissu placé devant le nez ou la bouche ne protège pas efficacement contre les gaz toxiques. Le monoxyde de carbone et le cyanure d’hydrogène traversent le tissu. Un linge humide peut limiter les particules et l’irritation. Il ne protège pas contre l’asphyxie. Un linge humide ne justifie jamais de traverser un espace enfumé. Ne considérez pas cette protection improvisée comme un moyen de pénétrer dans un espace dangereux.
 
-En cas d'exposition aux fumées, notamment si vous présentez des maux de tête, une gêne respiratoire, des vertiges ou un malaise, demandez rapidement un avis médical. Une difficulté respiratoire importante nécessite une prise en charge urgente.
+En cas d'exposition aux fumées, notamment si vous présentez des maux de tête, une gêne respiratoire, des vertiges ou un malaise, demandez rapidement un avis médical. Une difficulté respiratoire importante demande des soins urgents.
 
 ### Prévenir les incendies et préparer l'évacuation
 
@@ -42729,7 +42729,7 @@ Un feu de conduit peut se manifester par des signes inhabituels, parfois percept
 
 - Un échauffement anormal des éléments situés à proximité.
 
-Lorsque ces manifestations apparaissent, considérez la situation comme un incendie potentiel.
+Lorsque ces signes apparaissent, considérez la situation comme un incendie potentiel.
 
 - Prévenez immédiatement les occupants.
 
@@ -44038,7 +44038,7 @@ Un diagnostic professionnel permet de déterminer les protections adaptées à l
 
 ### Comment choisir un batardeau anti-inondation ?
 
-Privilégiez un dispositif compatible avec les ouvertures et la résistance du bâtiment. Géorisques fixe un repère maximal recommandé de 80 cm de hauteur pour limiter les risques liés à la pression de l’eau.
+Choisissez un dispositif compatible avec les ouvertures et la résistance du bâtiment. Géorisques fixe un repère maximal recommandé de 80 cm de hauteur pour limiter les risques liés à la pression de l’eau.
 
 Faites vérifier les supports, les fixations et les possibilités d’évacuation avant installation.
 
@@ -44389,7 +44389,7 @@ Ne secouez pas les vêtements potentiellement contaminés et demandez aux profes
 
 Notez la date, la durée et les circonstances de l'exposition présumée. Parlez-en à votre médecin, qui pourra apprécier la situation et déterminer si un suivi est nécessaire.
 
-En cas de difficulté respiratoire aiguë, de malaise ou de symptômes importants après un incendie, appelez le 15 ou le 112. D'autres contaminants, notamment les fumées de combustion, peuvent entraîner des effets immédiats.
+En cas de difficulté respiratoire aiguë, de malaise ou de symptômes importants après un incendie, appelez le 15 ou le 112. D’autres contaminants, notamment les fumées de combustion, peuvent causer des effets immédiats.
 
 ### Questions fréquentes
 
@@ -45189,7 +45189,7 @@ Près de la moitié des personnes exposées à ce type de mélange ont eu besoin
 
 - Emballages d'origine conservés, étiquettes lisibles.
 
-- Photo du code UFI à 16 chiffres si vous devez transvaser.
+- Photo du code UFI à 16 caractères si vous devez transvaser.
 
 - Pictogrammes de danger repérés : l'ADEME conseille d'éviter d'acheter les produits qui en portent.
 
@@ -46702,7 +46702,7 @@ L’ébullition permet d’inactiver les principaux agents pathogènes, mais ell
 
 Peut-on fabriquer une solution de réhydratation sans sachet de pharmacie ?
 
-En dépannage uniquement, l’OMS recommande de mélanger un litre d’eau potable, six cuillères à café rases de sucre et une demi-cuillère à café rase de sel. Une SRO pharmaceutique reste préférable. Une déshydratation sévère nécessite une prise en charge médicale urgente.
+En dépannage uniquement, l’OMS recommande de mélanger un litre d’eau potable, six cuillères à café rases de sucre et une demi-cuillère à café rase de sel. Une SRO pharmaceutique reste préférable. Une déshydratation sévère demande des soins médicaux urgents.
 
 ### Sources officielles
 
@@ -47028,7 +47028,7 @@ Préparer mon kit dans l'appli gratuite
 ## Peut-on boire l'eau d'un puits ou d'une source naturelle pendant une situation de crise ?
 URL : https://tousprets.fr/eau-puits-source-potabilite-risques.html · Rubrique : Eau potable et hygiène · Mis à jour : 2026-12-23
 
-Une eau de puits, de forage ou de source naturelle n'est pas nécessairement potable, même lorsqu'elle paraît limpide. Sa consommation nécessite une qualité sanitaire vérifiée par des analyses appropriées. Après une inondation ou une pollution suspectée, interrompez son utilisation alimentaire et privilégiez une source d'eau potable dont la sécurité est assurée.
+Une eau de puits, de forage ou de source naturelle n'est pas nécessairement potable, même lorsqu'elle paraît limpide. Sa consommation demande une qualité sanitaire vérifiée par des analyses adaptées. Après une inondation ou une pollution suspectée, interrompez son utilisation alimentaire et privilégiez une source d'eau potable dont la sécurité est assurée.
 
 Mis à jour le 23 décembre 2026 Sources : ARS Bretagne
 
@@ -47576,7 +47576,7 @@ Non. L'eau de Javel destinée aux usages ménagers peut irriter ou brûler la pe
 
 Comment économiser l'eau sans réduire l'efficacité du lavage ?
 
-Interrompez l'écoulement pendant le savonnage et utilisez un dispositif permettant de contrôler le débit. Réservez une quantité suffisante d'eau propre au rinçage. Ne réutilisez pas une bassine d'eau déjà souillée pour laver successivement les mains de plusieurs personnes.
+Interrompez l’écoulement pendant le savonnage et utilisez un dispositif pour contrôler le débit. Réservez une quantité suffisante d'eau propre au rinçage. Ne réutilisez pas une bassine d'eau déjà souillée pour laver successivement les mains de plusieurs personnes.
 
 ### Sources officielles
 
@@ -48459,7 +48459,7 @@ La durée maximale de six heures ne constitue pas une garantie absolue contre le
 
 ### Reconnaître les signes du syndrome de choc toxique menstruel
 
-Le syndrome de choc toxique menstruel est une complication rare mais potentiellement grave, associée à certaines toxines bactériennes. Il peut évoluer rapidement et nécessite une prise en charge médicale urgente.
+Le syndrome de choc toxique menstruel est une complication rare mais potentiellement grave, associée à certaines toxines bactériennes. Il peut évoluer rapidement et demande des soins médicaux urgents.
 
 Les manifestations possibles comprennent :
 
@@ -52792,7 +52792,7 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
 ### Pourquoi éviter les bougies dans un kit d'urgence ?
 
-En situation de crise, une flamme nue peut déclencher un incendie même sans odeur detectable. Une fuite de gaz ou des émanations de produits inflammables ne sont pas toujours perceptibles à l’odorat. Les bougies ajoutent un risque de brûlure et de fumée dans un espace confiné.
+En situation de crise, une flamme nue peut déclencher un incendie même sans odeur détectable. Une fuite de gaz ou des émanations de produits inflammables ne sont pas toujours perceptibles à l’odorat. Les bougies ajoutent un risque de brûlure et de fumée dans un espace confiné.
 
 Le guide gouvernemental « Tous responsables » recommande une lampe torche avec piles de rechange et mentionne aussi des bougies avec allumettes, à utiliser avec précaution. Une lampe frontale ou une lanterne LED consomme peu, ne produit pas de flamme et s’utilise sans danger pour lire, se déplacer ou préparer un repas froid.
 
@@ -53006,7 +53006,7 @@ Mis à jour le 23 décembre 2026 Sources : Enedis
 
 - Ne neutralisez pas les protections de découplage
 
-- Ne supposez pas qu'une batterie solaire garantit le black-out
+- Ne supposez pas qu’une batterie solaire marche forcément pendant un black-out
 
 Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
@@ -54483,7 +54483,7 @@ Rien ne remplace une formation aux premiers secours citoyen (PSC) pour interveni
 
 Quel numéro appeler lorsque son logement est détruit et qu'on n'a nulle part où dormir ?
 
-Appelez le 115 pour solliciter une orientation vers un dispositif d'hébergement d'urgence. Contactez également votre mairie et votre assureur. En cas de catastrophe collective, des centres d'accueil spécifiques peuvent être ouverts. Signalez immédiatement les besoins médicaux et familiaux particuliers.
+Appelez le 115 pour demander une orientation vers un dispositif d’hébergement d’urgence. Contactez également votre mairie et votre assureur. En cas de catastrophe collective, des centres d'accueil spécifiques peuvent être ouverts. Signalez immédiatement les besoins médicaux et familiaux particuliers.
 
 L'assurance habitation doit-elle toujours payer un hôtel après un incendie ?
 
@@ -54678,7 +54678,7 @@ Service Public recommande de commencer par obtenir une nouvelle carte nationale 
 
 Refaire ses papiers après un incendie est-il automatiquement gratuit ?
 
-Non. Les tarifs ordinaires peuvent rester applicables lorsque des documents ont été perdus ou détruits. Des mesures exceptionnelles peuvent néanmoins être décidées pour certaines catastrophes. Contactez votre mairie ou la préfecture afin de vérifier les dispositions concernant votre situation.
+Non. Les tarifs ordinaires peuvent rester applicables lorsque des documents ont été perdus ou détruits. Des mesures exceptionnelles peuvent néanmoins être décidées pour certaines catastrophes. Contactez votre mairie ou la préfecture pour vérifier les règles concernant votre situation.
 
 Peut-on demander une carte d'identité dans une autre commune que celle de son domicile ?
 
@@ -54735,7 +54735,7 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
 ### Distinguer une urgence vitale d'un décès médicalement constaté
 
-Lorsqu'une personne est retrouvée inanimée à domicile, il est essentiel de ne pas présumer de son décès à partir de son apparence. Une perte de connaissance profonde ou un arrêt cardiaque peut nécessiter une intervention immédiate.
+Lorsqu'une personne est retrouvée inanimée à domicile, il est essentiel de ne pas présumer de son décès à partir de son apparence. Une perte de connaissance profonde ou un arrêt cardiaque peut demander une intervention immédiate.
 
 - Assurez-vous que les lieux ne présentent aucun danger.
 
@@ -55282,7 +55282,7 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
 ### Comprendre les réactions psychologiques après une catastrophe
 
-Une catastrophe naturelle, un accident collectif ou une évacuation peuvent constituer des événements particulièrement éprouvants. Les conséquences psychologiques varient selon les personnes, les circonstances vécues et les difficultés rencontrées après l'événement.
+Une catastrophe naturelle, un accident collectif ou une évacuation peuvent être des événements très éprouvants. Les conséquences psychologiques varient selon les personnes, les circonstances vécues et les difficultés rencontrées après l'événement.
 
 Des réactions peuvent apparaître immédiatement ou se manifester ultérieurement. Certaines personnes éprouvent un sentiment d'insécurité, tandis que d'autres rencontrent principalement des difficultés dans leur vie quotidienne.
 
@@ -57041,7 +57041,7 @@ La Martinique est au cœur de l'arc volcanique des Petites Antilles. Trois risqu
 
 - Cyclones tropicaux, de juin à novembre, avec vigilances et pictos Météo-France dédiés.
 
-- Séismes, y compris des séismes ressentis fréquents, avec risque de tsunami associé.
+- Séismes, souvent ressentis par les habitants, avec un risque de tsunami.
 
 - Activité volcanique de la Montagne Pelée, surveillée par l'observatoire volcanologique et sismologique de Martinique selon les niveaux de vigilance officiels.
 
@@ -57812,7 +57812,7 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
 ### Comment survient une intoxication à la ciguatera ?
 
-Des microalgues présentes notamment dans les récifs coralliens produisent des toxines susceptibles de s’accumuler dans les organismes marins. Les poissons prédateurs peuvent présenter un risque particulier. L’intoxication concerne notamment les Antilles, la Nouvelle-Calédonie et la Polynésie française.
+Des microalgues présentes notamment dans les récifs coralliens produisent des toxines qui peuvent s’accumuler dans les organismes marins. Les poissons prédateurs peuvent présenter un risque particulier. L’intoxication concerne notamment les Antilles, la Nouvelle-Calédonie et la Polynésie française.
 
 ### Quels symptômes apparaissent après le repas ?
 
@@ -57838,7 +57838,7 @@ En 2025, l’ANSES a identifié 67 espèces de poissons à risque dans les Antil
 
 ### Comment éviter une nouvelle intoxication ?
 
-Respectez les interdictions locales de pêche et de commercialisation. Évitez les parties particulièrement exposées aux toxines, notamment les viscères et la tête. En cas d’intoxication, conservez si possible un échantillon du repas au congélateur pour permettre une analyse. Demandez conseil concernant le risque de réactivation des symptômes.
+Respectez les interdictions locales de pêche et de commercialisation. Évitez les parties très exposées aux toxines, notamment les viscères et la tête. En cas d’intoxication, conservez si possible un échantillon du repas au congélateur pour permettre une analyse. Demandez conseil concernant le risque de réactivation des symptômes.
 
 ### Questions fréquentes
 
@@ -58353,7 +58353,7 @@ L’éloignement géographique de certaines îles peut compliquer l’achemineme
 
 Adaptez votre préparation à la situation réelle de votre commune. Si votre approvisionnement habituel dépend fortement des rotations maritimes ou aériennes, envisagez des réserves complémentaires au kit de trois jours. Le rétablissement des transports ne peut pas être garanti dans un délai identique pour toutes les îles.
 
-Identifiez les moyens permettant de recevoir les informations lorsque votre connexion internet est interrompue. Le plan individuel de mise en sûreté recommande notamment de disposer d’une radio à piles et de relever les fréquences utilisables localement.
+Repérez les moyens de recevoir les informations quand votre connexion internet est interrompue. Le plan individuel de mise en sûreté recommande notamment de disposer d’une radio à piles et de relever les fréquences utilisables localement.
 
 Polynésie La 1ère participe à la diffusion des messages des autorités. Le dispositif FR-Alert, les sirènes et les communications institutionnelles peuvent également être mobilisés selon la situation. Ne dépendez pas d’un seul moyen de réception.
 
@@ -58540,7 +58540,7 @@ Organisez séparément les réserves volumineuses du domicile et le sac transpor
 
 Météo-France dispose d’un service territorial accessible sur meteofrance.pm. Sa rubrique de vigilance permet de connaître les phénomènes dangereux observés ou prévus à Saint-Pierre-et-Miquelon, notamment les vents violents, la neige, le verglas, les fortes pluies et les dangers liés à la mer.
 
-La vigilance météorologique comporte quatre niveaux principaux, représentés par les couleurs verte, jaune, orange et rouge. Consultez le bulletin détaillé afin de connaître les phénomènes concernés, leur évolution prévue et les recommandations applicables.
+La vigilance météorologique comporte quatre niveaux principaux, représentés par les couleurs verte, jaune, orange et rouge. Consultez le bulletin détaillé pour connaître les phénomènes concernés, leur évolution prévue et les recommandations applicables.
 
 Une vigilance jaune doit inciter à adapter les activités exposées aux conditions météorologiques. Les phénomènes annoncés peuvent occasionner des difficultés localisées, particulièrement pour les déplacements, les activités nautiques ou les personnes vulnérables.
 
@@ -58568,7 +58568,7 @@ Reportez les déplacements non essentiels lorsque les chutes de neige, le vergla
 
 La préfecture demande régulièrement aux habitants de faciliter le travail des équipes chargées du déneigement. Respectez les restrictions de stationnement et laissez libres les accès utilisés par les engins d’intervention. Consultez les informations municipales avant de déplacer votre véhicule.
 
-Pendant une tempête de vent, restez dans un bâtiment solide et éloignez-vous des fenêtres exposées. Évitez les interventions extérieures, notamment les réparations de toiture et les travaux nécessitant une échelle. Attendez l’amélioration des conditions avant d’évaluer les dommages.
+Pendant une tempête de vent, restez dans un bâtiment solide et éloignez-vous des fenêtres exposées. Évitez les interventions extérieures, notamment les réparations de toiture et les travaux qui demandent une échelle. Attendez l’amélioration des conditions avant d’évaluer les dommages.
 
 En présence d’une vigilance concernant la mer dangereuse ou les vagues-submersion, éloignez-vous des plages, des digues, des quais et des voies littorales exposées. Ne vous rendez pas en bord de mer pour observer ou photographier les vagues.
 
@@ -58803,7 +58803,7 @@ Anticipez la protection des fenêtres et des baies vitrées. Préparez les équi
 
 Entretenez les gouttières et les dispositifs d’évacuation des eaux de pluie. Faites réaliser l’élagage des branches dangereuses lorsque les conditions sont favorables, en particulier à proximité des habitations et des installations électriques.
 
-Identifiez les objets extérieurs susceptibles d’être emportés par le vent. Prévoyez un emplacement où ranger les outils, les poubelles, le mobilier de jardin et les autres équipements mobiles avant l’arrivée du phénomène.
+Identifiez les objets extérieurs qui peuvent être emportés par le vent. Prévoyez un emplacement où ranger les outils, les poubelles, le mobilier de jardin et les autres équipements mobiles avant l’arrivée du phénomène.
 
 Si votre habitation ne permet pas une protection suffisante contre les vents violents ou les inondations, renseignez-vous à l’avance sur les possibilités de mise à l’abri. L’Administration supérieure recommande notamment de connaître le centre d’accueil et de regroupement le plus proche.
 
@@ -58893,7 +58893,7 @@ La résolution de ce dysfonctionnement et la disponibilité actuelle des anciens
 
 Lors de votre appel, précisez votre île, votre village, votre localisation et la nature de l’urgence. Indiquez les difficultés d’accès éventuelles et suivez les instructions de votre interlocuteur.
 
-Après un cyclone, respectez les restrictions de circulation. Ne touchez pas les conducteurs électriques tombés au sol et ne traversez pas les radiers submergés. Continuez à suivre les informations de Wallis et Futuna La 1ère et les communiqués de l’Administration supérieure.
+Après un cyclone, respectez les restrictions de circulation. Ne touchez pas les câbles électriques tombés au sol et ne traversez pas les radiers submergés. Continuez à suivre les informations de Wallis et Futuna La 1ère et les communiqués de l’Administration supérieure.
 
 Lorsque la situation le permet, faites l’inventaire des provisions consommées et du matériel endommagé. Reconstituez progressivement votre kit afin de conserver une capacité de protection lors d’un nouvel événement.
 
@@ -59817,7 +59817,7 @@ Signaler une tentative de fraude aide à bloquer les numéros et à faire fermer
 
 ### 🌐Site illicite : Pharos
 
-- Signalez le site ou le contenu illicite sur internet-signalement.gouv.fr (portail officiel de signalement des contenus illicites de l'internet, via Pharos)Conservez capture d'écran, date et adresse du site
+- Signalez le site ou le contenu illicite sur internet-signalement.gouv.fr (portail officiel de signalement des contenus illicites de l'internet, via Pharos)Gardez une capture d’écran, la date et l’adresse du site
 
 ### 💳Préjudice ou banque
 
@@ -60574,7 +60574,7 @@ Le dossier départemental sur les risques majeurs, ou DDRM, présente les inform
 
 Les plans de prévention des risques naturels ou technologiques poursuivent un objectif différent. Ils peuvent notamment délimiter des zones exposées et fixer des prescriptions relatives à l'occupation des sols, aux constructions ou à certaines mesures de protection.
 
-Un plan de prévention ne constitue donc pas un plan d'intervention des secours. Ces documents sont complémentaires et permettent de mieux comprendre les risques avant une situation d'urgence.
+Un plan de prévention n’est donc pas un plan d’intervention des secours. Ces documents sont complémentaires et permettent de mieux comprendre les risques avant une situation d'urgence.
 
 ### Comment utiliser ces dispositifs pour préparer votre foyer ?
 
@@ -60604,7 +60604,7 @@ ORSEC signifie organisation de la réponse de sécurité civile. Le dispositif p
 
 Quelle différence entre un plan ORSEC et un PPI ?
 
-ORSEC constitue le cadre général d'organisation de la réponse de sécurité civile. Le plan particulier d'intervention est une disposition spécifique concernant certaines installations ou certains ouvrages. Il prévoit les mesures de protection et l'organisation des interventions face aux accidents identifiés.
+ORSEC constitue le cadre général d'organisation de la réponse de sécurité civile. Le plan particulier d'intervention est une disposition spécifique concernant certaines installations ou certains ouvrages. Il prévoit les mesures de protection et l’organisation des interventions face aux accidents repérés.
 
 Quelle différence entre le PCS et le DICRIM ?
 
@@ -61903,7 +61903,7 @@ Les possibilités d’accueil des animaux dépendent de l’organisation locale.
 
 Que faire si je n’ai pas de voiture pour évacuer ?
 
-Informez les services municipaux de vos difficultés afin de connaître les moyens de transport éventuellement organisés. En présence d’un danger immédiat et si vous ne pouvez pas rejoindre un lieu sûr, contactez les secours.
+Informez les services municipaux de vos difficultés pour connaître les moyens de transport éventuellement organisés. En présence d’un danger immédiat et si vous ne pouvez pas rejoindre un lieu sûr, contactez les secours.
 
 ### Sources officielles
 
