@@ -1,0 +1,132 @@
+{
+ "id": "2026-12-24-a",
+ "guides": {
+  "argent-liquide-kit-urgence": {
+   "source": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261125~26d1ade228.fr.html",
+   "modele": "gemini-flash-latest",
+   "ecartees": 0,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "aliments-sans-cuisson-kit-urgence": {
+   "source": "https://www.mangerbouger.fr/manger-mieux/s-informer-sur-les-produits-qu-on-achete/comprendre-les-informations-nutritionnelles-et-les-etiquettes/les-produits-dont-la-date-est-passee-sont-ils-tous-a-jeter",
+   "modele": "gemini-flash-latest",
+   "ecartees": 0,
+   "contradictions": [],
+   "manques": [],
+   "questions": [
+    {
+     "question": "Peut-on congeler un aliment dont la date de péremption est proche ?",
+     "reponse": "Non. Il ne faut jamais congeler un produit dont la date limite de consommation est proche, atteinte ou déjà dépassée.",
+     "passage_officiel": "il ne faut jamais congeler un produit dont la date limite de consommation est proche, atteinte ou dépassée."
+    }
+   ]
+  },
+  "frigo-congelateur-coupure-electricite": {
+   "source": "https://agriculture.gouv.fr/les-bonnes-pratiques-de-la-congelation",
+   "modele": "gemini-flash-latest",
+   "ecartees": 0,
+   "contradictions": [],
+   "manques": [
+    {
+     "passage_officiel": "il faut garder en mémoire que la congélation maison doit se faire uniquement avec un équipement adapté, c’est-à-dire un congélateur 4 étoiles (se référer à la notice du constructeur).",
+     "ajout": "Pour congeler vous-même des aliments, utilisez impérativement un appareil 4 étoiles adapté à la congélation domestique."
+    },
+    {
+     "passage_officiel": "il ne faut pas décongeler les produits à température ambiante, il faut soit les décongeler dans le réfrigérateur, soit les faire cuire directement",
+     "ajout": "Ne décongelez jamais vos aliments à température ambiante : placez-les au réfrigérateur ou faites-les cuire directement."
+    }
+   ],
+   "questions": [
+    {
+     "question": "Peut-on congeler des aliments dans un freezer ?",
+     "reponse": "Non, il est déconseillé de congeler des aliments dans un freezer. Il sert uniquement à conserver pour une durée limitée des produits déjà surgelés.",
+     "passage_officiel": "Un congélateur permet de congeler des aliments ce qui n'est pas le cas du freezer permettant uniquement de conserver pour une durée limitée des produits déjà surgelés."
+    }
+   ]
+  },
+  "black-out-que-faire": {
+   "source": "https://www.enedis.fr/faq/coupure-de-courant/comment-savoir-sil-y-une-coupure-de-courant-generale",
+   "modele": "gemini-flash-latest",
+   "ecartees": 0,
+   "contradictions": [],
+   "manques": [
+    {
+     "passage_officiel": "Identifiez rapidement l’origine de la coupure à l’aide de l’outil d’autodiagnostic en ligne",
+     "ajout": "Utilisez l'outil d'autodiagnostic en ligne d'Enedis pour identifier rapidement l'origine de votre coupure de courant."
+    }
+   ],
+   "questions": []
+  },
+  "monoxyde-de-carbone-detecteur": {
+   "source": "https://sante.gouv.fr/intoxications-au-monoxyde-de-carbone",
+   "modele": "gemini-flash-latest",
+   "ecartees": 0,
+   "contradictions": [],
+   "manques": [
+    {
+     "passage_officiel": "Ne laissez pas couver le feu de votre poêle s’il est annoncé une période de redoux.",
+     "ajout": "Ne laissez jamais couver le feu de votre poêle si une période de redoux météo est annoncée."
+    },
+    {
+     "passage_officiel": "Par ailleurs, si votre logement est également équipé de détecteurs avertisseurs autonomes de fumées (DAAF), attention à ne pas confondre leurs alarmes.",
+     "ajout": "Apprenez à distinguer l'alarme incendie de celle du monoxyde, car les gestes de mise en sécurité sont opposés."
+    }
+   ],
+   "questions": [
+    {
+     "question": "Quels sont les symptômes d'une intoxication au monoxyde de carbone chez le nourrisson ?",
+     "reponse": "Chez le nourrisson, les symptômes sont atypiques : refus de téter, pleurs inexpliqués, torpeur ou convulsions. En raison de leur physiologie, ils peuvent être les premiers ou les seuls intoxiqués du foyer.",
+     "passage_officiel": "Pour des raisons physiologiques, ils peuvent être les premiers voire les seuls intoxiqués. La présentation clinique est souvent atypique (refus de téter, pleurs inexpliqués, torpeur, convulsions)."
+    }
+   ]
+  },
+  "inondation-que-faire": {
+   "source": "https://www.unicef.org/lac/en/parenting-lac/security-protection/flood-safety-information-family-emergency",
+   "modele": "gemini-flash-latest",
+   "ecartees": 0,
+   "contradictions": [],
+   "manques": [
+    {
+     "passage_officiel": "Do not go into an enclosed space at the highest level of your home, such as a loft or attic, as this could result in being trapped by rising floodwater.",
+     "ajout": "Ne vous réfugiez pas dans des combles ou un grenier fermés où vous risqueriez d'être piégé par les eaux."
+    },
+    {
+     "passage_officiel": "If you are in your vehicle and it is filling with water, get onto the roof.",
+     "ajout": "Si votre véhicule commence à se remplir d'eau, montez immédiatement sur le toit pour vous mettre à l'abri."
+    }
+   ],
+   "questions": [
+    {
+     "question": "Combien de temps faire bouillir l'eau après une inondation ?",
+     "reponse": "Faites bouillir l'eau provenant de sources non traitées pendant au moins trois minutes avant de la boire, de cuisiner ou de laver vos ustensiles.",
+     "passage_officiel": "boil water collected from untreated water sources for at least three minutes before use."
+    }
+   ]
+  }
+ },
+ "echecs": {
+  "kit-de-survie-72h": {
+   "https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/kit-durgence": "! HTTP Error 403: Forbidden"
+  },
+  "combien-eau-stocker-par-personne": {
+   "https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/kit-durgence": "! HTTP Error 403: Forbidden"
+  },
+  "coupure-eau-que-faire": {
+   "https://www.info.gouv.fr/risques/se-preparer-a-une-situation-durgence": "! HTTP Error 403: Forbidden"
+  },
+  "fr-alert-que-faire": {
+   "https://www.interieur.gouv.fr/actualites/actualites-du-ministere/fr-alert-etre-informe-en-temps-reel-pour-mieux-se-proteger": "! HTTP Error 403: Forbidden",
+   "https://www.interieur.gouv.fr/actualites/actualites-du-ministere/tout-savoir-sur-dispositif-national-fr-alert": "! HTTP Error 403: Forbidden",
+   "https://www.ille-et-vilaine.gouv.fr/Actions-de-l-Etat/Risques-naturels-et-technologiques/Risques-tous-resilients/La-culture-du-risque/Le-dispositif-FR-Alert/Resilience-Le-dispositif-FR-Alert": "! Remote end closed connection without response"
+  },
+  "canicule-que-faire": {
+   "https://www.info.gouv.fr/risques/canicule-et-vagues-de-chaleur": "! HTTP Error 403: Forbidden",
+   "https://travail-emploi.gouv.fr/publication-du-decret-relatif-la-protection-des-travailleurs-contre-les-risques-lies-la-chaleur": "! page vide (281 caractères)"
+  },
+  "groupe-electrogene-securite": {
+   "https://www.securite-civile.interieur.gouv.fr/reagir/risques-de-vie-courante/intoxication-au-monoxyde-de-carbone": "! HTTP Error 403: Forbidden"
+  }
+ }
+}
