@@ -1,23 +1,33 @@
 {
- "id": "2026-12-24-g2",
- "chercher": [
-  {
-   "site": "https://www.inc-conso.fr",
-   "mots": "demarchage|domicile|porte-a-porte",
-   "limite": 25
-  }
- ],
+ "id": "2026-12-24-g3",
  "lire": [
   {
-   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33703",
-   "mots": "démarchage|domicile",
-   "limite": 3,
+   "url": "https://www.fondsdegarantie.fr/victime-dun-accident-de-la-circulation-en-france-cause-par-un-vehicule-motorise",
+   "mots": "fuite|inconnu|non identifi|délai|FGAO|plainte",
+   "limite": 8,
+   "large": 600
+  },
+  {
+   "url": "https://www.inc-conso.fr/content/quelle-reglementation-pour-le-demarchage-domicile-ou-vente-hors-etablissement-avec-la",
+   "mots": "rétractation|7 jours|sept jours|paiement|14 jours|exemplaire|abus de faiblesse",
+   "limite": 10,
    "large": 500
   },
   {
-   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/N31127",
-   "liens": "démarchage|domicile|rétractation",
-   "limite": 10
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33703",
+   "mots": "domicile",
+   "limite": 2
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10485",
+   "liens": "domicile|démarchage",
+   "limite": 12
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33462",
+   "mots": "fuite|3 ans|suspension|points",
+   "limite": 5,
+   "large": 500
   }
  ]
 }
