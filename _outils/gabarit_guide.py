@@ -60,6 +60,7 @@ def guide(slug, rub, fil, court, emoji, T, H, D, LEAD, ORG, DO, NO, SEC, FAQ, SR
     mod = open(os.path.join(ROOT, MODELE), encoding='utf-8').read()
     avant = mod[mod.index('<body'):mod.index('<main')]; apres = mod[mod.index('</main>'):]
     boite = re.search(r'<div class="share noprint">.*?(?=<section id="voir-aussi")', mod, re.S).group(0)
+    boite = re.sub(r'<section\b[^>]*>(?:(?!</section>).)*Sources officielles.*?</section>\s*', '', boite, flags=re.S)
     cta = re.search(r'<div class="cta-box noprint">.*?</div>', mod, re.S).group(0)
     i = mod.rfind('application/ld+json', 0, mod.index('</head>')); stat = mod[mod.index('</script>', i) + 9:mod.index('</head>') + 7].strip()
     U = B + slug + '.html'; img = B + 'img/og/' + slug + '.jpg'
