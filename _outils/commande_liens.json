@@ -1,51 +1,37 @@
 {
- "id": "2026-12-24-v",
+ "id": "2026-12-24-w",
  "lire": [
   {
-   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
-   "mots": "éléments spécifiques de l.accouchement",
-   "limite": 1,
-   "large": 200,
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "\\] (?:PSC |PSE[^ ]? ?)?[^_\\[\\]]{4,90}?_{3}",
+   "limite": 500,
+   "large": 0,
    "pages": 600
   },
   {
    "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
-   "mots": "PSE② Accouchement inopiné (?!_)[^_]{200}",
-   "limite": 2,
-   "large": 6500,
-   "pages": 600
-  },
-  {
-   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
-   "mots": "strangulation \\(ou étranglement\\)",
-   "limite": 1,
-   "large": 3000,
-   "pages": 600
-  },
-  {
-   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
-   "mots": "Compression de membre • évaluer",
-   "limite": 1,
-   "large": 1900,
-   "pages": 600
-  },
-  {
-   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
-   "mots": "Traumatisme du thorax (?!_)[^_]{100}",
-   "limite": 2,
-   "large": 2300,
+   "mots": "\\] (?:PSC |PSE[^ ]? ?)?[^_\\[\\]]{4,90}?_{3}",
+   "limite": 500,
+   "large": 0,
    "pages": 600
   },
   {
    "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
-   "mots": "profondeur",
-   "limite": 3,
-   "large": 250,
+   "mots": "saigne du nez|saignement de nez|tête penchée en avant",
+   "limite": 2,
+   "large": 500,
    "pages": 600
   },
   {
-   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
-   "mots": "DAE.{0,60}(?:adulte|pédiatrique|1 an|8 ans)|électrodes.{0,80}(?:enfant|nourrisson)",
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
+   "mots": "saigne du nez|saignement de nez|épistaxis",
+   "limite": 2,
+   "large": 500,
+   "pages": 600
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf",
+   "mots": "mouvement de foule|compression de foule|bousculade",
    "limite": 3,
    "large": 300,
    "pages": 600
