@@ -1,0 +1,182 @@
+{
+ "id": "2026-12-24-g15",
+ "tests": [],
+ "plans": [
+  {
+   "site": "https://arretonslesviolences.gouv.fr",
+   "lues": 0,
+   "trouvees": [
+    "illisible : https://arretonslesviolences.gouv.fr/sitemap.xml HTTP Error 404: Not Found",
+    "illisible : https://arretonslesviolences.gouv.fr/sitemap_index.xml HTTP Error 404: Not Found"
+   ]
+  },
+  {
+   "site": "https://sante.gouv.fr",
+   "lues": 3047,
+   "trouvees": [
+    "illisible : https://sante.gouv.fr/sitemap_index.xml HTTP Error 404: Not Found",
+    "http://sante.gouv.fr/cafards-punaises-de-lits-les-autorites-sanitaires-reiterent-leur-alerte-sur-les-dangers-lies-lemploi-dinsecticides-interdits",
+    "http://sante.gouv.fr/punaises-de-lit",
+    "http://sante.gouv.fr/violences-sexuelles-et-sexistes-au-travail-reperer-informer-proteger"
+   ]
+  },
+  {
+   "site": "https://www.ecologie.gouv.fr",
+   "lues": 22052,
+   "trouvees": [
+    "illisible : https://www.ecologie.gouv.fr/sitemap_index.xml HTTP Error 404: Not Found",
+    "https://www.ecologie.gouv.fr/politiques-publiques/punaises-lit-letat-vous-accompagne",
+    "https://www.ecologie.gouv.fr/presse/clement-beaune-reunira-operateurs-transports-associations-dusagers-reunion-durgence-punaises",
+    "https://www.ecologie.gouv.fr/sites/default/files/documents/plan-intermin-punaises-de-lit.pdf"
+   ]
+  },
+  {
+   "site": "https://www.energie-info.fr",
+   "lues": 360,
+   "trouvees": [
+    "https://www.energie-info.fr/video-sur-le-cas-dune-coupure-delectricite-par-erreur/",
+    "https://www.energie-info.fr/fin-de-la-treve-hivernale-des-coupures-denergie-pour-impayes/",
+    "https://www.energie-info.fr/hausse-du-tarif-dacheminement-du-gaz-le-1er-juillet-quel-est-limpact-sur-facture/",
+    "https://www.energie-info.fr/fin-de-la-treve-hivernale-des-coupures-denergie-le-1er-avril-2023-ce-qui-change-en-2023/",
+    "https://www.energie-info.fr/hausse-de-la-tva-les-changements-le-1er-aout-2025-sur-vos-factures-denergie/",
+    "https://www.energie-info.fr/factures-changement-consommateurs/",
+    "https://www.energie-info.fr/fiches-pratiques/ma-facture-mon-compteur/",
+    "https://www.energie-info.fr/fiche_pratique/les-differents-elements-de-ma-facture/",
+    "https://www.energie-info.fr/fiche_pratique/facture-trop-elevee/",
+    "https://www.energie-info.fr/fiche_pratique/cspe-ticgn-cta-tva-toutes-les-taxes-sur-ma-facture/",
+    "https://www.energie-info.fr/fiche_pratique/fioul-gaz-en-citerne-gpl-ou-bois-que-faire-si-jai-des-difficultes-pour-payer-ma-facture/"
+   ]
+  },
+  {
+   "site": "https://www.sante.fr",
+   "lues": 45175,
+   "trouvees": [
+    "https://www.sante.fr/centre-hospitalier-ch/paris/hdj-cmp-armaille-marmotant/consultation-specialisee-pour-auteurs-de-violences-sexuelles",
+    "https://www.sante.fr/centre-hospitalier-ch/saint-maurice/hopitaux-paris-est-val-de-marne/criavs-centre-ressources-pour-intervenants-aupres-dauteurs-de-violences-sexuelles",
+    "https://www.sante.fr/centre-hospitalier-regional-chr/angers/chu-angers-site-larrey/centre-daccueil-des-victimes-dagressions-sexuelles-cavas",
+    "https://www.sante.fr/centre-hospitalier-regional-chr/tours/chru-bretonneau-tours/cavas-centre-daccueil-des-presumees-victimes-dagressions-sexuelles-cavas",
+    "https://www.sante.fr/centre-hospitalier-regional-chr/orleans/chru-orleans-hopital-de-la-source/centre-daccueil-des-femmes-victimes-dagressions-sexuelles-cavas",
+    "https://www.sante.fr/centre-hospitalier-regional-chr/dijon/hopital-le-bocage-chru-dijon/cavas-centre-daide-pour-victimes-dagression-sexuelle",
+    "https://www.sante.fr/centre-hospitalier-regional-chr/montpellier/chu-montpellier-hopital-lapeyronie/criavs-centre-ressource-pour-intervenants-aupres-dauteurs-de-violences-sexuelles",
+    "https://www.sante.fr/centre-hospitalier-ch/bastia/centre-hospitalier-de-bastia/cravsc-centre-de-ressources-pour-la-prise-en-charge-des-auteurs-de-violences-sexuelles-de-corse",
+    "https://www.sante.fr/centre-hospitalier-regional-chr/bohars/chu-brest-hopital-bohars/centre-de-reference-pour-les-auteurs-de-violences-sexuelles",
+    "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/bron/le-vinatier-psy-univ-lyon-metropole/centre-de-ressources-pour-les-intervenants-aupres-des-auteurs-de-violences-sexuelles-criavs",
+    "https://www.sante.fr/centre-hospitalier-regional-chr/limoges/hopital-de-la-femme-de-la-mere-et-de-lenfant/consultations-agressions-sexuelles",
+    "https://www.sante.fr/centre-medico-psychologique-cmp/guilherand-granges/cmp-adulte-guilherand-granges/prevention-recidive-violences-sexuelles"
+   ]
+  }
+ ],
+ "lectures": [
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F178",
+   "signes": 6998,
+   "debut": " Qu'est-ce qu'un accident du travail ? | Service Public Javascript est desactivé dans votre navigateur. Ajouter à mes favoris Focus Partager la page Facebook X ",
+   "passages": [
+    "era mise à jour significativement. ACTIVER MON ESPACE PERSONNEL Le lien vers cette page a été envoyé avec succès aux destinataires. Qu'est-ce qu'un accident du travail ? Vérifié le 12 mai 2025 - Service Public / Direction de l'information légale et administrative (Premier ministre) Un accident du travail est un événement soudain survenu par le fait"
+   ]
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31477",
+   "signes": 10817,
+   "debut": " Peut-on stationner une caravane ou installer un mobil-home dans son jardin ? | Service Public Javascript est desactivé dans votre navigateur. Ajouter à mes fav",
+   "passages": [
+    "VER MON ESPACE PERSONNEL Le lien vers cette page a été envoyé avec succès aux destinataires. Peut-on stationner une caravane ou installer un mobil-home dans son jardin ? Vérifié le 08 avril 2026 - Service Public / Direction de l'information légale et administrative (Premier ministre) SI vous souhaitez stationner une caravane ou installer un mobil-h"
+   ]
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1504",
+   "erreur": "HTTP Error 404: Not Found"
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1526",
+   "signes": 36608,
+   "debut": " Viol commis sur une personne majeure | Service Public Javascript est desactivé dans votre navigateur. Ajouter à mes favoris Focus Partager la page Facebook X L",
+   "passages": [
+    "sera mise à jour significativement. ACTIVER MON ESPACE PERSONNEL Le lien vers cette page a été envoyé avec succès aux destinataires. Viol commis sur une personne majeure Vérifié le 20 août 2026 - Service Public / Direction de l'information légale et administrative (Premier ministre) Si une personne a subi un acte de pénétration sexuelle non consent"
+   ]
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1524",
+   "signes": 30290,
+   "debut": " Violences physiques ou psychologiques | Service Public Javascript est desactivé dans votre navigateur. Ajouter à mes favoris Focus Partager la page Facebook X ",
+   "passages": [
+    "era mise à jour significativement. ACTIVER MON ESPACE PERSONNEL Le lien vers cette page a été envoyé avec succès aux destinataires. Violences physiques ou psychologiques Vérifié le 07 août 2026 - Service Public / Direction de l'information légale et administrative (Premier ministre) Une personne vous a volontairement blessé en vous frappant ou en a"
+   ]
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2888",
+   "erreur": "HTTP Error 404: Not Found"
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1523",
+   "signes": 20610,
+   "debut": " Vol, cambriolage | Service Public Javascript est desactivé dans votre navigateur. Ajouter à mes favoris Focus Partager la page Facebook X Linkedin Courriel Cop",
+   "passages": [
+    " Vol, cambriolage » sera mise à jour significativement. ACTIVER MON ESPACE PERSONNEL Le lien vers cette page a été envoyé avec succès aux destinataires. Vol, cambriolage Vérifié le 19 juin 2026 - Service Public / Direction de l'information légale et administrative (Premier ministre), Ministère chargé de la justice Vous vous êtes fait cambrioler ou "
+   ]
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1482",
+   "signes": 17948,
+   "debut": " Carte du combattant | Service Public Javascript est desactivé dans votre navigateur. Ajouter à mes favoris Focus Partager la page Facebook X Linkedin Courriel ",
+   "passages": [
+    " du combattant » sera mise à jour significativement. ACTIVER MON ESPACE PERSONNEL Le lien vers cette page a été envoyé avec succès aux destinataires. Carte du combattant Vérifié le 04 novembre 2026 - Service Public / Direction de l'information légale et administrative (Premier ministre) La carte de combattant est accordée à la personne qui, sous ce"
+   ]
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35136",
+   "erreur": "HTTP Error 404: Not Found"
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34661",
+   "signes": 31905,
+   "debut": " Colocation : quelles sont les règles ? | Service Public Javascript est desactivé dans votre navigateur. Ajouter à mes favoris Focus Partager la page Facebook X",
+   "passages": [
+    "ra mise à jour significativement. ACTIVER MON ESPACE PERSONNEL Le lien vers cette page a été envoyé avec succès aux destinataires. Colocation : quelles sont les règles ? Vérifié le 01 octobre 2026 - Service Public / Direction de l'information légale et administrative (Premier ministre) Une colocation est la location par plusieurs colocataires d'un "
+   ]
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1523",
+   "passages": [
+    "Carte d'assurance maladie Vitale → https://www.service-public.gouv.fr/particuliers/vosdroits/F265",
+    "Carte européenne d'assurance maladie → https://www.service-public.gouv.fr/particuliers/vosdroits/F34441",
+    "vol à l’assurance → https://www.service-public.gouv.fr/particuliers/vosdroits/F31419",
+    "assurance habitation → https://www.service-public.gouv.fr/particuliers/vosdroits/F2028",
+    "vol ou tentative de vol du véhicule, → https://www.service-public.gouv.fr/particuliers/vosdroits/F21138",
+    "assurance automobile → https://www.service-public.gouv.fr/particuliers/vosdroits/F2692",
+    "Que faire en cas de vol d'un véhicule ? → https://www.service-public.gouv.fr/particuliers/vosdroits/F21138",
+    "Faut-il assurer ses appareils portables (téléphone, tablette, ordinateur...) ? → https://www.service-public.gouv.fr/particuliers/vosdroits/F31419",
+    "Assurance : indemnisation du vol ou de la tentative de vol d’un véhicule → https://www.service-public.gouv.fr/particuliers/vosdroits/F2692"
+   ]
+  },
+  {
+   "url": "https://www.masecurite.interieur.gouv.fr/fr/orientation-police/victime-vol-voiture-moto-scooter",
+   "signes": 4538,
+   "debut": " J'ai été victime d'un vol de véhicule immatriculé | Ma Sécurité J'ai été victime d'un vol de véhicule immatriculé Suivez nos recommandations en cas de vol de v",
+   "passages": [
+    " J'ai été victime d'un vol de véhicule immatriculé | Ma Sécurité J'ai été victime d'un vol de véhicule immatriculé Suivez nos recommandations en cas de vol de véhicule immatriculé (voiture, deux-roues…). Vous demeurez responsable civilement et pénalement (en cas d'accident ou d'infraction commise avec le véhicule) tant que votre plainte n'est pas définitivement validée. Choix précédent Dans tous les cas : Je vérifie si mon véhicule est en fourrière Si le vol a eu lieu dans un local fermé, je préserve les traces et indices en ne touchant à rien (sauf urgence vitale). Je téléphone immédiatement au 17 Police secours pour que mon véhicule soit signalé. Je préviens mon assurance dès que possible. Je dépose plainte. Masquer le message",
+    "roues…). Vous demeurez responsable civilement et pénalement (en cas d'accident ou d'infraction commise avec le véhicule) tant que votre plainte n'est pas définitivement validée. Choix précédent Dans tous les cas : Je vérifie si mon véhicule est en fourrière Si le vol a eu lieu dans un local fermé, je préserve les traces et indices en ne touchant à rien (sauf urgence vitale). Je téléphone immédiatement au 17 Police secours pour que mon véhicule soit signalé. Je préviens mon assurance dès que possible. Je dépose plainte. Masquer le message Que faire si je ne connais pas l'auteur des faits Je ne sais pas qui est la personne à l’origine des faits : par exemple, je constate la disparition de mon véhicule ou j’ai vu une personne inconnue le voler. Recommandé Porter plainte en ligne Chargement… Dans la plupart des cas, si j'utilise FranceConnect, je pourrai finaliser ma démarche totalement en ligne. Si un déplacement est nécessaire, je pourrai choisir l'horaire de mon rendez-vous. Porter plainte en ligne Démarche alternative Se rendre au commissariat ou en gendarmerie Trouvez une unité proche de chez vous : créneaux de rendez-vous, adresse, téléphone, horaires et conditions d’accès. demarche-response#submitLocation\" novalidate> Me situer OU Rechercher Rechercher Position indisponible, saisissez une adresse. Chargement… Que faire si je connais l'auteur des faits Je sais qui est la personne à l",
+    "si j'utilise FranceConnect, je pourrai finaliser ma démarche totalement en ligne. Si un déplacement est nécessaire, je pourrai choisir l'horaire de mon rendez-vous. Porter plainte en ligne Démarche alternative Se rendre au commissariat ou en gendarmerie Trouvez une unité proche de chez vous : créneaux de rendez-vous, adresse, téléphone, horaires et conditions d’accès. demarche-response#submitLocation\" novalidate> Me situer OU Rechercher Rechercher Position indisponible, saisissez une adresse. Chargement… Que faire si je connais l'auteur des faits Je sais qui est la personne à l’origine des faits, même sans connaître son nom complet : par exemple, un proche ou une connaissance qui a pris mon véhicule sans mon accord. Porter plainte auprès d'un policier ou d'un gendarme Trouvez une unité proche de chez vous : créneaux de rendez-vous, adresse, téléphone, horaires et conditions d’accès. demarche-response#submitLocation\" novalidate> Me situer OU Rechercher Rechercher Position indisponible, saisissez une adresse. Chargement… Informations complémentaires Fiche pratique : Cambriolage : comment réagir et limiter les risques ? Fiche pratique : Comment protéger votre entreprise contre les atteintes aux biens ? Fiche pratique : Démarchage à domicile : comment repérer les arnaques Partager la page Partager sur Twitter Partager sur LinkedIn Partager sur Facebook Partager par mail Copier dans le pres"
+   ]
+  },
+  {
+   "url": "https://www.masecurite.interieur.gouv.fr/fr/orientation-police/victime-temoin-violence-physique-verbale-psychologique",
+   "signes": 4367,
+   "debut": " Je suis victime ou témoin de violence physique, verbale ou psychologique | Ma Sécurité Je suis victime ou témoin de violence physique, verbale ou psychologique",
+   "passages": [
+    " Je suis victime ou témoin de violence physique, verbale ou psychologique | Ma Sécurité Je suis victime ou témoin de violence physique, verbale ou psychologique Suivez nos recommandations en cas de violence physique, verbale ou psychologique de toute nature (coups, agression physique, insultes, menaces, harcèlement...) commise au sein de la famille, dans le couple, au travail ou dans la rue… Choix précédent En cas d'urgence ou si je suis blessé Je téléphone au 17 ou 112 (en cas de difficulté à parler ou entendre, j'accède au site 114 ). Masquer le message En dehors de la famille Les violences commises par une personne ",
+    "ysique, verbale ou psychologique Suivez nos recommandations en cas de violence physique, verbale ou psychologique de toute nature (coups, agression physique, insultes, menaces, harcèlement...) commise au sein de la famille, dans le couple, au travail ou dans la rue… Choix précédent En cas d'urgence ou si je suis blessé Je téléphone au 17 ou 112 (en cas de difficulté à parler ou entendre, j'accède au site 114 ). Masquer le message En dehors de la famille Les violences commises par une personne qui ne fait pas partie de votre famille : connaissance, collègue, voisin ou personne inconnue. Porter plainte auprès d'un policier ou d'un gendarme Trouvez une unité proche de chez vous : créneaux de rendez-vous, adresse, téléphone, horaires et conditions d’accès. demarche-response#submitLocation\" novalidate> Me situer OU Rechercher Rechercher Position indisponible, saisissez une adresse. Chargement… Au sein de la famille Les violences commises par un membre de votre famille, votre partenaire ou votre ex-partenaire. Recommandé Être accompagné par tchat En précisant votre code postal, un policier ou un gendarme, formé à ces situations, vous écoute et vous accompagne, 24 heures sur 24. demarche-respons",
+    "echercher Rechercher Position indisponible, saisissez une adresse. Chargement… Démarche alternative Se rendre au commissariat ou en gendarmerie Trouvez une unité proche de chez vous : adresse, téléphone, horaires et conditions d'accès. demarche-response#submitLocation\" novalidate> Me situer OU Rechercher Rechercher Position indisponible, saisissez une adresse. Chargement… Aide aux victimes Association Violences Femmes info Gratuit et disponible 24 heures sur 24, 7 jours sur 7. Téléphoner au 39 19 Numéro européen d'Aide aux victimes Gratuit et disponible 7j/7 de 9 h 00 à 20 h 00. Téléphoner au 116 006 Informations complémentaires Fiche pratique : Le dépôt de plainte pour violences sexuelles ou sexistes Fiche pratique : Accompagner les victimes de violences conjugales Partager la page Partager sur Twitter Partager sur LinkedIn Partager sur Facebook Partager par mail Copier dans le presse-papier btopofpage#resetFocus\">Haut de page Fermer Paramètres d'affichage Choisissez un thème pour personnaliser l’apparence du site Thème clair Thème sombre Système Utiliser les paramètres système Fermer Aidez-nous à améliorer ce service Fermer Aidez-nous à améliorer ce service Fermer Choisir mon point "
+   ]
+  },
+  {
+   "url": "https://www.masecurite.interieur.gouv.fr/fr/orientation-police/victime-temoin-violence-sexuelle-sexiste",
+   "signes": 3754,
+   "debut": " Je suis victime ou témoin de violence sexuelle, sexiste | Ma Sécurité Je suis victime ou témoin de violence sexuelle, sexiste Suivez nos recommandations en cas",
+   "passages": [
+    " Je suis victime ou témoin de violence sexuelle, sexiste | Ma Sécurité Je suis victime ou témoin de violence sexuelle, sexiste Suivez nos recommandations en cas de violences sexuelles de toute nature (viol, harcèlement, agression ou abus sexuel, pédocriminalité...) ou sexistes, commises au sein de la famille, dans le couple, au travail ou dans la rue... Choix précédent En cas d'urgence ou si je suis blessé Je téléphone au 17 ou 112 (en cas de difficulté à parler ou entendre, j'accède au site 114 ). Masquer le message Que faire dans cette situation Recommandé Être accompagné par tchat En précisant votre code postal, un policier ou un gendarme, formé à ces situations, vous écoute et vous accompagne, 24 heures sur 24. demarche-response#submitLocation\" novalidate> Me situer OU Rechercher Rechercher Position indisponible, saisissez une adresse. Chargement… Démarche alternative Se rendre au commissariat ou en gendarmerie Trouvez une unité proche de chez vous : adresse, téléphone, horaires et conditions d'accès. demarche-response#submitLocation\" novalidate> Me situer OU Rechercher Rechercher Position indisponible, saisissez une adresse. Chargement… Aide aux victimes Association ",
+    "sissez une adresse. Chargement… Démarche alternative Se rendre au commissariat ou en gendarmerie Trouvez une unité proche de chez vous : adresse, téléphone, horaires et conditions d'accès. demarche-response#submitLocation\" novalidate> Me situer OU Rechercher Rechercher Position indisponible, saisissez une adresse. Chargement… Aide aux victimes Association Violences Femmes info Gratuit et disponible 24h/24, 7j/7. Téléphoner au 39 19 Numéro européen d'Aide aux victimes Gratuit et disponible 7j/7 de 9 h 00 à 20 h 00. Téléphoner au 116 006 Informations complémentaires Fiche pratique : Le dépot de plainte pour violences sexuelles ou sexistes Fiche pratique : Accompagner les victimes de violences conjugales Partager la page Partager sur Twitter Partager sur LinkedIn Partager sur Facebook Partager par mail Copier dans le presse-papier btopofpage#resetFocus\">Haut de page Fermer Paramètres d'affichage Choisissez un thème pour personnaliser l’apparence du site Thème clair Thème sombre Système Utiliser les paramètres système Fermer Aidez-nous à améliorer ce service Fermer Aidez-nous à améliorer ce service Fermer Choisir mon point d’accueil Pour être accompagné dans mes démarches. En savoir plus sur "
+   ]
+  }
+ ]
+}
