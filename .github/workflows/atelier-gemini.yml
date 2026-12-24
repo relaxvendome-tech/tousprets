@@ -1,0 +1,41 @@
+# Gemini (clé gratuite du dépôt) relit les guides en les comparant à leur page officielle. Se lance seulement quand la commande change.
+# Rien n'est publié : les remarques vont dans la branche « atelier », puis elles sont relues avant toute correction.
+name: Atelier Gemini (relecture sur sources officielles)
+on:
+  push:
+    branches: [main]
+    paths: ['_outils/commande_atelier.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: atelier-gemini
+  cancel-in-progress: false
+jobs:
+  relire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pypdf
+      - name: Comparer les guides à leurs sources
+        run: python3 _outils/atelier_gemini.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Ranger les remarques dans la branche atelier
+        if: always()
+        run: |
+          test -d resultats || exit 0
+          git config user.name "tousprets-atelier"
+          git config user.email "actions@users.noreply.github.com"
+          mv resultats /tmp/resultats
+          if git ls-remote --exit-code --heads origin atelier >/dev/null; then
+            git fetch -q --depth 1 origin atelier && git checkout -qf -B atelier FETCH_HEAD
+          else
+            git checkout -q --orphan atelier && git rm -rfq --cached . && git clean -fdxq
+          fi
+          mkdir -p resultats && cp -r /tmp/resultats/. resultats/
+          git add resultats
+          git diff --cached --quiet && exit 0
+          git commit -qm "Atelier : remarques à relire"
+          git push -q origin HEAD:atelier
