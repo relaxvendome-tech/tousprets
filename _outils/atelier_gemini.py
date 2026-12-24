@@ -279,7 +279,7 @@ def step(q, objet=False, effort='low'):
     if o.get('status') == 'success' and not o.get('content') and effort != 'low': return step(q, objet, 'low')  # tout le crédit de mots est parti dans la réflexion : on redemande en réflexion courte
     if o.get('status') != 'success' or not o.get('content'): raise ValueError('statut %s %s %s' % (o.get('status'), str(o.get('message'))[:120], 'contenu vide' if not o.get('content') else ''))
     c = re.sub(r'<think>.*?</think>', '', o['content'], flags=re.S); d, f = ('{', '}') if objet else ('[', ']')
-    return json.loads(c[c.index(d):c.rindex(f) + 1])
+    return json.loads(c[c.index(d):c.rindex(f) + 1], strict=False)
 
 
 CLIENT = []
@@ -292,7 +292,7 @@ def qwen(q, objet=False, effort='low'):
     h = next(x for x in r if isinstance(x, list) and x)[-1]['content']
     c = h if isinstance(h, str) else ''.join(x.get('text', '') for x in h); d, f = ('{', '}') if objet else ('[', ']')
     if d not in c: raise ValueError('réponse sans JSON : ' + repr(c[:120]))
-    return json.loads(c[c.index(d):c.rindex(f) + 1])
+    return json.loads(c[c.index(d):c.rindex(f) + 1], strict=False)
 
 
 def forme(s):
