@@ -13171,7 +13171,7 @@ URL : https://tousprets.fr/black-out-circulation-feux-carburant-deplacements.htm
 
 Un black-out généralisé peut interrompre les feux de circulation, les transports collectifs, les bornes de recharge et la distribution de carburant. Limitez vos déplacements aux besoins essentiels, privilégiez la marche lorsque les conditions le permettent et respectez les panneaux de priorité aux intersections. Conservez suffisamment d’autonomie pour une urgence et laissez les voies accessibles aux véhicules de secours.
 
-Mis à jour le 8 décembre 2026 Sources : Sécurité routière ; Légifrance – Code de la route ; Ministère de l’Intérieur – Sécurité civile ; Service Public
+Mis à jour le 8 décembre 2026 Sources : Sécurité routière
 
 ### L'essentiel
 
@@ -13322,6 +13322,10 @@ La réception des signaux de navigation par satellite peut fonctionner sans rés
 Faut-il quitter sa ville en voiture pendant un black-out ?
 
 Non, pas systématiquement. Un déplacement massif peut accentuer les difficultés de circulation et de ravitaillement. Restez dans votre logement s’il demeure sûr et adapté à vos besoins. Évacuez lorsque les autorités le demandent ou lorsqu’un danger impose votre départ.
+
+### Sources officielles
+
+- Sécurité routière — Intersections et priorités : que faire quand le feu ne fonctionne pas
 
 Préparer mon kit dans l'appli gratuite
 
@@ -15996,7 +16000,7 @@ URL : https://tousprets.fr/coupure-approvisionnement-gaz.html · Rubrique : Pann
 
 En cas d’interruption de l’alimentation en gaz naturel, vérifiez les informations du gestionnaire de réseau et arrêtez les appareils concernés. Le service InfoCoupure de GRDF permet de consulter les incidents et les informations de rétablissement disponibles. N’intervenez pas sur les installations du distributeur. Si vous détectez une odeur de gaz, quittez les lieux et contactez immédiatement les services compétents.
 
-Mis à jour le 8 décembre 2026 Sources : GRDF ; EDF ; Santé publique France ; Ministère de l’Intérieur
+Mis à jour le 8 décembre 2026 Sources : GRDF
 
 ### L'essentiel
 
@@ -16073,6 +16077,12 @@ Non, pas directement. Les appareils doivent être compatibles avec le combustibl
 Faut-il rallumer soi-même sa chaudière après une coupure générale ?
 
 Suivez les instructions du distributeur et la notice de votre chaudière. Après une interruption liée à un incident de sécurité, une intervention technique peut être nécessaire. Ne tentez pas de redémarrage en présence d’une odeur de gaz.
+
+### Sources officielles
+
+- GRDF — Coupure de gaz dans mon logement : que vérifier, qui appeler
+
+- GRDF — Remise en service de votre installation au gaz
 
 Préparer mon kit dans l'appli gratuite
 
@@ -46728,6 +46738,12 @@ Comment se laver sans eau ?
 
 Gel hydroalcoolique pour les mains, lingettes pour le corps et un verre d'eau pour les dents. Gardez l'eau propre pour boire.
 
+### Sources officielles
+
+- Légifrance — Arrêté du 7 septembre 2009, article 17 : toilettes sèches
+
+- Santé.fr — Pourquoi, quand et comment bien se laver les mains ?
+
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
 
@@ -47661,7 +47677,7 @@ URL : https://tousprets.fr/dechets-menagers-interruption-collecte.html · Rubriq
 
 Lorsque la collecte des déchets est interrompue, réduisez leur production, maintenez le tri et stockez les ordures dans des contenants fermés, à l'écart des aliments. Ne brûlez pas vos déchets et ne les abandonnez pas dans l'espace public. Respectez les solutions temporaires de collecte organisées par votre commune.
 
-Mis à jour le 16 décembre 2026 Sources : Service Public – Ordures ménagères ; Ministère de la Transition écologique ; Agence de la transition écologique ; Légifrance – Code de l'environnement ; Ministère de la Santé
+Mis à jour le 16 décembre 2026 Sources : Ministère de la Transition écologique
 
 ### L'essentiel
 
@@ -47832,6 +47848,10 @@ Non. Les couches, protections hygiéniques et lingettes peuvent obstruer les can
 Comment éviter les mouches et les rongeurs autour des poubelles ?
 
 Maintenez les déchets alimentaires dans des contenants fermés, nettoyez rapidement les fuites et évitez les accumulations accessibles aux animaux. Limitez les restes alimentaires et éloignez les poubelles des espaces de préparation des repas. Sollicitez les services compétents si les nuisances persistent.
+
+### Sources officielles
+
+- Ministère de la Transition écologique — Le tri des déchets, dont les biodéchets
 
 Préparer mon kit dans l'appli gratuite
 
@@ -51276,7 +51296,7 @@ URL : https://tousprets.fr/mites-alimentaires-charancons-proteger-stock.html · 
 
 Les mites alimentaires et les charançons peuvent infester les céréales, la farine, le riz, les pâtes et d’autres denrées sèches. Pour protéger vos réserves, utilisez des contenants alimentaires hermétiques, inspectez régulièrement les produits et renouvelez progressivement vos stocks. En cas d’infestation, éliminez les aliments atteints, nettoyez soigneusement les placards et privilégiez les méthodes de lutte sans insecticide.
 
-Mis à jour le 8 décembre 2026 Sources : Umweltbundesamt, Agence fédérale allemande de l’environnement ; ANSES ; DGCCRF
+Mis à jour le 8 décembre 2026 Sources : ARS Auvergne-Rhône-Alpes
 
 ### L'essentiel
 
@@ -51353,6 +51373,10 @@ Oui. Certaines larves peuvent traverser des emballages fragiles ou exploiter de 
 Faut-il jeter toutes les réserves après avoir découvert des mites ?
 
 Pas nécessairement. Inspectez séparément chaque produit, éliminez les aliments infestés et nettoyez les zones concernées. Les conserves métalliques intactes et les bocaux hermétiquement fermés peuvent généralement être conservés après vérification et nettoyage extérieur.
+
+### Sources officielles
+
+- ARS Auvergne-Rhône-Alpes — Pesticides en intérieur : précautions dans son logement
 
 Préparer mon kit dans l'appli gratuite
 
@@ -54021,7 +54045,7 @@ URL : https://tousprets.fr/hebergement-urgence-sans-logement-apres-sinistre.html
 
 Si votre logement devient inhabitable après un sinistre, rejoignez un emplacement sûr et contactez votre mairie, votre assureur ou le 115 si vous êtes sans solution d'hébergement. Les obligations de relogement dépendent notamment de votre statut d'occupation et des décisions administratives prises. Ne réintégrez jamais un bâtiment faisant l'objet d'une interdiction d'accès.
 
-Mis à jour le 16 décembre 2026 Sources : Service Public – Samu social 115 ; Service Public – Habitat menaçant ruine ; Agence nationale pour l'information sur le logement ; Légifrance – Code de la construction et de l'habitation, articles L521-1 et suivants ; Code de l'action sociale et des familles, article L345-2-2
+Mis à jour le 16 décembre 2026 Sources : Service Public ; ANIL
 
 ### L'essentiel
 
@@ -54184,6 +54208,14 @@ Les conditions d'accueil des animaux varient selon les structures. Signalez leur
 Peut-on retourner chercher ses affaires dans un logement déclaré dangereux ?
 
 Non, tant qu'une interdiction d'accès demeure applicable ou que les conditions de sécurité ne sont pas réunies. Contactez les autorités ou les professionnels chargés de l'intervention pour organiser une éventuelle récupération sécurisée. Ne risquez pas votre vie pour des biens matériels.
+
+### Sources officielles
+
+- Service Public — Quelles solutions d’hébergement pour une personne en situation de précarité ?
+
+- Service Public — Habitat menaçant ruine : mise en sécurité
+
+- ANIL — Obligations de relogement des communes en cas d’incendie sur des propriétés privées
 
 Préparer mon kit dans l'appli gratuite
 
@@ -60477,7 +60509,7 @@ URL : https://tousprets.fr/coordonnees-gps-localiser-victime-hors-ligne.html · 
 
 Un smartphone équipé d'un récepteur GPS peut généralement déterminer sa position sans connexion Internet, sous réserve de recevoir les signaux satellitaires nécessaires. Relevez la latitude, la longitude et la précision affichée. Transmettez ces informations aux secours avec une description du lieu, de la situation et des éventuelles difficultés d'accès.
 
-Mis à jour le 8 décembre 2026 Sources : Institut national de l'information géographique et forestière – Cartes IGN et Géodésie ; Gendarmerie nationale – Activités en montagne : les bons réflexes ; Fédération française de la randonnée pédestre – Randonner en zone blanche ; Ministère de l'Intérieur – Localisation mobile avancée et références techniques nationales PSC de juillet 2026
+Mis à jour le 8 décembre 2026 Sources : Ministère de l’Intérieur ; IGN
 
 ### L'essentiel
 
@@ -60655,6 +60687,12 @@ Peut-on envoyer ses coordonnées GPS lorsqu'il n'existe aucun réseau mobile ?
 
 Pas avec un téléphone ordinaire dépourvu de moyen de communication supplémentaire. Le calcul d'une position GPS et sa transmission constituent deux opérations distinctes. Un équipement satellitaire compatible peut permettre une transmission dans certaines conditions. Préparez cette solution avant un déplacement en zone isolée.
 
+### Sources officielles
+
+- Ministère de l’Intérieur — Localisation mobile avancée (AML) lors d’un appel d’urgence
+
+- IGN — Bien s’orienter en randonnée sans GPS
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -60776,11 +60814,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Comment signaler sa présence aux secours avec un sifflet, une lampe ou des signaux visuels ?
-URL : https://tousprets.fr/signaux-detresse-sifflet-lampe-visuels.html · Rubrique : Alerte et information · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/signaux-detresse-sifflet-lampe-visuels.html · Rubrique : Alerte et information · Mis à jour : 2026-12-24
 
 Si vous êtes isolé ou blessé, appelez prioritairement les secours lorsqu'un moyen de communication est disponible. Un sifflet, une lampe ou un vêtement visible peut ensuite faciliter votre repérage. Répétez vos signaux à intervalles réguliers, économisez votre énergie et ne quittez pas un emplacement sûr uniquement pour tenter d'attirer l'attention.
 
-Mis à jour le 8 décembre 2026 Sources : Fédération française de la randonnée pédestre – Recommandations pour la randonnée en montagne ; Gendarmerie nationale – Activités en montagne : les bons réflexes ; Ministère de l'Intérieur – Références techniques nationales PSC de juillet 2026 ; Ministère de la Transition écologique – Secours maritimes
+Mis à jour le 24 décembre 2026 Sources : Ministère de l’Intérieur ; ministère des Sports
 
 ### L'essentiel
 
@@ -60857,6 +60895,8 @@ Les conventions sonores peuvent varier selon les activités et les contextes. Ne
 Lorsqu'une personne répond à votre signal, essayez de lui transmettre clairement votre besoin d'assistance. Si elle peut rejoindre un moyen de communication, demandez-lui de contacter les secours en précisant votre localisation.
 
 N'utilisez pas votre sifflet sans nécessité dans un environnement où il pourrait être confondu avec une véritable demande de secours. En montagne, la convention internationale de détresse est de six signaux sonores ou lumineux par minute, suivis d'une minute de silence, répétés jusqu'à la réponse : trois signaux constituent la réponse « message reçu ».
+
+Quand un hélicoptère approche, placez-vous dans une zone dégagée et levez les deux bras pour former un Y. Ce geste veut dire : « oui, nous avons demandé les secours, c’est ici » (ministère de l’Intérieur).
 
 ### Signaler sa présence avec une lampe ou un équipement réfléchissant
 
@@ -60953,6 +60993,12 @@ Cette pratique peut provoquer un incendie, notamment dans les espaces naturels s
 Quel équipement utiliser lorsqu'aucun réseau mobile n'est disponible ?
 
 Un sifflet et une lampe peuvent faciliter le repérage à proximité. Une balise de détresse ou un dispositif satellitaire compatible peut également permettre une véritable transmission d'alerte. Vérifiez son fonctionnement avant le départ et informez un proche de votre itinéraire.
+
+### Sources officielles
+
+- Ministère de l’Intérieur — À la montagne, partez en sécurité : réagir et se signaler
+
+- Ministère des Sports — Conseils de sécurité pour les activités nordiques : signaux au sifflet
 
 Préparer mon kit dans l'appli gratuite
 

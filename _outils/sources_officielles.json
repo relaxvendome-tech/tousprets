@@ -190,6 +190,13 @@
    "url": "https://www.inrs.fr/actualites/batterie-lithium-ion.html"
   }
  ],
+ "black-out-circulation-feux-carburant-deplacements": [
+  {
+   "org": "Sécurité routière",
+   "titre": "Intersections et priorités : que faire quand le feu ne fonctionne pas",
+   "url": "https://www.securite-routiere.gouv.fr/reglementation-liee-la-route/intersections-et-priorites"
+  }
+ ],
  "black-out-espagne-portugal-28-avril-2025": [
   {
    "org": "RTE",
@@ -553,6 +560,18 @@
    "url": "https://www.ameli.fr/assure/sante/urgence/bebe-enfant/convulsions-febriles-enfant"
   }
  ],
+ "coordonnees-gps-localiser-victime-hors-ligne": [
+  {
+   "org": "Ministère de l’Intérieur",
+   "titre": "Localisation mobile avancée (AML) lors d’un appel d’urgence",
+   "url": "https://www.interieur.gouv.fr/Le-ministere/Securite-civile/Documentation-technique/Localisation-des-appels-d-urgence/Experimentation-du-service-Advanced-Mobile-Location-AML-ou-localisation-mobile-avancee"
+  },
+  {
+   "org": "IGN",
+   "titre": "Bien s’orienter en randonnée sans GPS",
+   "url": "https://www.ign.fr/mag/bien-sorienter-en-randonnee-sans-gps"
+  }
+ ],
  "coup-de-chaleur-insolation": [
   {
    "org": "Assurance Maladie",
@@ -570,6 +589,18 @@
    "org": "Gouvernement",
    "titre": "Se préparer aux situations d’urgence : guide et conseils pratiques",
    "url": "https://www.info.gouv.fr/risques/se-preparer-a-une-situation-durgence"
+  }
+ ],
+ "coupure-approvisionnement-gaz": [
+  {
+   "org": "GRDF",
+   "titre": "Coupure de gaz dans mon logement : que vérifier, qui appeler",
+   "url": "https://www.grdf.fr/particuliers/interventions/depannage-coupure-gaz-logement"
+  },
+  {
+   "org": "GRDF",
+   "titre": "Remise en service de votre installation au gaz",
+   "url": "https://www.grdf.fr/particuliers/interventions/remise-en-service"
   }
  ],
  "coupure-eau-que-faire": [
@@ -647,6 +678,13 @@
    "org": "Service Public",
    "titre": "Déclaration de décès",
    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F909"
+  }
+ ],
+ "dechets-menagers-interruption-collecte": [
+  {
+   "org": "Ministère de la Transition écologique",
+   "titre": "Le tri des déchets, dont les biodéchets",
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/tri-dechets"
   }
  ],
  "defibrillateur-trouver-proximite": [
@@ -1076,6 +1114,24 @@
    "url": "https://www.info.gouv.fr/actualite/tous-responsables-un-guide-pour-mieux-faire-face-aux-risques"
   }
  ],
+ "hebergement-urgence-sans-logement-apres-sinistre": [
+  {
+   "org": "Service Public",
+   "titre": "Quelles solutions d’hébergement pour une personne en situation de précarité ?",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2003"
+  },
+  {
+   "org": "Service Public",
+   "titre": "Habitat menaçant ruine : mise en sécurité",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16104"
+  },
+  {
+   "org": "ANIL",
+   "titre": "Obligations de relogement des communes en cas d’incendie sur des propriétés privées",
+   "url": "https://www.anil.org/documentation-experte/analyses-juridiques-jurisprudence/analyses-juridiques/analyses-juridiques-2007/obligations-de-relogement-des-communes-en-cas-dincendie-sur-des-proprietes-privees/",
+   "reconnue": true
+  }
+ ],
  "hemorragie-compression-garrot": [
   {
    "org": "Sapeurs-pompiers de France",
@@ -1379,6 +1435,13 @@
    "org": "Assurance Maladie",
    "titre": "Méningite : symptômes, diagnostic et évolution",
    "url": "https://www.ameli.fr/assure/sante/themes/meningite-aigue/symptomes-diagnostic-evolution"
+  }
+ ],
+ "mites-alimentaires-charancons-proteger-stock": [
+  {
+   "org": "ARS Auvergne-Rhône-Alpes",
+   "titre": "Pesticides en intérieur : précautions dans son logement",
+   "url": "https://www.auvergne-rhone-alpes.ars.sante.fr/pesticides-en-interieur-quelles-sont-les-precautions-prendre-dans-son-logement"
   }
  ],
  "moisissures-logement-humide-decontamination": [
@@ -1832,6 +1895,18 @@
    "url": "https://www.sante.fr/sevrage-ce-quil-faut-savoir-pour-mieux-vous-preparer"
   }
  ],
+ "signaux-detresse-sifflet-lampe-visuels": [
+  {
+   "org": "Ministère de l’Intérieur",
+   "titre": "À la montagne, partez en sécurité : réagir et se signaler",
+   "url": "https://www.interieur.gouv.fr/actualites/actualites-du-ministere/a-montagne-partez-gagnants-en-toute-securite"
+  },
+  {
+   "org": "Ministère des Sports",
+   "titre": "Conseils de sécurité pour les activités nordiques : signaux au sifflet",
+   "url": "https://www.sports.gouv.fr/conseils-de-securite-activites-nordiques-712"
+  }
+ ],
  "soutien-psychologique-apres-catastrophe": [
   {
    "org": "Gouvernement",
@@ -1927,6 +2002,18 @@
    "org": "Assurance Maladie",
    "titre": "Les vaccins obligatoires chez le nourrisson, puis recommandés",
    "url": "https://www.ameli.fr/assure/sante/themes/vaccination/vaccins-obligatoires"
+  }
+ ],
+ "toilettes-seches-hygiene-sans-eau": [
+  {
+   "org": "Légifrance",
+   "titre": "Arrêté du 7 septembre 2009, article 17 : toilettes sèches",
+   "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000025767682"
+  },
+  {
+   "org": "Santé.fr",
+   "titre": "Pourquoi, quand et comment bien se laver les mains ?",
+   "url": "https://www.sante.fr/gestes-barrieres/pourquoi-quand-et-comment-bien-se-laver-les-mains"
   }
  ],
  "transport-matieres-dangereuses-accident": [
