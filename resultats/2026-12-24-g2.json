@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-24-g2",
+ "tests": [],
+ "plans": [
+  {
+   "site": "https://www.inc-conso.fr",
+   "lues": 3450,
+   "trouvees": [
+    "https://www.inc-conso.fr/content/stop-au-demarchage-telephonique",
+    "https://www.inc-conso.fr/content/manuel-de-formation-acteur-prevention-secours-aide-et-soin-domicile-aps-asd",
+    "https://www.inc-conso.fr/content/mefiez-vous-du-demarchage-distance",
+    "https://www.inc-conso.fr/content/seniors-et-aide-domicile-quelle-formule-choisir",
+    "https://www.inc-conso.fr/content/dites-non-au-demarchage-telephonique-les-associations-de-consommateurs-lancent-une-petition",
+    "https://www.inc-conso.fr/content/demarchage-telephonique-encore-un-effort",
+    "https://www.inc-conso.fr/content/nos-conseils-pour-eviter-le-demarchage-telephonique",
+    "https://www.inc-conso.fr/content/lisolation-1-euro-attention-au-demarchage",
+    "https://www.inc-conso.fr/content/contrats-de-gaz-ou-delectricite-attention-au-demarchage",
+    "https://www.inc-conso.fr/content/linterdiction-du-demarchage-telephonique-pour-inciter-la-realisation-de-travaux",
+    "https://www.inc-conso.fr/content/demarchage-telephonique-renforcement-de-la-protection-des-consommateurs",
+    "https://www.inc-conso.fr/content/livraison-de-repas-domicile-un-service-client-non-assure-et-une-ethique-questionnee",
+    "https://www.inc-conso.fr/content/demarchage-telephonique-etes-vous-concernee-le-ressentez-vous-normal-abusif",
+    "https://www.inc-conso.fr/content/la-reforme-du-courtage-focus-sur-le-demarchage-telephonique-en-assurance",
+    "https://www.inc-conso.fr/content/assurance-et-demarchage-telephonique-vers-une-meilleure-protection-des-consommateurs",
+    "https://www.inc-conso.fr/content/renovation-energetique-encore-trop-de-demarchage-abusif",
+    "https://www.inc-conso.fr/content/demarchage-telephonique-les-nouvelles-regles-avec-la-cnafc",
+    "https://www.inc-conso.fr/content/quelle-reglementation-pour-le-demarchage-domicile-ou-vente-hors-etablissement-avec-la",
+    "https://www.inc-conso.fr/content/acheter-domicile-vos-droits",
+    "https://www.inc-conso.fr/content/depannage-domicile-faites-vous-depanner-pas-arnaquer",
+    "https://www.inc-conso.fr/content/depannage-domicile-attention-aux-abus-avec-la-dgccrf",
+    "https://www.inc-conso.fr/content/maprimeadapt-2024-une-aide-en-faveur-du-maintien-domicile-des-personnes-en-situation-de",
+    "https://www.inc-conso.fr/content/un-meilleur-encadrement-du-demarchage-telephonique",
+    "https://www.inc-conso.fr/content/comment-eviter-les-demarchages-telephoniques-abusifs-avec-la-banque-de-france",
+    "https://www.inc-conso.fr/content/des-associations-de-consommateurs-demandent-linterdiction-du-demarchage-telephonique-non"
+   ]
+  }
+ ],
+ "lectures": [
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33703",
+   "erreur": "HTTP Error 404: Not Found"
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/N31127",
+   "erreur": "HTTP Error 404: Not Found"
+  }
+ ]
+}
