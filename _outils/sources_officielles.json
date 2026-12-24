@@ -6,6 +6,13 @@
    "url": "https://www.ameli.fr/assure/sante/urgence/accidents-domestiques/electrisation-electrocution"
   }
  ],
+ "alimentation-equilibree-reserves-longue-duree": [
+  {
+   "org": "Manger Bouger (Santé publique France)",
+   "titre": "Les indispensables à avoir chez soi pour varier ses repas",
+   "url": "https://www.mangerbouger.fr/manger-mieux/se-faire-plaisir-en-mangeant-equilibre/manger-equilibre-ca-veut-dire-quoi-et-comment-y-arriver/les-indispensables-a-avoir-chez-soi-pour-varier-ses-repas"
+  }
+ ],
  "aliments-sans-cuisson-kit-urgence": [
   {
    "org": "Sécurité civile (ministère de l’Intérieur)",
@@ -25,6 +32,13 @@
    "org": "Santé.fr",
    "titre": "Les symptômes de la maladie d'Alzheimer : comprendre les troubles pour faire face",
    "url": "https://www.sante.fr/les-symptomes-de-la-maladie-dalzheimer-comprendre-les-troubles-pour-faire-face"
+  }
+ ],
+ "amiante-debris-toiture-sinistre-que-faire": [
+  {
+   "org": "DREETS et ARS Auvergne-Rhône-Alpes",
+   "titre": "Intempéries et toitures endommagées : alerte sur les risques d’amiante",
+   "url": "https://www.auvergne-rhone-alpes.ars.sante.fr/media/111358/download"
   }
  ],
  "amputation-accidentelle-premiers-secours": [
@@ -111,11 +125,30 @@
    "url": "https://www.inrs.fr/actualites/batterie-lithium-ion.html"
   }
  ],
+ "black-out-espagne-portugal-28-avril-2025": [
+  {
+   "org": "RTE",
+   "titre": "Foire aux questions : black-out du 28 avril 2025 sur la péninsule Ibérique",
+   "url": "https://www.rte-france.com/actualites/mise-jour-25-mars-2026-foire-questions-black-out-28-avril-2025-sur-peninsule-iberique"
+  }
+ ],
  "black-out-que-faire": [
   {
    "org": "Enedis",
    "titre": "Comment savoir s'il y a une coupure de courant générale ?",
    "url": "https://www.enedis.fr/faq/coupure-de-courant/comment-savoir-sil-y-une-coupure-de-courant-generale"
+  }
+ ],
+ "black-out-tempetes-retour-experience-etats-unis": [
+  {
+   "org": "Enedis",
+   "titre": "Après une tempête, une course contre la montre pour rétablir l'électricité",
+   "url": "https://www.enedis.fr/magazine/apres-une-tempete-une-course-contre-la-montre-pour-retablir-lelectricite"
+  },
+  {
+   "org": "RTE",
+   "titre": "L'héritage de la tempête",
+   "url": "https://www.rte-france.com/l-heritage-de-la-tempete/"
   }
  ],
  "black-out-total-premieres-24-heures": [
@@ -132,11 +165,25 @@
    "url": "https://www.ameli.fr/assure/sante/urgence/corps-etrangers/oeil"
   }
  ],
+ "bloque-ascenseur-que-faire": [
+  {
+   "org": "Service Public",
+   "titre": "Ascenseur : sécurité, entretien et contrôle technique",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10538"
+  }
+ ],
  "botulisme-conserves-maison-prevention": [
   {
    "org": "Ministère de la Santé",
    "titre": "Botulisme",
    "url": "https://sante.gouv.fr/botulisme"
+  }
+ ],
+ "bouteille-gaz-butane-propane-stockage": [
+  {
+   "org": "INRS",
+   "titre": "Les bouteilles de gaz : identification, stockage et utilisation (PDF)",
+   "url": "https://www.inrs.fr/dam/jcr:aa67352c-55da-467c-8da9-eae5ec417c6e/ed6369.pdf"
   }
  ],
  "bronchiolite-detresse-respiratoire-bebe": [
@@ -230,6 +277,13 @@
    "url": "https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/kit-durgence"
   }
  ],
+ "communiquer-sans-reseau": [
+  {
+   "org": "SGDSN",
+   "titre": "Tous responsables : le guide (PDF)",
+   "url": "https://www.sgdsn.gouv.fr/files/files/Publications/Tous%20responsables_print.pdf"
+  }
+ ],
  "convulsions-febriles-enfant": [
   {
    "org": "Assurance Maladie",
@@ -265,6 +319,13 @@
    "url": "https://sante.gouv.fr/grand-froid-information-du-public"
   }
  ],
+ "couverture-de-survie": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "L’hypothermie, un refroidissement parfois dangereux",
+   "url": "https://www.ameli.fr/assure/sante/themes/froid-pathologies-sante/hypothermie"
+  }
+ ],
  "crise-asthme-difficulte-respiratoire": [
   {
    "org": "Assurance Maladie",
@@ -291,6 +352,13 @@
    "org": "Santé.fr",
    "titre": "Cueillette de champignons : comment prévenir les intoxications ?",
    "url": "https://www.sante.fr/cueillette-de-champignons-comment-prevenir-les-intoxications"
+  }
+ ],
+ "cuisson-economie-eau-combustible": [
+  {
+   "org": "ADEME",
+   "titre": "Quelques astuces pour économiser l'énergie",
+   "url": "https://infos.ademe.fr/magazine-octobre-2022/faits-et-chiffres/quelques-astuces-pour-economiser-lenergie/"
   }
  ],
  "cyclone-que-faire": [
@@ -475,11 +543,25 @@
    "url": "https://www.sante.fr/entorse"
   }
  ],
+ "entraide-voisins-crise": [
+  {
+   "org": "Gouvernement",
+   "titre": "Tous responsables : un guide pour mieux faire face aux risques",
+   "url": "https://www.info.gouv.fr/actualite/tous-responsables-un-guide-pour-mieux-faire-face-aux-risques"
+  }
+ ],
  "epidemie-pandemie-que-faire": [
   {
    "org": "Santé.fr",
    "titre": "Gestes barrières : bien se laver les mains",
    "url": "https://www.sante.fr/gestes-barrieres/pourquoi-quand-et-comment-bien-se-laver-les-mains"
+  }
+ ],
+ "eruption-volcanique-que-faire": [
+  {
+   "org": "Géorisques",
+   "titre": "Éruption volcanique",
+   "url": "https://www.georisques.gouv.fr/minformer-sur-un-risque/eruption-volcanique"
   }
  ],
  "escarres-prevention-personne-alitee": [
@@ -587,6 +669,13 @@
    "url": "https://www.ameli.fr/assure/sante/themes/froid-pathologies-sante/gelures"
   }
  ],
+ "generateur-electrique-panneau-solaire": [
+  {
+   "org": "Enedis",
+   "titre": "Je fais des travaux en toute sécurité",
+   "url": "https://enedis.fr/utiliser-mon-installation-interieure-en-toute-securite"
+  }
+ ],
  "georisques-risques-adresse-maison": [
   {
    "org": "Service Public",
@@ -627,6 +716,13 @@
    "org": "Ministère de l'Agriculture",
    "titre": "Infographie - Influenza aviaire : les informations essentielles",
    "url": "https://agriculture.gouv.fr/infographie-influenza-aviaire-les-informations-essentielles"
+  }
+ ],
+ "grossesse-preparation-kit-urgence": [
+  {
+   "org": "Santé.fr",
+   "titre": "Le suivi médical de grossesse",
+   "url": "https://www.sante.fr/le-suivi-medical-de-grossesse"
   }
  ],
  "groupe-electrogene-securite": [
@@ -741,6 +837,20 @@
    "url": "https://www.ameli.fr/assure/sante/urgence/accidents-domestiques/intoxication-voie-orale-ingestion"
   }
  ],
+ "isole-plusieurs-jours-apres-tempete": [
+  {
+   "org": "Sécurité civile (ministère de l'Intérieur)",
+   "titre": "Kit d'urgence",
+   "url": "https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/kit-durgence"
+  }
+ ],
+ "jerricans-nettoyage-desinfection-eau": [
+  {
+   "org": "ARS Mayotte",
+   "titre": "Recommandations sanitaires : stockage de l’eau potable (PDF)",
+   "url": "https://www.mayotte.ars.sante.fr/system/files/2023-07/2023.13.07_Recommandations%20ARS_Stockage%20EDCH%20V2.pdf"
+  }
+ ],
  "kit-de-survie-72h": [
   {
    "org": "Sécurité civile (ministère de l’Intérieur)",
@@ -783,11 +893,32 @@
    "url": "https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/kit-durgence"
   }
  ],
+ "kit-urgence-guadeloupe": [
+  {
+   "org": "Services de l'État en Guadeloupe",
+   "titre": "Constituer un kit d'urgence",
+   "url": "https://www.guadeloupe.gouv.fr/Actions-de-l-Etat/Securite/Risques-naturels-et-technologiques/Saison-cyclonique/Consignes-de-securite-et-vigilances-meteo/La-constitution-d-un-kit-d-urgence/Constituer-un-kit-d-urgence"
+  }
+ ],
+ "kit-urgence-guyane": [
+  {
+   "org": "Services de l'État en Guyane",
+   "titre": "Gestes réflexes",
+   "url": "https://www.guyane.gouv.fr/Actions-de-l-Etat/Securite-et-protection-de-la-population/Pluies-et-innondations/Gestes-reflexes"
+  }
+ ],
  "kit-urgence-handicap": [
   {
    "org": "Ma Sécurité (ministère de l’Intérieur)",
    "titre": "Le service d'urgence 114",
    "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/114-service-urgence-personnes-sourdes-sourdaveugles-malentendantes-aphasiques"
+  }
+ ],
+ "lampe-frontale-lanterne-kit-urgence": [
+  {
+   "org": "Gouvernement",
+   "titre": "Se préparer aux situations d’urgence",
+   "url": "https://www.info.gouv.fr/risques/se-preparer-a-une-situation-durgence"
   }
  ],
  "lavage-mains-hygiene-sans-eau-courante": [
@@ -881,11 +1012,25 @@
    "url": "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/noyade"
   }
  ],
+ "objet-suspect-munition-decouverte": [
+  {
+   "org": "Préfecture de police de Paris",
+   "titre": "La découverte d’un colis suspect",
+   "url": "https://www.prefecturedepolice.interieur.gouv.fr/actualites-et-presse/actualites/cespplussur/zoom-sur-la-decouverte-dun-colis-suspect"
+  }
+ ],
  "orage-violent-foudre-tornade": [
   {
    "org": "Météo-France",
    "titre": "Orages : quels dangers et comment s’en protéger ?",
    "url": "https://meteofrance.com/vigilance-et-securite/orages-quels-dangers-et-comment-sen-proteger"
+  }
+ ],
+ "orientation-carte-boussole-sans-gps": [
+  {
+   "org": "IGN",
+   "titre": "Bien s'orienter en randonnée sans GPS",
+   "url": "https://www.ign.fr/mag/bien-sorienter-en-randonnee-sans-gps"
   }
  ],
  "palpitations-cardiaques-tachycardie": [
@@ -916,6 +1061,13 @@
    "url": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/moyens-de-paiement-quelle-est-la-reglementation-en-vigueur"
   }
  ],
+ "panne-telecommunications-internet": [
+  {
+   "org": "Gouvernement",
+   "titre": "Se préparer aux situations d’urgence",
+   "url": "https://www.info.gouv.fr/risques/se-preparer-a-une-situation-durgence"
+  }
+ ],
  "panneaux-solaires-coupure-reseau": [
   {
    "org": "Enedis",
@@ -935,6 +1087,13 @@
    "org": "Enedis",
    "titre": "Vous êtes un Patient à haut risque vital (PHRV), comment vous enregistrer ?",
    "url": "https://www.enedis.fr/faq/coupure-de-courant/vous-etes-un-patient-haut-risque-vital-phrv-comment-vous-enregistrer"
+  }
+ ],
+ "penurie-carburant-essence-gazole-que-faire": [
+  {
+   "org": "Gouvernement",
+   "titre": "Carburant : des mesures pour partir en vacances",
+   "url": "https://www.info.gouv.fr/actualite/carburant-des-mesures-pour-permettre-aux-francais-de-partir-en-vacances-sereinement"
   }
  ],
  "personne-agee-confusion-aigue-delirium": [
@@ -970,6 +1129,13 @@
    "org": "Assurance Maladie",
    "titre": "Embolie pulmonaire",
    "url": "https://www.ameli.fr/assure/sante/urgence/pathologies/embolie-pulmonaire"
+  }
+ ],
+ "piles-kit-urgence": [
+  {
+   "org": "Gouvernement",
+   "titre": "Votre kit d’urgence (PDF)",
+   "url": "https://www.info.gouv.fr/upload/media/content/0001/05/7f65dbb18642830b679cf048b0de025a801d93d1.pdf"
   }
  ],
  "plaie-desinfection-pansement-infection": [
@@ -1049,6 +1215,13 @@
    "url": "https://www.securite-civile.interieur.gouv.fr/reagir-face-aux-risques-et-aux-menaces/comment-se-preparer-face-aux-risques/reserves-communales-de-securite-civile"
   }
  ],
+ "reserves-alimentaires-allergies-regimes-specifiques": [
+  {
+   "org": "Assurance Maladie",
+   "titre": "Allergie alimentaire : la consultation médicale et les mesures à prendre",
+   "url": "https://www.ameli.fr/assure/sante/themes/allergie-alimentaire/que-faire-consultation-medicale"
+  }
+ ],
  "restrictions-eau-secheresse-outre-mer": [
   {
    "org": "Gouvernement",
@@ -1089,6 +1262,13 @@
    "org": "Sécurité civile (ministère de l’Intérieur)",
    "titre": "Kit d'urgence",
    "url": "https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/kit-durgence"
+  }
+ ],
+ "sac-urgence-croix-rouge-catakit": [
+  {
+   "org": "Croix-Rouge française",
+   "titre": "Le sac d'urgence Croix-Rouge française",
+   "url": "https://www.croix-rouge.fr/sac-durgence-et-trousse-de-secours-croix-rouge-francaise/le-sac-durgence-croix-rouge-francaise"
   }
  ],
  "saignement-nez-epistaxis": [
@@ -1175,6 +1355,13 @@
    "url": "https://www.info.gouv.fr/accidents-collectifs/accompagnement-medical-et-psychologique"
   }
  ],
+ "stockage-carburant-essence-gazole-securite": [
+  {
+   "org": "INRS",
+   "titre": "Stockage et transfert des produits chimiques dangereux (PDF)",
+   "url": "https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-753.pdf"
+  }
+ ],
  "submersion-marine-houle-cyclonique": [
   {
    "org": "Météo-France",
@@ -1208,6 +1395,13 @@
    "org": "Météo-France",
    "titre": "Conseils en cas de Vigilance orange",
    "url": "https://vigilance.meteofrance.fr/fr/consequences-et-conseils-en-cas-de-vigilance-orange"
+  }
+ ],
+ "tempete-solaire-que-faire": [
+  {
+   "org": "CNES",
+   "titre": "Aurores boréales en France : une activité solaire sous surveillance",
+   "url": "https://cnes.fr/actualites/aurores-boreales-france-face-visible-dune-activite-solaire-haute-surveillance"
   }
  ],
  "tensions-internationales-se-preparer": [

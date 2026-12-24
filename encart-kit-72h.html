@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Calculer son kit d’urgence 72 h – encart Tous prêts</title>
+<meta name="description" content="Encart à intégrer : eau, repas et matériel pour tenir 72 heures, selon le nombre de personnes du foyer.">
+<link rel="icon" href="favicon.ico">
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#14213d;background:#fff}
+main{border:1px solid #d5dbe6;border-radius:12px;overflow:hidden;min-height:100vh;display:flex;flex-direction:column}
+h1{font-size:20px;line-height:1.25;margin:0;padding:14px 16px;background:#14213d;color:#fff}
+.n{display:flex;align-items:center;gap:10px;padding:14px 16px 4px}.n label{flex:1;font-weight:600}
+.n button{width:44px;height:44px;border:1px solid #1e4f8c;border-radius:10px;background:#fff;color:#1e4f8c;font-size:24px;line-height:1;cursor:pointer}.n output{min-width:34px;text-align:center;font-size:24px;font-weight:700}
+.r{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:8px 16px}.r p{margin:0;border-radius:10px;background:#eaf1fb;padding:10px 12px}.r b{display:block;font-size:24px;line-height:1.15}
+ul{margin:6px 0 0;padding:0 16px 0 34px}li{margin:2px 0}
+footer{margin-top:auto;padding:12px 16px;font-size:14px;color:#4a5670}footer a{display:inline-block;padding:12px 16px;border-radius:10px;background:#1e4f8c;color:#fff;font-weight:700;font-size:16px;text-decoration:none;margin-bottom:8px}
+:focus-visible{outline:3px solid #d9731a;outline-offset:2px}
+</style>
+</head>
+<body>
+<main>
+<h1>Mon kit d’urgence 72 h</h1>
+<div class="n"><label id="l">Personnes dans le foyer</label><button type="button" id="m" aria-label="Une personne de moins">−</button><output id="q" aria-labelledby="l">2</output><button type="button" id="p" aria-label="Une personne de plus">+</button></div>
+<div class="r" aria-live="polite"><p><b id="e">12 litres</b>d’eau à boire</p><p><b id="r">18 repas</b>sans cuisson</p></div>
+<ul><li>Radio à piles ou à manivelle</li><li>Lampe et piles, batterie externe chargée</li><li>Trousse de secours et médicaments</li><li>Copies des papiers, argent liquide</li><li>Vêtements chauds, couverture, double des clés</li></ul>
+<footer><a href="https://tousprets.fr/kit-de-survie-72h.html" target="_blank" rel="noopener">Voir la liste complète</a><br>Tous prêts, initiative citoyenne indépendante. Aucune donnée n’est envoyée.</footer>
+</main>
+<script>
+(function(){var n=2,$=function(i){return document.getElementById(i)};function f(d){n=Math.min(12,Math.max(1,n+d));$('q').textContent=n;$('e').textContent=6*n+' litres';$('r').textContent=9*n+' repas';$('m').disabled=n===1;$('p').disabled=n===12}
+$('m').onclick=function(){f(-1)};$('p').onclick=function(){f(1)};f(0)})();
+</script>
+</body>
+</html>

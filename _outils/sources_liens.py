@@ -11,7 +11,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 OFFICIEL = re.compile(r'(\.gouv\.fr|service-public\.(fr|pf)|\.sante\.fr|^sante\.fr|ameli\.fr|anses\.fr|has-sante\.fr|santepubliquefrance\.fr|inrs\.fr|ineris\.fr|cnil\.fr|'
                       r'amf-france\.org|banque-france\.fr|europa\.eu|ademe\.fr|asnr\.fr|arcep\.fr|meteofrance\.(com|fr)|enedis\.fr|rte-france\.com|grdf\.fr|croix-rouge\.fr|'
                       r'pompiers\.fr|justice\.fr|assemblee-nationale\.fr|senat\.fr|who\.int|unicef\.org|inc-conso\.fr|urssaf\.fr|ordre\.pharmacien\.fr|centres?-?antipoisons?\.(net|be|fr)|'
-                      r'admin\.ch|belgium\.be|pasteur\.fr|chu-[a-z]+\.fr|ign\.fr|snsm\.org|vigicrues)$')
+                      r'admin\.ch|belgium\.be|pasteur\.fr|chu-[a-z]+\.fr|ign\.fr|snsm\.org|mangerbouger\.fr|cnes\.fr|vigicrues)$')
 
 
 def officiel(u):

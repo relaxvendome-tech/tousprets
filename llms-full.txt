@@ -1582,6 +1582,10 @@ Combien doit peser un sac d'évacuation ?
 
 Le moins possible : une dizaine de kilos au maximum pour un adulte, dans un sac de 30 à 40 litres. Testez-le en le portant une heure.
 
+### Sources officielles
+
+- Croix-Rouge française — Le sac d'urgence Croix-Rouge française
+
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
 
@@ -3546,6 +3550,106 @@ Un peu, surtout si elles suivent votre position. Pendant une coupure, passez en 
 - RTE – L’application EcoWatt
 
 - Cybermalveillance.gouv.fr – Les 10 mesures essentielles
+
+Informations pratiques, à jour à la date indiquée. Suivez en priorité les consignes des autorités et des secours.
+
+Préparer mon kit dans l'appli gratuite
+
+---
+
+## Relayer le kit d’urgence dans votre commune, votre école ou votre association
+URL : https://tousprets.fr/relayer-kit-urgence-mairie-ecole-association.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-24
+
+Une affiche, un encart pour votre site et des textes prêts à publier. Tout est gratuit, sans inscription.
+
+Mis à jour le 24 décembre 2026Sources : guide « Tous responsables » (SGDSN)
+
+### Quatre façons de relayer, gratuitement
+
+- Afficherune page A4 à imprimer
+
+- Intégrerun encart sur votre site
+
+- Publierdes textes prêts à copier
+
+- Entraiderpenser aux voisins isolés
+
+### L'essentiel
+
+### Ce qu’il faut faire
+
+- Affichez la liste là où les gens attendent : hall, accueil, école, commerce
+
+- Ajoutez les risques propres à votre commune et le lien vers votre DICRIM
+
+- Citez aussi les consignes officielles de votre préfecture
+
+- Pensez aux personnes âgées, isolées ou sans Internet
+
+### Ce qu’il ne faut pas faire
+
+- Ne présentez pas ces documents comme officiels
+
+- Ne modifiez pas l’affiche et ne la vendez pas
+
+- Ne collectez pas de données personnelles pour la distribuer
+
+Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
+
+### L’affiche à imprimer
+
+Télécharger l’affiche (PDF, A4)
+
+Dix objets à réunir, les numéros d’urgence et un code à scanner vers la liste complète. L’affiche reste lisible en noir et blanc.
+
+### L’encart pour votre site
+
+Il calcule l’eau et les repas selon le nombre de personnes. Il ne dépose aucun cookie et n’envoie aucune donnée. Copiez ce code dans une page de votre site :
+
+Code à copier
+<iframe src="https://tousprets.fr/encart-kit-72h.html" title="Calculer son kit d’urgence 72 h" style="width:100%;max-width:420px;height:500px;border:0" loading="lazy"></iframe>
+
+### Les textes prêts à publier
+
+Pour un panneau d’information, une page Facebook ou une lettre municipale. Adaptez-les à votre commune.
+
+Texte court
+Coupure d’électricité, tempête, inondation : votre foyer peut-il tenir trois jours sans aide ? Prévoyez de l’eau, des repas sans cuisson, une radio à piles, une lampe et vos papiers. La liste complète est gratuite sur tousprets.fr. En cas d’urgence, appelez le 112.
+
+Article pour un bulletin
+Une coupure d’électricité, une tempête ou une inondation peut nous priver d’eau et de courant pendant plusieurs jours. Les secours aident d’abord les personnes en danger. Chaque foyer gagne donc à préparer un kit d’urgence pour 72 heures. L’essentiel : 6 litres d’eau par personne, trois jours de repas sans cuisson, une radio à piles, une lampe, une batterie externe chargée, une trousse de secours, vos médicaments, des copies de vos papiers et un peu d’argent liquide. La liste à cocher et des guides pratiques sont disponibles gratuitement, sans inscription, sur tousprets.fr, un site citoyen indépendant. Pensez aussi à vos voisins âgés ou isolés.
+
+### Ce que vous pouvez faire
+
+- Imprimer, afficher et partager l’affiche, gratuitement et sans demander d’autorisation.
+
+- Intégrer l’encart sur le site d’une commune, d’une école, d’une association ou d’une entreprise.
+
+- Reprendre et adapter les textes ci-dessus.
+
+L’affiche et l’encart ne doivent être ni modifiés ni vendus. Tous prêts est une initiative citoyenne : ne la présentez pas comme un service de l’État ou de votre commune. Le reste du site est protégé, voir les crédits et droits.
+
+### Questions fréquentes
+
+Faut-il demander une autorisation pour afficher la liste ?
+
+Non. L’affiche peut être imprimée et affichée librement, sans la modifier ni la vendre. Pour un lieu privé, demandez l’accord du propriétaire ou du gestionnaire.
+
+L’encart collecte-t-il des données ?
+
+Non. Le calcul se fait dans le navigateur du visiteur. Aucun cookie n’est déposé et rien n’est envoyé.
+
+Existe-t-il un document officiel ?
+
+Oui. Le guide « Tous responsables » du gouvernement présente les risques et le kit d’urgence. Citez-le à côté de notre affiche.
+
+Peut-on ajouter le logo de la commune ?
+
+Pas sur l’affiche elle-même, pour éviter toute confusion. Placez-le à côté, avec votre message et vos numéros locaux.
+
+### Sources
+
+- Gouvernement – Tous responsables : un guide pour mieux faire face aux risques
 
 Informations pratiques, à jour à la date indiquée. Suivez en priorité les consignes des autorités et des secours.
 
@@ -6096,6 +6200,10 @@ Transmettez dès que possible votre localisation précise, le nombre de personne
 Faut-il quitter son domicile pour aller chercher de l'eau ?
 
 Ne vous engagez pas sur un itinéraire dangereux pour obtenir de l'eau. Utilisez vos réserves potables et renseignez-vous sur les distributions organisées. Signalez rapidement une pénurie menaçant votre santé, particulièrement en présence de personnes vulnérables.
+
+### Sources officielles
+
+- Sécurité civile (ministère de l'Intérieur) — Kit d'urgence
 
 Préparer mon kit dans l'appli gratuite
 
@@ -8872,6 +8980,10 @@ Existe-t-il une alerte tempête solaire en France ?
 
 Non, il n'existe pas d'alerte spécifique pour la population. Météo-France et ses partenaires surveillent la météorologie de l'espace pour l'aviation. En cas de crise touchant les réseaux, les autorités informeraient par FR-Alert, la radio, la préfecture et la mairie.
 
+### Sources officielles
+
+- CNES — Aurores boréales en France : une activité solaire sous surveillance
+
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
 
@@ -9976,6 +10088,10 @@ Non. Ne transportez jamais une munition découverte vers un commissariat, une ma
 Faut-il photographier un objet suspect avant de prévenir les secours ?
 
 Non. La photographie ne doit jamais vous conduire à vous rapprocher de l’objet ou à prolonger votre présence dans la zone dangereuse. Communiquez uniquement les renseignements dont vous disposez depuis un emplacement sûr.
+
+### Sources officielles
+
+- Préfecture de police de Paris — La découverte d’un colis suspect
 
 Préparer mon kit dans l'appli gratuite
 
@@ -12873,6 +12989,10 @@ Que faire si une personne fragile ne répond plus pendant la panne ?
 
 Essayez les moyens de communication encore disponibles et contactez, si possible, une personne située à proximité. Une vérification sur place peut être envisagée si les conditions sont sûres. En présence d’indices laissant craindre un danger immédiat, recherchez sans attendre un moyen d’alerter les secours.
 
+### Sources officielles
+
+- Gouvernement — Se préparer aux situations d’urgence
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -13027,6 +13147,10 @@ Réessayez deux ou trois fois, puis appelez le 112 avec votre portable : ce num�
 Faut-il prendre l'ascenseur pendant une coupure de courant ou un incendie ?
 
 Non. En cas d'incendie, de séisme, d'orage violent ou de coupure de courant annoncée, prenez l'escalier s'il n'est pas enfumé (en cas de séisme, une fois les secousses terminées) : une cabine peut s'arrêter entre deux étages ou à l'étage du feu.
+
+### Sources officielles
+
+- Service Public — Ascenseur : sécurité, entretien et contrôle technique
 
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
@@ -15457,6 +15581,12 @@ Un kit de 72 heures suffit-il pour une catastrophe durable ?
 
 Le kit de 72 heures constitue un premier niveau de préparation. Les catastrophes américaines montrent que certaines interruptions durent davantage. Au-delà des réserves initiales, il faut prévoir des possibilités de ravitaillement, d'entraide, de soins et d'hébergement temporaire.
 
+### Sources officielles
+
+- Enedis — Après une tempête, une course contre la montre pour rétablir l'électricité
+
+- RTE — L'héritage de la tempête
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -15621,6 +15751,10 @@ Une panne électrique majeure reste possible malgré les dispositifs de protecti
 Les hôpitaux ont-ils continué à fonctionner pendant le black-out ?
 
 De nombreux hôpitaux ont maintenu leurs activités essentielles grâce à leurs alimentations de secours. Certaines interventions non urgentes ont été reportées. Les difficultés ont également concerné des pharmacies et structures de soins disposant de moyens de secours plus limités.
+
+### Sources officielles
+
+- RTE — Foire aux questions : black-out du 28 avril 2025 sur la péninsule Ibérique
 
 Préparer mon kit dans l'appli gratuite
 
@@ -19628,6 +19762,10 @@ Elle peut réfléchir le rayonnement solaire si elle est placée à l’extérie
 Où en trouver et comment la ranger ?
 
 On en trouve en pharmacie, en magasin de sport et en grande surface. Rangez-la pliée dans une poche accessible du kit, sans la comprimer fortement, et remplacez-la si elle est déchirée ou a servi.
+
+### Sources officielles
+
+- Assurance Maladie — L’hypothermie, un refroidissement parfois dangereux
 
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
@@ -38186,6 +38324,10 @@ Que faire si la maternité habituelle devient inaccessible ?
 
 Contactez votre maternité ou votre sage-femme pour connaître les solutions de prise en charge disponibles. En présence de signes d’accouchement imminent ou de complication grave, appelez le SAMU au 15 pour organiser une orientation adaptée.
 
+### Sources officielles
+
+- Santé.fr — Le suivi médical de grossesse
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -40385,6 +40527,10 @@ Peut-on conserver une bouteille de gaz dans une cave ?
 
 Évitez cet emplacement. Le butane et le propane peuvent s'accumuler dans les parties basses insuffisamment ventilées en cas de fuite. Respectez les prescriptions réglementaires propres à chaque gaz et demandez à un professionnel de vérifier la conformité de votre emplacement.
 
+### Sources officielles
+
+- INRS — Les bouteilles de gaz : identification, stockage et utilisation (PDF)
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -41480,6 +41626,10 @@ Peut-on stocker du carburant à proximité d'un groupe électrogène ?
 
 Les carburants doivent rester éloignés des sources de chaleur et d'inflammation. Respectez les prescriptions réglementaires et celles du fabricant du groupe électrogène. Ne placez pas les réserves près d'un moteur chaud et n'effectuez jamais un remplissage pendant son fonctionnement.
 
+### Sources officielles
+
+- INRS — Stockage et transfert des produits chimiques dangereux (PDF)
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -42340,6 +42490,10 @@ Non. La présence d'un filtre HEPA ne transforme pas un aspirateur domestique en
 Une exposition ponctuelle à l'amiante provoque-t-elle forcément une maladie ?
 
 Non. Le risque dépend notamment de l'intensité et de la durée de l'exposition. Une exposition ne signifie pas qu'une maladie surviendra nécessairement. Il reste important d'éviter toute nouvelle exposition et de signaler les circonstances à son médecin.
+
+### Sources officielles
+
+- DREETS et ARS Auvergne-Rhône-Alpes — Intempéries et toitures endommagées : alerte sur les risques d’amiante
 
 Préparer mon kit dans l'appli gratuite
 
@@ -45402,6 +45556,10 @@ Non. Une contamination microbiologique ou chimique peut être présente sans mod
 Faut-il nettoyer le robinet d'un jerrican aussi souvent que son intérieur ?
 
 Le robinet et ses joints nécessitent une attention particulière, car ils peuvent retenir des dépôts et être fréquemment manipulés. Nettoyez-les régulièrement conformément aux instructions du fabricant, notamment lors du renouvellement de l'eau et de l'entretien complet du récipient.
+
+### Sources officielles
+
+- ARS Mayotte — Recommandations sanitaires : stockage de l’eau potable (PDF)
 
 Préparer mon kit dans l'appli gratuite
 
@@ -48984,6 +49142,10 @@ Comment éviter de gaspiller une réserve alimentaire de plusieurs semaines ?
 
 Achetez progressivement des produits que vous consommez habituellement. Classez-les selon leurs dates de conservation et utilisez les plus anciens en priorité. Renouvelez les quantités consommées lors des achats courants et contrôlez régulièrement les conditions de stockage.
 
+### Sources officielles
+
+- Manger Bouger (Santé publique France) — Les indispensables à avoir chez soi pour varier ses repas
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -49169,6 +49331,10 @@ Faut-il préparer plusieurs repas à la fois pendant une coupure électrique ?
 
 Cette organisation peut économiser de l'énergie uniquement si les aliments préparés peuvent être conservés dans des conditions sanitaires appropriées. Sans réfrigération fiable, privilégiez les portions consommées immédiatement afin de limiter les risques de multiplication bactérienne et de gaspillage.
 
+### Sources officielles
+
+- ADEME — Quelques astuces pour économiser l'énergie
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -49336,6 +49502,10 @@ Choisissez des produits compatibles avec les recommandations de votre médecin e
 Faut-il prévoir du sucre dans le kit d’urgence d’une personne diabétique ?
 
 Oui, lorsqu’un risque d’hypoglycémie existe, notamment avec certains traitements. Une source de sucre rapidement assimilable doit rester disponible conformément au protocole médical. Elle est destinée au traitement de l’hypoglycémie et non à une consommation systématique.
+
+### Sources officielles
+
+- Assurance Maladie — Allergie alimentaire : la consultation médicale et les mesures à prendre
 
 Préparer mon kit dans l'appli gratuite
 
@@ -50114,6 +50284,10 @@ Peut-on brancher un groupe électrogène sur une prise de la maison ?
 
 Non. Pour alimenter l'installation du logement, un électricien doit installer un inverseur de source. Sinon, le courant peut repartir sur le réseau et électrocuter les techniciens qui le réparent.
 
+### Sources officielles
+
+- Enedis — Je fais des travaux en toute sécurité
+
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
 
@@ -50336,7 +50510,7 @@ Préparer mon kit dans l'appli gratuite
 ## Lampe frontale ou lanterne : l'éclairage sûr du kit d'urgence
 URL : https://tousprets.fr/lampe-frontale-lanterne-kit-urgence.html · Rubrique : Énergie et chauffage · Mis à jour : 2026-12-08
 
-Une lampe frontale ou une lanterne à piles éclaire sans flamme ni fumée. Les bougies sont déconseillées en situation de crise : risque d'incendie, de fuite de gaz non détectée et d'intoxication. Privilégiez un éclairage portatif à main libres, avec piles de rechange.
+Une lampe frontale ou une lanterne à piles éclaire sans flamme ni fumée. Préférez la lampe à la bougie. Certaines listes officielles citent des bougies, mais une flamme expose à un risque d'incendie, de fuite de gaz non détectée et d'intoxication. Privilégiez un éclairage portatif à main libres, avec piles de rechange.
 
 Par l’éditeur de Tous prêts · Mis à jour le 8 décembre 2026
 
@@ -50431,6 +50605,10 @@ Elles évitent la dépendance aux piles, mais leur autonomie est limitée. Elles
 Où ranger la lampe dans le kit ?
 
 Dans un endroit accessible sans lumière, de préférence dans une poche identifiée du sac ou de la boîte. Toute la famille doit savoir où elle se trouve.
+
+### Sources officielles
+
+- Gouvernement — Se préparer aux situations d’urgence
 
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
@@ -50543,6 +50721,10 @@ Retirez-la avec des gants ou une pince, nettoyez le contact avec un coton-tige l
 Les piles rechargeables conviennent-elles à un kit d’urgence ?
 
 Elles se déchargent plus vite à l’arrêt. Pour un kit peu utilisé, des piles primaires (alcalines ou lithium) sont plus fiables. Les rechargeables peuvent compléter avec un chargeur solaire.
+
+### Sources officielles
+
+- Gouvernement — Votre kit d’urgence (PDF)
 
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
@@ -50931,6 +51113,10 @@ Cela dépend notamment des arrêtés préfectoraux en vigueur, qui peuvent inter
 Les ambulances et les soignants disposent-ils de stations réservées ?
 
 Des dispositifs locaux de distribution prioritaire peuvent être instaurés en période de crise. Leur existence, les professions concernées et les justificatifs exigés dépendent des décisions préfectorales. Il n'existe pas de droit permanent et général d'accès à une station réservée.
+
+### Sources officielles
+
+- Gouvernement — Carburant : des mesures pour partir en vacances
 
 Préparer mon kit dans l'appli gratuite
 
@@ -54012,6 +54198,10 @@ Quand peut-on retourner chez soi après une évacuation volcanique ?
 
 Attendez que les autorités autorisent le retour dans votre secteur. Des risques peuvent persister après la diminution de l'activité visible. Respectez les restrictions d'accès et les recommandations sanitaires concernant notamment les retombées de cendres et la qualité de l'eau.
 
+### Sources officielles
+
+- Géorisques — Éruption volcanique
+
 Préparer mon kit dans l'appli gratuite
 
 ---
@@ -54503,6 +54693,10 @@ Où stocker le kit s'il y a risque d'inondation ?
 
 En hauteur dans le logement, dans un sac ou un container étanche, pas au sous-sol ni au rez-de-chaussée en zone inondable.
 
+### Sources officielles
+
+- Services de l'État en Guadeloupe — Constituer un kit d'urgence
+
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
 
@@ -54973,6 +55167,10 @@ Oui, si votre logement est exposé aux inondations, gardez le kit en hauteur et 
 Où trouver les risques de ma commune en Guyane ?
 
 Sur georisques.gouv.fr et sur le site de votre mairie (document d'information communal sur les risques majeurs).
+
+### Sources officielles
+
+- Services de l'État en Guyane — Gestes réflexes
 
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
@@ -57453,6 +57651,10 @@ La simplicité est-elle vraiment préférable à du matériel sophistiqué ?
 
 Oui, en situation de stress ou de coupure d'électricité, un moyen simple, robuste et déjà testé reste le plus fiable. Moins il y a de réglages, de comptes ou de dépendances techniques, plus vous gardez vos repères.
 
+### Sources officielles
+
+- SGDSN — Tous responsables : le guide (PDF)
+
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
 
@@ -57638,6 +57840,10 @@ Non. Interrompez votre progression et recherchez des repères fiables avant de r
 Une carte papier peut-elle remplacer complètement un smartphone ?
 
 Elle constitue une solution indépendante et particulièrement utile pour l'orientation. Elle ne remplace toutefois pas les fonctions d'alerte, de communication ou d'actualisation des informations disponibles sur un téléphone. L'association de plusieurs moyens complémentaires améliore la préparation aux situations de crise.
+
+### Sources officielles
+
+- IGN — Bien s'orienter en randonnée sans GPS
 
 Préparer mon kit dans l'appli gratuite
 
@@ -58587,6 +58793,10 @@ Le guide « Tous responsables » conseille de contacter votre commune. Des assoc
 Comment devenir bénévole près de chez soi ?
 
 La plateforme publique jeveuxaider.gouv.fr recense des milliers de missions de bénévolat. Vous pouvez aussi vous renseigner auprès de votre mairie.
+
+### Sources officielles
+
+- Gouvernement — Tous responsables : un guide pour mieux faire face aux risques
 
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
@@ -61178,6 +61388,10 @@ Les collectivités, associations, médias et acteurs de la prévention sont invi
 - Visuel de présentation (PNG)
 
 Visuels en tous droits réservés : leur reproduction est autorisée pour illustrer un article ou un reportage consacré à Tous prêts, avec la mention « © Tous prêts ». Voir Droits d’auteur.
+
+### Mairies, écoles, associations
+
+Une affiche A4, un encart à intégrer et des textes prêts à publier sont à votre disposition, gratuitement : relayer le kit d’urgence.
 
 ### Contact presse
 

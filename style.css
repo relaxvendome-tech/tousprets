@@ -1165,3 +1165,5 @@ main :is(p,li,td,dd,a){overflow-wrap:break-word}
 #contenu .im4 li.ok{border-bottom-color:var(--ok)}#contenu .im4 li.non{border-bottom-color:var(--danger)}#contenu .im4 li.att{border-bottom-color:var(--accent)}
 @media (min-width:760px){.im4 ol{grid-template-columns:repeat(4,minmax(0,1fr))}.im4 img{width:112px;height:112px}}
 @media print{.im4 li{break-inside:avoid}}
+
+textarea.copie{width:100%;font:15px/1.5 ui-monospace,Menlo,Consolas,monospace;padding:12px;border:1px solid var(--line,#d5dbe6);border-radius:10px;background:transparent;color:inherit;resize:vertical}#court,#long{font-family:inherit}.essai{margin:14px 0}
