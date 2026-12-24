@@ -66,4 +66,4 @@ def main():
     print('%d section(s) de sources, %d guides avec citation officielle' % (ajout, cites))
 
 
-main()
+if __name__ == '__main__': main()

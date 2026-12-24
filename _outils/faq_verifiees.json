@@ -1,0 +1,15 @@
+{
+ "aliments-sans-cuisson-kit-urgence": [
+  {"q": "Que faire d'une conserve gonflée ou déformée ?", "r": "Ne la mangez pas et jetez-la. Le ministère de la Santé déconseille toute conserve dont la boîte est déformée ou gonflée, à cause du botulisme, une intoxication rare mais grave.", "org": "ministère de la Santé", "url": "https://sante.gouv.fr/botulisme"},
+  {"q": "Peut-on manger un aliment après sa date en cas de crise ?", "r": "Cela dépend de la mention. « À consommer jusqu'au » : non, jetez-le. « À consommer de préférence avant » : oui, sans risque pour la santé si l'emballage est intact, même si le goût a baissé.", "org": "Manger Bouger, Santé publique France", "url": "https://www.mangerbouger.fr/manger-mieux/s-informer-sur-les-produits-qu-on-achete/comprendre-les-informations-nutritionnelles-et-les-etiquettes/les-produits-dont-la-date-est-passee-sont-ils-tous-a-jeter"}
+ ],
+ "kit-urgence-bebe": [
+  {"q": "Peut-on donner du lait en poudre périmé à un bébé en cas de crise ?", "r": "Non. Pour les enfants de moins de 5 ans, l'Anses demande de respecter strictement les dates imprimées. Une fois ouverte, la boîte se garde environ un mois, bien refermée, au frais et au sec. Gardez donc une boîte neuve d'avance.", "org": "Assurance Maladie", "url": "https://www.ameli.fr/assure/sante/themes/alimentation/alimentation-0-3-ans/preparer-biberon"}
+ ],
+ "canicule-que-faire": [
+  {"q": "Mon employeur doit-il me protéger pendant une canicule ?", "r": "Oui. Depuis le 1er juillet 2025, il doit évaluer le risque lié à la chaleur, prendre des mesures de prévention et fournir de l'eau potable fraîche : au moins 3 litres par jour et par personne s'il n'y a pas d'eau courante.", "org": "ministère du Travail", "url": "https://travail-emploi.gouv.fr/publication-du-decret-relatif-la-protection-des-travailleurs-contre-les-risques-lies-la-chaleur"}
+ ],
+ "argent-liquide-kit-urgence": [
+  {"q": "Un commerçant peut-il refuser les espèces pendant une panne ?", "r": "En principe, non : il risque une amende de 150 €. Il peut toutefois refuser des billets abîmés, plus de 50 pièces, ou un achat pour lequel il ne peut pas rendre la monnaie. D'où l'intérêt des petites coupures.", "org": "Service Public", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10999"}
+ ]
+}

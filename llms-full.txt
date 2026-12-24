@@ -2094,6 +2094,10 @@ Faut-il retirer de l'argent avant une tempête annoncée ?
 
 Seulement si les conditions sont encore sûres et plusieurs jours avant, à l'occasion d'une sortie habituelle. Dès que le temps se dégrade ou que les autorités limitent les déplacements, restez à l'abri : ne prenez aucun risque pour retirer de l'argent.
 
+Un commerçant peut-il refuser les espèces pendant une panne ?
+
+En principe, non : il risque une amende de 150 €. Il peut toutefois refuser des billets abîmés, plus de 50 pièces, ou un achat pour lequel il ne peut pas rendre la monnaie. D'où l'intérêt des petites coupures. Source : Service Public
+
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
 
@@ -4046,6 +4050,10 @@ Fermez les volets et les fenêtres lorsque le soleil atteint votre façade afin 
 Que faire en cas de canicule pour protéger une personne âgée ou isolée ?
 
 Encouragez-la à boire régulièrement, même sans soif, et à garder son logement frais. Prenez régulièrement de ses nouvelles. Les personnes vulnérables peuvent demander leur inscription au registre communal pour être accompagnées pendant les fortes chaleurs. En cas de malaise, appelez le 15.
+
+Mon employeur doit-il me protéger pendant une canicule ?
+
+Oui. Depuis le 1er juillet 2025, il doit évaluer le risque lié à la chaleur, prendre des mesures de prévention et fournir de l'eau potable fraîche : au moins 3 litres par jour et par personne s'il n'y a pas d'eau courante. Source : ministère du Travail
 
 Pour vous préparer à toutes les crises, lisez notre résumé du guide « Tous responsables » publié par le Gouvernement.
 
@@ -12511,6 +12519,10 @@ L’autonomie dépend des équipements installés, de leur état et des exigence
 Le chauffage collectif fonctionne-t-il pendant un black-out ?
 
 Pas nécessairement. Même une chaudière collective alimentée au gaz peut dépendre de circulateurs, de commandes et de dispositifs électriques. Leur arrêt peut interrompre le chauffage et l’eau chaude. Prévoyez des vêtements chauds et une solution d’hébergement adaptée si nécessaire.
+
+### Sources officielles
+
+- Enedis — Comment faire face à une coupure de courant ?
 
 Préparer mon kit dans l'appli gratuite
 
@@ -27299,7 +27311,9 @@ En cas de panne électrique, recherchez un espace ombragé et ventilé naturelle
 
 Si la personne est parfaitement consciente, capable d'avaler et ne présente pas de vomissements importants, proposez-lui de l'eau fraîche par petites prises. Ne forcez jamais une personne confuse, somnolente ou inconsciente à boire.
 
-Le refroidissement doit concerner la victime et ne pas se limiter à une simple compresse sur le front. Immergez-la si possible dans une baignoire ou une piscine d'eau fraîche, ou arrosez tout le corps et ventilez : l'immersion est la méthode la plus efficace pour faire baisser rapidement la température centrale, sous réserve de surveiller la respiration.
+Le refroidissement doit concerner la victime et ne pas se limiter à une simple compresse sur le front. Faites couler de l'eau fraîche sur tout le corps et ventilez. Posez aussi de la glace enveloppée dans un linge au cou, aux aisselles et à l'aine.
+
+Un bain d'eau fraîche refroidit plus vite, mais seulement si la personne est bien consciente, la tête toujours hors de l'eau et jamais laissée seule. Si elle est inconsciente et respire, mettez-la en position latérale de sécurité, continuez à la refroidir et surveillez sa respiration.
 
 ### Quelle différence entre insolation et coup de chaleur ?
 
@@ -27388,6 +27402,8 @@ Installez-la dans un endroit ombragé et naturellement ventilé. Retirez les vê
 ### Sources officielles
 
 - Assurance Maladie — Chaleur mal supportée : éruption cutanée, jambes enflées, crampes, malaise, insolation
+
+- Gouvernement — Sport et canicule : attention au coup de chaleur
 
 Préparer mon kit dans l'appli gratuite
 
@@ -28082,11 +28098,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Comment aider un proche qui présente des pensées suicidaires ?
-URL : https://tousprets.fr/risque-suicidaire-aider-proche.html · Rubrique : Urgences médicales · Mis à jour : 2026-12-23
+URL : https://tousprets.fr/risque-suicidaire-aider-proche.html · Rubrique : Urgences médicales · Mis à jour : 2026-12-24
 
 Prenez toute expression d'idées suicidaires au sérieux. Écoutez la personne avec bienveillance, proposez-lui une aide professionnelle et contactez le 3114, gratuitement, à toute heure. En cas de danger imminent, ne la laissez pas seule et faites immédiatement appeler le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
 
-Mis à jour le 23 décembre 2026Sources : 3114 – Numéro national de prévention du suicide ; Ministère de la Santé ; Santé publique France
+Mis à jour le 24 décembre 2026Sources : 3114 – Numéro national de prévention du suicide ; Ministère de la Santé ; Santé publique France
 
 ### L'essentiel
 
@@ -28251,6 +28267,10 @@ Le 3114 assure une écoute spécialisée, une évaluation et une orientation dan
 Comment aider une personne isolée après une catastrophe ?
 
 Proposez une présence régulière, une écoute bienveillante et une aide concrète pour ses besoins quotidiens. Facilitez son accès aux professionnels de santé et aux dispositifs de soutien psychologique. Si des idées suicidaires apparaissent, contactez le 3114 ou les secours selon l'urgence.
+
+### Sources officielles
+
+- Ministère de la Santé — Que faire et à qui s'adresser face à une crise suicidaire ?
 
 Préparer mon kit dans l'appli gratuite
 
@@ -32474,11 +32494,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Que faire lorsqu'un bébé atteint de bronchiolite présente des difficultés respiratoires ?
-URL : https://tousprets.fr/bronchiolite-detresse-respiratoire-bebe.html · Rubrique : Bébés et enfants · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/bronchiolite-detresse-respiratoire-bebe.html · Rubrique : Bébés et enfants · Mis à jour : 2026-12-24
 
 Une bronchiolite nécessite une surveillance attentive de la respiration et de l'alimentation du nourrisson. Des pauses respiratoires, des lèvres bleutées, un épuisement ou une difficulté importante à respirer imposent une intervention immédiate. Faites appeler le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger) et suivez leurs instructions.
 
-Mis à jour le 8 décembre 2026Sources : Assurance Maladie ; Haute Autorité de santé ; Conseil national professionnel de pédiatrie ; Ministère de la Santé ; Santé publique France
+Mis à jour le 24 décembre 2026Sources : Assurance Maladie ; Haute Autorité de santé ; Conseil national professionnel de pédiatrie ; Ministère de la Santé ; Santé publique France
 
 ### L'essentiel
 
@@ -32488,11 +32508,11 @@ Mis à jour le 8 décembre 2026Sources : Assurance Maladie ; Haute Autorité de 
 
 - Lavez-vous soigneusement les mains avant le lavage de nez
 
-- Installez le bébé sur le côté en maintenant sa tête
+- Pour le lavage de nez seulement, installez le bébé sur le côté et maintenez sa tête
 
 - Fractionnez les repas afin de limiter la fatigue
 
-- Couchez le bébé sur le dos, à plat, sur matelas ferme
+- Pour dormir, couchez toujours le bébé sur le dos, à plat, sur un matelas ferme
 
 ### Ce qu’il ne faut pas faire
 
@@ -33470,6 +33490,10 @@ Avec une eau en bouteille portant la mention « convient à la préparation des 
 Tous les combien vérifier le kit bébé ?
 
 Chaque mois, car les besoins d'un bébé changent vite.
+
+Peut-on donner du lait en poudre périmé à un bébé en cas de crise ?
+
+Non. Pour les enfants de moins de 5 ans, l'Anses demande de respecter strictement les dates imprimées. Une fois ouverte, la boîte se garde environ un mois, bien refermée, au frais et au sec. Gardez donc une boîte neuve d'avance. Source : Assurance Maladie
 
 ### Sources officielles
 
@@ -35623,11 +35647,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Comment conserver son insuline lorsque le réfrigérateur ne fonctionne plus ?
-URL : https://tousprets.fr/insuline-conservation-sans-refrigerateur.html · Rubrique : Personnes vulnérables · Mis à jour : 2026-12-15
+URL : https://tousprets.fr/insuline-conservation-sans-refrigerateur.html · Rubrique : Personnes vulnérables · Mis à jour : 2026-12-24
 
 En cas de panne électrique, gardez votre insuline à l'abri de la chaleur, du soleil et du gel. Respectez les températures et durées indiquées dans sa notice. N'interrompez pas l'insuline indispensable à votre traitement. En cas de complication grave, appelez le 15, le 18 ou le 112 (114 par SMS, si vous êtes sourd ou malentendant ou si parler vous mettrait en danger).
 
-Mis à jour le 15 décembre 2026Sources : Agence nationale de sécurité du médicament et des produits de santé ; Assurance Maladie ; Base de données publique des médicaments ; OMéDIT Centre-Val de Loire
+Mis à jour le 24 décembre 2026Sources : Agence nationale de sécurité du médicament et des produits de santé ; Assurance Maladie ; Base de données publique des médicaments ; OMéDIT Centre-Val de Loire
 
 ### L'essentiel
 
@@ -35798,6 +35822,10 @@ Non. Une exposition thermique inadaptée peut altérer son activité sans modifi
 Que faire si toute mon insuline devient inutilisable pendant une crise ?
 
 Contactez immédiatement votre pharmacien, votre diabétologue ou le SAMU pour organiser la continuité du traitement. Ne remplacez pas vous-même votre insuline par une autre spécialité et n'interrompez pas l'insuline basale indispensable. Des signes d'acidocétose nécessitent une intervention médicale urgente.
+
+### Sources officielles
+
+- ANSM — Conservation des médicaments en cas de vague de chaleur
 
 Préparer mon kit dans l'appli gratuite
 
@@ -40536,11 +40564,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Que faire lorsque les canalisations ou le compteur d'eau sont gelés ?
-URL : https://tousprets.fr/gel-canalisations-degel-fuite-eau.html · Rubrique : Sécurité de la maison · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/gel-canalisations-degel-fuite-eau.html · Rubrique : Sécurité de la maison · Mis à jour : 2026-12-24
 
 Si une canalisation est gelée, fermez l'arrivée d'eau avant de procéder à un réchauffement progressif. N'utilisez jamais de flamme pour dégeler un tuyau. Surveillez l'apparition de fuites lors du dégel. En cas d'inondation dangereuse ou de risque électrique, éloignez-vous et appelez le 18 ou le 112 depuis un emplacement sûr.
 
-Mis à jour le 8 décembre 2026Sources : Eau du Grand Lyon ; Syndicat des eaux et de l'assainissement Alsace-Moselle ; Eau de Toulouse Métropole ; SUEZ France ; Service Public – Augmentation anormale de la facture d'eau ; Ministère de l'Intérieur – Références techniques nationales PSC de juillet 2026
+Mis à jour le 24 décembre 2026Sources : Eau du Grand Lyon ; Syndicat des eaux et de l'assainissement Alsace-Moselle ; Eau de Toulouse Métropole ; SUEZ France ; Service Public – Augmentation anormale de la facture d'eau ; Ministère de l'Intérieur – Références techniques nationales PSC de juillet 2026
 
 ### L'essentiel
 
@@ -40719,6 +40747,10 @@ Oui, particulièrement lorsque le garage n'est pas chauffé. Utilisez des matér
 Peut-on obtenir une réduction de facture après une canalisation éclatée par le gel ?
 
 Un plafonnement peut être applicable sous certaines conditions lorsqu'une fuite après compteur entraîne une consommation anormalement élevée. Faites réparer rapidement la canalisation par une entreprise de plomberie et transmettez les justificatifs dans les délais réglementaires. Contactez également votre assureur.
+
+### Sources officielles
+
+- Agence qualité construction, publié par l’Institut national de la consommation — Les dégâts des eaux dus au gel (fiche n° 6)
 
 Préparer mon kit dans l'appli gratuite
 
@@ -48443,6 +48475,14 @@ Faut-il acheter des rations de survie ?
 
 Non, des aliments du supermarché suffisent. Choisissez ce que votre famille mange déjà.
 
+Que faire d'une conserve gonflée ou déformée ?
+
+Ne la mangez pas et jetez-la. Le ministère de la Santé déconseille toute conserve dont la boîte est déformée ou gonflée, à cause du botulisme, une intoxication rare mais grave. Source : ministère de la Santé
+
+Peut-on manger un aliment après sa date en cas de crise ?
+
+Cela dépend de la mention. « À consommer jusqu'au » : non, jetez-le. « À consommer de préférence avant » : oui, sans risque pour la santé si l'emballage est intact, même si le goût a baissé. Source : Manger Bouger, Santé publique France
+
 ### Sources officielles
 
 - Sécurité civile (ministère de l’Intérieur) — Kit d'urgence
@@ -48640,11 +48680,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Comment se préparer à une pénurie alimentaire ou à des difficultés d'approvisionnement ?
-URL : https://tousprets.fr/penurie-alimentaire-approvisionnement.html · Rubrique : Stock alimentaire · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/penurie-alimentaire-approvisionnement.html · Rubrique : Stock alimentaire · Mis à jour : 2026-12-24
 
 Pour faire face à une difficulté temporaire d'approvisionnement, constituez progressivement une réserve alimentaire adaptée à votre foyer. Privilégiez les aliments habituels, non périssables et consommables sans cuisson. Vérifiez les informations publiques, évitez les achats excessifs et organisez la rotation des provisions afin de limiter les dépenses et le gaspillage.
 
-Mis à jour le 8 décembre 2026Sources : Gouvernement français – Préparation aux situations d'urgence ; Géorisques ; Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail ; Direction générale de la concurrence, de la consommation et de la répression des fraudes
+Mis à jour le 24 décembre 2026Sources : Gouvernement français – Préparation aux situations d'urgence ; Géorisques ; Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail ; Direction générale de la concurrence, de la consommation et de la répression des fraudes
 
 ### L'essentiel
 
@@ -48773,6 +48813,10 @@ Privilégiez une préparation progressive correspondant aux besoins réels de vo
 Comment obtenir de l'aide si vous manquez de nourriture pendant une crise ?
 
 Contactez votre commune ou son centre communal d'action sociale afin de connaître les possibilités d'accompagnement et les dispositifs disponibles. Les modalités d'aide dépendent de la situation locale. Si vous présentez un besoin alimentaire lié à une maladie, sollicitez également votre professionnel de santé.
+
+### Sources officielles
+
+- SGDSN — Face aux risques, agissons : bien préparés, bien protégés, tous engagés
 
 Préparer mon kit dans l'appli gratuite
 
@@ -52821,11 +52865,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Comment regagner son logement en sécurité après une catastrophe naturelle ?
-URL : https://tousprets.fr/retour-logement-apres-catastrophe.html · Rubrique : Après une catastrophe · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/retour-logement-apres-catastrophe.html · Rubrique : Après une catastrophe · Mis à jour : 2026-12-24
 
 Après une catastrophe naturelle, ne regagnez votre logement qu'après avoir vérifié que les autorités autorisent le retour. Examinez les dangers apparents sans vous exposer, faites contrôler les installations endommagées et respectez les recommandations sanitaires. La disparition du phénomène initial ne signifie pas nécessairement que votre habitation est de nouveau sûre.
 
-Mis à jour le 8 décembre 2026Sources : Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises ; Ministère chargé de la Transition écologique ; Géorisques ; Préfecture de l'Ardèche ; Service Public ; Croix-Rouge française
+Mis à jour le 24 décembre 2026Sources : Ministère de l'Intérieur – Direction générale de la sécurité civile et de la gestion des crises ; Ministère chargé de la Transition écologique ; Géorisques ; Préfecture de l'Ardèche ; Service Public ; Croix-Rouge française
 
 ### L'essentiel
 
@@ -52958,6 +53002,10 @@ Si les fissures sont importantes ou accompagnées d'une déformation du bâtimen
 Faut-il attendre l'assurance avant de sécuriser son logement ?
 
 Non. Les mesures urgentes nécessaires à la sécurité des personnes et à la limitation des dommages restent prioritaires. Contactez toutefois votre assureur rapidement et conservez, lorsque cela est possible sans danger, les photographies et justificatifs utiles à l'examen du sinistre.
+
+### Sources officielles
+
+- ARS Auvergne-Rhône-Alpes — Intempéries : comment se protéger en cas d'inondation dans son logement ?
 
 Préparer mon kit dans l'appli gratuite
 
@@ -54465,11 +54513,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Kit d'urgence à La Réunion : cyclone, volcan et inondations
-URL : https://tousprets.fr/kit-urgence-la-reunion.html · Rubrique : Outre-mer · Mis à jour : 2026-12-16
+URL : https://tousprets.fr/kit-urgence-la-reunion.html · Rubrique : Outre-mer · Mis à jour : 2026-12-24
 
 À La Réunion, le kit 72 h doit couvrir la saison cyclonique de novembre à avril, l'activité du Piton de la Fournaise, les séismes et les inondations fréquentes. Eau, radio à piles, lampe et documents protégés en forment la base.
 
-Par l’éditeur de Tous prêts · Mis à jour le 16 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 24 décembre 2026
 
 - Catégorie : Préparation outre-mer
 
@@ -54572,6 +54620,10 @@ Les zones habitées sont surtout exposées aux retombées de cendres et aux rest
 Comment se préparer aux inondations ?
 
 Identifiez le niveau maximum de l'eau en zone basse, gardez le kit en hauteur, et ne vous engagez jamais dans une zone inondée, même à pied.
+
+### Sources officielles
+
+- Services de l’État à La Réunion — La saison cyclonique à La Réunion
 
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
@@ -54934,6 +54986,10 @@ Utilisez l'eau en bouteille stockée ou une eau désinfectée et portée à ébu
 Le kit 72 h est-il adapté aux habitations traditionnelles ?
 
 Oui, et particulièrement : bâches, sangles et ruban adhésif renforcé aident à limiter les infiltrations après le passage des vents violents, sans s'exposer au danger.
+
+### Sources officielles
+
+- Services de l’État à Mayotte — Risques météorologiques
 
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite
@@ -58323,11 +58379,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Radioamateurs et ADRASEC : qui communique quand tous les réseaux tombent ?
-URL : https://tousprets.fr/radioamateurs-adrasec-black-out.html · Rubrique : Alerte et information · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/radioamateurs-adrasec-black-out.html · Rubrique : Alerte et information · Mis à jour : 2026-12-24
 
 Lors d’un black-out, d’une tempête majeure ou d’une cyberattaque, le téléphone et internet peuvent cesser de fonctionner en quelques heures. Les radioamateurs, eux, disposent de leur propre matériel, de leur propre énergie et de liaisons radio qui ne dépendent d’aucun opérateur. En France, ceux des ADRASEC sont organisés pour se mettre au service du préfet.
 
-Par l’éditeur de Tous prêts · Mis à jour le 8 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 24 décembre 2026
 
 - Catégorie : S'équiper intelligemment
 
@@ -58494,6 +58550,10 @@ Oui, avec un récepteur adapté : c’est l’activité de radioécouteur. Émet
 Combien de temps le réseau mobile tient-il pendant une coupure de courant ?
 
 Cela dépend de chaque antenne : leurs batteries de secours tiennent souvent quelques heures, sans durée minimale imposée. Lors d’une coupure longue et étendue, le réseau mobile peut disparaître zone par zone.
+
+### Sources officielles
+
+- Services de l’État dans l’Aude — ADRASEC 11 : les radioamateurs au service de la sécurité civile
 
 Une information vous semble fausse ou dépassée ? Signaler une erreur · Notre charte éditoriale
 Préparer mon kit dans l'appli gratuite

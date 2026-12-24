@@ -40,6 +40,8 @@ Pas de longues boucles JS dans browser_batch (l'extension plante) : utiliser des
 
 ## Outils ajoutés le 23 décembre 2026
 - `sources_liens.py` + `sources_officielles.json` : section « Sources officielles » cliquable et champ `citation` du JSON-LD. À lancer avant `metadonnees.py`.
+- `faq_verifiees.json`, `faq_ajout.py` : questions proposées par les IA (atelier_ia.html), réponses vérifiées sur une page officielle, posées dans la FAQ et le JSON-LD.
+- Photos : HiDream-O1-Image-Dev (licence MIT) fonctionne gratuitement dans sa page https://hidream-ai-hidream-o1-image-dev.hf.space (16:9, « Prompt Refine » décoché, une demande à la fois, environ une minute). Contrôler mains, faux textes et logos, puis `photos_lot.py`.
 - `photos_ia.json`, `photos_lot.py`, `recadrer_capture.py`, `pose_image_guide.py` : photos des guides (`photos_provisoires.json` : photo prêtée en attendant).
 - `atelier_photos.html` : crée les photos par une IA ouverte, sans jetons. `indexnow.html?depuis=AAAA-MM-JJ` : signale les pages modifiées à Bing et aux autres moteurs IndexNow.
   Ces deux pages s'ouvrent par https://raw.githack.com/relaxvendome-tech/tousprets/NUMERO_DE_COMMIT/_outils/NOM.html

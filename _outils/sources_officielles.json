@@ -132,6 +132,13 @@
    "url": "https://www.rte-france.com/actualites/mise-jour-25-mars-2026-foire-questions-black-out-28-avril-2025-sur-peninsule-iberique"
   }
  ],
+ "black-out-immeuble-appartement-que-faire": [
+  {
+   "org": "Enedis",
+   "titre": "Comment faire face à une coupure de courant ?",
+   "url": "https://www.enedis.fr/faq/coupure-de-courant/comment-faire-face-une-coupure-de-courant"
+  }
+ ],
  "black-out-que-faire": [
   {
    "org": "Enedis",
@@ -296,6 +303,11 @@
    "org": "Assurance Maladie",
    "titre": "Chaleur mal supportée : éruption cutanée, jambes enflées, crampes, malaise, insolation",
    "url": "https://www.ameli.fr/assure/sante/themes/canicule-chaleur/maladies-liees-canicule"
+  },
+  {
+   "org": "Gouvernement",
+   "titre": "Sport et canicule : attention au coup de chaleur",
+   "url": "https://www.info.gouv.fr/actualite/sport-et-canicule-attention-au-coup-de-chaleur"
   }
  ],
  "couper-gaz-eau-electricite": [
@@ -662,6 +674,13 @@
    "url": "https://www.pompiers.fr/fuite-de-gaz/"
   }
  ],
+ "gel-canalisations-degel-fuite-eau": [
+  {
+   "org": "Agence qualité construction, publié par l’Institut national de la consommation",
+   "titre": "Les dégâts des eaux dus au gel (fiche n° 6)",
+   "url": "https://www.inc-conso.fr/sites/default/files/files/pdf/fi-prevention-risques-habitation-06-degats-eaux-gel-aqc.pdf"
+  }
+ ],
  "gelures-extremites-premiers-secours": [
   {
    "org": "Assurance Maladie",
@@ -816,6 +835,13 @@
    "url": "https://www.securite-civile.interieur.gouv.fr/reagir/risques-de-vie-courante/incendie-domestique"
   }
  ],
+ "insuline-conservation-sans-refrigerateur": [
+  {
+   "org": "ANSM",
+   "titre": "Conservation des médicaments en cas de vague de chaleur",
+   "url": "https://ansm.sante.fr/uploads/2022/06/15/20220610-canicule-conservation-medicaments-juin2017-1.pdf"
+  }
+ ],
  "interruption-oxygene-medical-respirateur": [
   {
    "org": "Ministère de la Santé",
@@ -912,6 +938,20 @@
    "org": "Ma Sécurité (ministère de l’Intérieur)",
    "titre": "Le service d'urgence 114",
    "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/114-service-urgence-personnes-sourdes-sourdaveugles-malentendantes-aphasiques"
+  }
+ ],
+ "kit-urgence-la-reunion": [
+  {
+   "org": "Services de l’État à La Réunion",
+   "titre": "La saison cyclonique à La Réunion",
+   "url": "https://www.reunion.gouv.fr/Actions-de-l-Etat/Crise/La-saison-cyclonique-a-La-Reunion"
+  }
+ ],
+ "kit-urgence-mayotte": [
+  {
+   "org": "Services de l’État à Mayotte",
+   "titre": "Risques météorologiques",
+   "url": "https://www.mayotte.gouv.fr/Politiques-publiques/Prevention-des-risques-et-securite/Prevention-des-risques2/Risques-naturels/Risques-meteorologiques"
   }
  ],
  "lampe-frontale-lanterne-kit-urgence": [
@@ -1089,6 +1129,13 @@
    "url": "https://www.enedis.fr/faq/coupure-de-courant/vous-etes-un-patient-haut-risque-vital-phrv-comment-vous-enregistrer"
   }
  ],
+ "penurie-alimentaire-approvisionnement": [
+  {
+   "org": "SGDSN",
+   "titre": "Face aux risques, agissons : bien préparés, bien protégés, tous engagés",
+   "url": "https://www.sgdsn.gouv.fr/files/files/Publications/Tous%20responsables_print.pdf"
+  }
+ ],
  "penurie-carburant-essence-gazole-que-faire": [
   {
    "org": "Gouvernement",
@@ -1194,6 +1241,13 @@
    "url": "https://www.info.gouv.fr/risques/se-preparer-a-une-situation-durgence"
   }
  ],
+ "radioamateurs-adrasec-black-out": [
+  {
+   "org": "Services de l’État dans l’Aude",
+   "titre": "ADRASEC 11 : les radioamateurs au service de la sécurité civile",
+   "url": "https://www.aude.gouv.fr/Actions-de-l-Etat/Securite-et-protection-de-la-population/Securite-Civile/Les-acteurs-de-la-securite-civile-et-leurs-actions/L-A.D.R.A.S.E.C-11/A.D.R.A.S.E.C-11"
+  }
+ ],
  "radon-maison-risque": [
   {
    "org": "Géorisques",
@@ -1236,11 +1290,25 @@
    "url": "https://www.inrs.fr/actualites/remettre-service-installations-apres-coupure-electrique.html"
   }
  ],
+ "retour-logement-apres-catastrophe": [
+  {
+   "org": "ARS Auvergne-Rhône-Alpes",
+   "titre": "Intempéries : comment se protéger en cas d'inondation dans son logement ?",
+   "url": "https://www.auvergne-rhone-alpes.ars.sante.fr/intemperies-comment-se-proteger-en-cas-dinondation-dans-son-logement"
+  }
+ ],
  "retrait-gonflement-argiles-secheresse": [
   {
    "org": "Géorisques",
    "titre": "Retrait-gonflement des argiles",
    "url": "https://www.georisques.gouv.fr/minformer-sur-un-risque/retrait-gonflement-des-argiles"
+  }
+ ],
+ "risque-suicidaire-aider-proche": [
+  {
+   "org": "Ministère de la Santé",
+   "titre": "Que faire et à qui s'adresser face à une crise suicidaire ?",
+   "url": "https://sante.gouv.fr/que-faire-et-qui-sadresser-face-une-crise-suicidaire"
   }
  ],
  "rupture-traitement-maladie-chronique": [
