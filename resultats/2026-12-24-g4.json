@@ -1,0 +1,48 @@
+{
+ "id": "2026-12-24-g4",
+ "tests": [],
+ "plans": [],
+ "lectures": [
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31322",
+   "erreur": "HTTP Error 404: Not Found"
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34790",
+   "erreur": "HTTP Error 404: Not Found"
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1435",
+   "signes": 20510,
+   "debut": " Porter plainte | Service Public Javascript est desactivé dans votre navigateur. Ajouter à mes favoris Focus Partager la page Facebook X Linkedin Courriel Copie",
+   "passages": [
+    "ifier l'infraction dont vous êtes victime quand vous déposez plainte (par exemple, dire que vous êtes victime d'une escroquerie). Il vous suffit de décrire les faits dont vous avez été victime sans définir quelle est l'infraction. Dans quel délai peut-on porter plainte ? Vous devez déposer plainte avant la fin du délai de prescription . Les délais de prescription sont les suivants : 1 an pour les contraventions : titleContent (trouble anormal de voisinage, blessures sans ITT : titleContent ...) 6 ans pour les délits : titleContent (vol, coups et blessures, escroquerie, non représentation d'enfant ...) 20 ans pour les crimes : titleContent (meurtre, viol, vol à main armée ...). Si les faits sont prescrits, votre plainte ne peut plus aboutir. À savoir Pour certaines infractions spécifiques, ces délais peuvent être réduits ou allongés. Par exemple, le délai de prescription pour une injure est de 3 mois, alors que celui prévu pour du terrorisme est de 30 ans. Le délai de prescription commence e"
+   ]
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31324",
+   "signes": 19707,
+   "debut": " Fraude à la carte bancaire | Service Public Javascript est desactivé dans votre navigateur. Ajouter à mes favoris Focus Partager la page Facebook X Linkedin Co",
+   "passages": [
+    "ement à l'accueil du tribunal. 3 Demander le remboursement à la banque Procédure Vous devez demander le remboursement du montant débité à votre banque. Renseignez-vous auprès de votre banque pour savoir comment la demande doit être présentée. Si vous avez signalé la fraude en ligne aux forces de l'ordre, vous devez transmettre le récépissé à votre banque. La banque doit vous rembourser toutes les sommes débitées. Elle doit aussi vous rembourser les agios éventuels, c'est-à-dire les frais d'incident de paiement. Les sommes doivent vous être remboursées immédiatement et au plus tard à la fin du premier jour ouvrable : titleContent suivant la réception de la contestation. Attention Si vous avez fait opposition : titleContent tardivement, votre banque peut refuser de vous rembourser. Un paiement frauduleux ne peut pas être remboursé s'il date de plus de 13 mois. Si ce paiement a été effectué en dehors de l' Espace économique européen : titleContent , le délai de remboursement est de 70 jours. Recours En cas de litige sur un remboursement, vous pouvez saisir le médiateur bancaire . Si l'intervention du médiateur bancaire n'a pas mis fin au litige, vous pouvez saisir la justice. La juridiction compétente dép",
+    "er plainte auprès du procureur de la République Vous pouvez envoyer votre plainte par courrier ou la déposer directement à l'accueil du tribunal. 3 Demander le remboursement à la banque Procédure Vous devez demander le remboursement du montant débité à votre banque. Renseignez-vous auprès de votre banque pour savoir comment la demande doit être présentée. La banque doit vous rembourser toutes les sommes débitées. Elle doit aussi vous rembourser les agios éventuels, c'est-à-dire les frais d'incident de paiement. Les sommes doivent vous être remboursées immédiatement et au plus tard à la fin du premier jour ouvrable : titleContent suivant la réception de la contestation. Attention Si vous avez fait opposition : titleContent tardivement, votre banque peut refuser de vous rembourser. Un paiement frauduleux ne peut pas être remboursé s'il date de plus de 13 mois. Si ce paiement a été effectué en dehors de l' Espace économique européen : titleContent , le délai de remboursement est de 70 jours. Recours En cas de litige sur un remboursement, vous pouvez saisir le médiateur bancaire . Si l'intervention du médiateur bancaire n'a pas mis fin au litige, vous pouvez saisir la justice. La juridiction compétente dép"
+   ]
+  },
+  {
+   "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/route/delit-de-fuite",
+   "erreur": "HTTP Error 404: Not Found"
+  },
+  {
+   "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/habitation/cambriolage-comment-reagir-et-limiter-risques",
+   "erreur": "HTTP Error 404: Not Found"
+  },
+  {
+   "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites",
+   "erreur": "HTTP Error 410: Gone"
+  },
+  {
+   "url": "https://www.cnil.fr/fr/hypertrucage-deepfake-comment-se-proteger-signaler-contenus-illicites",
+   "erreur": "HTTP Error 404: Not Found"
+  }
+ ]
+}
