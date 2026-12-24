@@ -3102,7 +3102,7 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Checklist du sac d’évacuation : que cocher avant de partir ?
+## Que mettre dans son sac d'évacuation ?
 URL : https://tousprets.fr/checklist-sac-evacuation.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-23
 
 Dans un sac d’évacuation, mettez vos médicaments et ordonnances, les copies de vos papiers, de l’argent liquide, une lampe, une radio, votre téléphone et son chargeur, de l’eau pour la route (au moins 1,5 L par personne), des aliments sans cuisson et des vêtements chauds. Un sac léger par personne, près de la porte.
@@ -10446,7 +10446,7 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Ransomware (rançongiciel) ou piratage : que faire tout de suite ?
+## Ransomware ou piratage : que faire immédiatement ?
 URL : https://tousprets.fr/cyberattaque-particulier-premiers-reflexes.html · Rubrique : Risques technologiques et menaces · Mis à jour : 2026-12-24
 
 En cas de ransomware (rançongiciel), débranchez l’appareil d’Internet et du réseau, isolez vos sauvegardes et ne payez pas la rançon. Conservez les preuves, demandez de l’aide sur 17cyber.gouv.fr et déposez plainte avant toute réinstallation. Pour un compte piraté ou une fraude bancaire, sécurisez la messagerie et appelez votre banque.
@@ -12649,7 +12649,7 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Coupure d’électricité chez vous ou dans le quartier : que faire ?
+## Coupure d'électricité : que faire ?
 URL : https://tousprets.fr/coupure-electricite-que-faire.html · Rubrique : Pannes et coupures · Mis à jour : 2026-12-24
 
 Vérifiez le disjoncteur et demandez à vos voisins. Panne de quartier sur le réseau Enedis : appelez le 09 72 67 50 suivi du numéro de votre département. Gardez frigo et congélateur fermés, éclairez-vous à la lampe à piles et ne faites jamais tourner un groupe électrogène ou un barbecue à l’intérieur. Danger immédiat : 112.
@@ -36236,7 +36236,7 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Mon enfant a avalé une pièce ou un jouet : que faire ?
+## Que faire si mon enfant a avalé un objet ?
 URL : https://tousprets.fr/enfant-avale-objet-corps-etranger.html · Rubrique : Bébés et enfants · Mis à jour : 2026-12-23
 
 Si votre enfant avale un objet, identifiez sa nature et contactez rapidement un professionnel de santé. Ne provoquez pas de vomissement et ne tentez pas de faire descendre l’objet avec des aliments. Une pile bouton, un aimant, un objet coupant ou une difficulté à respirer ou à avaler nécessitent une prise en charge urgente, même en l’absence de douleur.
@@ -36620,7 +36620,7 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Piscine à la maison : comment éviter la noyade des enfants ?
+## Piscine : comment éviter la noyade des enfants ?
 URL : https://tousprets.fr/piscine-securite-enfant-prevention-noyade.html · Rubrique : Bébés et enfants · Mis à jour : 2026-12-16
 
 Avant d’ouvrir l’accès à la piscine, désignez pour chaque jeune enfant un adulte chargé de le surveiller sans interruption. Restez avec lui au bord du bassin et entrez dans l’eau avec lui. Après la baignade, retirez les jouets et rétablissez la protection. En cas de noyade, alertez immédiatement le 112.
@@ -45289,7 +45289,7 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Appareil ou jouet rappelé : comment vérifier sur RappelConso ?
+## Comment savoir si un appareil ou un équipement fait l’objet d’un rappel pour danger ?
 URL : https://tousprets.fr/rappel-produit-dangereux-rappelconso.html · Rubrique : Sécurité de la maison · Mis à jour : 2026-12-17
 
 Consultez le site officiel RappelConso (rappel.conso.gouv.fr), qui recense les rappels de produits vendus en France, en cherchant la marque, le modèle et le numéro de lot. Complétez par Safety Gate, le système d’alerte européen. Si votre produit est concerné, cessez de l’utiliser, isolez-le et suivez l’avis de rappel : remboursement, échange ou réparation.
@@ -48205,7 +48205,7 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Comment se laver les mains sans eau courante ?
+## Comment se laver efficacement les mains lorsque l'eau courante est indisponible ?
 URL : https://tousprets.fr/lavage-mains-hygiene-sans-eau-courante.html · Rubrique : Eau potable et hygiène · Mis à jour : 2026-12-24
 
 En cas de coupure d'eau, organisez un point de lavage avec une réserve d'eau propre, du savon et un récipient de récupération. Une solution hydroalcoolique peut être utilisée sur des mains non souillées. Maintenir une bonne hygiène des mains contribue à prévenir les infections digestives, respiratoires et cutanées.
@@ -48951,7 +48951,7 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Comment trier ses déchets en 5 flux et où les stocker en crise ?
+## Comment trier et stocker ses déchets quand la collecte s'arrête en temps de crise ?
 URL : https://tousprets.fr/tri-dechets-crise-stockage-exterieur.html · Rubrique : Eau potable et hygiène · Mis à jour : 2026-12-24
 
 Séparez tout de suite vos déchets en cinq flux : organiques, emballages secs, verre, déchets dangereux et déchets d'hygiène souillés. Enfermez les déchets organiques égouttés dans un double sac bien fermé, rangé dans un bac à couvercle, à l'ombre et à l'écart de la maison, des réserves d'eau et du potager. Lavez-vous les mains après chaque manipulation et ne brûlez ni n'enterrez jamais vos ordures.
