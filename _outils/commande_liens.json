@@ -1,101 +1,201 @@
 {
- "id": "2026-12-24-r",
- "tester": [
-  "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-09/Logigrammes%20PSE.pdf",
-  "https://www.interieur.gouv.fr/content/download/111134/888083/file/recommandations%20Premiers%20secours%20en%20e%CC%81quipe%202021_V2.pdf"
- ],
- "chercher": [
-  {
-   "site": "https://www.securite-civile.interieur.gouv.fr",
-   "mots": "psc|pse|secours|citoyen|recommand|barrage|foule|evacu|alerte|kit|resilience"
-  },
-  {
-   "site": "https://www.croix-rouge.fr",
-   "mots": "^/les-gestes-de-premiers-secours/"
-  },
-  {
-   "site": "https://www.sante.fr",
-   "mots": "^/(?!etab|centre|hopital|clinique|maison|groupement|cabinet)[^/]*(dialys|stomie|accouch|strangul|pendai|plaie|asphyx)"
-  },
-  {
-   "site": "https://www.santepubliquefrance.fr",
-   "mots": "pendaison|strangul|asphyx|suffocation"
-  },
-  {
-   "site": "https://www.pompiers.fr",
-   "mots": "."
-  }
- ],
+ "id": "2026-12-24-s",
  "lire": [
   {
-   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-09/Logigrammes%20PSE.pdf",
-   "mots": "accouchement",
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "claques dans le dos|claques vigoureuses",
+   "limite": 2,
    "large": 420,
-   "limite": 6,
-   "pages": 600
+   "pages": 400
   },
   {
-   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-09/Logigrammes%20PSE.pdf",
-   "mots": "ensevel|écrasement|compression prolongée|compression des muscles",
-   "large": 420,
-   "limite": 6,
-   "pages": 600
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "fréquence (?:comprise entre |de )?100|100 (?:et|à) 120",
+   "limite": 2,
+   "large": 350,
+   "pages": 400
   },
   {
-   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-09/Logigrammes%20PSE.pdf",
-   "mots": "pendaison|strangulation|pendu",
-   "large": 420,
-   "limite": 6,
-   "pages": 600
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "5 à 6|tiers de l.épaisseur|4 cm",
+   "limite": 2,
+   "large": 260,
+   "pages": 400
   },
   {
-   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-09/Logigrammes%20PSE.pdf",
-   "mots": "plaie (?:du |au )?thora|plaie soufflante|thoracique ouvert",
-   "large": 420,
-   "limite": 6,
-   "pages": 600
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "noyé|noyade",
+   "limite": 3,
+   "large": 300,
+   "pages": 400
   },
   {
-   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-09/Logigrammes%20PSE.pdf",
-   "mots": "dialys|fistule|stomie",
-   "large": 420,
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "défibrillateur|DAE.{0,40}(?:8 ans|enfant|nourrisson)",
+   "limite": 2,
+   "large": 300,
+   "pages": 400
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "garrot",
    "limite": 4,
-   "pages": 600
+   "large": 420,
+   "pages": 400
   },
   {
-   "url": "https://www.interieur.gouv.fr/content/download/111134/888083/file/recommandations%20Premiers%20secours%20en%20e%CC%81quipe%202021_V2.pdf",
-   "mots": "accouchement",
-   "large": 420,
-   "limite": 6,
-   "pages": 600
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "corps étranger",
+   "limite": 2,
+   "large": 300,
+   "pages": 400
   },
   {
-   "url": "https://www.interieur.gouv.fr/content/download/111134/888083/file/recommandations%20Premiers%20secours%20en%20e%CC%81quipe%202021_V2.pdf",
-   "mots": "ensevel|écrasement|compression prolongée|compression des muscles",
-   "large": 420,
-   "limite": 6,
-   "pages": 600
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "membre sectionné|amput",
+   "limite": 2,
+   "large": 350,
+   "pages": 400
   },
   {
-   "url": "https://www.interieur.gouv.fr/content/download/111134/888083/file/recommandations%20Premiers%20secours%20en%20e%CC%81quipe%202021_V2.pdf",
-   "mots": "pendaison|strangulation|pendu",
-   "large": 420,
-   "limite": 6,
-   "pages": 600
-  },
-  {
-   "url": "https://www.interieur.gouv.fr/content/download/111134/888083/file/recommandations%20Premiers%20secours%20en%20e%CC%81quipe%202021_V2.pdf",
-   "mots": "plaie (?:du |au )?thora|plaie soufflante|thoracique ouvert",
-   "large": 420,
-   "limite": 6,
-   "pages": 600
-  },
-  {
-   "url": "https://www.interieur.gouv.fr/content/download/111134/888083/file/recommandations%20Premiers%20secours%20en%20e%CC%81quipe%202021_V2.pdf",
-   "mots": "dialys|fistule|stomie",
-   "large": 420,
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "refroidi|ruissell",
    "limite": 4,
-   "pages": 600
+   "large": 380,
+   "pages": 400
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "cloque|phlyct",
+   "limite": 2,
+   "large": 300,
+   "pages": 400
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "brûlure chimique|produit chimique",
+   "limite": 2,
+   "large": 350,
+   "pages": 400
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "brûlure (?:par |d.origine )?électrique|électris",
+   "limite": 2,
+   "large": 350,
+   "pages": 400
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "plaie à l.abdomen|plaie de l.abdomen|viscères",
+   "limite": 2,
+   "large": 300,
+   "pages": 400
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "position latérale|sur le côté",
+   "limite": 3,
+   "large": 380,
+   "pages": 400
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "convulsion|crise convulsive",
+   "limite": 2,
+   "large": 350,
+   "pages": 400
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "sucre",
+   "limite": 3,
+   "large": 280,
+   "pages": 400
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "aspirine",
+   "limite": 2,
+   "large": 280,
+   "pages": 400
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "AVC|paralysie de la face",
+   "limite": 2,
+   "large": 350,
+   "pages": 400
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "piqûre|morsure",
+   "limite": 3,
+   "large": 320,
+   "pages": 400
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "œil|yeux",
+   "limite": 2,
+   "large": 300,
+   "pages": 400
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "nez",
+   "limite": 2,
+   "large": 300,
+   "pages": 400
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "traumatisme.{0,60}(?:dos|cou|tête)|maintien.{0,20}tête",
+   "limite": 3,
+   "large": 320,
+   "pages": 400
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "malaise vagal|accroupi|jambes croisées",
+   "limite": 2,
+   "large": 350,
+   "pages": 400
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "coup de chaleur|hypertherm",
+   "limite": 2,
+   "large": 320,
+   "pages": 400
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "hypothermi",
+   "limite": 2,
+   "large": 300,
+   "pages": 400
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "SAIP|alerte.{0,30}population|FR-Alert",
+   "limite": 2,
+   "large": 350,
+   "pages": 400
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "112|114|application",
+   "limite": 3,
+   "large": 260,
+   "pages": 400
+  },
+  {
+   "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+   "mots": "alcool|savon",
+   "limite": 2,
+   "large": 250,
+   "pages": 400
   }
  ]
 }
