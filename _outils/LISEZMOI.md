@@ -40,6 +40,8 @@ Pas de longues boucles JS dans browser_batch (l'extension plante) : utiliser des
 
 ## Outils ajoutés le 23 décembre 2026
 - `sources_liens.py` + `sources_officielles.json` : section « Sources officielles » cliquable et champ `citation` du JSON-LD. À lancer avant `metadonnees.py`.
+- `atelier_gemini.py` + `commande_atelier.json` : Gemini (clé gratuite, secret GEMINI_API_KEY) compare les guides à leurs pages officielles dans GitHub Actions, sans jeton Claude. Modifier la commande (nouvel `id`) et pousser suffit à le lancer ; résultats dans la branche `atelier`, fichier resultats/ID.json. Rien n'est publié : relire chaque remarque. Quota gratuit : environ 20 demandes par jour avec le modèle rapide, puis le modèle léger. Le 24 décembre 2026 : 239 guides comparés à leur propre source et 57 à une autre page officielle ; il reste ceux dont la source est fermée aux robots (ameli.fr, info.gouv.fr, interieur.gouv.fr).
+- `grandes_images.py [DOSSIER]` : images de partage 1280 × 720 dans img/large (Google Discover), appelé par `photos_lot.py`.
 - `faq_verifiees.json`, `faq_ajout.py` : questions proposées par les IA (atelier_ia.html), réponses vérifiées sur une page officielle, posées dans la FAQ et le JSON-LD.
 - Photos : HiDream-O1-Image-Dev (licence MIT) fonctionne gratuitement dans sa page https://hidream-ai-hidream-o1-image-dev.hf.space (16:9, « Prompt Refine » décoché, une demande à la fois, environ une minute). Contrôler mains, faux textes et logos, puis `photos_lot.py`.
 - `photos_ia.json`, `photos_lot.py`, `recadrer_capture.py`, `pose_image_guide.py` : photos des guides (`photos_provisoires.json` : photo prêtée en attendant).

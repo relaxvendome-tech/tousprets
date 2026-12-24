@@ -10,17 +10,8 @@ Quota atteint : passer à l'IA suivante ; si toutes sont à sec, publier ce qui 
 1. Rattacher le dépôt `relaxvendome-tech/tousprets` avec l'outil add_repo (accès « push »), le cloner, se placer à la racine.
 2. `git fetch --unshallow 2>/dev/null; pip install --break-system-packages -q pillow; . _outils/installer_exiftool.sh; mkdir -p ../lot`
 
-## A. Quatorze photos
-Pour chaque entrée de `_outils/photos_ia.json` dont `img/photos/SLUG-guide.jpg` n'existe pas encore (si certaines existent déjà, une autre session a commencé : partir de la fin de la liste) :
-1. Ouvrir, dans cet ordre de préférence : https://huggingface.co/spaces/Tongyi-MAI/Z-Image-Turbo (modèle chinois d'Alibaba ; format 16:9, 1280×720), puis ChatGPT, puis Qwen.
-2. Coller le champ `demande` tel quel et attendre l'image.
-3. La regarder : mains, flamme et objets crédibles, aucun texte, aucune marque, aucun visage reconnaissable, geste sûr (réchaud dehors, bombe lacrymogène que personne ne tient).
-   Un défaut : refaire une fois. Deuxième échec : noter le guide et passer au suivant.
-4. Ouvrir l'adresse de l'image seule dans un onglet pour qu'elle remplisse la fenêtre, faire une capture d'écran de cet onglet,
-   puis `python3 _outils/recadrer_capture.py SLUG` : la dernière capture est recadrée et rangée dans `../lot/SLUG.jpg`.
-5. Si la photo montre autre chose que prévu, corriger `alt` dans `photos_ia.json`.
-
-Toutes les cinq photos : `python3 _outils/photos_lot.py ../lot`, étape C, puis vider `../lot`.
+## A. Photos : FAIT le 24 décembre 2026
+Les photos des guides sont posées (HiDream-O1-Image-Dev, licence MIT). Ne pas les refaire. Pour une nouvelle photo : voir LISEZMOI.md, ligne « Photos ».
 
 ## B. Relecture par une autre IA
 Guides, dans l'ordre : ceux de la première colonne de `_outils/RELECTURE_PROFESSIONNELLE.md` (santé, secours, droit), sauf `risque-suicidaire-aider-proche`, réservé à un professionnel, puis les quatorze guides de la partie A (déjà vérifiés une fois le 23 décembre 2026).
@@ -56,4 +47,4 @@ site web https://tousprets.fr ; sujets kit-urgence, preparation-aux-crises, secu
 Photos posées, guides sautés, relectures enregistrées, IA utilisées, quotas atteints.
 
 ## Guides sans source officielle (D1)
-accident-ecrasement-ensevelissement, archives-urgence-cartes-documents-hors-ligne, autisme-troubles-cognitifs-evacuation-crise, black-out-besoins-heure-par-heure-jour-par-jour, black-out-circulation-feux-carburant-deplacements, black-out-immeuble-appartement-que-faire, coordonnees-gps-localiser-victime-hors-ligne, coupure-approvisionnement-gaz, crise-humanitaire-alimentation-abri-protection, dechets-menagers-interruption-collecte, dialyse-interruption-soins-urgence, emeutes-violences-urbaines-couvre-feu, enfant-pendu-strangulation-accidentelle, evacuation-personne-mobilite-reduite, foule-mouvement-panique-ecrasement, garde-enfants-parents-separes-crise, gel-canalisations-degel-fuite-eau, hebergement-urgence-sans-logement-apres-sinistre, insuline-conservation-sans-refrigerateur, kit-urgence-la-reunion, kit-urgence-martinique, kit-urgence-mayotte, kit-urgence-saint-martin-saint-barthelemy, kit-urgence-travail-bureau, laver-linge-sans-electricite, mites-alimentaires-charancons-proteger-stock, penurie-alimentaire-approvisionnement, plaie-thoracique-traumatisme-poitrine, radioamateurs-adrasec-black-out, recharger-telephone-coupure-courant, retour-logement-apres-catastrophe, rupture-barrage-alerte-evacuation, securiser-portes-fenetres-vitres-brisees, signaux-detresse-sifflet-lampe-visuels, stomie-materiel-soins-situation-crise, toilettes-seches-hygiene-sans-eau, tri-dechets-crise-stockage-exterieur, urgence-obstetricale-accouchement-imprevu
+accident-ecrasement-ensevelissement, archives-urgence-cartes-documents-hors-ligne, autisme-troubles-cognitifs-evacuation-crise, black-out-besoins-heure-par-heure-jour-par-jour, black-out-circulation-feux-carburant-deplacements, coordonnees-gps-localiser-victime-hors-ligne, coupure-approvisionnement-gaz, crise-humanitaire-alimentation-abri-protection, dechets-menagers-interruption-collecte, dialyse-interruption-soins-urgence, emeutes-violences-urbaines-couvre-feu, enfant-pendu-strangulation-accidentelle, evacuation-personne-mobilite-reduite, foule-mouvement-panique-ecrasement, garde-enfants-parents-separes-crise, hebergement-urgence-sans-logement-apres-sinistre, kit-urgence-saint-martin-saint-barthelemy, kit-urgence-travail-bureau, laver-linge-sans-electricite, mites-alimentaires-charancons-proteger-stock, plaie-thoracique-traumatisme-poitrine, recharger-telephone-coupure-courant, rupture-barrage-alerte-evacuation, securiser-portes-fenetres-vitres-brisees, signaux-detresse-sifflet-lampe-visuels, stomie-materiel-soins-situation-crise, toilettes-seches-hygiene-sans-eau, urgence-obstetricale-accouchement-imprevu
