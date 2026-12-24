@@ -1,10 +1,72 @@
 {
- "id": "2026-12-24-g11",
+ "id": "2026-12-24-g12",
+ "lire": [
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=animal+perdu+chien+chat",
+   "liens": "vosdroits/[FNR][0-9]",
+   "limite": 7
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=voiture+vol%C3%A9e",
+   "liens": "vosdroits/[FNR][0-9]",
+   "limite": 7
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=carte+identit%C3%A9+perdue+vol%C3%A9e",
+   "liens": "vosdroits/[FNR][0-9]",
+   "limite": 7
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=harc%C3%A8lement+scolaire",
+   "liens": "vosdroits/[FNR][0-9]",
+   "limite": 7
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=cyberharc%C3%A8lement",
+   "liens": "vosdroits/[FNR][0-9]",
+   "limite": 7
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=accident+du+travail",
+   "liens": "vosdroits/[FNR][0-9]",
+   "limite": 7
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=agression+sexuelle+viol",
+   "liens": "vosdroits/[FNR][0-9]",
+   "limite": 7
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=coupure+%C3%A9lectricit%C3%A9+impay%C3%A9",
+   "liens": "vosdroits/[FNR][0-9]",
+   "limite": 7
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=punaises+de+lit",
+   "liens": "vosdroits/[FNR][0-9]",
+   "limite": 7
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=chantage+webcam",
+   "liens": "vosdroits/[FNR][0-9]",
+   "limite": 7
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=achat+en+ligne+litige+arnaque",
+   "liens": "vosdroits/[FNR][0-9]",
+   "limite": 7
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/recherche?keyword=agression+coups",
+   "liens": "vosdroits/[FNR][0-9]",
+   "limite": 7
+  }
+ ],
  "chercher": [
   {
-   "site": "https://www.masecurite.interieur.gouv.fr",
-   "mots": "fiches-pratiques/|orientation",
-   "limite": 400
+   "site": "https://www.cybermalveillance.gouv.fr",
+   "mots": "fiches-reflexes|que-faire|piratage|support|chantage|achat|location|colis",
+   "limite": 70
   }
  ]
 }
