@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-24-g7",
+ "tests": [],
+ "plans": [
+  {
+   "site": "https://www.safeonweb.be",
+   "lues": 0,
+   "trouvees": [
+    "illisible : https://www.safeonweb.be/sitemap.xml HTTP Error 403: Forbidden",
+    "illisible : https://www.safeonweb.be/sitemap_index.xml HTTP Error 403: Forbidden"
+   ]
+  },
+  {
+   "site": "https://safeonweb.be",
+   "lues": 0,
+   "trouvees": [
+    "illisible : https://safeonweb.be/sitemap.xml HTTP Error 403: Forbidden",
+    "illisible : https://safeonweb.be/sitemap_index.xml HTTP Error 403: Forbidden"
+   ]
+  },
+  {
+   "site": "https://www.skppsc.ch",
+   "lues": 3872,
+   "trouvees": [
+    "https://www.skppsc.ch/de/download/deepfakes-eine-echte-bedrohung/deepfakes_echte_bedrohung-3/",
+    "https://www.skppsc.ch/de/download/deepfakes-eine-echte-bedrohung/deepfakes_echte_bedrohung-2/",
+    "https://www.skppsc.ch/de/download/deepfakes-eine-echte-bedrohung/",
+    "https://www.skppsc.ch/fr/arnaque-par-telephone-quand-le-faux-policier-prend-soin-de-votre-argent/",
+    "https://www.skppsc.ch/fr/download/la-menace-des-deepfakes/menace_des_deepfakes-3/",
+    "https://www.skppsc.ch/fr/download/la-menace-des-deepfakes/menace_des_deepfakes-2/",
+    "https://www.skppsc.ch/fr/download/arnaque-telephonique/presentoire_pas_de_panique-2/",
+    "https://www.skppsc.ch/fr/download/arnaque-telephonique/presentoire_pas_de_panique/",
+    "https://www.skppsc.ch/fr/arnaque-par-telephone-quand-le-faux-policier-prend-soin-de-votre-argent/blog_arnaque_telephone1/",
+    "https://www.skppsc.ch/fr/arnaque-par-telephone-quand-le-faux-policier-prend-soin-de-votre-argent/blog_telefonbetrug1/",
+    "https://www.skppsc.ch/fr/arnaque-par-telephone-quand-le-faux-policier-prend-soin-de-votre-argent/falscherpolizist_telefonbetrug_klein/",
+    "https://www.skppsc.ch/fr/download/arnaques-par-telephone-les-faux-services-dassistance/support_fr/",
+    "https://www.skppsc.ch/fr/download/arnaques-par-telephone-les-faux-services-dassistance/support_fr_web/",
+    "https://www.skppsc.ch/fr/download/arnaques-par-telephone-les-faux-services-dassistance/",
+    "https://www.skppsc.ch/fr/download/la-menace-des-deepfakes/"
+   ]
+  }
+ ],
+ "lectures": [
+  {
+   "url": "https://www.fondsdegarantie.fr/victime-dun-accident-de-la-circulation-en-france-cause-par-un-vehicule-motorise",
+   "signes": 9134,
+   "debut": " Victime d'un accident de la circulation en France causé par un véhicule motorisé | Fonds de garantie des victimes Aller au contenu principal Sections de la pag",
+   "passages": [
+    "rançaise, Martinique, Mayotte, Nouvelle-Calédonie, Polynésie française, Réunion, Saint-Pierre-et-Miquelon Le véhicule qui est à l’origine de votre accident n’est pas assuré et doit être immatriculé en France Vous ne devez pas être l’auteur de l’accident ni être le propriétaire du véhicule en cause Vous devez, soit être de nationalité française ou avoir votre résidence principale sur le territoire français, soit être de nationalité marocaine, tunisienne ou suisse, soit être ressortissant ou résident d’un État de l’Espace Économique Européen ou du Saint-Siège. Si l’accident a été causé par un véhicule dont le conducteur est identifié vous obtenez l’indemnisation de votre préjudice corporel et matériel. Si l’accident a été causé par un véhicule dont l’auteur n’est pas identifié, vous obtenez l’indemnisation de votre préjudice corporel, mais, le Fonds ne pourra pas intervenir pour l’indemnisation de votre préjudice matériel sauf si, dans l’accident, vous ou une autre personne avez subi une hospitalisation de plus de 7 jours suivie d’une incapacité temporaire totale égale ou supérieure à un mois ou d’un déficit fonctionnel permanent d’au moins 10 %, ou, si une personne est décédée. Accident causé par un véhicule immatriculé à l'étranger En cas d'accident survenu en France causé par un véhicule étranger, il appartient en principe à l’assureur de ce véhicule d’indemniser vos préjudices. Chaqu",
+    "on, indiquez les coordonnées de l’autorité qui l’a établie), à défaut la photocopie du constat amiable signé par les deux parties ou une déclaration d'accident accompagnée d'un ou plusieurs témoignages En cas de blessures (dommages corporels) : Un certificat médical initial décrivant mes blessures (premier certificat établi en principe le jour de l’accident par l’hôpital ou le médecin traitant), Éventuellement le certificat de guérison ou le certificat de consolidation, Les justificatifs de pertes de mes revenus (se reporter au formulaire), Les justificatifs médicaux ou d’hospitalisation des frais que j'ai engagés et des remboursements effectués par les organismes sociaux En cas de dommages matériels : Tout document présentant une évaluation du montant de mes dommages matériels : rapport d’expertise ou facture acquittée, Mon contrat d’assurance du bien endommagé, précisant la nature des garanties souscrites et l’absence de garantie dommages (assurance tous risques, par exemple). Envoyer mon dossier complété Voir la carte en détails Revenir à la carte Siège social de Vincennes Fonds de Garantie des Victimes 64 bis, avenue Aubert 94682 Vincennes Cedex Standard siège social Vincennes 01 43 98 77 00 Délégation de Marseille Fonds de Garantie des Victimes 39, boulevard Vincent Delpuech 13281 Marseille Cedex 06 Standard délégation Marseille 04 91 83 27 27 Retour Tous nos contacts Les délais d"
+   ]
+  },
+  {
+   "url": "https://www.cnil.fr/fr/la-videosurveillance-videoprotection-sur-la-voie-publique",
+   "signes": 16847,
+   "debut": " La vidéoprotection | CNIL Aller au contenu principal Accueil La vidéoprotection La vidéoprotection 09 mars 2026 Le nombre de caméras filmant la voie publique a",
+   "passages": [
+    "essaire). Le responsable d’un système de vidéoprotection doit tenir un registre mentionnant notamment les opérations de collecte, de modification, de consultation, de communication et d'effacement des données personnelles avec l'identifiant de l'auteur, la date, l'heure, le motif de l'opération et, si cela s’applique, les destinataires des données (article R. 253-5 du CSI ). Ces informations sont conservées pendant une durée maximale de 3 ans. Personnes filmées Les personnes filmées ont, elles-mêmes, un droit d'accès aux images sur lesquelles elles apparaissent, ainsi qu’un droit d’effacement et de rectification . Elles peuvent aussi adresser une plainte à de la CNIL si leurs droits ne sont pas respectés (voir la section « Quels recours pour les personnes concernées ? »). Pendant combien de temps",
+    "es pendant une durée maximale de 3 ans. Personnes filmées Les personnes filmées ont, elles-mêmes, un droit d'accès aux images sur lesquelles elles apparaissent, ainsi qu’un droit d’effacement et de rectification . Elles peuvent aussi adresser une plainte à de la CNIL si leurs droits ne sont pas respectés (voir la section « Quels recours pour les personnes concernées ? »). Pendant combien de temps conserver les images ? Déplier La durée de conservation des images doit correspondre à l’objectif pour lequel le système de vidéoprotection est installé . En règle générale, quelques jours suffisent pour effectuer des vérifications, par exemple à la suite d’un incident. La durée à respecter est précisée dans l’arrêté préfectoral d’autorisation et ne peut excéder un mois ( article L.252-3 du CSI ). Quelle",
+    "eut l’être par d’autres moyens dans un second niveau (notamment par le biais d’un site web) . Ces autres informations sont : le rappel de l'identité et les coordonnées du responsable du traitement ; le détail des finalités poursuivies ; le détail de l'ensemble des droits des personnes concernées (accès, limitation, rectification, effacement et droit de réclamation auprès de la CNIL) ; la durée de conservation des images ; les coordonnées du délégué à la protection des données (DPD/DPO) s'il existe (obligatoire pour les organismes publics) ; la base légale du traitement ; les destinataires des données personnelles, y compris ceux établis en dehors de l’Union européenne ; enfin, s’il y en a, les informations complémentaires qui doivent être portées à l’attention de la personne (prise de décision au",
+    "positif de vidéoprotection conduit à « la surveillance systématique à grande échelle d’une zone accessible au public », tels que la rue et les lieux ouverts au public, une analyse d’impact sur la protection des données (AIPD) doit être effectuée. Cette AIPD doit permettre d’évaluer la nécessité et de la proportionnalité du dispositif envisagé, au regard des finalités poursuivies. Cette AIPD est à conserver par chaque responsable de traitement . En revanche, ce n’est qu’en cas de « risque résiduel élevé » après cette analyse, qu’il faut transmettre l’AIPD à la CNIL et attendre son avis avant mise en œuvre. Quels recours pour les personnes concernées ? Déplier Si un dispositif de vidéoprotection ne respecte pas ces règles, toute personne peut adresser une plainte à la CNIL . La CNIL est compétente "
+   ]
+  },
+  {
+   "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/comment-porter-plainte",
+   "passages": [
+    "Je prends rendez-vous → https://www.masecurite.interieur.gouv.fr/fr/demarches-en-ligne/police-rendez-vous"
+   ]
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/R46526",
+   "signes": 3676,
+   "debut": " Signaler une fraude à la carte bancaire (Perceval) | Service Public Javascript est desactivé dans votre navigateur. Ajouter à mes favoris Focus Partager la pag",
+   "passages": []
+  }
+ ]
+}
