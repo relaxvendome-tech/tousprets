@@ -61493,6 +61493,10 @@ Certaines illustrations du site sont des images générées par intelligence art
 
 Certaines photographies proviennent de banques d'images dont la licence autorise cet usage ; elles ne sont pas la propriété de Tous prêts. Le crédit photo (nom de l'auteur, licence, source) doit être reproduit à l'identique en cas de réutilisation : l'omission du crédit constitue une violation de la licence, même lorsque l'image est libre de droits, et expose l'utilisateur à une demande de retrait ou à des dommages et intérêts. Les bibliothèques logicielles tierces et leurs licences sont indiquées dans les mentions légales. Les informations publiques citées le sont dans les conditions précisées sur la page Sources.
 
+### Pictogrammes en relief
+
+Les petites images en relief placées en haut de certains guides viennent de la collection Fluent Emoji, © Microsoft, publiée sous licence MIT.
+
 ---
 
 ## Mentions légales

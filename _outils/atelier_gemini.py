@@ -19,7 +19,7 @@ DEMANDE = """Tu compares un guide grand public français aux pages officielles q
 Ne signale pas : une reformulation, un détail que la page officielle n'aborde pas, une consigne du guide plus prudente, un résumé fidèle, une différence de vocabulaire.
 2. manques : 1 au plus, et seulement si l'oubli peut coûter une vie, une blessure ou beaucoup d'argent. passage_officiel mot à mot (8 à 30 mots), ajout (une phrase simple de 25 mots au plus, vouvoiement).
 3. questions : 2 au plus. Des questions que des gens en France tapent vraiment dans un moteur de recherche sur CE sujet, auxquelles la page officielle répond clairement et que le guide ne traite pas du tout. question (12 mots au plus, elle finit par « ? »), reponse (15 à 40 mots, phrases courtes, vouvoiement, seulement ce que dit la page), passage_officiel mot à mot (8 à 30 mots), interet (1 = curiosité, 2 = utile, 3 = très demandé).
-Des listes vides sont le cas normal : n'invente rien pour remplir.
+Pas de question sur la page officielle elle-même (affiche à télécharger, sommaire, organisme). Écris avec tous les accents. Des listes vides sont le cas normal : n'invente rien pour remplir.
 
 GUIDE « %s »
 %s
@@ -140,13 +140,24 @@ def guide(slug):
     return html.unescape(re.search(r'<h1[^>]*>(.*?)</h1>', t, re.S).group(1)), texte('<main>' + c + '</main>')[:16000], L
 
 
-EPUISE = set()
-def gemini(q, schema=SCHEMA, modeles=MODELES):
+EPUISE, BONS = set(), [MODELES[0]]
+def lister():
+    """Les meilleurs modèles ouverts à cette clé (chacun a son propre quota gratuit), du plus récent au plus ancien, sans les modèles légers."""
+    r = urllib.request.Request('https://generativelanguage.googleapis.com/v1beta/models?pageSize=300', headers={'x-goog-api-key': os.environ['GEMINI_API_KEY']})
+    with urllib.request.urlopen(r, timeout=60) as f: L = [m['name'][7:] for m in json.load(f)['models'] if 'generateContent' in m.get('supportedGenerationMethods', [])]
+    print('modèles :', ' '.join(L), flush=True)
+    v = lambda m: tuple(map(int, re.findall(r'\d+', m)[:2] or [0]))
+    F = [m for m in L if re.fullmatch(r'gemini-[\d.]+-(flash|pro)(-preview)?(-\d\d-\d{4})?', m)]
+    BONS.extend(sorted((m for m in F if 'flash' in m), key=v, reverse=True) + sorted((m for m in F if 'pro' in m), key=v, reverse=True))
+    print('retenus :', ' '.join(BONS), flush=True)
+
+
+def gemini(q, schema=SCHEMA, modeles=MODELES, essais=6):
     """Réponse JSON de Gemini. Le modèle rapide passe d'abord, le modèle léger prend le relais s'il est saturé ou si son quota gratuit est fini."""
-    for essai in range(6):
+    for essai in range(essais):
         libres = [m for m in modeles if m not in EPUISE]
         if not libres: raise SystemExit('quota gratuit épuisé')
-        m = libres[min(essai, len(libres) - 1)]
+        m = libres[essai % len(libres)] if essais > 6 else libres[min(essai, len(libres) - 1)]
         corps = {'contents': [{'parts': [{'text': q}]}], 'generationConfig': {'temperature': 0.1, 'maxOutputTokens': 8192, 'responseMimeType': 'application/json', 'responseSchema': schema}}
         r = urllib.request.Request('https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent' % m, data=json.dumps(corps).encode(),
                                    headers={'Content-Type': 'application/json', 'x-goog-api-key': os.environ['GEMINI_API_KEY']})
@@ -155,7 +166,7 @@ def gemini(q, schema=SCHEMA, modeles=MODELES):
             return json.loads(''.join(p.get('text', '') for p in d['candidates'][0]['content']['parts'] if not p.get('thought'))), m
         except urllib.error.HTTPError as e:
             x = re.sub(r'\s+', ' ', e.read().decode('utf-8', 'ignore')); print('   ', m, e.code, x[60:200], flush=True)
-            if e.code == 429 and 'PerDay' in x or e.code in (400, 403, 404): EPUISE.add(m)
+            if e.code == 429 and ('PerDay' in x or 'limit: 0' in x) or e.code in (400, 403, 404): EPUISE.add(m)
             else: time.sleep(35 if e.code == 429 else 6)
         except (KeyError, ValueError, TimeoutError, OSError) as e: print('   ', m, type(e).__name__, flush=True); time.sleep(3)
     return None, ''
@@ -174,7 +185,6 @@ def situer(passage, X):
 
 
 def traiter(s, plus, rapide=False, force=False):
-    ordre = MODELES if rapide else MODELES[::-1]
     titre, g, L = guide(s); mg = nu(g); L = list(dict.fromkeys(plus + L))
     X = [(u, x) for u in L[:7] for x in [page(u)] if not x.startswith('! ')][:3]; trouvees = []
     if (not X or force) and INDEX:
@@ -183,7 +193,7 @@ def traiter(s, plus, rapide=False, force=False):
         trouvees = [cand[n - 1] for n in (c or {}).get('numeros', [])[:3] if 0 < n <= len(cand)] if cand else []
         X = [(u, x) for u in trouvees for x in [page(u)] if not x.startswith('! ')][:2] + X[:1]
     if not X: return None, {u: page(u) for u in L[:7] + trouvees}
-    r, m = gemini(DEMANDE % (titre, g, '\n\n'.join('PAGE OFFICIELLE %s\n%s' % (u, x[:14000 if len(X) > 2 else 18000]) for u, x in X)), SCHEMA, ordre)
+    r, m = gemini(DEMANDE % (titre, g, '\n\n'.join('PAGE OFFICIELLE %s\n%s' % (u, x[:14000 if len(X) > 2 else 18000]) for u, x in X)), SCHEMA, BONS if rapide else MODELES[::-1], 18 if rapide else 6)
     if r is None: return None, 'Gemini sans réponse'
     n0 = sum(len(r[k]) for k in ('contradictions', 'manques', 'questions')); C = []
     for x in r['contradictions']:
@@ -203,6 +213,7 @@ def traiter(s, plus, rapide=False, force=False):
 
 def main():
     C = json.load(open(os.path.join(ROOT, '_outils/commande_atelier.json'), encoding='utf-8'))
+    if C.get('rapide'): lister()
     if C.get('chercher'): indexer()
     slugs = C['guides'] if isinstance(C['guides'], list) else sorted(p[:-5] for p in os.listdir(ROOT) if p.endswith('.html') and '"citation"' in open(os.path.join(ROOT, p), encoding='utf-8').read())
     R = {'id': C['id'], 'guides': {}, 'echecs': {}}; out = os.path.join(ROOT, 'resultats'); os.makedirs(out, exist_ok=True); verrou = threading.Lock(); fin = time.time() + 60 * C.get('minutes', 110)
