@@ -200,5 +200,13 @@
    "org": "Santé publique France",
    "url": "https://www.santepubliquefrance.fr/les-actualites/vague-de-froid-en-france-quels-sont-les-comportements-a-adopter"
   }
+ ],
+ "purifier-eau-pastilles-filtre": [
+  {
+   "q": "Faut-il faire bouillir l’eau 1 minute ou 5 minutes ?",
+   "r": "Une minute à gros bouillons suffit dans la plupart des cas, trois minutes au-dessus de 2 000 mètres. Cinq minutes agissent aussi sur le virus de l’hépatite A, plus résistant. Si votre agence régionale de santé donne une durée, suivez-la.",
+   "org": "Institut Pasteur",
+   "url": "https://www.pasteur.fr/fr/votre-sante/se-proteger/faq-sante/je-vais-me-rendre-dans-un-pays-ou-il-ny-pas-deau-potable-combien-de-temps-faut-il-faire-bouillir"
+  }
  ]
 }

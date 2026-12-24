@@ -6,10 +6,12 @@ Commande : _outils/commande_atelier.json {"id": "2026-12-24-a", "guides": "tous"
 « rapide » : guides confiés d'abord au meilleur modèle (une vingtaine par jour), les autres vont au modèle léger.
 « chercher » : si aucune source du guide n'est lisible par ce robot, il cherche une page officielle proche dans les plans de site publics.
 « mission » : "langue" : relecture de correcteur, sans page officielle (fautes, phrases coupées, contradictions à l'intérieur du guide).
+« mission » : "phrases" : Step 3.7 (StepFun, IA chinoise, démonstration publique) puis Gemini coupent les phrases trop longues ; phrases_longues.py refuse toute version qui change le sens, Gemini relit le reste.
 Une remarque n'est gardée que si la phrase existe dans le guide ET si le passage existe dans la page officielle. Respecte robots.txt."""
 import collections, gzip, html, io, json, math, os, re, sys, threading, time, unicodedata, urllib.error, urllib.parse, urllib.request, urllib.robotparser
 from concurrent.futures import ThreadPoolExecutor
 from sources_liens import ROOT, officiel
+import phrases_longues
 
 AGENT = 'tousprets-relecture/1.0 (+https://tousprets.fr/charte-editoriale.html)'
 MODELES = ['gemini-flash-latest', 'gemini-flash-lite-latest']  # le premier jusqu'à son quota gratuit, puis le second
@@ -233,8 +235,58 @@ def relire(s):
     return dict(modele=m, ecartees=n0 - len(r['fautes']) - len(r['contradictions']), **r), None
 
 
+COUPER = """Tu réécris des phrases trop longues d'un site grand public français. Coupe chaque phrase en 2 à 4 phrases courtes de 20 mots au plus.
+Règles : garde exactement le sens, l'ordre des idées, tous les chiffres, toutes les conditions (si, sauf, seulement, au moins, au plus), toutes les négations, le vouvoiement et les mots importants tels quels. N'ajoute aucune information, n'en retire aucune. Pas de point-virgule. Chaque phrase commence par une majuscule, a un verbe et se comprend seule.
+Réponds seulement par un tableau JSON, sans autre texte : [{"n": 1, "texte": "…"}]
+
+%s"""
+FIDELE = """Pour chaque numéro, compare la version coupée à la phrase d'origine. fidele = true seulement si elle dit exactement la même chose : mêmes personnes, mêmes conditions, même ordre, rien d'ajouté, rien d'oublié, un français correct. Dans le doute, false.
+
+%s"""
+TEXTES = {'type': 'ARRAY', 'items': {'type': 'OBJECT', 'properties': {'n': {'type': 'INTEGER'}, 'texte': {'type': 'STRING'}}, 'required': ['n', 'texte']}}
+
+
+def step(q):
+    """Step 3.7 Flash (StepFun) par sa démonstration publique, sans compte : une demande à la fois, avec notre nom."""
+    u = 'https://stepfun-ai-step-3-7-flash-dev.hf.space/gradio_api/call/chat_with_step'
+    r = urllib.request.Request(u, data=json.dumps({'data': [json.dumps([{'role': 'user', 'content': q}]), 'low', 6000, 0.2]}).encode(), headers={'Content-Type': 'application/json', 'User-Agent': AGENT})
+    with urllib.request.urlopen(r, timeout=60) as f: i = json.load(f)['event_id']
+    with urllib.request.urlopen(urllib.request.Request(u + '/' + i, headers={'User-Agent': AGENT}), timeout=180) as f: x = f.read().decode()
+    m = re.search(r'event: complete\s*\ndata: (.*)', x)
+    if not m: raise ValueError('pas de réponse : ' + x[-120:])
+    o = json.loads(json.loads(m[1])[0])
+    if o.get('status') != 'success' or not o.get('content'): raise ValueError(str(o.get('message'))[:120])
+    c = re.sub(r'<think>.*?</think>', '', o['content'], flags=re.S); return json.loads(c[c.index('['):c.rindex(']') + 1])
+
+
+def couper(C, out):
+    L = phrases_longues.trouver()[:C.get('max', 500)]; R = {'id': C['id'], 'phrases': [], 'refus': []}; fin = time.time() + 60 * C.get('minutes', 100); panne = 0
+    ecrire = lambda: json.dump(R, open(os.path.join(out, C['id'] + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print(len(L), 'phrases', flush=True); reste = L
+    for tour, nom in enumerate(('step', 'gemini')):
+        lots = [reste[i:i + 8] for i in range(0, len(reste), 8)]; reste = []
+        for k, lot in enumerate(lots):
+            if time.time() > fin or nom == 'step' and panne > 3: reste += lot; continue
+            q = COUPER % '\n'.join('%d. %s' % (n + 1, html.unescape(x['phrase'])) for n, x in enumerate(lot))
+            try: r = step(q) if nom == 'step' else gemini(q, TEXTES, MODELES[::-1])[0]
+            except SystemExit as e: print(e, flush=True); reste += lot; break
+            except Exception as e: print('  ', nom, type(e).__name__, str(e)[:120], flush=True); r = None; panne += 1; time.sleep(8)
+            v = {int(x['n']): str(x['texte']) for x in r or [] if isinstance(x, dict) and 'n' in x and 'texte' in x}; bons = []
+            for n, x in enumerate(lot):
+                c = v.get(n + 1, ''); e = phrases_longues.valider(x['phrase'], c) if c else 'sans réponse'
+                if e: reste.append(x); R['refus'].append({'ia': nom, 'slug': x['slug'], 'raison': e, 'coupee': c[:600]})
+                else: bons.append(dict(x, coupee=c, ia=nom))
+            try: a = bons and gemini(FIDELE % '\n\n'.join('%d. Origine : « %s »\nCoupée : « %s »' % (n + 1, html.unescape(x['phrase']), x['coupee']) for n, x in enumerate(bons)), AVIS, MODELES[::-1])[0]
+            except SystemExit: a = None
+            ok = {x['numero'] for x in a['avis'] if x['fidele']} if a else set()
+            for n, x in enumerate(bons): R['phrases'].append(dict(x, relue=n + 1 in ok))
+            print(nom, k + 1, '/', len(lots), ':', len(bons), 'bonnes,', len(ok), 'relues', flush=True); ecrire()
+    print(len(R['phrases']), 'phrases coupées,', len(reste), 'laissées telles quelles')
+
+
 def main():
     C = json.load(open(os.path.join(ROOT, '_outils/commande_atelier.json'), encoding='utf-8'))
+    if C.get('mission') == 'phrases': os.makedirs(os.path.join(ROOT, 'resultats'), exist_ok=True); return couper(C, os.path.join(ROOT, 'resultats'))
     if C.get('rapide'): lister()
     if C.get('chercher'): indexer()
     langue = C.get('mission') == 'langue'; cles = ('fautes', 'contradictions') if langue else ('contradictions', 'manques', 'questions')
