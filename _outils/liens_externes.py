@@ -3,7 +3,8 @@
 Une seule lecture par adresse, une à la fois par site, avec notre nom ; robots.txt respecté. Rapport : resultats/ID.json {mortes, deplacees, bloquees, bonnes}.
 Usage : python3 _outils/liens_externes.py   liste les adresses (sans les ouvrir)
 Dans GitHub Actions (liens.yml), commande _outils/commande_liens.json : {"id": "2026-12-24-l", "tout": true} relit tout ;
-{"id": …, "tester": ["https://…"], "chercher": [{"site": "https://www.pompiers.fr", "mots": "incendie|feu"}]} essaie des adresses et cherche dans les plans de site."""
+{"id": …, "tester": ["https://…"], "chercher": [{"site": "https://www.pompiers.fr", "mots": "incendie|feu"}]} essaie des adresses et cherche dans les plans de site ;
+"lire": [{"url": "https://…", "mots": "huile|couvercle"}] rend les passages d'une page ou d'un PDF autour de ces mots."""
 import collections, glob, gzip, html, json, os, re, socket, ssl, sys, time, urllib.error, urllib.parse, urllib.request, urllib.robotparser
 from concurrent.futures import ThreadPoolExecutor
 
@@ -82,11 +83,33 @@ def plan(q, limite=60):
     return {'site': b, 'lues': n, 'trouvees': out[:limite]}
 
 
+def extraits(q, large=160, limite=14):
+    """Passages d'une page ou d'un PDF public autour des mots demandés."""
+    import io
+    b = urllib.parse.urlparse(q['url']); rp = urllib.robotparser.RobotFileParser()
+    try:
+        with urllib.request.urlopen(urllib.request.Request('%s://%s/robots.txt' % (b.scheme, b.netloc), headers={'User-Agent': AGENT}), timeout=20) as f: rp.parse(f.read().decode('utf-8', 'ignore').splitlines())
+    except Exception: rp.parse([])
+    if not rp.can_fetch(AGENT, q['url']): return {'url': q['url'], 'erreur': 'fermé par robots.txt'}
+    try:
+        with urllib.request.urlopen(urllib.request.Request(urllib.parse.quote(q['url'], safe=":/?&=%#+,;@!$'()*~[]-._"), headers={'User-Agent': AGENT}), timeout=60) as f: x = f.read(40_000_000)
+        if x[:4] == b'%PDF':
+            import pypdf; t = ' '.join(p.extract_text() or '' for p in pypdf.PdfReader(io.BytesIO(x)).pages[:80])
+        else: t = html.unescape(re.sub(r'<[^>]+>', ' ', re.sub(r'<(script|style|nav|footer|header).*?</\1>', ' ', x.decode('utf-8', 'ignore'), flags=re.S | re.I)))
+    except Exception as e: return {'url': q['url'], 'erreur': str(e)[:120]}
+    t = re.sub(r'\s+', ' ', t); L, fin = [], -1
+    for m in re.finditer(q['mots'], t, re.I):
+        if m.start() < fin: continue
+        a, fin = max(0, m.start() - large), m.end() + large; L.append(t[a:fin])
+        if len(L) >= limite: break
+    return {'url': q['url'], 'signes': len(t), 'debut': t[:160], 'passages': L}
+
+
 def enquete(C, dossier):
-    S = collections.defaultdict(list); [S[urllib.parse.urlparse(u).netloc].append(u) for u in C.get('tester', [])]; R = {'id': C['id'], 'tests': [], 'plans': []}
+    S = collections.defaultdict(list); [S[urllib.parse.urlparse(u).netloc].append(u) for u in C.get('tester', [])]; R = {'id': C['id'], 'tests': [], 'plans': [], 'lectures': []}
     with ThreadPoolExecutor(8) as pool:
         for L in pool.map(site, S.values()): R['tests'] += [{'url': u, 'code': c, 'fin': f if f != u else '', 'titre': t} for u, c, f, t in L]
-        R['plans'] = list(pool.map(plan, C.get('chercher', [])))
+        R['plans'] = list(pool.map(plan, C.get('chercher', []))); R['lectures'] = list(pool.map(extraits, C.get('lire', [])))
     json.dump(R, open(os.path.join(dossier, C['id'] + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1); print(json.dumps(R, ensure_ascii=False)[:3000])
 
 
