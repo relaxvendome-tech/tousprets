@@ -1,0 +1,76 @@
+{
+ "id": "2026-12-24-z",
+ "tests": [
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31912",
+   "code": 200,
+   "fin": "",
+   "titre": "Comment demander un logement étudiant au Crous ? | Service Public"
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2003",
+   "code": 200,
+   "fin": "",
+   "titre": "Quelles solutions d’hébergement existent pour les personnes en situation de précarité ? | Service Public"
+  },
+  {
+   "url": "https://www.sports.gouv.fr/conseils-de-securite-activites-nordiques-712",
+   "code": 200,
+   "fin": "",
+   "titre": "Conseils de sécurité : Activités nordiques | sports.gouv.fr"
+  }
+ ],
+ "plans": [],
+ "lectures": [
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/tri-dechets",
+   "signes": 18396,
+   "debut": " Tri des déchets | Ministères Transition écologique, Aménagement du Territoire, Transports, Ville et Logement Fermer Paramètres d'affichage Choisissez un thème ",
+   "passages": [
+    "ilière appropriée, dans une démarche d’économie circulaire. Ce tri nécessite toutefois d’avoir des espaces d’entreposage adaptés, par exemple d'avoir dans sa cuisine les contenants adaptés au tri des biodéchets, des déchets recyclables et des déchets résiduels. Certains déchets peuvent être présentés ensemble à la collecte (par exemple, les différents types d’emballages ménagers). Ils seront ensuite triés d",
+    "ri des déchets d’activités économiques pour les entreprises et les administrations (tous les matériaux recyclables doivent être triés depuis le 1 er juillet 2016) ; généraliser le tri à la source des biodéchets : chaque Français disposera d'une solution de tri de ses déchets de cuisine et de table, afin que ceux-ci puissent être valorisés ; déployer la tarification incitative pour l'enlèvement des déchets m",
+    "es et les flacons en plastique devaient être triés) ; harmoniser progressivement les consignes de tri et les couleurs des poubelles d’ici 2025 : il sera alors possible d'identifier plus facilement le bac ou le conteneur approprié, partout en France. La loi anti-gaspillage pour une économie circulaire et l’ordonnance associée, adoptées respectivement en février 2020 et en juillet 2020, visent à transf",
+    "’emballages s’ils sont composés de matériaux différents (par exemple, le carton d’emballage de la boîte de biscuits doit être séparé de la barquette en plastique ou du film, avant d’être jeté dans le bac de collecte). Les déchets de verre sont à déposer en général au niveau de points d’apport volontaire qui leur sont spécifiques. Le site de l'Ademe ou des éco-organismes répondent à la plupart des que",
+    "Ademe ou des éco-organismes répondent à la plupart des questions que peut se poser le citoyen-trieur. Le tri des déchets quotidiens concerne en particulier les emballages et le papier, mais aussi les biodéchets (déchets de cuisine, restes de repas et déchets du jardin). Concernant ces derniers, diverses solutions peuvent être déployées : en habitat individuel, le compostage domestique, déjà largement répand",
+    "proximité est possible et exige un peu d’organisation pour sa mise en place et son suivi. A partir du 31 décembre 2023, les collectivités devront s'assurer de la généralisation du tri à la source des biodéchets sur leur territoire. Le tri à la source généralisé pourra s'articuler autour de plusieurs solutions (de gestion de proximité et /ou collecte déparée) avec pour objectif commun d'offrir une solution d"
+   ]
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31912",
+   "signes": 13592,
+   "debut": " Comment demander un logement étudiant au Crous ? | Service Public Javascript est desactivé dans votre navigateur. Ajouter à mes favoris Focus Partager la page ",
+   "passages": []
+  },
+  {
+   "url": "https://www.auvergne-rhone-alpes.ars.sante.fr/pesticides-en-interieur-quelles-sont-les-precautions-prendre-dans-son-logement",
+   "signes": 11077,
+   "debut": " Pesticides en intérieur : quelles sont les précautions à prendre dans son logement ? | Agence régionale de santé Auvergne-Rhône-Alpes × Fermer la fenêtre modal",
+   "passages": [
+    "nti-moustiques, produits contre les rongeurs, spray anti-pucerons, etc.), des traitements par fumigation. Pesticides : un usage en intérieur très répandu L’Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail (Anses) a réalisé une enquête nationale sur l’utilisation domestique de pesticides. Les résultats de cette étude \"Pesti'Home\" , publiés en septembre 2019, montr",
+    "bjets barrières Pour cela, n'hésitez pas à privilégier l' usage de moustiquaires ou de pièges physiques (type rongeurs ou mouches). Profitez-en aussi pour vérifier que votre nourriture ou vos déchets alimentaires sont inaccessibles aux insectes et aux rongeurs. Assurez-vous de stocker vos aliments correctement (boîtes hermétiques dans vos placards, garde-manger en hauteur dans votre garage etc.) et de je",
+    "essibles aux insectes et aux rongeurs. Assurez-vous de stocker vos aliments correctement (boîtes hermétiques dans vos placards, garde-manger en hauteur dans votre garage etc.) et de jeter vos déchets alimentaires dans des poubelles à couvercle. Réduisez les sources d'exposition dans votre logement Il peut être utile de vérifier que vos encadrements et ouvertures dans votre logement sont bien hermétiques "
+   ]
+  },
+  {
+   "url": "https://www.sports.gouv.fr/conseils-de-securite-activites-nordiques-712",
+   "signes": 6814,
+   "debut": " Conseils de sécurité : Activités nordiques | sports.gouv.fr Aller au contenu principal Pratiquer un sport en hiver : Conseils de sécurité Conseils de sécurité ",
+   "passages": [
+    "e milieu naturel dans lequel vous évoluez. Préparez et vérifiez votre équipement sans oublier d’emporter avec vous : boisson, nourriture, chaufferettes, vêtement chaud supplémentaire, trousse de secours, matériel d’orientation, téléphone portable et sifflet pour avertir les secours en cas de besoin. Prévenez votre entourage de l’itinéraire prévu, de la liste des participants et des horaires envisagés. Sur place : renseignez-vous auprès des Offices de Tourisme et des mairies le cas échéant. Lisez les in",
+    "s licencié, optez pour une sortie organisée par le milieu associatif et encadrée par des moniteurs bénévoles des fédérations. En cas d’accident, prévenez immédiatement les secours et portez assistance aux victimes. Le numéro d’appel d’urgence est le 112. Si aucun contact téléphonique n’est possible, utilisez votre sifflet : 3 ou 6 coups de sifflet, puis une pause d’une minute, et répétez ce signal autant que nécessaire. Télécharger la fiche prévention hiver - Activités nordiques PDF - 484.06 Ko Raq",
+    " ; Chaufferettes ; Sac à dos, gourde (bien s’hydrater dans le froid est une nécessité), coupe faim ; Petite pharmacie incluant une couverture de survie ; Carte, boussole, altimètre si vous en faites par vous-même ; Raquettes et bâtons ; Téléphone et sifflet. Pour vos déplacements à pied , sur sol gelé ou enneigé, dans ou hors des zones habitées, le port de crampons anti-verglas est recommandé pour réduire le risque de chute, potentiellement traumatique. L’usage du téléphone portable en marchant (en par"
+   ]
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2003",
+   "signes": 7287,
+   "debut": " Quelles solutions d’hébergement existent pour les personnes en situation de précarité ? | Service Public Javascript est desactivé dans votre navigateur. Ajoute",
+   "passages": [
+    "a situation et le type d’établissement. Tableau - Catégorie d'hébergement accueillant des personnes en situation de précarité Structure Personnes concernées Durée d’hébergement Centre d'hébergement d'urgence Tous publics. À savoir : le centre doit prendre en compte, de la manière la plus adaptée possible, les besoins de la personne accueillie, y compris lorsqu'elle est accompagnée d’un animal de compagni",
+    "catégories d'établissements, mais elle n’est pas exhaustive . Les coordonnées de ces structures peuvent être obtenues notamment auprès de la mairie ou du Samu social (en composant notamment le numéro 115 , accessible 24h/24 ). Où s’adresser ? Pivot Local Quelle est votre ville ou code postal ? Exemple : Sainte-Cécile-les-Vignes ou 95200 Mairie Samu social - 115 Numéro d'urgence et d'accueil des perso",
+    "adresser ? Pivot Local Quelle est votre ville ou code postal ? Exemple : Sainte-Cécile-les-Vignes ou 95200 Mairie Samu social - 115 Numéro d'urgence et d'accueil des personnes sans abri Par téléphone 115 (gratuit depuis un fixe et un mobile en France métropolitaine et en outre-mer) Ouvert du lundi au dimanche et fonctionnant 24h/24 Un appel sur ce numéro est géolocalisé, identifié et priorisé. Il n'a",
+    "ndi au dimanche et fonctionnant 24h/24 Un appel sur ce numéro est géolocalisé, identifié et priorisé. Il n'apparait pas sur les factures. Certaines associations proposent également des hébergements d’urgence. Il faut se renseigner directement auprès d'elles. À noter Lorsque aucune solution d’hébergement ou de logement adaptée n’est proposée à la suite d’une demande, le droit à un hébergement opposable (D"
+   ]
+  }
+ ]
+}
