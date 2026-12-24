@@ -179,7 +179,7 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Kit d'urgence 72h du gouvernement : gratuit, pourquoi, fake ou pas ?
+## Kit d’urgence 72h du gouvernement : est-il distribué gratuitement ?
 URL : https://tousprets.fr/kit-urgence-72h-gouvernement.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-24
 
 Le kit d’urgence 72h du gouvernement n’est pas un fake : le guide officiel « Tous responsables » (SGDSN, 2025) invite chaque foyer à pouvoir tenir trois jours en autonomie. Le guide est gratuit, mais aucun kit n’est distribué : vous le composez vous-même avec de l’eau, des repas sans cuisson, une lampe et une radio à piles. Liste officielle sur Géorisques.
@@ -217,6 +217,8 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 Inondation, tempête, panne d'électricité géante, cyberattaque : pendant les premiers jours d'une crise, les secours ne peuvent pas être partout. Ils vont d'abord aux personnes en danger. Le guide demande donc à chaque foyer de pouvoir boire, manger, avoir chaud et se soigner seul pendant environ trois jours, le temps que les secours et les réseaux se rétablissent.
 
 Ce n'est pas une obligation, c'est une recommandation. Elle vaut pour tous : en appartement, en maison, avec des enfants, des animaux ou une personne âgée.
+
+Cette page répond aux doutes : vrai ou faux, prix, distribution. Pour obtenir le document, voyez où télécharger le guide officiel en PDF.
 
 ### Le kit d'urgence du gouvernement, vrai ou fake ?
 
@@ -668,6 +670,8 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 
 Le PDF officiel est gratuit et se télécharge sur sgdsn.gouv.fr ou info.gouv.fr. Un SMS ou un site qui le fait payer, ou qui vend un « kit officiel », est une arnaque. Un doute sur l'annonce elle-même ? Voir le kit d'urgence du gouvernement, vrai ou faux. Tous prêts est un site citoyen indépendant, sans lien avec l'État.
 
+Vous vous demandez si un kit est distribué ou payant ? Lisez le kit du gouvernement est-il gratuit.
+
 ### Télécharger le PDF officiel « Tous responsables »
 
 ### 🏛️Le guide officiel (État)
@@ -1083,7 +1087,7 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Sac de secours : que mettre dedans pour partir vite ?
+## Sac de secours : comment le préparer, l’acheter, le ranger ?
 URL : https://tousprets.fr/sac-de-secours.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-23
 
 Un sac de secours, ou sac d'urgence, est un sac prêt près de la porte, que l'on emporte si l'on doit quitter son logement. Il réunit eau pour le trajet, aliments sans cuisson, médicaments et ordonnances, copies des papiers, argent liquide, lampe, radio à piles, vêtements chauds et couverture de survie.
@@ -1191,6 +1195,8 @@ Pour vérifier point par point ce qu'il faut mettre dans un sac d'évacuation, u
 - Prenez le sac, votre téléphone et vos clés ; prévenez un proche de votre destination. Si les réseaux sont saturés, envoyez un SMS plutôt qu'un appel : il passe plus facilement et consomme moins de batterie. Notez sur papier le numéro de votre contact hors zone, car votre téléphone peut s'éteindre. Convenez à l'avance d'un lieu de rendez-vous avec vos proches : le guide recommande d'organiser ce plan familial avant la crise, car les communications peuvent être interrompues.
 
 - Ne revenez pas chez vous avant l'autorisation des autorités.
+
+Cette page explique comment choisir et ranger le sac. Pour cocher article par article, imprimez la checklist du sac d’évacuation.
 
 ### Faut-il acheter un sac de secours rempli ?
 
@@ -3092,7 +3098,7 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Que mettre dans son sac d'évacuation ?
+## Checklist du sac d’évacuation : que cocher avant de partir ?
 URL : https://tousprets.fr/checklist-sac-evacuation.html · Rubrique : Kit d’urgence 72 h · Mis à jour : 2026-12-23
 
 Dans un sac d’évacuation, mettez vos médicaments et ordonnances, les copies de vos papiers, de l’argent liquide, une lampe, une radio, votre téléphone et son chargeur, de l’eau pour la route (au moins 1,5 L par personne), des aliments sans cuisson et des vêtements chauds. Un sac léger par personne, près de la porte.
@@ -3172,6 +3178,8 @@ Les cases cochées sont gardées sur cet appareil uniquement : rien n'est envoy�
 - Laisse, cage de transport, nourriture et carnet de santé de l'animal
 
 - Appareil auditif, piles, fauteuil ou canne si besoin
+
+Cette page est la liste à cocher. Pour choisir, ranger ou acheter le sac, lisez comment préparer un sac de secours.
 
 ### Questions fréquentes
 
@@ -5975,6 +5983,8 @@ Selon Météo-France, la surcote marine lors de Xynthia a été de l'ordre de 1,
 
 Des digues ont cédé ou ont été franchies par la mer. Les logements sans étage situés dans les zones basses étaient particulièrement dangereux. La vigilance vagues-submersion a été mise en place par Météo-France le 3 octobre 2011 ; ce point doit être confirmé sur le site officiel Météo-France.
 
+Cette page part de la tempête Xynthia, en métropole. Outre-mer, lisez comment se protéger de la houle cyclonique.
+
 ### Identifier les zones exposées à la submersion marine
 
 - Habitations situées en dessous ou à proximité du niveau des plus hautes mers.
@@ -8553,6 +8563,8 @@ Plus de carte, d’internet ou de téléphone | Radio à piles, espèces, SMS co
 
 Tout est touché : courant, eau, paiements | Mettez le foyer en sécurité et au chaud. | Cyberattaque massive, heure par heure
 
+Un message réclame une rançon sur votre écran ? Suivez les 10 réflexes face à un rançongiciel.
+
 ### Comment gérer une cyberattaque : avant, pendant, après ?
 
 La gestion d’une cyberattaque tient en trois temps : préparer ses sauvegardes et ses contacts, limiter les dégâts le jour même, puis remettre en état sans effacer les preuves.
@@ -10430,7 +10442,7 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Ransomware ou piratage : que faire immédiatement ?
+## Ransomware (rançongiciel) ou piratage : que faire tout de suite ?
 URL : https://tousprets.fr/cyberattaque-particulier-premiers-reflexes.html · Rubrique : Risques technologiques et menaces · Mis à jour : 2026-12-24
 
 En cas de ransomware (rançongiciel), débranchez l’appareil d’Internet et du réseau, isolez vos sauvegardes et ne payez pas la rançon. Conservez les preuves, demandez de l’aide sur 17cyber.gouv.fr et déposez plainte avant toute réinstallation. Pour un compte piraté ou une fraude bancaire, sécurisez la messagerie et appelez votre banque.
@@ -10488,6 +10500,8 @@ Scénario complet : la cyberattaque massive
 - Consultez 17cyber.gouv.fr.
 
 - Déposez plainte et faites sécuriser vos appareils.
+
+Cette page traite de votre appareil ou de vos comptes. Si des services sont paralysés autour de vous, lisez que faire en cas de cyberattaque.
 
 ### Que faire en cas d’attaque de ransomware (rançongiciel) ?
 
@@ -11718,6 +11732,8 @@ Mis à jour le 23 décembre 2026 Sources : SGDSN ; ministère de la Santé
 
 Guide complet : que faire en cas de cyberattaque et, si vos fichiers sont bloqués, que faire face à un ransomware.
 
+Une panne vous prive de chauffage ou d’un appareil médical ? Voyez les dangers pour la vie et la santé.
+
 ### Qui contacter ?
 
 - 17Cyber (cybermalveillance.gouv.fr) : assistance aux victimes, diagnostic et mise en relation.
@@ -12629,7 +12645,7 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Coupure d'électricité : que faire ?
+## Coupure d’électricité chez vous ou dans le quartier : que faire ?
 URL : https://tousprets.fr/coupure-electricite-que-faire.html · Rubrique : Pannes et coupures · Mis à jour : 2026-12-24
 
 En cas de coupure d'électricité : vérifiez le disjoncteur et vos voisins, éclairez-vous à la lampe à piles (pas de bougie), gardez frigo et congélateur fermés, écoutez une radio à piles, débranchez les appareils sensibles et n'utilisez jamais de groupe électrogène ni de barbecue à l'intérieur, ni de chauffage d'appoint à combustion en continu. Visez 72 heures d'autonomie ; danger immédiat : 112.
@@ -12687,6 +12703,8 @@ Le kit de survie recommandé par le gouvernement sert justement à tenir 72 heur
 - Remplir des contenants d'eau potable
 
 - Laisser un point lumineux allumé pour repérer le retour du courant
+
+La coupure touche toute une région ou tout le pays ? Lisez que faire pendant un black-out.
 
 ### Si la coupure dure plus de 4 heures
 
@@ -13011,6 +13029,8 @@ Pour redémarrer, les exploitants s'appuient sur des centrales dotées d'une fon
 
 Quand téléphone et internet tombent, les radioamateurs des ADRASEC assurent des liaisons pour le préfet. Radioamateurs, ADRASEC, CB et talkies-walkies : ce qu’il faut savoir.
 
+Seul votre logement ou votre quartier est touché ? Voyez que faire en cas de coupure d’électricité.
+
 ### Un black-out peut-il arriver en France ?
 
 C'est rare, mais possible. RTE, le gestionnaire du réseau de transport d'électricité, l'écrit lui-même : « aucun expert du système électrique ne dira qu'un black-out est impossible ».
@@ -13226,6 +13246,8 @@ Cette chronologie constitue un exemple d’organisation domestique. Elle ne pré
 - Observez si la panne semble concerner également les logements voisins, sans manipuler les installations collectives.
 
 En cas de détresse médicale, appelez le 15 ou le 112 si un réseau est disponible. Ne retardez jamais une demande d’assistance médicale pour poursuivre les autres étapes de préparation.
+
+La coupure dépasse une journée ? Voyez les besoins jour par jour quand le black-out dure.
 
 ### De 10 minutes à 1 heure : s’informer et préserver les communications
 
@@ -14953,6 +14975,8 @@ Incendie | Fumée, flamme, odeur de brûlé | S’éloigner, fermer les portes, 
 Eau ou aliment douteux | Consigne de ne pas boire, chaîne du froid rompue | Eau en bouteille ; jeter le produit sans le goûter
 
 Numéros à noter sur papier : 15 (Samu), 18 (pompiers), 112 (urgences), 114 par SMS si vous ne pouvez pas parler ou entendre.
+
+Pour l’argent, les données et les démarches, lisez les conséquences des cyberattaques.
 
 ### Les 8 vrais dangers pour la vie et la santé
 
@@ -16842,7 +16866,7 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## De quoi a-t-on besoin heure par heure et jour par jour pendant un black-out ?
+## De quoi a-t-on besoin quand un black-out dure plusieurs jours ?
 URL : https://tousprets.fr/black-out-besoins-heure-par-heure-jour-par-jour.html · Rubrique : Pannes et coupures · Mis à jour : 2026-12-24
 
 Lors d'un black-out, les besoins évoluent avec la durée de la panne. Les premières heures exigent de sécuriser le logement, les soins et les communications. Ensuite, l'eau potable, la température intérieure, l'alimentation, l'hygiène et l'autonomie énergétique deviennent déterminantes. Au-delà de 72 heures, l'accès aux ravitaillements, aux soins et aux solutions d'hébergement prend une importance croissante, selon les conditions locales.
@@ -16904,6 +16928,8 @@ Hygiène | Vérifier eau et sanitaires. | Préserver les moyens de lavage des ma
 Psychologie | Comprendre la situation et rassurer les proches. | Limiter les rumeurs. | Préserver le sommeil et les routines. | Prévenir l'isolement et l'épuisement. | Maintenir le lien social et accéder aux soutiens.
 
 Attention : aucune échéance de ce tableau ne justifie d'attendre avant de traiter une urgence médicale, une intoxication, une température dangereuse ou un manque d'eau potable.
+
+Le courant vient d’être coupé ? Commencez par les gestes des premières 24 heures.
 
 ### De 0 à 2 heures : sécuriser les personnes et le logement
 
@@ -20101,6 +20127,8 @@ Une obstruction totale se manifeste notamment par une incapacité à parler, à 
 
 Une obstruction totale constitue une urgence vitale. Le manque d'oxygène peut rapidement entraîner une perte de connaissance puis un arrêt cardiaque. N'attendez pas l'apparition de tous les symptômes pour intervenir.
 
+La victime a moins d’un an ? Les gestes changent : suivez les gestes pour un bébé qui s’étouffe.
+
 ### Comment pratiquer les claques dans le dos ?
 
 Lorsque la personne consciente ne peut plus tousser efficacement, commencez immédiatement les manœuvres de désobstruction. Demandez simultanément à un témoin de contacter les secours. Si vous êtes seul, commencez immédiatement les manœuvres de désobstruction et utilisez, dès que possible, le haut-parleur de votre téléphone pour obtenir l'assistance du service d'urgence.
@@ -20685,7 +20713,7 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Comment prévenir une noyade et que faire face à une personne en difficulté dans l'eau ?
+## Noyade : comment réagir et comment la prévenir ?
 URL : https://tousprets.fr/noyade-prevention-premiers-secours.html · Rubrique : Gestes de premiers secours · Mis à jour : 2026-12-24
 
 La noyade peut survenir en quelques instants, y compris en eau peu profonde et sous surveillance proche. Prévenir passe par la surveillance active des enfants, des équipements de piscine conformes et le respect des consignes de baignade. En cas d'accident, alertez les secours sans vous mettre en danger. Ces repères ne remplacent pas une formation pratique.
@@ -20731,6 +20759,8 @@ Les jeunes enfants peuvent se noyer rapidement et sans bruit. La surveillance do
 - Faites apprendre la natation le plus tôt possible : bébé nageur jusqu'à 3 ans, aisance aquatique de 4 à 6 ans, apprentissage de la nage à partir de 6 ans.
 
 - Faites évaluer votre niveau et celui de vos enfants par un maître-nageur.
+
+Vous avez une piscine à la maison ? Lisez comment sécuriser la piscine pour un enfant.
 
 ### Piscines privées : les dispositifs de sécurité obligatoires
 
@@ -34962,6 +34992,8 @@ Une obstruction grave peut se manifester par les signes suivants :
 
 N'attendez pas que les lèvres deviennent bleues pour intervenir. L'apparition soudaine de difficultés respiratoires après l'ingestion d'un aliment ou d'un objet impose une réaction rapide.
 
+La victime a plus d’un an ? Suivez les gestes pour un adulte ou un enfant qui s’étouffe.
+
 ### Pratiquer les claques dans le dos du nourrisson
 
 Lorsque le bébé est conscient mais ne peut plus respirer ou tousser efficacement, commencez par des claques dorsales. Cette manœuvre vise à expulser l'élément qui bloque la circulation de l'air.
@@ -35132,6 +35164,8 @@ Les recommandations françaises publiées en 2022 par la Société de toxicologi
 Ce délai ne constitue pas une période pendant laquelle il serait possible d'attendre sans danger.
 
 Même une pile usagée ou une ingestion simplement suspectée nécessite une réaction immédiate. N'attendez pas l'apparition de douleurs ou de difficultés à avaler.
+
+Pour une pièce, un jouet ou un autre objet, lisez que faire quand un enfant avale un objet.
 
 ### Les gestes immédiats après l'ingestion d'une pile bouton
 
@@ -36190,7 +36224,7 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Que faire si mon enfant a avalé un objet ?
+## Mon enfant a avalé une pièce ou un jouet : que faire ?
 URL : https://tousprets.fr/enfant-avale-objet-corps-etranger.html · Rubrique : Bébés et enfants · Mis à jour : 2026-12-23
 
 Si votre enfant avale un objet, identifiez sa nature et contactez rapidement un professionnel de santé. Ne provoquez pas de vomissement et ne tentez pas de faire descendre l’objet avec des aliments. Une pile bouton, un aimant, un objet coupant ou une difficulté à respirer ou à avaler nécessitent une prise en charge urgente, même en l’absence de douleur.
@@ -36234,6 +36268,8 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 - Vérifiez si plusieurs objets ont disparu.
 
 Transmettez ces informations au professionnel de santé.
+
+Il peut s’agir d’une pile plate ou d’un aimant ? C’est plus urgent : voyez pile bouton ou aimant avalé.
 
 ### Quels gestes faut-il éviter ?
 
@@ -36572,7 +36608,7 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Piscine : comment éviter la noyade des enfants ?
+## Piscine à la maison : comment éviter la noyade des enfants ?
 URL : https://tousprets.fr/piscine-securite-enfant-prevention-noyade.html · Rubrique : Bébés et enfants · Mis à jour : 2026-12-16
 
 Avant d’ouvrir l’accès à la piscine, désignez pour chaque jeune enfant un adulte chargé de le surveiller sans interruption. Restez avec lui au bord du bassin et entrez dans l’eau avec lui. Après la baignade, retirez les jouets et rétablissez la protection. En cas de noyade, alertez immédiatement le 112.
@@ -36612,6 +36648,8 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 Demandez à la personne qui connaît l’installation de vous montrer comment fermer la barrière, utiliser la couverture de sécurité ou remettre l’alarme en service. Essayez la fermeture avant la baignade pour pouvoir la reproduire ensuite. Si vous ne parvenez pas à rétablir la protection, maintenez les enfants sous surveillance directe et empêchez leur accès à la piscine.
 
 Repérez une perche et une bouée utilisables depuis le bord. Gardez un téléphone disponible pour alerter les secours. Dans une location, assurez-vous que l’adulte chargé de donner l’alerte connaît l’adresse du lieu et sait indiquer comment atteindre le jardin. Un téléphone posé à proximité sert à demander de l’aide sans devoir quitter le bassin.
+
+Cette page concerne la piscine à la maison. Pour la mer, la rivière ou les gestes de secours, lisez comment réagir face à une noyade.
 
 ### Comment se répartir la surveillance entre adultes ?
 
@@ -45239,7 +45277,7 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Comment savoir si un appareil ou un équipement fait l’objet d’un rappel pour danger ?
+## Appareil ou jouet rappelé : comment vérifier sur RappelConso ?
 URL : https://tousprets.fr/rappel-produit-dangereux-rappelconso.html · Rubrique : Sécurité de la maison · Mis à jour : 2026-12-17
 
 Consultez le site officiel RappelConso (rappel.conso.gouv.fr), qui recense les rappels de produits vendus en France, en cherchant la marque, le modèle et le numéro de lot. Complétez par Safety Gate, le système d’alerte européen. Si votre produit est concerné, cessez de l’utiliser, isolez-le et suivez l’avis de rappel : remboursement, échange ou réparation.
@@ -45275,6 +45313,8 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 - Safety Gate (Commission européenne) : système d’alerte rapide de l’Union européenne pour les produits non alimentaires dangereux, avec une publication hebdomadaire.
 
 - ANSM (ansm.sante.fr) : médicaments et dispositifs médicaux (tensiomètre, lecteur de glycémie…), qui ne relèvent pas de RappelConso.
+
+Vous êtes malade après un repas ? Lisez plutôt que faire en cas d’intoxication alimentaire.
 
 ### Que faire immédiatement si votre produit est rappelé ?
 
@@ -46706,7 +46746,7 @@ Départ des occupants de votre domicile | Au moins 24 heures après la mise en d
 
 Départ des occupants d’un autre logement | Au moins 7 jours après la mise en demeure.
 
-Ils ne partent pas | Le préfet fait évacuer le logement par la force publique, sans attendre.
+Ils ne partent pas | Le préfet fait évacuer le logement par la force publique, sans attendre, sauf si vous vous y opposez.
 
 ### Le préfet refuse : que faire ?
 
@@ -48153,7 +48193,7 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Comment se laver efficacement les mains lorsque l'eau courante est indisponible ?
+## Comment se laver les mains sans eau courante ?
 URL : https://tousprets.fr/lavage-mains-hygiene-sans-eau-courante.html · Rubrique : Eau potable et hygiène · Mis à jour : 2026-12-24
 
 En cas de coupure d'eau, organisez un point de lavage avec une réserve d'eau propre, du savon et un récipient de récupération. Une solution hydroalcoolique peut être utilisée sur des mains non souillées. Maintenir une bonne hygiène des mains contribue à prévenir les infections digestives, respiratoires et cutanées.
@@ -48213,6 +48253,8 @@ Le nettoyage des mains doit notamment être réalisé :
 Les personnes fragiles, les nourrissons et les personnes immunodéprimées peuvent présenter une vulnérabilité particulière aux infections.
 
 Une économie d'eau ne doit pas conduire à supprimer les lavages indispensables. La prévention des infections contribue également à préserver les capacités de soins du foyer pendant une situation de crise.
+
+Cette page concerne les mains. Pour la toilette du corps, lisez comment se laver sans douche.
 
 ### Organiser un point de lavage avec une quantité limitée d'eau
 
@@ -48710,7 +48752,7 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Comment gérer les déchets ménagers lorsque la collecte des poubelles est interrompue ?
+## Poubelles non ramassées : que faire de ses déchets ?
 URL : https://tousprets.fr/dechets-menagers-interruption-collecte.html · Rubrique : Eau potable et hygiène · Mis à jour : 2026-12-24
 
 Lorsque la collecte des déchets est interrompue, réduisez leur production, maintenez le tri et stockez les ordures dans des contenants fermés, à l'écart des aliments. Ne brûlez pas vos déchets et ne les abandonnez pas dans l'espace public. Respectez les solutions temporaires de collecte organisées par votre commune.
@@ -48768,6 +48810,8 @@ Les déchets alimentaires et les protections d'hygiène souillées nécessitent 
 Une interruption de collecte ne justifie pas l'abandon des règles de tri et de protection sanitaire. Une organisation temporaire doit permettre de limiter l'exposition des occupants, tout en attendant le rétablissement du service.
 
 Les consignes communales peuvent évoluer selon les capacités disponibles. Informez-vous régulièrement auprès de votre mairie ou du service compétent en matière de collecte des déchets.
+
+Vous devez garder vos sacs longtemps ? Voyez comment trier et stocker les déchets loin de la maison.
 
 ### Séparer les déchets selon leur nature et leur dangerosité
 
@@ -48895,7 +48939,7 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Comment trier et stocker ses déchets quand la collecte s'arrête en temps de crise ?
+## Comment trier ses déchets en 5 flux et où les stocker en crise ?
 URL : https://tousprets.fr/tri-dechets-crise-stockage-exterieur.html · Rubrique : Eau potable et hygiène · Mis à jour : 2026-12-24
 
 Séparez tout de suite vos déchets en cinq flux : organiques, emballages secs, verre, déchets dangereux et déchets d'hygiène souillés. Enfermez les déchets organiques égouttés dans un double sac bien fermé, rangé dans un bac à couvercle, à l'ombre et à l'écart de la maison, des réserves d'eau et du potager. Lavez-vous les mains après chaque manipulation et ne brûlez ni n'enterrez jamais vos ordures.
@@ -48943,6 +48987,8 @@ Dès que la collecte s'arrête pour plusieurs jours, préparez cinq contenants d
 - Déchets d'hygiène souillés : couches, protections, lingettes, litière, excréments si les toilettes sont hors service. Sacs épais et étanches, bien fermés.
 
 Les déchets alimentaires et ceux souillés par des selles sont les plus risqués pour la santé.
+
+La collecte vient seulement de s’arrêter ? Commencez par que faire quand les poubelles ne sont plus ramassées.
 
 ### Enfermer les déchets organiques en sac fermé
 
@@ -49406,7 +49452,7 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Comment se laver sans eau courante ?
+## Toilette sans douche : comment se laver le corps avec peu d’eau ?
 URL : https://tousprets.fr/hygiene-corporelle-sans-douche.html · Rubrique : Eau potable et hygiène · Mis à jour : 2026-12-23
 
 Pendant une coupure d’eau prolongée, une toilette au gant avec une bassine d’eau propre permet de maintenir une hygiène corporelle satisfaisante. Privilégiez le visage, les aisselles, les pieds et les parties intimes externes. Pour la toilette intime, servez-vous de votre main propre plutôt que du gant, qui garde les microbes.
@@ -49450,6 +49496,8 @@ Bon à savoir. Utilisez du savon doux et du linge propre, puis séchez soigneuse
 - Lingettes corporelles sans rinçage si nécessaire.
 
 L’OMS retient un repère humanitaire d’au moins 15 litres d’eau par personne et par jour pour couvrir les besoins essentiels, dont l’hygiène.
+
+Cette page concerne la toilette du corps. Pour les mains, voyez se laver les mains sans eau courante.
 
 ### Comment réaliser une toilette avec peu d’eau ?
 
@@ -50980,7 +51028,7 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Que faire en cas d'intoxication alimentaire ou de rappel de produit ?
+## Intoxication alimentaire : que faire et quand appeler le 15 ?
 URL : https://tousprets.fr/intoxication-alimentaire-rappel-produits.html · Rubrique : Stock alimentaire · Mis à jour : 2026-12-23
 
 Une intoxication alimentaire se manifeste le plus souvent par des nausées, des vomissements et de la diarrhée. Cette fiche rappelle les signes qui imposent de consulter ou d'appeler le 15, la conduite à tenir face à un produit rappelé et les précautions utiles pour une réserve alimentaire d'urgence.
@@ -51026,6 +51074,8 @@ Une intoxication alimentaire est provoquée par la consommation d'un aliment con
 - Fatigue et sensation de malaise.
 
 Plusieurs personnes ayant partagé le même repas et présentant les mêmes signes constituent un indice. Conservez, si possible, l'emballage et les restes de l'aliment suspect : ils peuvent aider les professionnels de santé.
+
+Un appareil, un jouet ou une batterie est rappelé ? Voyez comment vérifier un produit sur RappelConso.
 
 ### Quand consulter, quand appeler le 15 ou le centre antipoison
 
@@ -52925,7 +52975,7 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Batterie externe et station électrique : comprendre mAh et Wh
+## Batterie externe : que veulent dire les mAh et les Wh ?
 URL : https://tousprets.fr/batterie-externe-station-electrique.html · Rubrique : Énergie et chauffage · Mis à jour : 2026-12-08
 
 Une batterie externe stocke de l’énergie pour recharger un téléphone ou une radio. Les mAh indiquent une quantité de charge, les Wh une quantité d’énergie. Pour comparer deux modèles, regardez les Wh. Pour la sécurité, évitez la surchauffe et surveillez tout gonflement.
@@ -52967,6 +53017,8 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 Le mAh (milliampère-heure) mesure la charge électrique. Le Wh (watt-heure) mesure l’énergie réellement disponible. La conversion est simple : Wh = (mAh × V) / 1 000. Par exemple, une batterie de 10 000 mAh sous 3,7 V fournit environ 37 Wh.
 
 Deux batteries de même mAh peuvent avoir des Wh différents si leur tension interne diffère. Pour savoir combien de fois vous pourrez recharger un appareil, utilisez les Wh et l’efficacité de conversion, toujours inférieure à 100 %.
+
+Vous voulez savoir combien de temps elle alimentera un appareil ? Voyez le calcul d’autonomie d’une station électrique.
 
 ### Sécurité : les signes d’alerte à connaître
 
@@ -54470,6 +54522,8 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 Imaginez un réservoir d’eau. Les wattheures sont la quantité d’eau dans le réservoir. Les watts sont le débit du robinet.
 
 Une publicité qui annonce « 2 400 W » parle donc du débit. Elle ne dit pas combien de temps la batterie tient : cherchez le chiffre en Wh.
+
+Vous hésitez avant d’acheter ? Lisez comment comparer les mAh et les Wh.
 
 ### Le calcul en une ligne
 
@@ -57377,7 +57431,7 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Comment se protéger d'une submersion marine ou d'une houle cyclonique en outre-mer ?
+## Houle cyclonique et submersion marine en outre-mer : que faire ?
 URL : https://tousprets.fr/submersion-marine-houle-cyclonique.html · Rubrique : Outre-mer · Mis à jour : 2026-12-24
 
 En cas de vigilance vagues-submersion, éloignez-vous du littoral exposé, évitez les activités nautiques et respectez les interdictions de circulation. Si votre logement se trouve dans une zone menacée, préparez votre mise en sécurité selon les instructions des autorités. Une houle dangereuse peut atteindre les côtes même sans cyclone directement présent.
@@ -57419,6 +57473,8 @@ La submersion marine correspond à l'envahissement temporaire de zones côtière
 La houle cyclonique est constituée de vagues générées par un système tropical. Elle peut atteindre un territoire alors que le centre du cyclone se trouve encore à distance. Les vagues peuvent franchir des protections côtières et projeter de l'eau sur des routes ou des espaces habituellement accessibles.
 
 Le cyclone Garance, qui a frappé La Réunion le 28 février 2025, rappelle que les risques littoraux peuvent se combiner avec des vents violents, des précipitations importantes et des inondations. Les consignes doivent alors tenir compte de l'ensemble des phénomènes en cours.
+
+Cette page concerne l’outre-mer. En métropole, lisez que faire en cas de submersion pendant une tempête.
 
 ### Comment comprendre la vigilance vagues-submersion ?
 
@@ -60178,7 +60234,7 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Comment se protéger des violences conjugales ou familiales pendant une situation de crise ?
+## Violences conjugales ou familiales : qui appeler, comment se protéger ?
 URL : https://tousprets.fr/violences-conjugales-familiales-urgence.html · Rubrique : Alerte et information · Mis à jour : 2026-12-24
 
 Si vous subissez des violences conjugales ou familiales, votre sécurité et celle de vos enfants sont prioritaires. En cas de danger immédiat, appelez le 17 ou le 112, ou envoyez un SMS au 114 si vous ne pouvez pas parler. Le 3919 propose une écoute spécialisée et une orientation vers les dispositifs d'aide.
@@ -60239,6 +60295,8 @@ Les violences peuvent prendre différentes formes :
 Une personne peut subir des violences graves sans présenter de blessures physiques visibles. Les comportements de contrôle et les menaces doivent également être pris au sérieux.
 
 Aucune situation de couple, difficulté financière ou circonstance familiale ne justifie les violences. Vous pouvez solliciter une aide professionnelle, même si vous hésitez à qualifier les comportements que vous subissez.
+
+Vous envisagez de partir ? Suivez le guide pour préparer votre départ en sécurité.
 
 ### Que faire en cas de danger immédiat ?
 
@@ -63861,6 +63919,8 @@ Choisissez une ou plusieurs personnes sûres. Convenez avec elles d’un mot d�
 Rapprochez-vous d’une association, d’une assistante sociale ou d’une Maison des femmes. Vous n’avez pas besoin d’avoir pris une décision pour demander conseil.
 
 Si vous le pouvez, ouvrez un compte bancaire que l’auteur des violences ne connaît pas et gardez un peu d’argent liquide.
+
+Vous cherchez qui appeler ou comment aider un proche ? Voyez les numéros et protections contre les violences familiales.
 
 ### Que mettre dans le sac de départ ?
 
