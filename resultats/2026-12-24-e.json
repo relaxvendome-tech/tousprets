@@ -1,0 +1,664 @@
+{
+ "id": "2026-12-24-e",
+ "guides": {
+  "kit-de-survie-72h": {
+   "modele": "gemini-3.6-flash",
+   "sources": [
+    "https://www.georisques.gouv.fr/me-preparer-me-proteger/mon-kit-durgence-72h",
+    "https://www.ecologie.gouv.fr/dossiers/comprendre-risques-naturels-sen-proteger/preparer-son-kit-durgence-72-h"
+   ],
+   "titres": [
+    "Mon kit d’urgence 72H",
+    "Paramètres d'affichage"
+   ],
+   "trouvees": false,
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "combien-eau-stocker-par-personne": {
+   "modele": "gemini-3.5-flash",
+   "sources": [
+    "https://www.georisques.gouv.fr/me-preparer-me-proteger/mon-kit-durgence-72h",
+    "https://www.ecologie.gouv.fr/dossiers/comprendre-risques-naturels-sen-proteger/preparer-son-kit-durgence-72-h"
+   ],
+   "titres": [
+    "Mon kit d’urgence 72H",
+    "Paramètres d'affichage"
+   ],
+   "trouvees": false,
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "coupure-electricite-que-faire": {
+   "modele": "gemini-3-flash-preview",
+   "sources": [
+    "https://www.enedis.fr/reagir-coupure-de-courant"
+   ],
+   "titres": [
+    "Je n’ai plus d’électricité : les bons gestes à adopter"
+   ],
+   "trouvees": false,
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [
+    {
+     "passage_officiel": "Avant de commencer l’autodiagnostic de votre panne, avez-vous bien souscrit un contrat avec un fournisseur d’électricité ? Êtes-vous à jour de vos factures ?",
+     "ajout": "Avant toute démarche, vérifiez que vous disposez d'un contrat d'électricité actif et que vous êtes bien à jour dans le paiement de vos factures.",
+     "url": "https://www.enedis.fr/reagir-coupure-de-courant",
+     "contexte": "Je n’ai plus d’électricité : les bons gestes à adopter Trouvez en quelques clics la solution adaptée à votre panne d’électricité Avant de commencer l’autodiagnostic de votre panne, avez-vous bien souscrit un contrat avec un fournisseur d’électricité ? Êtes-vous à jour de vos factures ? Je commence l’autodiagnostic Quelques conseils en cas de coupure de courant dans votre logement : pour conserver vos aliments au frais, n’ouvrez pas la porte de votre réfrigérateur ou de votre congélateur, à moins que cela ne soit absolument nécessaire, pour votre sécurité, ne jamais utiliser d’appareils fonctionnant au charbon de bois ou au gaz dans votre logement (réchaud de camping…)."
+    }
+   ],
+   "questions": [
+    {
+     "question": "Comment être informé par SMS d'une coupure de courant ?",
+     "reponse": "Enedis vous informe par SMS des pannes réseau et des délais de rétablissement. Pensez à leur communiquer votre numéro de portable pour bénéficier de ce service.",
+     "passage_officiel": "Lors d’une coupure de courant imputable au réseau public de distribution, nous vous préviendrons de cette panne et du délai de rétablissement de l'électricité par SMS.",
+     "interet": 2,
+     "url": "https://www.enedis.fr/reagir-coupure-de-courant",
+     "contexte": "s capot. Contactez directement notre service d’urgence dépannage au 0972 675 0 + n° du département (appel non surtaxé) 24h/24 et 7j/7. A l'initiative d’Enedis, des travaux sur le réseau électrique peuvent être programmés. Vous serez informé de la date des travaux et de la durée de la coupure d'électricité par courrier, SMS ou e-mail. Aide et contact Lors d’une coupure de courant imputable au réseau public de distribution, nous vous préviendrons de cette panne et du délai de rétablissement de l'électricité par SMS. Pensez à nous communiquez votre numéro de téléphone portable pour être informé en temps réel ! Vous avez subi une coupure de courant imputable à une défaillance du réseau public de distribution géré par Enedis ? Si vous restez sans électricité au-delà de 5 heures, vous bénéficiez systématiquement du versement d’une somme forfaitaire de 2€ HT par kVA de puissance souscrite par t"
+    },
+    {
+     "question": "Comment être indemnisé pour un appareil endommagé par la coupure ?",
+     "reponse": "Faites une réclamation en ligne en précisant la date, l'heure et la nature des dommages. Joignez les factures d'achat, les devis de réparation et les certificats d'entretien.",
+     "passage_officiel": "Afin d’étudier votre demande, il est nécessaire de nous communiquer les informations suivantes : la date et heure du/des incident(s), la nature des dommages occasionnés par l’incident",
+     "interet": 3,
+     "url": "https://www.enedis.fr/reagir-coupure-de-courant",
+     "contexte": " par tranche de 5 heures consécutives de coupure d’électricité. Cette somme sera automatiquement versée par nos services à votre fournisseur d’électricité qui la reportera sur votre prochaine facture d’énergie. Votre matériel électrique a été endommagé suite à un évènement sur le réseau électrique ? Découvrez la marche à suivre pour être indemnisé. Afin d’étudier votre demande, il est nécessaire de nous communiquer les informations suivantes : la date et heure du/des incident(s), la nature des dommages occasionnés par l’incident, et si possible, leur montant estimé, la liste des matériels concernés et leurs factures d’achat, les certificats d’entretien, les devis de réparation des matériels et l’évaluation du préjudice. Faites votre demande/réclamation en ligne sur notre site Une question ? Consultez la rubrique Aide et contact rgba(147,201,14,1) Tension, attention : profitez de vos lois"
+    }
+   ]
+  },
+  "black-out-que-faire": {
+   "modele": "gemini-3.6-flash",
+   "sources": [
+    "https://www.enedis.fr/faq/coupure-de-courant/qui-appeler-en-cas-de-coupure-de-courant-generale",
+    "https://www.enedis.fr/faq/coupure-de-courant/coupure-de-courant-que-faire-quels-sont-les-bons-gestes",
+    "https://www.enedis.fr/faq/coupure-de-courant/comment-savoir-sil-y-une-coupure-de-courant-generale"
+   ],
+   "titres": [
+    "Qui appeler en cas de coupure de courant générale ?",
+    "Coupure de courant : que faire ? Quels sont les bons gestes à adopter ?",
+    "Comment savoir s'il y a une coupure de courant générale ?"
+   ],
+   "trouvees": true,
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": [
+    {
+     "question": "Qui appeler en cas de coupure de courant générale ?",
+     "reponse": "En cas de coupure générale, vous pouvez contacter votre fournisseur d'électricité au numéro figurant sur votre facture. Vous pouvez aussi appeler Enedis au 09 726 750 XX, en remplaçant XX par votre numéro de département.",
+     "passage_officiel": "En cas de coupure de courant générale, vous pouvez alors contacter votre fournisseur d’électricité en retrouvant le numéro de téléphone sur votre facture d’énergie. Vous pouvez également contacter Enedis",
+     "interet": 3,
+     "url": "https://www.enedis.fr/faq/coupure-de-courant/qui-appeler-en-cas-de-coupure-de-courant-generale",
+     "contexte": "Coupure de courant Qui appeler en cas de coupure de courant générale ? En cas de coupure de courant générale, vous pouvez alors contacter votre fournisseur d’électricité en retrouvant le numéro de téléphone sur votre facture d’énergie. Vous pouvez également contacter Enedis qui vous accompagnera dans votre démarche en composant le 09 726 750 XX (XX : correspond aux 2 chiffres de votre département). Vous n’avez plus d’électricité ? Identifiez rapidement l’origine de la coupure à l’aide de l’outil d’autodiagnostic en ligne Questions associées Comment éviter une coupure de cour"
+    }
+   ]
+  },
+  "fr-alert-que-faire": {
+   "modele": "gemini-3.6-flash",
+   "sources": [
+    "https://www.service-public.gouv.fr/particuliers/actualites/A15732",
+    "https://www.ille-et-vilaine.gouv.fr/Actions-de-l-Etat/Risques-naturels-et-technologiques/Risques-tous-resilients/La-culture-du-risque/Le-dispositif-FR-Alert/Resilience-Le-dispositif-FR-Alert"
+   ],
+   "titres": [
+    "FR-Alert : le nouveau dispositif d'alerte à la population française",
+    "Alerter et protéger : le dispositif FR-Alert"
+   ],
+   "trouvees": false,
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": [
+    {
+     "question": "Comment est notifiée la fin d'une alerte FR-Alert ?",
+     "reponse": "La fin d'une alerte fait l'objet d'une nouvelle notification sur votre téléphone mobile. L'information est aussi publiée sur le site internet et les réseaux sociaux de la préfecture.",
+     "passage_officiel": "La fin de l’alerte fera également l’objet de l’envoi d’une notification et d'une actualisation sur le site internet et les réseaux sociaux de la préfecture.",
+     "interet": 2,
+     "url": "https://www.ille-et-vilaine.gouv.fr/Actions-de-l-Etat/Risques-naturels-et-technologiques/Risques-tous-resilients/La-culture-du-risque/Le-dispositif-FR-Alert/Resilience-Le-dispositif-FR-Alert",
+     "contexte": "’alerte, des informations complémentaires relatives à l’évolution de la situation seront diffusées par ce même dispositif dans la même zone géographique ainsi que sur le site internet et les réseaux sociaux de la préfecture. Les précisions pourront porter sur : la nature du danger la zone géographique concernée les comportements à adopter etc. La fin de l’alerte fera également l’objet de l’envoi d’une notification et d'une actualisation sur le site internet et les réseaux sociaux de la préfecture. Les 4 étapes de l'activation du dispositif En cas de danger majeur, qu'il soit naturel, industriel, sanitaire ou terroriste, la chaîne d'activation du dispositif FR-Alert est le même. La rédaction du message par l'autorité compétente sur le portail d'alerte de l'État. La décision de l’utilisation de FR-Alert relève des préfets, mais peut s’exercer selon plusieurs modalités. L’autorité compétent"
+    }
+   ]
+  },
+  "canicule-que-faire": {
+   "modele": "gemini-3.6-flash",
+   "sources": [
+    "https://www.santepubliquefrance.fr/linfo-accessible-a-tous/canicule",
+    "https://www.croix-rouge.fr/dossiers/canicule"
+   ],
+   "titres": [
+    "Canicule",
+    "Canicule et vague de chaleur"
+   ],
+   "trouvees": true,
+   "ecartees": 2,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": [
+    {
+     "question": "Faut-il faire dormir un bébé torse nu en canicule ?",
+     "reponse": "Ne faites pas dormir un enfant torse nu pendant une canicule. Pour son sommeil, habillez-le d'un simple body ou d'un tee-shirt.",
+     "passage_officiel": "Pour dormir, l’idéal est de les vêtir d’un simple body ou d’un t-shirt, mais jamais torse nu.",
+     "interet": 2,
+     "url": "https://www.croix-rouge.fr/dossiers/canicule",
+     "contexte": "ment aux enfants de boire, par petites quantités, et de préférence des boissons non glacées. Ne pas hésiter non plus à leur proposer des fruits riches en eau comme le melon, la pastèque… des légumes et des yaourts. Évitez de sortir entre midi et 16 heures, n’oubliez pas de leur mettre un chapeau, des lunettes de soleil et de la crème solaire. Pour dormir, l’idéal est de les vêtir d’un simple body ou d’un t-shirt, mais jamais torse nu. Les femmes enceintes doivent se protéger au mieux des très fortes chaleurs, car elles augmentent le risque d’accouchement prématuré. Pourquoi ne faut-il jamais laisser un enfant dans une voiture ? Alors même que la température extérieure vous paraît tempérée, par exemple autour de 20°C, sachez qu’elle peut monter jusqu'à 45°C en moins d'une demi-heure dans une voiture fermée. Et si la température extérieure est élevée, elle grimpera encore plus vite à l'int"
+    }
+   ]
+  },
+  "inondation-que-faire": {
+   "modele": "gemini-3-flash-preview",
+   "sources": [
+    "https://www.georisques.gouv.fr/me-preparer-me-proteger/que-faire-en-cas-d-inondation",
+    "https://www.santepubliquefrance.fr/docs/affiche/en-cas-dinondation",
+    "https://www.georisques.gouv.fr/me-preparer-me-proteger/que-faire-en-cas-d-inondation"
+   ],
+   "titres": [
+    "Que faire en cas d'INONDATION ?",
+    "En cas d'inondation",
+    "Que faire en cas d'INONDATION ?"
+   ],
+   "trouvees": true,
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "tempete-que-faire": {
+   "modele": "gemini-3.6-flash",
+   "sources": [
+    "https://www.pompiers.fr/tempete/",
+    "https://www.georisques.gouv.fr/glossaire/tempete",
+    "https://vigilance.meteofrance.fr/fr/consequences-et-conseils-en-cas-de-vigilance-orange"
+   ],
+   "titres": [
+    "Tempête",
+    "Tempête",
+    "Conseils en cas de Vigilance orange"
+   ],
+   "trouvees": true,
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [
+    {
+     "passage_officiel": "Respecter les consignes d’utilisation des chauffages d’appoint pour éviter l’intoxication au monoxyde de carbone.",
+     "ajout": "Respectez impérativement les consignes d'utilisation des chauffages d'appoint pour éviter tout risque d'intoxication au monoxyde de carbone.",
+     "url": "https://www.pompiers.fr/tempete/",
+     "contexte": "es eaux l’oblige ; Fermer les portes, les fenêtres et les volets ; Ne jamais prendre la voiture même pour récupérer les enfants à l’école. Ils seront pris en charge par les professeurs ; Ecouter les consignes des secours et des autorités ; Débrancher les appareils électriques ; Eviter de téléphoner pour laisser les lignes disponibles pour les secours ; Respecter les consignes d’utilisation des chauffages d’appoint pour éviter l’intoxication au monoxyde de carbone. Comment réagir en tant que témoin d’un accident provoqué par la tempête ? Durant une tempête, les arbres sont menacés. Il est donc probable que des arbres chutent sur la voie publique, sur les habitations, les voitures, etc. Si un arbre s’abat sur une voiture occupée, il faut porter secours aux occupants et ce sans mettre sa propre vie en danger. Se diriger vers la voiture en question seulement si aucun autre arbre menace de to"
+    }
+   ],
+   "questions": [
+    {
+     "question": "À partir de quelle vitesse de vent parle-t-on de tempête ?",
+     "reponse": "On parle de tempête dès que la vitesse des vents dépasse 89 km/h. Cela correspond à 48 nœuds ou au degré 10 de l'échelle de Beaufort.",
+     "passage_officiel": "On parle de tempête lorsque les vents dépassent 89 km/h (soit 48 nœuds – degré 10 de l'échelle de Beaufort).",
+     "interet": 3,
+     "url": "https://www.georisques.gouv.fr/glossaire/tempete",
+     "contexte": "finition Une tempête correspond à l'évolution d'une perturbation atmosphérique, ou dépression, pouvant s'étendre sur une largeur atteignant 2 000 km et le long de laquelle sont confrontées deux masses d'air aux caractéristiques distinctes (température, teneur en eau). De cette confrontation naissent notamment des vents pouvant être très violents. On parle de tempête lorsque les vents dépassent 89 km/h (soit 48 nœuds  degré 10 de l'échelle de Beaufort). Haut de page"
+    },
+    {
+     "question": "Peut-on utiliser l'eau du robinet après une tempête ?",
+     "reponse": "Après une tempête, vous ne devez pas utiliser l'eau du robinet avant que le réseau d'eau n'ait été désinfecté.",
+     "passage_officiel": "Ne pas utiliser l’eau du robinet avant que le réseau soit désinfecté.",
+     "interet": 2,
+     "url": "https://www.pompiers.fr/tempete/",
+     "contexte": " attention à la possible montée des eaux ; S’éloigner des points dangereux ; Ne jamais toucher les câbles ou fils électriques rompus ou à terre ; Evaluer les dégâts : cheminées et toitures endommagées, arbres menaçants, etc. ; Faire appel à des professionnels qualifiés pour réparer les dégâts ; Couper les branches d’arbres qui risquent de tomber ; Ne pas utiliser l’eau du robinet avant que le réseau soit désinfecté. jouez à www.sauvequiveut.fr"
+    }
+   ]
+  },
+  "accident-nucleaire-iode": {
+   "modele": "gemini-3.6-flash",
+   "sources": [
+    "https://www.georisques.gouv.fr/me-preparer-me-proteger/que-faire-en-cas-d-accident-nucleaire",
+    "https://www.santepubliquefrance.fr/docs/article/enquete-devaluation-de-la-mise-a-disposition-des-comprimes-diode-aux-personnes-0"
+   ],
+   "titres": [
+    "Que faire en cas d'ACCIDENT NUCLÉAIRE ?",
+    "Enquête d'évaluation de la mise à disposition des comprimés d'iode aux personnes vivant à proximité du Centre nucléaire de production d'élec"
+   ],
+   "trouvees": true,
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "cyberattaque-que-faire": {
+   "modele": "gemini-3.6-flash",
+   "sources": [
+    "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/rancongiciel-ransomware-particuliers",
+    "https://www.cybermalveillance.gouv.fr/medias/2026/03/CP-RA2026.pdf",
+    "https://www.banque-france.fr/fr/publications-et-statistiques/publications/rapport-de-lobservatoire-de-la-securite-des-moyens-de-paiement-2025"
+   ],
+   "titres": [
+    "Se connecter à mon espace",
+    "",
+    "Rapport de l'Observatoire de la sécurité des moyens de paiement 2025"
+   ],
+   "trouvees": false,
+   "ecartees": 1,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": [
+    {
+     "question": "Quel numéro contacter pour un accompagnement gratuit d'aide aux victimes ?",
+     "reponse": "Vous pouvez contacter le 116 006 pour bénéficier d'un accompagnement gratuit par une association de France Victimes. Ce service du ministère de la Justice est gratuit et ouvert tous les jours de 9h à 19h.",
+     "passage_officiel": "Si vous êtes un particulier, vous pouvez être accompagné gratuitement dans cette démarche par une association de France Victimes au 116 006 (appel et service gratuits)",
+     "interet": 2,
+     "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/rancongiciel-ransomware-particuliers",
+     "contexte": "lainte en parallèle de la résolution technique de votre incident, déposez plainte au commissariat de police ou à la brigade de gendarmerie dont vous dépendez. Vous pouvez également adresser votre plainte par écrit au procureur de la République du tribunal judiciaire dont vous dépendez en fournissant toutes les preuves en votre possession. Si vous êtes un particulier, vous pouvez être accompagné gratuitement dans cette démarche par une association de France Victimes au 116 006 (appel et service gratuits), numéro d’aide aux victimes du ministère de la Justice. Service ouvert 7 jours sur 7 de 9h à 19h. Faites-vous, au besoin, assister par un avocat spécialisé. Il est important de garder à l’esprit que le dépôt de plainte doit intervenir avant la réinstallation des appareils touchés, de manière à conserver les preuves techniques de l’incident et pouvoir les fournir aux enquêteurs. Identifiez"
+    }
+   ]
+  },
+  "purifier-eau-pastilles-filtre": {
+   "modele": "gemini-3.6-flash",
+   "sources": [
+    "https://www.santepubliquefrance.fr/pollution-et-sante/eau"
+   ],
+   "titres": [
+    "Eau"
+   ],
+   "trouvees": true,
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "feu-de-foret-que-faire": {
+   "modele": "gemini-3.6-flash",
+   "sources": [
+    "https://www.georisques.gouv.fr/me-preparer-me-proteger/que-faire-en-cas-de-feu-de-foret",
+    "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/feu-foret-france-comment-s-informer-se-proteger-et-agir"
+   ],
+   "titres": [
+    "Que faire en cas de FEU DE FORÊT ?",
+    "Feu de forêt en France : comment s’informer, se protéger et agir ?"
+   ],
+   "trouvees": true,
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [
+    {
+     "passage_officiel": "limitez vos appels téléphoniques afin de préserver les réseaux d'urgence ;",
+     "ajout": "Limitez vos appels téléphoniques afin de préserver les réseaux d'urgence et faciliter l'accès des secours.",
+     "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/feu-foret-france-comment-s-informer-se-proteger-et-agir",
+     "contexte": "forêt ? Si un incendie se déclare près de chez vous : mettez-vous à l'abri dans un bâtiment en dur si aucune évacuation n'a été ordonnée ; ne prenez pas votre véhicule pour quitter les lieux sans consigne officielle ; fermez les portes, les fenêtres, les volets et les aérations ; laissez les accès dégagés pour faciliter l'intervention des secours ; limitez vos appels téléphoniques afin de préserver les réseaux d'urgence ; n'évacuez votre domicile que sur ordre des autorités. Retrouvez l'ensemble des recommandations sur les sites de Géorisques et du ministère chargé de la Transition écologique Comment se déroule une évacuation ? Si une évacuation est décidée, suivez les consignes publiées par : votre préfecture ; votre mairie ; les forces de sécurité et les secours présents sur le terrain ; les messages FR-Alert. Les points de rassemblement, les itinéraires à emprunter et les centres d'ac"
+    }
+   ],
+   "questions": [
+    {
+     "question": "Que faire si votre logement est cambriolé après une évacuation ?",
+     "reponse": "Appelez immédiatement le 17 et ne touchez à rien. Photographiez les lieux et les dommages, déposez plainte puis prévenez rapidement votre assurance.",
+     "passage_officiel": "Si votre logement a été cambriolé ou dégradé suite à une évacuation : appelez immédiatement le 17 ; ne touchez à rien ;",
+     "interet": 2,
+     "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/feu-foret-france-comment-s-informer-se-proteger-et-agir",
+     "contexte": "z vos déplacements à l'extérieur ; gardez portes et fenêtres fermées, si cela est recommandé ; évitez les efforts physiques en extérieur ; suivez les consignes des autorités sanitaires. Les recommandations détaillées sont disponibles sur le site du ministère chargé de la Santé Que faire si vous découvrez un vol ou des dégradations à votre retour ? Si votre logement a été cambriolé ou dégradé suite à une évacuation : appelez immédiatement le 17 ; ne touchez à rien ; photographiez les lieux et les dommages ; déposez une plainte auprès d'un commissariat de police ou d'une gendarmerie : - en prenant rendez-vous - en vous y rendant directement - en effectuant la démarche plainte en ligne lorsque votre situation le permet. déclarez rapidement le sinistre à votre assurance conformément à votre contrat. Consultez notre fiche pratique si vous êtes victime d'un cambriolage Attention aux arnaques a"
+    },
+    {
+     "question": "Comment proposer son aide après un incendie de forêt ?",
+     "reponse": "Ne vous rendez pas spontanément sur place. Vous pouvez consulter Jeveuxaider.gouv.fr pour le bénévolat, vous rapprocher de votre mairie ou donner votre sang.",
+     "passage_officiel": "Consultez les demandes sur la plateforme Jeveuxaider.gouv.fr , qui coordonne le bénévolat.",
+     "interet": 2,
+     "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/feu-foret-france-comment-s-informer-se-proteger-et-agir",
+     "contexte": "que. Contactez votre mairie ou le Centre communal d'action sociale (CCAS). Si votre logement ou vos biens ont été endommagés, prévenez rapidement votre assureur. La solidarité est essentielle, mais elle doit s'organiser pour ne pas gêner les secours. Ne vous rendez jamais spontanément dans une zone sinistrée. Si vous souhaitez apporter votre aide : Consultez les demandes sur la plateforme Jeveuxaider.gouv.fr , qui coordonne le bénévolat. Rapprochez-vous de votre mairie, si elle met en place un dispositif d'entraide. Donnez votre sang lorsqu'un appel est lancé par l' Établissement français du sang (EFS). Sur le même sujet FR-Alert et sac d'urgence : pour réagir face à un feu de forêt Feu de forêt btopofpage#resetFocus\">Haut de page J'ai besoin d'aide"
+    }
+   ]
+  },
+  "groupe-electrogene-securite": {
+   "modele": "gemini-3.6-flash",
+   "sources": [
+    "https://www.inc-conso.fr/content/comment-eviter-une-intoxication-au-monoxyde-de-carbone",
+    "https://www.santepubliquefrance.fr/presse/comment-eviter-les-intoxications-au-monoxyde-de-carbone-en-hiver"
+   ],
+   "titres": [
+    "Comment éviter une intoxication au monoxyde de carbone ?",
+    "Comment éviter les intoxications au monoxyde de carbone en hiver ?"
+   ],
+   "trouvees": true,
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": [
+    {
+     "question": "Combien de personnes sont intoxiquées au monoxyde de carbone chaque année ?",
+     "reponse": "Sachez qu'en France, environ 3 000 personnes sont intoxiquées au monoxyde de carbone chaque année. Plus d'une centaine d'entre elles en meurent.",
+     "passage_officiel": "Chaque année, environ 3 000 personnes sont intoxiquées en France, et plus d’une centaine en meurent.",
+     "interet": 1,
+     "url": "https://www.inc-conso.fr/content/comment-eviter-une-intoxication-au-monoxyde-de-carbone",
+     "contexte": "ez d’oxygène pour brûler totalement. C’est notamment le cas avec les chaudières, les chauffe-eaux, les cheminées mal entretenues… mais aussi les appareils mobiles comme les chauffages d’appoint, les barbecues, les braseros ou même les groupes électrogènes. Vous vous demandez sûrement si les intoxications sont fréquentes ? Et bien plus qu’on ne le pense : chaque année, environ 3 000 personnes sont intoxiquées en France, et plus d’une centaine en meurent. Alors, quels sont les symptômes et que faire si cela arrive ? Décryptage avec le docteur Jérôme LANGRAND du centre antipoison de Paris. Les symptômes à surveiller sont : maux de tête, fatigue, nausées, vertiges… Ces signes doivent alerter, surtout si plusieurs personnes les ressentent en même temps. Si cela se produit, c’est une urgence : aérer immédiatement, arrêter tous les appareils, évacuer la pièce et appeler les secours : 15, 18 ou "
+    },
+    {
+     "question": "Combien de temps faut-il aérer son logement par jour ?",
+     "reponse": "Vous devez aérer votre logement au moins 10 minutes tous les jours, même lorsqu'il fait froid. Pensez aussi à maintenir vos systèmes de ventilation en bon état.",
+     "passage_officiel": "tous les jours, même quand il fait froid, aérer au moins 10 minutes votre logement ;",
+     "interet": 2,
+     "url": "https://www.santepubliquefrance.fr/presse/comment-eviter-les-intoxications-au-monoxyde-de-carbone-en-hiver",
+     "contexte": "rbone (CO). Les intoxications au monoxyde de carbone peuvent concerner tout le monde. Afin de limiter les risques, adoptez les bons gestes : avant l'hiver, faites systématiquement vérifier et entretenir les installations de chauffage et de production d'eau chaude, ainsi que les conduits de fumée (ramonage mécanique) par un professionnel qualifié ; tous les jours, même quand il fait froid, aérer au moins 10 minutes votre logement ; maintenez vos systèmes de ventilation en bon état de fonctionnement et n'obstruez jamais les entrées et sorties d'air ; respectez systématiquement les consignes d'utilisation des appareils à combustion indiquées par le fabricant : ne jamais faire fonctionner les chauffages d'appoint en continu ; placer impérativement les groupes électrogènes à l'extérieur des bâtiments ; ne jamais utiliser pour se chauffer des appareils non destinés à cet usage : cuisinière, br"
+    }
+   ]
+  },
+  "seisme-que-faire": {
+   "modele": "gemini-3.6-flash",
+   "sources": [
+    "https://www.georisques.gouv.fr/me-preparer-me-proteger/que-faire-en-cas-de-seisme"
+   ],
+   "titres": [
+    "Que faire en cas de SÉISME ?"
+   ],
+   "trouvees": false,
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "vague-de-froid-que-faire": {
+   "modele": "gemini-3.5-flash",
+   "sources": [
+    "https://www.santepubliquefrance.fr/les-actualites/vague-de-froid-en-france-quels-sont-les-comportements-a-adopter",
+    "https://www.santepubliquefrance.fr/les-actualites/vague-de-froid-en-france-sante-publique-france-rappelle-les-conseils-de-comportements-a-adopter"
+   ],
+   "titres": [
+    "Vague de froid en France : quels sont les comportements à adopter ?",
+    "Vague de froid en France : Santé publique France rappelle les conseils de comportements à adopter"
+   ],
+   "trouvees": true,
+   "ecartees": 1,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [
+    {
+     "passage_officiel": "Ne pas sortir les nourrissons et les jeunes enfants , même bien protégés.",
+     "ajout": "Ne sortez pas les nourrissons et les jeunes enfants en période de grand froid, même s'ils sont bien protégés.",
+     "url": "https://www.santepubliquefrance.fr/les-actualites/vague-de-froid-en-france-quels-sont-les-comportements-a-adopter",
+     "contexte": "froid En période de froid, des gestes simples permettent d’éviter les risques . Se couvrir convenablement, notamment au niveau des extrémités et de la tête où les déperditions de chaleur corporelles sont les plus importantes, mais aussi du nez et de la bouche pour respirer moins d’air froid. Limiter les efforts physiques et les déplacements. Ne pas sortir les nourrissons et les jeunes enfants , même bien protégés. Utiliser de bonnes chaussures afin d’éviter les chutes sur la neige ou le verglas. Se tenir informé auprès des autorités. Face à une personne sans abri ou en difficulté dans la rue, appeler le 115. Malgré les idées reçues, la consommation d’alcool ne réchauffe pas . Au contraire, cela peut s’avérer dangereux car l’engourdissement fait disparaitre les signaux d’alerte du froid et on ne pense pas à se protéger. Des risques accrus d’intoxication au monoxyde de carbone En cas de gr"
+    }
+   ],
+   "questions": [
+    {
+     "question": "Peut-on sortir un nourrisson en cas de grand froid ?",
+     "reponse": "Ne sortez pas les nourrissons ni les jeunes enfants en période de grand froid, même s'ils sont bien protégés.",
+     "passage_officiel": "Ne pas sortir les nourrissons et les jeunes enfants , même bien protégés.",
+     "interet": 3,
+     "url": "https://www.santepubliquefrance.fr/les-actualites/vague-de-froid-en-france-quels-sont-les-comportements-a-adopter",
+     "contexte": "froid En période de froid, des gestes simples permettent d’éviter les risques . Se couvrir convenablement, notamment au niveau des extrémités et de la tête où les déperditions de chaleur corporelles sont les plus importantes, mais aussi du nez et de la bouche pour respirer moins d’air froid. Limiter les efforts physiques et les déplacements. Ne pas sortir les nourrissons et les jeunes enfants , même bien protégés. Utiliser de bonnes chaussures afin d’éviter les chutes sur la neige ou le verglas. Se tenir informé auprès des autorités. Face à une personne sans abri ou en difficulté dans la rue, appeler le 115. Malgré les idées reçues, la consommation d’alcool ne réchauffe pas . Au contraire, cela peut s’avérer dangereux car l’engourdissement fait disparaitre les signaux d’alerte du froid et on ne pense pas à se protéger. Des risques accrus d’intoxication au monoxyde de carbone En cas de gr"
+    }
+   ]
+  },
+  "numeros-urgence-france": {
+   "modele": "gemini-3.5-flash",
+   "sources": [
+    "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954",
+    "https://www.arcep.fr/demarches-et-services/utilisateurs/je-cherche-la-liste-des-numeros-durgence.html",
+    "https://www.arcep.fr/la-regulation/grands-dossiers-thematiques-transverses/la-numerotation/les-services-de-renseignements-telephoniques-de-la-forme-118xyz.html"
+   ],
+   "titres": [
+    "Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ?",
+    "Je cherche la liste des numéros d’urgence",
+    "Les services de renseignements téléphoniques de la forme 118XYZ"
+   ],
+   "trouvees": false,
+   "ecartees": 1,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": [
+    {
+     "question": "Comment trouver un médecin de garde la nuit ou le week-end ?",
+     "reponse": "Si votre cas n'est pas urgent, vous pouvez obtenir la liste des médecins et des pharmacies de garde auprès de votre mairie, notamment sur son site internet.",
+     "passage_officiel": "Vous pouvez obtenir la liste des médecins et pharmacies de garde auprès de votre mairie, notamment sur son site internet.",
+     "interet": 3,
+     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954",
+     "contexte": "nt priorisés. Enfin, ils n'apparaissent pas sur les factures. Si la situation est grave et si vous pouvez vous déplacer, vous pouvez vous rendre aux urgences de l'hôpital le plus proche. Où s’adresser ? Hôpital Si votre cas n'est pas urgent (rhume...), vous pouvez joindre un médecin ou une pharmacie de garde, la nuit, les week-ends et jours fériés. Vous pouvez obtenir la liste des médecins et pharmacies de garde auprès de votre mairie, notamment sur son site internet. Où s’adresser ? Mairie À savoir Les services d’urgence utilisent un numéro unique, le 0 800 112 112 , pour rappeler les personnes ayant contacté les secours. Ce numéro est gratuit : le fait de décrocher ne vous sera pas facturé, ni surtaxé . Il n'y a aucun risque à répondre à cet appel, ce n'est pas un spam. Pour ne pas être surpris s'il s'affiche sur votre écran de téléphone, vous pouvez l'ajouter au répertoire de votre sm"
+    },
+    {
+     "question": "Quel numéro contacter pour la police en dehors d'une urgence ?",
+     "reponse": "Si la situation ne relève pas d'une urgence, vous devez composer le numéro de votre commissariat de police ou de votre brigade de gendarmerie.",
+     "passage_officiel": "Si la situation ne relève pas d'une urgence, composez le numéro de votre commissariat ou de votre brigade de gendarmerie.",
+     "interet": 3,
+     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954",
+     "contexte": "une infraction pénale. Une équipe de policiers ou de gendarmes se rendra sur les lieux. Vous pouvez aussi composer le 112 . Vous serez alors orienté vers le bon service selon votre cas. Le 112 est utilisable dans tous les pays de l'Union européenne . Un appel sur ces numéros est géolocalisé, identifié et priorisé. Il n'apparait pas sur les factures. Si la situation ne relève pas d'une urgence, composez le numéro de votre commissariat ou de votre brigade de gendarmerie. À savoir Les services d’urgence utilisent un numéro unique, le 0 800 112 112 , pour rappeler les personnes ayant contacté les secours. Ce numéro est gratuit : le fait de décrocher ne vous sera pas facturé, ni surtaxé . Il n'y a aucun risque à répondre à cet appel, ce n'est pas un spam. Pour ne pas être surpris s'il s'affiche sur votre écran de téléphone, vous pouvez l'ajouter au répertoire de votre smartphone sous l'appell"
+    }
+   ]
+  },
+  "arret-cardiaque-massage-defibrillateur": {
+   "modele": "gemini-3.6-flash",
+   "sources": [
+    "https://www.pompiers.fr/arret-cardiaque/"
+   ],
+   "titres": [
+    "Arrêt cardiaque"
+   ],
+   "trouvees": false,
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": [
+    {
+     "question": "Quels sont les signes d'un malaise cardiaque ?",
+     "reponse": "Une douleur profonde au centre du thorax, répétée ou cessant au repos, ainsi que des sueurs et essoufflements sont des signes d'alerte à ne pas négliger.",
+     "passage_officiel": "Une douleur thoracique ne doit jamais être négligée, surtout si elle : Est répétée et cesse au repos ; Semble profonde et située au centre du thorax",
+     "interet": 3,
+     "url": "https://www.pompiers.fr/arret-cardiaque/",
+     "contexte": " victime d’un arrêt cardiaque : 1 minute gagnée, c’est 10 % de chance de survie en plus … Il faut alors alerter, masser, défibriller ! Comment éviter de subir un arrêt cardiaque ? Etre attentif aux signes d’alerte Une forte douleur dans la poitrine ? À plusieurs reprises ? Cessent-elles au repos ? Ce sont des signes d’alerte qu’il ne faut pas ignorer. Une douleur thoracique ne doit jamais être négligée, surtout si elle : Est répétée et cesse au repos ; Semble profonde et située au centre du thorax ; Est accompagnée de sueurs et d’essoufflements ; Est angoissante ; Il faut agir avant que le malaise ne survienne. Réagir dès les premiers signes En cas de douleur dans la poitrine, suite à un effort ou non, il faut : Se mettre au repos ; Consulter un médecin pour bénéficier d’un avis médical ; Ou prévenir les secours en composant le 18, le 112. ✆ Appel d’urgence : un numéro unique, le 112 Num"
+    },
+    {
+     "question": "Peut-on appeler le 112 sans carte SIM ?",
+     "reponse": "Oui, le numéro d'urgence 112 reste accessible depuis un téléphone portable même s'il est verrouillé ou s'il ne contient pas de carte SIM.",
+     "passage_officiel": "Le 112 fonctionne même depuis un téléphone verrouillé ou ne disposant pas d’une carte SIM.",
+     "interet": 2,
+     "url": "https://www.pompiers.fr/arret-cardiaque/",
+     "contexte": "rt ou non, il faut : Se mettre au repos ; Consulter un médecin pour bénéficier d’un avis médical ; Ou prévenir les secours en composant le 18, le 112. ✆ Appel d’urgence : un numéro unique, le 112 Numéro d’urgence gratuit et accessible partout en Europe, le 112 permet de joindre les services de secours du département qui enverront les moyens adaptés. Le 112 fonctionne même depuis un téléphone verrouillé ou ne disposant pas d’une carte SIM. Comment réagir en tant que témoin d’une personne en arrêt cardiaque ? Lorsqu’une personne est en arrêt cardiaque, il faut agir le plus vite possible. Trois étapes à retenir : Alerter : Appeler ou faire appeler immédiatement les secours en composant le 18 ou le 112. Si vous êtes seul mettez votre portable sur hautparleur pour alerter tout en commençant les manœuvres de réanimation. Masser : Pratiquer un massage cardiaque sur la victime pour maintenir une"
+    }
+   ]
+  },
+  "etouffement-adulte-enfant": {
+   "modele": "gemini-3.6-flash",
+   "sources": [
+    "https://www.pompiers.fr/etouffement-suffocation/"
+   ],
+   "titres": [
+    "Étouffement / suffocation"
+   ],
+   "trouvees": false,
+   "ecartees": 1,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [
+    {
+     "passage_officiel": "Vérifier la présence du corps étranger dans la bouche, à la fin de chaque cycle de compressions thoraciques et le retirer prudemment s'il est accessible.",
+     "ajout": "Si la victime perd connaissance, vérifiez la présence du corps étranger dans sa bouche après chaque cycle de compressions et retirez-le s'il est accessible.",
+     "url": "https://www.pompiers.fr/etouffement-suffocation/",
+     "contexte": "pour faciliter la respiration ; Appeler les secours en composant le 18 ou 112 ; Surveiller la victime. Les manœuvres sont inefficaces, la victime perd connaissance, le témoin doit : Accompagner la victime au sol ; Appeler les secours en composant le 18 ou 112 ; Réaliser une réanimation cardio-pulmonaire en débutant systématiquement par le massage cardiaque ; Vérifier la présence du corps étranger dans la bouche, à la fin de chaque cycle de compressions thoraciques et le retirer prudemment s’il est accessible. ✆ Appel d’urgence : un numéro unique, le 112 Numéro d’urgence gratuit et accessible partout en Europe, le 112 permet de joindre les services de secours du département qui enverront les moyens adaptés. Le 112 fonctionne même depuis un téléphone verrouillé ou ne disposant pas d’une carte SIM. [ En savoir plus sur les appels d’urgence ] Les claques dans le dos Adulte et grand enfant La"
+    }
+   ],
+   "questions": []
+  },
+  "etouffement-bebe-nourrisson": {
+   "modele": "gemini-3-flash-preview",
+   "sources": [
+    "https://www.croix-rouge.fr/mes-infos-bebe/que-faire-si-mon-bebe-setouffe"
+   ],
+   "titres": [
+    ""
+   ],
+   "trouvees": false,
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "personne-inconsciente-position-laterale-securite": {
+   "modele": "gemini-3.6-flash",
+   "sources": [
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/position-laterale-de-securite-comment-mettre-en-pls"
+   ],
+   "titres": [
+    ""
+   ],
+   "trouvees": true,
+   "ecartees": 0,
+   "meme_sujet": false,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "noyade-prevention-premiers-secours": {
+   "modele": "gemini-3-flash-preview",
+   "sources": [
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/noyade"
+   ],
+   "titres": [
+    "Que faire en cas de noyade ?"
+   ],
+   "trouvees": false,
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [
+    {
+     "phrase_guide": "installez-la dans la position où elle respire le mieux, souvent assise si elle est gênée pour respirer, protégez-la du froid et appelez les secours.",
+     "passage_officiel": "Si la victime est consciente et respire, demandez-lui de se calmer. Allongez-la confortablement, couvrez-la et appelez les secours.",
+     "phrase_corrigee": "Si la victime est consciente, vous devez l'allonger confortablement au lieu de l'asseoir, puis la couvrir et appeler les secours.",
+     "gravite": 2,
+     "url": "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/noyade",
+     "contexte": "isque, alertez immédiatement la personne en charge de la surveillance du plan d’eau (un surveillant de baignade, ou un MNS - Maître Nageur Sauveteur). La noyade a lieu dans un espace non surveillé ? Si vous n'avez pas été formé à sortir une personne de l’eau, ne prenez aucun risque, envoyez-lui si possible un objet flottant et demandez de l’aide. Si la victime est consciente Une fois la victime sortie de l’eau, commencez par vérifier si elle réagit en lui parlant et en lui posant des questions. Vous pourrez ainsi facilement contrôler et évaluer son niveau de conscience. Si la victime est consciente et respire, demandez-lui de se calmer. Allongez-la confortablement, couvrez-la et appelez les secours. La victime devra de toute façon être examinée (notamment pour vérifier l'absence de complications pulmonaires). Si la victime est inconsciente mais respire La victime ne parle pas et ne réagi"
+    }
+   ],
+   "manques": [
+    {
+     "passage_officiel": "Pour éviter toute tentation, veillez également à retirer tous les jouets flottants dans l’eau.",
+     "ajout": "Pour éviter que les enfants ne s'approchent du bassin par tentation, retirez systématiquement tous les jouets flottants de l'eau après la baignade.",
+     "url": "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/noyade",
+     "contexte": "part, un enfant ne doit jamais être laissé seul au bord de l’eau (que le point d’eau soit une baignoire, un spa, une piscine, un lac, la mer ou l’océan). Les enfants doivent être surveillés de près (à bout de bras). Pour éviter les accidents, les enfants qui ne savent pas nager doivent enfin être équipés de maillots flotteurs ou de brassards. Pour éviter toute tentation, veillez également à retirer tous les jouets flottants dans l’eau. Apprendre à l’enfant à nager assez tôt permet également de prévenir les noyades accidentelles. Néanmoins, même lorsque l’enfant sait nager, il doit rester sous la surveillance d’un adulte. Noyade d'adulte Pour prévenir la noyade chez l'adulte, il est recommandé de ne consommer ni médicaments, ni drogues, ni alcool avant et après la baignade. Ces mêmes précautions doivent être appliquées en cas de sortie bateau ou lorsque l’adulte est chargé de surveiller u"
+    }
+   ],
+   "questions": [
+    {
+     "question": "Où placer ses mains pour un massage cardiaque ?",
+     "reponse": "Posez le talon d'une main au milieu de la poitrine. Placez l'autre main par-dessus. Comprimez le sternum verticalement en l'enfonçant de 5 à 6 centimètres.",
+     "passage_officiel": "posez le talon de l’une de vos mains au milieu de sa poitrine. Placez ensuite le talon de votre autre main sur la première",
+     "interet": 3,
+     "url": "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/noyade",
+     "contexte": "pouvez n’effectuer que des compressions thoraciques (à un rythme de 2 compressions par secondes - 120 par minute) dans l’attente des secours. Comment effectuer le massage cardiaque ? Placez la victime sur le sol ou une autre surface dure. Après l'avoir dévêtue (au niveau de la poitrine), mettez-vous à côté d’elle à genoux, et commencez par poser le talon de l’une de vos mains au milieu de sa poitrine. Placez ensuite le talon de votre autre main sur la première, et solidarisez vos deux mains. Veillez à ce que vos mains ne soient positionnées ni sur les côtes de la victime, ni sur la partie inférieure de son sternum. Pour réaliser les compressions, vos épaules doivent se situer juste au-dessus de la poitrine de la victime. Gardez vos bras tendus, et comprimez le sternum verticalement, en l’enfonçant de 5 à 6 cm. Après chaque compression, laissez sa poitrine reprendre sa position naturelle,"
+    },
+    {
+     "question": "Comment faire le bouche-à-bouche à une victime ?",
+     "reponse": "Basculez la tête en arrière, pincez le nez et couvrez sa bouche avec la vôtre. Soufflez régulièrement pendant une seconde en vérifiant que la poitrine se soulève.",
+     "passage_officiel": "basculez doucement la tête de la victime en arrière et soulevez légèrement son menton. Placez l'une de vos mains sur son front et pincez ses narines",
+     "interet": 2,
+     "url": "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/noyade",
+     "contexte": " le cœur. Le temps de compression doit être le même que celui du relâchement de la pression. Après avoir effectué les 30 compressions (environ 2 par seconde), vous devez pratiquer 2 insufflations dans la bouche de la victime. Item 1 of 5 Comment réussir la technique du bouche-à-bouche ? Pour réaliser le bouche-à-bouche (ou les insufflations), basculez doucement la tête de la victime en arrière et soulevez légèrement son menton. Placez l'une de vos mains sur son front et pincez ses narines entre votre pouce et votre index. Avec votre autre main, faites en sorte que sa bouche reste ouverte (maintenez doucement son menton). Prenez une inspiration normale, rapprochez-vous du visage de la victime et recouvrez entièrement sa bouche avec la vôtre. Soufflez l'air de vos poumons dans la bouche de la victime, lentement et régulièrement. Pendant l’insufflation, vérifiez que sa poitrine se soulève b"
+    }
+   ]
+  },
+  "malaise-cardiaque-avc-reconnaitre": {
+   "modele": "gemini-3-flash-preview",
+   "sources": [
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/comment-reagir-en-cas-daccident-vasculaire-cerebral-avc",
+    "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/malaise-cardiaque"
+   ],
+   "titres": [
+    "",
+    ""
+   ],
+   "trouvees": true,
+   "ecartees": 3,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": []
+  },
+  "intoxication-produits-menagers-centre-antipoison": {
+   "modele": "gemini-3-flash-preview",
+   "sources": [
+    "http://sante.gouv.fr/bricolage-et-produits-menagers",
+    "https://www.inc-conso.fr/content/produits-menagers-nettoyez-au-naturel"
+   ],
+   "titres": [
+    "Bricolage et produits ménagers",
+    "Produits ménagers : nettoyez au naturel"
+   ],
+   "trouvees": true,
+   "ecartees": 0,
+   "meme_sujet": true,
+   "contradictions": [],
+   "manques": [],
+   "questions": [
+    {
+     "question": "Comment identifier les dangers d'un produit ménager sur l'emballage ?",
+     "reponse": "Vous devez vérifier la nocivité d'un produit grâce aux pictogrammes de dangerosité sur l'emballage. Repérez les symboles indiquant si le produit est toxique, polluant, dangereux ou irritant pour votre santé.",
+     "passage_officiel": "Vérifiez la nocivité du produit à l’aide des pictogrammes de dangerosité, comme le symbole 'dangereux et irritant', 'toxique' ou encore 'polluant pour l’environnement'.",
+     "interet": 2,
+     "url": "https://www.inc-conso.fr/content/produits-menagers-nettoyez-au-naturel",
+     "contexte": "surtout faits maison ! Les produits ménagers standards contribuent à la pollution des sols et de l’eau et émettent des composés organiques volatils qui polluent l’air intérieur, surtout s’ils sont parfumés. Ils peuvent aussi être allergisants et irritants. Méfiez-vous des déboucheurs \"surpuissants\" et autres produits qui \"tue 100% des bactéries\" ! Vérifiez la nocivité du produit à l’aide des pictogrammes de dangerosité, comme le symbole \"dangereux et irritant\", \"toxique\" ou encore \"polluant pour l’environnement\". Choisissez des produits plus respectueux de l’environnement. Pour cela, repérez le logo \" écolabel \", présent sur la lessive, le liquide vaisselle ou encore les produits d’entretien pour les sols. Utilisez toujours de petites doses de produit pour chaque utilisation. Mais la meilleure alternative aux produits d’entretien dangereux et polluants reste l’utilisation de produits nat"
+    },
+    {
+     "question": "Comment déboucher des canalisations sans utiliser de produits chimiques ?",
+     "reponse": "Pour déboucher naturellement, mélangez 200 grammes de bicarbonate de soude, 200 grammes de gros sel et 20 centilitres de vinaigre blanc. Laissez agir trente minutes, puis versez de l'eau bouillante pour nettoyer.",
+     "passage_officiel": "mélanger 200 gr de bicarbonate de soude, 200 gr de gros sel, 20 cl de vinaigre blanc, et laisser agir pendant 30 min. Versez ensuite de l'eau bouillante.",
+     "interet": 3,
+     "url": "https://www.inc-conso.fr/content/produits-menagers-nettoyez-au-naturel",
+     "contexte": "ra par exemple un excellent anticalcaire, à utiliser pour l’entretien de votre machine à laver ou pour nettoyer votre évier ou votre salle de bain. La terre de Sommières, elle détartre, débouche et s’utilise aussi pour faire disparaître les vilaines taches de gras sur vos vêtements. Pour remplacer votre déboucheur ultra chimique vous pouvez également mélanger 200 gr de bicarbonate de soude, 200 gr de gros sel, 20 cl de vinaigre blanc, et laisser agir pendant 30 min. Versez ensuite de l’eau bouillante pour nettoyer le tout. Il existe des recettes maison pour tous les produits ménagers. Pour les découvrir, rendez-vous sur le site internet famillezerodechet.com En résumé : oubliez les produits ménagers nocifs, préférez les écolabels, et surtout les produits faits maison. Vidéo réalisée avec la participation de la Chambre de Consommation d'Alsace de l' Union pour la Consommation Grand Est . "
+    }
+   ]
+  }
+ },
+ "echecs": {
+  "kit-urgence-bebe": {
+   "https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/kit-durgence": "! HTTP Error 403: Forbidden",
+   "https://www.ameli.fr/assure/sante/themes/alimentation/alimentation-0-3-ans/preparer-biberon": "! robots.txt"
+  },
+  "se-chauffer-sans-electricite": {
+   "https://www.securite-civile.interieur.gouv.fr/reagir/risques-de-vie-courante/intoxication-au-monoxyde-de-carbone": "! HTTP Error 403: Forbidden"
+  },
+  "hypothermie-rechauffement-secours": {
+   "https://www.ameli.fr/assure/sante/themes/froid-pathologies-sante/hypothermie": "! robots.txt"
+  },
+  "choc-anaphylactique-adrenaline": {
+   "https://www.has-sante.fr/jcms/c_1695744/fr/conduite-a-tenir-apres-le-traitement-d-urgence-d-une-suspicion-d-anaphylaxie": "! HTTP Error 403: Forbidden"
+  },
+  "convulsions-febriles-enfant": {
+   "https://www.ameli.fr/assure/sante/urgence/bebe-enfant/convulsions-febriles-enfant": "! robots.txt"
+  },
+  "hemorragie-compression-garrot": "quota gratuit épuisé",
+  "brulure-thermique-que-faire": "quota gratuit épuisé",
+  "coup-de-chaleur-insolation": "quota gratuit épuisé",
+  "electrocution-accident-electrique": "quota gratuit épuisé",
+  "bronchiolite-detresse-respiratoire-bebe": "quota gratuit épuisé",
+  "frigo-congelateur-coupure-electricite": "quota gratuit épuisé",
+  "ingestion-pile-bouton-aimant-enfant": "quota gratuit épuisé",
+  "incendie-habitation-evacuation": "quota gratuit épuisé",
+  "fuite-gaz-odeur-gaz-que-faire": "quota gratuit épuisé",
+  "aliments-sans-cuisson-kit-urgence": "quota gratuit épuisé",
+  "hameconnage-sms-mail-que-faire": "quota gratuit épuisé",
+  "coupure-eau-que-faire": "quota gratuit épuisé",
+  "faux-conseiller-bancaire-que-faire": "quota gratuit épuisé",
+  "cyclone-que-faire": "quota gratuit épuisé",
+  "fuite-donnees-personnelles-que-faire": "quota gratuit épuisé",
+  "tsunami-que-faire": "quota gratuit épuisé",
+  "kit-urgence-animaux": {
+   "https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/kit-durgence": "! HTTP Error 403: Forbidden"
+  },
+  "usurpation-identite-que-faire": "quota gratuit épuisé",
+  "catastrophe-naturelle-assurance-indemnisation": "quota gratuit épuisé",
+  "trousse-de-secours-kit-urgence": "quota gratuit épuisé",
+  "delestage-electrique-ecowatt": "quota gratuit épuisé",
+  "intoxication-alimentaire-rappel-produits": "quota gratuit épuisé"
+ }
+}
