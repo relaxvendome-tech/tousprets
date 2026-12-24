@@ -1,8 +1,45 @@
 {
- "id": "2026-12-24-u4",
- "lire": [
-  {"url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSE_juillet-2026.pdf", "mots": "chirurgien.dentiste|Délogement d.une dent", "limite": 4, "large": 1500, "pages": 600},
-  {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34180", "mots": "dent", "limite": 3, "large": 200}
- ],
- "chercher": [{"site": "https://www.sante.fr", "mots": "dent expulsee casse traumatisme dentaire"}]
+ "id": "2026-12-24-s1",
+ "chercher": [
+  {
+   "site": "https://www.lareunion.ars.sante.fr",
+   "mots": "dialyse dialyses cyclone"
+  },
+  {
+   "site": "https://www.guadeloupe.ars.sante.fr",
+   "mots": "dialyse cyclone"
+  },
+  {
+   "site": "https://www.martinique.ars.sante.fr",
+   "mots": "dialyse cyclone"
+  },
+  {
+   "site": "https://www.mayotte.ars.sante.fr",
+   "mots": "linge dialyse"
+  },
+  {
+   "site": "https://www.has-sante.fr",
+   "mots": "dialyse insuffisance renale chronique parcours"
+  },
+  {
+   "site": "https://www.service-public.gouv.fr",
+   "mots": "emeute emeutes couvre-feu vandalisme"
+  },
+  {
+   "site": "https://www.vie-publique.fr",
+   "mots": "couvre-feu emeutes"
+  },
+  {
+   "site": "https://www.sports.gouv.fr",
+   "mots": "mouvement foule rassemblement securite"
+  },
+  {
+   "site": "https://www.culture.gouv.fr",
+   "mots": "securite foule festival rassemblement"
+  },
+  {
+   "site": "https://www.risques.gouv.fr",
+   "mots": "foule emeute rassemblement"
+  }
+ ]
 }
