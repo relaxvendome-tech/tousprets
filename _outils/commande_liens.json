@@ -1,23 +1,41 @@
 {
- "id": "2026-12-24-n6",
+ "id": "2026-12-24-w1",
  "lire": [
   {
-   "url": "https://meteofrance.com/actualites/meteo-france-renforce-linformation-infra-departementale-de-la-vigilance-meteorologique",
-   "mots": "infra-départementale",
-   "large": 2600,
-   "limite": 1
-  },
-  {
-   "url": "https://www.cnil.fr/fr/conseils-risques-manipulation",
-   "mots": "VIGINUM",
-   "large": 2800,
-   "limite": 1
-  },
-  {
-   "url": "https://vigipirate.gouv.fr/",
-   "mots": "Vigipirate",
+   "url": "https://sante.gouv.fr/botulisme",
+   "mots": "détrui|ébullition|chaleur|stérilis|spore",
    "large": 500,
-   "limite": 2
+   "limite": 6
+  },
+  {
+   "url": "https://www.pasteur.fr/fr/centre-medical/fiches-maladies/botulisme",
+   "mots": "détrui|ébullition|chaleur|stérilis|gonfl|bomb",
+   "large": 500,
+   "limite": 6
+  },
+  {
+   "url": "https://www.santepubliquefrance.fr/maladies-et-traumatismes/maladies-infectieuses-d-origine-alimentaire/botulisme",
+   "mots": "détrui|ébullition|chaleur|stérilis|gonfl|bomb",
+   "large": 500,
+   "limite": 6
+  },
+  {
+   "url": "https://www.sante.fr/comment-utiliser-leau-de-pluie",
+   "mots": "potable|déconseill|interdit|alimentaire|légume",
+   "large": 500,
+   "limite": 6
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31481",
+   "mots": "eau de pluie|potager|jardin",
+   "large": 400,
+   "limite": 5
+  },
+  {
+   "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/numeros-utiles-lutte-violences-conjugales",
+   "mots": "3133|3919|Mémo de vie",
+   "large": 400,
+   "limite": 5
   }
  ]
 }
