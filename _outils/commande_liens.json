@@ -1,30 +1,24 @@
 {
- "id": "2026-12-24-n",
+ "id": "2026-12-24-o",
  "tester": [
-  "https://www.fr.ch/dsjs/sscm/dangers-naturels/fortes-chutes-de-neige"
+  "https://www.babs.admin.ch/fr/matrice-des-risques-et-dossiers-sur-les-dangers"
  ],
  "lire": [
   {
-   "url": "https://www.cetu.developpement-durable.gouv.fr/adopter-les-bons-comportements-dans-les-tunnels-a1223.html",
-   "mots": "fumée|toxi|niche|mètres|secours|incendie"
+   "url": "https://www.cetu.developpement-durable.gouv.fr/conduire-en-tunnel-r381.html",
+   "mots": "fumée|toxi|niche|mètres|secours|incendie|téléphone"
   },
   {
-   "url": "https://www.cetu.developpement-durable.gouv.fr/l-auto-evacuation-des-usagers-dans-les-tunnels-a711.html",
-   "mots": "fumée|toxi|niche|mètres|secours|minutes"
+   "url": "https://www.cetu.developpement-durable.gouv.fr/conduire-en-tunnel-a1597.html",
+   "mots": "fumée|toxi|niche|mètres|secours|incendie|téléphone"
   },
   {
-   "url": "https://www.fr.ch/dsjs/sscm/dangers-naturels/fortes-chutes-de-neige",
-   "mots": "toit|accident|effondre"
-  }
- ],
- "chercher": [
-  {
-   "site": "https://www.babs.admin.ch",
-   "mots": "danger|catalogue|dossier|gefahr"
+   "url": "https://www.cetu.developpement-durable.gouv.fr/tunnel-mode-d-emploi-conduire-en-tunnel-les-bons-a1217.html",
+   "mots": "fumée|toxi|niche|mètres|secours|incendie|téléphone"
   },
   {
-   "site": "https://www.cetu.developpement-durable.gouv.fr",
-   "mots": "grand-public|conduire|securite-des-usagers|niche"
+   "url": "https://www.babs.admin.ch/fr/matrice-des-risques-et-dossiers-sur-les-dangers",
+   "mots": "neige"
   }
  ]
 }
