@@ -5,6 +5,7 @@ Code de sortie 1 s'il reste une erreur. Usage : python3 _outils/controle.py [--j
 import collections, glob, html, json, os, re, sys, urllib.robotparser, xml.dom.minidom
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import catalogue as C
+import balises
 from dates_editoriales import VISIBLE, iso, noeuds
 os.chdir(C.ROOT); B = C.B
 E, W = collections.defaultdict(list), collections.defaultdict(list)
@@ -27,6 +28,7 @@ titres, descs, entrants = collections.defaultdict(list), collections.defaultdict
 for f, t in T.items():
     tete = t[:t.find('</head>')]; url = B + ('' if f == 'index.html' else f)
     noindex = bool(re.search(r'<meta name="robots" content="[^"]*noindex', tete))
+    for k, _ in balises.verifier(t): E['balise mal fermée'].append('%s : %s' % (f, k))
     # indexation
     if (url in sm) == noindex: E['sitemap et noindex contradictoires'].append(f)
     can = re.findall(r'<link rel="canonical" href="([^"]+)"', tete)

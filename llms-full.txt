@@ -4019,7 +4019,8 @@ Une canicule peut provoquer des coupures : voir que faire en cas de coupure d'é
 
 ### En cas de malaise
 
-15Malaise, forte fièvre, confusion ? Appelez le 15. Si quelqu'un est inconscient, appelez immédiatement le 15 ou le 112 et vérifiez sa respiration. S'il respire normalement et qu'aucun traumatisme n'est suspecté, placez-le sur le côté et surveillez sa respiration. S'il ne respire pas normalement, commencez immédiatement le massage cardiaque et faites apporter un défibrillateur. Rafraîchissez la victime sans retarder les gestes vitaux. Ne lui donnez rien à boire. Questions pendant les épisodes de canicule : Canicule info service, 0 800 06 66 66 (gratuit).
+15
+Malaise, forte fièvre, confusion ? Appelez le 15. Si quelqu'un est inconscient, appelez immédiatement le 15 ou le 112 et vérifiez sa respiration. S'il respire normalement et qu'aucun traumatisme n'est suspecté, placez-le sur le côté et surveillez sa respiration. S'il ne respire pas normalement, commencez immédiatement le massage cardiaque et faites apporter un défibrillateur. Rafraîchissez la victime sans retarder les gestes vitaux. Ne lui donnez rien à boire. Questions pendant les épisodes de canicule : Canicule info service, 0 800 06 66 66 (gratuit).
 
 Le conseil en plus : Quand il fait très chaud à l'intérieur, un ventilateur seul ne suffit plus à rafraîchir le corps : il brasse de l'air chaud. Humidifiez alors régulièrement votre peau (brumisateur, linge mouillé) devant le ventilateur, ou passez quelques heures dans un lieu frais.
 
@@ -54613,7 +54614,9 @@ L'île subit régulièrement des cyclones tropicaux, de novembre à avril, parfo
 
 ### Ce que ça change dans le kit 72 h
 
-Le socle reste identique : au moins 6 litres d'eau par personne pour 72 heures, aliments sans cuisson, radio à piles, lampe, batterie externe, trousse de secours, pochette étanche pour les documents. À La Réunion, le relief escarpé, les fortes pluies tropicales, les cyclones et le Piton de la Fournaise justifient des ajustements ciblés :🌧️Cyclone et pluies
+Le socle reste identique : au moins 6 litres d'eau par personne pour 72 heures, aliments sans cuisson, radio à piles, lampe, batterie externe, trousse de secours, pochette étanche pour les documents. À La Réunion, le relief escarpé, les fortes pluies tropicales, les cyclones et le Piton de la Fournaise justifient des ajustements ciblés :
+
+### 🌧️Cyclone et pluies
 
 - Prévoyez un conteneur étanche et des sacs pour protéger le matériel d'une humidité extrême.
 
@@ -54733,9 +54736,11 @@ Le volcan La Soufrière, à Basse-Terre, est sous surveillance permanente de l'O
 
 ### Ce que ça change dans votre kit 72 h
 
-Eau : au moins 10 litres par personne, demande la préfecture de Guadeloupe. C'est plus que les 6 litres pour 3 jours du guide national. Le reste du socle ne change pas : aliments sans cuisson, radio à piles, lampe, batterie externe, trousse de premiers secours. En Guadeloupe, les coupures d'eau et d'électricité après un cyclone peuvent durer plusieurs jours : prévoyez des réserves d'eau supplémentaires et de quoi réchauffer les repas.🪟Anticyclone et volets
+Eau : au moins 10 litres par personne, demande la préfecture de Guadeloupe. C'est plus que les 6 litres pour 3 jours du guide national. Le reste du socle ne change pas : aliments sans cuisson, radio à piles, lampe, batterie externe, trousse de premiers secours. En Guadeloupe, les coupures d'eau et d'électricité après un cyclone peuvent durer plusieurs jours : prévoyez des réserves d'eau supplémentaires et de quoi réchauffer les repas.
 
-- Prévoyez du ruban adhésif et des moyens de protection des ouvertures si vous n'avez pas de volets conforme cyclone.
+### 🪟Volets et ouvertures
+
+- Prévoyez du ruban adhésif et des moyens de protection des ouvertures si vous n'avez pas de volets anticycloniques.
 
 - Gardez hors du kit, mais accessibles, les outils pour consolider vos ouvertures et fenêtres.
 
