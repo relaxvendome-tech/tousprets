@@ -1,0 +1,130 @@
+{
+ "id": "2026-12-24-l5",
+ "guides": {
+  "porter-plainte-comment-faire": {
+   "modele": "qwen3.5-omni",
+   "ecartees": 0,
+   "fautes": [],
+   "contradictions": []
+  },
+  "logement-squatte-que-faire": {
+   "modele": "qwen3.5-omni",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Résumé de cette fiche ; en danger immédiat, appelez le 112 .",
+     "corrigee": "Résumé de cette fiche : en danger immédiat, appelez le 112.",
+     "raison": "Mauvais usage du point-virgule et espace avant le point."
+    },
+    {
+     "phrase": "inscrivez-vous à l' opération tranquillité vacances .",
+     "corrigee": "inscrivez-vous à l'opération tranquillité vacances.",
+     "raison": "Espace incorrect après l'apostrophe et avant le point."
+    }
+   ],
+   "contradictions": []
+  },
+  "arnaque-voix-clonee-ia-que-faire": {
+   "modele": "qwen3.5-omni",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Résumé de cette fiche ; en danger immédiat, appelez le 112 .",
+     "corrigee": "Résumé de cette fiche : en danger immédiat, appelez le 112.",
+     "raison": "Point d'espace avant le point final."
+    },
+    {
+     "phrase": "Allez porter plainte , au commissariat ou à la gendarmerie.",
+     "corrigee": "Allez porter plainte au commissariat ou à la gendarmerie.",
+     "raison": "Espace superflu avant la virgule supprimée."
+    },
+    {
+     "phrase": "Si votre carte a servi, suivez aussi les étapes de la fraude à la carte bancaire .",
+     "corrigee": "Si votre carte a servi, suivez aussi les étapes de la fraude à la carte bancaire.",
+     "raison": "Point d'espace avant le point final."
+    },
+    {
+     "phrase": "Si l'appel venait d'une fausse banque, voyez le faux conseiller bancaire .",
+     "corrigee": "Si l'appel venait d'une fausse banque, voyez le faux conseiller bancaire.",
+     "raison": "Point d'espace avant le point final."
+    }
+   ],
+   "contradictions": []
+  },
+  "delit-de-fuite-que-faire": {
+   "modele": "qwen3.5-omni",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Résumé de cette fiche ; en danger immédiat, appelez le 112 . Notre méthode",
+     "corrigee": "Résumé de cette fiche : en danger immédiat, appelez le 112. Notre méthode",
+     "raison": "Espace avant le point et point-virgule inapproprié."
+    },
+    {
+     "phrase": "Selon votre situation Votre situation Qui peut payer",
+     "corrigee": "Selon votre situation : Votre situation / Qui peut payer",
+     "raison": "Phrase incomplète et manque de ponctuation pour séparer les éléments."
+    }
+   ],
+   "contradictions": []
+  },
+  "demarchage-domicile-arnaques-que-faire": {
+   "modele": "qwen3.5-omni",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Résumé de cette fiche ; en danger immédiat, appelez le 112 .",
+     "corrigee": "Résumé de cette fiche : en danger immédiat, appelez le 112.",
+     "raison": "Mauvais usage du point-virgule et espace avant le point."
+    },
+    {
+     "phrase": "Quelqu’un sonne : que faire, dans l’ordre ?",
+     "corrigee": "Quelqu’un sonne : que faire dans l’ordre ?",
+     "raison": "Virgule inutile coupant la locution adverbiale."
+    },
+    {
+     "phrase": "Le but d’un faux démarcheur est souvent de repérer les lieux avant un cambriolage , ou de voler un petit objet de valeur.",
+     "corrigee": "Le but d’un faux démarcheur est souvent de repérer les lieux avant un cambriolage, ou de voler un petit objet de valeur.",
+     "raison": "Espace incorrect avant la virgule."
+    },
+    {
+     "phrase": "Faire signer une personne en profitant de son âge, de sa maladie ou de son ignorance s’appelle l’ abus de faiblesse .",
+     "corrigee": "Faire signer une personne en profitant de son âge, de sa maladie ou de son ignorance s’appelle l’abus de faiblesse.",
+     "raison": "Espaces incorrects autour de l'expression."
+    },
+    {
+     "phrase": "Apprenez-lui aussi à reconnaître un faux proche au téléphone .",
+     "corrigee": "Apprenez-lui aussi à reconnaître un faux proche au téléphone.",
+     "raison": "Espace incorrect avant le point final."
+    }
+   ],
+   "contradictions": []
+  },
+  "operation-tranquillite-vacances-absence": {
+   "modele": "qwen3.5-omni",
+   "ecartees": 0,
+   "fautes": [
+    {
+     "phrase": "Résumé de cette fiche ; en danger immédiat, appelez le 112 .",
+     "corrigee": "Résumé de cette fiche : en danger immédiat, appelez le 112.",
+     "raison": "Point-virgule incorrect et espace avant le point."
+    },
+    {
+     "phrase": "En hiver, protégez l’eau du gel des canalisations .",
+     "corrigee": "En hiver, protégez l’eau du gel des canalisations.",
+     "raison": "Espace superflu avant le point final."
+    },
+    {
+     "phrase": "Si le logement est occupé, voyez logement squatté .",
+     "corrigee": "Si le logement est occupé, voyez logement squatté.",
+     "raison": "Espace superflu avant le point final."
+    }
+   ],
+   "contradictions": []
+  }
+ },
+ "echecs": {
+  "fraude-carte-bancaire-que-faire": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T",
+  "violences-conjugales-preparer-depart": "AppError The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=T"
+ }
+}
