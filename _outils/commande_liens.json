@@ -1,28 +1,76 @@
 {
- "id": "2026-12-24-n4",
+ "id": "2026-12-24-n5",
  "lire": [
   {
-   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19194",
-   "liens": "portail|impacts|climat",
+   "url": "https://www.sgdsn.gouv.fr/vigipirate",
+   "mots": "niveau|posture",
+   "limite": 8,
+   "large": 300
+  },
+  {
+   "url": "https://www.sgdsn.gouv.fr/",
+   "liens": "urgence|crise|secours|accident|alerte|vigilance|risque|froid|neige|inond|intoxication|monoxyde|incendie|tempête|cyber|arnaque|fraude|épidémie|grippe|eau potable|coupure|délestage|sécurité civile|Vigipirate|attentat|avalanche|noyade|72 h",
+   "limite": 12
+  },
+  {
+   "url": "https://www.inrs.fr/actualites.html",
+   "liens": "urgence|crise|secours|accident|alerte|vigilance|risque|froid|neige|inond|intoxication|monoxyde|incendie|tempête|cyber|arnaque|fraude|épidémie|grippe|eau potable|coupure|délestage|sécurité civile|Vigipirate|attentat|avalanche|noyade|72 h",
+   "limite": 10
+  },
+  {
+   "url": "https://www.santepubliquefrance.fr/les-actualites",
+   "liens": "urgence|crise|secours|accident|alerte|vigilance|risque|froid|neige|inond|intoxication|monoxyde|incendie|tempête|cyber|arnaque|fraude|épidémie|grippe|eau potable|coupure|délestage|sécurité civile|Vigipirate|attentat|avalanche|noyade|72 h",
+   "limite": 14
+  },
+  {
+   "url": "https://www.asnr.fr/actualites",
+   "liens": "urgence|crise|secours|accident|alerte|vigilance|risque|froid|neige|inond|intoxication|monoxyde|incendie|tempête|cyber|arnaque|fraude|épidémie|grippe|eau potable|coupure|délestage|sécurité civile|Vigipirate|attentat|avalanche|noyade|72 h|iode|nucléaire",
+   "limite": 10
+  },
+  {
+   "url": "https://www.police-nationale.interieur.gouv.fr/actualites",
+   "liens": "urgence|crise|secours|accident|alerte|vigilance|risque|froid|neige|inond|intoxication|monoxyde|incendie|tempête|cyber|arnaque|fraude|épidémie|grippe|eau potable|coupure|délestage|sécurité civile|Vigipirate|attentat|avalanche|noyade|72 h",
+   "limite": 12
+  },
+  {
+   "url": "https://www.gendarmerie.interieur.gouv.fr/gendinfo",
+   "liens": "urgence|crise|secours|accident|alerte|vigilance|risque|froid|neige|inond|intoxication|monoxyde|incendie|tempête|cyber|arnaque|fraude|épidémie|grippe|eau potable|coupure|délestage|sécurité civile|Vigipirate|attentat|avalanche|noyade|72 h",
+   "limite": 12
+  },
+  {
+   "url": "https://www.securite-routiere.gouv.fr/actualites",
+   "liens": "urgence|crise|secours|accident|alerte|vigilance|risque|froid|neige|inond|intoxication|monoxyde|incendie|tempête|cyber|arnaque|fraude|épidémie|grippe|eau potable|coupure|délestage|sécurité civile|Vigipirate|attentat|avalanche|noyade|72 h|hiver",
+   "limite": 10
+  },
+  {
+   "url": "https://www.cnil.fr/fr/actualites",
+   "liens": "urgence|crise|secours|accident|alerte|vigilance|risque|froid|neige|inond|intoxication|monoxyde|incendie|tempête|cyber|arnaque|fraude|épidémie|grippe|eau potable|coupure|délestage|sécurité civile|Vigipirate|attentat|avalanche|noyade|72 h",
+   "limite": 10
+  },
+  {
+   "url": "https://www.handicap.gouv.fr/actualites",
+   "liens": "urgence|crise|secours|accident|alerte|vigilance|risque|froid|neige|inond|intoxication|monoxyde|incendie|tempête|cyber|arnaque|fraude|épidémie|grippe|eau potable|coupure|délestage|sécurité civile|Vigipirate|attentat|avalanche|noyade|72 h",
    "limite": 8
   },
   {
-   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19194",
-   "mots": "parcours guidé",
-   "large": 1500,
-   "limite": 1
+   "url": "https://www.croix-rouge.fr/actualite",
+   "liens": "urgence|crise|secours|accident|alerte|vigilance|risque|froid|neige|inond|intoxication|monoxyde|incendie|tempête|cyber|arnaque|fraude|épidémie|grippe|eau potable|coupure|délestage|sécurité civile|Vigipirate|attentat|avalanche|noyade|72 h",
+   "limite": 10
   },
   {
-   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19183",
-   "mots": "11 décembre 2026",
-   "large": 2600,
-   "limite": 2
+   "url": "https://meteofrance.com/actualites-et-dossiers",
+   "liens": "urgence|crise|secours|accident|alerte|vigilance|risque|froid|neige|inond|intoxication|monoxyde|incendie|tempête|cyber|arnaque|fraude|épidémie|grippe|eau potable|coupure|délestage|sécurité civile|Vigipirate|attentat|avalanche|noyade|72 h",
+   "limite": 10
   },
   {
-   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17882",
-   "mots": "alerte|urgence|risque|vaccin|détecteur|secours",
-   "large": 260,
-   "limite": 6
+   "url": "https://www.enedis.fr/actualites",
+   "liens": "urgence|crise|secours|accident|alerte|vigilance|risque|froid|neige|inond|intoxication|monoxyde|incendie|tempête|cyber|arnaque|fraude|épidémie|grippe|eau potable|coupure|délestage|sécurité civile|Vigipirate|attentat|avalanche|noyade|72 h",
+   "limite": 8
+  },
+  {
+   "url": "https://agriculture.gouv.fr/actualites",
+   "liens": "urgence|crise|secours|accident|alerte|vigilance|risque|froid|neige|inond|intoxication|monoxyde|incendie|tempête|cyber|arnaque|fraude|épidémie|grippe|eau potable|coupure|délestage|sécurité civile|Vigipirate|attentat|avalanche|noyade|72 h|aviaire|rappel",
+   "limite": 8
   }
  ]
 }
