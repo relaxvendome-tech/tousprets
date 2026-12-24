@@ -19339,11 +19339,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Quels gestes de premiers secours pratiquer en situation d'urgence ?
-URL : https://tousprets.fr/gestes-premiers-secours-urgence.html · Rubrique : Gestes de premiers secours · Mis à jour : 2026-12-08
+URL : https://tousprets.fr/gestes-premiers-secours-urgence.html · Rubrique : Gestes de premiers secours · Mis à jour : 2026-12-24
 
 Face à une urgence médicale, assurez votre sécurité, examinez la victime et contactez les secours. Une intervention rapide peut contribuer à sauver une vie. Les gestes présentés ici concernent principalement les adultes. Ils constituent des repères essentiels, mais ne remplacent ni une formation pratique aux premiers secours ni les instructions des professionnels.
 
-Mis à jour le 8 décembre 2026 Sources : Croix-Rouge française
+Mis à jour le 24 décembre 2026 Sources : Sécurité civile ; Croix-Rouge française
 
 ### L'essentiel
 
@@ -19388,6 +19388,36 @@ Lorsque la situation le permet, vérifiez si la personne répond et respire norm
 Indiquez précisément votre localisation, la nature de l'urgence, le nombre de victimes, leur état apparent et les dangers éventuels. Répondez aux questions de votre interlocuteur. Ne raccrochez pas avant d'y avoir été autorisé.
 
 Si vous êtes seul, utilisez si possible le haut-parleur de votre téléphone pour recevoir les instructions tout en intervenant auprès de la victime.
+
+### Premiers secours 2026 : les gestes et les chiffres à retenir
+
+La Sécurité civile a mis à jour ses références nationales de premiers secours en juillet 2026. Voici l’essentiel pour chaque situation. Chaque lien ouvre le guide complet.
+
+Gestes et chiffres des premiers secours, juillet 2026
+
+Situation | Que faire
+
+Saignement abondant | Appuyez fort sur la plaie et allongez la personne. Garrot seulement sur un bras ou une jambe, si appuyer ne suffit pas ou est impossible : 5 à 7 cm au-dessus de la plaie, jamais sur une articulation. Notez l’heure.
+
+Étouffement : la personne ne peut plus parler, crier ni tousser | 1 à 5 claques dans le dos, puis 1 à 5 compressions, et on recommence. Compressions sur le ventre pour un adulte ou un enfant. Sur la poitrine pour un bébé, une femme enceinte ou une personne obèse.
+
+Ne répond pas et ne respire pas | Faites alerter, massez, faites apporter un défibrillateur. 100 à 120 compressions par minute. Adulte : environ 5 cm de profondeur, jamais plus de 6, et 30 compressions pour 2 insufflations. Enfant et bébé : 15 pour 2.
+
+Ne répond pas mais respire, sans choc ni chute | Tournez la personne sur le côté (PLS) et surveillez sa respiration. Après un choc ou une chute, ne la déplacez pas : suivez les consignes des secours.
+
+Malaise | Au repos : allongée, ou assise si elle respire mal. Douleur dans la poitrine, bras faible, visage déformé, parole difficile, même un court instant : appelez le 15 ou le 112.
+
+Brûlure | Eau courante tempérée, à faible pression, tout de suite. Au moins 10 minutes, 20 si possible. Ne percez jamais les cloques.
+
+Plaie à la poitrine | Assise, plaie laissée à l’air libre. Ne retirez jamais un objet planté.
+
+Plaie au ventre | Allongée, jambes fléchies. Ne retirez jamais un objet planté.
+
+Doigt ou membre coupé | Arrêtez le saignement, puis posez un pansement qui serre. Gardez la partie coupée au frais, dans un tissu propre, sans la congeler.
+
+Saignement de nez | Assise, tête penchée en avant. Se moucher, puis pincer les deux narines 10 minutes sans relâcher.
+
+Source : Sécurité civile, références nationales « Premiers secours citoyen », juillet 2026 (PDF).
 
 ### Réagir face à un arrêt cardiaque
 
@@ -19459,6 +19489,10 @@ Rien ne remplace une formation pratique. En situation réelle, les instructions 
 
 ### Questions fréquentes
 
+Les gestes de premiers secours ont-ils changé en 2026 ?
+
+Oui, la Sécurité civile a mis à jour ses références nationales en juillet 2026. Exemple : pour un bébé en arrêt cardiaque, on masse avec les deux pouces, les mains autour de la poitrine. Des fiches plus anciennes montrent encore deux doigts.
+
 Quels sont les premiers gestes à effectuer face à une victime ?
 
 Sécurisez les lieux sans vous mettre en danger, vérifiez si la victime répond et respire normalement, puis alertez les secours. Les gestes suivants dépendent de son état. Suivez les instructions de votre interlocuteur et restez auprès de la personne.
@@ -19480,6 +19514,8 @@ Une formation aux premiers secours est-elle indispensable ?
 Une formation pratique est fortement recommandée pour apprendre les techniques correctes et savoir les adapter. En l'absence de formation, ne renoncez pas à appeler les secours ou à porter assistance. Le service d'urgence peut vous guider dans les gestes nécessaires.
 
 ### Sources officielles
+
+- Sécurité civile (ministère de l’Intérieur) — Références nationales « Premiers secours citoyen », juillet 2026 (PDF)
 
 - Croix-Rouge française — Les étapes pour porter secours : protéger, alerter, secourir
 
@@ -45630,7 +45666,7 @@ Bouchon dans l’œil | Ne frottez pas et n’appuyez pas. Consultez en urgence 
 
 Pile bouton avalée | Appelez tout de suite le 15 ou un centre antipoison. Ni boisson, ni vomissement. | Pile bouton
 
-Étouffement à table | La personne ne peut plus parler ni tousser : cinq claques dans le dos, puis cinq compressions. | Étouffement
+Étouffement à table | La personne ne peut plus parler ni tousser : jusqu’à cinq claques dans le dos, puis jusqu’à cinq compressions. | Étouffement
 
 Brûlure | Refroidissez sous l’eau courante tempérée. | Brûlure
 
