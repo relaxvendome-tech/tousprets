@@ -1,40 +1,26 @@
 {
- "id": "2026-12-24-g9",
+ "id": "2026-12-24-g10",
  "lire": [
   {
-   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1435",
-   "liens": "/R[0-9]|thesee|masecurite|visio|N31138",
-   "limite": 25
-  },
-  {
-   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31324",
-   "liens": "/R[0-9]|perceval|opposition",
+   "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/habitation/cambriolage-reagir-limiter-risques",
+   "liens": "plainte|opération|tchat",
    "limite": 15
   },
   {
-   "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/comment-porter-plainte",
-   "liens": "demarches|plainte|thesee|rendez|orient",
-   "limite": 25
+   "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/securite-routiere-et-transport/delit-de-fuite",
+   "liens": "plainte|accueil",
+   "limite": 15
   },
   {
-   "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/famille-et-aides-aux-victimes/violences-conjugales-guide-preparer-son-depart-en-toute-securite",
-   "liens": "tchat|violences|memo|psy|nouveau|arretons|protection",
-   "limite": 25
+   "url": "https://www.masecurite.interieur.gouv.fr/fr/demarches-en-ligne/plainte-en-ligne",
+   "mots": "plainte",
+   "limite": 2,
+   "large": 300
   },
   {
-   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34634",
-   "liens": "/R[0-9]|tranquillit",
-   "limite": 10
-  },
-  {
-   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10485",
-   "liens": "/R[0-9]|formulaire|modèle",
-   "limite": 12
-  },
-  {
-   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35254",
-   "liens": "/R[0-9]|modèle|préfecture|commissaire",
-   "limite": 12
+   "url": "https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/habitation/demarchage-a-domicile-comment-reperer-arnaques",
+   "liens": "tchat|plainte|abus|rétract",
+   "limite": 15
   }
  ]
 }
