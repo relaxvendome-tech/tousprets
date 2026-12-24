@@ -21,7 +21,7 @@ NB = '\u00a0'
 def tb(titre, tete, lignes, serre=None):
     """Tableau lisible au téléphone ; la première cellule de chaque ligne est un en-tête de ligne.
     serre=True : tient dans la largeur du téléphone (automatique jusqu'à 3 colonnes ; à demander pour 4 colonnes de chiffres courts)."""
-    return ('<div class="tscroll" role="region" tabindex="0" aria-label="Tableau (défilable)"><table class="tbl%s"><caption>' % (' tbl-fit' if (len(tete) < 4 if serre is None else serre) else '') + titre + '</caption><thead><tr>'
+    return ('<div class="tscroll" role="region" tabindex="0" aria-label="Tableau : %s"><table class="tbl%s"><caption>' % (re.sub(r'<[^>]+>|"', '', titre), ' tbl-fit' if (len(tete) < 4 if serre is None else serre) else '') + titre + '</caption><thead><tr>'
             + ''.join('<th scope="col">%s</th>' % h for h in tete) + '</tr></thead><tbody>'
             + ''.join('<tr><th scope="row">%s</th>' % r[0] + ''.join('<td>%s</td>' % c for c in r[1:]) + '</tr>' for r in lignes) + '</tbody></table></div>')
 def ul(x, k='ul'): return '<%s>' % k + ''.join('<li>%s</li>' % i for i in x) + '</%s>' % k
