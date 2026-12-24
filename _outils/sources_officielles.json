@@ -162,6 +162,23 @@
    "url": "https://www.info.gouv.fr/risques/reagir-en-cas-dattaque-terroriste"
   }
  ],
+ "autisme-troubles-cognitifs-evacuation-crise": [
+  {
+   "org": "Ministère chargé des Personnes handicapées",
+   "titre": "Fiche à remplir pour prévenir la disparition d’un proche, et sa notice (PDF)",
+   "url": "https://handicap.gouv.fr/sites/handicap/files/2022-05/Fiche_pr%C3%A9vention_disparition%20et%20NOTICE.pdf"
+  },
+  {
+   "org": "Haute Autorité de santé",
+   "titre": "Personnes handicapées et comportements-problèmes : outils et repères (PDF)",
+   "url": "https://www.has-sante.fr/upload/docs/application/pdf/2018-03/web_anesm_synthese-outils_rbpp-2.pdf"
+  },
+  {
+   "org": "Gouvernement",
+   "titre": "Se préparer aux risques, version facile à lire et à comprendre (PDF)",
+   "url": "https://www.info.gouv.fr/upload/media/mixed/0001/16/0ff61ef4d6ef8145c41db79d523a1886fbd4f896.pdf"
+  }
+ ],
  "avalanche-prevention-alerte-secours": [
   {
    "org": "Sécurité civile (ministère de l’Intérieur)",
