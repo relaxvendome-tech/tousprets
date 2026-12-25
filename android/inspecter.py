@@ -68,6 +68,17 @@ v = js("document.getElementById('openEmergency').click();document.body.innerText
 js("localStorage.setItem('essai','1')")
 for p in (G, 'tous-les-guides.html', 'inondation-que-faire.html', 'faux-conseiller-bancaire-que-faire.html'):
     va(p); v = js("document.querySelector('h1')?.innerText"); i = js(IMG); verifie(p, '%s ; images manquantes : %s' % (v, i or 'aucune'), bool(v) and not i)
+# Toutes les pages et toutes les images, dans le vrai moteur du téléphone (photos AVIF comprises)
+va('index.html'); js("""(async()=>{const ko=[],I=new Set();let n=0;
+for(const p of new Set((await(await fetch('search-index.json')).json()).map(x=>x.u.split('#')[0]))){const r=await fetch(p);if(!r.ok){ko.push(p);continue}n++;
+new DOMParser().parseFromString(await r.text(),'text/html').querySelectorAll('img[src]').forEach(i=>I.add(i.getAttribute('src')))}
+for(const s of I)await new Promise(f=>{const i=new Image();i.onload=()=>{i.naturalWidth||ko.push(s);f()};i.onerror=()=>{ko.push(s);f()};i.src=s});
+window.__tout={n:n,images:I.size,avif:[...I].filter(s=>s.endsWith('.avif')).length,ko:ko}})().catch(e=>{window.__tout={ko:[String(e)]}});1""")
+for _ in range(90):
+    time.sleep(2); v = js("window.__tout?JSON.stringify(window.__tout):''")
+    if v: break
+v = json.loads(v or '{"ko":["délai dépassé"]}'); verifie('Toutes les pages et images', '%s pages, %s images dont %s AVIF, %d en échec %s' % (v.get('n'), v.get('images'), v.get('avif'), len(v['ko']), v['ko'][:4]), not v['ko'] and v.get('n', 0) > 400)
+v = js("['share','print','saveFile','saveImage','openFile','keepAwake','speak','stopSpeaking'].filter(k=>typeof TPAndroid[k]!=='function').join()"); verifie('Pont Android complet après réduction du code', v or '8 fonctions', not v)
 va(G); photo('4_guide')
 v = js("(()=>{const b=document.querySelector('.tp-listen'),r=document.createRange();if(!b)return 'bouton absent';r.selectNodeContents(b.previousElementSibling);const e=Math.round(b.getBoundingClientRect().top-Math.max(...[...r.getClientRects()].map(x=>x.bottom)));return e})()"); verifie('Bouton Écouter sous le texte (écart en px)', v, isinstance(v, (int, float)) and v >= 0)
 va('tous-les-guides.html'); photo('8_tous_les_guides'); lignes.append('.. moteur ' + str(js("navigator.userAgent.match(/Chrome\\/\\d+/)[0]")))

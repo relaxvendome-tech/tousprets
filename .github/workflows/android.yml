@@ -23,7 +23,9 @@ jobs:
           ref: ${{ env.SITE_REF }}
           path: site-src
       - name: Copier le site dans l'appli
-        run: python3 android/preparer_site.py site-src android/app/src/main/assets/site
+        run: |
+          pip install -q 'pillow>=11.3'   # photos AVIF
+          python3 android/preparer_site.py site-src android/app/src/main/assets/site
       - uses: actions/setup-java@v5
         with:
           distribution: temurin
@@ -36,14 +38,14 @@ jobs:
         working-directory: android
         run: |
           for i in 1 2 3 4; do
-            gradle --no-daemon bundleRelease assembleDebug && exit 0
+            gradle --no-daemon bundleRelease assembleEssai && exit 0
             echo "Tentative $i échouée, nouvel essai dans $((i * 30)) s"; sleep $((i * 30))
           done
           exit 1
       - run: |
           mkdir out
           cp android/app/build/outputs/bundle/release/app-release.aab out/tous-prets-unsigned.aab
-          cp android/app/build/outputs/apk/debug/app-debug.apk out/tous-prets-debug.apk
+          cp android/app/build/outputs/apk/essai/app-essai.apk out/tous-prets-essai.apk
           ls -la out
       - uses: actions/upload-artifact@v4
         with:

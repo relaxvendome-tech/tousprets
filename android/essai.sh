@@ -15,7 +15,7 @@ ouvrir() {
 if [ -f ancienne.apk ]; then
   ouvrir ancienne.apk; python3 android/inspecter.py --ancienne || true; adb uninstall $P
 fi
-ouvrir out/tous-prets-debug.apk
+ouvrir out/tous-prets-essai.apk
 echo "::notice title=Tailles::$(stat -c '%n %s octets' out/* | tr '\n' ';')"
 python3 android/inspecter.py || R=1
 adb logcat -d > essai/logcat.txt

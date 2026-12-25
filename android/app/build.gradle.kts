@@ -21,7 +21,17 @@ android {
             // Pas de signature ici : l'AAB est signé ensuite avec la clé d'importation
             // Bonne clé : certificat SHA-256 4C:36:D3:DC…75:F1:41 (paquet du 11/11/2026 fait pour app.thesurvivaliste.prep).
             // L'autre paquet du même jour (2C:FA:16:80…, com.thesurvivaliste.app) n'est pas la clé de cette appli.
-            isMinifyEnabled = false
+            // R8 : retire le code et les ressources des bibliothèques dont l'appli ne se sert pas
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
+        }
+        // Même code réduit que « release », mais ouvrable par l'essai automatique. Jamais publié.
+        create("essai") {
+            initWith(getByName("release"))
+            isDebuggable = true
+            signingConfig = signingConfigs.getByName("debug")
+            matchingFallbacks += "release"
         }
     }
 
