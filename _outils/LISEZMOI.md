@@ -6,10 +6,16 @@ python3 _outils/metadonnees.py                  # auteur, illustration et crédi
 python3 _outils/balises_images.py               # métadonnées IPTC/XMP dans les fichiers image (exiftool requis)
 python3 _outils/dates_editoriales.py --ecrire   # dates = dernière modification réelle du texte (historique git complet requis)
 python3 _outils/catalogue.py                    # cartes, compteurs, recherche, sitemap, llms.txt, llms-full.txt, flux.xml
+# ici : incrémenter CACHE_VERSION dans sw.js, puis
+python3 _outils/hors_ligne.py                   # toujours en dernier : empreintes et lots des guides hors ligne
 python3 _outils/controle.py                     # doit finir par « 0 erreur(s) »
 python3 _outils/test_site.py                    # navigateur : 4 largeurs, clavier, hors ligne (Playwright requis)
 ```
-Puis incrémenter `CACHE_VERSION` dans `sw.js`. Un second passage ne doit rien changer.
+Un second passage ne doit rien changer.
+
+- **Hors ligne (v432)** : `cache-manifest.json` donne l'empreinte de chaque page et de chaque fichier installé. Le téléphone ne télécharge que ce qui a changé. GitHub Pages redate tous les fichiers à chaque publication : sans ce manifeste, tout repart. Oublié ou d'une autre version, il est ignoré : rien ne casse, mais le téléphone retélécharge 1,5 Mo par version. `controle.py` le signale.
+- `offline-guides/lot-XX.json.gz` : les guides groupés pour la première installation (1,8 Mo au lieu de 3,8). Refaits seulement quand plus de 25 % des guides ont changé ; entre-temps, les pages modifiées se téléchargent une par une.
+- `sw.js` : ne jamais rien attendre dans « activate » (toutes les pages se bloquent). Les guides sont compressés sur le téléphone (cache `tous-prets-guides-gzip-v1`), les photos vues ont leur propre cache, plafonné à 20 Mo.
 
 - **Nouveau guide** : créer `page.html`, lancer la procédure. La rubrique vient de `catalogue.json`, d'une balise `<meta name="tp:rubrique" content="eau">`, ou à défaut de ses liens (signalé, à confirmer).
 - **Écrire vite un guide** : `gabarit_guide.py` fabrique la page complète à partir du contenu (exemples : `guides_v375.py`, `guides_v376.py`, `guides_v376b.py`) ; `schema_guide.py` fait le visuel d'en-tête et de partage, à déclarer par `"visuel": "graphique"` dans `catalogue.json`. Relancer un fichier de contenu réécrit ses pages : toute retouche se fait dans ce fichier.

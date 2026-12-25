@@ -118,6 +118,8 @@ for ua in re.findall(r'User-agent: (.+)', C.rd('robots.txt')):
 sw = C.rd('sw.js')
 for u in re.findall(r"^\s+'\./([^']+)'", sw, re.M):
     if not os.path.exists(u): E['fichier précaché absent'].append(u)
+r = subprocess.run([sys.executable, '_outils/hors_ligne.py', '--verifie'], capture_output=True, text=True)
+if r.returncode: E['hors ligne : incrémenter CACHE_VERSION puis lancer _outils/hors_ligne.py'] += r.stderr.strip().split('\n')
 fam = json.loads(C.rd('_outils/familles.json'))
 for nom, x in fam.items():
     if nom[0] == '_': continue

@@ -140,4 +140,8 @@ def main():
 
 
 if __name__ == "__main__":
+    # Empreintes du hors ligne : remises à jour ici, pour qu'une publication ne les oublie jamais (voir hors_ligne.py)
+    import subprocess
+    r = subprocess.run([sys.executable, str(Path(__file__).with_name("hors_ligne.py"))], capture_output=True, text=True)
+    if r.returncode: print("[CRITIQUE] hors ligne : " + (r.stderr.strip() or r.stdout.strip())[:300])
     main()

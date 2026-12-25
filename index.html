@@ -522,13 +522,15 @@ window.tpAz={init:init};
   window.tpBoot=start;
   var go=document.documentElement.classList.contains('in-app')||/^#(screen-|app-start|ma-preparation$|prep$|stock$|profils$|contacts$|voisinage$|scenarios$|guides$)/.test(location.hash);
   try{if(!go&&localStorage.length>0)go=true;}catch(e){}
-  if(go){start();window.addEventListener('load',function(){if(!done)sw();});window.addEventListener('online',function(){if(!done)start();});return;}
+  /* téléphone trop ancien pour l'appli (moteur d'avant 2020) : « Urgence » ouvre quand même la page « Que faire ? » */
+  document.addEventListener('click',function(e){if(done&&typeof window.showScreen!=='function'&&e.target.closest&&e.target.closest('#openEmergency')){e.preventDefault();location.href='urgence.html';}},true);
+  if(go){start();window.addEventListener('load',sw);window.addEventListener('online',function(){if(!done)start();});return;}
   /* premier geste : on injecte tout de suite si l'appli est déjà préchargée, sinon on la charge et on rejoue le clic */
   ['pointerdown','touchstart','keydown'].forEach(function(t){document.addEventListener(t,function(){if(!boot())start();},{capture:true,passive:true});});
   document.addEventListener('click',function(e){if(done)return;var el=e.target.closest&&e.target.closest('[data-v14go],[data-screen],a[href^="#screen-"],a[href="#app-start"],#openSettings,#openEmergency');if(!el)return;e.preventDefault();e.stopPropagation();pending=el;setTimeout(function(){repli(el)},4000);start();},true);
   window.addEventListener('hashchange',function(){if(/^#(screen-|app-start|ma-preparation$|prep$|stock$|profils$|contacts$|voisinage$|scenarios$|guides$)/.test(location.hash))start();});
   function inter(){try{var f=new FontFace('Inter',"url(fonts/inter-latin-wght-normal.woff2) format('woff2')",{weight:'100 900',display:'swap'});f.load().then(function(x){document.fonts.add(x)},function(){})}catch(e){}}
-  function sw(){try{if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});}catch(e){}}
+  function sw(){try{var S=navigator.serviceWorker;if(!S)return;S.register('sw.js').catch(function(){});var guides=function(){S.ready.then(function(r){if(r.active)r.active.postMessage('guides');}).catch(function(){});};S.addEventListener('controllerchange',guides);guides();}catch(e){}}
   function pre(){inter();sw();setTimeout(function(){load().catch(function(){loading=null})},1200);}
   if(document.readyState==='complete')pre();else window.addEventListener('load',pre);
 })();
