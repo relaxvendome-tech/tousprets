@@ -13,6 +13,7 @@ Usage : python3 _outils/metadonnees.py [--verifie]"""
 import glob, html, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import espaces
+import webp_picture
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 B = 'https://tousprets.fr/'
@@ -133,7 +134,7 @@ def main(ecrire=True):
     n, alertes, chg = 0, [], []
     for p in sorted(glob.glob(os.path.join(ROOT, '*.html'))):
         f = os.path.basename(p); t = open(p, encoding='utf-8').read()
-        u = espaces.corriger(traiter(f, t, alertes))
+        u = webp_picture.corriger(espaces.corriger(traiter(f, t, alertes)))
         if u != t:
             chg.append(f)
             if ecrire: open(p, 'w', encoding='utf-8').write(u)
