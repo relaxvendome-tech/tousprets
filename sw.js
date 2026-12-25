@@ -48,6 +48,7 @@ const STATE_URL = './.tp-offline-state.json'; // local, pas une URL publiée
 const MINUTE = 60 * 1000, HOUR = 60 * MINUTE, DAY = 24 * HOUR, MAX_AGE = 7 * DAY;
 const IMAGE_MAX_BYTES = 20 * 1024 * 1024, IMAGE_MAX_ENTRIES = 160;
 const A_RAFRAICHIR = /(hypoglycemie-diabete|electrocution-accident|brulure-chimique|brulure-thermique|arret-cardiaque|personne-inconsciente|noyade-prevention|intoxication-produits|hypothermie-rechauffement|monoxyde-de-carbone|accident-nucleaire|surdose-medicaments|risque-suicidaire)/;
+const SANTE = ['medical','blessures','secours','enfants']; // rubriques de search-index.json
 const scope = new URL(self.registration.scope);
 const abs = u => new URL(u.url || u, scope).href;
 const key = u => { const x = new URL(abs(u)); x.search = ''; x.hash = ''; return x.href; };
@@ -164,7 +165,7 @@ async function currentManifest(core) {
 }
 async function loadState(core) {
   try {const r=await core.match(STATE_URL);const s=r&&await r.json();if(s&&s.attempts&&typeof s.attempts==='object')return s;}catch(_){}
-  return {manifestAt:0,lastScan:0,attempts:{}};
+  return {debut:Date.now(),manifestAt:0,lastScan:0,attempts:{}};
 }
 async function saveState(core,s) {
   try {await core.put(STATE_URL,new Response(JSON.stringify(s),{headers:{'Content-Type':'application/json'}}));}catch(_){/* quota : l'application reste utilisable */}
@@ -187,7 +188,9 @@ function attemptTarget(hash) { return hash || 'http:'+CACHE_VERSION; }
 function mayTry(s,u,hash,absent=false) { const a=s.attempts[rel(u)];return !a||a.target!==attemptTarget(hash)||Date.now()-a.at>=(absent&&!a.http?MINUTE:HOUR); }
 function markTry(s,u,hash) { s.attempts[rel(u)]={at:Date.now(),target:attemptTarget(hash)}; }
 function versioned(k) { return /^tous-prets-v\d+$/.test(k); }
-async function oldVersions() {return (await caches.keys()).filter(k=>versioned(k)&&k!==CACHE_VERSION).sort((a,b)=>Number(b.split('v').pop())-Number(a.split('v').pop()));}
+const numero=k=>Number(k.slice(12)); // tous-prets-v431 → 431
+// Seulement les versions PLUS ANCIENNES : la suivante peut être en cours d'installation pendant que celle-ci travaille.
+async function oldVersions() {return (await caches.keys()).filter(k=>versioned(k)&&numero(k)<numero(CACHE_VERSION)).sort((a,b)=>numero(b)-numero(a));}
 async function namedMatch(name,u) {return caches.match(key(u),{cacheName:name,ignoreSearch:true});}
 async function priorResponse(u,versions) {
   for(const name of versions){const r=await namedMatch(name,u);if(usable(r))return r;}
@@ -231,7 +234,7 @@ async function telecharger(core,s,todo,ranger) {
       try{await ranger(u,await fetchReal(u,old,hash));}
       catch(e){ // copie précédente conservée
         if(e&&e.http)s.attempts[rel(u)].http=e.http;
-        if(e&&e.name==='QuotaExceededError')s.plein=Date.now();
+        plein(e,s);
       }
     }
   }
@@ -249,12 +252,13 @@ async function refreshCore(core,m,s) {
   await telecharger(core,s,todo,(u,f)=>cacheOne(core,u,f.r,false,f.hash,f.network,f.checkedAt));
 }
 // Migration locale : le cache historique reste lisible tant que tous les guides ne sont pas présents.
-async function migrateGuides(cache,urls) {
+function plein(e,s) { if(e&&e.name==='QuotaExceededError')s.plein=Date.now(); return !!s.plein; }
+async function migrateGuides(cache,urls,s) {
   if(!(await caches.has(LEGACY_GUIDES)))return;
   for(const u of urls){
     const current=await cache.match(key(u));if(usableGuide(current))continue;
     const old=await namedMatch(LEGACY_GUIDES,u);if(!usable(old))continue;
-    try {await cacheOne(cache,u,old,true,null,false,0,true);}catch(_){/* quota/flux : garder la copie historique */}
+    try {await cacheOne(cache,u,old,true,null,false,0,true);}catch(e){if(plein(e,s))return;/* sinon : garder la copie historique */}
   }
 }
 // Les lots sont facultatifs. Chaque ligne atteste son SHA du HTML PUBLIC d'origine.
@@ -283,17 +287,18 @@ async function fillMissingPacks(core,cache,m,s,urls) {
         const body=new Response(html,{headers:h});if(await rawHash(body)!==compactHash)continue;
         await cacheOne(cache,u,body,true,originalHash,false,0,true);
       }
-    }catch(_){/* lot invalide/API échouée : télécharger les pages manquantes individuellement */}
+    }catch(e){if(plein(e,s))return;/* lot invalide ou API absente : télécharger les pages manquantes une par une */}
   }
 }
-async function fillGuides(core,m,s,maj) {
+async function fillGuides(core,m,s) {
   const index=await core.match(key('./search-index.json'));if(!index)return 1;
   const list=await index.json();
   const urls=[...new Set(list.map(x=>'./'+x.u).filter(u=>/\.html$/.test(u)))];
+  const sante=new Set(list.filter(x=>SANTE.includes(x.s)||A_RAFRAICHIR.test(x.u)).map(x=>'./'+x.u));
   if(!urls.length)return 1;
   const cache=await caches.open(GUIDES_CACHE);
   // 1. Migrer les copies anciennes (y compris les fichiers du précache), sans réseau.
-  await migrateGuides(cache,urls);
+  await migrateGuides(cache,urls,s);if(s.plein)return 0;
   for(const u of urls){
     const fromCore=await core.match(key(u));if(!usable(fromCore))continue;
     const old=await cache.match(key(u)),hash=expected(m,u);
@@ -302,15 +307,15 @@ async function fillGuides(core,m,s,maj) {
     }
   }
   // 2. Un lot n'est téléchargé que pour une vraie série de pages manquantes.
-  await fillMissingPacks(core,cache,m,s,urls);
+  await fillMissingPacks(core,cache,m,s,urls);if(s.plein)return 0;
   // 3. Comparer les en-têtes seulement. Jamais de lecture du corps pour une copie identique.
-  urls.sort((a,b)=>Number(A_RAFRAICHIR.test(b))-Number(A_RAFRAICHIR.test(a)));
+  urls.sort((a,b)=>Number(sante.has(b))-Number(sante.has(a)));
   const todo=[];
   for(const u of urls){
     const old=await cache.match(key(u)),hash=expected(m,u),ok=usableGuide(old);
     if(ok&&hash&&fingerprint(old)===hash)continue;
-    // Sans manifeste valable : les consignes de santé à chaque version, les autres copies après 7 jours. Jamais tout.
-    if(ok&&!hash&&!(maj&&A_RAFRAICHIR.test(u))&&Date.now()-lastChecked(old)<MAX_AGE)continue;
+    // Sans manifeste valable : santé et secours revus une fois par version (jusqu'à réussite), le reste après 7 jours. Jamais tout.
+    if(ok&&!hash&&(sante.has(u)?lastChecked(old)>s.debut:Date.now()-lastChecked(old)<MAX_AGE))continue;
     if(mayTry(s,u,hash,!ok))todo.push({u,old:ok?old:null,hash});
   }
   await telecharger(core,s,todo,async(u,f)=>{
@@ -333,11 +338,11 @@ async function maintain(){
   s.plein=0;
   const versions=await oldVersions();
   if(versions.length){await migrateImages(versions);await Promise.all(versions.map(name=>caches.delete(name)));}
-  const maj=!s.lastScan,m=await rereadManifest(core,s);
+  const m=await rereadManifest(core,s);
   await refreshCore(core,m,s);
-  const absents=await fillGuides(core,m,s,maj);
+  const absents=s.plein?0:await fillGuides(core,m,s);
   s.lastScan=Date.now();s.fini=!!m&&!absents&&!s.plein;
-  nextScan=s.lastScan+(s.fini?HOUR:absents?MINUTE:10*MINUTE);
+  nextScan=s.plein?s.plein+6*HOUR:s.lastScan+(s.fini?HOUR:absents?MINUTE:10*MINUTE);
   await saveState(core,s);
 }
 function maybeMaintain(event){
@@ -384,21 +389,23 @@ self.addEventListener('message',event=>{if(event.data==='guides')maybeMaintain(e
 
 function pageKey(req){const u=new URL(req.url);return u.pathname===scope.pathname||u.pathname===scope.pathname+'index.html'?key('./index.html'):u.pathname.endsWith('.html')?key(req):req;}
 async function currentMatch(u){
-  for(const name of [CACHE_VERSION,GUIDES_CACHE,LEGACY_GUIDES,IMAGES_CACHE]){
-    const r=await namedMatch(name,u);if(name===GUIDES_CACHE?!usableGuide(r):!usable(r))continue;
-    try{return await decode(r);}catch(_){/* cache historique si décompression impossible */}
-  }
+  const copies=[];
+  for(const name of [CACHE_VERSION,GUIDES_CACHE,LEGACY_GUIDES,IMAGES_CACHE]){const r=await namedMatch(name,u);if(name===GUIDES_CACHE?usableGuide(r):usable(r))copies.push(r);}
+  copies.sort((a,b)=>lastChecked(b)-lastChecked(a)); // la plus récente d'abord ; l'ordre des caches en cas d'égalité
+  for(const r of copies){try{return await decode(r);}catch(_){/* copie suivante si la décompression échoue */}}
   return undefined;
 }
-function putInCache(event,u,r){
+function putInCache(event,u,r,demande=Date.now()){
   if(r&&r.ok&&r.status===200&&r.type==='basic'){
     const copy=r.clone(),k=key(u),html=new URL(k).pathname.endsWith('.html'),core=corePaths.has(k);
     event.waitUntil((async()=>{
       // Les réponses réseau sont gardées avec leur VRAIE empreinte, sans modifier la page servie.
       if(html&&!core){if(!/text\/html/i.test(copy.headers.get('content-type')||'')||(await copy.clone().blob()).size<1000)return;}
       const c=await caches.open(html&&!core?GUIDES_CACHE:CACHE_VERSION),hash=await rawHash(copy),old=await c.match(k);
-      if((html&&!core?usableGuide(old):usable(old))&&fingerprint(old)===hash)return;
-      await cacheOne(c,u,copy,html&&!core,hash,true);
+      const attendu=expected(await currentManifest(await caches.open(CACHE_VERSION)),k),bon=html&&!core?usableGuide(old):usable(old);
+      // Déjà la bonne copie, ou réponse gardée par le navigateur (jusqu'à 10 minutes) plus vieille que celle du manifeste.
+      if(bon&&(fingerprint(old)===hash||(attendu&&fingerprint(old)===attendu)))return;
+      await cacheOne(c,u,copy,html&&!core,hash,true,demande);
     })().catch(()=>{}));
   }return r;
 }
@@ -420,11 +427,13 @@ self.addEventListener('fetch',event=>{
   if(isPage){
     const k=pageKey(req),reponse=fetch(req),fin=()=>{pagesEnCours--;};
     pagesEnCours++;reponse.then(fin,fin);
-    const net=reponse.then(async r=>{if(r.ok)return putInCache(event,k,r);if(r.status<500)return r;return await currentMatch(k)||r;}).then(cleanResponse);
+    const demande=Date.now();
+    // Page supprimée (404, 410) : le dire. Serveur en panne ou qui limite (403, 429, 5xx) : la copie enregistrée.
+    const net=reponse.then(async r=>{if(r.ok)return putInCache(event,k,r,demande);if(r.type==='opaqueredirect'||r.status===404||r.status===410)return r;return await currentMatch(k)||r;}).then(cleanResponse);
     event.respondWith(sansAttendre(event,net,k,4000).catch(()=>offlinePage(k)));return;
   }
   if(/\.(css|js|json)$/.test(u.pathname)){
-    const net=fetch(req).then(r=>r.ok?putInCache(event,req,r):r);
+    const net=fetch(req).then(async r=>r.ok?putInCache(event,req,r):await currentMatch(req)||r);
     event.respondWith(sansAttendre(event,net,req,1500).catch(async()=>await currentMatch(req)||Response.error()));return;
   }
   if(imagePath(req)){

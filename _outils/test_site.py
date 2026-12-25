@@ -63,6 +63,7 @@ with sync_playwright() as p:
         v1 = g.evaluate("caches.keys()"); vers = lambda l: [x for x in l if x[12:].isdigit()]; nv = vers(v1); ok('mise à jour : %s remplace %s' % (nv, vers(v0)), len(nv) == 1 and nv[0] not in v0, v1)
         ok('mise à jour : données conservées', all(g.evaluate("k=>localStorage.getItem(k)", k) for k in don) and g.evaluate("localStorage.getItem('water_stock_v1')") == don['water_stock_v1'])
     n = attendre(g, G['compteurs']['hors_ligne'] - 2); ok('hors ligne : %d guides et pages enregistrés' % n, n >= G['compteurs']['hors_ligne'] - 2, n)
+    f = g.evaluate("""async()=>{const m=(await (await fetch('cache-manifest.json')).json()).sha256,n=(await caches.keys()).find(x=>x.startsWith('tous-prets-guides-gzip'));let k=0;if(n){const c=await caches.open(n);for(const r of await c.keys()){const u=new URL(r.url).pathname.slice(1);if(m[u]&&m[u]===(await c.match(r)).headers.get('X-TP-Origin-SHA256'))k++}}return k}"""); ok('hors ligne : %d guides à jour d’après le manifeste' % f, f >= G['compteurs']['hors_ligne'] - 2, f)
     c.set_offline(True)
     for f, mot in (('arret-cardiaque-massage-defibrillateur.html', 'basculez doucement la tête'), ('dangers-cyberattaques-consequences.html', 'dangers'), ('mega-incendie-evacuation-massive.html', 'incendie'), ('urgence.html', '112'), ('index.html', 'kit')):
         g.goto(U + f); ok('hors ligne : ' + f, mot in g.content()); 

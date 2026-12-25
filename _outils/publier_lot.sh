@@ -16,7 +16,7 @@ python3 _outils/import_lot.py "$F" reagir | tail -1
 (cd _outils && timeout 400 python3 redesign.py >/dev/null 2>&1)
 git checkout -q -- _outils/__pycache__ checklist-kit-urgence-72h.pdf 2>/dev/null || true
 v=$(grep -o "tous-prets-v[0-9]*" sw.js | head -1 | sed 's/tous-prets-v//'); sed -i "s/tous-prets-v$v/tous-prets-v$((v+1))/" sw.js
-python3 _outils/hors_ligne.py | tail -1
+python3 _outils/hors_ligne.py >/dev/null   # sans « | » : un échec doit arrêter la publication
 python3 _outils/ecc_audit.py . --max 20 | head -1
 git add -A && git -c user.name="relaxvendome-tech" -c user.email="relaxvendome@gmail.com" commit -qm "Bible $(basename $F .json) : $(python3 -c "import json,sys;print(', '.join(x['slug'] for x in json.load(open('$F'))))") ; cache v$((v+1))
 
