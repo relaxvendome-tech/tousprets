@@ -51,7 +51,7 @@ with sync_playwright() as p:
     # 5. hors ligne, puis mise à jour du service worker depuis l'ancienne version
     def attendre(g, n, sec=150):
         for _ in range(sec):
-            k = g.evaluate("caches.open('tous-prets-guides').then(c=>c.keys()).then(k=>k.length)")
+            k = g.evaluate("caches.keys().then(async n=>Math.max(0,...await Promise.all(n.filter(x=>x.startsWith('tous-prets-guides')).map(async x=>(await (await caches.open(x)).keys()).length))))")
             if k >= n: return k
             g.wait_for_timeout(1000)
         return k
@@ -60,7 +60,7 @@ with sync_playwright() as p:
     g.goto(U + 'index.html'); g.evaluate("d=>Object.entries(d).forEach(([k,v])=>localStorage.setItem(k,v))", don); g.evaluate("navigator.serviceWorker.ready.then(()=>1)")
     if ANC:
         attendre(g, 380); v0 = g.evaluate("caches.keys()"); racine[0] = ROOT; g.goto(U + 'index.html'); g.evaluate("navigator.serviceWorker.getRegistration().then(r=>r.update())"); g.wait_for_timeout(25000)
-        v1 = g.evaluate("caches.keys()"); nv = [x for x in v1 if x != 'tous-prets-guides']; ok('mise à jour : %s remplace %s' % (nv, [x for x in v0 if x != 'tous-prets-guides']), len(nv) == 1 and nv[0] not in v0, v1)
+        v1 = g.evaluate("caches.keys()"); vers = lambda l: [x for x in l if x[12:].isdigit()]; nv = vers(v1); ok('mise à jour : %s remplace %s' % (nv, vers(v0)), len(nv) == 1 and nv[0] not in v0, v1)
         ok('mise à jour : données conservées', all(g.evaluate("k=>localStorage.getItem(k)", k) for k in don) and g.evaluate("localStorage.getItem('water_stock_v1')") == don['water_stock_v1'])
     n = attendre(g, G['compteurs']['hors_ligne'] - 2); ok('hors ligne : %d guides et pages enregistrés' % n, n >= G['compteurs']['hors_ligne'] - 2, n)
     c.set_offline(True)
