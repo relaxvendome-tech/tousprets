@@ -17,8 +17,9 @@ if [ -f ancienne.apk ]; then
 fi
 ouvrir out/tous-prets-essai.apk
 echo "::notice title=Tailles::$(stat -c '%n %s octets' out/* | tr '\n' ';')"
-python3 android/inspecter.py || R=1
+timeout 1200 python3 android/inspecter.py || R=1
 adb logcat -d > essai/logcat.txt
+[ "${R:-0}" = 0 ] || grep -E 'lowmemorykiller|am_proc_died|am_crash|Fatal signal|RenderProcess|crash_dump|OutOfMemory' essai/logcat.txt | cut -c1-220 | tail -30
 if grep -A12 "FATAL EXCEPTION" essai/logcat.txt | grep -q "$P"; then
   echo "::error title=Plantage::$(grep -A14 'FATAL EXCEPTION' essai/logcat.txt | cut -c1-200 | head -16 | sed ':a;N;$!ba;s/\n/%0A/g')"; exit 1
 fi

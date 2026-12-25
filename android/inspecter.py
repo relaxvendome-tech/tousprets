@@ -5,7 +5,7 @@ ANCIENNE = '--ancienne' in sys.argv
 P = 'app.thesurvivaliste.prep'; A = 'https://appassets.androidplatform.net/assets/site/'
 def adb(c): return subprocess.run(['adb', 'shell', c], capture_output=True, text=True, timeout=90).stdout.strip()
 def brancher():
-    pages = json.load(urllib.request.urlopen('http://127.0.0.1:9222/json'))
+    pages = json.load(urllib.request.urlopen('http://127.0.0.1:9222/json', timeout=15))
     return websocket.create_connection([p for p in pages if p['type'] == 'page'][0]['webSocketDebuggerUrl'], suppress_origin=True, timeout=25)
 w = brancher()
 n = 0
@@ -58,6 +58,7 @@ if ANCIENNE:
     fin('Version publiée 2.0.2'); sys.exit(0)
 
 v = js("document.title+' | '+document.body.innerText.slice(0,120)"); verifie('Accueil', v, v and 'Tous prêts' in v); photo('1_accueil')
+v = adb('settings get global airplane_mode_on'); verifie('Mode avion', 'actif' if v == '1' else v, v == '1')
 verifie('Réseau', js("fetch('https://tousprets.fr/robots.txt',{mode:'no-cors'}).then(()=>'présent',()=>'coupé')"))
 v = js(IMG); verifie('Images de l’accueil manquantes', v or 'aucune', not v)
 v = js(BANDEAU); verifie("Bandeau « Installez l'app »", v or 'absent', not v)
@@ -68,16 +69,17 @@ v = js("document.getElementById('openEmergency').click();document.body.innerText
 js("localStorage.setItem('essai','1')")
 for p in (G, 'tous-les-guides.html', 'inondation-que-faire.html', 'faux-conseiller-bancaire-que-faire.html'):
     va(p); v = js("document.querySelector('h1')?.innerText"); i = js(IMG); verifie(p, '%s ; images manquantes : %s' % (v, i or 'aucune'), bool(v) and not i)
-# Toutes les pages et toutes les images, dans le vrai moteur du téléphone (photos AVIF comprises)
-va('index.html'); js("""(async()=>{const ko=[],I=new Set();let n=0;
+# Toutes les pages et toutes les images, dans le vrai moteur du téléphone (photos AVIF comprises), une par une pour ménager la mémoire
+va('index.html'); js("""(async()=>{const ko=[],I=new Set();let n=0,k=0;window.__ou='pages';
 for(const p of new Set((await(await fetch('search-index.json')).json()).map(x=>x.u.split('#')[0]))){const r=await fetch(p);if(!r.ok){ko.push(p);continue}n++;
-new DOMParser().parseFromString(await r.text(),'text/html').querySelectorAll('img[src]').forEach(i=>I.add(i.getAttribute('src')))}
-for(const s of I)await new Promise(f=>{const i=new Image();i.onload=()=>{i.naturalWidth||ko.push(s);f()};i.onerror=()=>{ko.push(s);f()};i.src=s});
+for(const m of (await r.text()).matchAll(/<img[^>]+src="([^"]+)"/g))I.add(m[1])}
+for(const s of I){window.__ou=(++k)+' '+s;try{const b=await(await fetch(s)).blob();if(/svg/.test(b.type))continue;const i=await createImageBitmap(b);if(!i.width)ko.push(s);i.close()}catch(e){ko.push(s)}}
 window.__tout={n:n,images:I.size,avif:[...I].filter(s=>s.endsWith('.avif')).length,ko:ko}})().catch(e=>{window.__tout={ko:[String(e)]}});1""")
 for _ in range(90):
     time.sleep(2); v = js("window.__tout?JSON.stringify(window.__tout):''")
     if v: break
-v = json.loads(v or '{"ko":["délai dépassé"]}'); verifie('Toutes les pages et images', '%s pages, %s images dont %s AVIF, %d en échec %s' % (v.get('n'), v.get('images'), v.get('avif'), len(v['ko']), v['ko'][:4]), not v['ko'] and v.get('n', 0) > 400)
+    ou = js("window.__ou") or 'page rechargée'
+v = json.loads(v or json.dumps({'ko': ['arrêt à : ' + ou]})); verifie('Toutes les pages et images', '%s pages, %s images dont %s AVIF, %d en échec %s' % (v.get('n'), v.get('images'), v.get('avif'), len(v['ko']), v['ko'][:4]), not v['ko'] and v.get('n', 0) > 400)
 v = js("['share','print','saveFile','saveImage','openFile','keepAwake','speak','stopSpeaking'].filter(k=>typeof TPAndroid[k]!=='function').join()"); verifie('Pont Android complet après réduction du code', v or '8 fonctions', not v)
 va(G); photo('4_guide')
 v = js("(()=>{const b=document.querySelector('.tp-listen'),r=document.createRange();if(!b)return 'bouton absent';r.selectNodeContents(b.previousElementSibling);const e=Math.round(b.getBoundingClientRect().top-Math.max(...[...r.getClientRects()].map(x=>x.bottom)));return e})()"); verifie('Bouton Écouter sous le texte (écart en px)', v, isinstance(v, (int, float)) and v >= 0)

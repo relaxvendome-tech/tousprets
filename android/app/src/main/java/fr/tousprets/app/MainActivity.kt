@@ -65,7 +65,9 @@ class MainActivity : ComponentActivity() {
     var href = this.getAttribute('href') || '', name = this.getAttribute('download') || 'tous-prets.json';
     if (this.hasAttribute('download') && href.indexOf('blob:') === 0 && blobs[href]) {
       var b = blobs[href];
-      b.text().then(function(t){ TPAndroid.saveFile(name, b.type || 'application/octet-stream', t); });
+      var lecteur = new FileReader(); // Blob.text() manque aux WebView d'avant 2019
+      lecteur.onload = function(){ TPAndroid.saveFile(name, b.type || 'application/octet-stream', String(lecteur.result)); };
+      lecteur.readAsText(b);
       return;
     }
     if (this.hasAttribute('download') && href.indexOf('data:image/png;base64,') === 0) {

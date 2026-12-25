@@ -4,8 +4,9 @@ Usage : python3 android/preparer_site.py site-src android/app/src/main/assets/si
 - Toutes les pages .html sont gardées. Le reste n'entre que si une page, un style, un script ou un JSON embarqué le cite.
 - Images en simple téléchargement (<a download> : infographies HD à imprimer, logos de presse) : laissées sur le site.
   L'appli ouvre alors le navigateur (MainActivity.handleUrl). Les PDF, eux, restent embarqués.
-- Une seule version de chaque photo, 960 px. Guides de santé, de secours et enfants : WebP, lisible par tous les téléphones.
-  Autres guides : AVIF, moitié moins lourd à netteté égale (WebView 89, mars 2021, ou plus récent ; sinon le cadre est masqué, le texte reste).
+- Une seule version de chaque photo, 960 px. Santé, secours, enfants, personnes fragiles, feu et gaz : WebP, lisible par tous les
+  téléphones. Autres guides : AVIF, moitié moins lourd à netteté égale (WebView 89, mars 2021, ou plus récent ; sinon la photo est
+  remplacée par sa description).
 - Retiré des pages : JSON-LD, balises de partage, statistiques, service worker. Le lien canonique reste : le bouton Partager s'en sert.
 """
 import collections, html, io, json, os, re, shutil, sys
@@ -13,13 +14,15 @@ from concurrent.futures import ProcessPoolExecutor
 from urllib.parse import unquote
 from PIL import Image, features
 
-SANTE = {'medical', 'blessures', 'secours', 'enfants'}               # rubriques de _outils/catalogue.json
+SANTE = {'medical', 'blessures', 'secours', 'enfants', 'vulnerables'}  # rubriques de _outils/catalogue.json
+DANGER = re.compile(r'\b(?:feu|feux|incendie|gaz|monoxyde|electrocution)\b')      # gestes de secours rangés dans d'autres rubriques
 JAMAIS = {'sw.js', 'count.js', 'manifest.json', 'cache-manifest.json', 'favicon.ico'}
 TEXTE = ('.html', '.css', '.js', '.json', '.svg')
 CHEMIN = re.compile(r'[\w\-./%~]+\.(?:html|css|json|js|svg|webp|jpe?g|png|gif|avif|pdf|woff2?|csv)(?![\w])', re.I)
 PHOTO = re.compile(r'img/photos/(?:\d+/)?([\w\-.]+)\.(?:webp|jpe?g)\b', re.I)
-# Photo illisible par un vieux téléphone, ou absente : pas de cadre vide, le texte du guide suffit
-SECOURS = "<script>addEventListener('error',function(e){var i=e.target;if(i&&i.tagName==='IMG')(i.closest('figure')||i).style.display='none'},true)</script>"
+# Photo illisible par un vieux téléphone : sa description la remplace, sans cadre vide
+SECOURS = ("<script>addEventListener('error',function(e){var i=e.target,f,p;if(!i||i.tagName!=='IMG')return;i.style.display='none';f=i.closest('figure');"
+           "if(f&&i.alt){p=document.createElement('p');p.textContent='Photo : '+i.alt;f.parentNode.insertBefore(p,f);f.style.display='none'}},true)</script>")
 
 
 def alleger(t):
@@ -59,7 +62,7 @@ def photo(a):
     im = Image.open(f).convert('RGB')
     if im.width > 960: im = im.resize((960, round(im.height * 960 / im.width)), Image.LANCZOS)
     b = io.BytesIO()
-    if sante: im.save(b, 'WEBP', quality=66, method=6)
+    if sante: im.save(b, 'WEBP', quality=60, method=6)
     else: im.save(b, 'AVIF', quality=44, speed=4)
     return base, 'webp' if sante else 'avif', b.getvalue()
 
@@ -80,8 +83,8 @@ def main(src, dst):
         if f not in T and f.endswith(TEXTE): T[f] = lire(f)
         for c in cites(T.get(f, ''), f, S) - garde: garde.add(c); file.append(c)
     cat = json.load(open(os.path.join(src, '_outils/catalogue.json'), encoding='utf-8'))['pages']
-    sante = {PHOTO.search(m).group(1) for f in pages if cat.get(f, {}).get('rubrique') in SANTE
-             for m in re.findall(r'<figure[^>]*hero-img.*?</figure>', T[f], re.S) if PHOTO.search(m)}
+    sante = {m.group(1) for f in pages if cat.get(f, {}).get('rubrique') in SANTE or DANGER.search(f.replace('-', ' '))
+             for x in re.findall(r'<figure\b.*?</figure>', T[f], re.S) for m in PHOTO.finditer(x)}
     photos = {m.group(1) for f in garde if (m := PHOTO.fullmatch(f))}
     shutil.rmtree(dst, ignore_errors=True)
     def ecrire(f, d):
