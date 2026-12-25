@@ -5,6 +5,7 @@ const CACHE_VERSION = 'tous-prets-v431';
 // Indispensables au démarrage hors ligne : leur échec fait échouer l'installation (l'ancien SW reste actif).
 const CRITICAL_URLS = [
   './index.html',
+  './urgence.html',
   './app-v19.json',
   './manifest.json',
   './logo.svg',
@@ -32,7 +33,6 @@ const OPTIONAL_URLS = [
   './mentions-legales.html',
   './accessibilite.html',
   './sources.html',
-  './urgence.html',
   './privacy.html',
   './diagnostic-suis-je-pret.html',
   './checklist-kit-urgence-72h.html',
@@ -130,7 +130,7 @@ async function cacheRepresentation(r,u,guide,sourceHash,network=false,checkedAt=
   }
   return new Response(body,{status:r.status,statusText:r.statusText,headers:h});
 }
-async function cacheOne(cache,u,r,guide=false,hash=null,network=false,checkedAt=0,onlyMissing=false) {
+async function cacheOne(cache,u,r,guide=false,hash=null,network=false,checkedAt=0,onlyMissing=false,attendu=null) {
   const p=await cacheRepresentation(r,u,guide,hash,network,checkedAt);
   const k=key(u), lock=(guide?'guide:':'core:')+k;
   // La migration/les lots ne doivent pas écraser une page plus récente reçue
@@ -138,6 +138,7 @@ async function cacheOne(cache,u,r,guide=false,hash=null,network=false,checkedAt=
   const task=(writes.get(lock)||Promise.resolve()).catch(()=>{}).then(async()=>{
     const old=await cache.match(k),ok=guide?usableGuide(old):usable(old);
     if(ok&&(onlyMissing||lastChecked(old)>lastChecked(p)))return old;
+    if(ok&&attendu&&fingerprint(old)===attendu&&fingerprint(p)!==attendu)return old; // la version du manifeste est déjà là
     await cache.put(k,p);return p;
   });
   writes.set(lock,task);
@@ -150,11 +151,11 @@ async function fetchReal(u,old,expected) {
   // Empreinte attendue différente : le fichier a changé. « no-cache » met aussi à jour le cache du navigateur,
   // sinon l'ancienne page y resterait affichée jusqu'à 10 minutes.
   const etag=!expected && old && (old.headers.get(ETAG)||old.headers.get('etag'));
-  const h=new Headers(); if(etag)h.set('If-None-Match',etag);
+  const h=new Headers(), checkedAt=Date.now(); if(etag)h.set('If-None-Match',etag); // heure du départ, pas de l'arrivée
   const r=await fetch(new Request(abs(u),{cache:etag?'no-store':'no-cache',headers:h,priority:'low'}));
-  if(r.status===304 && usable(old))return {r:old,hash:fingerprint(old),network:false,checkedAt:Date.now()};
+  if(r.status===304 && usable(old))return {r:old,hash:fingerprint(old),network:false,checkedAt};
   if(!r.ok||r.status!==200)throw Object.assign(Error(abs(u)+' ('+r.status+')'),{http:r.status});
-  const checkedAt=Date.now(),hash=await rawHash(r);
+  const hash=await rawHash(r);
   if(expected && hash!==expected)console.warn('[Tous prêts] fichier différent du manifeste, copie réelle conservée :',rel(u));
   return {r,hash,network:true,checkedAt};
 }
@@ -249,7 +250,7 @@ async function refreshCore(core,m,s) {
     if(ok&&!hash&&Date.now()-lastChecked(old)<MAX_AGE)continue;
     if(mayTry(s,u,hash,!ok))todo.push({u,old,hash});
   }
-  await telecharger(core,s,todo,(u,f)=>cacheOne(core,u,f.r,false,f.hash,f.network,f.checkedAt));
+  await telecharger(core,s,todo,(u,f)=>cacheOne(core,u,f.r,false,f.hash,f.network,f.checkedAt,false,expected(m,u)));
 }
 // Migration locale : le cache historique reste lisible tant que tous les guides ne sont pas présents.
 function plein(e,s) { if(e&&e.name==='QuotaExceededError')s.plein=Date.now(); return !!s.plein; }
@@ -321,7 +322,7 @@ async function fillGuides(core,m,s) {
   await telecharger(core,s,todo,async(u,f)=>{
     // Ne jamais remplacer une copie hors ligne par une réponse vide ou qui n'est pas une page.
     if(f.network&&(!/text\/html/i.test(f.r.headers.get('Content-Type')||'')||(await f.r.clone().blob()).size<1000))return;
-    await cacheOne(cache,u,f.r,true,f.hash,f.network,f.checkedAt);
+    await cacheOne(cache,u,f.r,true,f.hash,f.network,f.checkedAt,false,expected(m,u));
   });
   let absents=0,refuses=0;
   for(const u of urls)if(!usableGuide(await cache.match(key(u)))){if((s.attempts[rel(u)]||{}).http)refuses++;else absents++;}
@@ -387,6 +388,8 @@ self.addEventListener('activate',event=>event.waitUntil(self.clients.claim()));
 // L'accueil demande les guides une fois l'appli prête ; sinon, la prochaine requête s'en charge.
 self.addEventListener('message',event=>{if(event.data==='guides')maybeMaintain(event);});
 
+// GitHub laisse le navigateur garder une page 10 minutes : on redemande toujours si elle a changé (réponse vide si non).
+function aJour(req){try{return new Request(req,{cache:'no-cache'});}catch(_){return req;}} // vieux navigateurs : requête inchangée
 function pageKey(req){const u=new URL(req.url);return u.pathname===scope.pathname||u.pathname===scope.pathname+'index.html'?key('./index.html'):u.pathname.endsWith('.html')?key(req):req;}
 async function currentMatch(u){
   const copies=[];
@@ -405,7 +408,7 @@ function putInCache(event,u,r,demande=Date.now()){
       const attendu=expected(await currentManifest(await caches.open(CACHE_VERSION)),k),bon=html&&!core?usableGuide(old):usable(old);
       // Déjà la bonne copie, ou réponse gardée par le navigateur (jusqu'à 10 minutes) plus vieille que celle du manifeste.
       if(bon&&(fingerprint(old)===hash||(attendu&&fingerprint(old)===attendu)))return;
-      await cacheOne(c,u,copy,html&&!core,hash,true,demande);
+      await cacheOne(c,u,copy,html&&!core,hash,true,demande,false,attendu);
     })().catch(()=>{}));
   }return r;
 }
@@ -425,7 +428,7 @@ self.addEventListener('fetch',event=>{
   const isPage=req.mode==='navigate'||u.pathname.endsWith('/')||u.pathname.endsWith('/index.html');
   maybeMaintain(event);
   if(isPage){
-    const k=pageKey(req),reponse=fetch(req),fin=()=>{pagesEnCours--;};
+    const k=pageKey(req),reponse=fetch(aJour(req)),fin=()=>{pagesEnCours--;};
     pagesEnCours++;reponse.then(fin,fin);
     const demande=Date.now();
     // Page supprimée (404, 410) : le dire. Serveur en panne ou qui limite (403, 429, 5xx) : la copie enregistrée.
