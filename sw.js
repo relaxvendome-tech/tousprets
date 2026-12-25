@@ -1,6 +1,6 @@
 /* Tous prêts — cache hors ligne v2. Le manifeste accélère, ne bloque jamais.
    Incrémenter CACHE_VERSION puis générer _outils/hors_ligne.py avant publication. */
-const CACHE_VERSION = 'tous-prets-v431';
+const CACHE_VERSION = 'tous-prets-v432';
 
 // Indispensables au démarrage hors ligne : leur échec fait échouer l'installation (l'ancien SW reste actif).
 const CRITICAL_URLS = [
@@ -189,7 +189,7 @@ function attemptTarget(hash) { return hash || 'http:'+CACHE_VERSION; }
 function mayTry(s,u,hash,absent=false) { const a=s.attempts[rel(u)];return !a||a.target!==attemptTarget(hash)||Date.now()-a.at>=(absent&&!a.http?MINUTE:HOUR); }
 function markTry(s,u,hash) { s.attempts[rel(u)]={at:Date.now(),target:attemptTarget(hash)}; }
 function versioned(k) { return /^tous-prets-v\d+$/.test(k); }
-const numero=k=>Number(k.slice(12)); // tous-prets-v431 → 431
+const numero=k=>Number(k.slice(12)); // tous-prets-v432 → 432
 // Seulement les versions PLUS ANCIENNES : la suivante peut être en cours d'installation pendant que celle-ci travaille.
 async function oldVersions() {return (await caches.keys()).filter(k=>versioned(k)&&numero(k)<numero(CACHE_VERSION)).sort((a,b)=>numero(b)-numero(a));}
 async function namedMatch(name,u) {return caches.match(key(u),{cacheName:name,ignoreSearch:true});}
@@ -383,7 +383,7 @@ async function refreshImage(u,old){
   }catch(_){}finally{imagesRefreshing.delete(k);}
 }
 // Rien d'autre ici : tant que « activate » n'est pas terminé, le navigateur met TOUTES les pages en attente.
-// Avant la v431, les 443 guides se téléchargeaient à cet endroit : 30 secondes d'attente au premier lancement en 3G.
+// Avant la v432, les 443 guides se téléchargeaient à cet endroit : 30 secondes d'attente au premier lancement en 3G.
 self.addEventListener('activate',event=>event.waitUntil(self.clients.claim()));
 // L'accueil demande les guides une fois l'appli prête ; sinon, la prochaine requête s'en charge.
 self.addEventListener('message',event=>{if(event.data==='guides')maybeMaintain(event);});

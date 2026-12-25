@@ -13,7 +13,7 @@ python3 _outils/test_site.py                    # navigateur : 4 largeurs, clavi
 ```
 Un second passage ne doit rien changer.
 
-- **Hors ligne (v431)** : `cache-manifest.json` donne l'empreinte de chaque page et de chaque fichier installé. Le téléphone ne télécharge que ce qui a changé. GitHub Pages redate tous les fichiers à chaque publication : sans ce manifeste, tout repart. Oublié ou d'une autre version, il est ignoré : rien ne casse, mais le téléphone retélécharge 1,5 Mo par version. `controle.py` le signale.
+- **Hors ligne (v432)** : `cache-manifest.json` donne l'empreinte de chaque page et de chaque fichier installé. Le téléphone ne télécharge que ce qui a changé. GitHub Pages redate tous les fichiers à chaque publication : sans ce manifeste, tout repart. Oublié ou d'une autre version, il est ignoré : rien ne casse, mais le téléphone retélécharge 1,5 Mo par version. `controle.py` le signale.
 - `offline-guides/lot-XX.json.gz` : les guides groupés pour la première installation (1,8 Mo au lieu de 3,8). Refaits seulement quand plus de 25 % des guides ont changé ; entre-temps, les pages modifiées se téléchargent une par une.
 - `sw.js` : ne jamais rien attendre dans « activate » (toutes les pages se bloquent). Les guides sont compressés sur le téléphone (cache `tous-prets-guides-gzip-v1`), les photos vues ont leur propre cache, plafonné à 20 Mo.
 
