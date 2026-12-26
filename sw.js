@@ -1,6 +1,6 @@
 /* Tous prêts — cache hors ligne v2. Le manifeste accélère, ne bloque jamais.
    Incrémenter CACHE_VERSION puis générer _outils/hors_ligne.py avant publication. */
-const CACHE_VERSION = 'tous-prets-v432';
+const CACHE_VERSION = 'tous-prets-v433';
 
 // Indispensables au démarrage hors ligne : leur échec fait échouer l'installation (l'ancien SW reste actif).
 const CRITICAL_URLS = [

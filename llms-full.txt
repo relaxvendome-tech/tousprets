@@ -60607,12 +60607,12 @@ Préparer mon kit dans l'appli gratuite
 
 ---
 
-## Kit d’urgence en Polynésie française : comment se préparer ?
-URL : https://tousprets.fr/kit-urgence-polynesie-francaise.html · Rubrique : Outre-mer · Mis à jour : 2026-12-16
+## Kit d’urgence cyclone à Tahiti et en Polynésie française : comment se préparer ?
+URL : https://tousprets.fr/kit-urgence-polynesie-francaise.html · Rubrique : Outre-mer · Mis à jour : 2026-12-26
 
 En Polynésie française, le Haut-commissariat recommande de préparer un kit d’urgence permettant de vivre en autonomie pendant trois jours, notamment en cas de cyclone. Constituez des réserves d’eau potable, de nourriture, de médicaments et de matériel autonome, puis identifiez les refuges adaptés aux risques de votre île. En cas d’alerte cyclonique, de tsunami ou de submersion marine, respectez les consignes du Haut-commissariat et de votre commune.
 
-Mis à jour le 16 décembre 2026 Lecture : 9 min Sources : Haut-commissariat en Polynésie française ; Météo-France Polynésie française ; Service public de Polynésie française
+Mis à jour le 26 décembre 2026 Lecture : 9 min Sources : Haut-commissariat en Polynésie française ; Météo-France Polynésie française ; Service public de Polynésie française
 
 ### L'essentiel
 
@@ -60774,6 +60774,24 @@ Si un membre du foyer dépend d’un équipement médical électrique ou d’un 
 
 - Identifiez les personnes du voisinage susceptibles de nécessiter une assistance.
 
+### Quelles ressources d’urgence consulter à Tahiti en cas de cyclone ?
+
+À Tahiti comme dans les autres archipels, quelques ressources officielles suffisent pour suivre un cyclone et savoir quoi faire. Repérez-les avant la saison cyclonique et gardez-les à portée de main. Tous prêts est un site citoyen indépendant : il ne remplace pas ces sources.
+
+- Météo-France Polynésie : la vigilance météorologique et les bulletins sur le vent, la houle et les pluies.
+
+- Le Haut-commissariat de la République : les communiqués officiels, avec les phases d’alerte cyclonique (veille, mise en garde, pré-alerte, alerte) et les consignes de mise à l’abri ou d’évacuation.
+
+- Votre mairie : la liste des refuges et les itinéraires d’évacuation de votre commune.
+
+- Le portail ARAI de la Direction de la construction et de l’aménagement : sur arai.gov.pf, les cartes des zones exposées aux inondations, aux mouvements de terrain et aux submersions marines liées aux cyclones et aux tsunamis.
+
+- Les numéros d’urgence : 15 (SAMU), 17 (police ou gendarmerie), 18 (pompiers) et 16 pour les secours en mer (JRCC Tahiti).
+
+- Une radio à piles : elle permet de recevoir les consignes si l’électricité ou le réseau mobile sont coupés.
+
+Pour les gestes à adopter pendant le passage du phénomène, lisez aussi que faire en cas de cyclone et que faire en cas de tsunami.
+
 ### Quels numéros appeler en Polynésie française et comment agir après la catastrophe ?
 
 Le Haut-commissariat indique les numéros locaux suivants : 15 pour le SAMU, 18 pour les sapeurs-pompiers, 17 pour la police ou la gendarmerie nationale et 16 pour le centre de coordination des secours en mer, le JRCC Tahiti.
@@ -60841,6 +60859,10 @@ Rejoignez le refuge prévu par votre commune et respectez les itinéraires d’�
 Quels sont les numéros d’urgence en Polynésie française ?
 
 Appelez le 15 pour le SAMU, le 18 pour les sapeurs-pompiers, le 17 pour la police ou la gendarmerie et le 16 pour les secours en mer coordonnés par le JRCC Tahiti. Précisez votre île, votre commune et votre localisation lors de l’appel.
+
+Quelles ressources d’urgence consulter à Tahiti en cas de cyclone ?
+
+Suivez la vigilance de Météo-France Polynésie et les communiqués du Haut-commissariat, qui annonce les phases d’alerte cyclonique. Demandez à votre mairie la liste des refuges, consultez les cartes des zones exposées sur arai.gov.pf et gardez une radio à piles ainsi que les numéros 15, 17, 18 et 16.
 
 Préparer mon kit dans l'appli gratuite
 
