@@ -74,6 +74,7 @@ def main():
     issues = []  # (rang, gravité, fichier, message)
     add = lambda r, g, f, m: issues.append((r, g, f, m))
     titles, descs, inbound = defaultdict(list), defaultdict(list), Counter()
+    noidx = set()
     sitemap = (ROOT / "sitemap.xml").read_text("utf-8", "ignore") if (ROOT / "sitemap.xml").exists() else ""
     robots = (ROOT / "robots.txt").read_text("utf-8", "ignore") if (ROOT / "robots.txt").exists() else ""
     if not sitemap: add(0, "CRITIQUE", "sitemap.xml", "absent")
@@ -85,6 +86,7 @@ def main():
         h = P(); h.feed(raw)
         t = h.title.strip(); d = h.meta.get("description", "").strip()
         noindex = "noindex" in h.robots
+        if noindex: noidx.add(f)
         words = len(" ".join(h.text).split())
         if not noindex:
             titles[t].append(f); descs[d].append(f)
@@ -96,10 +98,10 @@ def main():
         elif not 70 <= len(d) <= 165: add(2, "MOYENNE", f, f"meta description {len(d)} car. (viser 120-160)")
         if h.h1 != 1: add(1, "HAUTE", f, f"{h.h1} balise(s) H1 (attendu : 1)")
         if any(b - a > 1 for a, b in zip(h.heads, h.heads[1:])): add(2, "MOYENNE", f, "saut de niveau de titres (ex. H2→H4)")
-        if not h.canon: add(1, "HAUTE", f, "pas de canonical")
-        elif not h.canon.startswith(SITE): add(0, "CRITIQUE", f, f"canonical hors domaine : {h.canon}")
-        if h.lang != "fr": add(2, "MOYENNE", f, f"<html lang> = {h.lang!r}")
-        if "og:title" not in h.meta or "og:image" not in h.meta: add(3, "BASSE", f, "Open Graph incomplet")
+        if not h.canon and not noindex: add(1, "HAUTE", f, "pas de canonical")
+        elif h.canon and not h.canon.startswith(SITE): add(0, "CRITIQUE", f, f"canonical hors domaine : {h.canon}")
+        if h.lang != "fr" and not f.endswith("-english.html"): add(2, "MOYENNE", f, f"<html lang> = {h.lang!r}")
+        if not noindex and ("og:title" not in h.meta or "og:image" not in h.meta): add(3, "BASSE", f, "Open Graph incomplet")
         if not h.jsonld and not noindex: add(2, "MOYENNE", f, "pas de JSON-LD")
         for j in h.jsonld:
             try: json.loads(j)
@@ -128,6 +130,7 @@ def main():
     for d, fs in descs.items():
         if d and len(fs) > 1: add(1, "HAUTE", fs[0], f"meta description dupliquée ×{len(fs)}")
     for f in names:
+        if f in noidx: continue
         if inbound[f] == 0 and f not in ("index.html", "404.html"): add(2, "MOYENNE", f, "page orpheline (0 lien interne entrant)")
 
     issues = sorted(set(issues))

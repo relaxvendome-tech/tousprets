@@ -21600,11 +21600,11 @@ Préparer mon kit dans l'appli gratuite
 ---
 
 ## Couverture de survie : ce qu’elle fait vraiment
-URL : https://tousprets.fr/couverture-de-survie.html · Rubrique : Gestes de premiers secours · Mis à jour : 2026-12-23
+URL : https://tousprets.fr/couverture-de-survie.html · Rubrique : Gestes de premiers secours · Mis à jour : 2026-12-28
 
 Doré ou argenté contre le corps ? Les deux faces renvoient la chaleur : la couleur change peu de chose. L’essentiel est de bien envelopper la personne, à l’abri du vent et isolée du sol froid. La couverture de survie ne produit pas de chaleur : elle limite les pertes, pour prévenir ou traiter l’hypothermie en attendant les secours.
 
-Par l’éditeur de Tous prêts · Mis à jour le 23 décembre 2026
+Par l’éditeur de Tous prêts · Mis à jour le 28 décembre 2026
 
 - Catégorie : S'équiper intelligemment
 
@@ -21639,6 +21639,8 @@ Résumé de cette fiche ; en danger immédiat, appelez le 112. Notre méthode
 Autour d’une personne, le côté doré ou argenté contre le corps change peu de chose. Ce qui compte : envelopper sans serrer, visage dégagé, à l’abri du vent et isolé du sol froid. Voir le mode d’emploi en situation d’urgence et que faire face à une hypothermie.
 
 ### Ce qu’elle fait réellement
+
+Aussi appelée couverture isotherme ou couverture d’urgence, c’est une feuille de plastique très fine recouverte d’une couche métallisée, une face dorée et une face argentée. Le format courant vendu en pharmacie mesure environ 160 × 210 cm, assez pour envelopper un adulte de la tête aux pieds, et ne pèse que quelques dizaines de grammes une fois pliée.
 
 La couverture de survie n’est pas un chauffage. Elle renvoie vers le corps une partie du rayonnement thermique. Enveloppée autour d’une personne, elle réduit la déperdition de chaleur, surtout si la personne est à l’abri du vent et du sol froid.
 
@@ -21679,6 +21681,10 @@ Informations pratiques, sources officielles (Recommandations de secours (couvert
 Pour ne pas être pris au dépourvu, préparez à l'avance votre kit de survie 72h : eau, nourriture, lampe, radio et papiers, de quoi tenir trois jours.
 
 ### Questions fréquentes
+
+Quelle est la taille d’une couverture de survie ?
+
+Le format courant mesure environ 160 × 210 cm : de quoi envelopper un adulte entier ou isoler un blessé du sol. Il existe des formats plus grands, pratiques pour couvrir deux personnes ou servir d’abri contre la pluie.
 
 Peut-on utiliser une couverture de survie pour faire du feu ?
 
